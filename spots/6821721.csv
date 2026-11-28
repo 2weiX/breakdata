@@ -1,101 +1,101 @@
 spot,price,state,buyer
-"Amon-Ra St. Brown, Willie Parker,",,OPEN,
-"Arvell Reese, Zavion Thomas,",,OPEN,
-"Ashton Jeanty, Wan'Dale Robinson,",,OPEN,
-"Baker Mayfield, DK Metcalf,",,OPEN,
-"Barry Sanders, Keldric Faulk,",,OPEN,
-"Bijan Robinson, Warren Moon,",,OPEN,
-"Bo Nix,",,OPEN,
-"Breece Hall, Vince Young,",,OPEN,
-"Brock Bowers, ",,OPEN,
-"Brock Purdy, ",,OPEN,
-"Bryce Young, Terrell Davis,",,OPEN,
-"Cade Klubnik, Ty Simpson,",,OPEN,
-"Caleb Downs, Troy Aikman,",,OPEN,
-"Caleb Williams,",,OPEN,
-"Cam Skattebo, Tony Romo,",,OPEN,
-"Cam Ward, Ted Hurst,",,OPEN,
-"Carnell Tate, Adrian Peterson,",,OPEN,
-"Carson Beck, Alec Pierce,",,OPEN,
-"CeeDee Lamb, Andre Reed,",,OPEN,
-"Chase Brown, Andre Johnson,",,OPEN,
-"Chris Olave, Antonio Gates,",,OPEN,
-"Christian McCaffrey,",,OPEN,
-"CJ Stroud, Antonio Williams,",,OPEN,
-"Colston Loveland, Athan Kaliakmanis,",,OPEN,
-Dak Prescott,,OPEN,
-"Dan Marino, Brandon Cisse,",,OPEN,
-"Denzel Boston,",,OPEN,
-"Dez Bryant, Roger Craig,",,OPEN,
-"Drake London, Brenen Thompson,",,OPEN,
-"Drake Maye, Brian Thomas Jr.,",,OPEN,
-"Drew Allar, Bryce Lance,",,OPEN,
-"Drew Brees,",,OPEN,
-"Elijah Sarratt, Caleb Douglas,",,OPEN,
-"Emeka Egbuka, Carson Schwesinger,",,OPEN,
-"Emmett Johnson, Chad Johnson,",,OPEN,
-"Fernando Mendoza, ",,OPEN,
-"Garrett Wilson, Chris Bell,",,OPEN,
-"George Kittle, Chris Brazzell II,",,OPEN,
-"George Pickens, CJ Daniels,",,OPEN,
-"Germie Bernard, Michael Vick,",,OPEN,
-"Ja'Kobi Lane, Micah Parsons,",,OPEN,
-"Ja'Marr Chase, Colbie Young,",,OPEN,
-"Jadarian Price, Cole Payton,",,OPEN,
-"Jahmyr Gibbs, Cyrus Allen,",,OPEN,
-"Jalen Hurts, Danny Amendola,",,OPEN,
-"Jalen McMillan, De'Von Achane,",,OPEN,
-"Jared Goff,",,OPEN,
-"Jaxon Smith-Njigba, De'Zhaun Stribling,",,OPEN,
-"Jaxson Dart, Deion Burks,",,OPEN,
-"Jayden Daniels, Demond Claiborne,",,OPEN,
-"Jaylen Waddle, Santana Moss,",,OPEN,
-Jeremiyah Love,,OPEN,
-"Jerry Rice, Derrick Henry,",,OPEN,
-"Joe Burrow, DJ Moore,",,OPEN,
-"Joe Montana,",,OPEN,
-"John Elway, Eddie George,",,OPEN,
-"Jonah Coleman,",,OPEN,
-"Jonathan Taylor, Jordan Addison,",,OPEN,
-"Jordan Love,",,OPEN,
-"Jordyn Tyson,",,OPEN,
-"Josh Allen, ",,OPEN,
-"Julian Edelman, Kenyon Sadiq,",,OPEN,
-"Justin Herbert, Eli Stowers,",,OPEN,
-"Justin Jefferson, Garrett Nussmeier,",,OPEN,
-"Kaelon Black, Harold Fannin Jr.,",,OPEN,
-"Kaytron Allen, Eli Heidenreich,",,OPEN,
-"KC Concepcion, Herman Moore,",,OPEN,
-"Kenneth Walker III, Josh Gordon,",,OPEN,
-"Kevin Coleman Jr., Khalil Shakir,",,OPEN,
-"Lamar Jackson, Mansoor Delane,",,OPEN,
-"Luther Burden III, Isaiah Likely,",,OPEN,
-"Makai Lemon, Hines Ward,",,OPEN,
-"Malachi Fields, LeSean McCoy,",,OPEN,
-"Malik Nabers, Mike Washington Jr.,",,OPEN,
-"Marshawn Lynch, Malachi Lawrence,",,OPEN,
-"Marvin Harrison Jr., Nick Singleton,",,OPEN,
-"Matthew Stafford, James Cook,",,OPEN,
-"Myles Garrett, ",,OPEN,
-"Omar Cooper Jr., DeVonta Smith,",,OPEN,
-"Omarion Hampton,",,OPEN,
-"Patrick Mahomes II,",,OPEN,
-"Peyton Manning, ",,OPEN,
-"Puka Nacua,",,OPEN,
-"Quinshon Judkins, Nico Collins,",,OPEN,
-"Rashee Rice, Ray Davis,",,OPEN,
-"Reggie Wayne, Peter Woods,",,OPEN,
-"RJ Harvey, Skyler Bell,",,OPEN,
-"Rome Odunze, Mike Evans,",,OPEN,
-"Rueben Bain Jr., John Taylor,",,OPEN,
-"Sam Darnold, Michael Pittman Jr.,",,OPEN,
-"Saquon Barkley, Michael Wilson,",,OPEN,
-"Sonny Styles, Oscar Delp,",,OPEN,
-"Tetairoa McMillan, Josh Cameron,",,OPEN,
-"Tom Brady,",,OPEN,
-"Travis Hunter, Jerry Jeudy,",,OPEN,
-"TreVeyon Henderson, Zachariah Branch,",,OPEN,
-"Trevor Lawrence, Max Klare,",,OPEN,
-"Trey McBride, Taylen Green,",,OPEN,
-"Tyler Shough, ",,OPEN,
-"Tyler Warren,",,OPEN,
+"Makai Lemon, Hines Ward,",38,SOLD,adrian_apm
+"Marshawn Lynch, Malachi Lawrence,",46,SOLD,anthonyjr18
+"CeeDee Lamb, Andre Reed,",40,SOLD,mthistle
+"Jahmyr Gibbs, Cyrus Allen,",33,SOLD,heatej
+"Justin Herbert, Eli Stowers,",38,SOLD,cmag2183
+Dak Prescott,45,SOLD,gravellizard
+"Elijah Sarratt, Caleb Douglas,",42,SOLD,ladynorse29
+"Jonathan Taylor, Jordan Addison,",40,SOLD,cvojack
+"Jaxson Dart, Deion Burks,",40,SOLD,matthewbar20231
+"Bryce Young, Terrell Davis,",45,SOLD,scottmcpherson
+"Chase Brown, Andre Johnson,",36,SOLD,stodd2525
+"Carnell Tate, Adrian Peterson,",36,SOLD,matthewbar20231
+"Trey McBride, Taylen Green,",46,SOLD,scottmcpherson
+"Sonny Styles, Oscar Delp,",40,SOLD,blakespa91200
+"Justin Jefferson, Garrett Nussmeier,",38,SOLD,jerg43
+"Jaylen Waddle, Santana Moss,",46,SOLD,scottmcpherson
+"Jerry Rice, Derrick Henry,",50,SOLD,strataboy
+"Dez Bryant, Roger Craig,",59,SOLD,strataboy
+"Tyler Shough, ",64,SOLD,strataboy
+"Josh Allen, ",50,SOLD,strataboy
+"CJ Stroud, Antonio Williams,",46,SOLD,samlis56487
+"Kaelon Black, Harold Fannin Jr.,",55,SOLD,samlis56487
+"John Elway, Eddie George,",41,SOLD,zachary58360
+"Joe Montana,",49,SOLD,samlis56487
+"Rome Odunze, Mike Evans,",55,SOLD,samlis56487
+"Jordyn Tyson,",55,SOLD,samlis56487
+"Ja'Marr Chase, Colbie Young,",46,SOLD,scottmcpherson
+"Omarion Hampton,",44,SOLD,samlis56487
+"Saquon Barkley, Michael Wilson,",46,SOLD,derekguy23
+"Drake Maye, Brian Thomas Jr.,",50,SOLD,derekguy23
+"Ja'Kobi Lane, Micah Parsons,",57,SOLD,melissalon57047
+"Caleb Williams,",57,SOLD,melissalon57047
+"Carson Beck, Alec Pierce,",47,SOLD,samlis56487
+"Jaxon Smith-Njigba, De'Zhaun Stribling,",51,SOLD,scottmcpherson
+"Germie Bernard, Michael Vick,",42,SOLD,samlis56487
+"Julian Edelman, Kenyon Sadiq,",53,SOLD,scottmcpherson
+"Jalen Hurts, Danny Amendola,",44,SOLD,derekguy23
+"Joe Burrow, DJ Moore,",45,SOLD,billsfannola
+"Puka Nacua,",51,SOLD,scottmcpherson
+"Chris Olave, Antonio Gates,",43,SOLD,scottmcpherson
+"Brock Purdy, ",52,SOLD,samlis56487
+"KC Concepcion, Herman Moore,",48,SOLD,modaddy__
+"Jayden Daniels, Demond Claiborne,",49,SOLD,scottmcpherson
+"Bijan Robinson, Warren Moon,",45,SOLD,julianbat35043
+"Jadarian Price, Cole Payton,",47,SOLD,samlis56487
+"Drew Brees,",48,SOLD,modaddy__
+"Rueben Bain Jr., John Taylor,",56,SOLD,cmorales210
+"Drew Allar, Bryce Lance,",48,SOLD,scottmcpherson
+"Amon-Ra St. Brown, Willie Parker,",43,SOLD,rbawab01
+"Quinshon Judkins, Nico Collins,",48,SOLD,icnooption
+"Luther Burden III, Isaiah Likely,",41,SOLD,rbawab01
+"Denzel Boston,",50,SOLD,samlis56487
+"Caleb Downs, Troy Aikman,",52,SOLD,blakespa91200
+"Cam Skattebo, Tony Romo,",49,SOLD,scottmcpherson
+"Matthew Stafford, James Cook,",46,SOLD,joeywag
+"Baker Mayfield, DK Metcalf,",45,SOLD,somocards
+"Garrett Wilson, Chris Bell,",46,SOLD,joeywag
+"Christian McCaffrey,",54,SOLD,samlis56487
+"Ashton Jeanty, Wan'Dale Robinson,",54,SOLD,joeywag
+"Trevor Lawrence, Max Klare,",55,SOLD,joeywag
+"George Kittle, Chris Brazzell II,",51,SOLD,samlis56487
+"Tom Brady,",53,SOLD,jaydubbya328
+"Myles Garrett, ",50,SOLD,jsmpga
+"Malik Nabers, Mike Washington Jr.,",65,SOLD,cmag2183
+"Emeka Egbuka, Carson Schwesinger,",53,SOLD,ddoyle79
+"Malachi Fields, LeSean McCoy,",55,SOLD,joeywag
+"Marvin Harrison Jr., Nick Singleton,",54,SOLD,joeywag
+"Jalen McMillan, De'Von Achane,",54,SOLD,achandler82
+"Bo Nix,",57,SOLD,bovinoj
+"Jonah Coleman,",54,SOLD,achandler82
+"RJ Harvey, Skyler Bell,",56,SOLD,jsmpga
+"Cade Klubnik, Ty Simpson,",55,SOLD,jerg43
+"Fernando Mendoza, ",61,SOLD,mikemcg80117
+"TreVeyon Henderson, Zachariah Branch,",56,SOLD,somocards
+"Kenneth Walker III, Josh Gordon,",52,SOLD,kalebroute12
+"Sam Darnold, Michael Pittman Jr.,",63,SOLD,mikemcg80117
+"Jared Goff,",60,SOLD,kalebroute12
+"Kevin Coleman Jr., Khalil Shakir,",68,SOLD,texazmadesoulja
+"Brock Bowers, ",61,SOLD,texazmadesoulja
+"George Pickens, CJ Daniels,",64,SOLD,texazmadesoulja
+"Rashee Rice, Ray Davis,",73,SOLD,texazmadesoulja
+"Arvell Reese, Zavion Thomas,",75,SOLD,simplysky24
+"Emmett Johnson, Chad Johnson,",71,SOLD,jerg43
+"Lamar Jackson, Mansoor Delane,",73,SOLD,jerg43
+"Travis Hunter, Jerry Jeudy,",75,SOLD,kalebroute12
+"Patrick Mahomes II,",81,SOLD,jtien2992
+"Tetairoa McMillan, Josh Cameron,",85,SOLD,kalebroute12
+"Drake London, Brenen Thompson,",83,SOLD,texazmadesoulja
+"Tyler Warren,",71,SOLD,texazmadesoulja
+"Barry Sanders, Keldric Faulk,",86,SOLD,texazmadesoulja
+"Colston Loveland, Athan Kaliakmanis,",91,SOLD,jorgegar46737
+"Jordan Love,",89,SOLD,jerg43
+"Peyton Manning, ",78,SOLD,jerg43
+"Dan Marino, Brandon Cisse,",90,SOLD,cowboys17
+"Reggie Wayne, Peter Woods,",99,SOLD,texazmadesoulja
+"Cam Ward, Ted Hurst,",120,SOLD,texazmadesoulja
+"Kaytron Allen, Eli Heidenreich,",108,SOLD,texazmadesoulja
+Jeremiyah Love,150,SOLD,texazmadesoulja
+"Breece Hall, Vince Young,",54,SOLD,cowboys17
+"Omar Cooper Jr., DeVonta Smith,",63,SOLD,simplysky24

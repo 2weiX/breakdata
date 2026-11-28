@@ -1,12 +1,41 @@
 spot,price,state,buyer
 "Michigan (S)(BB)(CC), Stanford (M), Texas (BB)(CC)",7,SOLD,quinnkunberger
-#2,7,SOLD,quinnkunberger
 Virginia (M),7,SOLD,quinnkunberger
-#4,30,SOLD,quinnkunberger
-Oklahoma State (BB)(CC),7,SOLD,shayne4zuma
-#6,30,SOLD,quinnkunberger
 "Alabama (S)(CC), Arkansas (CC), North Carolina (M), UCF",30,SOLD,shayne4zuma
 "Colorado, Kansas State, Oklahoma (BB)(CC), Virginia Tech (24Chrome)",32,SOLD,dmarcus477
 "Cincinnati (BB)(CC), High School - Josh Allen, Kansas (M)(BB)(CC), Western Kentucky (M)",30,SOLD,dmarcus477
-"Iowa State (M), Northwestern, Penn State (S), Wake Forest (M)",34,SOLD,quinnkunberger
-Utah State (24Chrome),30,SOLD,ianatt70797
+(Trade-In),7,SOLD,quinnkunberger
+(Trade-In),30,SOLD,quinnkunberger
+"Hawaii (24Chrome), Oklahoma State (BB)(CC)",7,SOLD,shayne4zuma
+(Trade-In),30,SOLD,quinnkunberger
+"Iowa State (M), New Mexico, Northwestern, Penn State (S), Wake Forest (M)",34,SOLD,quinnkunberger
+"Arizona (CC), Fresno State, West Virginia, Wisconsin (BB)",30,SOLD,ianatt70797
+"Clemson (CC), High School - Caleb Williams, Pittsburgh (CC)",30,SOLD,dmarcus477
+"Florida (S)(BB)(CC), High School - Peyton Manning, Mississippi State (BB)(CC)",30,SOLD,brobun
+"Syracuse (M), UCLA (M), UNLV",34,SOLD,dscott69
+"Nebraska (M)(BB)(CC), Texas A&M (S)(BB)(CC), Washington State (M), Western Michigan",38,SOLD,dscott69
+"Indiana (M)(BB)(CC), Miami (BB)(CC), Rutgers (BB)(CC)",41,SOLD,brobun
+"Ohio State (M)(BB)(CC), UAB (24Chrome), USC (BB)(CC), USF (24Chrome)",38,SOLD,imaverickl
+"Michigan State (BB)(CC), NC State, Notre Dame (S)(BB)(CC), Ole Miss (BB)(CC)",34,SOLD,dscott69
+"Kentucky (BB)(CC), Oregon (CC), TCU (M)(BB)(CC)",30,SOLD,dscott69
+"Florida State, James Madison (24Chrome), Utah (M)",32,SOLD,dmarcus477
+"Akron, Duke, Middle Tennessee (24Chrome), Texas State, Toledo (24Chrome)",34,SOLD,cw89gt
+"Houston (BB), Louisville, Miami (OH) (24Chrome), Wyoming",29,SOLD,dscott69
+"California (BB)(CC), Iowa, Texas Tech (M)",30,SOLD,brobun
+"Illinois, Missouri (M), South Carolina (BB)(CC), Tennessee (S)(CC)",30,SOLD,dscott69
+Maryland,10,SOLD,dscott69
+Washington (BB)(CC),10,SOLD,dmarcus477
+Auburn (S),10,SOLD,dscott69
+Boston College,10,SOLD,dscott69
+Purdue,10,SOLD,dscott69
+"Arizona State (M)(BB)(CC), Utah State (24Chrome)",9,SOLD,dscott69
+Colorado State (24Chrome),8,SOLD,dscott69
+LSU (S)(CC),8,SOLD,dscott69
+Minnesota,8,SOLD,dscott69
+BYU (BB)(CC),8,SOLD,dmarcus477
+SMU (M),8,SOLD,dscott69
+"Georgia (CC), Georgia Tech (24Chrome), San Diego State",7,SOLD,brobun
+"Delaware, Louisiana (BB)",7,SOLD,dscott69
+"Marshall (24Chrome), NIU (24Chrome)",8,SOLD,dmarcus477
+"Appalachian State (24Chrome), Baylor (M), UConn (BB)",7,SOLD,dscott69
+"Tulane (24Chrome), Tulsa, Vanderbilt (CC)",9,SOLD,dmarcus477

@@ -1,14 +1,10 @@
 spot,price,state,buyer
 Arizona Cardinals,5,OPEN,
 Atlanta Falcons,3,OPEN,
-Baltimore Ravens,3,OPEN,
 Buffalo Bills,4,SOLD,dbig9308
 Carolina Panthers,2,OPEN,
 Chicago Bears,3,SOLD,scottygn
-Cincinnati Bengals,5,OPEN,
 Cleveland Browns,4,OPEN,
-Dallas Cowboys,4,OPEN,
-Denver Broncos,2,OPEN,
 Detroit Lions,2,SOLD,paulpau99841
 Green Bay Packers,2,OPEN,
 Houston Texans,2,OPEN,
@@ -18,16 +14,20 @@ Kansas City Chiefs,4,SOLD,amanda230706
 Las Vegas Raiders,6,OPEN,
 Los Angeles Chargers,2,OPEN,
 Los Angeles Rams,4,OPEN,
-Miami Dolphins,2,OPEN,
 Minnesota Vikings,3,SOLD,jasperbhamra
 New England Patriots,4,OPEN,
-New Orleans Saints,2,OPEN,
-New York Giants,4,OPEN,
-New York Jets,4,OPEN,
-Philadelphia Eagles,3,OPEN,
 Pittsburgh Steelers,3,SOLD,elainebri78419
-San Francisco 49ers,3,OPEN,
-Seattle Seahawks,3,OPEN,
-Tampa Bay Buccaneers,3,OPEN,
 Tennessee Titans,3,OPEN,
 Washington Commanders,2,OPEN,
+Baltimore Ravens,3,SOLD,craighar63378
+Cincinnati Bengals,4,SOLD,mc_americansportscards_uk
+Dallas Cowboys,3.4,SOLD,gmk78
+Denver Broncos,1,SOLD,streetfighterii
+Miami Dolphins,2,SOLD,chellep73
+New Orleans Saints,2,SOLD,gmk78
+New York Giants,3,SOLD,majacards
+New York Jets,2,OPEN,
+Philadelphia Eagles,3,SOLD,lee_verr
+San Francisco 49ers,3,SOLD,gmk78
+Seattle Seahawks,3,SOLD,chellep73
+Tampa Bay Buccaneers,3,SOLD,gmk78

@@ -1,90 +1,62 @@
 spot,price,state,buyer
 Arizona Cardinals – Carson Beck (RC),1,OPEN,
-Arizona Cardinals – Marvin Harrison Jr.,1,OPEN,
 Arizona Cardinals – Jeremiyah Love (RC),1,OPEN,
 Arizona Cardinals – Trey McBride,1,OPEN,
-Arizona Cardinals – Rookies,1,OPEN,
 Arizona Cardinals – Others (11),1,OPEN,
-Atlanta Falcons – Drake London / Michael Penix Jr.,1,OPEN,
-Atlanta Falcons – Bijan Robinson,1,OPEN,
 Atlanta Falcons – Rookies,1,OPEN,
-Atlanta Falcons – Others (10),1,OPEN,
-Baltimore Ravens – Mark Andrews / Zay Flowers,1,OPEN,
 Baltimore Ravens – Kyle Hamilton / Derrick Henry,1,OPEN,
 Baltimore Ravens – Lamar Jackson,1,OPEN,
-Baltimore Ravens – Rookies,1,OPEN,
 Baltimore Ravens – Others (9),1,OPEN,
 Buffalo Bills – Josh Allen,1,OPEN,
-Buffalo Bills – Keon Coleman / James Cook,1,OPEN,
-Buffalo Bills – Rookies,1,OPEN,
 Buffalo Bills – Others (11),1,OPEN,
 Carolina Panthers – Chris Brazzell II (RC),1,OPEN,
-Carolina Panthers – Chuba Hubbard / Xavier Legette,1,OPEN,
 Carolina Panthers – Tetairoa McMillan,1,OPEN,
 Carolina Panthers – Rookies,1,OPEN,
 Carolina Panthers – Others (8),1,OPEN,
 Chicago Bears – Luther Burden III / Colston Loveland,1,OPEN,
-Chicago Bears – Rome Odunze / D'Andre Swift,1,OPEN,
 Chicago Bears – Caleb Williams,1,OPEN,
 Chicago Bears – Rookies,1,OPEN,
 Chicago Bears – Others (10),1,OPEN,
-Cincinnati Bengals – Chase Brown / Tee Higgins,1,OPEN,
 Cincinnati Bengals – Joe Burrow,1,OPEN,
 Cincinnati Bengals – Ja'Marr Chase,1,OPEN,
 Cincinnati Bengals – Rookies,1,OPEN,
-Cincinnati Bengals – Others (6),1,OPEN,
 Cleveland Browns – Denzel Boston (RC),1,OPEN,
 Cleveland Browns – KC Concepcion (RC),1,OPEN,
-Cleveland Browns – Harold Fannin Jr. / Jerry Jeudy,1,OPEN,
 Cleveland Browns – Quinshon Judkins / Carson Schwesinger,1,OPEN,
-Cleveland Browns – Shedeur Sanders,1,OPEN,
 Cleveland Browns – Rookies,1,OPEN,
 Cleveland Browns – Others (9),1,OPEN,
 Dallas Cowboys – Caleb Downs (RC),1,OPEN,
-Dallas Cowboys – CeeDee Lamb,1,OPEN,
 Dallas Cowboys – George Pickens / Dak Prescott,1,OPEN,
-Dallas Cowboys – Javonte Williams / Quinnen Williams,1,OPEN,
 Dallas Cowboys – Rookies,1,OPEN,
-Dallas Cowboys – Others (11),1,OPEN,
-Denver Broncos – RJ Harvey / Pat Surtain II,1,OPEN,
 Denver Broncos – Bo Nix,1,OPEN,
 Denver Broncos – Rookies,1,OPEN,
 Denver Broncos – Others (14),1,OPEN,
 Detroit Lions – Amon-Ra St. Brown,1,OPEN,
-Detroit Lions – Jahmyr Gibbs,1,OPEN,
 Detroit Lions – Jared Goff / Jameson Williams,1,OPEN,
 Detroit Lions – Barry Sanders,1,OPEN,
 Detroit Lions – Rookies,1,OPEN,
 Detroit Lions – Others (6),1,OPEN,
 Green Bay Packers – Matthew Golden / Josh Jacobs,1,OPEN,
-Green Bay Packers – Micah Parsons,1,OPEN,
-Green Bay Packers – Rookies,1,OPEN,
-Green Bay Packers – Others (12),1,OPEN,
 Houston Texans – Will Anderson Jr. / Nico Collins,1,OPEN,
-Houston Texans – Jayden Higgins / Woody Marks,1,OPEN,
 Houston Texans – CJ Stroud,1,OPEN,
 Houston Texans – Rookies,1,OPEN,
 Houston Texans – Others (6),1,OPEN,
 Indianapolis Colts – Peyton Manning,1,OPEN,
 Indianapolis Colts – Jonathan Taylor / Tyler Warren,1,OPEN,
 Indianapolis Colts – Rookies,1,OPEN,
-Indianapolis Colts – Others (9),1,OPEN,
 Jacksonville Jaguars – Travis Hunter,1,OPEN,
 Jacksonville Jaguars – Trevor Lawrence / Jakobi Meyers,1,OPEN,
 Jacksonville Jaguars – Brian Thomas Jr.,1,OPEN,
 Jacksonville Jaguars – Rookies,1,OPEN,
 Jacksonville Jaguars – Others (7),1,OPEN,
-Kansas City Chiefs – Travis Kelce,1,OPEN,
 Kansas City Chiefs – Patrick Mahomes II,1,OPEN,
 Kansas City Chiefs – Garrett Nussmeier (RC),1,OPEN,
 Kansas City Chiefs – Kenneth Walker III / Xavier Worthy,1,OPEN,
 Kansas City Chiefs – Rookies,1,OPEN,
-Kansas City Chiefs – Others (11),1,OPEN,
 Las Vegas Raiders – Brock Bowers,1,OPEN,
 Las Vegas Raiders – Kirk Cousins / Maxx Crosby,1,OPEN,
 Las Vegas Raiders – Ashton Jeanty,1,OPEN,
 Las Vegas Raiders – Fernando Mendoza (RC),1,OPEN,
-Las Vegas Raiders – Rookies,1,OPEN,
 Las Vegas Raiders – Others (10),1,OPEN,
 Los Angeles Chargers – Omarion Hampton,1,OPEN,
 Los Angeles Chargers – Justin Herbert,1,OPEN,
@@ -108,13 +80,10 @@ Minnesota Vikings – Justin Jefferson,1,OPEN,
 Minnesota Vikings – Rookies,1,OPEN,
 Minnesota Vikings – Others (9),1,OPEN,
 New England Patriots – Tom Brady,1,OPEN,
-New England Patriots – Christian Gonzalez / Rhamondre Stevenson,1,OPEN,
 New England Patriots – TreVeyon Henderson,1,OPEN,
 New England Patriots – Drake Maye,1,OPEN,
 New England Patriots – Rookies,1,OPEN,
-New England Patriots – Others (8),1,OPEN,
 New Orleans Saints – Alvin Kamara / Chris Olave,1,OPEN,
-New Orleans Saints – Jordyn Tyson (RC),1,OPEN,
 New Orleans Saints – Rookies,1,OPEN,
 New Orleans Saints – Others (9),1,OPEN,
 New York Giants – Brian Burns / Abdul Carter,1,OPEN,
@@ -126,30 +95,16 @@ New York Giants – Rookies,1,OPEN,
 New York Giants – Others (7),1,OPEN,
 New York Jets – David Bailey (RC),1,OPEN,
 New York Jets – Breece Hall / Garrett Wilson,1,OPEN,
-New York Jets – Kenyon Sadiq (RC),1,OPEN,
-New York Jets – Rookies,1,OPEN,
 New York Jets – Others (10),1,OPEN,
 Philadelphia Eagles – Saquon Barkley,1,OPEN,
-Philadelphia Eagles – Jihaad Campbell / DeVonta Smith,1,OPEN,
 Philadelphia Eagles – Jalen Hurts,1,OPEN,
 Philadelphia Eagles – Makai Lemon (RC),1,OPEN,
-Philadelphia Eagles – Rookies,1,OPEN,
 Philadelphia Eagles – Others (9),1,OPEN,
 Pittsburgh Steelers – Drew Allar (RC),1,OPEN,
-Pittsburgh Steelers – DK Metcalf / Aaron Rodgers,1,OPEN,
-Pittsburgh Steelers – Rookies,1,OPEN,
-Pittsburgh Steelers – Others (11),1,OPEN,
 San Francisco 49ers – George Kittle / Brock Purdy,1,OPEN,
-San Francisco 49ers – Christian McCaffrey,1,OPEN,
-San Francisco 49ers – Joe Montana,1,OPEN,
-San Francisco 49ers – Jerry Rice,1,OPEN,
-San Francisco 49ers – Rookies,1,OPEN,
-San Francisco 49ers – Others (11),1,OPEN,
 Seattle Seahawks – Sam Darnold / Cooper Kupp,1,OPEN,
-Seattle Seahawks – Jadarian Price (RC),1,OPEN,
 Seattle Seahawks – Jaxon Smith-Njigba,1,OPEN,
 Seattle Seahawks – Rookies,1,OPEN,
-Seattle Seahawks – Others (13),1,OPEN,
 Tampa Bay Buccaneers – Emeka Egbuka,1,OPEN,
 Tampa Bay Buccaneers – Bucky Irving / Baker Mayfield,1,OPEN,
 Tampa Bay Buccaneers – Rookies,1,OPEN,
@@ -164,3 +119,48 @@ Washington Commanders – Jayden Daniels,1,OPEN,
 Washington Commanders – Sonny Styles (RC),1,OPEN,
 Washington Commanders – Rookies,1,OPEN,
 Washington Commanders – Others (11),1,OPEN,
+Arizona Cardinals – Marvin Harrison Jr.,4,SOLD,maxbillsjosh
+Arizona Cardinals – Rookies,3,SOLD,marcmontana77
+Atlanta Falcons – Drake London / Michael Penix Jr.,8,SOLD,uniquetrcards
+Atlanta Falcons – Bijan Robinson,13,SOLD,danlos80
+Atlanta Falcons – Others (10),15,SOLD,7eventv
+Baltimore Ravens – Mark Andrews / Zay Flowers,7,SOLD,michfrei
+Baltimore Ravens – Rookies,18,SOLD,romanvo
+Buffalo Bills – Keon Coleman / James Cook,6,SOLD,maxbillsjosh
+Buffalo Bills – Rookies,8,SOLD,maxbillsjosh
+Carolina Panthers – Chuba Hubbard / Xavier Legette,3,SOLD,mikeb29688
+Chicago Bears – Rome Odunze / D'Andre Swift,4,SOLD,romanvo
+Cincinnati Bengals – Chase Brown / Tee Higgins,7,SOLD,1pepe
+Cincinnati Bengals – Others (6),8,SOLD,relaxoo
+Cleveland Browns – Harold Fannin Jr. / Jerry Jeudy,2,SOLD,deshawnert
+Cleveland Browns – Shedeur Sanders,6,SOLD,maxbillsjosh
+Dallas Cowboys – CeeDee Lamb,16,SOLD,deshawnert
+Dallas Cowboys – Javonte Williams / Quinnen Williams,4,SOLD,ric54887
+Dallas Cowboys – Others (11),21,SOLD,hugoianer
+Denver Broncos – RJ Harvey / Pat Surtain II,10,SOLD,mrmcclane09
+Detroit Lions – Jahmyr Gibbs,26,SOLD,rikigronk87
+Green Bay Packers – Micah Parsons,11,SOLD,ric54887
+Green Bay Packers – Rookies,10,SOLD,clx_13
+Green Bay Packers – Others (12),34,SOLD,clx_13
+Houston Texans – Jayden Higgins / Woody Marks,5,SOLD,dennislb
+Indianapolis Colts – Others (9),7,SOLD,1pepe
+Kansas City Chiefs – Travis Kelce,16,SOLD,chrisrlz
+Kansas City Chiefs – Others (11),43,SOLD,chrisrlz
+Las Vegas Raiders – Rookies,7,SOLD,chrisrlz
+New England Patriots – Christian Gonzalez / Rhamondre Stevenson,7,SOLD,dorian5421
+New England Patriots – Others (8),100,SOLD,dorian5421
+New Orleans Saints – Jordyn Tyson (RC),36,SOLD,ricknickcards
+New York Jets – Kenyon Sadiq (RC),24,SOLD,styler1998
+New York Jets – Rookies,22,SOLD,gkgkggg
+Philadelphia Eagles – Jihaad Campbell / DeVonta Smith,6,SOLD,romanvo
+Philadelphia Eagles – Rookies,7,SOLD,romanvo
+Pittsburgh Steelers – DK Metcalf / Aaron Rodgers,29,SOLD,glockenchili
+Pittsburgh Steelers – Rookies,38,SOLD,julsch15854
+Pittsburgh Steelers – Others (11),39,SOLD,julsch15854
+San Francisco 49ers – Christian McCaffrey,32,SOLD,marcmontana77
+San Francisco 49ers – Joe Montana,10,SOLD,schmalhans91
+San Francisco 49ers – Jerry Rice,12,SOLD,fieman007
+San Francisco 49ers – Rookies,53,SOLD,hardcorefranz
+San Francisco 49ers – Others (11),75,SOLD,hardcorefranz
+Seattle Seahawks – Jadarian Price (RC),19,SOLD,smilingjoker
+Seattle Seahawks – Others (13),58,SOLD,1pepe

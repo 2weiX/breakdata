@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Indianapolis Colts,4,SOLD,johnwickrico
+New York Giants,6,SOLD,johnwickrico
+New York Jets,9,SOLD,bronco901
+Atlanta Falcons,9,SOLD,bronco901
+#5,9,SOLD,doomday_mfs
+San Francisco 49ers,7,SOLD,bronco901
+Washington Commanders,10,SOLD,howvan
+#8,16,SOLD,johnwickrico
+Los Angeles Chargers,5,SOLD,vinniebreakz
+New England Patriots,6,SOLD,whynot10101
+"Arizona Cardinals, Kansas City Chiefs",16,SOLD,whynot10101
+Seattle Seahawks,16,SOLD,whynot10101
+Buffalo Bills,17,SOLD,robertsny74010
+"Detroit Lions, Tampa Bay Buccaneers",18,SOLD,robertsny74010
+Dallas Cowboys,14,SOLD,clayhornberger1997
+"Chicago Bears, Houston Texans",14,SOLD,clayhornberger1997
+Green Bay Packers,11,SOLD,robertsny74010
+Miami Dolphins,11,SOLD,robertsny74010
+Denver Broncos,3,SOLD,timbryant
+Cincinnati Bengals,8,SOLD,robertsny74010
+"Baltimore Ravens, Las Vegas Raiders",15,SOLD,mattbern1915
+Los Angeles Rams,10,SOLD,mattbern1915
+Carolina Panthers,11,SOLD,blakelud
+Pittsburgh Steelers,15,SOLD,mattbern1915
+Tennessee Titans,11,SOLD,mattbern1915
+"Cleveland Browns, Jacksonville Jaguars",25,SOLD,mattbern1915
+Philadelphia Eagles,20,SOLD,mattbern1915
+Minnesota Vikings,21,SOLD,blakelud
+New Orleans Saints,8,SOLD,mattbern1915
