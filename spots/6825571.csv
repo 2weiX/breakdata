@@ -1,6 +1,5 @@
 spot,price,state,buyer
 Atlanta Falcons,4,SOLD,lowrow
-Baltimore Ravens,6,OPEN,
 Buffalo Bills,8,SOLD,sippers99
 Carolina Panthers,3,SOLD,vkngfnray
 Cincinnati Bengals,6,SOLD,pizzaprincess94
@@ -10,14 +9,13 @@ Detroit Lions,5.6,SOLD,dmartinez_singles
 Green Bay Packers,4,SOLD,lowrow
 Jacksonville Jaguars,4,SOLD,r.martin33
 Las Vegas Raiders,10,SOLD,sharkfinn22
-Los Angeles Chargers,8,OPEN,
-Los Angeles Rams,8,OPEN,
+Los Angeles Rams,4,SOLD,dmartinez_singles
 Miami Dolphins,2,SOLD,vkngfnray
-New Orleans Saints,4,OPEN,
+New Orleans Saints,2,SOLD,dmartinez_singles
 New York Giants,2.8,SOLD,marrc311
 New York Jets,2,SOLD,vkngfnray
 Philadelphia Eagles,6,SOLD,hickboy1623
 San Francisco 49ers,6.4,SOLD,lowrow
-Seattle Seahawks,8,OPEN,
 Sharkfinn Bundle LVR and Tampa Bay Buccaneers,10,SOLD,sharkfinn22
 "Kat Bundle AZ, Ind, Ten, Washington Commanders",20,SOLD,katfor1206
+"LAC, Balt, Seattle Seahawks",12,SOLD,katfor1206

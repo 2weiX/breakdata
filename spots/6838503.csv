@@ -1,0 +1,21 @@
+spot,price,state,buyer
+Philadelphia Eagles,185,SOLD,golf0219
+Cincinnati Bengals,142,SOLD,nohuddle_cards
+Seattle Seahawks,145,SOLD,jaredsil91220
+New England Patriots,148,SOLD,prettytony_
+Denver Broncos,140,SOLD,mcgada11434
+Chicago Bears,155,SOLD,mcgada11434
+Tampa Bay Buccaneers,140,SOLD,mcgada11434
+Atlanta Falcons,155,SOLD,golf0219
+Detroit Lions,155,SOLD,joeyq22
+Kansas City Chiefs,145,SOLD,golf0219
+Buffalo Bills,135,SOLD,nohuddle_cards
+New York Giants,124,SOLD,nohuddle_cards
+Baltimore Ravens,127,SOLD,jrocks9
+San Francisco 49ers,120,SOLD,jrocks9
+"Dallas Cowboys, Green Bay Packers, Houston Texans, Jacksonville Jaguars, Las Vegas Raiders, Los Angeles Rams, Minnesota Vikings, New Orleans Saints, New York Jets, Washington Commanders",1550,SOLD,therealchase
+Indianapolis Colts,170,SOLD,therealchase
+Carolina Panthers,170,SOLD,therealchase
+"Cleveland Browns, Miami Dolphins",300,SOLD,din6d15
+"Arizona Cardinals, Los Angeles Chargers",300,SOLD,therealchase
+#20,1,OPEN,

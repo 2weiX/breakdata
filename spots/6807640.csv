@@ -2,9 +2,9 @@ spot,price,state,buyer
 Arizona Cardinals,225,OPEN,
 Baltimore Ravens,120,OPEN,
 Carolina Panthers,95,OPEN,
-Chicago Bears,225,OPEN,
+Chicago Bears,180,SOLD,bexleytaylor
 Cleveland Browns,165,OPEN,
-Dallas Cowboys,125,OPEN,
+Dallas Cowboys,75,SOLD,jarrenbar
 Denver Broncos,175,OPEN,
 Houston Texans,25,SOLD,crabdad
 Indianapolis Colts,85,OPEN,

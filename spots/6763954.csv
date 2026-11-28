@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,130,SOLD,chuckncards
-Atlanta Falcons,44,OPEN,
+Atlanta Falcons,35,SOLD,jonesmccoy
 Baltimore Ravens,40,OPEN,
 Buffalo Bills,64,SOLD,chuckncards
 Chicago Bears,100,SOLD,chuckncards
@@ -15,11 +15,11 @@ Kansas City Chiefs,60,SOLD,chuckncards
 Las Vegas Raiders,130,SOLD,chuckncards
 Los Angeles Chargers,48,OPEN,
 Miami Dolphins,60,SOLD,chuckncards
-Minnesota Vikings,46,OPEN,
+Minnesota Vikings,35,SOLD,jonesmccoy
 New England Patriots,90,SOLD,rummyboys
 New York Giants,54,SOLD,gunnin4u9
-Philadelphia Eagles,58,OPEN,
-Pittsburgh Steelers,50,OPEN,
+Philadelphia Eagles,44,SOLD,jonesmccoy
+Pittsburgh Steelers,40,SOLD,jonesmccoy
 Seattle Seahawks,38,SOLD,thetruemiller
 Tennessee Titans,90,OPEN,
 Washington Commanders,72,OPEN,

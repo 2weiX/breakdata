@@ -1,44 +1,41 @@
 spot,price,state,buyer
-SHOVEL 1,,OPEN,
-SHOVEL 2,,OPEN,
-SHOVEL 3,,OPEN,
-SHOVEL 4,,OPEN,
-SHOVEL 5,,OPEN,
-SHOVEL 6,,OPEN,
-SHOVEL 7,,OPEN,
-SHOVEL 8,,OPEN,
-SHOVEL 9,,OPEN,
-SHOVEL 10,,OPEN,
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL/MISC,,OPEN,
+SHOVEL 1,146,SOLD,texasfeelion
+SHOVEL 2,120,SOLD,texasfeelion
+SHOVEL 3,130,SOLD,texasfeelion
+SHOVEL 4,140,SOLD,texasfeelion
+SHOVEL 5,155,SOLD,sru96
+SHOVEL 6,162,SOLD,texasfeelion
+SHOVEL 7,102,SOLD,texasfeelion
+SHOVEL 8,154,SOLD,sru96
+SHOVEL 9,78,SOLD,josephcha33945
+SHOVEL 10,130,SOLD,branddy2point0
+Buffalo Bills,34,SOLD,fdluffy
+Chicago Bears,145,SOLD,texasfeelion
+Cincinnati Bengals,47,SOLD,unclecheese
+Cleveland Browns,21,SOLD,branddy2point0
+Dallas Cowboys,43,SOLD,chizel88
+Denver Broncos,34,SOLD,jonathanhayes
+Detroit Lions,23,SOLD,josephcha33945
+Green Bay Packers,40,SOLD,pocket_protector
+Indianapolis Colts,116,SOLD,sru96
+Kansas City Chiefs,37,SOLD,josephcha33945
+Los Angeles Chargers,80,SOLD,chizel88
+Los Angeles Rams,75,SOLD,texasfeelion
+Miami Dolphins,53,SOLD,fdluffy
+Minnesota Vikings,43,SOLD,branddy2point0
+New England Patriots,88,SOLD,texasfeelion
+New York Giants,74,SOLD,josephcha33945
+New York Jets,38,SOLD,branddy2point0
+Philadelphia Eagles,28,SOLD,collector6178
+Pittsburgh Steelers,56,SOLD,branddy2point0
+San Francisco 49ers,154,SOLD,emj1989
+Seattle Seahawks,150,SOLD,emj1989
+Tampa Bay Buccaneers,75,SOLD,texasfeelion
+Washington Commanders,49,SOLD,itsjmamba
+T,121,SOLD,chizel88
+T,130,SOLD,emj1989
+T,145,SOLD,emj1989
+#5,140,SOLD,jerg43
+T,150,SOLD,jonathanhayes
+T,177,SOLD,texasfeelion
+#40,1,OPEN,

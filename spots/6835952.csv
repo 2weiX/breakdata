@@ -1,34 +1,52 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,26,SOLD,akeen1
+Atlanta Falcons,30,SOLD,johnkho23
+Baltimore Ravens,54,SOLD,akeen1
+Buffalo Bills,89,SOLD,everythinginsurance
+Carolina Panthers,38,SOLD,beatsbargainbangers
+Chicago Bears,86,SOLD,haydensch26219
+Cincinnati Bengals,73,SOLD,caseyask
+Cleveland Browns,78,SOLD,caseyask
+Dallas Cowboys,134,SOLD,flandersnj32
+Denver Broncos,28,SOLD,johnkho23
+Detroit Lions,101,SOLD,johnkho23
+Green Bay Packers,140,SOLD,flandersnj32
+Houston Texans,25,SOLD,argyleeaglecards11
+Indianapolis Colts,19,SOLD,skunkycardemporium315
+Jacksonville Jaguars,86,SOLD,everythinginsurance
+Kansas City Chiefs,121,SOLD,aldog714
+Las Vegas Raiders,76,SOLD,flandersnj32
+Los Angeles Chargers,120,SOLD,flandersnj32
+Los Angeles Rams,125,SOLD,caseyask
+Miami Dolphins,38,SOLD,aldog714
+Minnesota Vikings,78,SOLD,aldog714
+New England Patriots,66,SOLD,haydensch26219
+New Orleans Saints,20,SOLD,beatsbargainbangers
+New York Giants,98,SOLD,beezythatguy515
+New York Jets,22,SOLD,akeen1
+Philadelphia Eagles,125,SOLD,johnkho23
+Pittsburgh Steelers,96,SOLD,everythinginsurance
+San Francisco 49ers,115,SOLD,caseyask
+Seattle Seahawks,27,SOLD,argyleeaglecards11
+Tampa Bay Buccaneers,126,SOLD,johnkho23
+Tennessee Titans,20,SOLD,akeen1
+Washington Commanders,84,SOLD,everythinginsurance
+MISC,81,SOLD,johnkho23
+T,91,SOLD,aldog714
+T,102,SOLD,johnkho23
+T,110,SOLD,caseyask
+T,100,SOLD,aldog714
+T,130,SOLD,flandersnj32
+R,130,SOLD,flandersnj32
+T,126,SOLD,caseyask
+T,127,SOLD,caseyask
+T,84,SOLD,haydensch26219
+T,92,SOLD,caseyask
+T,94,SOLD,everythinginsurance
+T,95,SOLD,everythinginsurance
+R,94,SOLD,haydensch26219
+T,95,SOLD,everythinginsurance
+T,72,SOLD,haydensch26219
+T,78,SOLD,flandersnj32
+T,46,SOLD,haydensch26219
+T,47,SOLD,akeen1

@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,5,OPEN,
+Arizona Cardinals,5,SOLD,gracie304
 Atlanta Falcons,5,OPEN,
 Baltimore Ravens,5,OPEN,
 Buffalo Bills,4,SOLD,jeromemamba24
@@ -15,12 +15,12 @@ Kansas City Chiefs,5,SOLD,jeromemamba24
 "Las Vegas Raiders, Titans",8,SOLD,suckmikeditka
 Los Angeles Chargers,5,OPEN,
 Los Angeles Rams,5,OPEN,
-Miami Dolphins,5,OPEN,
+Miami Dolphins,5,SOLD,gracie304
 Minnesota Vikings,5,SOLD,loveslc
 New England Patriots,5,OPEN,
 New Orleans Saints,5,SOLD,loveslc
 "New York Giants, Jaggs",8,SOLD,suckmikeditka
-New York Jets,5,OPEN,
+New York Jets,5,SOLD,gracie304
 Philadelphia Eagles,5,OPEN,
 Pittsburgh Steelers,5,OPEN,
 San Francisco 49ers,5,OPEN,

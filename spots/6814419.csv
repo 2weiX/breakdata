@@ -1,24 +1,24 @@
 spot,price,state,buyer
-Arizona Cardinals,5,OPEN,
-Atlanta Falcons,3,OPEN,
+Arizona Cardinals,3,SOLD,notsospecialk
+Atlanta Falcons,1,SOLD,notsospecialk
 Buffalo Bills,4,SOLD,dbig9308
-Carolina Panthers,2,OPEN,
+Carolina Panthers,1,SOLD,notsospecialk
 Chicago Bears,3,SOLD,scottygn
-Cleveland Browns,4,OPEN,
+Cleveland Browns,4,SOLD,craighar63378
 Detroit Lions,2,SOLD,paulpau99841
-Green Bay Packers,2,OPEN,
-Houston Texans,2,OPEN,
-Indianapolis Colts,2,OPEN,
+Green Bay Packers,2,SOLD,craighar63378
+Houston Texans,2,SOLD,notsospecialk
+Indianapolis Colts,1,SOLD,notsospecialk
 Jacksonville Jaguars,3,SOLD,elainebri78419
 Kansas City Chiefs,4,SOLD,amanda230706
-Las Vegas Raiders,6,OPEN,
-Los Angeles Chargers,2,OPEN,
-Los Angeles Rams,4,OPEN,
+Las Vegas Raiders,2,SOLD,notsospecialk
+Los Angeles Chargers,1,SOLD,notsospecialk
+Los Angeles Rams,3,SOLD,notsospecialk
 Minnesota Vikings,3,SOLD,jasperbhamra
-New England Patriots,4,OPEN,
+New England Patriots,4,SOLD,craighar63378
 Pittsburgh Steelers,3,SOLD,elainebri78419
-Tennessee Titans,3,OPEN,
-Washington Commanders,2,OPEN,
+Tennessee Titans,2,SOLD,notsospecialk
+Washington Commanders,2,SOLD,lee_verr
 Baltimore Ravens,3,SOLD,craighar63378
 Cincinnati Bengals,4,SOLD,mc_americansportscards_uk
 Dallas Cowboys,3.4,SOLD,gmk78
@@ -26,7 +26,7 @@ Denver Broncos,1,SOLD,streetfighterii
 Miami Dolphins,2,SOLD,chellep73
 New Orleans Saints,2,SOLD,gmk78
 New York Giants,3,SOLD,majacards
-New York Jets,2,OPEN,
+New York Jets,1,SOLD,notsospecialk
 Philadelphia Eagles,3,SOLD,lee_verr
 San Francisco 49ers,3,SOLD,gmk78
 Seattle Seahawks,3,SOLD,chellep73

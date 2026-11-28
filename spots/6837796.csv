@@ -1,8 +1,8 @@
 spot,price,state,buyer
-Minnesota Vikings,6,SOLD,larmcc
+Minnesota Vikings,9,SOLD,charleswilson
 SUN BELT,6,SOLD,larmcc
-Tradeback,16,SOLD,larmcc
-Washington Commanders,14,SOLD,larmcc
+Tradeback,6,SOLD,larmcc
+Washington Commanders,8,SOLD,charleswilson
 Cleveland Browns,7,SOLD,hams482
 Las Vegas Raiders,8,SOLD,larmcc
 #7,61,SOLD,prestonoeh
@@ -10,8 +10,7 @@ Kansas City Chiefs,9,SOLD,ryanf3522
 New York Giants,15,SOLD,larmcc
 Philadelphia Eagles,8,SOLD,madderpacker1
 PAC 12,5,SOLD,madderpacker1
-"San Francisco 49ers, FBS INDEPENDENT",17,SOLD,timelessbrandsofficial
-Houston Texans,6,SOLD,atc_breaks
+Houston Texans,14,SOLD,larmcc
 Carolina Panthers,10,SOLD,atc_breaks
 Cincinnati Bengals,7,SOLD,madderpacker1
 Indianapolis Colts,7,SOLD,atc_breaks
@@ -19,4 +18,31 @@ Baltimore Ravens,6,SOLD,madderpacker1
 Detroit Lions,9,SOLD,timelessbrandsofficial
 #19,15,SOLD,timelessbrandsofficial
 Denver Broncos,6,SOLD,madderpacker1
-#21,1,OPEN,
+Tradeback,16,SOLD,larmcc
+"Dallas Cowboys, San Francisco 49ers",17,SOLD,timelessbrandsofficial
+Tradeback,6,SOLD,atc_breaks
+BIG 10,10,SOLD,luffygear85
+MAC + JACKSON ST,1,SOLD,madderpacker1
+Pittsburgh Steelers,8,SOLD,fs_familybreaks
+"ACC, Tradeback",7,SOLD,charleswilson
+New York Jets,7,SOLD,charleswilson
+Green Bay Packers,11,SOLD,m_o_b_papi
+Buffalo Bills,15,SOLD,m_o_b_papi
+Chicago Bears,11,SOLD,charleswilson
+FBS INDEPENDENT,8,SOLD,charleswilson
+Arizona Cardinals,15,SOLD,charleswilson
+Seattle Seahawks,9,SOLD,atc_breaks
+New Orleans Saints,8,SOLD,charleswilson
+Miami Dolphins,8,SOLD,charleswilson
+Tampa Bay Buccaneers,16,SOLD,larmcc
+New England Patriots,9,SOLD,charleswilson
+Los Angeles Rams,15,SOLD,m_o_b_papi
+Tradeback,8,SOLD,charleswilson
+CONF USA,9,SOLD,cbray3
+Atlanta Falcons,9,SOLD,cbray3
+Jacksonville Jaguars,10,SOLD,cbray3
+SEC,17,SOLD,cbray3
+AMERICAN,18,SOLD,fs_familybreaks
+"Tennessee Titans, BIG 12",42,SOLD,cbray3
+MOUNTAIN WEST,10,SOLD,charleswilson
+Los Angeles Chargers,21,SOLD,charleswilson

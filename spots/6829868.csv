@@ -1,38 +1,31 @@
 spot,price,state,buyer
-ACC + Notre Dame,25,OPEN,
-All other NIL,25,OPEN,
 Arizona Cardinals,20,OPEN,
 Atlanta Falcons,10,OPEN,
 Baltimore Ravens,15,OPEN,
-Big 10,40,OPEN,
-Big 12 ,30,OPEN,
-Buffalo Bills,10,OPEN,
-Carolina Panthers,5,OPEN,
-Chicago Bears,15,OPEN,
+Buffalo Bills,5,SOLD,adog1714
+Carolina Panthers,1,SOLD,hollydink03
 Cincinnati Bengals,8,SOLD,tvermote
-Cleveland Browns,10,OPEN,
+Cleveland Browns,5,SOLD,billdevore
 Dallas Cowboys,15,OPEN,
 Denver Broncos,15,OPEN,
-Detroit Lions,10,OPEN,
 Green Bay Packers,5,SOLD,tvermote
-Houston Texans,5,OPEN,
+Houston Texans,1,SOLD,hollydink03
 Indianapolis Colts,10,OPEN,
-Jacksonville Jaguars,10,OPEN,
 Kansas City Chiefs,15,OPEN,
-Las Vegas Raiders,30,OPEN,
-Los Angeles Chargers,5,OPEN,
+Los Angeles Chargers,1,SOLD,hollydink03
 Los Angeles Rams,20,OPEN,
 Miami Dolphins,5,SOLD,tvermote
-Minnesota Vikings,5,OPEN,
-New England Patriots,10,OPEN,
-New Orleans Saints,10,OPEN,
+Minnesota Vikings,1,SOLD,hollydink03
 New York Giants,15,OPEN,
-New York Jets,5,OPEN,
 Philadelphia Eagles,10,OPEN,
 Pittsburgh Steelers,10,OPEN,
 San Francisco 49ers,15,OPEN,
 Seattle Seahawks,15,OPEN,
-SEC,50,OPEN,
+SEC,35,SOLD,thecaptmorgan
 Tampa Bay Buccaneers,8,SOLD,tvermote
 Tennessee Titans,20,OPEN,
 Washington Commanders,5,OPEN,
+ACC + Notre Dame + All Other NIL,20,SOLD,kevintank2399
+Big 10 & Big 12 ,50,SOLD,kevintank2399
+Jets & Lions,8,SOLD,adog1714
+Patriots & Raiders,25,SOLD,ozzlopez

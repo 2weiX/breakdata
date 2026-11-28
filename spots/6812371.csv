@@ -1,5 +1,5 @@
 spot,price,state,buyer
-#1,99,OPEN,
+#1,99,SOLD,1pepe
 #2,99,OPEN,
 #3,99,OPEN,
 #4,99,OPEN,
@@ -17,9 +17,9 @@ spot,price,state,buyer
 #16,89,OPEN,
 #17,99,OPEN,
 #18,79,SOLD,anne22787
-#19,99,OPEN,
+#19,99,SOLD,clx_13
 #20,99,OPEN,
-#21,89,OPEN,
+#21,84,SOLD,schmexlenny
 #22,89,SOLD,karlklammer
 #23,99,OPEN,
 #24,80.1,SOLD,goldcreek_sportcards_by_linne
