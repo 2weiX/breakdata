@@ -1,10 +1,11 @@
 spot,price,state,buyer
 Arizona Cardinals,54,OPEN,
 Atlanta Falcons,39,OPEN,
-Baltimore Ravens ,42,OPEN,
+Baltimore Ravens ,30,SOLD,levarias
 Buffalo Bills,39,SOLD,aidyd
 Carolina Panthers ,36,OPEN,
 Chicago Bears ,42.75,SOLD,dwingnut
+Cincinnati Bengals ,25,SOLD,vip3rzz
 Cleveland Browns ,24,OPEN,
 Dallas Cowboys ,72,OPEN,
 Denver Broncos ,63,OPEN,
@@ -29,10 +30,12 @@ San Francisco 49ers ,45,OPEN,
 Seattle Seahawks ,24,OPEN,
 Tampa Bay Buccaneers,42,OPEN,
 Tennessee Titans ,42,OPEN,
+Washington Commanders ,25,SOLD,caseycarlow
 Alabama Crimson Tide,54,OPEN,
 BYU Cougars,33,OPEN,
 Cal Golden Bears,39,OPEN,
 Georgia Bulldogs,54,OPEN,
+All High School & Nebraska Cornhuskers,25,SOLD,levarias
 Indiana Hoosiers,36,OPEN,
 LSU Tigers,27,SOLD,jamiebfc
 Miami Hurricanes,69,OPEN,
@@ -40,6 +43,7 @@ Michigan Wolverines,54,OPEN,
 Missouri Tigers,45,OPEN,
 Washington Huskies,12,OPEN,
 Notre Dame Fighting Irish,84,OPEN,
+Ohio State Buckeyes,66,SOLD,mazimux
 Oklahoma Sooners,42,OPEN,
 Oklahome State Cowboys,45,OPEN,
 Ole Miss Rebels,90,OPEN,
@@ -63,7 +67,3 @@ South Carolina Gamecocks,10,OPEN,
 Stanford Cardinal,10,OPEN,
 Tennessee Volunteers,10,OPEN,
 Texas Tech Red Raiders,10,OPEN,
-Washington Commanders ,25,SOLD,caseycarlow
-All High School & Nebraska Cornhuskers,25,SOLD,levarias
-Ohio State Buckeyes,66,SOLD,mazimux
-Cincinnati Bengals ,25,SOLD,vip3rzz
