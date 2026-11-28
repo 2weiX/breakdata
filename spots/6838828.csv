@@ -1,44 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-FBS INDEPENDENT,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-SEC,,OPEN,
-CONF USA,,OPEN,
-MOUNTAIN WEST,,OPEN,
-ACC,,OPEN,
-AMERICAN,,OPEN,
-MAC + JACKSON ST,,OPEN,
-SUN BELT,,OPEN,
-PAC 12,,OPEN,
+Jacksonville Jaguars,9,SOLD,charleswilson
+Los Angeles Rams,8,SOLD,charleswilson
+Tennessee Titans,6,SOLD,charleswilson
+Detroit Lions,6,SOLD,charleswilson
+"Baltimore Ravens, Seattle Seahawks",30,SOLD,pnwjavier86
+Denver Broncos,15,SOLD,charleswilson
+New England Patriots,1,SOLD,charleswilson
+San Francisco 49ers,10,SOLD,cojo_collects
+SEC,13,SOLD,cojo_collects
+"Cleveland Browns, ACC",25,SOLD,pnwjavier86
+New York Jets,11,SOLD,cojo_collects
+New York Giants,16,SOLD,cojo_collects
+Arizona Cardinals,12,SOLD,charleswilson
+Carolina Panthers,3,SOLD,charleswilson
+Las Vegas Raiders,13,SOLD,charleswilson
+Buffalo Bills,13,SOLD,cojo_collects
+PAC 12,16,SOLD,charleswilson
+FBS INDEPENDENT,14,SOLD,charleswilson
+BIG 10,11,SOLD,cojo_collects
+Chicago Bears,11,SOLD,cojo_collects
+Tampa Bay Buccaneers,13,SOLD,bradyjac15766
+Minnesota Vikings,10,SOLD,cojo_collects
+Pittsburgh Steelers,10,SOLD,charleswilson
+Cincinnati Bengals,10,SOLD,bradyjac15766
+MOUNTAIN WEST,7,SOLD,cojo_collects
+Kansas City Chiefs,12,SOLD,charleswilson
+Los Angeles Chargers,13,SOLD,charleswilson
+Atlanta Falcons,11,SOLD,cojo_collects
+New Orleans Saints,11,SOLD,bradyjac15766
+Washington Commanders,11,SOLD,charleswilson
+Houston Texans,1,SOLD,cojo_collects
+CONF USA,9,SOLD,cojo_collects
+#33,9,SOLD,cojo_collects
+SUN BELT,9,SOLD,jeepinjj
+Dallas Cowboys,9,SOLD,jeepinjj
+Green Bay Packers,10,SOLD,jeepinjj
+Philadelphia Eagles,10,SOLD,jeepinjj
+"BIG 12, MAC + JACKSON ST",12,SOLD,jamesfel71007
+"Indianapolis Colts, Miami Dolphins",11,SOLD,pnwjavier86
+AMERICAN,10,SOLD,jamesfel71007

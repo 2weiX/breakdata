@@ -1,33 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,225,OPEN,
-Baltimore Ravens,120,OPEN,
+Arizona Cardinals,140,SOLD,benito1313
+Atlanta Falcons,40,SOLD,crabdad
+"Baltimore Ravens, Steelers & Browns",250,SOLD,crabdad
+Buffalo Bills,150,SOLD,marc1collectors
 Carolina Panthers,95,OPEN,
 Chicago Bears,180,SOLD,bexleytaylor
-Cleveland Browns,165,OPEN,
+Cincinnati Bengals,70,SOLD,mattynel
 Dallas Cowboys,75,SOLD,jarrenbar
 Denver Broncos,175,OPEN,
-Houston Texans,25,SOLD,crabdad
-Indianapolis Colts,85,OPEN,
-Jacksonville Jaguars,89,OPEN,
-Kansas City Chiefs,349,OPEN,
-Las Vegas Raiders,499,OPEN,
-Los Angeles Rams,269,OPEN,
-Miami Dolphins,85,OPEN,
-Minnesota Vikings,85,OPEN,
-New England Patriots,349,OPEN,
-New Orleans Saints,175,OPEN,
-New York Giants,179,OPEN,
-New York Jets,149,OPEN,
-Philadelphia Eagles,125,OPEN,
-Pittsburgh Steelers,95,OPEN,
-San Francisco 49ers,120,SOLD,hschroeder86
-Seattle Seahawks,195,OPEN,
-Tampa Bay Buccaneers,169,OPEN,
-Tennessee Titans,169,OPEN,
-Atlanta Falcons,40,SOLD,crabdad
-Buffalo Bills,150,SOLD,marc1collectors
-Cincinnati Bengals,70,SOLD,mattynel
 Detroit Lions,100,SOLD,mbainb1
 Green Bay Packers,50,SOLD,crabdad
+Houston Texans,25,SOLD,crabdad
+Indianapolis Colts,85,OPEN,
+Kansas City Chiefs,225,SOLD,crabdad
+Las Vegas Raiders,499,OPEN,
 Los Angeles Chargers,45,SOLD,crabdad
+Los Angeles Rams,269,OPEN,
+Miami Dolphins,85,OPEN,
+Minnesota Vikings,60,SOLD,sir_johnson
+"New England Patriots, Bucs, & Jaguars",349,SOLD,jarrenbar
+New Orleans Saints,175,OPEN,
+New York Giants,179,OPEN,
+New York Jets & Vikings,200,SOLD,dabigtuna1020
+Philadelphia Eagles,125,OPEN,
+San Francisco 49ers,120,SOLD,hschroeder86
+Seattle Seahawks,195,OPEN,
+Tennessee Titans,169,OPEN,
 Washington Commanders,75,SOLD,crabdad

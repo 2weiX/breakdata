@@ -1,42 +1,30 @@
 spot,price,state,buyer
 Arizona Cardinals,6,SOLD,tsweitzer
-Atlanta Falcons,8,OPEN,
-Baltimore Ravens,8,OPEN,
-Buffalo Bills,7,OPEN,
-Carolina Panthers,6,OPEN,
-Chicago Bears,6,OPEN,
+Atlanta Falcons/ Baltimore Ravens,10,OPEN,
+Buffalo Bills,7,SOLD,upstateny87
+Carolina Panthers/ Chicago Bears,8,OPEN,
 Cincinnati Bengals,5,SOLD,downtown_jb
-Cleveland Browns,5,OPEN,
 Dallas Cowboys,7,SOLD,tmill1
-Denver Broncos,8,OPEN,
+Denver Broncos/ Chargers,8,OPEN,
 Detroit Lions,8,SOLD,stone_in_michigan
-Green Bay Packers,7,OPEN,
-Houston Texans,4,OPEN,
-Indianapolis Colts,7,OPEN,
+Green Bay Packers/ Browns,8,OPEN,
+Indianapolis Colts/ Texans,8,OPEN,
 Jacksonville Jaguars,4,SOLD,downtown_jb
 Kansas City Chiefs,4,SOLD,smartguy93
 Las Vegas Raiders,5,SOLD,tsweitzer
-Los Angeles Chargers,3,OPEN,
 Los Angeles Rams,5,SOLD,tmill1
-Miami Dolphins,6,OPEN,
-Minnesota Vikings,6,OPEN,
+Minnesota Vikings/ Dolphins,7,OPEN,
 New England Patriots,6,SOLD,mike_bl
-New Orleans Saints,6,OPEN,
-New York Giants,6,OPEN,
-New York Jets,5,OPEN,
-Philadelphia Eagles,5,OPEN,
-Pittsburgh Steelers,5,OPEN,
-San Francisco 49ers,5,OPEN,
-Seattle Seahawks,5,OPEN,
-Tampa Bay Buccaneers,5,OPEN,
-Tennessee Titans,5,OPEN,
-Washington Commanders,5,OPEN,
-Alabama,10,OPEN,
+New York Giants/ Saints,8,OPEN,
+Pittsburgh Steelers/ Eagles,6,OPEN,
+San Francisco 49ers/ NY Jets,6,OPEN,
+Tampa Bay Buccaneers/ Seahawks,6,OPEN,
+Washington Commanders/Titans,6,OPEN,
+Alabama/Georgia,15,SOLD,adamp44
 Arkansas/Clemson,7,OPEN,
 BYU/Cal,7,SOLD,kylbod
 Duke/Hawaii/ Highschool,6,SOLD,mike_bl
-Florida/ FSU,8,OPEN,
-Georgia,10,OPEN,
+Florida/ FSU,8,SOLD,mandos_bounties
 Houston Cougars & Oilers,6,OPEN,
 Indiana/Illinois,10,OPEN,
 Kansas/KSU/Kentucky,6,OPEN,
@@ -50,6 +38,6 @@ Virginia/Washington/Wisconsin,6,OPEN,
 PennSt/Pitt/Rutgers/SDSU,6,OPEN,
 Missouri/NCST/MontanaSt,7,OPEN,
 Nebraska/UNC/Northwestern,6,OPEN,
-Stanford/TCU/Tennessee,6,OPEN,
+Stanford/TCU/Tennessee,4.2,SOLD,mathal29792
 Oregon,8,SOLD,cmass22
 Ohio State,12,SOLD,blainepete
