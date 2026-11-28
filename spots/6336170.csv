@@ -1,24 +1,16 @@
 spot,price,state,buyer
-Arizona Cardinals – Carson Beck (RC),1,OPEN,
-Arizona Cardinals – Jeremiyah Love (RC),1,OPEN,
 Arizona Cardinals – Trey McBride,8,SOLD,smilingjoker
 Arizona Cardinals – Others (11),11,SOLD,justsomecardguy
 Atlanta Falcons – Rookies,11,SOLD,7eventv
-Baltimore Ravens – Kyle Hamilton / Derrick Henry,1,OPEN,
-Baltimore Ravens – Lamar Jackson,1,OPEN,
 Baltimore Ravens – Others (9),30,SOLD,hardcorefranz
-Buffalo Bills – Josh Allen,1,OPEN,
 Buffalo Bills – Others (11),28,SOLD,maxbillsjosh
 Carolina Panthers – Chris Brazzell II (RC),7,SOLD,mikeb29688
 Carolina Panthers – Tetairoa McMillan,24,SOLD,mikeb29688
 Carolina Panthers – Rookies,11,SOLD,mikeb29688
 Carolina Panthers – Others (8),34,SOLD,mikeb29688
 Chicago Bears – Luther Burden III / Colston Loveland,26,SOLD,klars21
-Chicago Bears – Caleb Williams,1,OPEN,
 Chicago Bears – Rookies,15,SOLD,ric54887
 Chicago Bears – Others (10),22,SOLD,klars21
-Cincinnati Bengals – Joe Burrow,1,OPEN,
-Cincinnati Bengals – Ja'Marr Chase,1,OPEN,
 Cincinnati Bengals – Rookies,16,SOLD,relaxoo
 Cleveland Browns – Denzel Boston (RC),20,SOLD,morle888mor
 Cleveland Browns – KC Concepcion (RC),25,SOLD,julsch15854
@@ -26,47 +18,35 @@ Cleveland Browns – Quinshon Judkins / Carson Schwesinger,10,SOLD,danlos80
 Cleveland Browns – Rookies,8,SOLD,1pepe
 Cleveland Browns – Others (9),17,SOLD,justsomecardguy
 Dallas Cowboys – Caleb Downs (RC),25,SOLD,k3nnyk
-Dallas Cowboys – George Pickens / Dak Prescott,1,OPEN,
 Dallas Cowboys – Rookies,16,SOLD,pekkaniska
-Denver Broncos – Bo Nix,1,OPEN,
 Denver Broncos – Rookies,14,SOLD,mrmcclane09
 Denver Broncos – Others (14),27,SOLD,mrmcclane09
-Detroit Lions – Amon-Ra St. Brown,1,OPEN,
-Detroit Lions – Jared Goff / Jameson Williams,1,OPEN,
 Detroit Lions – Barry Sanders,10,SOLD,naiklaes
 Detroit Lions – Rookies,5,SOLD,schwobbel1973
 Detroit Lions – Others (6),11,SOLD,justsomecardguy
 Green Bay Packers – Matthew Golden / Josh Jacobs,20,SOLD,smilingjoker
 Houston Texans – Will Anderson Jr. / Nico Collins,12,SOLD,dennislb
-Houston Texans – CJ Stroud,1,OPEN,
 Houston Texans – Rookies,15,SOLD,ric54887
 Houston Texans – Others (6),6,SOLD,naiklaes
 Indianapolis Colts – Peyton Manning,19,SOLD,oldmanoli
 Indianapolis Colts – Jonathan Taylor / Tyler Warren,19,SOLD,andreasfin
 Indianapolis Colts – Rookies,6,SOLD,schwobbel1973
 Jacksonville Jaguars – Travis Hunter,16,SOLD,danlos80
-Jacksonville Jaguars – Trevor Lawrence / Jakobi Meyers,1,OPEN,
 Jacksonville Jaguars – Brian Thomas Jr.,9,SOLD,rikigronk87
 Jacksonville Jaguars – Rookies,8,SOLD,pekkaniska
 Jacksonville Jaguars – Others (7),8,SOLD,hornemann4
-Kansas City Chiefs – Patrick Mahomes II,1,OPEN,
 Kansas City Chiefs – Garrett Nussmeier (RC),20,SOLD,schmexlenny
 Kansas City Chiefs – Kenneth Walker III / Xavier Worthy,27,SOLD,michiix11
 Kansas City Chiefs – Rookies,63,SOLD,jobar77
 Las Vegas Raiders – Brock Bowers,15,SOLD,michiix11
 Las Vegas Raiders – Kirk Cousins / Maxx Crosby,11,SOLD,pekkaniska
 Las Vegas Raiders – Ashton Jeanty,18,SOLD,rikigronk87
-Las Vegas Raiders – Fernando Mendoza (RC),1,OPEN,
 Las Vegas Raiders – Others (10),19,SOLD,1pepe
 Los Angeles Chargers – Omarion Hampton,5,SOLD,ric54887
-Los Angeles Chargers – Justin Herbert,1,OPEN,
 Los Angeles Chargers – Rookies,6,SOLD,klars21
 Los Angeles Chargers – Others (10),11,SOLD,ric54887
 Los Angeles Rams – Davante Adams / Kyren Williams,13,SOLD,danlos80
 Los Angeles Rams – Myles Garrett,41,SOLD,gkgkggg
-Los Angeles Rams – Puka Nacua,1,OPEN,
-Los Angeles Rams – Ty Simpson (RC),1,OPEN,
-Los Angeles Rams – Matthew Stafford,1,OPEN,
 Los Angeles Rams – Rookies,13,SOLD,ow1848
 Los Angeles Rams – Others (10),25,SOLD,justsomecardguy
 Miami Dolphins – De'Von Achane,10,SOLD,deshawnert
@@ -75,19 +55,14 @@ Miami Dolphins – Quinn Ewers / Malik Willis,5,SOLD,koeter88
 Miami Dolphins – Dan Marino,11,SOLD,michaelkramer29
 Miami Dolphins – Rookies,15,SOLD,morle888mor
 Miami Dolphins – Others (7),10,SOLD,morle888mor
-Minnesota Vikings – Jordan Addison / J.J. McCarthy,1,OPEN,
-Minnesota Vikings – Justin Jefferson,1,OPEN,
 Minnesota Vikings – Rookies,6,SOLD,klars21
 Minnesota Vikings – Others (9),25,SOLD,oldmanoli
-New England Patriots – Tom Brady,1,OPEN,
 New England Patriots – TreVeyon Henderson,11,SOLD,dorian5421
-New England Patriots – Drake Maye,1,OPEN,
 New England Patriots – Rookies,20,SOLD,naiklaes
 New Orleans Saints – Alvin Kamara / Chris Olave,18,SOLD,oldmanoli
 New Orleans Saints – Rookies,7,SOLD,oldmanoli
 New Orleans Saints – Others (9),64,SOLD,oldmanoli
 New York Giants – Brian Burns / Abdul Carter,6,SOLD,ric54887
-New York Giants – Jaxson Dart,1,OPEN,
 New York Giants – Malik Nabers,14,SOLD,ric54887
 New York Giants – Arvell Reese (RC),38,SOLD,boxbreakcorner
 New York Giants – Cam Skattebo,8,SOLD,danlos80
@@ -97,25 +72,16 @@ New York Jets – David Bailey (RC),15,SOLD,pierrebuckets
 New York Jets – Breece Hall / Garrett Wilson,9,SOLD,styler1998
 New York Jets – Others (10),15,SOLD,schwobbel1973
 Philadelphia Eagles – Saquon Barkley,10,SOLD,romanvo
-Philadelphia Eagles – Jalen Hurts,1,OPEN,
 Philadelphia Eagles – Makai Lemon (RC),40,SOLD,niklasbird
 Philadelphia Eagles – Others (9),15,SOLD,romanvo
-Pittsburgh Steelers – Drew Allar (RC),1,OPEN,
-San Francisco 49ers – George Kittle / Brock Purdy,1,OPEN,
-Seattle Seahawks – Sam Darnold / Cooper Kupp,1,OPEN,
-Seattle Seahawks – Jaxon Smith-Njigba,1,OPEN,
 Seattle Seahawks – Rookies,5,SOLD,nickgn
 Tampa Bay Buccaneers – Emeka Egbuka,10,SOLD,glockenchili
-Tampa Bay Buccaneers – Bucky Irving / Baker Mayfield,1,OPEN,
 Tampa Bay Buccaneers – Rookies,7,SOLD,nickgn
-Tampa Bay Buccaneers – Others (10),1,OPEN,
 Tennessee Titans – Tony Pollard / Calvin Ridley,5,SOLD,ric54887
 Tennessee Titans – Carnell Tate (RC),71,SOLD,lemoncards23
-Tennessee Titans – Cam Ward,1,OPEN,
 Tennessee Titans – Rookies,9,SOLD,lemoncards23
 Tennessee Titans – Others (11),10,SOLD,lemoncards23
 Washington Commanders – Jacory Croskey-Merritt / Terry McLaurin,8,SOLD,danlos80
-Washington Commanders – Jayden Daniels,1,OPEN,
 Washington Commanders – Sonny Styles (RC),17,SOLD,jobar77
 Washington Commanders – Rookies,7,SOLD,glockenchili
 Washington Commanders – Others (11),14,SOLD,gkgkggg
@@ -164,3 +130,37 @@ San Francisco 49ers – Rookies,53,SOLD,hardcorefranz
 San Francisco 49ers – Others (11),75,SOLD,hardcorefranz
 Seattle Seahawks – Jadarian Price (RC),19,SOLD,smilingjoker
 Seattle Seahawks – Others (13),58,SOLD,1pepe
+Arizona Cardinals – Carson Beck (RC),44,SOLD,coolboarder
+Arizona Cardinals – Jeremiyah Love (RC),76,SOLD,fortune007
+Baltimore Ravens – Kyle Hamilton / Derrick Henry,22,SOLD,deshawnert
+Baltimore Ravens – Lamar Jackson,46,SOLD,kaptajnsmisk
+Buffalo Bills – Josh Allen,275,SOLD,maxbillsjosh
+Chicago Bears – Caleb Williams,61,SOLD,ricknickcards
+Cincinnati Bengals – Joe Burrow,119,SOLD,xbaito
+Cincinnati Bengals – Ja'Marr Chase,38,SOLD,michiix11
+Dallas Cowboys – George Pickens / Dak Prescott,43,SOLD,ric54887
+Denver Broncos – Bo Nix,64,SOLD,thedue
+Detroit Lions – Amon-Ra St. Brown,54,SOLD,nikay310
+Detroit Lions – Jared Goff / Jameson Williams,17,SOLD,michiix11
+Houston Texans – CJ Stroud,36,SOLD,bokeeh
+Jacksonville Jaguars – Trevor Lawrence / Jakobi Meyers,39,SOLD,rikigronk87
+Kansas City Chiefs – Patrick Mahomes II,530,SOLD,christianmar98428
+Las Vegas Raiders – Fernando Mendoza (RC),335,SOLD,christianmar98428
+Los Angeles Chargers – Justin Herbert,27,SOLD,popstephan
+Los Angeles Rams – Puka Nacua,28,SOLD,rhein_rams_cards
+Los Angeles Rams – Ty Simpson (RC),69,SOLD,gutschi03
+Los Angeles Rams – Matthew Stafford,49,SOLD,mickyf95
+Minnesota Vikings – Jordan Addison / J.J. McCarthy,37,SOLD,thedue
+Minnesota Vikings – Justin Jefferson,40,SOLD,bokeeh
+New England Patriots – Tom Brady,380,SOLD,christianmar98428
+New England Patriots – Drake Maye,135,SOLD,dorian5421
+New York Giants – Jaxson Dart,47,SOLD,mickyf95
+Philadelphia Eagles – Jalen Hurts,34,SOLD,kntn_eagles
+Pittsburgh Steelers – Drew Allar (RC),51,SOLD,linse
+San Francisco 49ers – George Kittle / Brock Purdy,150,SOLD,mca96
+Seattle Seahawks – Sam Darnold / Cooper Kupp,25,SOLD,michaelkramer29
+Seattle Seahawks – Jaxon Smith-Njigba,61,SOLD,smilingjoker
+Tampa Bay Buccaneers – Bucky Irving / Baker Mayfield,33,SOLD,nickgn
+Tampa Bay Buccaneers – Others (10),90,SOLD,maxbillsjosh
+Tennessee Titans – Cam Ward,39,SOLD,lemoncards23
+Washington Commanders – Jayden Daniels,55,SOLD,jp_cardz90
