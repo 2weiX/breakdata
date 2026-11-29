@@ -1,43 +1,38 @@
 spot,price,state,buyer
 Arizona Cardinals,6,SOLD,tsweitzer
-Atlanta Falcons/ Baltimore Ravens,10,OPEN,
+Atlanta Falcons/ Baltimore Ravens,6,SOLD,kylbod
 Buffalo Bills,7,SOLD,upstateny87
-Carolina Panthers/ Chicago Bears,8,OPEN,
+Carolina Panthers/ Chicago Bears,7,SOLD,wlkfool
 Cincinnati Bengals,5,SOLD,downtown_jb
 Dallas Cowboys,7,SOLD,tmill1
-Denver Broncos/ Chargers,8,OPEN,
+Denver Broncos/ Chargers,6,SOLD,kylbod
 Detroit Lions,8,SOLD,stone_in_michigan
-Green Bay Packers/ Browns,8,OPEN,
-Indianapolis Colts/ Texans,8,OPEN,
+Green Bay Packers/ Browns,6,SOLD,sasquatchandson
+Indianapolis Colts/ Texans,6,SOLD,tmill1
 Jacksonville Jaguars,4,SOLD,downtown_jb
 Kansas City Chiefs,4,SOLD,smartguy93
 Las Vegas Raiders,5,SOLD,tsweitzer
 Los Angeles Rams,5,SOLD,tmill1
-Minnesota Vikings/ Dolphins,7,OPEN,
+Minnesota Vikings/ Dolphins,7,SOLD,mike_bl
 New England Patriots,6,SOLD,mike_bl
-New York Giants/ Saints,8,OPEN,
-Pittsburgh Steelers/ Eagles,6,OPEN,
-San Francisco 49ers/ NY Jets,6,OPEN,
-Tampa Bay Buccaneers/ Seahawks,6,OPEN,
-Washington Commanders/Titans,6,OPEN,
+New York Giants/ Saints,6.4,SOLD,wlkfool
+Pittsburgh Steelers/ Eagles,6,SOLD,mandos_bounties
+San Francisco 49ers/ NY Jets,4.2,SOLD,mathal29792
+Tampa Bay Buccaneers/ Seahawks,6,SOLD,mandos_bounties
+Washington Commanders/Titans,4.2,SOLD,mathal29792
 Alabama/Georgia,15,SOLD,adamp44
-Arkansas/Clemson,7,OPEN,
+Arkansas/Clemson,4,SOLD,kylbod
 BYU/Cal,7,SOLD,kylbod
 Duke/Hawaii/ Highschool,6,SOLD,mike_bl
 Florida/ FSU,8,SOLD,mandos_bounties
-Houston Cougars & Oilers,6,OPEN,
-Indiana/Illinois,10,OPEN,
-Kansas/KSU/Kentucky,6,OPEN,
+Houston Cougars & Oilers,4,SOLD,wlkfool
 LSU,7,SOLD,downtown_jb
 Michigan/MSU,8,SOLD,kylbod
 Notre Dame,12,SOLD,kylbod
 USC,7,SOLD,bfranklin78
 TEXAS/A&M/Texas Tech,37,SOLD,downtown_jb
-South Carolina/ SMU,8,OPEN,
-Virginia/Washington/Wisconsin,6,OPEN,
-PennSt/Pitt/Rutgers/SDSU,6,OPEN,
-Missouri/NCST/MontanaSt,7,OPEN,
-Nebraska/UNC/Northwestern,6,OPEN,
+South Carolina/ SMU,8,SOLD,wlkfool
+Missouri/NCST/MontanaSt,13,SOLD,kylbod
 Stanford/TCU/Tennessee,4.2,SOLD,mathal29792
 Oregon,8,SOLD,cmass22
 Ohio State,12,SOLD,blainepete

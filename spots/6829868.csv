@@ -1,31 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,20,OPEN,
-Atlanta Falcons,10,OPEN,
-Baltimore Ravens,15,OPEN,
+Atlanta Falcons,5,SOLD,jeffzin
 Buffalo Bills,5,SOLD,adog1714
 Carolina Panthers,1,SOLD,hollydink03
 Cincinnati Bengals,8,SOLD,tvermote
 Cleveland Browns,5,SOLD,billdevore
-Dallas Cowboys,15,OPEN,
-Denver Broncos,15,OPEN,
+Dallas Cowboys,5,SOLD,hollydink03
 Green Bay Packers,5,SOLD,tvermote
 Houston Texans,1,SOLD,hollydink03
-Indianapolis Colts,10,OPEN,
-Kansas City Chiefs,15,OPEN,
+Indianapolis Colts,3,SOLD,hollydink03
 Los Angeles Chargers,1,SOLD,hollydink03
-Los Angeles Rams,20,OPEN,
 Miami Dolphins,5,SOLD,tvermote
 Minnesota Vikings,1,SOLD,hollydink03
-New York Giants,15,OPEN,
-Philadelphia Eagles,10,OPEN,
-Pittsburgh Steelers,10,OPEN,
-San Francisco 49ers,15,OPEN,
-Seattle Seahawks,15,OPEN,
+New York Giants,8,SOLD,tvermote
+Pittsburgh Steelers,3,SOLD,hollydink03
 SEC,35,SOLD,thecaptmorgan
 Tampa Bay Buccaneers,8,SOLD,tvermote
-Tennessee Titans,20,OPEN,
-Washington Commanders,5,OPEN,
+Washington Commanders,2,SOLD,jeffzin
 ACC + Notre Dame + All Other NIL,20,SOLD,kevintank2399
 Big 10 & Big 12 ,50,SOLD,kevintank2399
 Jets & Lions,8,SOLD,adog1714
 Patriots & Raiders,25,SOLD,ozzlopez
+Titans & Cardinals,15,SOLD,jeffzin
+"Ravens, Rams, Seahawks",20,SOLD,eliteacejd3
+Broncos & Eagles,13,SOLD,adrian3k
+Chiefs & 49ers,5,SOLD,jeffzin

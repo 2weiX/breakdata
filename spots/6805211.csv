@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Arizona Cardinals,55,OPEN,
 Atlanta Falcons,15,OPEN,
-Baltimore Ravens,25,OPEN,
+Baltimore Ravens,18.75,SOLD,deshawnert
 Buffalo Bills,55,OPEN,
 Carolina Panthers,27,OPEN,
 Chicago Bears,55,OPEN,
@@ -12,7 +12,7 @@ Detroit Lions,34,OPEN,
 Green Bay Packers,27,OPEN,
 Houston Texans,15,OPEN,
 Indianapolis Colts,15,OPEN,
-Kansas City Chiefs,79,OPEN,
+Kansas City Chiefs,65,SOLD,jobar77
 Las Vegas Raiders,99,OPEN,
 Los Angeles Chargers,15,OPEN,
 Los Angeles Rams,65,OPEN,

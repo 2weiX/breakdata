@@ -1,17 +1,17 @@
 spot,price,state,buyer
-#1,20,OPEN,
-#2,20,OPEN,
-#3,20,OPEN,
-#4,20,OPEN,
-#5,20,OPEN,
-#6,20,OPEN,
-#7,20,OPEN,
-#8,20,OPEN,
-#9,20,OPEN,
-#10,20,SOLD,cardboardandchill
-#11,20,OPEN,
-#12,20,OPEN,
-#13,20,OPEN,
-#14,20,OPEN,
-#15,20,OPEN,
-#16,20,OPEN,
+Spot 8,11,SOLD,enzo_ripz
+Spot 3,10,SOLD,enzo_ripz
+Spot 15,13,SOLD,dlava
+Spot 14,12,SOLD,mjmcollectables25
+Spot 4,12,SOLD,dlava
+Spot 10,10,SOLD,sunsetslabsco
+Spot 2,13,SOLD,toneripz
+Spot 5,13,SOLD,toneripz
+Spot 7,12,SOLD,dlava
+Spot 12,20,SOLD,cardboardandchill
+Spot 13,10,SOLD,sunsetslabsco
+Spot 16,10,SOLD,dlava
+Spot 1,10,SOLD,joeyd_ripz
+Spot 9,9,SOLD,toneripz
+Spot 6,11,SOLD,mjmcollectables25
+Spot 11,22,SOLD,dlava

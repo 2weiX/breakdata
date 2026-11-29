@@ -2,20 +2,15 @@ spot,price,state,buyer
 Bengals & Broncos,35,SOLD,jcruz3890
 Buffalo Bills,35,SOLD,jrebs
 "Cardinals, Falcons & Ravens",25,SOLD,elwitheggos
-Carolina Panthers,40,OPEN,
-Chargers & Rams,35,OPEN,
 Chicago Bears,55,SOLD,leadoffcardz
 Cleveland Browns,50,SOLD,cde2419
 "Jaguars, Commanders, Dolphins & Vikings",60,SOLD,jcruz3890
 "Cowboys, Texans & Jets",25,SOLD,jp812
-Indianapolis Colts,25,OPEN,
-Kansas City Chiefs,45,OPEN,
 Las Vegas Raiders,40,SOLD,ceeo83
 New England Patriots,40,SOLD,cde2419
-New Orleans Saints,50,OPEN,
-New York Giants,85,OPEN,
 Packers & Lions,40,SOLD,wifesgonnakillme
 Seahawks & 49'ers,35,SOLD,cde2419
 Steelers & Eagles,40,SOLD,cde2419
 Tampa Bay Buccaneers,25,SOLD,cde2419
 Tennessee Titans,45,SOLD,leadoffcardz
+"Panthers, Chargers, Rams, Colts, Chiefs, Saints, Giants",260,SOLD,jp812

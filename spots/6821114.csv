@@ -1,31 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,46,OPEN,
+Arizona Cardinals,10,SOLD,din6d15
 Atlanta Falcons,6,SOLD,ferndog11
-Baltimore Ravens,16,OPEN,
+Baltimore Ravens,4,SOLD,nblackm
 Buffalo Bills,26,SOLD,tamkrey17
-Carolina Panthers,16,OPEN,
-Chicago Bears,52,OPEN,
-Cincinnati Bengals,18,OPEN,
+Carolina Panthers,1,SOLD,nblackm
+Chicago Bears,26,SOLD,din6d15
+Cincinnati Bengals,4,SOLD,din6d15
 Cleveland Browns & Kansas City Chiefs,32,SOLD,roccot03
-Dallas Cowboys,24,OPEN,
-Denver Broncos,18,OPEN,
+Dallas Cowboys,6,SOLD,tamkrey17
+Denver Broncos,3,SOLD,nblackm
 Detroit Lions,7,SOLD,ferndog11
-Green Bay Packers,14,OPEN,
+Green Bay Packers,2,SOLD,nblackm
 Houston Texans,5,SOLD,ferndog11
 Indianapolis Colts,5,SOLD,ferndog11
 Jacksonville Jaguars,5,SOLD,ferndog11
 "Las Vegas Raiders, Tennessee Titans",42,SOLD,ferndog11
 Los Angeles Chargers,5,SOLD,ferndog11
-Los Angeles Rams,38,OPEN,
+Los Angeles Rams,15,SOLD,sanyoli3
 Miami Dolphins,8,SOLD,ferndog11
 Minnesota Vikings,5,SOLD,ferndog11
-New England Patriots,40,OPEN,
-New Orleans Saints,24,OPEN,
-New York Giants,30,OPEN,
+New England Patriots,20,SOLD,din6d15
+New Orleans Saints,4,SOLD,nblackm
+New York Giants,10,SOLD,linman0181
 New York Jets,10,SOLD,ferndog11
-Philadelphia Eagles,28,OPEN,
+Philadelphia Eagles,14,SOLD,din6d15
 Pittsburgh Steelers,18.9,SOLD,mcdoggo
-San Francisco 49ers,24,OPEN,
-Seattle Seahawks,20,OPEN,
-Tampa Bay Buccaneers,18,OPEN,
-Washington Commanders,20,OPEN,
+San Francisco 49ers,12,SOLD,din6d15
+Seattle Seahawks,5,SOLD,nblackm
+Tampa Bay Buccaneers,4,SOLD,din6d15
+Washington Commanders,2,SOLD,nblackm
