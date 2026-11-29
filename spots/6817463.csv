@@ -1,27 +1,24 @@
 spot,price,state,buyer
 Arizona Diamondbacks,5,OPEN,
 Atlanta Braves,7,OPEN,
-Baltimore Orioles,7,OPEN,
 Chicago Cubs,7,SOLD,bert1975
+Chicago White Sox,7,SOLD,robertdod73348
 Cincinnati Reds,10,SOLD,bert1975
-Cleveland Guardians,8,OPEN,
 Colorado Rockies,5,OPEN,
 Detroit Tigers,15,SOLD,nazario445
 Houston Astros,5,OPEN,
+Kansas City Royals,5.6,SOLD,robertdod73348
 Los Angeles Angels,5,SOLD,bert1975
+Los Angeles Dodgers,15,SOLD,guerrero07871
 Miami Marlins,5,OPEN,
+Milwaukee Brewers,7,SOLD,robertdod73348
 Minnesota Twins,3.5,SOLD,jlmort1980
 Oakland Athletics,7,OPEN,
+Philadelphia Phillies,5,SOLD,robertdod73348
 Pittsburgh Pirates,10,SOLD,bert1975
 San Diego Padres,5,OPEN,
 San Francisco Giants,7,OPEN,
 St. Louis Cardinals,8,SOLD,bert1975
-Tampa Bay Rays,5,OPEN,
+Tampa Bay Rays,5,SOLD,bert1975
 Texas Rangers,5,OPEN,
-Toronto Blue Jays,8,OPEN,
 Washington Nationals,7,OPEN,
-Los Angeles Dodgers,15,SOLD,guerrero07871
-Chicago White Sox,7,SOLD,robertdod73348
-Kansas City Royals,5.6,SOLD,robertdod73348
-Milwaukee Brewers,7,SOLD,robertdod73348
-Philadelphia Phillies,5,SOLD,robertdod73348

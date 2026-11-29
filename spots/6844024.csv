@@ -1,11 +1,11 @@
 spot,price,state,buyer
-#1,5,OPEN,
-#2,5,SOLD,bluecheesecards
-#3,5,SOLD,bluesonic2590
-#4,5,SOLD,bluesonic2590
-#5,5,OPEN,
-#6,5,SOLD,bluesonic2590
-#7,5,SOLD,folben
-#8,5,SOLD,bluecheesecards
-#9,5,SOLD,folben
-#10,5,OPEN,
+Spot 8,5,SOLD,bluecheesecards
+Spot 2,5,SOLD,bluecheesecards
+Spot 7,5,SOLD,bluesonic2590
+Spot 5,5,SOLD,bluesonic2590
+Spot 9,5,SOLD,cardbandit247
+Spot 0,5,SOLD,bluesonic2590
+Spot 6,5,SOLD,folben
+Spot 3,5,SOLD,bluecheesecards
+Spot 1,5,SOLD,folben
+Spot 4,4,SOLD,bluesonic2590

@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,40,SOLD,madcollex
+Chicago Bears,38,SOLD,lucaslon
+Los Angeles Rams,37,SOLD,jefe83
+Las Vegas Raiders,34,SOLD,golfgearaholics
+Miami Dolphins,35,SOLD,lucaslon
+Jacksonville Jaguars,36,SOLD,coachmaccards
+Los Angeles Chargers,36,SOLD,masonmatias
+New England Patriots,35,SOLD,doc1018
+Cleveland Browns,34,SOLD,breakingbros_
+Dallas Cowboys,32,SOLD,madcollex
+Tampa Bay Buccaneers,40,SOLD,lucaslon
+Seattle Seahawks,39,SOLD,madcollex
+Atlanta Falcons,38,SOLD,nmpesch1
+Buffalo Bills,37,SOLD,levi2286
+Kansas City Chiefs,38,SOLD,nmpesch1
+Washington Commanders,37,SOLD,doc1018
+New Orleans Saints,34,SOLD,doc1018
+Philadelphia Eagles,38,SOLD,codrav19
+Detroit Lions,39,SOLD,bighead425
+New York Jets,40,SOLD,bighead425
+New York Giants,39,SOLD,bighead425
+Indianapolis Colts,38,SOLD,golfgearaholics
+San Francisco 49ers,37,SOLD,golfgearaholics
+Minnesota Vikings,36,SOLD,bighead425
+Cincinnati Bengals,35,SOLD,doc1018
+#26,37,SOLD,nathanrice3131
+Tennessee Titans,32,SOLD,nmpesch1
+Denver Broncos,26,SOLD,golfgearaholics
+Carolina Panthers,23,SOLD,doc1018
+Pittsburgh Steelers,24,SOLD,golfgearaholics
+Green Bay Packers,23,SOLD,nabak04
+Houston Texans,20,SOLD,doc1018
+Baltimore Ravens,21,SOLD,levi2286

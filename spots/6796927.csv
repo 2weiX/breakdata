@@ -2,35 +2,32 @@ spot,price,state,buyer
 Arizona Cardinals,7,SOLD,jeromemamba24
 Atlanta Falcons,7,OPEN,
 Baltimore Ravens,14,OPEN,
-Buffalo Bills,20,OPEN,
+Buffalo Bills,15,OPEN,
 Carolina Panthers,7,OPEN,
-Chicago Bears,26,OPEN,
+"Chicago Bears, Denver Broncos, Kansas City Cheifs",30,SOLD,crazymiguelsbreaks
 Cincinnati Bengals,14,OPEN,
 Cleveland Browns,8,OPEN,
-Dallas Cowboys,27,OPEN,
-Denver Broncos,20,OPEN,
-Detroit Lions,16,OPEN,
-Green Bay Packers,25,OPEN,
-Houston Texans,8,OPEN,
+Dallas Cowboys,15,OPEN,
+"Detroit Lions, San Francisco 49ers",15,SOLD,dtowns87
+Green Bay Packers,15,OPEN,
+Houston Texans,8,SOLD,dbacks900
 Indianapolis Colts,13,OPEN,
 Jacksonville Jaguars,7,OPEN,
-Kansas City Chiefs,21,OPEN,
 Las Vegas [Oakland] Raiders,16,SOLD,jeromemamba24
-Los Angeles Chargers,20,OPEN,
-Los Angeles Rams,20,OPEN,
-Minnesota Vikings,20,OPEN,
-New England Patriots,20,OPEN,
+Los Angeles Chargers,15,OPEN,
+Los Angeles Rams,15,OPEN,
+Minnesota Vikings,15,OPEN,
+New England Patriots,15,OPEN,
 New Orleans Saints,7,OPEN,
-New York Giants,20,OPEN,
-New York Jets,20,OPEN,
-Philadelphia Eagles,20,OPEN,
-Pittsburgh Steelers,25,OPEN,
-San Francisco 49ers,26,OPEN,
+New York Giants,15,OPEN,
+New York Jets,15,OPEN,
+Philadelphia Eagles,15,OPEN,
+Pittsburgh Steelers,15,OPEN,
 Seattle Seahawks,7,SOLD,hey_eh_ron
 Tampa Bay Buccaneers,8,OPEN,
-Tennessee Titans/Houston Oilers,20,OPEN,
-Washington Commanders/Redskins,20,OPEN,
+Tennessee Titans/Houston Oilers,15,OPEN,
+Washington Commanders/Redskins,15,OPEN,
 NIL –Northeast & Midwest,12,SOLD,yeager76
-NIL – Southeast,15,OPEN,
+NIL – Southeast,12,SOLD,cardvault797
 NIL – Southwest & Heartland,12,SOLD,yeager76
 NIL – West Coast & Pacific,15,OPEN,

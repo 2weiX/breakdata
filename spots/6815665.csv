@@ -1,29 +1,24 @@
 spot,price,state,buyer
-Baltimore Ravens,22,OPEN,
 Buffalo Bills,35,SOLD,raymondii15022
+Carolina Panthers,16,SOLD,straightcashhomie
 Chicago Bears,35,SOLD,cardsfan87
 Cincinnati Bengals,35,SOLD,zverona1
 Dallas Cowboys,30,SOLD,damjaco
 Denver Broncos,30,SOLD,208highdeserthobby
+Packers and Lions,30,SOLD,walter_welcome
 Jacksonville Jaguars,20,SOLD,dholguin979
 Kansas City Chiefs,35,SOLD,bobcat2106
-San Francisco 49ers,35,SOLD,joesanchez55
-Washington Commanders,20,SOLD,ding_rips
 Las Vegas Raiders,56,SOLD,leftymcgee83
 Los Angeles Rams,30,SOLD,straightcashhomie
-Pittsburgh Steelers,30,SOLD,zverona1
-New York Giants,32,SOLD,bumbee3
-Titans Buccaneers,30,SOLD,dholguin979
-Arizona Cardinals,40,OPEN,
-Atlanta Falcons,20,OPEN,
-Carolina Panthers,22,OPEN,
-Houston Texans,17,OPEN,
-Indianapolis Colts,17,OPEN,
-Los Angeles Chargers,20,OPEN,
 Miami Dolphins,14,SOLD,markdub924
-Minnesota Vikings,22,OPEN,
 New England Patriots,30,SOLD,wickedgood_11
-Philadelphia Eagles,22,OPEN,
+New York Giants,32,SOLD,bumbee3
+Philadelphia Eagles,16,SOLD,straightcashhomie
+Pittsburgh Steelers,30,SOLD,zverona1
+San Francisco 49ers,35,SOLD,joesanchez55
 Seattle Seahawks,21,SOLD,vrtxs
+Titans Buccaneers,30,SOLD,dholguin979
+Washington Commanders,20,SOLD,ding_rips
 "Jets, Browns,, and Saints",45,SOLD,hookem1995
-Packers and Lions,30,SOLD,walter_welcome
+"Falcons, Texans, Colts and Chargers",45,SOLD,jagomacleod
+"Closeout: Ravens, Cardinals, Vikings",50,SOLD,jagomacleod

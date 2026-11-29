@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Arizona Diamondbacks,8,OPEN,
 Atlanta Braves,9,OPEN,
-Baltimore Orioles,9,OPEN,
 Boston Red Sox,10,SOLD,gm34586
 Chicago Cubs,9,OPEN,
 Chicago White Sox,10,OPEN,
@@ -11,6 +10,7 @@ Detroit Tigers,12,SOLD,nazario445
 Houston Astros,8,OPEN,
 Kansas City Royals,10,OPEN,
 Los Angeles Angels,8,SOLD,bert1975
+Los Angeles Dodgers,8.4,SOLD,robertdod73348
 Miami Marlins,8,OPEN,
 Milwaukee Brewers,10,SOLD,jasonwil15305
 Minnesota Twins,9,OPEN,
@@ -26,4 +26,3 @@ St. Louis Cardinals,9.6,SOLD,briber28292
 Texas Rangers,8,OPEN,
 Toronto Blue Jays,8,OPEN,
 Washington Nationals,10,OPEN,
-Los Angeles Dodgers,8.4,SOLD,robertdod73348

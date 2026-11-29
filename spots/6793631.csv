@@ -1,18 +1,17 @@
 spot,price,state,buyer
-Arizona Cardinals,125,OPEN,
-Atlanta Falcons,60,OPEN,
-Baltimore Ravens,80,OPEN,
-Buffalo Bills,100,OPEN,
-Carolina Panthers,60,OPEN,
-Chicago Bears,68,SOLD,enriquepuertorico1998
-Cincinnati Bengals,69,SOLD,craigsdisc
-Cleveland Browns,75,OPEN,
-Dallas Cowboys,56,SOLD,njycards
-Denver Broncos,80,SOLD,craigsdisc
+Arizona Cardinals,140,OPEN,
+Atlanta Falcons,70,OPEN,
+Baltimore Ravens,100,OPEN,
+Buffalo Bills,120,OPEN,
+Carolina Panthers,75,OPEN,
+#6,85,SOLD,enriquepuertorico1998
+#7,90,SOLD,craigsdisc
+#9,80,SOLD,njycards
+#10,100,SOLD,craigsdisc
 Detroit Lions,75,OPEN,
-Green Bay Packers,50,OPEN,
+#12,50,SOLD,dallas71
 Houston Texans,50,OPEN,
-Indianapolis Colts,33,SOLD,wed33
+#14,45,SOLD,wed33
 Jacksonville Jaguars,60,OPEN,
 Kansas City Chiefs,175,OPEN,
 Las Vegas Raiders,175,OPEN,
@@ -20,13 +19,25 @@ Los Angeles Chargers,50,OPEN,
 Los Angeles Rams,100,OPEN,
 Miami Dolphins,45,OPEN,
 Minnesota Vikings,80,OPEN,
-New England Patriots,70,SOLD,snowstorm33
+#22,100,SOLD,snowstorm33
 New Orleans Saints,90,OPEN,
-New York Jets,75,OPEN,
+#24,75,SOLD,wed33
 Philadelphia Eagles,65,OPEN,
-Pittsburgh Steelers,65,OPEN,
+#26,65,SOLD,bk_cards08
 San Francisco 49ers,75,OPEN,
-Seattle Seahawks,52.5,SOLD,njycards
-Tampa Bay Buccaneers,87.5,SOLD,njycards
-Tennessee Titans,45,SOLD,dylankel35259
+#28,75,SOLD,njycards
+#29,125,SOLD,njycards
 Washington Commanders,60,OPEN,
+Tennessee Titans,90,OPEN,
+New England Patriots,100,OPEN,
+Chicago Bears,85,OPEN,
+Indianapolis Colts,45,OPEN,
+Seattle Seahawks,75,OPEN,
+Dallas Cowboys,80,OPEN,
+Denver Broncos,100,OPEN,
+Cincinnati Bengals,90,OPEN,
+Tampa Bay Buccaneers,125,OPEN,
+Pittsburgh Steelers,65,OPEN,
+Green Bay Packers,50,OPEN,
+Cleveland Browns,90,OPEN,
+New York Jets,75,OPEN,

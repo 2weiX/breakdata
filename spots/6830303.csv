@@ -1,0 +1,42 @@
+spot,price,state,buyer
+#1,97,SOLD,vegasmann
+New England Patriots,105,SOLD,vegasmann
+#3,115,SOLD,vegasmann
+Denver Broncos,140,SOLD,vegasmann
+San Francisco 49ers,130,SOLD,vegasmann
+Indianapolis Colts,130,SOLD,vegasmann
+MISC,135,SOLD,rcustodio13
+Cincinnati Bengals,145,SOLD,vegasmann
+New York Giants,145,SOLD,rcustodio13
+Pittsburgh Steelers,143,SOLD,cashman2212
+Los Angeles Rams,138,SOLD,rcustodio13
+Washington Commanders,142,SOLD,waterboys1
+#13,120,SOLD,waterboys1
+Cleveland Browns,147,SOLD,waterboys1
+#15,106,SOLD,rcustodio13
+#16,111,SOLD,rcustodio13
+Los Angeles Chargers,111,SOLD,rcustodio13
+#18,81,SOLD,waterboys1
+Kansas City Chiefs,101,SOLD,waterboys1
+Houston Texans,78,SOLD,mikerussell366
+Detroit Lions,90,SOLD,waterboys1
+#22,74,SOLD,zachb2
+Philadelphia Eagles,87,SOLD,zachb2
+Baltimore Ravens,92,SOLD,zachb2
+Tampa Bay Buccaneers,90,SOLD,zachb2
+#26,74,SOLD,waterboys1
+Atlanta Falcons,79,SOLD,saco0628
+Chicago Bears,84,SOLD,mikerussell366
+Green Bay Packers,56,SOLD,waterboys1
+Dallas Cowboys,47,SOLD,cashman2212
+Miami Dolphins,36,SOLD,zachb2
+Buffalo Bills,25,SOLD,mikerussell366
+Minnesota Vikings,77,SOLD,rcustodio13
+Las Vegas Raiders,1,SOLD,benmartel444
+Jacksonville Jaguars,2,SOLD,clintonste7363
+Seattle Seahawks,1,SOLD,decry08
+Carolina Panthers,4,SOLD,toh333
+New York Jets,1,SOLD,clintonste7363
+Arizona Cardinals,2,SOLD,clintonste7363
+Tennessee Titans,2,SOLD,maguire3rdr
+New Orleans Saints,1,SOLD,maguire3rdr

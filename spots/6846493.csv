@@ -1,33 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+#1,19,SOLD,ironworker92
+Detroit Lions,21,SOLD,ironworker92
+Los Angeles Chargers,19,SOLD,bigguybreaks
+#4,18,SOLD,tonysutton11
+Pittsburgh Steelers,20,SOLD,bigguybreaks
+Seattle Seahawks,17,SOLD,tonysutton11
+Buffalo Bills,16,SOLD,willha166
+New York Jets,16,SOLD,willha166
+Arizona Cardinals,17,SOLD,dylanfly37710
+Philadelphia Eagles,16,SOLD,willha166
+Green Bay Packers,20,SOLD,joesal163015
+Dallas Cowboys,16,SOLD,willha166
+Houston Texans,16,SOLD,joesal163015
+Jacksonville Jaguars,17,SOLD,paydaymike
+Washington Commanders,22,SOLD,dmoricle14
+New England Patriots,17,SOLD,cash112011
+Carolina Panthers,16,SOLD,cash112011
+Indianapolis Colts,15,SOLD,whodey1202
+Baltimore Ravens,17,SOLD,whodey1202
+Tennessee Titans,15,SOLD,cash112011
+New York Giants,15,SOLD,whodey1202
+Los Angeles Rams,13,SOLD,claude317
+Las Vegas Raiders,17,SOLD,eldudeoh
+New Orleans Saints,17,SOLD,chrisglsn
+Miami Dolphins,20,SOLD,jasonkop58402
+Atlanta Falcons,23,SOLD,joesal163015
+Cleveland Browns,20,SOLD,dylanfly37710
+Miscellaneous,20,SOLD,jasonkop58402
+Denver Broncos,20,SOLD,joesal163015
+San Francisco 49ers,21,SOLD,balloonknots22
+Cincinnati Bengals,18,SOLD,jasonkop58402
+Kansas City Chiefs,47,SOLD,joecon89
+Tampa Bay Buccaneers,19,SOLD,joecon89
+Minnesota Vikings,35,SOLD,joecon89

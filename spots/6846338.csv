@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Misc,,OPEN,
+#1,190,SOLD,pruffolo
+#2,385,SOLD,pruffolo
+Los Angeles Rams,335,SOLD,brian33935
+Cleveland Browns,331,SOLD,brian33935
+Kansas City Chiefs,350,SOLD,brian33935
+Los Angeles Chargers,350,SOLD,brian33935
+Dallas Cowboys,359,SOLD,brian33935
+New York Giants,351,SOLD,ezmonkee012
+#9,325,SOLD,brian33935
+#10,210,SOLD,ezmonkee012
+Pittsburgh Steelers,265,SOLD,ezmonkee012
+#12,265,SOLD,pruffolo
+#13,265,SOLD,pruffolo
+Chicago Bears,265,SOLD,pruffolo
+Baltimore Ravens,320,SOLD,jaydubb16
+#16,200,SOLD,365breaks
+#17,230,SOLD,365breaks
+New Orleans Saints,205,SOLD,jaydubb16
+Denver Broncos,262,SOLD,kerkyl
+Cincinnati Bengals,263,SOLD,365breaks
+#21,260,SOLD,kerkyl
+Misc,251,SOLD,jnn6jnn
+Tampa Bay Buccaneers,100,SOLD,6capper
+San Francisco 49ers,211,SOLD,jaydubb16
+Minnesota Vikings,123,SOLD,pruffolo
+Jacksonville Jaguars,175,SOLD,jjmac8729
+New England Patriots,122,SOLD,pruffolo
+Indianapolis Colts,77,SOLD,dylintur
+Buffalo Bills,180,SOLD,jingob
+Green Bay Packers,176,SOLD,jaydubb16
+Detroit Lions,175,SOLD,miked3127
+Philadelphia Eagles,175,SOLD,miked3127
+Las Vegas Raiders,99,SOLD,rollingstoned88
+Washington Commanders,100,SOLD,365breaks
+Seattle Seahawks,59,SOLD,jingob
+Tennessee Titans,53,SOLD,dylintur
+Carolina Panthers,56,SOLD,jingob
+Houston Texans,54,SOLD,jingob
+Atlanta Falcons,51,SOLD,jnn6jnn
+Arizona Cardinals,44,SOLD,jingob
+New York Jets,46,SOLD,miked3127
+Miami Dolphins,36,SOLD,miked3127

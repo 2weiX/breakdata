@@ -1,33 +1,24 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Cincinnati Bengals,1,SOLD,ejasnoski
+Los Angeles Rams,5,SOLD,velant15854
+Tampa Bay Buccaneers,2,SOLD,dimo0000
+Dallas Cowboys,5,SOLD,velant15854
+"Jacksonville Jaguars, Miami Dolphins",3,SOLD,dimo0000
+Minnesota Vikings,6,SOLD,velant15854
+Tennessee Titans,4,SOLD,skyking8587
+Las Vegas Raiders,5,SOLD,skyking8587
+Baltimore Ravens,3,SOLD,dimo0000
+"Denver Broncos, New Orleans Saints",15,SOLD,skyking8587
+"Houston Texans, Indianapolis Colts",19,SOLD,velant15854
+"Arizona Cardinals, Philadelphia Eagles",6,SOLD,skyking8587
+Chicago Bears,3,SOLD,dimo0000
+Cleveland Browns,3,SOLD,bmanslam17
+Kansas City Chiefs,2,SOLD,bmanslam17
+New England Patriots,3,SOLD,velant15854
+New York Giants,5,SOLD,skyking8587
+"Buffalo Bills, Green Bay Packers",6,SOLD,calioso09
+"New York Jets, Pittsburgh Steelers",10,SOLD,velant15854
+"Detroit Lions, Seattle Seahawks",6,SOLD,ripandsip_breaks
+Carolina Panthers,5,SOLD,ripandsip_breaks
+"Los Angeles Chargers, San Francisco 49ers",4,SOLD,matter13
+"Atlanta Falcons, Washington Commanders",4,SOLD,bmanslam17
