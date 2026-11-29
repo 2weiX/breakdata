@@ -8,12 +8,12 @@ spot,price,state,buyer
 #7,9,OPEN,
 #8,9,OPEN,
 #9,9,OPEN,
-#10,9,OPEN,
+#10,9,SOLD,cedarscardboard
 #11,9,OPEN,
 #12,9,OPEN,
 #13,9,SOLD,funkyfresh206
 #14,9,OPEN,
-#15,9,OPEN,
+#15,9,SOLD,cedarscardboard
 #16,9,SOLD,trynhit
 #17,9,OPEN,
 #18,9,OPEN,
@@ -22,7 +22,7 @@ spot,price,state,buyer
 #21,9,OPEN,
 #22,9,OPEN,
 #23,9,SOLD,funkyfresh206
-#24,9,OPEN,
+#24,9,SOLD,cedarscardboard
 #25,9,OPEN,
 #26,9,OPEN,
 #27,9,OPEN,

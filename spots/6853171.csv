@@ -1,33 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,41,SOLD,rm67
+Atlanta Falcons,28,SOLD,jmfw1
+Baltimore Ravens,49,SOLD,bigeshullc
+Buffalo Bills,41,SOLD,chrishar71527
+Carolina Panthers,40,SOLD,johnnyblaze2378
+Chicago Bears,35,SOLD,bigw13nke
+Cincinnati Bengals,35,SOLD,chrishar71527
+Cleveland Browns,44,SOLD,cheebo9
+Dallas Cowboys,39,SOLD,got2hvkaya
+Denver Broncos,30,SOLD,jbayless23
+Detroit Lions,28,SOLD,bobbynarco
+Green Bay Packers,39,SOLD,jbayless23
+Houston Texans,35,SOLD,jbayless23
+Jacksonville Jaguars,33,SOLD,got2hvkaya
+Kansas City Chiefs,41,SOLD,chrishar71527
+Los Angeles Chargers,32,SOLD,cheebo9
+Los Angeles Rams,34,SOLD,bigw13nke
+Miami Dolphins,40,SOLD,bigeshullc
+Minnesota Vikings,42,SOLD,chrishar71527
+New Orleans Saints,30,SOLD,cheebo9
+New York Giants,39,SOLD,got2hvkaya
+Philadelphia Eagles,44,SOLD,got2hvkaya
+Pittsburgh Steelers,42,SOLD,bigeshullc
+San Francisco 49ers,39,SOLD,bobbynarco
+Seattle Seahawks,44,SOLD,bigeshullc
+Tampa Bay Buccaneers,51,SOLD,cheebo9
+Tennessee Titans,37,SOLD,chevrock23
+Washington Commanders,47,SOLD,coltpen61598
+"Indianapolis Colts, New York Jets",37,SOLD,got2hvkaya
+"Las Vegas Raiders, New England Patriots",71,SOLD,jmfw1
+#17,43,SOLD,bobbynarco

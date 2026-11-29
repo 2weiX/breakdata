@@ -1,34 +1,36 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,101,SOLD,dubz5
+Atlanta Falcons,42,SOLD,bam_nuju
+Baltimore Ravens,293,SOLD,worththesleeve
+Buffalo Bills,125,SOLD,bigshotbreaks_
+Chicago Bears,620,SOLD,abcjesse123
+Cincinnati Bengals,310,SOLD,thagingersniper
+Cleveland Browns,670,SOLD,abcjesse123
+Dallas Cowboys,570,SOLD,bigshotbreaks_
+Denver Broncos,301,SOLD,wetbannana
+Detroit Lions,235,SOLD,abcjesse123
+Green Bay Packers,205,SOLD,abcjesse123
+Houston Texans,602,SOLD,abcjesse123
+Kansas City Chiefs,530,SOLD,thagingersniper
+Las Vegas Raiders,45,SOLD,bam_nuju
+Los Angeles Chargers,714,SOLD,thagingersniper
+Los Angeles Rams,720,SOLD,thagingersniper
+Minnesota Vikings,299,SOLD,bam_nuju
+New England Patriots,295,SOLD,wetbannana
+New Orleans Saints,136,SOLD,markmcnasty
+New York Giants,715,SOLD,thagingersniper
+Philadelphia Eagles,271,SOLD,thagingersniper
+Pittsburgh Steelers,343,SOLD,abcjesse123
+San Francisco 49ers,491,SOLD,vegasmann
+Tampa Bay Buccaneers,53,SOLD,cardco_
+Washington Commanders,63,SOLD,msas2499
+MISC,465,SOLD,thagingersniper
+#1,630,SOLD,abcjesse123
+#4,634,SOLD,fcrisante
+#13,480,SOLD,thagingersniper
+#14,490,SOLD,thagingersniper
+#18,265,SOLD,thagingersniper
+#20,225,SOLD,bam_nuju
+#23,286,SOLD,wetbannana
+"Jacksonville Jaguars, Seattle Seahawks",66,SOLD,bam_nuju
+"Carolina Panthers, Indianapolis Colts, Miami Dolphins, New York Jets, Tennessee Titans",210,SOLD,markmcnasty

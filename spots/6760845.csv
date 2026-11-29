@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Arizona Cardinals,54,OPEN,
 Atlanta Falcons,39,OPEN,
 Baltimore Ravens ,30,SOLD,levarias
 Buffalo Bills,39,SOLD,aidyd
@@ -18,7 +17,7 @@ Kansas City Chiefs ,27,OPEN,
 Las Vegas Raiders ,42,OPEN,
 Los Angeles Chargers,51,OPEN,
 Los Angeles Rams,54,OPEN,
-Miami Dolphins ,27,OPEN,
+Miami Dolphins ,27,SOLD,richardbubblebudden
 Minnesota Vikings ,54,OPEN,
 New England Patriots,42,OPEN,
 New Orleans Saints ,39,OPEN,
@@ -50,7 +49,6 @@ Ole Miss Rebels,90,OPEN,
 Oregon Ducks,90,OPEN,
 Penn State Nittany Lions,48,OPEN,
 Texas A&M Aggies,36,OPEN,
-Texas Longhorns,51,OPEN,
 USC Trojans,60,OPEN,
 Arkansas Razorbacks,10,OPEN,
 Clemson Tigers,10,SOLD,jamiebfc
@@ -65,5 +63,6 @@ Rutgers Scarlet Knights,10,OPEN,
 SMU Mustangs,10,OPEN,
 South Carolina Gamecocks,10,OPEN,
 Stanford Cardinal,10,OPEN,
-Tennessee Volunteers,10,OPEN,
+Tennessee Volunteers,10,SOLD,bannisterboy380
 Texas Tech Red Raiders,10,OPEN,
+Arizona Cardinals & Texas Longhorns,80,SOLD,uksammo
