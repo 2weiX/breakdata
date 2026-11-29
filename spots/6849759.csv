@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,5,OPEN,
+Arizona Cardinals,5,SOLD,buckeyejeff420
 Atlanta Falcons,5,OPEN,
 Baltimore Ravens,5,OPEN,
 Buffalo Bills,5,OPEN,
@@ -8,7 +8,7 @@ Chicago Bears,5,OPEN,
 Cincinnati Bengals,5,OPEN,
 Cleveland Browns,5,OPEN,
 Dallas Cowboys,5,OPEN,
-Denver Broncos,5,OPEN,
+Denver Broncos,5,SOLD,buckeyejeff420
 Detroit Lions,5,OPEN,
 Green Bay Packers,5,OPEN,
 Houston Texans,5,OPEN,
@@ -34,7 +34,7 @@ Washington Commanders,5,OPEN,
 Notre Dame,8,OPEN,
 Oklahoma Sooners,4,OPEN,
 Ole Miss,6,OPEN,
-Ohio State,10,OPEN,
+Ohio State,10,SOLD,buckeyejeff420
 USC,5,OPEN,
 Penn State,5,OPEN,
 Miami Hurricanes,8,OPEN,

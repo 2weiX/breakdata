@@ -1,33 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,27,SOLD,got2hvkaya
+Atlanta Falcons,27,SOLD,got2hvkaya
+Baltimore Ravens,12,SOLD,coltpen61598
+Buffalo Bills,61,SOLD,juancho510
+Chicago Bears,40,SOLD,coltpen61598
+Cincinnati Bengals,1,SOLD,coltpen61598
+Dallas Cowboys,27,SOLD,gonzoman717
+Denver Broncos,48,SOLD,aidanarevalo1
+Green Bay Packers,36,SOLD,menkayang
+Houston Texans,53,SOLD,underdogd00d
+Indianapolis Colts,29,SOLD,juancho510
+Jacksonville Jaguars,26,SOLD,coltpen61598
+Kansas City Chiefs,36,SOLD,seangei
+Las Vegas Raiders,36,SOLD,underdogd00d
+Los Angeles Chargers,20,SOLD,snad1
+Los Angeles Rams,38,SOLD,yngchmpn
+Minnesota Vikings,27,SOLD,got2hvkaya
+New England Patriots,36,SOLD,aidanarevalo1
+New Orleans Saints,38,SOLD,coltpen61598
+New York Giants,30,SOLD,breakindawgy
+Philadelphia Eagles,47,SOLD,underdogd00d
+Seattle Seahawks,36,SOLD,underdogd00d
+Tampa Bay Buccaneers,27,SOLD,got2hvkaya
+Washington Commanders,30,SOLD,yngchmpn
+"New York Jets, Tennessee Titans",32,SOLD,juancho510
+"Detroit Lions, Miami Dolphins",53,SOLD,got2hvkaya
+"Carolina Panthers, Pittsburgh Steelers",59,SOLD,underdogd00d
+"Cleveland Browns, San Francisco 49ers",92,SOLD,underdogd00d

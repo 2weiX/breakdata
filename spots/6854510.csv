@@ -1,0 +1,39 @@
+spot,price,state,buyer
+BIG 12,3,SOLD,xzeegx
+ACC,12,SOLD,xzeegx
+Cleveland Browns,12,SOLD,jromps2173
+San Francisco 49ers,14,SOLD,xzeegx
+Baltimore Ravens,14,SOLD,jromps2173
+Los Angeles Rams,13,SOLD,gk25
+Chicago Bears,16,SOLD,gk25
+New England Patriots,14,SOLD,xzeegx
+Arizona Cardinals,16,SOLD,jromps2173
+Detroit Lions,1,SOLD,xzeegx
+Philadelphia Eagles,9,SOLD,xzeegx
+SEC,11,SOLD,jromps2173
+#13,13,SOLD,evkrause
+Buffalo Bills,9,SOLD,xzeegx
+MOUNTAIN WEST,10,SOLD,krazyazn
+#16,14,SOLD,leazyy
+New York Giants,13,SOLD,xzeegx
+BIG 10,7,SOLD,krazyazn
+Kansas City Chiefs,10,SOLD,xzeegx
+Las Vegas Raiders,11,SOLD,krazyazn
+Miami Dolphins,6,SOLD,jromps2173
+"Carolina Panthers, Cincinnati Bengals",11,SOLD,krazyazn
+Tampa Bay Buccaneers,5,SOLD,krazyazn
+FBS INDEPENDENT,4,SOLD,krazyazn
+Atlanta Falcons,7,SOLD,neal89
+Denver Broncos,5,SOLD,krazyazn
+SUN BELT,5,SOLD,krazyazn
+Dallas Cowboys,6,SOLD,jromps2173
+Seattle Seahawks,3,SOLD,krazyazn
+"Minnesota Vikings, Tennessee Titans",10,SOLD,brettrd5
+New York Jets,3,SOLD,krazyazn
+"Jacksonville Jaguars, AMERICAN",5,SOLD,krazyazn
+New Orleans Saints,4,SOLD,brettrd5
+"Washington Commanders, CONF USA",9,SOLD,tfehlen123
+"Green Bay Packers, MAC + JACKSON ST",7,SOLD,jcherry98
+Indianapolis Colts,5,SOLD,jcherry98
+"Houston Texans, Los Angeles Chargers",9,SOLD,jcherry98
+"Pittsburgh Steelers, PAC 12",11,SOLD,jcherry98
