@@ -2,20 +2,44 @@ spot,price,state,buyer
 Detroit Lions,130,SOLD,johnkho23
 Minnesota Vikings,138,SOLD,weijulia09976
 Indianapolis Colts,141,SOLD,angerymatt
-#4,150,SOLD,johnkho23
 New York Giants,160,SOLD,weijulia09976
-#6,106,SOLD,johnkho23
 Pittsburgh Steelers,112,SOLD,drunkenfists
 Cincinnati Bengals,104,SOLD,wooleymammothcards
-#9,77,SOLD,ja_hova_3p
 Las Vegas Raiders,111,SOLD,ja_hova_3p
-Carolina Panthers,107,SOLD,drunkenfists
 Chicago Bears,143,SOLD,drunkenfists
 Los Angeles Rams,107,SOLD,angerymatt
-#14,102,SOLD,ja_hova_3p
-#15,105,SOLD,ja_hova_3p
 Green Bay Packers,114,SOLD,generalfive1
-Tampa Bay Buccaneers,106,SOLD,ja_hova_3p
-#18,107,SOLD,drunkenfists
 Cleveland Browns,109,SOLD,johnkho23
-#20,1,OPEN,
+T,150,SOLD,johnkho23
+T,106,SOLD,johnkho23
+T,77,SOLD,ja_hova_3p
+San Francisco 49ers,107,SOLD,drunkenfists
+T,102,SOLD,ja_hova_3p
+Washington Commanders,105,SOLD,ja_hova_3p
+Buffalo Bills,106,SOLD,ja_hova_3p
+T,107,SOLD,drunkenfists
+New England Patriots,112,SOLD,ja_hova_3p
+New Orleans Saints,105,SOLD,generalfive1
+T,83,SOLD,drunkenfists
+T,79,SOLD,ja_hova_3p
+Los Angeles Chargers,81,SOLD,theadministrationsux
+MISC,78,SOLD,ja_hova_3p
+T,79,SOLD,ja_hova_3p
+T,74,SOLD,ja_hova_3p
+T,81,SOLD,generalfive1
+Denver Broncos,80,SOLD,johnkho23
+Tampa Bay Buccaneers,83,SOLD,generalfive1
+Philadelphia Eagles,84,SOLD,ja_hova_3p
+T,82,SOLD,tomscuz00
+Baltimore Ravens,76,SOLD,tomscuz00
+Tennessee Titans,80,SOLD,drunkenfists
+Dallas Cowboys,81,SOLD,theadministrationsux
+Kansas City Chiefs,50,SOLD,ja_hova_3p
+Arizona Cardinals,21,SOLD,johnkho23
+Seattle Seahawks,22,SOLD,johnkho23
+Jacksonville Jaguars,18,SOLD,drunkenfists
+Atlanta Falcons,17,SOLD,johnkho23
+Carolina Panthers,12,SOLD,johnkho23
+New York Jets,15,SOLD,travis1742
+Houston Texans,16,SOLD,johnkho23
+Miami Dolphins,20,SOLD,nate32367

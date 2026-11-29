@@ -1,11 +1,11 @@
 spot,price,state,buyer
-#1,100,SOLD,thesportscardcrew
-#2,100,SOLD,joshuageo25123
-#3,100,SOLD,brianstreasures
-#4,100,OPEN,
-#5,100,SOLD,pettyvandetta
-#6,100,OPEN,
-#7,100,OPEN,
-#8,100,OPEN,
-#9,100,SOLD,joshuageo25123
-#10,100,SOLD,brianstreasures
+SPOT 6,100,SOLD,thesportscardcrew
+SPOT 7,100,SOLD,joshuageo25123
+SPOT 8,100,SOLD,brianstreasures
+SPOT 4,100,SOLD,davidk44
+SPOT 5,100,SOLD,pettyvandetta
+SPOT 9,100,SOLD,hp66503
+SPOT 10,100,SOLD,davidk44
+SPOT 2,100,SOLD,mnflaherty
+SPOT 1,100,SOLD,joshuageo25123
+SPOT 3,100,SOLD,brianstreasures

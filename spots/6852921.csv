@@ -1,25 +1,22 @@
 spot,price,state,buyer
-Arizona Cardinals,125,OPEN,
-Atlanta Falcons,50,OPEN,
 Baltimore Ravens,75,OPEN,
-Buffalo Bills,125,OPEN,
-Carolina Panthers,60,OPEN,
-Cleveland Browns,75,OPEN,
 Dallas Cowboys,100,OPEN,
-Denver Broncos,75,OPEN,
 Detroit Lions,60,OPEN,
-Houston Texans,40,OPEN,
 Indianapolis Colts,40,OPEN,
 Jacksonville Jaguars,75,OPEN,
-Kansas City Chiefs,125,OPEN,
-Las Vegas Raiders,225,OPEN,
 Los Angeles Chargers,40,OPEN,
-Los Angeles Rams,125,OPEN,
-Miami Dolphins,40,OPEN,
-New Orleans Saints,100,OPEN,
 New York Giants,75,OPEN,
 New York Jets,75,OPEN,
 Pittsburgh Steelers,75,OPEN,
-San Francisco 49ers,100,OPEN,
 Seattle Seahawks,80,OPEN,
-Tennessee Titans,125,OPEN,
+Arizona Cardinals,125,SOLD,dlava
+Atlanta Falcons,50,SOLD,donnymo
+Buffalo Bills,100,SOLD,nicksdad916
+Carolina Panthers,60,SOLD,jollygreenaverageheight
+Cleveland Browns,55,SOLD,slim8885
+Denver Broncos,53,SOLD,dpi300
+Houston Texans,40,SOLD,ripflare
+Kansas City Chiefs,125,SOLD,dlava
+Los Angeles Rams,123,SOLD,dlava
+Miami Dolphins,30,SOLD,robertburke315
+San Francisco 49ers,100,SOLD,dlava

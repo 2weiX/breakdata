@@ -1,34 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Pittsburgh Steelers,150,SOLD,flandersnj32
+#2,120,SOLD,caseyask
+Los Angeles Rams,135,SOLD,caseyask
+Kansas City Chiefs,115,SOLD,flandersnj32
+Atlanta Falcons,117,SOLD,caseyask
+Buffalo Bills,110,SOLD,theadministrationsux
+New York Giants,127,SOLD,caseyask
+San Francisco 49ers,125,SOLD,flandersnj32
+Philadelphia Eagles,136,SOLD,flandersnj32
+Denver Broncos,121,SOLD,caseyask
+Dallas Cowboys,1,SOLD,theadministrationsux
+Cincinnati Bengals,101,SOLD,caseyask
+Baltimore Ravens,97,SOLD,ja_hova_3p
+Seattle Seahawks,117,SOLD,roojo
+Chicago Bears,97,SOLD,caseyask
+#16,90,SOLD,flandersnj32
+#17,35,SOLD,ja_hova_3p
+Los Angeles Chargers,95,SOLD,caseyask
+Detroit Lions,64,SOLD,ja_hova_3p
+Las Vegas Raiders,69,SOLD,ja_hova_3p
+New England Patriots,67,SOLD,flandersnj32
+MISC,1,SOLD,ja_hova_3p
+#23,11,SOLD,ja_hova_3p
+Minnesota Vikings,16,SOLD,ja_hova_3p
+#25,1,OPEN,

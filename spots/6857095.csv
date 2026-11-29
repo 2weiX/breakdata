@@ -1,0 +1,43 @@
+spot,price,state,buyer
+Cleveland Browns,33,SOLD,cmoo2515
+#2,33,SOLD,danm033080
+#3,32,SOLD,bglenn1522
+Baltimore Ravens,34,SOLD,bglenn1522
+Pittsburgh Steelers,34,SOLD,bglenn1522
+Kansas City Chiefs,36,SOLD,danm033080
+Cincinnati Bengals,35,SOLD,bglenn1522
+Los Angeles Chargers,37,SOLD,danm033080
+New York Giants,38,SOLD,bglenn1522
+#10,34,SOLD,danm033080
+Green Bay Packers,1,SOLD,bglenn1522
+MISC,34,SOLD,danm033080
+Detroit Lions,32,SOLD,bglenn1522
+Denver Broncos,30,SOLD,danm033080
+#15,30,SOLD,danm033080
+Tampa Bay Buccaneers,29,SOLD,bglenn1522
+Seattle Seahawks,24,SOLD,alecburke23
+Las Vegas Raiders,27,SOLD,danm033080
+New England Patriots,32,SOLD,cmoo2515
+Dallas Cowboys,30,SOLD,danm033080
+Los Angeles Rams,30,SOLD,danm033080
+#22,22,SOLD,alecburke23
+Carolina Panthers,27,SOLD,alecburke23
+Buffalo Bills,20,SOLD,bglenn1522
+Philadelphia Eagles,24,SOLD,alecburke23
+#26,21,SOLD,cboyd8891
+San Francisco 49ers,25,SOLD,danm033080
+#28,34,SOLD,danm033080
+#29,38,SOLD,danm033080
+Minnesota Vikings,28,SOLD,cboyd8891
+Chicago Bears,27,SOLD,danm033080
+Atlanta Falcons,7,SOLD,dylintur
+Washington Commanders,7,SOLD,coachmikev
+Arizona Cardinals,10,SOLD,adubs13
+Houston Texans,9,SOLD,adubs13
+New York Jets,10,SOLD,adubs13
+Tennessee Titans,7,SOLD,adubs13
+#38,11,SOLD,alecburke23
+Miami Dolphins,5,SOLD,adubs13
+Jacksonville Jaguars,1,SOLD,adubs13
+Indianapolis Colts,6,SOLD,adubs13
+New Orleans Saints,5,SOLD,coachmikev

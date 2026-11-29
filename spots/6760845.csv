@@ -9,8 +9,6 @@ Cincinnati Bengals ,25,SOLD,vip3rzz
 Cleveland Browns ,24,OPEN,
 Dallas Cowboys ,72,OPEN,
 Denver Broncos ,63,OPEN,
-Detroit Lions,45,OPEN,
-Green Bay Packers ,54,OPEN,
 Houston Texans ,24,OPEN,
 Indianapolis Colts,54,OPEN,
 Jacksonville Jaguars,18,SOLD,tartanteal
@@ -41,7 +39,6 @@ Missouri Tigers,45,OPEN,
 Washington Huskies,12,OPEN,
 Notre Dame Fighting Irish,84,OPEN,
 Ohio State Buckeyes,66,SOLD,mazimux
-Oklahoma Sooners,42,OPEN,
 Oklahome State Cowboys,36,SOLD,thundahhhcardzzz
 Ole Miss Rebels,90,OPEN,
 Oregon Ducks,90,OPEN,
@@ -50,7 +47,6 @@ Texas A&M Aggies,36,OPEN,
 USC Trojans,60,OPEN,
 Arkansas Razorbacks,10,OPEN,
 Clemson Tigers,10,SOLD,jamiebfc
-Florida State Seminoles,10,OPEN,
 Houston Cougars,10,OPEN,
 Illinois Fighting Illini & Montana State Bobcats,15,SOLD,bannisterboy380
 Kansas State Wildcats,10,SOLD,jamiebfc
@@ -58,7 +54,8 @@ Kentucky Wildcats,8,SOLD,aidyd
 Michigan State Spartans,10,OPEN,
 Rutgers Scarlet Knights,10,OPEN,
 SMU Mustangs,10,OPEN,
-South Carolina Gamecocks,10,OPEN,
-Stanford Cardinal,10,OPEN,
 Tennessee Volunteers,10,SOLD,bannisterboy380
 Texas Tech Red Raiders,10,OPEN,
+Detroit Lions,30,OPEN,
+Green Bay Packers ,30,SOLD,damo1989
+"Oklahoma Sooners, Florida State Seminoles, South Carolina Gamecocks, Stanford Cardinal ",45,SOLD,aidyd

@@ -1,41 +1,36 @@
 spot,price,state,buyer
-Alabama Crimson Tide + Georgia Bulldogs,,OPEN,
-Arizona Cardinals + St. Louis Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-BYU + Houston Cougars + Kansas State Wildcats + Montana State Bobcats + SMU Mustangs,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Clemson Tigers + Florida State + Miami Hurricanes,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts + Baltimore Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders + Los Angeles Raiders + Oakland Raiders,,OPEN,
-Los Angeles Chargers + San Diego Chargers,,OPEN,
-Los Angeles Rams + St. Louis Rams,,OPEN,
-LSU Tigers + Ole Miss Rebels + Arkansas + Kentucky Wildcats + Missouri + South Carolina Gamecocks + Tennessee Volunteers,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Notre Dame Fighting Irish + High School + No Team + No NFL Team,,OPEN,
-Ohio State Buckeyes + Michigan Wolverines + Michigan State + Indiana + Penn State Nittany Lions + Illinois + Nebraska Cornhuskers + Rutgers,,OPEN,
-Oklahoma + Oklahoma State + Texas Longhorns + Texas A&M Aggies + Texas Tech,,OPEN,
-Oregon Ducks + USC + California + Stanford + Washington,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans + Houston Oilers,,OPEN,
-Washington Commanders + Washington Redskins,,OPEN,
+New York Giants,1,SOLD,jysports
+Green Bay Packers,2,SOLD,chrissy1223
+Oklahoma + Oklahoma State + Texas Longhorns + Texas A&M Aggies + Texas Tech,2,SOLD,chrissy1223
+Seattle Seahawks,1,SOLD,jysports
+BYU + Houston Cougars + Kansas State Wildcats + Montana State Bobcats + SMU Mustangs,1,SOLD,legosam4
+Dallas Cowboys,1,SOLD,legosam4
+"Arizona Cardinals + St. Louis Cardinals, Cleveland Browns",3,SOLD,maddogtrades
+Detroit Lions,3,SOLD,sonny2323
+Oregon Ducks + USC + California + Stanford + Washington,2,SOLD,chrissy1223
+Miami Dolphins,2,SOLD,maddogtrades
+Clemson Tigers + Florida State + Miami Hurricanes,1,SOLD,legosam4
+New Orleans Saints,3,SOLD,guymac15179
+New York Jets,3,SOLD,guymac15179
+New England Patriots,3,SOLD,guymac15179
+Jacksonville Jaguars,3,SOLD,guymac15179
+Minnesota Vikings,2,SOLD,guymac15179
+Los Angeles Chargers + San Diego Chargers,2,SOLD,guymac15179
+Cincinnati Bengals,3,SOLD,guymac15179
+Pittsburgh Steelers,3,SOLD,guymac15179
+"Denver Broncos, San Francisco 49ers",6,SOLD,guymac15179
+Carolina Panthers,3,SOLD,guymac15179
+Chicago Bears,3,SOLD,guymac15179
+Ohio State Buckeyes + Michigan Wolverines + Michigan State + Indiana + Penn State Nittany Lions + Illinois + Nebraska Cornhuskers + Rutgers,2,SOLD,jysports
+"Houston Texans, LSU Tigers + Ole Miss Rebels + Arkansas + Kentucky Wildcats + Missouri + South Carolina Gamecocks + Tennessee Volunteers",2,SOLD,jysports
+Tampa Bay Buccaneers,1,SOLD,maddogtrades
+Alabama Crimson Tide + Georgia Bulldogs,1,SOLD,jysports
+Baltimore Ravens,1,SOLD,maddogtrades
+"Buffalo Bills, Indianapolis Colts + Baltimore Colts",3,SOLD,maddogtrades
+Las Vegas Raiders + Los Angeles Raiders + Oakland Raiders,2,SOLD,jamiebfc
+Philadelphia Eagles,2,SOLD,jamiebfc
+Los Angeles Rams + St. Louis Rams,2,SOLD,legosam4
+Atlanta Falcons,2,SOLD,jamiebfc
+Tennessee Titans + Houston Oilers,1,SOLD,maddogtrades
+"Kansas City Chiefs, Notre Dame Fighting Irish + High School + No Team + No NFL Team",4,SOLD,jamiebfc
+Washington Commanders + Washington Redskins,1,SOLD,legosam4
