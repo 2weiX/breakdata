@@ -1,39 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-NCAA Texas Longhorns,,OPEN,
-NCAA Notre Dame ,,OPEN,
-NIL OTHER A-L,,OPEN,
-NIL OTHER M-Z,,OPEN,
-NCAA Indiana Hoosiers,,OPEN,
-NCAA Oregon Ducks,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,8,SOLD,cstok64
+Atlanta Falcons,8,SOLD,cstok64
+Baltimore Ravens,5,SOLD,cstok64
+Buffalo Bills,6,SOLD,cstok64
+Carolina Panthers,7,SOLD,sparechangebargains
+Chicago Bears,7,SOLD,sparechangebargains
+Cincinnati Bengals,6,SOLD,sparechangebargains
+Cleveland Browns,6,SOLD,cstok64
+Dallas Cowboys,6,SOLD,cstok64
+Denver Broncos,6,SOLD,sparechangebargains
+Detroit Lions,4,SOLD,sparechangebargains
+Green Bay Packers,5,SOLD,sparechangebargains
+Houston Texans,6,SOLD,cstok64
+Indianapolis Colts,6,SOLD,cstok64
+Jacksonville Jaguars,8,SOLD,cstok64
+Kansas City Chiefs,6,SOLD,cstok64
+Las Vegas Raiders,7,SOLD,sparechangebargains
+Los Angeles Chargers,6,SOLD,sparechangebargains
+Los Angeles Rams,8,SOLD,cstok64
+Miami Dolphins,9,SOLD,cstok64
+Minnesota Vikings,5,SOLD,cstok64
+New England Patriots,6,SOLD,cstok64
+New Orleans Saints,1,SOLD,sparechangebargains
+New York Giants,5,SOLD,cstok64
+New York Jets,6,SOLD,cstok64
+Philadelphia Eagles,5,SOLD,cstok64
+Pittsburgh Steelers,5,SOLD,sparechangebargains
+San Francisco 49ers,8,SOLD,cstok64
+Seattle Seahawks,6,SOLD,cstok64
+Tampa Bay Buccaneers,5,SOLD,sparechangebargains
+Tennessee Titans,6,SOLD,sparechangebargains
+NCAA Texas Longhorns,1,SOLD,sparechangebargains
+NCAA Notre Dame ,5,SOLD,cstok64
+NIL OTHER A-L,8,SOLD,cstok64
+NIL OTHER M-Z,6,SOLD,sparechangebargains
+NCAA Indiana Hoosiers,8,SOLD,cstok64
+NCAA Oregon Ducks,1,SOLD,sparechangebargains
+Washington Commanders,8,SOLD,cstok64

@@ -1,12 +1,11 @@
 spot,price,state,buyer
 Arizona Cardinals,18,OPEN,
 Atlanta Falcons,9,SOLD,joshmor55811
-Baltimore Ravens ,14,OPEN,
 Buffalo Bills,10.4,SOLD,aidyd
-Carolina Panthers ,12,OPEN,
+Carolina Panthers ,8.1,SOLD,chrisall52881
 Chicago Bears ,10.5,SOLD,bbbethh
 Cincinnati Bengals ,8,SOLD,bengalfan710
-Cleveland Browns ,8,OPEN,
+Cleveland Browns ,5,SOLD,joshmor55811
 Dallas Cowboys ,24,OPEN,
 Denver Broncos ,21,OPEN,
 Detroit Lions,15,OPEN,
@@ -20,16 +19,16 @@ Los Angeles Chargers,17,OPEN,
 Los Angeles Rams,18,OPEN,
 Miami Dolphins ,9,OPEN,
 Minnesota Vikings ,18,OPEN,
-New England Patriots,14,OPEN,
-New Orleans Saints ,13,OPEN,
-New York Giants ,14,OPEN,
-New York Jets,8,OPEN,
+New England Patriots,11.2,SOLD,davek1970
+New Orleans Saints ,10.4,SOLD,chrisall52881
+New York Giants ,14,SOLD,chrisall52881
+New York Jets,8,SOLD,jamiebfc
 Philadelphia Eagles ,10,SOLD,zacjl71
 Pittsburgh Steelers,18,OPEN,
 San Francisco 49ers ,12,SOLD,pandemiccardzuk
 Seattle Seahawks ,8,OPEN,
 Tampa Bay Buccaneers,14,OPEN,
-Tennessee Titans ,14,OPEN,
+Tennessee Titans ,9,SOLD,scottish_titan
 Washington Commanders ,8,OPEN,
 Alabama Crimson Tide,18,OPEN,
 BYU Cougars,11,OPEN,
@@ -38,15 +37,15 @@ Cal Golden Bears,13,OPEN,
 Miami Hurricanes,23,OPEN,
 Michigan Wolverines,18,OPEN,
 Missouri Tigers,15,OPEN,
-Notre Dame Fighting Irish,28,OPEN,
+Notre Dame Fighting Irish,16,SOLD,aidyd
 Ohio State Buckeyes,31,SOLD,jamiebfc
 Oklahoma Sooners,14,OPEN,
 Oklahome State Cowboys,10,SOLD,samdella23
 Ole Miss Rebels,30,OPEN,
-Oregon Ducks,30,OPEN,
 Penn State Nittany Lions,16,OPEN,
 Texas A&M Aggies,9.6,SOLD,aidyd
 Texas Longhorns,17,OPEN,
 USC Trojans,20,OPEN,
-All Other Schools N-Z ,24,OPEN,
-All Other Schools A-M + High School,24,OPEN,
+All Other Schools N-Z ,19.2,SOLD,davek1970
+All Other Schools A-M + High School,12,SOLD,davek1970
+Baltimore Ravens  & Oregon Ducks,25,SOLD,ellbali07

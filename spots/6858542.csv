@@ -1,151 +1,101 @@
 spot,price,state,buyer
-Tom Brady,,OPEN,
-Caleb Williams,,OPEN,
-Fernando Mendoza,,OPEN,
-Lamar Jackson,,OPEN,
-Jayden Daniels,,OPEN,
-Brock Purdy,,OPEN,
-CJ Stroud,,OPEN,
-Dak Prescott,,OPEN,
-Bryce Young,,OPEN,
-Jordan Love,,OPEN,
-Saquon Barkley,,OPEN,
-Bijan Robinson,,OPEN,
-Derrick Henry,,OPEN,
-Amon-Ra St. Brown,,OPEN,
-Arvell Reese,,OPEN,
-Brock Bowers,,OPEN,
-Jaxon Smith-Njigba,,OPEN,
-Jordyn Tyson,,OPEN,
-Rob Gronkowski,,OPEN,
-Carson Beck,,OPEN,
-Jared Goff,,OPEN,
-CeeDee Lamb,,OPEN,
-Drew Allar,,OPEN,
-KC Concepcion,,OPEN,
-Joe Flacco,,OPEN,
-Joe Milton III,,OPEN,
-Joe Montana,,OPEN,
-Joe Thomas,,OPEN,
-Joe Thuney,,OPEN,
-Joey Porter Jr.,,OPEN,
-John Elway,,OPEN,
-John Riggins,,OPEN,
-John Taylor,,OPEN,
-Jonah Coleman,,OPEN,
-Jonathan Allen,,OPEN,
-Jonathan Mingo,,OPEN,
-Jonathan Ogden,,OPEN,
-Jonathan Taylor,,OPEN,
-Jordan Addison,,OPEN,
-Jordan Mailata,,OPEN,
-Jordan Whittington,,OPEN,
-Josh Cameron,,OPEN,
-Josh Downs,,OPEN,
-Josh Gordon,,OPEN,
-Josh Hines-Allen,,OPEN,
-Josh Jacobs,,OPEN,
-Joshua Karty,,OPEN,
-Josiah Trotter,,OPEN,
-Julian Edelman,,OPEN,
-Julian Neal,,OPEN,
-Junior Colson,,OPEN,
-Justin Herbert,,OPEN,
-Justin Joly,,OPEN,
-Juwan Johnson,,OPEN,
-K'Lavon Chaisson,,OPEN,
-Kadyn Proctor,,OPEN,
-Kaelon Black,,OPEN,
-Kaleb Johnson,,OPEN,
-Kam Chancellor,,OPEN,
-Kamari Lassiter,,OPEN,
-Kamren Kinchens,,OPEN,
-Kayden McDonald,,OPEN,
-Kayshon Boutte,,OPEN,
-Kaytron Allen,,OPEN,
-Keith Abney II,,OPEN,
-Keldric Faulk,,OPEN,
-Kendrick Law,,OPEN,
-Kenneth Gainwell,,OPEN,
-Kenneth Grant,,OPEN,
-Kenneth Walker III,,OPEN,
-Kenny Clark,,OPEN,
-Kenyon Sadiq,,OPEN,
-Keon Coleman,,OPEN,
-Kevin Coleman Jr.,,OPEN,
-Kevin Winston Jr.,,OPEN,
-Keylan Rutledge,,OPEN,
-Khalil Mack,,OPEN,
-Khalil Shakir,,OPEN,
-Kirk Cousins,,OPEN,
-Kobie Turner,,OPEN,
-Kool-Aid McKinstry,,OPEN,
-Kris Jenkins,,OPEN,
-Kurt Warner,,OPEN,
-Kyle Hamilton,,OPEN,
-Kyle Juszczyk,,OPEN,
-Kyle Monangai,,OPEN,
-Kyle Pitts Sr.,,OPEN,
-Kyle Williams,,OPEN,
-Kyler Murray,,OPEN,
-Kyren Williams,,OPEN,
-Ladd McConkey,,OPEN,
-Laiatu Latu,,OPEN,
-Laremy Tunsil,,OPEN,
-Larry Fitzgerald,,OPEN,
-Lawrence Taylor,,OPEN,
-Lee Hunter,,OPEN,
-LeRoy Butler,,OPEN,
-LeSean McCoy,,OPEN,
-Lukas Van Ness,,OPEN,
-Luke Kuechly,,OPEN,
-Luke McCaffrey,,OPEN,
-Luke Musgrave,,OPEN,
-Luke Schoonmaker,,OPEN,
-Luther Burden III,,OPEN,
-Mack Hollins,,OPEN,
-Malachi Fields,,OPEN,
-Malachi Lawrence,,OPEN,
-Malcolm Smith,,OPEN,
-Malik Nabers,,OPEN,
-Malik Washington,,OPEN,
-Malik Willis,,OPEN,
-Mansoor Delane,,OPEN,
-Marist Liufau,,OPEN,
-Mark Andrews,,OPEN,
-Marlin Klein,,OPEN,
-MarShawn Lloyd,,OPEN,
-Marshawn Lynch,,OPEN,
-Marvin Harrison Jr.,,OPEN,
-Marvin Mims Jr.,,OPEN,
-Mason Graham,,OPEN,
-Mason Taylor,,OPEN,
-Matthew Golden,,OPEN,
-Maurice Jones-Drew,,OPEN,
-Max Klare,,OPEN,
-Maxx Crosby,,OPEN,
-Micah Parsons,,OPEN,
-Michael Irvin,,OPEN,
-Michael Mayer,,OPEN,
-Michael Penix Jr.,,OPEN,
-Michael Pittman Jr.,,OPEN,
-Michael Strahan,,OPEN,
-Michael Vick,,OPEN,
-Michael Wilson,,OPEN,
-Mike Alstott,,OPEN,
-Mike Evans,,OPEN,
-Mike Sainristil,,OPEN,
-Mike Singletary,,OPEN,
-Mike Washington Jr.,,OPEN,
-Minkah Fitzpatrick,,OPEN,
-Montez Sweat,,OPEN,
-Nakobe Dean,,OPEN,
-Nate Boerkircher,,OPEN,
-Nate Wiggins,,OPEN,
-Nick Bolton,,OPEN,
-Nick Bosa,,OPEN,
-Nick Emmanwori,,OPEN,
-Nick Singleton,,OPEN,
-Nico Collins,,OPEN,
-Nik Bonitto,,OPEN,
-Olamide Zaccheaus,,OPEN,
+Caleb Williams,7,SOLD,gnomeking24
+Bryce Young,8,SOLD,scarr73
+Jordan Love,8,SOLD,happyvalleyripper
+Saquon Barkley,8,SOLD,cimseb
+Bijan Robinson,8,SOLD,ajblais09
+Brock Bowers,7,SOLD,koachk60
+Jordyn Tyson,8,SOLD,mr2three
+Jared Goff,7,SOLD,happyvalleyripper
+CeeDee Lamb,7,SOLD,jshytle18
+Drew Allar,8,SOLD,meekobla
+KC Concepcion,11,SOLD,cimseb
+Joe Flacco,14,SOLD,scarr73
+Jonathan Allen,7,SOLD,_jellycollects_
+Jordan Mailata,8,SOLD,jakefis
+Jordan Whittington,5,SOLD,bigfootforthedub
+Josh Downs,7,SOLD,jamoran008
+Justin Herbert,7,SOLD,scarr73
+Kaleb Johnson,6,SOLD,cimseb
+Kamari Lassiter,7,SOLD,cimseb
+Keith Abney II,7,SOLD,koachk60
+Keldric Faulk,6,SOLD,koachk60
+Kenneth Gainwell,7,SOLD,trinkettrav88
+Kenneth Grant,7,SOLD,thenewstandard23
+Kenneth Walker III,14,SOLD,cimseb
+Keon Coleman,7,SOLD,justright024
+Kevin Coleman Jr.,8,SOLD,mr2three
+Kevin Winston Jr.,10,SOLD,mr2three
+Kobie Turner,6,SOLD,cimseb
+Kool-Aid McKinstry,7,SOLD,happyvalleyripper
+Kurt Warner,7,SOLD,koachk60
+Kyle Monangai,8,SOLD,justright024
+Kyle Williams,11,SOLD,218cardsco
+Kyler Murray,7,SOLD,koachk60
+Lawrence Taylor,8,SOLD,karenrod7717
+LeRoy Butler,8,SOLD,happyvalleyripper
+Lukas Van Ness,11,SOLD,jamoran008
+Luke Kuechly,8,SOLD,gnomeking24
+Malachi Fields,6,SOLD,koachk60
+Malachi Lawrence,8,SOLD,jamoran008
+Malik Willis,7,SOLD,koachk60
+Mark Andrews,7,SOLD,koachk60
+Marshawn Lynch,8,SOLD,happyvalleyripper
+Mason Graham,10,SOLD,happyvalleyripper
+Matthew Golden,5,SOLD,mitchramsdell3
+Maurice Jones-Drew,9,SOLD,karenrod7717
+Maxx Crosby,6,SOLD,sierra_hotel_cardz
+Michael Strahan,6,SOLD,jakefis
+Mike Sainristil,8,SOLD,cimseb
+Mike Singletary,8,SOLD,meekobla
+Montez Sweat,7,SOLD,jshytle18
+Nakobe Dean,8,SOLD,karenrod7717
+Nate Boerkircher,7,SOLD,koachk60
+Nate Wiggins,8,SOLD,ajblais09
+Nick Bolton,8,SOLD,scarr73
+Nick Emmanwori,8,SOLD,meekobla
+Theo Johnson,6,SOLD,justright024
+Roquan Smith,6,SOLD,mitchramsdell3
+Tony Romo,6,SOLD,mitchramsdell3
+Uchenna Nwosu,7,SOLD,justright024
+Quentin Johnston,7,SOLD,cimseb
+Taylen Green,8,SOLD,happyvalleyripper
+#17,8,SOLD,drewbor19884
+Talanoa Hufanga,6,SOLD,bigfootforthedub
+Quinn Ewers,9,SOLD,happyvalleyripper
+T.J. Parker,8,SOLD,scarr73
+Terrell Davis,8,SOLD,scarr73
+Taysom Hill,8,SOLD,happyvalleyripper
+Reggie Wayne,11,SOLD,happyvalleyripper
+Tez Johnson,7,SOLD,jshytle18
+Skyler Bell,8,SOLD,meekobla
+Tacario Davis,8,SOLD,ajblais09
+Travis Etienne Jr.,13,SOLD,meekobla
+Travis Hunter,10,SOLD,mr2three
+Rueben Bain Jr.,9,SOLD,meekobla
+Terrell Suggs,8,SOLD,mr2three
+Trey Benson,7,SOLD,thenewstandard23
+Tyler Warren,8,SOLD,meekobla
+Woody Marks,9,SOLD,mr2three
+Sam Roush,7,SOLD,mr2three
+Tyjae Spears,8,SOLD,mcmoose574
+Travis Kelce,7,SOLD,koachk60
+Rod Woodson,10,SOLD,mr2three
+Ricky Pearsall,5,SOLD,koachk60
+Quinn Meinerz,11,SOLD,cimseb
+Ollie Gordon II,8,SOLD,mr2three
+Will Reichard,7,SOLD,koachk60
+William Perry,6,SOLD,karenrod7717
+Rashid Shaheed,7,SOLD,jamoran008
+Pat Tillman,7,SOLD,jamoran008
+Trey McBride,8,SOLD,jamoran008
+Sean Taylor,8,SOLD,jamoran008
+Reed Blankenship,8,SOLD,jamoran008
+Tony Boselli,11,SOLD,jamoran008
+Tyson Bagent,8,SOLD,jamoran008
+Zachariah Branch,6,SOLD,jakefis
+Omar Cooper Jr.,7,SOLD,cimseb
+Travon Walker,5,SOLD,trinkettrav88
+Rhamondre Stevenson,6,SOLD,koachk60
+Thurman Thomas,10,SOLD,koachk60
+#100,1,OPEN,

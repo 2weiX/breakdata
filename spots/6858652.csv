@@ -1,55 +1,49 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Alabama,,OPEN,
-BYU,,OPEN,
-CAL,,OPEN,
-Florida Gators,,OPEN,
-Georgia,,OPEN,
-Indiana,,OPEN,
-Kentucky,,OPEN,
-LSU,,OPEN,
-Miami,,OPEN,
-Michigan,,OPEN,
-Miss State,,OPEN,
-Notre Dame,,OPEN,
-Oklahoma,,OPEN,
-Oklahoma State,,OPEN,
-Ole Miss,,OPEN,
-Oregon,,OPEN,
-Texas,,OPEN,
-Texas A&M,,OPEN,
-USC,,OPEN,
-Vanderbilt,,OPEN,
-Washington,,OPEN,
-All Other Colleges,,OPEN,
+Arizona Cardinals,7,SOLD,kevinrzo67853
+Atlanta Falcons,8,SOLD,edwingua
+Carolina Panthers,3,SOLD,jamiecan55012
+Chicago Bears,6,SOLD,edwingua
+Cincinnati Bengals,5,SOLD,bsimonds782
+Cleveland Browns,4,SOLD,kevinrzo67853
+Dallas Cowboys,2,SOLD,bsimonds782
+Denver Broncos,3,SOLD,big_coolie
+Detroit Lions,6,SOLD,big_coolie
+Houston Texans,3,SOLD,dpetty22
+Kansas City Chiefs,7,SOLD,dericktur82953
+Las Vegas Raiders,2,SOLD,kevinrzo67853
+Los Angeles Chargers,9,SOLD,jamiecan55012
+Miami Dolphins,8,SOLD,kevinrzo67853
+Minnesota Vikings,10,SOLD,akroyal
+New England Patriots,8,SOLD,kevinrzo67853
+New Orleans Saints,1,SOLD,big_coolie
+New York Giants,3,SOLD,kevinrzo67853
+Philadelphia Eagles,4,SOLD,jsmithers1212
+San Francisco 49ers,5,SOLD,big_coolie
+Tampa Bay Buccaneers,4,SOLD,kevinrzo67853
+Tennessee Titans,5,SOLD,kevinrzo67853
+Alabama,7,SOLD,edwingua
+BYU,10,SOLD,akroyal
+CAL,5,SOLD,kevinrzo67853
+Florida Gators,7,SOLD,rioeduardo91063
+Georgia,3,SOLD,bsimonds782
+Indiana,9,SOLD,edwingua
+Notre Dame,4,SOLD,kevinrzo67853
+Oklahoma,5,SOLD,big_coolie
+Oklahoma State,5,SOLD,kevinrzo67853
+Ole Miss,6,SOLD,bsimonds782
+Texas,14,SOLD,edwingua
+USC,5,SOLD,kevinrzo67853
+Washington,4,SOLD,bsimonds782
+All Other Colleges,1,SOLD,big_coolie
+Tradeback,3,SOLD,kevinrzo67853
+#15,6,SOLD,rioeduardo91063
+"Miss State, Vanderbilt",15,SOLD,big_coolie
+"Buffalo Bills, Kentucky",15,SOLD,big_coolie
+"Seattle Seahawks, Miami",14,SOLD,ygfpicks
+"Baltimore Ravens, Pittsburgh Steelers",15,SOLD,j_street_83
+"Michigan, Oregon",15,SOLD,markwats1234
+"Indianapolis Colts, Texas A&M",18,SOLD,braybbr
+"Jacksonville Jaguars, LSU",14,SOLD,markwats1234
+Tradeback,5,SOLD,kevinrzo67853
+"New York Jets, Washington Commanders",17,SOLD,edwingua
+"Green Bay Packers, Los Angeles Rams",18,SOLD,edwingua

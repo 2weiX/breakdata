@@ -1,44 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-FBS INDEPENDENT,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-SEC,,OPEN,
-CONF USA,,OPEN,
-MOUNTAIN WEST,,OPEN,
-ACC,,OPEN,
-AMERICAN,,OPEN,
-MAC + JACKSON ST,,OPEN,
-SUN BELT,,OPEN,
-PAC 12,,OPEN,
+Atlanta Falcons,16,SOLD,whoisyourcaddie
+Baltimore Ravens,20,SOLD,kayehawk21
+Buffalo Bills,26,SOLD,jeandav1424
+Carolina Panthers,18,SOLD,bentetz
+Cincinnati Bengals,42,SOLD,michaelaus8787
+Cleveland Browns,23,SOLD,luckylloyd07
+Green Bay Packers,12,SOLD,jeandav1424
+Houston Texans,11,SOLD,tylercar8
+Indianapolis Colts,11,SOLD,whoisyourcaddie
+Los Angeles Chargers,17,SOLD,snad1
+Los Angeles Rams,16,SOLD,snad1
+New Orleans Saints,18,SOLD,jeandav1424
+New York Giants,18,SOLD,snad1
+Pittsburgh Steelers,11,SOLD,whoisyourcaddie
+San Francisco 49ers,18,SOLD,michaelaus8787
+Tennessee Titans,15,SOLD,whoisyourcaddie
+Washington Commanders,23,SOLD,michaelaus8787
+MAC + JACKSON ST,16,SOLD,snad1
+PAC 12,27,SOLD,michaelaus8787
+"Arizona Cardinals, Las Vegas Raiders",47,SOLD,whoisyourcaddie
+#3,27,SOLD,wyattsow
+"New England Patriots, SEC",26,SOLD,whoisyourcaddie
+"Seattle Seahawks, BIG 12",32,SOLD,whoisyourcaddie
+#24,39,SOLD,luckylloyd07

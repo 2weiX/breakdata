@@ -1,6 +1,6 @@
 spot,price,state,buyer
-Spot 1,9,OPEN,
-Spot 2,9,OPEN,
+Spot 1,9,SOLD,bokeeh
+Spot 2,9,SOLD,brayce90
 Spot 3,9,OPEN,
 Spot 4,9,SOLD,tpsbmp93821
 Spot 5,9,OPEN,
@@ -9,13 +9,13 @@ Spot 7,9,OPEN,
 Spot 8,9,SOLD,jhl83
 Spot 9,9,OPEN,
 Spot 10,9,SOLD,brayce90
-Spot 11,9,OPEN,
+Spot 11,9,SOLD,helrix_collectors
 Spot 12,9,SOLD,smowhat
 Spot 13,9,SOLD,smowhat
 Spot 14,9,OPEN,
 Spot 15,9,SOLD,enragefrandi
 Spot 16,9,OPEN,
-Spot 17,9,OPEN,
+Spot 17,7.2,SOLD,smowhat
 Spot 18,9,OPEN,
 Spot 19,9,OPEN,
 Spot 20,9,OPEN,

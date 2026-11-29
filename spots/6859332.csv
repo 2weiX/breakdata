@@ -1,17 +1,93 @@
 spot,price,state,buyer
 C7,13,SOLD,motherclucker512
-New England Patriots,8.8,SOLD,tayarob123
+New England Patriots,1,SOLD,travfull512
 C2,19,SOLD,tayarob123
 #4,10,SOLD,scottcarp
 Kansas City Chiefs,9,SOLD,scottcarp
 C8,10,SOLD,scottcarp
-#7,13,SOLD,tayarob123
 Philadelphia Eagles,7,SOLD,scottcarp
 Buffalo Bills,5,SOLD,tayarob123
 #10,11,SOLD,motherclucker512
 #11,8,SOLD,scottcarp
 #12,7.65,SOLD,scottcarp
 #13,11.7,SOLD,scottcarp
-Las Vegas Raiders,11,SOLD,motherclucker512
-Indianapolis Colts,10,SOLD,scottcarp
+Las Vegas Raiders,11,SOLD,tayarob123
+Indianapolis Colts,2,SOLD,tayarob123
 #16,17,SOLD,tayarob123
+#2,8.8,SOLD,tayarob123
+C1,13,SOLD,tayarob123
+#14,11,SOLD,motherclucker512
+#15,10,SOLD,scottcarp
+#17,11,SOLD,jshep007
+#18,13,SOLD,scottcarp
+C6,11,SOLD,jshep007
+Chicago Bears,11,SOLD,jshep007
+#21,10,SOLD,scottcarp
+Seattle Seahawks,7.5,SOLD,scottcarp
+C5,11,SOLD,scottcarp
+#24,13,SOLD,jshep007
+#25,11,SOLD,travfull512
+Minnesota Vikings,11,SOLD,travfull512
+#27,13,SOLD,tayarob123
+Green Bay Packers,11,SOLD,motherclucker512
+Baltimore Ravens,13,SOLD,jshep007
+#30,12,SOLD,brandonjor55939
+New York Giants,11,SOLD,motherclucker512
+Denver Broncos,11,SOLD,brandonjor55939
+#33,11,SOLD,travfull512
+#34,13,SOLD,tayarob123
+Jacksonville Jaguars,4,SOLD,jshep007
+#36,10,SOLD,scottcarp
+#37,10,SOLD,scottcarp
+#38,11,SOLD,tayarob123
+#39,11,SOLD,travfull512
+#40,10,SOLD,travfull512
+#41,11,SOLD,travfull512
+#42,10,SOLD,scottcarp
+#43,10,SOLD,scottcarp
+#44,10,SOLD,scottcarp
+#45,14,SOLD,scottcarp
+#46,11,SOLD,motherclucker512
+#48,15,SOLD,scottcarp
+#49,13,SOLD,scottcarp
+#50,7,SOLD,motherclucker512
+C3,8,SOLD,scottcarp
+Houston Texans,11,SOLD,motherclucker512
+#53,7,SOLD,scottcarp
+#54,9,SOLD,scottcarp
+#55,5,SOLD,tayarob123
+#56,7,SOLD,scottcarp
+#57,7,SOLD,scottcarp
+#58,8,SOLD,scottcarp
+#59,9,SOLD,scottcarp
+#60,8,SOLD,scottcarp
+#61,12,SOLD,scottcarp
+#62,8,SOLD,scottcarp
+#63,6.3,SOLD,scottcarp
+#64,5,SOLD,tayarob123
+#65,6,SOLD,tayarob123
+#66,5,SOLD,tayarob123
+#67,1,SOLD,travfull512
+#68,3,SOLD,travfull512
+Los Angeles Rams,6,SOLD,travfull512
+#70,8,SOLD,scottcarp
+#71,7,SOLD,tayarob123
+#72,7,SOLD,scottcarp
+#73,4,SOLD,tayarob123
+Pittsburgh Steelers,4,SOLD,tayarob123
+C4,2.7,SOLD,travfull512
+Cincinnati Bengals,4,SOLD,scottcarp
+Atlanta Falcons,3,SOLD,tayarob123
+Dallas Cowboys,3,SOLD,scottcarp
+Carolina Panthers,3,SOLD,scottcarp
+New York Jets,3,SOLD,scottcarp
+New Orleans Saints,4,SOLD,scottcarp
+San Francisco 49ers,2,SOLD,tayarob123
+Washington Commanders,2,SOLD,travfull512
+Miami Dolphins,2,SOLD,tayarob123
+Tampa Bay Buccaneers,2,SOLD,travfull512
+Arizona Cardinals,1,SOLD,tayarob123
+Los Angeles Chargers,2,SOLD,tayarob123
+Tennessee Titans,1,SOLD,travfull512
+Detroit Lions,1,SOLD,travfull512
+Cleveland Browns,1,SOLD,tayarob123

@@ -1,51 +1,50 @@
 spot,price,state,buyer
-Alabama,39,OPEN,
+Alabama,32,SOLD,jmc50917
 "Rest of Big12: Arizona, Colorado, Houston, Kansas, UCF",15,SOLD,mcktravis
 Arizona State,41,SOLD,itsjt123
 Arkansas,2,SOLD,mcktravis
 Auburn,12,SOLD,beckylh75225
-Baylor,15,OPEN,
-Boise State,15,OPEN,
-"Rest of ACC: Boston College, UNC, Pitt, Stanford, Syracuse, Virginia, Virginia Tech",25,OPEN,
+Baylor,5,SOLD,mcktravis
+"Rest of ACC: Boston College, UNC, Pitt, Stanford, Syracuse, Virginia, Virginia Tech",12,SOLD,abdawg369
 BYU,22,OPEN,
-Cincinnati,19,OPEN,
+Cincinnati,5,SOLD,abdawg369
 Clemson,12,SOLD,andymck76462
 "AAC, MAC, CUSA, Sun belt",31,SOLD,jbm33
 "Oklahoma state, WVU, and Rest of Mountain West: Colorado State; Hawaii; San Diego State",15,SOLD,dbtitletowncards
 Duke,47,OPEN,
-Florida,42,OPEN,
-Georgia,44,OPEN,
+Florida,29,SOLD,jmc50917
+Georgia,44,SOLD,lahomie
 Georgia Tech,2,SOLD,dbtitletowncards
-Illinois,16,OPEN,
-Indiana,75,OPEN,
+Illinois,6,SOLD,jmc50917
+Indiana,59,SOLD,jmc50917
 "Rest of Big Ten: Iowa; Maryland; Nebraska, Northwestern, Rutgers, UCLA",10.2,SOLD,weems86
 Iowa State,1,SOLD,hobottnews
 Kansas State,21,OPEN,
-Kentucky,12,OPEN,
+Kentucky,2,SOLD,dbtitletowncards
 Louisville,7,SOLD,hobottnews
-LSU,37,OPEN,
+LSU,22,SOLD,westvalley_cards
 Miami,37,OPEN,
-Michigan,26,OPEN,
-Michigan State,19,OPEN,
+Michigan,13,SOLD,livi1321
 Minnesota,22,OPEN,
 Mississippi State,11,SOLD,andrewslater67
 Missouri,15,SOLD,dbtitletowncards
 Notre Dame,23,SOLD,junkwaxnostalgic
-Ohio State,19,OPEN,
+Ohio State,2,SOLD,abdawg369
 Oklahoma,25,SOLD,jw25721
-Ole Miss,34,OPEN,
-Oregon,37,OPEN,
-Oregon State,12,OPEN,
+Ole Miss,34,SOLD,cquick90
+Oregon,37,SOLD,tyesharpes
+Oregon State,1,SOLD,dbtitletowncards
 Penn State,15,SOLD,mcktravis
 SMU,28,OPEN,
 South Carolina,36,SOLD,jbm33
-TCU,17,OPEN,
+TCU,9,SOLD,andymck76462
 Tennessee,23,SOLD,lahomie
 Texas,23.2,SOLD,brettc27
 Texas A&M,38,OPEN,
-Texas Tech,22,OPEN,
-USC,21,OPEN,
+Texas Tech,9,SOLD,lahomie
+USC,15,SOLD,andrewslater67
 Utah,34,SOLD,lahomie
-Vanderbilt,19,OPEN,
-Washington,43,OPEN,
-Wisconsin,12,OPEN,
+Vanderbilt,9,SOLD,jmc50917
+Washington,29,SOLD,jmc50917
+Wisconsin,1,SOLD,dbtitletowncards
+Boise State & Mich St.,15,SOLD,mcktravis

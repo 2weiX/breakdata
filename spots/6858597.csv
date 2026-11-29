@@ -1,33 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,7,SOLD,oldintheway
+Atlanta Falcons,8,SOLD,harhus65545
+Baltimore Ravens,7,SOLD,harhus65545
+Buffalo Bills,7,SOLD,harhus65545
+Carolina Panthers,5,SOLD,zstet0925
+Chicago Bears,7,SOLD,kevinlopez7718
+Cincinnati Bengals,9,SOLD,zstet0925
+Cleveland Browns,7,SOLD,tyjames7896
+Dallas Cowboys,7,SOLD,harhus65545
+Denver Broncos,5,SOLD,zstet0925
+Detroit Lions,6,SOLD,swanz810
+Green Bay Packers,5,SOLD,oldintheway
+Houston Texans,7,SOLD,tyjames7896
+Indianapolis Colts,5,SOLD,swanz810
+Jacksonville Jaguars,5,SOLD,thisoldchap
+Kansas City Chiefs,5,SOLD,zstet0925
+Las Vegas Raiders,6,SOLD,zstet0925
+Los Angeles Chargers,7,SOLD,zstet0925
+Los Angeles Rams,6,SOLD,thisoldchap
+Miami Dolphins,5,SOLD,zstet0925
+Minnesota Vikings,6,SOLD,zstet0925
+New England Patriots,9,SOLD,harhus65545
+New Orleans Saints,7,SOLD,tyjames7896
+New York Giants,9,SOLD,harhus65545
+New York Jets,4,SOLD,oldintheway
+Philadelphia Eagles,7,SOLD,oldintheway
+Pittsburgh Steelers,8,SOLD,kevinlopez7718
+San Francisco 49ers,7,SOLD,tyjames7896
+Seattle Seahawks,10,SOLD,zstet0925
+Tampa Bay Buccaneers,8,SOLD,harhus65545
+Tennessee Titans,10,SOLD,harhus65545
+Washington Commanders,7,SOLD,zstet0925
+SEC,26,SOLD,chrislee2026
+BIG 10,26,SOLD,chrislee2026
+INDEPENDENT,14,SOLD,thisoldchap
+BIG 12,15,SOLD,timlam44111
+ACC,11,SOLD,chrislee2026

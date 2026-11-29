@@ -1,55 +1,24 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Alabama,,OPEN,
-BYU,,OPEN,
-CAL,,OPEN,
-Florida Gators,,OPEN,
-Georgia,,OPEN,
-Indiana,,OPEN,
-Kentucky,,OPEN,
-LSU,,OPEN,
-Miami,,OPEN,
-Michigan,,OPEN,
-Miss State,,OPEN,
-Notre Dame,,OPEN,
-Oklahoma,,OPEN,
-Oklahoma State,,OPEN,
-Ole Miss,,OPEN,
-Oregon,,OPEN,
-Texas,,OPEN,
-Texas A&M,,OPEN,
-USC,,OPEN,
-Vanderbilt,,OPEN,
-Washington,,OPEN,
-All Other Colleges,,OPEN,
+Atlanta Falcons,6,SOLD,pamasue
+Baltimore Ravens,7,SOLD,condev
+Chicago Bears,6,SOLD,jsmithers1212
+Los Angeles Rams,6,SOLD,jsmithers1212
+Miami Dolphins,6,SOLD,jsmithers1212
+New Orleans Saints,7,SOLD,pokey2527
+New York Giants,10,SOLD,j_street_83
+New York Jets,3,SOLD,j_street_83
+San Francisco 49ers,7,SOLD,jsmithers1212
+Tampa Bay Buccaneers,8,SOLD,pokey2527
+Tennessee Titans,7,SOLD,pokey2527
+Florida Gators,6,SOLD,pokey2527
+Michigan,3,SOLD,j_street_83
+Miss State,21,SOLD,condev
+Notre Dame,5,SOLD,pokey2527
+Oklahoma State,6,SOLD,pokey2527
+Ole Miss,9,SOLD,pokey2527
+Oregon,3,SOLD,j_street_83
+Texas A&M,5,SOLD,pokey2527
+USC,7,SOLD,pokey2527
+Tradeback,6,SOLD,pokey2527
+Tradeback,8,SOLD,jsmithers1212
+"Dallas Cowboys, Pittsburgh Steelers",22,SOLD,condev

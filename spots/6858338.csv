@@ -1,33 +1,20 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,5,SOLD,daddydaddykins
+Carolina Panthers,4,SOLD,daddydaddykins
+Kansas City Chiefs,4,SOLD,daddydaddykins
+Los Angeles Rams,6,SOLD,sparkyrips
+New England Patriots,4,SOLD,daddydaddykins
+Seattle Seahawks,3,SOLD,daddydaddykins
+"Cleveland Browns, New York Giants",7,SOLD,daddydaddykins
+"Philadelphia Eagles, Tennessee Titans",7,SOLD,daddydaddykins
+"Dallas Cowboys, Los Angeles Chargers",7,SOLD,daddydaddykins
+"Detroit Lions, Las Vegas Raiders",11,SOLD,daddydaddykins
+"New York Jets, San Francisco 49ers",11,SOLD,daddydaddykins
+"Minnesota Vikings, Washington Commanders",9,SOLD,daddydaddykins
+"Denver Broncos, Green Bay Packers",10,SOLD,daddydaddykins
+"Buffalo Bills, Cincinnati Bengals",10,SOLD,sparkyrips
+"New Orleans Saints, Tampa Bay Buccaneers",10,SOLD,sparkyrips
+"Baltimore Ravens, Houston Texans",7,SOLD,daddydaddykins
+"Chicago Bears, Jacksonville Jaguars",9,SOLD,daddydaddykins
+"Indianapolis Colts, Pittsburgh Steelers",8,SOLD,matth367
+"Atlanta Falcons, Miami Dolphins",6,SOLD,sparkyrips
