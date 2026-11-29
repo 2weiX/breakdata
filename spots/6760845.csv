@@ -1,4 +1,5 @@
 spot,price,state,buyer
+Arizona Cardinals & Texas Longhorns,80,SOLD,uksammo
 Atlanta Falcons,39,OPEN,
 Baltimore Ravens ,30,SOLD,levarias
 Buffalo Bills,39,SOLD,aidyd
@@ -12,23 +13,20 @@ Detroit Lions,45,OPEN,
 Green Bay Packers ,54,OPEN,
 Houston Texans ,24,OPEN,
 Indianapolis Colts,54,OPEN,
-Jacksonville Jaguars,24,OPEN,
-Kansas City Chiefs ,27,OPEN,
-Las Vegas Raiders ,42,OPEN,
+Jacksonville Jaguars,18,SOLD,tartanteal
+"Kansas City Chiefs, Las Vegas Raiders, Los Angeles Rams, New England Patriots",125,SOLD,guymac15179
 Los Angeles Chargers,51,OPEN,
-Los Angeles Rams,54,OPEN,
 Miami Dolphins ,27,SOLD,richardbubblebudden
 Minnesota Vikings ,54,OPEN,
-New England Patriots,42,OPEN,
-New Orleans Saints ,39,OPEN,
+New Orleans Saints ,30,SOLD,who_dat_uk
 New York Giants ,42,OPEN,
 New York Jets,24,SOLD,jamiebfc
-Philadelphia Eagles ,30,OPEN,
+Philadelphia Eagles ,22,SOLD,tommytom53673
 Pittsburgh Steelers,54,OPEN,
 San Francisco 49ers ,45,OPEN,
 Seattle Seahawks ,24,OPEN,
-Tampa Bay Buccaneers,42,OPEN,
-Tennessee Titans ,42,OPEN,
+Tampa Bay Buccaneers,30,SOLD,guymac15179
+Tennessee Titans ,30,SOLD,scottish_titan
 Washington Commanders ,25,SOLD,caseycarlow
 Alabama Crimson Tide,54,OPEN,
 BYU Cougars,33,OPEN,
@@ -44,7 +42,7 @@ Washington Huskies,12,OPEN,
 Notre Dame Fighting Irish,84,OPEN,
 Ohio State Buckeyes,66,SOLD,mazimux
 Oklahoma Sooners,42,OPEN,
-Oklahome State Cowboys,45,OPEN,
+Oklahome State Cowboys,36,SOLD,thundahhhcardzzz
 Ole Miss Rebels,90,OPEN,
 Oregon Ducks,90,OPEN,
 Penn State Nittany Lions,48,OPEN,
@@ -54,15 +52,13 @@ Arkansas Razorbacks,10,OPEN,
 Clemson Tigers,10,SOLD,jamiebfc
 Florida State Seminoles,10,OPEN,
 Houston Cougars,10,OPEN,
-Illinois Fighting Illini,10,OPEN,
+Illinois Fighting Illini & Montana State Bobcats,15,SOLD,bannisterboy380
 Kansas State Wildcats,10,SOLD,jamiebfc
 Kentucky Wildcats,8,SOLD,aidyd
 Michigan State Spartans,10,OPEN,
-Montana State Bobcats,10,OPEN,
 Rutgers Scarlet Knights,10,OPEN,
 SMU Mustangs,10,OPEN,
 South Carolina Gamecocks,10,OPEN,
 Stanford Cardinal,10,OPEN,
 Tennessee Volunteers,10,SOLD,bannisterboy380
 Texas Tech Red Raiders,10,OPEN,
-Arizona Cardinals & Texas Longhorns,80,SOLD,uksammo

@@ -1,5 +1,5 @@
 spot,price,state,buyer
-#1,40,SOLD,fire5806
+TRADE SPOT,40,SOLD,fire5806
 BOX 2,54,SOLD,fire5806
 CHASER 2,50,SOLD,fire5806
 Tampa Bay Buccaneers,46,SOLD,fire5806
@@ -21,11 +21,11 @@ CHASER 6,62,SOLD,kevcox
 CHASER 1,72,SOLD,benben96094
 CHASER 10,85,SOLD,benben96094
 Buffalo Bills,46,SOLD,nathanhal57660
-#23,47,SOLD,kevcox
+TRADE SPOT,47,SOLD,kevcox
 BOX 7,53,SOLD,fire5806
 Indianapolis Colts,56,SOLD,jhzy91
 Baltimore Ravens,41,SOLD,kevcox
-#27,45,SOLD,kevcox
+TRADE SPOT,45,SOLD,kevcox
 CHASER 4,41,SOLD,friendswood_card_shop
 Seattle Seahawks,49,SOLD,kevcox
 CHASER 9,50,SOLD,friendswood_card_shop
@@ -33,7 +33,7 @@ CHASER 12,55,SOLD,josephpai60857
 CHASER 7,54,SOLD,josephpai60857
 Cleveland Browns,51,SOLD,fire5806
 BOX 3,51,SOLD,kevcox
-#35,62,SOLD,josephpai60857
+TRADE SPOT,62,SOLD,josephpai60857
 Miami Dolphins,68,SOLD,fire5806
 BOX 4,71,SOLD,josephpai60857
 Carolina Panthers,65,SOLD,rjsportsbreakz
@@ -45,4 +45,5 @@ Denver Broncos,56,SOLD,chitown2334
 Tennessee Titans,49,SOLD,fire5806
 CHASER 5,50,SOLD,josephpai60857
 New York Jets,34,SOLD,fire5806
-#47,1,OPEN,
+BOX 6,56,SOLD,josephpai60857
+Washington Commanders,33,SOLD,mikewig93758

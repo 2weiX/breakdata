@@ -2,7 +2,7 @@ spot,price,state,buyer
 Las Vegas Raiders,22,SOLD,dennispas1997
 Buffalo Bills,7,SOLD,dennispas1997
 #3,21,SOLD,dennispas1997
-Seattle Seahawks,32,SOLD,joshuamau59914
+"Carolina Panthers, New York Jets, Seattle Seahawks",32,SOLD,joshuamau59914
 Atlanta Falcons,30,SOLD,dennispas1997
 Houston Texans,28,SOLD,joshuamau59914
 Los Angeles Chargers,27,SOLD,joshuamau59914
@@ -16,4 +16,20 @@ Jacksonville Jaguars,29,SOLD,benryther
 Los Angeles Rams,37,SOLD,joshuamau59914
 Chicago Bears,29,SOLD,benryther
 Denver Broncos,29,SOLD,dennispas1997
-#18,1,OPEN,
+Dallas Cowboys,26,SOLD,dakau808
+Kansas City Chiefs,29,SOLD,joshuamau59914
+Minnesota Vikings,20,SOLD,dakau808
+Washington Commanders,19,SOLD,benryther
+Indianapolis Colts,13,SOLD,ael440
+Green Bay Packers,24,SOLD,tyshakal
+San Francisco 49ers,25,SOLD,kylebes51195
+#25,24,SOLD,joshuamau59914
+Detroit Lions,25,SOLD,benryther
+Tampa Bay Buccaneers,24,SOLD,ael440
+Philadelphia Eagles,20,SOLD,basecards4days
+New Orleans Saints,18,SOLD,bubba253
+New York Giants,19,SOLD,istayhigh420
+Miami Dolphins,19,SOLD,dakau808
+Baltimore Ravens,17,SOLD,tyshakal
+Tennessee Titans,15,SOLD,ael440
+MISC,57,SOLD,benryther

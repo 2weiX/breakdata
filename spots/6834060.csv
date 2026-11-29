@@ -1,0 +1,10 @@
+spot,price,state,buyer
+Cleveland Browns,10,SOLD,jacket_36
+New Orleans Saints,12,SOLD,jacket_36
+New York Jets,8,SOLD,kevgriff
+Denver Broncos,8,SOLD,cardiac_kimbo
+Arizona Cardinals,12,SOLD,cardiac_kimbo
+Tennessee Titans,8,SOLD,edgarflo209
+"Baltimore Ravens, Buffalo Bills, Cincinnati Bengals, Las Vegas Raiders",37,SOLD,double_g_21
+"Green Bay Packers, New England Patriots, New York Giants",30,SOLD,kevgriff
+#9,1,OPEN,

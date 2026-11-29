@@ -1,44 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-FBS INDEPENDENT,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-SEC,,OPEN,
-CONF USA,,OPEN,
-MOUNTAIN WEST,,OPEN,
-ACC,,OPEN,
-AMERICAN,,OPEN,
-MAC + JACKSON ST,,OPEN,
-SUN BELT,,OPEN,
-PAC 12,,OPEN,
+Tennessee Titans,13,SOLD,randrsportscards
+Cincinnati Bengals,13,SOLD,randrsportscards
+ACC,13,SOLD,randrsportscards
+Dallas Cowboys,6,SOLD,jromps2173
+BIG 12,10,SOLD,jromps2173
+BIG 10,16,SOLD,randrsportscards
+Seattle Seahawks,8,SOLD,jromps2173
+Carolina Panthers,13,SOLD,randrsportscards
+Chicago Bears,16,SOLD,jromps2173
+Green Bay Packers,16,SOLD,yogurtload
+San Francisco 49ers,17,SOLD,randrsportscards
+Kansas City Chiefs,16,SOLD,yogurtload
+Tampa Bay Buccaneers,16,SOLD,yogurtload
+"Buffalo Bills, Pittsburgh Steelers",25,SOLD,brennanlg
+"CONF USA, PAC 12",5,SOLD,yogurtload
+Jacksonville Jaguars,5,SOLD,yogurtload
+SEC,14,SOLD,yogurtload
+Los Angeles Rams,6,SOLD,jromps2173
+New Orleans Saints,8,SOLD,jromps2173
+Washington Commanders,7,SOLD,yogurtload
+"New England Patriots, MOUNTAIN WEST, SUN BELT",14,SOLD,mikewig93758
+New York Jets,8,SOLD,mikewig93758
+Houston Texans,18,SOLD,mikewig93758
+Las Vegas Raiders,14,SOLD,mikewig93758
+"Denver Broncos, New York Giants",14,SOLD,mikewig93758
+"FBS INDEPENDENT, AMERICAN",18,SOLD,mikewig93758
+Detroit Lions,20,SOLD,mikewig93758
+"Atlanta Falcons, MAC + JACKSON ST",16,SOLD,tvalansky28
+Philadelphia Eagles,25,SOLD,mikewig93758
+"Cleveland Browns, Miami Dolphins",25,SOLD,mikewig93758
+"Baltimore Ravens, Minnesota Vikings",22,SOLD,mikewig93758
+Arizona Cardinals,9,SOLD,mikewig93758
+"Indianapolis Colts, Los Angeles Chargers",10,SOLD,mikewig93758

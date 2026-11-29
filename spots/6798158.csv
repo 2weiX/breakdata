@@ -1,9 +1,9 @@
 spot,price,state,buyer
-Arizona Cardinals - Jeremiyah Love (RC),75,OPEN,
+Arizona Cardinals - Jeremiyah Love (RC),49,SOLD,stevens030
 Arizona Cardinals - Others,39.2,SOLD,juliolds523
-Atlanta Falcons,39,OPEN,
-Baltimore Ravens,65,OPEN,
-Buffalo Bills - Josh Allen,99,OPEN,
+Atlanta Falcons,27.3,SOLD,deusmaximus
+Baltimore Ravens,52.25,SOLD,pietref
+Buffalo Bills - Josh Allen + New Orleans Saints - Jordyn Tyson (RC),100,SOLD,deusmaximus
 Buffalo Bills - Others,37,SOLD,jp_cardz90
 Carolina Panthers,35,SOLD,mikeb29688
 Chicago Bears - Caleb Williams,60,SOLD,bjwormuth
@@ -12,36 +12,36 @@ Cincinnati Bengals,60,SOLD,andy_rip_it
 Cleveland Browns,75,SOLD,toine16
 Dallas Cowboys - Caleb Downs (RC),32,SOLD,mjk_cardsss
 Dallas Cowboys - Others,46,SOLD,tampa_greg
-Dallas Cowboys - Troy Aikman / Tony Romo,29,OPEN,
+Dallas Cowboys - Troy Aikman / Tony Romo,24,SOLD,tampa_greg
 Denver Broncos - Bo Nix,24.5,SOLD,antonio_sanchez
 Denver Broncos - Others,21,SOLD,koeter88
-Denver Broncos - Peyton Manning / John Elway,35,OPEN,
-Detroit Lions - Barry Sanders,25,OPEN,
+Denver Broncos - Peyton Manning / John Elway,25,SOLD,pietref
+Detroit Lions - Barry Sanders,18,SOLD,nacas1990
 Detroit Lions - Others,23.2,SOLD,djdeeoh
 Green Bay Packers,15.2,SOLD,matthiasradakovits83
 Houston Texans,18,SOLD,phca
-Indianapolis Colts,39,OPEN,
+Indianapolis Colts,29,SOLD,tampa_greg
 Jacksonville Jaguars,28,SOLD,davidsobes44
 Kansas City Chiefs - Others,45,SOLD,chrisrlz
 Kansas City Chiefs - Patrick Mahomes II,65,SOLD,chrisrlz
-Las Vegas Raiders - Ashton Jeanty / Brock Bowers,99,OPEN,
+Las Vegas Raiders - Ashton Jeanty / Brock Bowers,37,SOLD,mohmoh10582
 Las Vegas Raiders - Fernando Mendoza (RC),155,SOLD,1pepe
-Los Angeles Chargers,39,OPEN,
-Los Angeles Rams - Others,85,OPEN,
+Las Vegas Raiders - Others #01 and #02,35,SOLD,ldocards
+Los Angeles Chargers,26.97,SOLD,mrgonda
+Los Angeles Rams - Others,44,SOLD,pietref
 Los Angeles Rams - Ty Simpson (RC),50,SOLD,mystikruffy
 Miami Dolphins,29,SOLD,traxes
 Minnesota Vikings,33.15,SOLD,swisspip
-New England Patriots - Drake Maye,85,OPEN,
+New England Patriots - Drake Maye,70,SOLD,deusmaximus
 New England Patriots - Others,22,SOLD,alexale99
-New England Patriots - Tom Brady,99,OPEN,
-New Orleans Saints - Jordyn Tyson (RC),75,OPEN,
+New England Patriots - Tom Brady,51.3,SOLD,nacas1990
 New Orleans Saints - Others,39,SOLD,joker13884
 New York Giants,100,SOLD,andy_rip_it
 New York Jets,70,SOLD,nacas1990
-Philadelphia Eagles - Makai Lemon (RC),49,OPEN,
+Philadelphia Eagles - Makai Lemon (RC),35,SOLD,bryanbaat12
 Philadelphia Eagles - Others,27.5,SOLD,flyvi37
 Pittsburgh Steelers,69.3,SOLD,latradingcards82
-San Francisco 49ers - Joe Montana / Jerry Rice,49,OPEN,
+San Francisco 49ers - Joe Montana / Jerry Rice,39,SOLD,deusmaximus
 San Francisco 49ers - Others,58.5,SOLD,tampa_greg
 Seattle Seahawks - Jadarian Price (RC),41.65,SOLD,eska91
 Seattle Seahawks - Others,30,SOLD,latradingcards82
@@ -51,4 +51,3 @@ Tennessee Titans - Carnell Tate (RC),59,SOLD,makrele2000
 Tennessee Titans - Others,21,SOLD,mathieubru
 Washington Commanders - Jayden Daniels,32,SOLD,mathieubru
 Washington Commanders - Others,22,SOLD,mathieubru
-Las Vegas Raiders - Others #01 and #02,35,SOLD,ldocards
