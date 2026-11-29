@@ -1,30 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,35,OPEN,
+Arizona Cardinals,30,OPEN,
 Atlanta Falcons,8,SOLD,cap_room_sports
-Baltimore Ravens,40,OPEN,
+Baltimore Ravens,30,OPEN,
 "Buffalo Bills CHIEFS,JAGS,  TEXANS",100,SOLD,cap_room_sports
-Carolina Panthers,25,OPEN,
-Chicago Bears,40,OPEN,
+Carolina Panthers,20,OPEN,
+Chicago Bears,32,OPEN,
 Cincinnati Bengals,28,SOLD,kburdo3
-Cleveland Browns,45,OPEN,
-Dallas Cowboys,30,OPEN,
-Denver Broncos,40,OPEN,
+Cleveland Browns,30,OPEN,
+Dallas Cowboys,25,OPEN,
+Denver Broncos,30,OPEN,
 Detroit Lions,24.5,SOLD,bullsbreaks
-Green Bay Packers,30,OPEN,
-Indianapolis Colts,20,OPEN,
+Green Bay Packers,23,OPEN,
+Indianapolis Colts,15,OPEN,
 Las Vegas Raiders,56,SOLD,nickz25
-Los Angeles Chargers,20,OPEN,
-Los Angeles Rams,50,OPEN,
+Los Angeles Chargers,15,OPEN,
+Los Angeles Rams,38,OPEN,
 Miami Dolphins,16,SOLD,brodybur52059
 Minnesota Vikings,30,OPEN,
-New England Patriots,40,OPEN,
+New England Patriots,28,OPEN,
 New Orleans Saints,20,SOLD,billielalag
 New York Giants,20,SOLD,kolton071302
-New York Jets,25,OPEN,
+New York Jets,23,OPEN,
 Philadelphia Eagles,25,OPEN,
 Pittsburgh Steelers,30,OPEN,
-Seattle Seahawks,45,OPEN,
+Seattle Seahawks,35,OPEN,
 Tampa Bay Buccaneers,50,SOLD,kolton071302
-Tennessee Titans,65,OPEN,
-Washington Commanders,35,OPEN,
+Tennessee Titans,60,OPEN,
+Washington Commanders,27,OPEN,
 49ERS,30,SOLD,marcus07

@@ -1,18 +1,18 @@
 spot,price,state,buyer
 Arizona Cardinals,35,OPEN,
-Baltimore Ravens,1,SOLD,whitakerlev
+Baltimore Ravens,12,OPEN,
 Buffalo Bills,18,OPEN,
 Carolina Panthers,12,OPEN,
-Chicago Bears,18,SOLD,rileyzd
+Chicago Bears,18,OPEN,
 Cleveland Browns,23,OPEN,
-Dallas Cowboys,23,SOLD,alonzoiii36947
-Denver Broncos,1,SOLD,whitakerlev
-Detroit Lions,10,SOLD,edgardoc10
+Dallas Cowboys,23,OPEN,
+Denver Broncos,12,OPEN,
+Detroit Lions,12,OPEN,
 Jacksonville Jaguars,9,OPEN,
 Kansas City Chiefs,30,OPEN,
 Los Angeles Chargers,12,OPEN,
-Miami Dolphins,1,SOLD,whitakerlev
-Minnesota Vikings,12,SOLD,cmoney_theboss
+Miami Dolphins,9,OPEN,
+Minnesota Vikings,12,OPEN,
 New England Patriots,23,OPEN,
 New Orleans Saints,30,OPEN,
 New York Giants,23,OPEN,
@@ -22,4 +22,4 @@ Seattle Seahawks,23,OPEN,
 Tampa Bay Buccaneers,9,OPEN,
 Tennessee Titans,35,OPEN,
 Washington Commanders,23,OPEN,
-College / NIL (all college-designated cards) & Rams ,65,SOLD,pjudice105
+College / NIL (all college-designated cards) & Rams ,65,OPEN,

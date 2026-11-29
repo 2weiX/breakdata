@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Arizona Cardinals,9,SOLD,charleswilson
 Carolina Panthers,11,SOLD,charleswilson
 Chicago Bears,9,SOLD,meancardsupply
 Cincinnati Bengals,13,SOLD,rekamon
@@ -11,4 +10,23 @@ Washington Commanders,10,SOLD,charleswilson
 BIG 12,12,SOLD,chedda_gets_chedda_slabs
 ACC,10,SOLD,meancardsupply
 "Pittsburgh Steelers, FBS INDEPENDENT",32,SOLD,mattstidham
-#13,1,OPEN,
+"Arizona Cardinals, Tennessee Titans, AMERICAN",9,SOLD,charleswilson
+SEC,14,SOLD,sammyshang88
+"New Orleans Saints, New York Giants",22,SOLD,charleswilson
+Seattle Seahawks,16,SOLD,rekamon
+"Cleveland Browns, Kansas City Chiefs",24,SOLD,charleswilson
+"Atlanta Falcons, Dallas Cowboys, PAC 12",30,SOLD,dumazzcards
+Los Angeles Chargers,10,SOLD,dumazzcards
+BIG 10,14,SOLD,sammyshang88
+"Denver Broncos, Jacksonville Jaguars",22,SOLD,dumazzcards
+San Francisco 49ers,20,SOLD,charleswilson
+Buffalo Bills,8,SOLD,charleswilson
+Tampa Bay Buccaneers,18,SOLD,charleswilson
+Minnesota Vikings,22,SOLD,dumazzcards
+"Green Bay Packers, New York Jets",17,SOLD,charleswilson
+"Houston Texans, MAC + JACKSON ST",13,SOLD,dumazzcards
+"Miami Dolphins, SUN BELT",11,SOLD,drow123
+Baltimore Ravens,10,SOLD,charleswilson
+CONF USA,10,SOLD,drow123
+"Indianapolis Colts, MOUNTAIN WEST",12,SOLD,drow123
+Philadelphia Eagles,15,SOLD,charleswilson

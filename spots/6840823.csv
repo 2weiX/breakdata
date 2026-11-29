@@ -1,35 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,40,OPEN,
-Atlanta Falcons,25,OPEN,
-Baltimore Ravens,25,OPEN,
+Arizona Cardinals,6,SOLD,kimberina
+Atlanta Falcons,1,SOLD,judwilll
+Baltimore Ravens,2,SOLD,superman198540
 Buffalo Bills,28,SOLD,hitsquadcardbreaks
-Carolina Panthers,25,OPEN,
+Carolina Panthers,1,SOLD,judwilll
 Chicago Bears,35,SOLD,rileyzd
-Cincinnati Bengals,30,OPEN,
-Cleveland Browns,30,OPEN,
+Cincinnati Bengals,10,SOLD,superman198540
+Cleveland Browns,5,SOLD,judwilll
 Dallas Cowboys,20,SOLD,superman198540
-Denver Broncos,25,OPEN,
-Detroit Lions,25,OPEN,
-Green Bay Packers,20,OPEN,
-Houston Texans,20,OPEN,
-Indianapolis Colts,20,OPEN,
-Jacksonville Jaguars,25,OPEN,
-Kansas City Chiefs,25,OPEN,
-Las Vegas Raiders,70,OPEN,
-Los Angeles Chargers,20,OPEN,
-Los Angeles Rams,25,OPEN,
+Denver Broncos,4,SOLD,fruitninja10
+Detroit Lions,5,SOLD,aarong8675309
+Green Bay Packers,2,SOLD,kimberina
+Houston Texans,1,SOLD,aarong8675309
+Indianapolis Colts,2,SOLD,superman198540
+Jacksonville Jaguars,3,SOLD,judwilll
+Kansas City Chiefs,5,SOLD,kimberina
+Las Vegas Raiders,20,SOLD,judwilll
+Los Angeles Chargers,16,SOLD,kimberina
+Los Angeles Rams,1,SOLD,aarong8675309
 Miami Dolphins,20,OPEN,
-Minnesota Vikings,25,OPEN,
-New England Patriots,30,OPEN,
+Minnesota Vikings,5,SOLD,aarong8675309
+New England Patriots,5,SOLD,kimberina
 New Orleans Saints,30,OPEN,
-New York Giants,40,OPEN,
+New York Giants,7,SOLD,superman198540
 New York Jets,30,OPEN,
 Philadelphia Eagles,25,OPEN,
-Pittsburgh Steelers,30,OPEN,
-San Francisco 49ers,40,OPEN,
-Seattle Seahawks,25,OPEN,
-Tampa Bay Buccaneers,30,OPEN,
-Tennessee Titans,35,OPEN,
+Pittsburgh Steelers,5,SOLD,aarong8675309
+San Francisco 49ers,5,SOLD,kimberina
+Seattle Seahawks,3,SOLD,kimberina
+Tampa Bay Buccaneers,5,SOLD,aarong8675309
+Tennessee Titans,8,SOLD,judwilll
 Washington Commanders,25,SOLD,draconicmori
-College A-M,15,OPEN,
+College A-M,2,SOLD,aarong8675309
 College N-Z,10.5,SOLD,superman198540

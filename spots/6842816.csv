@@ -1,0 +1,28 @@
+spot,price,state,buyer
+Arizona Cardinals,25,OPEN,
+Atlanta Falcons,12,OPEN,
+Baltimore Ravens,15,OPEN,
+Carolina Panthers,20,OPEN,
+Cleveland Browns,15,OPEN,
+Dallas Cowboys,25,OPEN,
+Denver Broncos,15,OPEN,
+Detroit Lions,15,SOLD,_rrcards
+Green Bay Packers,20,OPEN,
+Houston Texans,12,OPEN,
+Indianapolis Colts,13,OPEN,
+Jacksonville Jaguars,25,OPEN,
+Las Vegas Raiders,40,SOLD,_rrcards
+Los Angeles Chargers,12,OPEN,
+Los Angeles Rams,20,OPEN,
+Miami Dolphins,10,OPEN,
+Minnesota Vikings,15,OPEN,
+New England Patriots,22,SOLD,beantownautographs
+New Orleans Saints,20,OPEN,
+New York Giants,25,OPEN,
+New York Jets,20,OPEN,
+Philadelphia Eagles,12,OPEN,
+Pittsburgh Steelers,12,OPEN,
+San Francisco 49ers,35,OPEN,
+Seattle Seahawks,20,OPEN,
+Tennessee Titans,25,OPEN,
+"Bears, and Bucs",35,SOLD,first_due_pullz
