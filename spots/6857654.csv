@@ -1,11 +1,11 @@
 spot,price,state,buyer
-#1,100,SOLD,brianstreasures
-#2,100,OPEN,
-#3,100,OPEN,
-#4,100,SOLD,davidk44
-#5,100,OPEN,
-#6,100,OPEN,
-#7,100,OPEN,
-#8,100,SOLD,davidk44
-#9,100,OPEN,
-#10,100,OPEN,
+SPOT 7,100,SOLD,brianstreasures
+SPOT 9,100,SOLD,joshuageo25123
+SPOT 3,97,SOLD,ambgeo
+SPOT 2,100,SOLD,davidk44
+SPOT 6,100,SOLD,jakebob1
+SPOT 8,100,SOLD,jakebob1
+SPOT 5,91,SOLD,rustybaxle
+SPOT 10,100,SOLD,davidk44
+SPOT 1,100,SOLD,joshuageo25123
+SPOT 4,106,SOLD,joshuageo25123

@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,33,SOLD,skunkycardemporium315
+Atlanta Falcons,36,SOLD,skunkycardemporium315
+Baltimore Ravens,94,SOLD,travis1742
+Buffalo Bills,155,SOLD,delidad3
+Carolina Panthers,62,SOLD,derekguy23
+Chicago Bears,191,SOLD,flandersnj32
+Cincinnati Bengals,180,SOLD,caseyask
+Cleveland Browns,165,SOLD,caseyask
+Dallas Cowboys,171,SOLD,theadministrationsux
+Denver Broncos,120,SOLD,travis1742
+Detroit Lions,54,SOLD,travis1742
+Green Bay Packers,54,SOLD,travis1742
+Houston Texans,32,SOLD,travis1742
+Indianapolis Colts,33,SOLD,skunkycardemporium315
+Jacksonville Jaguars,44,SOLD,travis1742
+Kansas City Chiefs,191,SOLD,flandersnj32
+Las Vegas Raiders,107,SOLD,travis1742
+Los Angeles Chargers,59,SOLD,travis1742
+Los Angeles Rams,71,SOLD,travis1742
+Miami Dolphins,37,SOLD,skunkycardemporium315
+Minnesota Vikings,155,SOLD,caseyask
+New England Patriots,131,SOLD,travis1742
+New Orleans Saints,57,SOLD,skunkycardemporium315
+New York Giants,171,SOLD,caseyask
+New York Jets,58,SOLD,spiffy41090
+Philadelphia Eagles,79,SOLD,travis1742
+Pittsburgh Steelers,165,SOLD,travis1742
+San Francisco 49ers,198,SOLD,derekguy23
+Seattle Seahawks,37,SOLD,skunkycardemporium315
+Tampa Bay Buccaneers,54,SOLD,travis1742
+Tennessee Titans,50,SOLD,travis1742
+Washington Commanders,154,SOLD,delidad3
+MISC,186,SOLD,flandersnj32
+#6,155,SOLD,theadministrationsux
+T,121,SOLD,travis1742
+T,160,SOLD,caseyask
+T,165,SOLD,travis1742
+T,190,SOLD,caseyask
+T,165,SOLD,caseyask
+T,94,SOLD,travis1742
+T,139,SOLD,travis1742
+T,71,SOLD,travis1742

@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Atlanta Falcons,14,OPEN,
 Baltimore Ravens,22,OPEN,
-Buffalo Bills,32,OPEN,
+Buffalo Bills,27,SOLD,lilrhodybreaks
 Carolina Panthers,19,OPEN,
 Chicago Bears,22,SOLD,makten
 Cincinnati Bengals,24,SOLD,crazygs
@@ -15,11 +15,11 @@ Jacksonville Jaguars,21,OPEN,
 Kansas City Chiefs,35,SOLD,squeals
 Los Angeles Chargers,17,OPEN,
 Los Angeles Rams,32,OPEN,
-Miami Dolphins,15,OPEN,
+Miami Dolphins,13,SOLD,devcollx
 Minnesota Vikings,17,OPEN,
-New England Patriots,39,OPEN,
+New England Patriots,39,SOLD,upscale_sportsbreaks
 New Orleans Saints,27,OPEN,
-New York Giants,29,OPEN,
+New York Giants,26.1,SOLD,enzo845
 New York Jets,25,SOLD,delawareknifeguy
 Philadelphia Eagles,22,OPEN,
 Pittsburgh Steelers Raiders,75,SOLD,lilrhodybreaks

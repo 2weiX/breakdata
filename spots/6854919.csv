@@ -1,6 +1,5 @@
 spot,price,state,buyer
 Pittsburgh Steelers,150,SOLD,flandersnj32
-#2,120,SOLD,caseyask
 Los Angeles Rams,135,SOLD,caseyask
 Kansas City Chiefs,115,SOLD,flandersnj32
 Atlanta Falcons,117,SOLD,caseyask
@@ -14,13 +13,26 @@ Cincinnati Bengals,101,SOLD,caseyask
 Baltimore Ravens,97,SOLD,ja_hova_3p
 Seattle Seahawks,117,SOLD,roojo
 Chicago Bears,97,SOLD,caseyask
-#16,90,SOLD,flandersnj32
-#17,35,SOLD,ja_hova_3p
 Los Angeles Chargers,95,SOLD,caseyask
 Detroit Lions,64,SOLD,ja_hova_3p
 Las Vegas Raiders,69,SOLD,ja_hova_3p
 New England Patriots,67,SOLD,flandersnj32
 MISC,1,SOLD,ja_hova_3p
-#23,11,SOLD,ja_hova_3p
 Minnesota Vikings,16,SOLD,ja_hova_3p
-#25,1,OPEN,
+T,120,SOLD,caseyask
+T,90,SOLD,flandersnj32
+T,35,SOLD,ja_hova_3p
+T,11,SOLD,ja_hova_3p
+New York Jets,30,SOLD,flandersnj32
+Tampa Bay Buccaneers,23,SOLD,ja_hova_3p
+Cleveland Browns,27,SOLD,antalian77
+Arizona Cardinals,35,SOLD,delidad3
+Jacksonville Jaguars,33,SOLD,delidad3
+Houston Texans,41,SOLD,delidad3
+New Orleans Saints,32,SOLD,theadministrationsux
+Indianapolis Colts,32,SOLD,theadministrationsux
+Carolina Panthers,32,SOLD,theadministrationsux
+Washington Commanders,32,SOLD,theadministrationsux
+Tennessee Titans,34,SOLD,theadministrationsux
+Miami Dolphins,32,SOLD,slickrick8826
+Green Bay Packers,69,SOLD,flandersnj32

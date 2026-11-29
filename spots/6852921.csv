@@ -1,14 +1,12 @@
 spot,price,state,buyer
 Baltimore Ravens,75,OPEN,
-Dallas Cowboys,100,OPEN,
-Detroit Lions,60,OPEN,
 Indianapolis Colts,40,OPEN,
 Jacksonville Jaguars,75,OPEN,
-Los Angeles Chargers,40,OPEN,
-New York Giants,75,OPEN,
+Los Angeles Chargers,18,SOLD,donnymo
+New York Giants,40,SOLD,dpi300
 New York Jets,75,OPEN,
-Pittsburgh Steelers,75,OPEN,
-Seattle Seahawks,80,OPEN,
+Pittsburgh Steelers,40,SOLD,nitenite0223
+Seattle Seahawks,50,SOLD,donttellmyollady
 Arizona Cardinals,125,SOLD,dlava
 Atlanta Falcons,50,SOLD,donnymo
 Buffalo Bills,100,SOLD,nicksdad916

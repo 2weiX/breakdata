@@ -1,2 +1,31 @@
 spot,price,state,buyer
-#1,1,OPEN,
+Buffalo Bills,6,SOLD,smackalagon
+Minnesota Vikings,6,SOLD,smackalagon
+Cleveland Browns,6,SOLD,smackalagon
+Miami Dolphins,6,SOLD,smackalagon
+Las Vegas Raiders,6,SOLD,smackalagon
+Denver Broncos,6,SOLD,smackalagon
+Atlanta Falcons,6,SOLD,smackalagon
+Baltimore Ravens,6,SOLD,smackalagon
+Philadelphia Eagles,6,SOLD,smackalagon
+Arizona Cardinals,6,SOLD,sarahjoe22
+Washington Commanders,6,SOLD,wolfey025
+Tennessee Titans,6,SOLD,philbe
+Green Bay Packers,6,SOLD,philbe
+New Orleans Saints,6,SOLD,philbe
+Carolina Panthers,6,SOLD,newtothegame_1105
+Jacksonville Jaguars,6,SOLD,newtothegame_1105
+Indianapolis Colts,6,SOLD,newtothegame_1105
+Seattle Seahawks,6,SOLD,newtothegame_1105
+Chicago Bears,6,SOLD,parlayjayy
+Kansas City Chiefs,6,SOLD,philbe
+Houston Texans,6,SOLD,parlayjayy
+San Francisco 49ers,6,SOLD,parlayjayy
+New England Patriots,6,SOLD,philbe
+Los Angeles Rams,6,SOLD,philbe
+Pittsburgh Steelers,6,SOLD,philbe
+New York Giants,6,SOLD,cardboardhustlerz
+Dallas Cowboys,6,SOLD,philbe
+Detroit Lions,6,SOLD,philbe
+Tampa Bay Buccaneers,6,SOLD,cardboardhustlerz
+#30,1,OPEN,

@@ -1,35 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-OMG,,OPEN,
+Arizona Cardinals,24,SOLD,erich1974
+Baltimore Ravens,37,SOLD,glennleb
+Buffalo Bills,41,SOLD,danm033080
+Carolina Panthers,21,SOLD,glennleb
+Chicago Bears,29,SOLD,prepper616
+Cincinnati Bengals,37,SOLD,glennleb
+Cleveland Browns,36,SOLD,glennleb
+Dallas Cowboys,36,SOLD,danm033080
+Denver Broncos,34,SOLD,cmoo2515
+Detroit Lions,28,SOLD,bglenn1522
+Green Bay Packers,32,SOLD,prepper616
+Houston Texans,35,SOLD,glennleb
+Indianapolis Colts,20,SOLD,cboyd8891
+Jacksonville Jaguars,30,SOLD,bglenn1522
+Kansas City Chiefs,34,SOLD,cboyd8891
+Las Vegas Raiders,30,SOLD,glennleb
+Los Angeles Chargers,50,SOLD,erich1974
+Los Angeles Rams,36,SOLD,prepper616
+Minnesota Vikings,21,SOLD,glennleb
+New England Patriots,40,SOLD,danm033080
+New Orleans Saints,30,SOLD,glennleb
+New York Giants,29,SOLD,darkskyrips
+New York Jets,30,SOLD,darkskyrips
+Philadelphia Eagles,33,SOLD,cmoo2515
+Pittsburgh Steelers,33,SOLD,glennleb
+San Francisco 49ers,38,SOLD,cboyd8891
+Seattle Seahawks,38,SOLD,danm033080
+Tampa Bay Buccaneers,13,SOLD,cboyd8891
+Tennessee Titans,41,SOLD,darkskyrips
+Washington Commanders,7,SOLD,cboyd8891
+MISC,32,SOLD,bglenn1522
+#3,34,SOLD,danm033080
+#5,36,SOLD,prepper616
+#7,33,SOLD,cmoo2515
+#11,34,SOLD,glennleb
+#14,38,SOLD,glennleb
+#16,41,SOLD,glennleb
+#17,36,SOLD,cboyd8891
+#18,42,SOLD,glennleb
+#19,26,SOLD,prepper616
+#22,37,SOLD,glennleb
+#24,32,SOLD,glennleb
+#30,11,SOLD,bglenn1522
+#33,29,SOLD,danm033080
+"Atlanta Falcons, Miami Dolphins",29,SOLD,glennleb

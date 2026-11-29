@@ -3,27 +3,25 @@ spot,price,state,buyer
 Atlanta Falcons,12,SOLD,cardclosetsports
 Baltimore Ravens,20,SOLD,eaglehawk11
 Buffalo Bills,43,SOLD,tamkrey17
-Carolina Panthers,30,OPEN,
+Carolina Panthers,15,SOLD,papsboyscardshop
 Chicago Bears,32,SOLD,eaglehawk11
 Cincinnati Bengals,48,SOLD,papsboyscardshop
 Cleveland Browns,20,SOLD,cardclosetsports
 Dallas Cowboys,35,SOLD,bubblegumbreaks
 Denver Broncos,30,SOLD,jgriff15
-Detroit Lions,40,OPEN,
-Green Bay Packers,25,OPEN,
-Houston Texans,20,OPEN,
-Indianapolis Colts,20,OPEN,
+Green Bay Packers,15,SOLD,bubblegumbreaks
+Indianapolis Colts,2,SOLD,dreamchaserscardsuite
 Jacksonville Jaguars,20,SOLD,papsboyscardshop
 Kansas City Chiefs,42,SOLD,jgriff15
 Las Vegas Raiders,72,SOLD,yuhhuhmikey
-Los Angeles Chargers,25,OPEN,
-Los Angeles Rams,50,OPEN,
-Miami Dolphins,20,OPEN,
+Los Angeles Chargers,7,SOLD,bubblegumbreaks
+Miami Dolphins,7,SOLD,cardclosetsports
 New Orleans Saints,15,SOLD,grubbykc
 New York Jets,1,SOLD,cardclosetsports
-Philadelphia Eagles,30,OPEN,
+Philadelphia Eagles,18,SOLD,dreamchaserscardsuite
 Pittsburgh Steelers,15,SOLD,cardclosetsports
-San Francisco 49ers,60,OPEN,
+San Francisco 49ers,45,SOLD,yuhhuhmikey
 Tampa Bay Buccaneers,45,SOLD,bubblegumbreaks
 Tennessee Titans,20,SOLD,cardclosetsports
 Washington Commanders,20,SOLD,bubblegumbreaks
+"Detroit Lions, Rams",40,SOLD,tamkrey17

@@ -1,38 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-ALL SEC,,OPEN,
-ALL BIG 10,,OPEN,
-ALL BIG 12,,OPEN,
-ALL ACC ,,OPEN,
-ALL NON POWER 5 NIL,,OPEN,
+Arizona Cardinals,9,SOLD,mtnmomma34
+Atlanta Falcons,8,SOLD,murphslaw16
+Baltimore Ravens,3,SOLD,mtnmomma34
+Buffalo Bills,9,SOLD,wildcherry_45
+Carolina Panthers,16,SOLD,murphslaw16
+Chicago Bears,8,SOLD,wildcherry_45
+Cincinnati Bengals,9,SOLD,murphslaw16
+Cleveland Browns,10,SOLD,mtnmomma34
+Dallas Cowboys,14,SOLD,thatfrekinguy
+Denver Broncos,9,SOLD,murphslaw16
+Detroit Lions,10,SOLD,murphslaw16
+Green Bay Packers,9,SOLD,wildcherry_45
+Houston Texans,1,SOLD,mtnmomma34
+Indianapolis Colts,8,SOLD,mtnmomma34
+Jacksonville Jaguars,9,SOLD,patsfan1974
+Kansas City Chiefs,7,SOLD,wildcherry_45
+Las Vegas Raiders,16,SOLD,murphslaw16
+Los Angeles Chargers,1,SOLD,patsfan1974
+Los Angeles Rams,9,SOLD,wildcherry_45
+Miami Dolphins,6,SOLD,mtnmomma34
+Minnesota Vikings,8,SOLD,mtnmomma34
+New England Patriots,16,SOLD,patsfan1974
+New Orleans Saints,4,SOLD,mtnmomma34
+New York Giants,8,SOLD,bodibidz
+New York Jets,10,SOLD,mtnmomma34
+Philadelphia Eagles,6,SOLD,patsfan1974
+Pittsburgh Steelers,6,SOLD,mtnmomma34
+San Francisco 49ers,7,SOLD,patsfan1974
+Seattle Seahawks,6,SOLD,mtnmomma34
+Tampa Bay Buccaneers,11,SOLD,thatfrekinguy
+Tennessee Titans,9,SOLD,patsfan1974
+Washington Commanders,6,SOLD,mtnmomma34
+ALL SEC,12,SOLD,patsfan1974
+ALL BIG 10,6,SOLD,patsfan1974
+ALL BIG 12,8,SOLD,bodibidz
+ALL ACC ,9,SOLD,mtnmomma34
+ALL NON POWER 5 NIL,9,SOLD,bowenbrothers_archive
+#6,14,SOLD,patsfan1974
+#18,10,SOLD,wildcherry_45
+#19,10,SOLD,thatfrekinguy
+#21,9,SOLD,thatfrekinguy
+#26,8,SOLD,patsfan1974
+#31,6,SOLD,bodibidz
+#36,7,SOLD,wildcherry_45
