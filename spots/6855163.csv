@@ -1,34 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Detroit Lions,304,SOLD,pearson627
+Dallas Cowboys,345,SOLD,pearson627
+Cleveland Browns,350,SOLD,whenisgivvywhoisgivvy
+New York Giants,380,SOLD,whenisgivvywhoisgivvy
+Cincinnati Bengals,360,SOLD,pearson627
+Kansas City Chiefs,385,SOLD,bigshotbreaks_
+#7,351,SOLD,pearson627
+Las Vegas Raiders,313,SOLD,pearson627
+New York Jets,305,SOLD,hoooorob
+#10,290,SOLD,hoooorob
+#11,320,SOLD,pearson627
+Philadelphia Eagles,310,SOLD,orangecat313
+#13,310,SOLD,orangecat313
+New England Patriots,313,SOLD,orangecat313
+San Francisco 49ers,300,SOLD,dkass75
+Washington Commanders,310,SOLD,dkass75
+#17,345,SOLD,orangecat313
+#18,315,SOLD,dkass75
+Green Bay Packers,335,SOLD,orangecat313
+Chicago Bears,300,SOLD,cschn
+Denver Broncos,185,SOLD,cschn
+#22,1,OPEN,

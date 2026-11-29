@@ -1,31 +1,31 @@
 spot,price,state,buyer
 Arizona Cardinals,10,SOLD,brianlin51276
 Atlanta Falcons,8,SOLD,lambertk
-Baltimore Ravens,10,OPEN,
+Baltimore Ravens,7,OPEN,
 Buffalo Bills,13,SOLD,producer
 Carolina Panthers,5,SOLD,kellanmac
-Chicago Bears,19,OPEN,
+Chicago Bears,12,OPEN,
 Cincinnati Bengals,12,SOLD,getdown29
-Cleveland Browns,19,OPEN,
-Dallas Cowboys,13,OPEN,
+Cleveland Browns,12,OPEN,
+Dallas Cowboys,8,OPEN,
 Denver Broncos,4,SOLD,fast_ant
-Detroit Lions,10,OPEN,
+Detroit Lions,9,OPEN,
 Green Bay Packers,6,SOLD,bbjojo
 Houston Texans,9,OPEN,
-Indianapolis Colts,15,OPEN,
-Jacksonville Jaguars,17,OPEN,
-Kansas City Chiefs,24,OPEN,
+Indianapolis Colts,10,OPEN,
+Jacksonville Jaguars,13,OPEN,
+Kansas City Chiefs,20,OPEN,
 Los Angeles Chargers,5,SOLD,producer
 Miami Dolphins,6,OPEN,
 Minnesota Vikings,10,SOLD,fast_ant
-New England Patriots,15,OPEN,
-New Orleans Saints,15,OPEN,
-New York Giants,19,OPEN,
-New York Jets,13,OPEN,
+New England Patriots,10,OPEN,
+New Orleans Saints,10,OPEN,
+New York Giants,15,OPEN,
+New York Jets,7,OPEN,
 Philadelphia Eagles,13,SOLD,krisfrei232323
 Pittsburgh Steelers,5,SOLD,bbjojo
-Seattle Seahawks,13,OPEN,
+Seattle Seahawks,9,OPEN,
 Tampa Bay Buccaneers,13,SOLD,beaunine22
-Tennessee Titans,24,OPEN,
+Tennessee Titans,13,OPEN,
 Atlanta Falcons,4,SOLD,producer
 "Rams, 49ers, Commanders",25,SOLD,producer
