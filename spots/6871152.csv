@@ -1,11 +1,9 @@
 spot,price,state,buyer
 Arizona Cardinals,16,OPEN,
 Atlanta Falcons,7,OPEN,
-Baltimore Ravens,8,OPEN,
-Buffalo Bills,18,OPEN,
-Carolina Panthers,7,OPEN,
+Buffalo Bills,18,SOLD,derrick_whitford_ew
 Chicago Bears,16,OPEN,
-Cincinnati Bengals,15,OPEN,
+Cincinnati Bengals,12,SOLD,robertaug061194
 Cleveland Browns,8,OPEN,
 Dallas Cowboys,11,OPEN,
 Denver Broncos,10,OPEN,
@@ -13,21 +11,18 @@ Detroit Lions,9,SOLD,robertaug061194
 Green Bay Packers,10,OPEN,
 Houston Texans,7,OPEN,
 Indianapolis Colts,7,OPEN,
-Jacksonville Jaguars,12,OPEN,
 Kansas City Chiefs,17,OPEN,
-Las Vegas Raiders,21,OPEN,
-Los Angeles Chargers,6,OPEN,
+Los Angeles Chargers,6,SOLD,justicebandit
 Los Angeles Rams,15,OPEN,
-Miami Dolphins,6,OPEN,
 Minnesota Vikings,8,OPEN,
 New England Patriots,15,OPEN,
-New Orleans Saints,11,OPEN,
-New York Giants,11,OPEN,
-New York Jets,8,OPEN,
-Philadelphia Eagles,12,OPEN,
+New York Jets,3,SOLD,cavalier_cardz
 Pittsburgh Steelers,10,OPEN,
 San Francisco 49ers,15,OPEN,
 Seattle Seahawks,10,OPEN,
-Tampa Bay Buccaneers,8,OPEN,
-Tennessee Titans,9,OPEN,
+Tampa Bay Buccaneers,9,SOLD,justicebandit
+Tennessee Titans,9,SOLD,mcfell227
 Washington Commanders,7,SOLD,justicebandit
+Baltimore Ravens & Miami Dolphins,12,SOLD,py420
+"Philadelphia Eagles, Jacksonville Jaguars & Carolina Panthers",30,SOLD,gksupplyco
+"Las Vegas Raiders, New York Giants & New Orleans Saints",37,SOLD,cavalier_cardz

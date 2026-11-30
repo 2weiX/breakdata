@@ -1,28 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,45,OPEN,
 Atlanta Falcons,20,OPEN,
-Baltimore Ravens,35,OPEN,
-Buffalo Bills,45,OPEN,
-Carolina Panthers,30,OPEN,
+Baltimore Ravens,30,OPEN,
+Carolina Panthers,25,OPEN,
 Chicago Bears,48,SOLD,abearsfan23
-Cincinnati Bengals,40,OPEN,
+Cincinnati Bengals,35,OPEN,
 Cleveland Browns,24,SOLD,khugg2407
-Dallas Cowboys,30,OPEN,
+Dallas Cowboys,25,OPEN,
 Green Bay Packers,32,SOLD,big_zs_cards
-Houston Texans,25,OPEN,
-Indianapolis Colts,25,OPEN,
+Houston Texans,20,OPEN,
+Indianapolis Colts,20,OPEN,
 Jacksonville Jaguars,22,SOLD,bangarangandrew
 Kansas City Chiefs & Notre Dame,65,SOLD,ricardomontez1
 Las Vegas Raiders - Coin Flip Loss SMH,60,SOLD,ehhhhdee720
 Los Angeles Chargers,20,SOLD,zucco0120
-Los Angeles Rams,45,OPEN,
+Los Angeles Rams,40,OPEN,
 Miami Dolphins & Ole Miss - Scrapiron Special,15,SOLD,scrapironsports
 Minnesota Vikings,24.5,SOLD,ryebread7801
 New England Patriots,45,SOLD,ryebread7801
-New Orleans Saints,30,OPEN,
-New York Giants,40,OPEN,
+New Orleans Saints,25,OPEN,
+New York Giants,30,OPEN,
 New York Jets,20,SOLD,pespina9
-Philadelphia Eagles,25,OPEN,
+Philadelphia Eagles,20,OPEN,
 Pittsburgh Steelers,28,SOLD,dhugg9894
 San Francisco 49ers,40,SOLD,bangarangandrew
 Seattle Seahawks,20,SOLD,scrapironsports
@@ -45,3 +43,4 @@ South Carolina,16,SOLD,ohhale
 Texas,35,SOLD,abearsfan23
 USC,18,SOLD,scrapironsports
 Washington,14,SOLD,scrapironsports
+Arizona Cardinals & Buffalo Bills,70,SOLD,bangarangandrew

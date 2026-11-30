@@ -1,34 +1,53 @@
 spot,price,state,buyer
-Arizona Cardinals/Phoenix Suns/Diamondbacks - FROSTBITE ,,OPEN,
-Atlanta Falcons/Hawks/Braves - FROSTBITE,,OPEN,
-Baltimore Ravens/Sacramento Kings/Orioles - FROSTBITE,,OPEN,
-Buffalo Bills/Toronto Raptors/Blue Jays - FROSTBITE,,OPEN,
-Carolina Panthers/Charlotte Hornets - FROSTBITE,,OPEN,
-Chicago Bears/Bulls/Cubs - FROSTBITE,,OPEN,
-Cincinnati Bengals/Reds - FROSTBITE,,OPEN,
-Cleveland Browns/Cavaliers/Guardians - FROSTBITE,,OPEN,
-Dallas Cowboys/Mavericks/Texas Rangers - FROSTBITE,,OPEN,
-Denver Broncos/Nuggets/Colorado Rockies - FROSTBITE,,OPEN,
-Detroit Lions/Pistons/Tigers - FROSTBITE,,OPEN,
-Green Bay Packers/Milwaukee Bucks/Brewers - FROSTBITE,,OPEN,
-Houston Texans/Rockets/Astros - FROSTBITE,,OPEN,
-Indianapolis Colts/Indiana Packers/Chicago White Sox - FROSTBITE,,OPEN,
-Jacksonville Jaguars/San Diego Padres - FROSTBITE,,OPEN,
-Kansas City Chiefs/Oklahoma City Thunder/Royals - FROSTBITE,,OPEN,
-Las Vegas Raiders/Utah Jazz/Oakland A's  -FROSTBITE,,OPEN,
-Los Angeles Chargers/Clippers/Dodgers - FROSTBITE,,OPEN,
-Los Angeles Rams/Lakers/Angels - FROSTBITE,,OPEN,
-Miami Dolphins/Heat/Marlins - FROSTBITE,,OPEN,
-Minnesota Vikings/Timberwolves/Twins - FROSTBITE,,OPEN,
-New England Patriots/Boston Celtics/Red Sox - FROSTBITE,,OPEN,
-New Orleans Saints/Pelicans - FROSTBITE,,OPEN,
-New York Giants/Knicks/Yankees - FROSTBITE,,OPEN,
-New York Jets/Nets/Mets - FROSTBITE,,OPEN,
-Philadelphia Eagles/76ers/Phillies -FROSTBITE,,OPEN,
-Pittsburgh Steelers/San Antonio Spurs/Pirates - FROSTBITE,,OPEN,
-San Francisco 49ers/Golden State Warriors/Giants - FROSTBITE,,OPEN,
-Seattle Seahawks/Portland Trailblazers/Mariners - FROSTBITE,,OPEN,
-Tampa Bay Buccaneers/Orlando Magic/Rays - FROSTBITE,,OPEN,
-Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals - FROSTBITE,,OPEN,
-Washington Commanders/Wizards/Nationals - FROSTBITE,,OPEN,
-MISC - FROSTBITE,,OPEN,
+Baltimore Ravens/Sacramento Kings/Orioles - FROSTBITE,185,SOLD,rcustodio13
+Buffalo Bills/Toronto Raptors/Blue Jays - FROSTBITE,270,SOLD,jkirish1
+Carolina Panthers/Charlotte Hornets - FROSTBITE,42,SOLD,rictyler
+Chicago Bears/Bulls/Cubs - FROSTBITE,190,SOLD,hd_breakz
+Cincinnati Bengals/Reds - FROSTBITE,160,SOLD,rpadron15
+Cleveland Browns/Cavaliers/Guardians - FROSTBITE,215,SOLD,rcustodio13
+Dallas Cowboys/Mavericks/Texas Rangers - FROSTBITE,190,SOLD,rcustodio13
+Denver Broncos/Nuggets/Colorado Rockies - FROSTBITE,82,SOLD,rictyler
+Detroit Lions/Pistons/Tigers - FROSTBITE,189,SOLD,hd_breakz
+Green Bay Packers/Milwaukee Bucks/Brewers - FROSTBITE,93,SOLD,jsellzcards
+Houston Texans/Rockets/Astros - FROSTBITE,174,SOLD,joshkelly55rc
+Kansas City Chiefs/Oklahoma City Thunder/Royals - FROSTBITE,190,SOLD,joshkelly55rc
+Los Angeles Chargers/Clippers/Dodgers - FROSTBITE,185,SOLD,joshkelly55rc
+Los Angeles Rams/Lakers/Angels - FROSTBITE,200,SOLD,rcustodio13
+Minnesota Vikings/Timberwolves/Twins - FROSTBITE,81,SOLD,jsellzcards
+New England Patriots/Boston Celtics/Red Sox - FROSTBITE,190,SOLD,rcustodio13
+New York Giants/Knicks/Yankees - FROSTBITE,175,SOLD,hd_breakz
+Philadelphia Eagles/76ers/Phillies -FROSTBITE,102,SOLD,joshkelly55rc
+Pittsburgh Steelers/San Antonio Spurs/Pirates - FROSTBITE,185,SOLD,jkirish1
+San Francisco 49ers/Golden State Warriors/Giants - FROSTBITE,235,SOLD,jkirish1
+Seattle Seahawks/Portland Trailblazers/Mariners - FROSTBITE,28,SOLD,rictyler
+Tampa Bay Buccaneers/Orlando Magic/Rays - FROSTBITE,75,SOLD,rpadron15
+Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals - FROSTBITE,97,SOLD,rictyler
+Washington Commanders/Wizards/Nationals - FROSTBITE,140,SOLD,hmin
+MISC - FROSTBITE,180,SOLD,rpadron15
+#1,234,SOLD,jkirish1
+#4,260,SOLD,jkirish1
+#8,256,SOLD,jkirish1
+#9,265,SOLD,jkirish1
+#11,185,SOLD,rcustodio13
+#14,190,SOLD,rcustodio13
+#15,190,SOLD,rcustodio13
+#16,185,SOLD,jkirish1
+#18,190,SOLD,jkirish1
+#20,185,SOLD,rcustodio13
+#22,105,SOLD,rpadron15
+#23,170,SOLD,joshkelly55rc
+#24,174,SOLD,hd_breakz
+#28,190,SOLD,hd_breakz
+#30,165,SOLD,hd_breakz
+#31,125,SOLD,joshkelly55rc
+#33,165,SOLD,hd_breakz
+#35,48,SOLD,jsellzcards
+#36,145,SOLD,serg2234
+#38,91,SOLD,jsellzcards
+#41,100,SOLD,rpadron15
+#42,120,SOLD,hmin
+#45,37,SOLD,jsellzcards
+"Atlanta Falcons/Hawks/Braves - FROSTBITE, Las Vegas Raiders/Utah Jazz/Oakland A's  -FROSTBITE",41,SOLD,rictyler
+"Indianapolis Colts/Indiana Packers/Chicago White Sox - FROSTBITE, Miami Dolphins/Heat/Marlins - FROSTBITE",39,SOLD,ryanfra49600
+"Jacksonville Jaguars/San Diego Padres - FROSTBITE, New York Jets/Nets/Mets - FROSTBITE",28,SOLD,ryanfra49600
+"Arizona Cardinals/Phoenix Suns/Diamondbacks - FROSTBITE , New Orleans Saints/Pelicans - FROSTBITE",11,SOLD,kdckid

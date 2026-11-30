@@ -3,7 +3,7 @@ spot,price,state,buyer
 ATL - Drake London | ATL/PHI - Michael Vick | ATL - Tua Tagovailoa,23.2,SOLD,williamlam2030
 ATL - Zachariah Branch | ATL - Tony Gonzalez,20,SOLD,rynsmith
 ATL - Deion Sanders | ATL - Michael Penix Jr.,20,SOLD,williamlam2030
-"AZ - Jeremiyah Love | AZ Others - B. Baker, C. Bistontis, D. Burke, J. Brissett, J. Conner, M. Harrison Jr., W. Johnson",195,OPEN,
+"AZ - Jeremiyah Love | AZ Others - B. Baker, C. Bistontis, D. Burke, J. Brissett, J. Conner, M. Harrison Jr., W. Johnson",156,SOLD,boitsbsu
 AZ - Carson Beck | AZ/LAR - Kurt Warner | AZ - Trey Benson,159,OPEN,
 AZ - Trey McBride | AZ - Larry Fitzgerald | AZ - Reggie Virgil,17,SOLD,williamlam2030
 AZ - Pat Tillman | AZ - Michael Wilson,35,SOLD,mxr29
@@ -25,7 +25,7 @@ CHI - Colston Loveland | CHI - William Perry | CHI - Jim McMahon,44,SOLD,dw2835
 CHI - Rome Odunze | CHI - Dillon Thieneman,42.75,SOLD,csminix46
 "CIN -JoeBurrow|CINOthers-A.Mims,C.Howell,C.Young,D.Lawrence,E.McPherson,J.Allen, J.Endries,K.Jenkins, T. Davis, T. Higgins,CIN ",300,SOLD,farwick22
 CIN - Chase Brown | CIN - Boomer Esiason,10,SOLD,williamlam2030
-"CLE - KC Concepcion | CLE Others - A. Anderson, C. Tillman, D. Sampson, D. Ward, G. Delpit, J. Jeudy, J. Royer, M. Graham",105,OPEN,
+"CLE - KC Concepcion | CLE Others - A. Anderson, C. Tillman, D. Sampson, D. Ward, G. Delpit, J. Jeudy, J. Royer, M. Graham",73.5,SOLD,dboyz_909
 CLE - Denzel Boston | CLE - Harold Fannin Jr. | CLE - Ozzie Newsome,85,OPEN,
 CLE - Quinshon Judkins | CLE - Joe Thomas | CLE - Bernie Kosar,35,SOLD,dontlaughimemo
 CLE - Carson Schwesinger | CLE - Emmanuel McNeil-Warren | CLE - Spencer Fano,33,SOLD,blackravens21
@@ -35,7 +35,7 @@ DAL - Caleb Downs | DAL - DeMarco Murray,64,SOLD,shanec11
 DAL - CeeDee Lamb | DAL - Javonte Williams | DAL - Michael Irvin,37,SOLD,norcalsonger
 DAL - Brandon Aubrey | DAL - Malachi Lawrence | | DAL - Jason Witten,14,SOLD,williamlam2030
 DAL - Troy Aikman | DAL - Dez Bryant,20,SOLD,igetcardsyeah
-"DEN - Bo Nix | DEN Others - A. Estime, C. Sutton, D. Bentley, J. Dobbins, J. Joly, N. Bonitto, Q. Meinerz, T. Hufanga, T. York, Z. Allen",159,OPEN,
+"DEN - Bo Nix | DEN Others - A. Estime, C. Sutton, D. Bentley, J. Dobbins, J. Joly, N. Bonitto, Q. Meinerz, T. Hufanga, T. York, Z. Allen",112,SOLD,dboyz_909
 DEN - Pat Surtain II | DEN - Von Miller | DEN - Steve Atwater,35,SOLD,rjhumes17
 DEN - Jaylen Waddle | DEN - Terrell Davis,18,SOLD,rjhumes17
 DEN - John Elway | DEN - RJ Harvey,10,SOLD,travo8
@@ -44,7 +44,7 @@ DEN - Jonah Coleman | DEN - Marvin Mims Jr.,40,SOLD,jessejes94799
 DET - Amon-Ra St. Brown | DET - Sam LaPorta | DET - Brian Branch,60,SOLD,mittenmitten
 DET/LAR - Jared Goff | DET - Barry Sanders,60,SOLD,mittenmitten
 "GB - Jordan Love | GB Others - B. Cisse, C. McCellan, C. Watson, D. Jackson, D. Sutton, D. Wicks, J. Bullard, J. Reed, L. Musgrave, L. Ness, M. Lloyd, S. Williams, T. Kraft, X. Mckinney",34,SOLD,in_nova_tive
-GB - Micah Parsons | GB - Edgerrin Cooper | GB - LeRoy Butler,49,OPEN,
+GB - Micah Parsons | GB - Edgerrin Cooper | GB - LeRoy Butler,34.3,SOLD,loganwin27
 GB - Matthew Golden | GB - Sterling Sharpe | GB - James Lofton,35,SOLD,in_nova_tive
 GB - Josh Jacobs | GB - Brett Favre,35,SOLD,tacobabe
 "HOU - CJ Stroud | HOU Others - C. Bullock, C. Stover, D. Montgomery, D. Schultz, D. Stingley Jr., H. To'oTo'o K. Lassiter, K. McDonald, K. Rutledge, L. Bond, M. Klein, N. Whittington, R. Blankenship",45,SOLD,htxcollectables
@@ -86,7 +86,7 @@ NE - TreVeyon Henderson | NE - Ty Law | NE - Kayshon Boutte,49,OPEN,
 NE - Rob Gronkowski | NE - Adam Vinatieri,21,SOLD,chayknee
 NE - Christian Gonzalez | NE - Eli Raridon,15.2,SOLD,collinscardmadness
 "NE/TB - Tom Brady | TB Others - A. Winfield, C. Braswell, C. Godwin, C. Otton, G. Barton, J. McMillan, J. Trotter, K. Gainwell, T. Johnson, V. Vea",305,SOLD,bryanhol64989
-TB - Emeka Egbuka | TB - Warren Sapp | TB - Ted Hurst,49,OPEN,
+TB - Emeka Egbuka | TB - Warren Sapp | TB - Ted Hurst,34.3,SOLD,babypluto34
 TB/CLE - Baker Mayfield | TB - Jalon Daniels | TB - Mike Alstott,45,SOLD,williamlam2030
 TB - Rueben Bain Jr. | TB - Bucky Irving,29,SOLD,shanec11
 "NO - Jordyn Tyson | NO Others - B. Bresee, B. Lance, C. Miller, C. Olave, J. Johnson, K. McKinstry, O. Delp, S. Rattler, T. Etienne Jr., T. Hill",90,SOLD,grubbykc
@@ -97,9 +97,9 @@ NYG - Arvell Reese | NYG - Eli Manning | NYG - Lawrence Taylor,95,SOLD,fasanospo
 NYG - Malik Nabers | NYG - Cam Skattebo | NYG - Malachi Fields,47.2,SOLD,murphbros
 "NYJ - Cade Klubnik | NYJ Others - A. Mitchell, D. Davis, D. Ponds, G. Smith, M. Fitzpatrick, M. Taylor, T. Sweat",85,OPEN,
 NYJ - David Bailey | NYJ - Braelon Allen | NYJ - Darrelle Revis,45,SOLD,blackravens21
-NYJ - Kenyon Sadiq | NYJ - Omar Cooper Jr.,75,OPEN,
-NYJ - Garrett Wilson | NYJ - Breece Hall,45,OPEN,
-"PHI - Makai Lemon | PHI Others - C. Dejean, D. Goedert, D. Lawson, D. Smith, E. Stowers, J. Campbell, J. Trotter, J. Mailata, W. Shipley",119,OPEN,
+NYJ - Kenyon Sadiq | NYJ - Omar Cooper Jr.,75,SOLD,dcialone
+NYJ - Garrett Wilson | NYJ - Breece Hall,31.5,SOLD,dboyz_909
+"PHI - Makai Lemon | PHI Others - C. Dejean, D. Goedert, D. Lawson, D. Smith, E. Stowers, J. Campbell, J. Trotter, J. Mailata, W. Shipley",88,SOLD,williamlam2030
 PHI - Jalen Hurts | PHI - LeSean McCoy | PHI - Tank Bigsby,99,OPEN,
 PHI/NYG - Saquon Barkley | PHI - Brian Westbrook | PHI - Eric Allen,75,OPEN,
 PHI - Cole Payton | PHI - Brian Dawkins | PHI - Jalen Carter,14.25,SOLD,bergy26

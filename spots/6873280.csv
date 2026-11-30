@@ -1,32 +1,22 @@
 spot,price,state,buyer
 Arizona Cardinals,11.2,SOLD,cjduell
-Atlanta Falcons,8,OPEN,
-Baltimore Ravens,13,OPEN,
+Atlanta Falcons,3,SOLD,cjduell
 Buffalo Bills,10,SOLD,calumbrown53
-Carolina Panthers,14,OPEN,
 Chicago Bears,12,SOLD,jananthanmah
 Cincinnati Bengals,9.6,SOLD,felix8888
-Cleveland Browns,15,OPEN,
-Dallas Cowboys,15,OPEN,
-Denver Broncos,14,OPEN,
 Detroit Lions,10,SOLD,dave31103
-Green Bay Packers,14,OPEN,
-Houston Texans,12,OPEN,
-Indianapolis Colts,11,OPEN,
+Indianapolis Colts,1,SOLD,cjduell
 Jacksonville Jaguars,5.6,SOLD,rocketjessie
-Kansas City Chiefs,27,OPEN,
 Las Vegas Raiders,30,SOLD,jananthanmah
 Los Angeles Chargers,4,SOLD,rocketjessie
-Los Angeles Rams,18,OPEN,
+Los Angeles Rams,12.6,SOLD,mddj24
 Miami Dolphins,4,SOLD,cjduell
-Minnesota Vikings,9,OPEN,
+Minnesota Vikings,3,SOLD,mddj24
 New England Patriots,13,SOLD,jananthanmah
-New Orleans Saints,13,OPEN,
 New York Giants,10,SOLD,felix8888
-New York Jets,8,OPEN,
+New York Jets,2,SOLD,dave31103
 Philadelphia Eagles,11.2,SOLD,dave31103
-Pittsburgh Steelers,11,OPEN,
 Seattle Seahawks,12,SOLD,felix8888
 Tampa Bay Buccaneers,9,SOLD,cjduell
-Tennessee Titans,15,OPEN,
-Washington Commanders,9,OPEN,
+Washington Commanders,1,SOLD,felix8888
+"Ravens,Panthers,Browns,Cowboys,Broncos,Packers,Texans,Chiefs,Saints,Steelers,Titans",40,SOLD,joshsho79837

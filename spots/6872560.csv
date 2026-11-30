@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,85,SOLD,allgasnobreakz
+Atlanta Falcons,115,SOLD,jason97732
+Baltimore Ravens,135,SOLD,danielwei52125
+Buffalo Bills,120,SOLD,allgasnobreakz
+Carolina Panthers,98,SOLD,allgasnobreakz
+Chicago Bears,74,SOLD,allgasnobreakz
+Cincinnati Bengals,88,SOLD,iiiricardo
+Cleveland Browns,75,SOLD,mjskradski
+Dallas Cowboys,122,SOLD,danielwei52125
+Denver Broncos,120,SOLD,mjskradski
+Detroit Lions,110,SOLD,dudegolferjosh4
+Green Bay Packers,95,SOLD,tyb1659
+Houston Texans,90,SOLD,theopalmarketplace
+Indianapolis Colts,83,SOLD,amoore9295
+Jacksonville Jaguars,91,SOLD,mjskradski
+Kansas City Chiefs,135,SOLD,danielwei52125
+Las Vegas Raiders,83,SOLD,jason97732
+Los Angeles Chargers,118,SOLD,jason97732
+Los Angeles Rams,200,SOLD,jordanwong_20
+Miami Dolphins,116,SOLD,iiiricardo
+Minnesota Vikings,135,SOLD,ryanree76239
+New England Patriots,120,SOLD,allgasnobreakz
+New Orleans Saints,85,SOLD,rconley115
+New York Giants,101,SOLD,dudegolferjosh4
+New York Jets,74,SOLD,kylebrown2424
+Philadelphia Eagles,98,SOLD,dudegolferjosh4
+Pittsburgh Steelers,94,SOLD,tyb1659
+San Francisco 49ers,106,SOLD,ryanree76239
+Seattle Seahawks,81,SOLD,kylebrown2424
+Tampa Bay Buccaneers,89,SOLD,amoore9295
+Tennessee Titans,81,SOLD,theopalmarketplace
+Washington Commanders,79,SOLD,amoney23
+Miscellaneous,117,SOLD,danielwei52125
+#1,88,SOLD,mjskradski
+#3,94,SOLD,tyb1659
+#5,95,SOLD,ryanree76239
+#8,106,SOLD,dudegolferjosh4
+#9,110,SOLD,dudegolferjosh4
+#11,120,SOLD,dudegolferjosh4
+#12,115,SOLD,ryanree76239
+#15,125,SOLD,danielwei52125
+#16,140,SOLD,dudegolferjosh4
+#22,120,SOLD,danielwei52125
+#26,91,SOLD,jason97732
+#33,83,SOLD,amoore9295

@@ -1,9 +1,5 @@
 spot,price,state,buyer
 Los Angeles Chargers,2,SOLD,calebada49709
-#10,2,OPEN,
-#11,2,OPEN,
-#12,2,OPEN,
-#13,2,OPEN,
 #14,2,OPEN,
 #15,2,OPEN,
 #16,2,OPEN,
@@ -31,3 +27,7 @@ Miami Dolphins,1,SOLD,calebada49709
 San Francisco 49ers,1,SOLD,bjam1986
 New Orleans Saints,2,SOLD,jb074
 Minnesota Vikings,2,SOLD,jb074
+Denver Broncos,1,SOLD,streetfighterii
+Jacksonville Jaguars,2,SOLD,gazjon819
+Baltimore Ravens,2,SOLD,joshmor55811
+New England Patriots,2,SOLD,hatton23

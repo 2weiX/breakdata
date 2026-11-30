@@ -1,12 +1,11 @@
 spot,price,state,buyer
-Division 1,,OPEN,
-Division 2,,OPEN,
-Division 3,,OPEN,
-Division 4,,OPEN,
-Division 5,,OPEN,
-Division 6,,OPEN,
-Division 7,,OPEN,
-Division 8,,OPEN,
-Division 9,,OPEN,
-Division 10,,OPEN,
-Division 11,,OPEN,
+Division 1,18,SOLD,vmark85
+Division 2,47,SOLD,lagdal
+Division 3,26,SOLD,lagdal
+Division 4,28,SOLD,vmark85
+Division 5,21,SOLD,t3_golf_co
+Division 6,41,SOLD,gemmedat
+Division 8,16,SOLD,t3_golf_co
+Division 10,41,SOLD,gemmedat
+Division 11,36,SOLD,gemmedat
+#10,1,OPEN,
