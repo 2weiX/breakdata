@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,300,SOLD,jsn9811
+Chicago Bears,313,SOLD,jsn9811
+#3,360,SOLD,hmin
+Detroit Lions,295,SOLD,jsn9811
+Los Angeles Rams,320,SOLD,jsn9811
+Los Angeles Chargers,285,SOLD,jsn9811
+New York Giants,275,SOLD,jsn9811
+Houston Texans,250,SOLD,jsn9811
+New England Patriots,266,SOLD,jsn9811
+#10,235,SOLD,slimmpickinz
+Buffalo Bills,235,SOLD,slimmpickinz
+San Francisco 49ers,243,SOLD,slimmpickinz
+#13,235,SOLD,clippersfan2013
+Dallas Cowboys,248,SOLD,clippersfan2013
+Cincinnati Bengals,214,SOLD,clippersfan2013
+Minnesota Vikings,205,SOLD,lyricaldreidel44
+#17,195,SOLD,sportsdad3
+#18,200,SOLD,clippersfan2013
+Philadelphia Eagles,215,SOLD,clippersfan2013
+#20,223,SOLD,jsn9811
+#21,215,SOLD,jsn9811
+#22,223,SOLD,jsn9811
+#23,225,SOLD,jsn9811
+Denver Broncos,220,SOLD,jsn9811
+#25,220,SOLD,alexbaseball89
+Kansas City Chiefs,233,SOLD,jsn9811
+MISC,140,SOLD,sportsdad3
+Cleveland Browns,145,SOLD,sportsdad3
+Washington Commanders,66,SOLD,sportsdad3
+Pittsburgh Steelers,730,SOLD,jsn9811
+Green Bay Packers,245,SOLD,jsn9811
+Baltimore Ravens,151,SOLD,aldog714
+Tampa Bay Buccaneers,52,SOLD,jsn9811
+Atlanta Falcons,2,SOLD,pannapictagraphist
+Jacksonville Jaguars,5,SOLD,pannapictagraphist
+Carolina Panthers,10,SOLD,pannapictagraphist
+Seattle Seahawks,14,SOLD,shedhunter
+Tennessee Titans,6,SOLD,pannapictagraphist
+"Indianapolis Colts, Miami Dolphins",20,SOLD,pannapictagraphist
+"Las Vegas Raiders, New Orleans Saints",25,SOLD,motherofbulldogs3
+"Arizona Cardinals, New York Jets",14,SOLD,pannapictagraphist

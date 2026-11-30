@@ -1,33 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,8,OPEN,
 Atlanta Falcons,2,SOLD,michaelkramer29
 Baltimore Ravens,4,SOLD,michaelkramer29
 Buffalo Bills,8,SOLD,ren03665
-Carolina Panthers,4,OPEN,
+Carolina Panthers,2,SOLD,michaelkramer29
 Chicago Bears,4.8,SOLD,michaelkramer29
 Cincinnati Bengals,6,SOLD,valentino2104
 Cleveland Browns,4,SOLD,michaelkramer29
-Dallas Cowboys,6,OPEN,
+Dallas Cowboys,4,SOLD,michaelkramer29
 Denver Broncos,3,SOLD,basti_2710
 Detroit Lions,3.2,SOLD,michaelkramer29
 Green Bay Packers,4.5,SOLD,ts_packers
-Houston Texans,5,OPEN,
 Indianapolis Colts,2,SOLD,basti_2710
 Jacksonville Jaguars,4,SOLD,basti_2710
-Kansas City Chiefs,10,OPEN,
-Las Vegas Raiders,14,OPEN,
-Los Angeles Chargers,3,OPEN,
-Los Angeles Rams,9,OPEN,
-Miami Dolphins,5,OPEN,
+Kansas City Chiefs,8,SOLD,carlosgc
+Las Vegas Raiders,11,SOLD,carlosgc
+Los Angeles Chargers,2,SOLD,carlosgc
+Rams + Texans,10,SOLD,finja_nyg
+Miami Dolphins,4,SOLD,aquaorangecollector_1
 Minnesota Vikings,4,SOLD,asto80398
 New England Patriots,6,SOLD,basti_2710
-New Orleans Saints,5,OPEN,
 New York Giants,7,SOLD,finja_nyg
-New York Jets,4,OPEN,
-Philadelphia Eagles,5,OPEN,
+New York Jets,2,SOLD,michaelkramer29
+Eagles + Bucs,7,SOLD,michaelkramer29
 Pittsburgh Steelers,5,SOLD,bokeeh
 San Francisco 49ers,7,SOLD,valentino2104
 Seattle Seahawks,4.8,SOLD,michaelkramer29
-Tampa Bay Buccaneers,5,OPEN,
-Tennessee Titans,6,OPEN,
 Washington Commanders,4,SOLD,basti_2710

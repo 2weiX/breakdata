@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+T,134,SOLD,aldog714
+Pittsburgh Steelers,136,SOLD,aldog714
+Chicago Bears,131,SOLD,aldog714
+T,91,SOLD,aldog714
+Dallas Cowboys,86,SOLD,johnkho23
+Buffalo Bills,75,SOLD,jdharris23
+T,85,SOLD,jdharris23
+T,85,SOLD,jdharris23
+New York Giants,83,SOLD,aldog714
+Washington Commanders,82,SOLD,jdharris23
+Tampa Bay Buccaneers,101,SOLD,marlymarl_13
+Los Angeles Rams,95,SOLD,endzonechasers
+Philadelphia Eagles,117,SOLD,marlymarl_13
+T,99,SOLD,endzonechasers
+Minnesota Vikings,100,SOLD,endzonechasers
+Cleveland Browns,110,SOLD,marlymarl_13
+T,115,SOLD,marlymarl_13
+T,116,SOLD,marlymarl_13
+Green Bay Packers,91,SOLD,endzonechasers
+New England Patriots,91,SOLD,marlymarl_13
+San Francisco 49ers,97,SOLD,endzonechasers
+T,97,SOLD,endzonechasers
+Detroit Lions,93,SOLD,marlymarl_13
+Kansas City Chiefs,94,SOLD,endzonechasers
+T,53,SOLD,jdharris23
+T,80,SOLD,marlymarl_13
+Los Angeles Chargers,42,SOLD,jdharris23
+New Orleans Saints,30,SOLD,jacobz2736
+Seattle Seahawks,42,SOLD,aldog714
+Cincinnati Bengals,30,SOLD,aldog714
+T,17,SOLD,aldog714
+Atlanta Falcons,46,SOLD,gr8chase
+MISC,32,SOLD,endzonechasers
+Baltimore Ravens,31,SOLD,marlymarl_13
+Las Vegas Raiders,28,SOLD,gr8chase
+Denver Broncos,24,SOLD,aldog714
+Carolina Panthers,19,SOLD,aldog714
+Houston Texans,10,SOLD,gr8chase
+Indianapolis Colts,12,SOLD,givvygobbler20
+Tennessee Titans,11,SOLD,jmoney_247
+Miami Dolphins,9,SOLD,jacobz2736
+Jacksonville Jaguars,10,SOLD,aldog714
+New York Jets,7,SOLD,jacobz2736
+Arizona Cardinals,1,SOLD,jacobz2736

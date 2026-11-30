@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,18,OPEN,
-Atlanta Falcons,5,OPEN,
+Atlanta Falcons,4,SOLD,michaelkramer29
 Baltimore Ravens,8,SOLD,kawara
 Buffalo Bills,12,SOLD,carlosgc
 Carolina Panthers,6,OPEN,
@@ -12,22 +12,22 @@ Denver Broncos,8,OPEN,
 Detroit Lions,8,SOLD,carlosgc
 Green Bay Packers,8,SOLD,ts_packers
 Houston Texans,6,SOLD,ernie474
-Indianapolis Colts,4,OPEN,
+Indianapolis Colts,3,OPEN,
 Jacksonville Jaguars,4.8,SOLD,nudla1210
 Kansas City Chiefs,14,SOLD,carlosgc
 Las Vegas Raiders,25.2,SOLD,carlosgc
-Los Angeles Chargers,4,OPEN,
+Los Angeles Chargers,3,OPEN,
 Los Angeles Rams,12,OPEN,
 Miami Dolphins,5,SOLD,aquaorangecollector_1
 Minnesota Vikings,5.1,SOLD,oatsharpgaming
-New England Patriots,14,OPEN,
+New England Patriots,12,OPEN,
 New Orleans Saints,9,SOLD,biggenecards
-New York Jets,8,OPEN,
+New York Giants,14,SOLD,finja_nyg
+New York Jets,6,OPEN,
+Philadelphia Eagles,9.6,SOLD,brodaniel7878
 Pittsburgh Steelers,10,SOLD,bokeeh
 San Francisco 49ers,12,SOLD,rayleigh_j_b
 Seattle Seahawks,12,SOLD,fabian_klr
-Tampa Bay Buccaneers,8,OPEN,
-Tennessee Titans,12,OPEN,
-Washington Commanders,8,OPEN,
-New York Giants,14,SOLD,finja_nyg
-Philadelphia Eagles,9.6,SOLD,brodaniel7878
+Tampa Bay Buccaneers,7,OPEN,
+Tennessee Titans,10,OPEN,
+Washington Commanders,6,OPEN,
