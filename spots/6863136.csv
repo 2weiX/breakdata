@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Indianapolis Colts,155,SOLD,carlpra
+Traded,155,SOLD,carlpra
 Cleveland Browns,105,SOLD,sirphillip22
 NIL,130,SOLD,sirphillip22
 Traded,128,SOLD,abcards9
@@ -7,10 +7,35 @@ Traded,125,SOLD,sirphillip22
 New England Patriots,135,SOLD,chipbyr
 Minnesota Vikings,98,SOLD,goody_rips
 Los Angeles Rams,128,SOLD,chipbyr
-Cincinnati Bengals,149,SOLD,abcards9
+Traded,149,SOLD,abcards9
 Philadelphia Eagles,137,SOLD,pricecards2486
 Traded,130,SOLD,goody_rips
-#12,135,SOLD,goody_rips
+Traded,135,SOLD,goody_rips
 Buffalo Bills,140,SOLD,drewsidius
 San Francisco 49ers,143,SOLD,goody_rips
-#15,1,OPEN,
+Traded,115,SOLD,abcards9
+Traded,134,SOLD,billybobtheclown
+Denver Broncos,133,SOLD,billybobtheclown
+New York Giants,138,SOLD,abcards9
+Los Angeles Chargers,135,SOLD,billybobtheclown
+Traded,145,SOLD,billybobtheclown
+Traded,144,SOLD,carlpra
+Indianapolis Colts,133,SOLD,drewsidius
+Chicago Bears,39,SOLD,zrb847
+Cincinnati Bengals,97,SOLD,chipbyr
+Detroit Lions,78,SOLD,mikehar19741
+Traded,100,SOLD,drewsidius
+Seattle Seahawks,120,SOLD,chipbyr
+Pittsburgh Steelers,103,SOLD,carlpra
+Kansas City Chiefs,78,SOLD,abcards9
+Traded,84,SOLD,abcards9
+Baltimore Ravens,68,SOLD,mikehar19741
+Las Vegas Raiders,68,SOLD,billybobtheclown
+Green Bay Packers,64,SOLD,mikehar19741
+Traded,55,SOLD,mikehar19741
+Dallas Cowboys,54,SOLD,drewsidius
+Jacksonville Jaguars,22,SOLD,mamirosa
+"Miami Dolphins, New York Jets",31,SOLD,rebeccaroma
+"Houston Texans, Washington Commanders",35,SOLD,huxzilla
+"Tampa Bay Buccaneers, Tennessee Titans",37,SOLD,sirphillip22
+"Arizona Cardinals, Atlanta Falcons, Carolina Panthers, New Orleans Saints",50,SOLD,brentwes98282

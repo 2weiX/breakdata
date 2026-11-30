@@ -1,84 +1,97 @@
 spot,price,state,buyer
-Akron (Jordan Gant),,OPEN,
-"Alabama (Lotzeir Brooks, Cederian Morgan, Ezavier Crowell)",,OPEN,
-Arizona,,OPEN,
-"Arizona State (Raiden Vines-Bright, Cutter Boley, Sparky, Omarion Miller)",,OPEN,
-"Arkansas (KJ Jackson, Chris Marshall, Antwann Hill Jr.)",,OPEN,
-"Auburn (Bryson Washington, Jeremiah Cobb)",,OPEN,
-"Baylor (Bruiser, Michael Turner)",,OPEN,
-Boise State (Sire Gaines),,OPEN,
-Boston College (Kaelan Chudzinski),,OPEN,
-"BYU (Bear Bachmeier, Tiger Bachmeier)",,OPEN,
-"California (Jaron-Keawe Sagapolutele, Chase Hendricks)",,OPEN,
-"Cincinnati (JC French IV, Cole Tabb)",,OPEN,
-"Clemson (Sammy Brown, T.J. Moore)",,OPEN,
-"Colorado (Joseph Williams, Danny Scudero)",,OPEN,
-Delaware (Nick Minicucci),,OPEN,
-"Duke (Cooper Barkate, Darian Mensah, Jeremiah Hasley)",,OPEN,
-"Florida (London Montgomery, Aaron Philo, TJ Abrams)",,OPEN,
-"Florida State (Lawayne McCoy, Micahi Danzy, Mandrell Desir)",,OPEN,
-Fresno State (Bryson Donelson),,OPEN,
-"Georgia (London Humphreys, Chauncey Bowens, Lawson Luckie)",,OPEN,
-"Houston (Re'Shaun Sanford, Amare Thomas)",,OPEN,
-"Illinois (Katin Houser, Alex Perry, Ca'Lil Valentine)",,OPEN,
-"Indiana (Turbo Richard, Tyrique Tucker, Josh Hoover, Nick Marsh, Hoosier The Bison)",,OPEN,
-Iowa (DJ Vonnahme),,OPEN,
-"Iowa State (Cy The Cardinal, Jaylen Raynor)",,OPEN,
-"Kansas (Chase Jenkins, Big Jay and Baby Jay, Cam Pickett)",,OPEN,
-"Kansas State (Garrett Oakley, Joe Jackson, Jaron Tibbs)",,OPEN,
-Kentucky (Kenny Minchey),,OPEN,
-Louisiana (ULL) (Lunch Winfield),,OPEN,
-Louisville (Keyjuan Brown),,OPEN,
-"LSU (Caden Durham, Jackson Harris)",,OPEN,
-"Maryland (Sidney Stewart, Zahir Mathis)",,OPEN,
-"Miami (Cooper Barkate, Darian Mensah, CharMar Brown, Joshua Moore, Vandrevius Jacobs)",,OPEN,
-"Michigan (JJ Buchanan, Bryce Underwood, John Henry Daley)",,OPEN,
-"Michigan State (Alessio Milivojevic, Brandon Tullis, KK Smith)",,OPEN,
-Minnesota (Jalen Smith),,OPEN,
-"Mississippi State (Fluff Bothwell, Kamario Taylor)",,OPEN,
-"Missouri (Truman The Tiger, Jamal Roberts)",,OPEN,
-NC State (Victor Snow),,OPEN,
-"Nebraska (Herbie Husker, Anthony Colandrea, Kwazi Gilmer)",,OPEN,
-New Mexico (Jack Layne),,OPEN,
-"Northwestern (Joseph Himon II, Caleb Komolafe)",,OPEN,
-"Notre Dame (CJ Carr, Leonard Moore, Aneyas Williams)",,OPEN,
-"Ohio State (Bo Jackson, Brutus Buckeye, Isaiah West)",,OPEN,
-"Oklahoma (Taylor Wein, Tory Blaylock, Parker Livingstone, Jayden Jackson)",,OPEN,
-"Oklahoma State (Caleb Hawkins, Chris Barnes, Wyatt Young, Drew Mestemaker)",,OPEN,
-Ole Miss (Kewan Lacy),,OPEN,
-"Oregon (Jeremiah McClellan, Dante Moore, Jamari Johnson)",,OPEN,
-Penn State,,OPEN,
-"Pittsburgh (Mason Heintschel, Ja'Kyrian Turner, Cataurus Hicks)",,OPEN,
-"Purdue (Ryan Browne, Fame Ijeboi)",,OPEN,
-"Rutgers (Dylan Lonergan, AJ Surace, Antwan Raymond, KJ Duff)",,OPEN,
-"San Diego State (Jordan Napier, Lucky Sutton)",,OPEN,
-"SMU (Peruna, Yamir Knight)",,OPEN,
-"South Carolina (LaNorris Sellers, Matt Fuller)",,OPEN,
-"Stanford (Caden High, Micah Ford, Stanford Tree)",,OPEN,
-"Syracuse (Amari Odom, Otto The Orange)",,OPEN,
-"TCU (SuperFrog, Jaden Craig, Adam Schobel)",,OPEN,
-"Tennessee (Ethan Davis, Braylon Staley, Javin Gordon)",,OPEN,
-"Texas (Cam Coleman, James Simon, Hollywood Smothers, Emmett Mosley V, Arch Manning)",,OPEN,
-"Texas A&M (Ashton Bethel-Roman, Jerome Myles, Marcel Reed, Jamarion Morrow)",,OPEN,
-Texas State (Brad Jackson),,OPEN,
-"Texas Tech (Donte Lee Jr., Will Hammond, Cameron Dickey, Raider Red, Terrance Carter Jr., J'Koby Williams)",,OPEN,
-Tulsa (Baylor Hayes),,OPEN,
-"UCF (Dylan Wade, Alonza Barnett III, Duane Thomas Jr.)",,OPEN,
-"UCLA (Mikey Matthews, Joe Bruin)",,OPEN,
-"UConn (Jake Merklinger, Cyncir Bowers)",,OPEN,
-"UNC (Rameses, Demon June)",,OPEN,
-UNLV (Jai'Den Thomas),,OPEN,
-"USC (Jayden Maiava, Waymond Jordan, King Miller, Terrell Anderson)",,OPEN,
-"Utah (Kyri Shoels, Byrd Ficklin, Braden Pegan, Swoop)",,OPEN,
-Vanderbilt (Jared Curtis),,OPEN,
-Virginia (Cavman),,OPEN,
-"Wake Forest (Gio Lopez, Ty Clark III, Carlos Hernandez, Demon Deacon)",,OPEN,
-"Washington (Elijah Brown, Jayden Limar, Dezmen Roebuck, Demond Williams Jr.)",,OPEN,
-"West Virginia (Scotty Fox Jr., Cam Cook)",,OPEN,
-"Western Kentucky (Rodney Tisdale Jr., Big Red)",,OPEN,
-Western Michigan (Broc Lowry),,OPEN,
-Wisconsin (Colton Joseph),,OPEN,
-WSU (Butch T. Cougar),,OPEN,
-Wyoming (Samuel Harris),,OPEN,
-Firebaugh High School (Josh Allen),,OPEN,
-Isidore Newman School (Peyton Manning),,OPEN,
+"SMU (Peruna, Yamir Knight)",11,SOLD,lifterlucas
+Louisville (Keyjuan Brown),14,SOLD,slicknuss
+"Rutgers (Dylan Lonergan, AJ Surace, Antwan Raymond, KJ Duff)",11,SOLD,lifterlucas
+"USC (Jayden Maiava, Waymond Jordan, King Miller, Terrell Anderson)",13,SOLD,markwats1234
+Isidore Newman School (Peyton Manning),14,SOLD,markwats1234
+"Northwestern (Joseph Himon II, Caleb Komolafe)",14,SOLD,markwats1234
+"Texas Tech (Donte Lee Jr., Will Hammond, Cameron Dickey, Raider Red, Terrance Carter Jr., J'Koby Williams)",7,SOLD,baylorsbargains
+"Ohio State (Bo Jackson, Brutus Buckeye, Isaiah West)",12,SOLD,markwats1234
+"Auburn (Bryson Washington, Jeremiah Cobb)",12,SOLD,markwats1234
+#10,11,SOLD,postman_515
+"Colorado (Joseph Williams, Danny Scudero)",10,SOLD,charlitosbaby3
+#12,10,SOLD,postman_515
+"Florida (London Montgomery, Aaron Philo, TJ Abrams)",5,SOLD,charlitosbaby3
+"Western Kentucky (Rodney Tisdale Jr., Big Red)",9,SOLD,postman_515
+Arizona,10,SOLD,markwats1234
+"LSU (Caden Durham, Jackson Harris)",10,SOLD,markwats1234
+"Clemson (Sammy Brown, T.J. Moore)",10,SOLD,markwats1234
+"Arizona State (Raiden Vines-Bright, Cutter Boley, Sparky, Omarion Miller)",12,SOLD,kragarrett29257
+"South Carolina (LaNorris Sellers, Matt Fuller)",11,SOLD,baylorsbargains
+"California (Jaron-Keawe Sagapolutele, Chase Hendricks)",15,SOLD,psalms23
+"Duke (Cooper Barkate, Darian Mensah, Jeremiah Hasley)",15,SOLD,tmadden801
+"Utah (Kyri Shoels, Byrd Ficklin, Braden Pegan, Swoop)",16,SOLD,psalms23
+"West Virginia (Scotty Fox Jr., Cam Cook)",13,SOLD,tmadden801
+"UConn (Jake Merklinger, Cyncir Bowers)",15,SOLD,tmadden801
+Minnesota (Jalen Smith),18,SOLD,psalms23
+"Indiana (Turbo Richard, Tyrique Tucker, Josh Hoover, Nick Marsh, Hoosier The Bison)",16,SOLD,kragarrett29257
+"Texas (Cam Coleman, James Simon, Hollywood Smothers, Emmett Mosley V, Arch Manning)",16,SOLD,tmadden801
+"Washington (Elijah Brown, Jayden Limar, Dezmen Roebuck, Demond Williams Jr.)",15,SOLD,georgeaja44605
+#29,16,SOLD,tmadden801
+Ole Miss (Kewan Lacy),16,SOLD,kragarrett29257
+"Oklahoma State (Caleb Hawkins, Chris Barnes, Wyatt Young, Drew Mestemaker)",15,SOLD,tmadden801
+NC State (Victor Snow),14,SOLD,kragarrett29257
+"Stanford (Caden High, Micah Ford, Stanford Tree)",15,SOLD,tmadden801
+"BYU (Bear Bachmeier, Tiger Bachmeier)",13,SOLD,tmadden801
+"Mississippi State (Fluff Bothwell, Kamario Taylor)",12,SOLD,postman_515
+"Cincinnati (JC French IV, Cole Tabb)",12,SOLD,kragarrett29257
+"Kansas (Chase Jenkins, Big Jay and Baby Jay, Cam Pickett)",14,SOLD,tmadden801
+#38,13,SOLD,trevorgeo
+"Alabama (Lotzeir Brooks, Cederian Morgan, Ezavier Crowell)",15,SOLD,trevorgeo
+#40,13,SOLD,ollie163
+#41,9,SOLD,tmadden801
+Firebaugh High School (Josh Allen),13,SOLD,tmadden801
+"Georgia (London Humphreys, Chauncey Bowens, Lawson Luckie)",14,SOLD,tmadden801
+#44,14,SOLD,tmadden801
+#45,15,SOLD,tmadden801
+"Nebraska (Herbie Husker, Anthony Colandrea, Kwazi Gilmer)",10,SOLD,trevorgeo
+#47,15,SOLD,tmadden801
+"Florida State (Lawayne McCoy, Micahi Danzy, Mandrell Desir)",18,SOLD,tmadden801
+"Oregon (Jeremiah McClellan, Dante Moore, Jamari Johnson)",15,SOLD,tmadden801
+"Texas A&M (Ashton Bethel-Roman, Jerome Myles, Marcel Reed, Jamarion Morrow)",15,SOLD,tmadden801
+"Wake Forest (Gio Lopez, Ty Clark III, Carlos Hernandez, Demon Deacon)",14,SOLD,trevorgeo
+#52,17,SOLD,tmadden801
+"Miami (Cooper Barkate, Darian Mensah, CharMar Brown, Joshua Moore, Vandrevius Jacobs)",17,SOLD,tmadden801
+Fresno State (Bryson Donelson),16,SOLD,iammjb
+#55,15,SOLD,tmadden801
+"Michigan (JJ Buchanan, Bryce Underwood, John Henry Daley)",14,SOLD,tmadden801
+#57,16,SOLD,tmadden801
+"UNC (Rameses, Demon June)",15,SOLD,djcollectables2024
+Vanderbilt (Jared Curtis),10,SOLD,djcollectables2024
+"Arkansas (KJ Jackson, Chris Marshall, Antwann Hill Jr.)",15,SOLD,tmadden801
+"Michigan State (Alessio Milivojevic, Brandon Tullis, KK Smith)",7,SOLD,trevorgeo
+"Pittsburgh (Mason Heintschel, Ja'Kyrian Turner, Cataurus Hicks)",14,SOLD,kragarrett29257
+WSU (Butch T. Cougar),13,SOLD,ollie163
+"Illinois (Katin Houser, Alex Perry, Ca'Lil Valentine)",14,SOLD,georgeaja44605
+#65,14,SOLD,postman_515
+"TCU (SuperFrog, Jaden Craig, Adam Schobel)",14,SOLD,tmadden801
+"UCF (Dylan Wade, Alonza Barnett III, Duane Thomas Jr.)",12,SOLD,ollie163
+"Tennessee (Ethan Davis, Braylon Staley, Javin Gordon)",11,SOLD,georgeaja44605
+"Notre Dame (CJ Carr, Leonard Moore, Aneyas Williams)",12,SOLD,djcollectables2024
+Penn State,9,SOLD,georgeaja44605
+Wyoming (Samuel Harris),11,SOLD,postman_515
+Iowa (DJ Vonnahme),11,SOLD,lifterlucas
+Delaware (Nick Minicucci),11,SOLD,iammjb
+"Iowa State (Cy The Cardinal, Jaylen Raynor)",6,SOLD,gottcards
+UNLV (Jai'Den Thomas),11,SOLD,djcollectables2024
+"Houston (Re'Shaun Sanford, Amare Thomas)",10,SOLD,ssp_steveo_rips
+"Oklahoma (Taylor Wein, Tory Blaylock, Parker Livingstone, Jayden Jackson)",11,SOLD,iammjb
+Boston College (Kaelan Chudzinski),7,SOLD,ssp_steveo_rips
+Tulsa (Baylor Hayes),9,SOLD,ssp_steveo_rips
+"Missouri (Truman The Tiger, Jamal Roberts)",6,SOLD,ssp_steveo_rips
+Western Michigan (Broc Lowry),6,SOLD,gottcards
+"Kansas State (Garrett Oakley, Joe Jackson, Jaron Tibbs)",5,SOLD,georgeaja44605
+New Mexico (Jack Layne),6,SOLD,postman_515
+Wisconsin (Colton Joseph),7,SOLD,burrowbreaks2
+Texas State (Brad Jackson),2,SOLD,ssp_steveo_rips
+Virginia (Cavman),7,SOLD,gottcards
+"San Diego State (Jordan Napier, Lucky Sutton)",7,SOLD,gottcards
+"Baylor (Bruiser, Michael Turner)",1,SOLD,burrowbreaks2
+Akron (Jordan Gant),6,SOLD,djcollectables2024
+Louisiana (ULL) (Lunch Winfield),6,SOLD,gottcards
+"Syracuse (Amari Odom, Otto The Orange)",5,SOLD,trevorgeo
+"UCLA (Mikey Matthews, Joe Bruin)",5,SOLD,kragarrett29257
+"Maryland (Sidney Stewart, Zahir Mathis)",6,SOLD,gottcards
+"Purdue (Ryan Browne, Fame Ijeboi)",6,SOLD,kragarrett29257
+Boise State (Sire Gaines),7,SOLD,gottcards
+Kentucky (Kenny Minchey),14,SOLD,kragarrett29257

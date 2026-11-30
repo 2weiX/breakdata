@@ -1,44 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Independants,,OPEN,
-BIG 10,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-PAC 12,,OPEN,
-American ,,OPEN,
-Mountain West,,OPEN,
-Sun Belt,,OPEN,
-Conference USA,,OPEN,
-MAC/ SWAC,,OPEN,
+Jacksonville Jaguars,5,SOLD,krom6768
+#2,7,SOLD,certyler02
+Tampa Bay Buccaneers,6,SOLD,certyler02
+Philadelphia Eagles,7,SOLD,certyler02
+Chicago Bears,7,SOLD,krom6768
+#6,9,SOLD,chrisglsn
+#7,8,SOLD,joshboy0821
+Las Vegas Raiders,12,SOLD,ryancj1201
+New York Giants,16,SOLD,joshboy0821
+Dallas Cowboys,21,SOLD,rippinautos
+Washington Commanders,20,SOLD,ryancj1201
+San Francisco 49ers,23,SOLD,ryancj1201
+#13,21,SOLD,chrisglsn
+MAC/ SWAC,25,SOLD,nathanand74448
+Independants,26,SOLD,ryancj1201
+Green Bay Packers,11,SOLD,krom6768
+#17,16,SOLD,chrisglsn
+ACC,17,SOLD,ryancj1201
+BIG 12,3,SOLD,krom6768
+BIG 10,10,SOLD,chrisglsn
+New England Patriots,8,SOLD,sheedytc11
+Baltimore Ravens,14,SOLD,sheedytc11
+PAC 12,7,SOLD,rippinautos
+Seattle Seahawks,10,SOLD,rippinautos
+New York Jets,10,SOLD,rippinautos
+Arizona Cardinals,32,SOLD,hoosier2488
+New Orleans Saints,8,SOLD,rippinautos
+Kansas City Chiefs,12,SOLD,rippinautos
+Minnesota Vikings,32,SOLD,hoosier2488
+#30,8,SOLD,msal04926
+Cincinnati Bengals,10,SOLD,msal04926
+#32,9,SOLD,retromountaineer
+Pittsburgh Steelers,9,SOLD,msal04926
+Tennessee Titans,10,SOLD,chrisglsn
+Sun Belt,11,SOLD,hoosier2488
+Buffalo Bills,12,SOLD,mb1355
+Los Angeles Chargers,11,SOLD,hoosier2488
+SEC,10,SOLD,retromountaineer
+Mountain West,9,SOLD,mb1355
+Cleveland Browns,8,SOLD,mb1355
+Detroit Lions,1,SOLD,krom6768
+Los Angeles Rams,7,SOLD,mb1355
+Denver Broncos,4,SOLD,mb1355
+Atlanta Falcons,3,SOLD,msal04926
+Carolina Panthers,1,SOLD,mb1355
+"Houston Texans, American ",4,SOLD,anttts
+"Indianapolis Colts, Miami Dolphins, Conference USA",11,SOLD,ryancj1201

@@ -1,12 +1,10 @@
 spot,price,state,buyer
 Falcons,200,OPEN,
 Ravens,180,OPEN,
-Bills,240,SOLD,zhams21
 Panthers,180,OPEN,
-Bears,220,SOLD,moo1two
 Bengals,225,OPEN,
 Browns,230,OPEN,
-Cowboys,152,SOLD,robstace2014
+#9,190,SOLD,robstace2014
 Lions,215,OPEN,
 Packers,140,OPEN,
 Texans,180,OPEN,
@@ -27,4 +25,7 @@ Seahawks,245,OPEN,
 Buccaneers,230,OPEN,
 Titans,250,OPEN,
 Commanders,250,OPEN,
-"Cardinals,  Denver Broncos, Indy Colts",480,SOLD,pd88
+Bills,240,OPEN,
+Bears,220,OPEN,
+Cowboys,190,OPEN,
+"Cardinals,  Denver Broncos, Indy Colts",480,OPEN,

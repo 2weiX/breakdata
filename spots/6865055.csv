@@ -1,0 +1,48 @@
+spot,price,state,buyer
+#1,92,SOLD,masonriver
+Baltimore Ravens,95,SOLD,masonriver
+Cincinnati Bengals,110,SOLD,masonriver
+#4,116,SOLD,goobar1234
+#5,109,SOLD,bigk716
+Buffalo Bills,110,SOLD,masonriver
+Los Angeles Rams,120,SOLD,arstinice
+Kansas City Chiefs,107,SOLD,masonriver
+Washington Commanders,109,SOLD,arstinice
+Chicago Bears,117,SOLD,goobar1234
+#11,105,SOLD,kingnothing_84
+Green Bay Packers,107,SOLD,arstinice
+Pittsburgh Steelers,90,SOLD,kingnothing_84
+#14,90,SOLD,arstinice
+Denver Broncos,83,SOLD,hurricane9959
+Dallas Cowboys,90,SOLD,bigk716
+#17,72,SOLD,arstinice
+San Francisco 49ers,83,SOLD,arstinice
+#19,77,SOLD,arstinice
+#20,82,SOLD,bigk716
+Atlanta Falcons,85,SOLD,k9breaks99
+#22,88,SOLD,bigk716
+#23,87,SOLD,bigk716
+#24,84,SOLD,k9breaks99
+Miami Dolphins,84,SOLD,rudycardshopog
+Los Angeles Chargers,88,SOLD,arstinice
+#27,79,SOLD,arstinice
+Tampa Bay Buccaneers,80,SOLD,k9breaks99
+Indianapolis Colts,83,SOLD,arstinice
+New York Giants,82,SOLD,hurricane9959
+Jacksonville Jaguars,55,SOLD,k9breaks99
+Minnesota Vikings,64,SOLD,bigk716
+Seattle Seahawks,47,SOLD,hurricane9959
+#34,46,SOLD,hurricane9959
+#35,64,SOLD,hurricane9959
+New York Jets,64,SOLD,skunkstreet
+Carolina Panthers,78,SOLD,skunkstreet
+Houston Texans,53,SOLD,skunkstreet
+Tennessee Titans,58,SOLD,skunkstreet
+Las Vegas Raiders,53,SOLD,hurricane9959
+Detroit Lions,66,SOLD,cmoo2515
+Arizona Cardinals,78,SOLD,cmoo2515
+Philadelphia Eagles,82,SOLD,cmoo2515
+Cleveland Browns,83,SOLD,cmoo2515
+New Orleans Saints,92,SOLD,k9breaks99
+New England Patriots,126,SOLD,rudycardshopog
+MISC,88,SOLD,hurricane9959

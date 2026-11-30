@@ -1,0 +1,42 @@
+spot,price,state,buyer
+Minnesota Vikings,220,SOLD,vegasmann
+#2,210,SOLD,vegasmann
+Buffalo Bills,210,SOLD,vegasmann
+#4,206,SOLD,vegasmann
+#5,205,SOLD,vegasmann
+Los Angeles Rams,200,SOLD,vegasmann
+Atlanta Falcons,195,SOLD,jksportkc
+Dallas Cowboys,216,SOLD,jksportkc
+Cincinnati Bengals,176,SOLD,vegasmann
+#10,205,SOLD,patoc15119
+#11,215,SOLD,patoc15119
+#12,230,SOLD,jleo071986
+#13,240,SOLD,jleo071986
+New England Patriots,202,SOLD,jleo071986
+Green Bay Packers,227,SOLD,jleo071986
+New York Giants,225,SOLD,patoc15119
+San Francisco 49ers,175,SOLD,jleo071986
+#18,190,SOLD,jleo071986
+Kansas City Chiefs,175,SOLD,jleo071986
+#20,173,SOLD,sp0rtscardsplus
+MISC,170,SOLD,jleo071986
+Los Angeles Chargers,165,SOLD,jleo071986
+Baltimore Ravens,150,SOLD,butchys_bounce_house
+Chicago Bears,155,SOLD,sp0rtscardsplus
+Jacksonville Jaguars,130,SOLD,butchys_bounce_house
+Houston Texans,125,SOLD,sp0rtscardsplus
+Washington Commanders,120,SOLD,sp0rtscardsplus
+New Orleans Saints,95,SOLD,jglad3333
+Philadelphia Eagles,117,SOLD,jglad3333
+#30,122,SOLD,sp0rtscardsplus
+Las Vegas Raiders,89,SOLD,doghouse_breaks
+Denver Broncos,68,SOLD,doghouse_breaks
+Carolina Panthers,111,SOLD,butchys_bounce_house
+Seattle Seahawks,125,SOLD,jleo071986
+Pittsburgh Steelers,112,SOLD,jleo071986
+Cleveland Browns,74,SOLD,jleo071986
+Detroit Lions,125,SOLD,jleo071986
+Tampa Bay Buccaneers,71,SOLD,jleo071986
+"Arizona Cardinals, Tennessee Titans",11,SOLD,jleo071986
+"Miami Dolphins, New York Jets",12,SOLD,jglad3333
+Indianapolis Colts,10,SOLD,jleo071986

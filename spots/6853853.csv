@@ -1,10 +1,8 @@
 spot,price,state,buyer
-Arizona Cardinals,25,OPEN,
-Carolina Panthers,20,OPEN,
-Dallas Cowboys,25,OPEN,
-Denver Broncos,15,OPEN,
-Green Bay Packers,20,OPEN,
-Jacksonville Jaguars,25,OPEN,
-New Orleans Saints,20,OPEN,
+Arizona Cardinals,20,SOLD,beantownautographs
+Denver Broncos,10,SOLD,arod_
+Jacksonville Jaguars,20,SOLD,santon58139
 San Francisco 49ers,24.5,SOLD,ebmcollects
 Giants and Vikings,35,SOLD,santon58139
+Packers and Saints,30,SOLD,arod_
+Carolina Panthers ,15,SOLD,arod_

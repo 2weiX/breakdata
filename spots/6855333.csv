@@ -1,30 +1,26 @@
 spot,price,state,buyer
-Arizona Diamondbacks,10,OPEN,
-Atlanta Braves,14,OPEN,
-Baltimore Orioles,14,OPEN,
+Atlanta Braves,11,SOLD,thetonk
+Baltimore Orioles,12,SOLD,emeyer812804
 Chicago Cubs,9,SOLD,vinrok
 Chicago White Sox,18,SOLD,mandos_bounties
-Cincinnati Reds,18,OPEN,
-Cleveland Guardians,14,OPEN,
-Colorado Rockies,8,OPEN,
+Cincinnati Reds,15,SOLD,emeyer812804
+Cleveland Guardians,11.9,SOLD,jporter23
 Detroit Tigers,14.4,SOLD,stone_in_michigan
-Houston Astros,10,OPEN,
-Kansas City Royals,18,OPEN,
-Los Angeles Angels,10,OPEN,
+Houston Astros,10,SOLD,thetonk
+Kansas City Royals,15,SOLD,bfranklin78
+Los Angeles Angels,10,SOLD,doublemsportscards
 Los Angeles Dodgers,25,SOLD,jporter23
-Miami Marlins,10,OPEN,
+Miami Marlins,30,SOLD,doublemsportscards
 Milwaukee Brewers,16,SOLD,bucjam90259
-New York Mets,14,OPEN,
+New York Mets,21,SOLD,emeyer812804
 New York Yankees,15,SOLD,vinrok
-Oakland Athletics,14,OPEN,
+Oakland Athletics,12,SOLD,thetonk
 Philadelphia Phillies,12,SOLD,beardownrips
 Pittsburgh Pirates,14,SOLD,culessen
-San Diego Padres,10,OPEN,
-San Francisco Giants,12,OPEN,
+San Diego Padres,9,SOLD,thetonk
+San Francisco Giants,10,SOLD,emeyer812804
 Seattle Mariners,10,SOLD,vinrok
-St. Louis Cardinals,18,OPEN,
-Tampa Bay Rays,12,OPEN,
-Texas Rangers,10,OPEN,
-Toronto Blue Jays,14,OPEN,
-Washington Nationals,12,OPEN,
+St. Louis Cardinals,14,SOLD,thetonk
+Toronto Blue Jays,14,SOLD,cmass22
+Washington Nationals,11,SOLD,thetonk
 NON BASEBALL SPOT,25,SOLD,jporter23

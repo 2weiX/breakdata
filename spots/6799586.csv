@@ -1,31 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,50,OPEN,
 Atlanta Falcons,5,SOLD,james00731
-Baltimore Ravens,30,OPEN,
-Carolina Panthers,20,OPEN,
-Chicago Bears,35,OPEN,
-Cincinnati Bengals,45,OPEN,
-Cleveland Browns,35,OPEN,
-Dallas Cowboys,40,OPEN,
+Baltimore Ravens,10,SOLD,james00731
+Carolina Panthers,5,SOLD,martindclarkii
+Chicago Bears,20,SOLD,james00731
+Cleveland Browns,10,SOLD,james00731
+Dallas Cowboys,17,SOLD,james00731
 Denver Broncos,30,SOLD,bostonjo33
 Detroit Lions,17,SOLD,carsolis17
 Houston Texans,5,SOLD,javonc420
-Indianapolis Colts,25,OPEN,
+Indianapolis Colts,3,SOLD,james00731
 Jacksonville Jaguars,5,SOLD,pterkel
-Kansas City Chiefs,50,OPEN,
+Kansas City Chiefs,25,SOLD,james00731
 Los Angeles Chargers,5,SOLD,javonc420
-Los Angeles Rams,45,OPEN,
-Miami Dolphins,20,OPEN,
-Minnesota Vikings,25,OPEN,
+Los Angeles Rams,20,SOLD,james00731
+Miami Dolphins,5,SOLD,james00731
+Minnesota Vikings,10,SOLD,james00731
 New England Patriots,25,SOLD,toddybear52
-New Orleans Saints,30,OPEN,
-New York Giants,30,OPEN,
-New York Jets,35,OPEN,
-Philadelphia Eagles,25,OPEN,
+New Orleans Saints,10,SOLD,james00731
+New York Giants,10,SOLD,james00731
+New York Jets,12,SOLD,james00731
 Pittsburgh Steelers,10,SOLD,javonc420
-San Francisco 49ers,45,OPEN,
-Seattle Seahawks,35,OPEN,
+San Francisco 49ers,20,SOLD,james00731
+Seattle Seahawks,15,SOLD,james00731
 Tampa Bay Buccaneers,19,SOLD,pterkel
-Tennessee Titans,40,OPEN,
 Washington Commanders,10,SOLD,pterkel
 "LV RAIDERS, GB PACKERS, BUF BILLS",100,SOLD,pterkel
+CIN BENGALS PHI EAGLES,30,SOLD,jergemz

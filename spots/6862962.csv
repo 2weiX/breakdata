@@ -1,33 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+San Francisco 49ers,6,SOLD,jblasius
+Denver Broncos,6,SOLD,chad205
+Green Bay Packers,6,SOLD,msidehappy
+Dallas Cowboys,7,SOLD,mray7
+Miami Dolphins,6,SOLD,mray7
+Arizona Cardinals,4,SOLD,aicofsorrow413
+Cincinnati Bengals,4,SOLD,mray7
+Pittsburgh Steelers,5,SOLD,mray7
+Las Vegas Raiders,5,SOLD,mray7
+New York Giants,6,SOLD,chad205
+Chicago Bears,5,SOLD,chad205
+Philadelphia Eagles,5,SOLD,mray7
+Baltimore Ravens,5,SOLD,mray7
+Jacksonville Jaguars,5,SOLD,mray7
+Kansas City Chiefs,5,SOLD,chad205
+Indianapolis Colts,5,SOLD,mray7
+Carolina Panthers,3,SOLD,chad205
+Washington Commanders,5,SOLD,mray7
+New Orleans Saints,5,SOLD,mray7
+Seattle Seahawks,7,SOLD,mray7
+New England Patriots,6,SOLD,chad205
+Buffalo Bills,7,SOLD,junkgod518
+Los Angeles Chargers,6,SOLD,_crispy_
+New York Jets,9,SOLD,samgiu
+Atlanta Falcons,8,SOLD,samgiu
+Minnesota Vikings,9,SOLD,_crispy_
+Houston Texans,6,SOLD,samgiu
+Tennessee Titans,10,SOLD,samgiu
+Tampa Bay Buccaneers,11,SOLD,konnor12i
+Los Angeles Rams,8,SOLD,samgiu
+Cleveland Browns,8,SOLD,samgiu
+Detroit Lions,9.9,SOLD,mray7
+SEC,34,SOLD,mjb_222
+BIG10,30,SOLD,mybadhabit
+ACC,13,SOLD,mjb_222
+INDEPENDENT ,14,SOLD,junkgod518
+BIG12,11,SOLD,mray7

@@ -1,0 +1,52 @@
+spot,price,state,buyer
+Chicago Bears,125,SOLD,vegasmann
+#2,150,SOLD,vegasmann
+Cleveland Browns,165,SOLD,vegasmann
+#4,160,SOLD,danmitchell6
+#5,160,SOLD,danmitchell6
+Green Bay Packers,155,SOLD,vegasmann
+Buffalo Bills,170,SOLD,vegasmann
+#8,170,SOLD,vegasmann
+"Pittsburgh Steelers, BOX 4",165,SOLD,danmitchell6
+#10,155,SOLD,vegasmann
+BOX 2,155,SOLD,vegasmann
+#12,150,SOLD,degrand26
+Denver Broncos,155,SOLD,vegasmann
+New England Patriots,150,SOLD,degrand26
+#15,140,SOLD,vegasmann
+Dallas Cowboys,135,SOLD,alexbaseball89
+New York Giants,145,SOLD,alexbaseball89
+Los Angeles Rams,145,SOLD,alexbaseball89
+Los Angeles Chargers,140,SOLD,degrand26
+Baltimore Ravens,98,SOLD,alexbaseball89
+#21,125,SOLD,alexbaseball89
+Philadelphia Eagles,125,SOLD,alexbaseball89
+#23,111,SOLD,wilziah
+San Francisco 49ers,118,SOLD,wilziah
+#25,106,SOLD,rickmadd1998
+Houston Texans,107,SOLD,rhodyhouseofhits
+#27,120,SOLD,rhodyhouseofhits
+Cincinnati Bengals,130,SOLD,jdoof27
+Las Vegas Raiders,125,SOLD,wilziah
+#30,117,SOLD,jdoof27
+#31,141,SOLD,rhodyhouseofhits
+#32,136,SOLD,jdoof27
+MISC,131,SOLD,jdoof27
+#34,116,SOLD,wilziah
+Detroit Lions,106,SOLD,brandonlan38076
+Kansas City Chiefs,110,SOLD,mywifesaidno1
+Minnesota Vikings,88,SOLD,rickmadd1998
+BOX 3 ,92,SOLD,shlahtty
+Arizona Cardinals,82,SOLD,rickmadd1998
+#40,65,SOLD,jivedingo21
+Washington Commanders,73,SOLD,shlahtty
+Seattle Seahawks,74,SOLD,jivedingo21
+BOX 1 ,79,SOLD,shlahtty
+"Carolina Panthers, Miami Dolphins, New York Jets",27,SOLD,ericjtate44
+Tampa Bay Buccaneers,25,SOLD,shlahtty
+Indianapolis Colts,25,SOLD,jivedingo21
+Atlanta Falcons,26,SOLD,rhodyhouseofhits
+Jacksonville Jaguars,22,SOLD,troutman_10
+New Orleans Saints,25,SOLD,danmitchell6
+Tennessee Titans,24,SOLD,mywifesaidno1
+#51,25,SOLD,ericjtate44
