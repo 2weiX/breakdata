@@ -1,27 +1,20 @@
 spot,price,state,buyer
-Arizona Cardinals,45,OPEN,
 Atlanta Falcons,11.7,SOLD,seb0411
 Baltimore Ravens,17,SOLD,seb0411
 Buffalo Bills,42,SOLD,hellnano
 Carolina Panthers,15.3,SOLD,kingheik92
-Chicago Bears,49,OPEN,
 Cincinnati Bengals,24.65,SOLD,valentino2104
 Cleveland Browns,23.8,SOLD,ren03665
 Dallas Cowboys,25.5,SOLD,wetschi83
-Denver Broncos,32,OPEN,
 Detroit Lions,25,SOLD,grvl_bert83
 Green Bay Packers,12.75,SOLD,hoenico
 Houston Texans,12.6,SOLD,vlogbyaaron
 Indianapolis Colts,14,SOLD,vlogbyaaron
 Jacksonville Jaguars,17,SOLD,dkbucs
-Kansas City Chiefs,60,OPEN,
-Las Vegas Raiders,75,OPEN,
 Los Angeles Chargers,15.2,SOLD,dkbucs
-Los Angeles Rams,65,OPEN,
 Miami Dolphins,13,SOLD,kingheik92
 Minnesota Vikings,16.15,SOLD,jannik815
 New England Patriots,46.75,SOLD,vlogbyaaron
-New Orleans Saints,26,OPEN,
 New York Giants,30.6,SOLD,dkbucs
 New York Jets,21.6,SOLD,christocux
 Philadelphia Eagles,22.5,SOLD,tomek2407
@@ -29,5 +22,11 @@ Pittsburgh Steelers,18.7,SOLD,alex889cards
 San Francisco 49ers,38,SOLD,wetschi83
 Seattle Seahawks,29.7,SOLD,bodo99
 Tampa Bay Buccaneers,39,SOLD,berto0407
-Tennessee Titans,36,OPEN,
 Washington Commanders,17.85,SOLD,grvl_bert83
+Arizona Cardinals,45,SOLD,flyingelvis1187
+Chicago Bears,44.1,SOLD,wetschi83
+Denver Broncos,28.8,SOLD,jannik815
+Kansas City Chiefs,54,SOLD,dkbucs
+Las Vegas Raiders,63.75,SOLD,wetschi83
+Los Angeles Rams,55,SOLD,leocollect777
+New Orleans Saints,26,SOLD,fabian_93

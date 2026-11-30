@@ -1,33 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Atlanta Falcons,14,SOLD,mellnetsports
+New England Patriots,16,SOLD,mellnetsports
+Jacksonville Jaguars,17,SOLD,mellnetsports
+Cincinnati Bengals,20,SOLD,mellnetsports
+Tennessee Titans,20,SOLD,mellnetsports
+Kansas City Chiefs,21,SOLD,mellnetsports
+Carolina Panthers,18,SOLD,carsonshep
+New York Giants,18,SOLD,carsonshep
+Seattle Seahawks,18,SOLD,carsonshep
+Arizona Cardinals,17,SOLD,littleguy89
+Cleveland Browns,21,SOLD,jamsterdeals
+Buffalo Bills,32,SOLD,mellnetsports
+New York Jets,28,SOLD,jamsterdeals
+Chicago Bears,23,SOLD,francislum53510
+Philadelphia Eagles,19,SOLD,jackr1206
+Houston Texans,16,SOLD,jackr1206
+Las Vegas Raiders,20,SOLD,jackr1206
+San Francisco 49ers,15,SOLD,huntersch45103
+New Orleans Saints,10,SOLD,carsonshep
+Detroit Lions,10,SOLD,jamsterdeals
+Dallas Cowboys,10,SOLD,carsonshep
+Minnesota Vikings,11,SOLD,jackr1206
+Miami Dolphins,10,SOLD,jamsterdeals
+Washington Commanders,10,SOLD,mellnetsports
+Los Angeles Rams,10,SOLD,mellnetsports
+Green Bay Packers,10,SOLD,mellnetsports
+Pittsburgh Steelers,10,SOLD,mellnetsports
+Denver Broncos,10,SOLD,jkimble2323
+"Baltimore Ravens, Indianapolis Colts",13,SOLD,mellnetsports
+Los Angeles Chargers,10,SOLD,mulkyle
+Tampa Bay Buccaneers,16,SOLD,mellnetsports

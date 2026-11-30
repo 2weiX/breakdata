@@ -1,0 +1,28 @@
+spot,price,state,buyer
+#1,39,SOLD,goatchasers
+Arizona Cardinals,39,SOLD,goatchasers
+Indianapolis Colts,42,SOLD,jason97732
+Las Vegas Raiders,40,SOLD,gregga4484
+#5,44,SOLD,hufjeff
+New England Patriots,59,SOLD,hufjeff
+Seattle Seahawks,55,SOLD,goatchasers
+Denver Broncos,63,SOLD,hufjeff
+Washington Commanders,55,SOLD,gregga4484
+Green Bay Packers,65,SOLD,goatchasers
+New York Giants,59,SOLD,hufjeff
+#12,37,SOLD,ibeechu
+Los Angeles Chargers,44,SOLD,jason97732
+#14,56,SOLD,hufjeff
+Dallas Cowboys,59,SOLD,gregga4484
+Baltimore Ravens,65,SOLD,ibeechu
+Los Angeles Rams,44,SOLD,ibeechu
+Cincinnati Bengals,38,SOLD,hufjeff
+Buffalo Bills,37,SOLD,hufjeff
+Kansas City Chiefs,34,SOLD,hufjeff
+#21,1,SOLD,hufjeff
+Tampa Bay Buccaneers,34,SOLD,hufjeff
+#23,36,SOLD,hufjeff
+Minnesota Vikings,32,SOLD,ibeechu
+San Francisco 49ers,43,SOLD,hufjeff
+#26,37,SOLD,hufjeff
+#27,1,OPEN,

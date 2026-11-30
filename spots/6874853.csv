@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Misc,,OPEN,
+Dallas Cowboys,82,SOLD,tex1982
+Los Angeles Chargers,86,SOLD,john424424
+Misc,86,SOLD,john424424
+#4,83,SOLD,john424424
+Pittsburgh Steelers,83,SOLD,ezmonkee012
+Buffalo Bills,83,SOLD,ezmonkee012
+#7,86,SOLD,john424424
+Baltimore Ravens,98,SOLD,john424424
+New York Giants,88,SOLD,john424424
+Kansas City Chiefs,89,SOLD,johnh717
+#11,83,SOLD,ezmonkee012
+#12,81,SOLD,wisco1719
+Minnesota Vikings,86,SOLD,wisco1719
+#14,80,SOLD,6capper
+Tampa Bay Buccaneers,88,SOLD,tex1982
+Chicago Bears,126,SOLD,tex1982
+Carolina Panthers,72,SOLD,wisco1719
+Washington Commanders,79,SOLD,6capper
+Green Bay Packers,75,SOLD,wisco1719
+Las Vegas Raiders,68,SOLD,6capper
+Atlanta Falcons,68,SOLD,bflo56
+New England Patriots,68,SOLD,cmoo2515
+Cincinnati Bengals,66,SOLD,wisco1719
+Tennessee Titans,47,SOLD,6capper
+Los Angeles Rams,175,SOLD,calmer_than_you_are
+San Francisco 49ers,150,SOLD,goody_rips
+Cleveland Browns,78,SOLD,john424424
+Philadelphia Eagles,56,SOLD,6capper
+Detroit Lions,59,SOLD,calmer_than_you_are
+Denver Broncos,48,SOLD,calmer_than_you_are
+Houston Texans,26,SOLD,bflo56
+Seattle Seahawks,25,SOLD,aterlucks
+Indianapolis Colts,23,SOLD,aterlucks
+Jacksonville Jaguars,12,SOLD,otoom22
+Arizona Cardinals,11,SOLD,bagelscards2
+Miami Dolphins,11,SOLD,dgscardaddiction
+New York Jets,10,SOLD,dgscardaddiction
+New Orleans Saints,15,SOLD,dgscardaddiction

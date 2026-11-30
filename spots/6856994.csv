@@ -1,23 +1,5 @@
 spot,price,state,buyer
 Los Angeles Chargers,2,SOLD,calebada49709
-#14,2,OPEN,
-#15,2,OPEN,
-#16,2,OPEN,
-#17,2,OPEN,
-#19,2,OPEN,
-#20,2,OPEN,
-#21,2,OPEN,
-#22,2,OPEN,
-#23,2,OPEN,
-#24,2,OPEN,
-#25,2,OPEN,
-#26,2,OPEN,
-#27,2,OPEN,
-#28,2,OPEN,
-#29,2,OPEN,
-#30,2,OPEN,
-#31,2,OPEN,
-#32,2,OPEN,
 Houston Texans,1,SOLD,dmt_cards86
 Cincinnati Bengals,1,SOLD,dmt_cards86
 Washington Commanders,2,SOLD,bjam1986
@@ -31,3 +13,21 @@ Denver Broncos,1,SOLD,streetfighterii
 Jacksonville Jaguars,2,SOLD,gazjon819
 Baltimore Ravens,2,SOLD,joshmor55811
 New England Patriots,2,SOLD,hatton23
+"Buffalo Bills, Pittsburgh Steelers",2,SOLD,bjam1986
+Kansas City Chiefs,2,SOLD,neeeeet
+"Dallas Cowboys, Las Vegas Raiders",2,SOLD,neeeeet
+Arizona Cardinals,1,SOLD,neeeeet
+New York Giants,2,SOLD,ninersbaz82
+Chicago Bears,1,SOLD,neeeeet
+"Atlanta Falcons, Carolina Panthers, Cleveland Browns, Detroit Lions, Green Bay Packers, Los Angeles Rams, New York Jets, Philadelphia Eagles, Seattle Seahawks, Tampa Bay Buccaneers",10,SOLD,kreugz
+#22,1,OPEN,
+#23,1,OPEN,
+#24,1,OPEN,
+#25,1,OPEN,
+#26,1,OPEN,
+#27,1,OPEN,
+#28,1,OPEN,
+#29,1,OPEN,
+#30,1,OPEN,
+#31,1,OPEN,
+#32,1,OPEN,

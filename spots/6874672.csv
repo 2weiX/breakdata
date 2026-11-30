@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Seattle Seahawks,1,SOLD,helpmemrwizard
 Baltimore Ravens,1,SOLD,helpmemrwizard
-Miami Dolphins,3,SOLD,jwpvb
 #4,3,SOLD,jwpvb
 Las Vegas Raiders,2,SOLD,jwpvb
 Tennessee Titans,3,SOLD,zephyers
@@ -15,9 +14,7 @@ San Francisco 49ers,6,SOLD,ethanstubbs
 #14,9,SOLD,ethanstubbs
 ALL SEC,10,SOLD,ethanstubbs
 Carolina Panthers,6,SOLD,zephyers
-Jacksonville Jaguars,6,SOLD,jwpvb
 Chicago Bears,6,SOLD,ethanstubbs
-Dallas Cowboys,6,SOLD,jwpvb
 Kansas City Chiefs,9,SOLD,zephyers
 Cleveland Browns,9,SOLD,ethanstubbs
 Atlanta Falcons,7,SOLD,jwpvb
@@ -27,4 +24,23 @@ ALL BIG 12,6,SOLD,wmurphy45
 Houston Texans,7,SOLD,wmurphy45
 Minnesota Vikings,6,SOLD,drthomas1313
 ALL BIG 10,8,SOLD,ethanstubbs
-New York Giants,7,SOLD,ethanstubbs
+#3,3,SOLD,jwpvb
+Washington Commanders,6,SOLD,jwpvb
+Denver Broncos,6,SOLD,jwpvb
+ALL NON POWER 5 NIL ,7,SOLD,ethanstubbs
+Los Angeles Chargers,6,SOLD,drthomas1313
+Tampa Bay Buccaneers,5,SOLD,zephyers
+#32,6,SOLD,jwpvb
+Indianapolis Colts,9,SOLD,drthomas1313
+New Orleans Saints,5,SOLD,wmurphy45
+Los Angeles Rams,5,SOLD,norgas78
+#36,6,SOLD,ethanstubbs
+Detroit Lions,5,SOLD,norgas78
+New York Jets,1,SOLD,zephyers
+Dallas Cowboys,4,SOLD,ethanstubbs
+Pittsburgh Steelers,3,SOLD,drthomas1313
+Buffalo Bills,7,SOLD,drthomas1313
+New York Giants,4,SOLD,jwpvb
+Jacksonville Jaguars,4,SOLD,drthomas1313
+Arizona Cardinals,3,SOLD,zephyers
+Miami Dolphins,3,SOLD,drthomas1313

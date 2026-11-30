@@ -1,6 +1,5 @@
 spot,price,state,buyer
 Anaheim Ducks,75,SOLD,akavalun
-Arizona Coyotes,120,OPEN,
 Boston Bruins,160,SOLD,chickensoup1929
 Buffalo Sabres,80,SOLD,itsnotastoomah
 Calgary Flames,80,OPEN,
@@ -30,4 +29,5 @@ Toronto Maple Leafs,240,SOLD,jkonigsb
 Vancouver Canucks,150,OPEN,
 Vegas Golden Knights,130,OPEN,
 Washington Capitals,110,SOLD,jkonigsb
-Winnipeg Jets,90,OPEN,
+Arizona Coyotes/Utah Mammoth,120,OPEN,
+Winnipeg Jets,90,SOLD,buckologist25
