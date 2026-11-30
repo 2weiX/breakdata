@@ -1,43 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-ACC,,OPEN,
-Big 12,,OPEN,
-Fbs Independant,,OPEN,
-MAC + Jackson St,,OPEN,
-Mountain West,,OPEN,
-Pac-12,,OPEN,
-Sun Belt,,OPEN,
-American,,OPEN,
-Big Ten,,OPEN,
-Conference USA,,OPEN,
+Washington Commanders,16,SOLD,schjax
+Cleveland Browns,16,SOLD,schjax
+Big 12,16,SOLD,schjax
+Detroit Lions,11,SOLD,sabertoothsportscards
+Miami Dolphins,13,SOLD,marc_aroni
+Atlanta Falcons,12,SOLD,sabertoothsportscards
+trade spot,13,SOLD,schjax
+Buffalo Bills,10,SOLD,sabertoothsportscards
+trade spot,11,SOLD,schjax
+Chicago Bears,10,SOLD,marc_aroni
+New Orleans Saints,10,SOLD,xplde
+Jacksonville Jaguars,14,SOLD,schjax
+Cincinnati Bengals,10,SOLD,ish1112
+Los Angeles Rams,10,SOLD,raw_origin
+New York Jets,10,SOLD,sabertoothsportscards
+Mountain West,9,SOLD,xplde
+New England Patriots,10,SOLD,ish1112
+Seattle Seahawks,9,SOLD,xplde
+Las Vegas Raiders,10,SOLD,raw_origin
+Carolina Panthers,9,SOLD,ghandi_singh
+MAC + Jackson St,10,SOLD,ghandi_singh
+Los Angeles Chargers,9,SOLD,raw_origin
+Denver Broncos,11,SOLD,g_and_s_luxsports
+Philadelphia Eagles,11,SOLD,ghandi_singh
+San Francisco 49ers,17,SOLD,g_and_s_luxsports
+Houston Texans,15,SOLD,bsimonds782
+trade spot,13,SOLD,bsimonds782
+Big Ten,14,SOLD,scrapironsports
+Kansas City Chiefs,14,SOLD,scrapironsports
+Fbs Independant,15,SOLD,scrapironsports
+Pac-12,15,SOLD,scrapironsports
+Tampa Bay Buccaneers,15,SOLD,scrapironsports
+Arizona Cardinals,14,SOLD,scrapironsports
+trade spot,14,SOLD,scrapironsports
+New York Giants,13,SOLD,buffaloracingrips
+trade spot,13,SOLD,scrapironsports
+Minnesota Vikings,14,SOLD,scrapironsports
+American,9,SOLD,dawscow
+Tennessee Titans,11,SOLD,motter57
+Sun Belt,12,SOLD,dawscow
+Conference USA,13,SOLD,mgodbey01
+Indianapolis Colts,13,SOLD,scrapironsports
+Dallas Cowboys,12,SOLD,buffaloracingrips
+Baltimore Ravens,14,SOLD,scrapironsports
+Pittsburgh Steelers,18,SOLD,rippinautos
+Green Bay Packers,21,SOLD,scrapironsports
+ACC + SEC,61,SOLD,scrapironsports

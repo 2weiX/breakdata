@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Green Bay Packers,34,SOLD,bf_ust22
+Miami Dolphins,32,SOLD,mikeandreww
+Los Angeles Rams,32,SOLD,bf_ust22
+New Orleans Saints,33,SOLD,dengee07
+Baltimore Ravens,34,SOLD,richhomiecod
+Las Vegas Raiders,34,SOLD,dirtywerk
+Carolina Panthers,33,SOLD,hashdriveway
+Dallas Cowboys,41,SOLD,richhomiecod
+Chicago Bears,41,SOLD,andoli02001
+Minnesota Vikings,39,SOLD,quint21fire
+New York Jets,44,SOLD,chrishar71527
+Arizona Cardinals,45,SOLD,andoli02001
+Tampa Bay Buccaneers,45,SOLD,chrishar71527
+"Houston Texans, Indianapolis Colts, Philadelphia Eagles",49,SOLD,vivalosbravos
+Jacksonville Jaguars,53,SOLD,richhomiecod
+New York Giants,55,SOLD,chrishar71527
+Seattle Seahawks,51,SOLD,chrishar71527
+Pittsburgh Steelers,19,SOLD,quint21fire
+Denver Broncos,66,SOLD,richhomiecod
+Tennessee Titans,80,SOLD,richhomiecod
+Cleveland Browns,64,SOLD,vivalosbravos
+Buffalo Bills,84,SOLD,edirty85
+Washington Commanders,70,SOLD,richhomiecod
+San Francisco 49ers,68,SOLD,richhomiecod
+Detroit Lions,65,SOLD,chrishar71527
+Atlanta Falcons,59,SOLD,chrishar71527
+"Cincinnati Bengals, New England Patriots",102,SOLD,richhomiecod
+Kansas City Chiefs,71,SOLD,vivalosbravos
+Los Angeles Chargers,74,SOLD,vivalosbravos

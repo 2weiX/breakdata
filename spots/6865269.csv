@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,590,SOLD,abcjesse123
+Philadelphia Eagles,535,SOLD,vectorbreaks
+Kansas City Chiefs,518,SOLD,abcjesse123
+#4,550,SOLD,vectorbreaks
+Los Angeles Chargers,228,SOLD,saintjay
+Los Angeles Rams,528,SOLD,saintjay
+Cincinnati Bengals,528,SOLD,saintjay
+Cleveland Browns,520,SOLD,saintjay
+#9,528,SOLD,abcjesse123
+Dallas Cowboys,548,SOLD,abcjesse123
+#11,430,SOLD,hamracollects
+#12,535,SOLD,hamracollects
+#13,440,SOLD,vectorbreaks
+Minnesota Vikings,415,SOLD,hamracollects
+New England Patriots,400,SOLD,hamracollects
+#16,419,SOLD,saintjay
+New York Giants,530,SOLD,abcjesse123
+#18,430,SOLD,abcjesse123
+Denver Broncos,500,SOLD,aaronnor14239
+Chicago Bears,505,SOLD,kaptainwes
+#21,410,SOLD,aaronnor14239
+#22,180,SOLD,hamracollects
+#23,410,SOLD,rahulgup2019
+#24,336,SOLD,nike0224
+Detroit Lions,375,SOLD,kaptainwes
+#26,360,SOLD,nike0224
+Pittsburgh Steelers,330,SOLD,hamracollects
+#28,310,SOLD,gsco43
+Arizona Cardinals,310,SOLD,worththesleeve
+#30,325,SOLD,gsco43
+San Francisco 49ers,320,SOLD,nike0224
+Buffalo Bills,315,SOLD,gsco43
+Baltimore Ravens,195,SOLD,worththesleeve
+Green Bay Packers,140,SOLD,worththesleeve
+Seattle Seahawks,63,SOLD,kdckid
+Tampa Bay Buccaneers,72,SOLD,gsco43
+MISC,403,SOLD,rulersandnotebooks
+Houston Texans,49,SOLD,penny
+Washington Commanders,56,SOLD,joshkelly55rc
+Tennessee Titans,54,SOLD,awkward_tony
+Miami Dolphins,54,SOLD,fatto808
+Las Vegas Raiders,60,SOLD,fatto808
+Jacksonville Jaguars,37,SOLD,penny
+"Atlanta Falcons, Carolina Panthers, Indianapolis Colts, New Orleans Saints, New York Jets",102,SOLD,penny

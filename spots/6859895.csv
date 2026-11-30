@@ -12,12 +12,12 @@ BAL/TEN - Derrick Henry | BAL - Nate Wiggins | BAL - Terrell Suggs,37,SOLD,tacob
 BAL - Ja'Kobi Lane | BAL - Ray Lewis | BAL - Jonathan Ogden,36,SOLD,williamlam2030
 BAL - Elijah Sarratt | BAL - Joe Flacco,9,SOLD,notprinceeric
 BAL - Zay Flowers | BAL - Kyle Hamilton,18,SOLD,notprinceeric
-"BUF - Josh Allen | BUF Others - C. Benford, C. Bishop, D. Dawkins, D. Igbinosun, D. Knox, D. Moore, J. Kilgore, K. Shakir, T. Parker, Z. Durant",415,OPEN,
+"BUF - Josh Allen | BUF Others - C. Benford, C. Bishop, D. Dawkins, D. Igbinosun, D. Knox, D. Moore, J. Kilgore, K. Shakir, T. Parker, Z. Durant",330,SOLD,user_78804457adbb
 BUF - James Cook | BUF - Jim Kelly | BUF - Thurman Thomas,20.3,SOLD,tadzielinski
 BUF - Dalton Kincaid | BUF - Keon Coleman,25,SOLD,blueace21
 BUF - Skyler Bell | BUF - Cornelius Bennett,20,SOLD,mrcardking
 "CAR - Bryce Young | CAR Others - C. Hubbard, D. Brown, J. Coker, J. Horn, J. Horn Jr., J. Mingo, J. Sanders, L. Hunter, M. Freeling, T. Etienne, T. Tremble, W. Lee III, Z. Wheatley",109,OPEN,
-CAR - Tetairoa McMillan | CAR - Xavier Legette,69,OPEN,
+CAR - Tetairoa McMillan | CAR - Xavier Legette,34,SOLD,tacobabe
 CAR - Chris Brazzell II | CAR - Luke Kuechly,21,SOLD,humtaeter
 "CHI - Caleb Williams | CHI Others - D. Swift, D. Wright, J. Johnson, J. Thuney, K. Monangai, M. Moss, M. Muhammad, M. Sweat, R. Johnson, T. Bagent, S. Roush",325,SOLD,dachicagobearsfan1
 CHI - Luther Burden III | CHI - Zavion Thomas | CHI - Mike Singletary,54,SOLD,hamberg99
@@ -52,12 +52,12 @@ HOU - Will Anderson Jr. | HOU - Jayden Higgins | HOU - Andre Johnson HOU - Nico 
 "IND/DEN - Peyton Manning | IND Others - A. Richardson, A. Gould, A. Haulcy, C. Allen, C. Curry, D. Buckner, D. Burks, L. Latu, Q. Nelson, R. Leonard, S. Gardner, S. Mcgowan",55.2,SOLD,brphil
 IND - Jonathan Taylor | IND - Alec Pierce | IND - Edgerrin James,45,OPEN,
 IND - Tyler Warren | IND - Daniel Jones | IND - Josh Downs,18,SOLD,shaq1994
-"JAX - Trevor Lawrence | JAX Others - A. Regis, J. Allen, J. Cameron, J. Meyers, J. Taylor, N. Boerkircher, P. Washington, T. Kozoil, T. Walker",199,OPEN,
+"JAX - Trevor Lawrence | JAX Others - A. Regis, J. Allen, J. Cameron, J. Meyers, J. Taylor, N. Boerkircher, P. Washington, T. Kozoil, T. Walker",120,SOLD,user_78804457adbb
 JAX - Brian Thomas Jr. | JAX - Maurice Jones-Drew | JAX - Tony Boselli,49,OPEN,
 JAX - Bhayshul Tuten | JAX - Cam Little,14,SOLD,shaq1994
 JAX - Travis Hunter | JAX - Brenton Strange,14,SOLD,shaq1994
 "KC - Patrick Mahomes II | KC Others - C. Humphrey, G. Karlaftis, N. Bolton, T. Thornton",300,SOLD,chrisjw23
-KC - Garrett Nussmeier | KC - Cyrus Allen | KC - Dante Hall,59,OPEN,
+KC - Garrett Nussmeier | KC - Cyrus Allen | KC - Dante Hall,59,SOLD,jeffbilberry
 KC - Emmett Johnson | KC - Chris Jones | KC - Tyreek Hill,69,SOLD,3cslegacycollectibles
 KC - Kenneth Walker III | KC - Christian Okoye | KC - Rashee Rice,25.65,SOLD,tacobabe
 KC - Mansoor Delane | KC - Xavier Worthy,10,SOLD,collinscardmadness
@@ -67,7 +67,7 @@ LAC - Omarion Hampton | LAC - Quentin Johnston | LAC - Dan Fouts,20.3,SOLD,willi
 LAC - Ladd McConkey | LAC - Antonio Gates | LAC - Joe Alt,17,SOLD,rynsmith
 "LAR - Ty Simpson | LAR Others - B. Young, C. Daniels, C. Turner, D. Adams, J. Karty, J. Whittington, J. Verse, K. Kinchens, T. Ferguson, T. Keenan III, T. Mcduffie",170,SOLD,jimboslice80
 LAR - Matthew Stafford | LAR - Blake Corum | LAR - Eric Dickerson,110,SOLD,notprinceeric
-LAR/CLE - Myles Garrett | LAR - Max Klare,129,OPEN,
+LAR/CLE - Myles Garrett | LAR - Max Klare,60.8,SOLD,tacobabe
 LAR - Puka Nacua | LAR - Kyren Williams,63.2,SOLD,fasanosportscards
 "LV - Fernando Mendoza | LV Others - A. O'Connell, D. Thornton, J. Bech, J. Chinn, K. Cousins, M. Mayer, N. Dean, Q. Walker, R. Hemby",400,SOLD,gooner82
 LV - Brock Bowers | LV - Tim Brown | LV - Tre Tucker,43,SOLD,gooner82
@@ -80,7 +80,7 @@ MIA - Jacob Rodriguez | MIA - Bob Griese,35,SOLD,chayknee
 MIA - Caleb Douglas | MIA - Dan Marino,31.5,SOLD,danosdog
 "MIN - Justin Jefferson | MIN Others - B. Murphy Jr., C. Banks, C. Tiernan, D. Claiborne, J. Golday, J. Jennings, J. Mccarthy, K. Murray, T. Hockenson, W. Reichard",110,SOLD,tacobabe
 MIN - Randy Moss | MIN - Cris Carter | MIN - Dallas Turner,21,SOLD,rjhumes17
-MIN - Jordan Addison | MIN - Aaron Jones Sr.,25,OPEN,
+MIN - Jordan Addison | MIN - Aaron Jones Sr.,10,SOLD,tucker24gerloff
 "NE - Drake Maye | NE Others - B. Morton, C. Lomu, H. Henry, J. Polk, J. Milton III, K. Williams, M. Hollins, R. Spillane, R. Stevenson",175,OPEN,
 NE - TreVeyon Henderson | NE - Ty Law | NE - Kayshon Boutte,49,OPEN,
 NE - Rob Gronkowski | NE - Adam Vinatieri,21,SOLD,chayknee
@@ -107,7 +107,7 @@ PHI - Cole Payton | PHI - Brian Dawkins | PHI - Jalen Carter,14.25,SOLD,bergy26
 PIT - Aaron Rodgers | PIT - Rod Woodson | PIT - Jerome Bettis,79,OPEN,
 PIT - Germie Bernard | PIT - T. J. Watt | PIT - Troy Polamalu,69,OPEN,
 "SEA - Jaxon Smith-Njigba | SEA Others - A. Barner, B. Clark, C. Kupp, D. Witherspoon, E. Henderson Jr., G. Holani, J. Neal, N. Emanwori, R. Shaheed",135,SOLD,thesennetter
-SEA - Jadarian Price | SEA - Steve Largent | SEA - Malcolm Smith,75,OPEN,
+SEA - Jadarian Price | SEA - Steve Largent | SEA - Malcolm Smith,37,SOLD,thesennetter
 SEA/NYJ - Sam Darnold | SEA - Byron Murphy II | SEA - Richard Sherman,25.65,SOLD,notprinceeric
 SEA - Kam Chancellor | SEA - Zach Charbonnet,10,SOLD,bigbadbob2312
 "SF - Brock Purdy | SF Others - C. Kirk, E. Prysock, J. Cowing, J. Moody, M. Evans, N. Bosa, R. Height, R. Pearsall, T. Williams | SF - Steve Young",157.5,SOLD,goku3011

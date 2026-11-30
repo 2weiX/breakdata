@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,70,OPEN,
+Arizona Cardinals,60,OPEN,
 Atlanta Falcons,25,OPEN,
 Baltimore Ravens,27,OPEN,
 Buffalo Bills,55.5,SOLD,rywilcox33
@@ -31,3 +31,4 @@ Seattle Seahawks,53,OPEN,
 Tampa Bay Buccaneers,48,OPEN,
 Tennessee Titans,35,OPEN,
 Washington Commanders,30,OPEN,
+Arizona Cardinals / Jags / Eagles ,100,OPEN,

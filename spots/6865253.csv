@@ -1,10 +1,8 @@
 spot,price,state,buyer
-Arizona Cardinals/Arkansas/Florida State/UCLA,25,OPEN,
 Atlanta Falcons/South Carolina/Marshall/Notherwestern,8,SOLD,stautzy10
 Baltimore Ravens/Indiana/Colorado/Wester Michigan,8,SOLD,dakidwaddell
 Buffalo Bills/Alabama/Minnesota/Delaware,30,SOLD,chrismatt33
 Carolina Panthers/Oklahoma/Georgia Tech/Tulsa,7,SOLD,dakidwaddell
-Chicago Bears/Clemson/Missouri/Wester Kentucky,30,OPEN,
 Cincinnati Bengals/Kentucky/NC State/Jackson State,21,SOLD,stautzy10
 Cleveland Browns/Ohio State/Virginia/Boise State,9,SOLD,dakidwaddell
 Dallas Cowboys/Pittsburgh/Utah/Illnois ,13,SOLD,coachjfine
@@ -15,14 +13,13 @@ Houston Texans/Charlotte/BYU,9,SOLD,stautzy10
 Indianapolis Colts/UCONN,8,SOLD,dakidwaddell
 Jacksonville Jaguars/Miami/Souther Miss,13,SOLD,themanpjn
 Kansas City Chiefs/Vanderbilt/Arizona/Iowa,21,SOLD,bobcat2106
-Las Vegas Raiders,60,OPEN,
+Las Vegas Raiders,28,SOLD,civicblaza29
 Los Angeles Chargers/Oklahoma State/New Mexico,11,SOLD,chrisday54
-Los Angeles Rams/Stanford/Oregon/Penn State,25,OPEN,
+Los Angeles Rams/Stanford/Oregon/Penn State,17.5,SOLD,boyscoutbailey
 Miami Dolphins/Michigan/Syracuse/Notre Dame,12,SOLD,penny2drop
 Minnesota Vikings/Washington/Boston College/Texas State,13,SOLD,themanpjn
 New England Patriots/Arizon State/Auburn/UCF,16,SOLD,wickedgood_11
 New Orleans Saints/Cincinnati/Michigan State/Purdue,10.5,SOLD,chrismatt33
-New York Giants/TCU/Tennessee/West Virginia,20,OPEN,
 New York Jets/Kansas/Rutgers/Virgina Tech,8,SOLD,chrisday54
 Philadelphia Eagles/USC/Duke/Fresno State,8,SOLD,pc_nashville
 Pittsburgh Steelers/Nebraska/Texas Tech/North Carolina,15,SOLD,boyscoutbailey
@@ -32,3 +29,4 @@ Tampa Bay Buccaneers/Florida/Maryland/Kansas State,15,SOLD,pc_nashville
 Tennessee Titans/Wisconsin/SMU/Lousville/Akron,20,SOLD,pc_nashville
 Washington Commanders/Missisippi State/Houson/Washington State,15,SOLD,pc_nashville
 Texas,22.5,SOLD,stautzy10
+"Jeremy Combo - Cardinals, Bears, Giants",65,SOLD,jeremytho60175
