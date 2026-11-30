@@ -35,13 +35,13 @@ Cam Skattebo,19,SOLD,tonygrech87
 Sam Roush,17,SOLD,crabry20795
 #35,20,SOLD,timweb38
 Jahmyr Gibbs,11,SOLD,thommo005
-Devontez Walker,19,SOLD,kingneffy
+#37,19,SOLD,kingneffy
 #38,19,SOLD,choaklz
 Derwin James,11,SOLD,thommo005
 #40,17,SOLD,timweb38
 Bud Clark,17,SOLD,kingneffy
 Tee Higgins,17,SOLD,hayden417
-#43,17,SOLD,crabry20795
+Rob Gronkowski,17,SOLD,crabry20795
 #44,7,SOLD,whatsupdoc2306
 Justin Herbert,17,SOLD,luzsells
 Denzel Boston,18,SOLD,choaklz
@@ -73,7 +73,7 @@ Jadarian Price,39,SOLD,kn1ghtcollects
 Chris Bell,39,SOLD,dos23
 Saquon Barkley,19,SOLD,dos23
 Will Lee III,24,SOLD,anthkin
-#75,43,SOLD,kingneffy
+Rashee Rice,43,SOLD,kingneffy
 All Other Packers,43,SOLD,dos23
 #77,43,SOLD,anthkin
 #78,39,SOLD,kn1ghtcollects
@@ -108,7 +108,7 @@ Cam Ward,47,SOLD,smayss
 #107,43,SOLD,smayss
 #108,39,SOLD,kn1ghtcollects
 KC Concepcion,20,SOLD,chiich_
-Rachaad White,27,SOLD,rookblitz
+All Other Panthers,27,SOLD,rookblitz
 Antonio Williams,26,SOLD,choaklz
 Myles Garrett,21,SOLD,smayss
 Geno Smith,21,SOLD,chiich_
@@ -128,10 +128,10 @@ Matthew Stafford,39,SOLD,dos23
 Max Klare,39,SOLD,kn1ghtcollects
 #128,29,SOLD,choaklz
 Olamide Zaccheaus,22,SOLD,viveashean
-Kool-Aid McKinstry,43,SOLD,viveashean
+#130,43,SOLD,viveashean
 Puka Nacua,39,SOLD,kn1ghtcollects
 Zach Charbonnet,16,SOLD,kendickwilly
-#133,26,SOLD,viveashean
+Chase Brown,26,SOLD,viveashean
 Chuba Hubbard,27,SOLD,smayss
 #135,16,SOLD,choaklz
 #136,24,SOLD,smayss
@@ -156,14 +156,14 @@ Patrick Mahomes II,26,SOLD,dos23
 DeMarvion Overshown,24,SOLD,jimmymcfadden1
 #156,30,SOLD,grilly13
 Antonio Gates,27,SOLD,jimmymcfadden1
-#158,23,SOLD,dos23
+Drew Brees,23,SOLD,dos23
 Thurman Thomas,26,SOLD,jimmymcfadden1
 #160,6,SOLD,jmcollectables22
 Tom Brady,49,SOLD,crabry20795
 David Bailey,45,SOLD,dos23
 Josh Allen,20,SOLD,jmcollectables22
 Brock Bowers,23,SOLD,jimmymcfadden1
-Jalen Carter,1,SOLD,hayden417
+#165,1,SOLD,hayden417
 Julian Neal,22,SOLD,jimmymcfadden1
 Tetairoa McMillan,19,SOLD,jackk1018
 #168,16,SOLD,smayss
@@ -174,7 +174,7 @@ Nik Bonitto,18,SOLD,rookblitz
 #173,18,SOLD,smayss
 Jayden Higgins,19,SOLD,crabry20795
 Aaron Rodgers,18,SOLD,whatsupdoc2306
-Jauan Jennings,18,SOLD,whatsupdoc2306
+#176,18,SOLD,whatsupdoc2306
 Brenen Thompson,15,SOLD,grilly13
 Carson Beck,20,SOLD,jackk1018
 Kenneth Walker III,19,SOLD,smayss
@@ -187,19 +187,230 @@ De'Zhaun Stribling,19,SOLD,ryneiva
 Sonny Styles,19,SOLD,ryneiva
 Christian Watson,27,SOLD,jimmymcfadden1
 #188,22,SOLD,dos23
-#189,24,SOLD,ryneiva
+Baker Mayfield,24,SOLD,ryneiva
 Josh Jacobs,19,SOLD,damo1980
 #191,19,SOLD,crabry20795
 Sam Darnold,20,SOLD,damo1980
-#193,18,SOLD,whatsupdoc2306
-Davison Igbinosun,21,SOLD,dos23
-Jack Bech,14,SOLD,ryneiva
+Jalon Daniels,18,SOLD,whatsupdoc2306
+#194,21,SOLD,dos23
+Blake Corum,14,SOLD,ryneiva
 Marlin Klein,17,SOLD,h25
-Joe Alt,19,SOLD,ryneiva
+#197,19,SOLD,ryneiva
 Arvell Reese,17,SOLD,whatsupdoc2306
 #199,19,SOLD,whatsupdoc2306
 Trey Hendrickson,17,SOLD,dos23
 Cameron Heyward,17,SOLD,h25
 #202,16,SOLD,hayden417
 Juwan Johnson,16,SOLD,whatsupdoc2306
-Robert Spillane,16,SOLD,kingneffy
+#204,16,SOLD,kingneffy
+#205,18,SOLD,crabry20795
+Christian McCaffrey,15,SOLD,h25
+Quentin Johnston,18,SOLD,ryneiva
+#208,20,SOLD,whatsupdoc2306
+Courtland Sutton,18,SOLD,ryneiva
+#210,18,SOLD,dos23
+#211,17,SOLD,ryneiva
+#212,15,SOLD,whatsupdoc2306
+#213,17,SOLD,micraf06345
+Devon Witherspoon,21,SOLD,ryneiva
+All Other Cowboys,20,SOLD,micraf06345
+Fred Warner,19,SOLD,dos23
+All Other Jets,16,SOLD,whatsupdoc2306
+#218,18,SOLD,tbagz_cardz
+#219,24,SOLD,neontc_rocket
+#220,26,SOLD,neontc_rocket
+Eli Stowers,39,SOLD,neontc_rocket
+Elijah Sarratt,39,SOLD,neontc_rocket
+Tua Tagovailoa,39,SOLD,neontc_rocket
+#224,22,SOLD,neontc_rocket
+D'Andre Swift,16,SOLD,robdun23762
+#226,15,SOLD,duwaynehar
+Kyle Monangai,17,SOLD,stuartc76971
+Joey Porter Jr.,20,SOLD,duwaynehar
+#229,22,SOLD,duwaynehar
+Colston Loveland,18,SOLD,phannihilate
+Jonathan Allen,19,SOLD,homecourtcollectables
+#232,21,SOLD,duwaynehar
+Jakobi Meyers,22,SOLD,phannihilate
+Kayden McDonald,24,SOLD,whitty_ntc
+#235,22,SOLD,duwaynehar
+Malik Washington,23,SOLD,tbagz_cardz
+Hunter Henry,26,SOLD,homecourtcollectables
+#238,25,SOLD,duwaynehar
+#239,22,SOLD,homecourtcollectables
+Keon Coleman,21,SOLD,tbagz_cardz
+Dion Dawkins,24,SOLD,phannihilate
+#242,25,SOLD,homecourtcollectables
+Tony Romo,39,SOLD,micraf06345
+Zavion Thomas,25,SOLD,micraf06345
+Art Monk,25,SOLD,homecourtcollectables
+Quay Walker,18,SOLD,ecupp56
+Jihaad Campbell,21,SOLD,doubledcollectables
+#248,21,SOLD,homecourtcollectables
+Bryan Bresee,39,SOLD,doubledcollectables
+Tez Johnson,21,SOLD,phannihilate
+Michael Vick,17,SOLD,doubledcollectables
+Derrick Henry,19,SOLD,paulhoop1731129
+Derek Stingley Jr.,20,SOLD,phannihilate
+Jordyn Tyson,20,SOLD,grilly13
+Kenyon Sadiq,20,SOLD,grilly13
+Mark Andrews,17,SOLD,whatsupdoc2306
+J.K. Dobbins,18,SOLD,dos23
+Taylen Green,17,SOLD,phannihilate
+Adonai Mitchell,4,SOLD,h25
+Will Howard,13,SOLD,dos23
+Travon Walker,12,SOLD,rookblitz
+Jimmy Horn Jr.,17,SOLD,micraf06345
+Braelon Allen,14,SOLD,h25
+Dalton Schultz,13,SOLD,micraf06345
+A.J. Haulcy,16,SOLD,dos23
+All Other Jaguars,12,SOLD,hayden417
+Mike Washington Jr.,21,SOLD,homecourtcollectables
+Jalen Hurts,29,SOLD,dos23
+Mike Sainristil,33,SOLD,rookblitz
+Kyle Hamilton,30,SOLD,homecourtcollectables
+Athan Kaliakmanis,29,SOLD,ecupp56
+Warren Sapp,16,SOLD,ecupp56
+Nate Boerkircher,24,SOLD,ecupp56
+Malachi Lawrence,15,SOLD,duwaynehar
+Kevin Winston Jr.,18,SOLD,duwaynehar
+Kyle Juszczyk,20,SOLD,duwaynehar
+Michael Wilson,29,SOLD,ecupp56
+Ja'Marr Chase,14,SOLD,metz_ozturk
+Sean Taylor,15,SOLD,micraf06345
+Dillon Thieneman,11,SOLD,rapliam
+Kyren Williams,14,SOLD,kendickwilly
+Davante Adams,17,SOLD,micraf06345
+Bruce Matthews,16,SOLD,phannihilate
+AJ Barner,16,SOLD,metz_ozturk
+Bo Nix,17,SOLD,rookblitz
+Robert Henry Jr.,17,SOLD,phannihilate
+Matthew Golden,16,SOLD,metz_ozturk
+Eli Raridon,7,SOLD,thommo005
+George Holani,10,SOLD,thommo005
+Jaylen Warren,6,SOLD,ecupp56
+Trevor Lawrence,15,SOLD,ecupp56
+Jordan Mailata,13,SOLD,metz_ozturk
+Creed Humphrey,14,SOLD,scozam
+Quinnen Williams,12,SOLD,metz_ozturk
+Kaleb Johnson,12,SOLD,metz_ozturk
+Malcolm Smith,12,SOLD,ecupp56
+Jordan Addison,15,SOLD,ryneiva
+Oronde Gadsden,14,SOLD,metz_ozturk
+Xavier McKinney,12,SOLD,ecupp56
+Terrance Ferguson,12,SOLD,metz_ozturk
+Chris Godwin,12,SOLD,ecupp56
+Brandon Aubrey,13,SOLD,scozam
+Dallen Bentley,12,SOLD,metz_ozturk
+All Other Falcons,29,SOLD,ryneiva
+Jacory Croskey-Merritt,16,SOLD,scozam
+All Other Saints,12,SOLD,metz_ozturk
+Kyler Murray,12,SOLD,hayden417
+All Other Lions,29,SOLD,ryneiva
+Chimere Dike,16,SOLD,kingneffy
+Bryce Lance,15,SOLD,grilly13
+Jerry Jeudy,13,SOLD,metz_ozturk
+Sterling Sharpe,15,SOLD,kingneffy
+Colbie Young,13,SOLD,h25
+Chris Lindstrom,16,SOLD,schmooozle
+Brian Branch,14,SOLD,schmooozle
+Alec Pierce,13,SOLD,schmooozle
+Kurt Warner,15,SOLD,kingneffy
+Xavier Worthy,14,SOLD,h25
+Ladd McConkey,12,SOLD,jmcollectables22
+Jalon Walker,14,SOLD,hutchhitsau
+Sauce Gardner,14,SOLD,micraf06345
+Laremy Tunsil,13,SOLD,jackk1018
+Antoine Winfield Jr.,14,SOLD,metz_ozturk
+Quinn Ewers,15,SOLD,scozam
+Jalen Carter,15,SOLD,micraf06345
+Brenton Strange,13,SOLD,riewoldt23
+Anquan Boldin,13,SOLD,metz_ozturk
+Josh Downs,13,SOLD,riewoldt23
+Trent Williams,14,SOLD,viveashean
+Quinshon Judkins,14,SOLD,mightymeerkats
+Jaishawn Barham,14,SOLD,h25
+Breece Hall,15,SOLD,micraf06345
+Byron Murphy Jr.,15,SOLD,viveashean
+All Other Chargers,16,SOLD,mightymeerkats
+Garrett Nussmeier,14,SOLD,jackk1018
+Zay Flowers,14,SOLD,h25
+Mike Evans,29,SOLD,ryneiva
+Lamar Jackson,13,SOLD,riewoldt23
+Javonte Williams,15,SOLD,mightymeerkats
+Jevon Kearse,12,SOLD,metz_ozturk
+Tacario Davis,12,SOLD,hutchhitsau
+Robert Spillane,14,SOLD,jaydenweb19251
+All Other Ravens,15,SOLD,jaydenweb19251
+Cooper DeJean,15,SOLD,jaydenweb19251
+Lee Hunter,13,SOLD,fusionfa273556
+Cameron Dicker,16,SOLD,jaydenweb19251
+Harold Perkins Jr.,14,SOLD,tbagz_cardz
+Tyjae Spears,14,SOLD,tbagz_cardz
+Denzel Ward,14,SOLD,tbagz_cardz
+All Other Bengals,14,SOLD,tbagz_cardz
+Dexter Lawrence II,17,SOLD,tbagz_cardz
+Jack Bech,14,SOLD,tbagz_cardz
+AllÂ    Other Colts,14,SOLD,tbagz_cardz
+Steve Largent,13,SOLD,h25
+Ricky Pearsall,13,SOLD,dos23
+George Kittle,12,SOLD,hutchhitsau
+Drew Allar,12,SOLD,viveashean
+Tre Harris III,12,SOLD,dos23
+All Other Chiefs,14,SOLD,micraf06345
+Montez Sweat,12,SOLD,h25
+Jordan Whittington,13,SOLD,jaydenweb19251
+Trey Benson,13,SOLD,viveashean
+Caleb Lomu,14,SOLD,jaydenweb19251
+Nakobe Dean,9,SOLD,mccmat74308
+All Other Broncos,13,SOLD,jaydenweb19251
+Budda Baker,29,SOLD,willstah
+T.J. Parker,29,SOLD,willstah
+Dallas Goedert,37,SOLD,jaydenweb19251
+Chris Jones,29,SOLD,willstah
+Makai Lemon,29,SOLD,ecupp56
+Germie Bernard,29,SOLD,willstah
+Drake Maye,29,SOLD,willstah
+Chris McClellan,29,SOLD,willstah
+All Other Patriots,16,SOLD,roc1993
+De'Von Achane,30,SOLD,micraf06345
+Chris Olave,29,SOLD,willstah
+All Other Raiders,29,SOLD,micraf06345
+Khalil Shakir,13,SOLD,h25
+Jake Golday,13,SOLD,viveashean
+Michael Irvin,29,SOLD,brokeliving
+Dan Fouts,29,SOLD,brokeliving
+Amon-Ra St. Brown,24,SOLD,brokeliving
+Luke McCaffrey,33,SOLD,damo1980
+Evan McPherson,29,SOLD,brokeliving
+Jaylen Wright,29,SOLD,brokeliving
+Caleb Douglas,23,SOLD,damo1980
+Jeremy Chinn,17,SOLD,jaydenweb19251
+Keith Abney II,15,SOLD,damo1980
+Roquan Smith,14,SOLD,boiledfrogs05
+All Other Steelers,13,SOLD,h25
+Reed Blankenship,11,SOLD,hayden417
+Kayshon Boutte,13,SOLD,h25
+Uchenna Nwosu,14,SOLD,shanesco33
+Josh Hines-Allen,17,SOLD,neontradingcards
+Travis Kelce,30,SOLD,neontradingcards
+Keylan Rutledge,33,SOLD,jaydenweb19251
+Fernando Mendoza,29,SOLD,hutchhitsau
+Caleb Williams,14,SOLD,dos23
+Marvin Harrison Jr.,30,SOLD,neontradingcards
+Rashid Shaheed,16,SOLD,jordantay27376
+Joe Burrow,16,SOLD,neontradingcards
+Chig Okonkwo,12,SOLD,dos23
+Caleb Banks,29,SOLD,hutchhitsau
+Mansoor Delane,8,SOLD,dos23
+J.J. McCarthy,14,SOLD,neontradingcards
+Trey McBride,16,SOLD,neontradingcards
+Nick Bosa,15,SOLD,h25
+T.J. Hockenson,6,SOLD,dos23
+Cashius Howell,15,SOLD,hutchhitsau
+Mike Alstott,6,SOLD,dos23
+Brock Purdy,11,SOLD,h25
+Graham Barton,13,SOLD,dos23
+Will Johnson,15,SOLD,fusionfa273556
+Omar Cooper Jr.,8,SOLD,whatsupdoc2306
+Josh Cameron,10,SOLD,boiledfrogs05

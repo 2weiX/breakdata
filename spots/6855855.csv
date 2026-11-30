@@ -1,14 +1,14 @@
 spot,price,state,buyer
 #1,7,OPEN,
 #2,7,OPEN,
-#3,7,OPEN,
+Atlanta Falcons,7,SOLD,christocux
 #4,7,OPEN,
 #5,7,OPEN,
 #6,7,OPEN,
 Washington Commanders,4,SOLD,jan2407
 #8,7,OPEN,
 #9,7,OPEN,
-#10,7,OPEN,
+Indianapolis Colts,7,SOLD,christocux
 #11,7,OPEN,
 #12,7,OPEN,
 #13,7,OPEN,
@@ -16,7 +16,7 @@ Washington Commanders,4,SOLD,jan2407
 #15,7,OPEN,
 #16,7,OPEN,
 Green Bay Packers,5,SOLD,jan2407
-#18,7,OPEN,
+Dallas Cowboys,5,SOLD,christocux
 #19,7,OPEN,
 #20,7,OPEN,
 #21,7,OPEN,
@@ -28,6 +28,6 @@ Arizona Cardinals,3,SOLD,jan2407
 #27,7,OPEN,
 #28,7,OPEN,
 #29,7,OPEN,
-#30,7,OPEN,
+Miami Dolphins,5,SOLD,christocux
 #31,7,OPEN,
 #32,7,OPEN,
