@@ -1,39 +1,49 @@
 spot,price,state,buyer
-Chaser 1🔥,,OPEN,
-Chaser 2🔥,,OPEN,
-Chaser 3🔥,,OPEN,
-Chaser 4🔥,,OPEN,
-Chaser 5🔥,,OPEN,
-Chaser 6🔥,,OPEN,
-Chaser 7🔥,,OPEN,
-Chaser 8🔥,,OPEN,
-Chaser 9🔥,,OPEN,
-Chaser 10🔥,,OPEN,
-Chaser 11🔥,,OPEN,
-Chaser 12🔥,,OPEN,
-Chaser 13🔥,,OPEN,
-BILLS,,OPEN,
-PANTHERS,,OPEN,
-BENGALS,,OPEN,
-BROWNS,,OPEN,
-BRONCOS,,OPEN,
-LIONS,,OPEN,
-TEXANS,,OPEN,
-RAMS,,OPEN,
-PATRIOTS,,OPEN,
-SAINTS,,OPEN,
-JETS,,OPEN,
-EAGLES,,OPEN,
-STEELERS,,OPEN,
-49ERS,,OPEN,
-SEAHAWKS,,OPEN,
-BUCCANEERS,,OPEN,
-TITANS,,OPEN,
-COMMANDERS,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-ACC,,OPEN,
-BIG 10,,OPEN,
-INDEPENDENT,,OPEN,
-BIG SKY,,OPEN,
-HIGH SCHOOL,,OPEN,
+Chaser 1🔥,10,SOLD,pricelesscardboard
+Chaser 2🔥,12,SOLD,jawdog
+Chaser 3🔥,18,SOLD,bdetrick255
+Chaser 4🔥,12,SOLD,jawdog
+Chaser 5🔥,15,SOLD,kristenober13
+Chaser 6🔥,13,SOLD,ryrobruns
+Chaser 7🔥,17,SOLD,refractionscards
+Chaser 8🔥,17,SOLD,pricelesscardboard
+Chaser 9🔥,17,SOLD,pricelesscardboard
+Chaser 10🔥,12.8,SOLD,georgeman31286
+Chaser 11🔥,13,SOLD,kristenober13
+Chaser 12🔥,7,SOLD,pricelesscardboard
+Chaser 13🔥,14,SOLD,bdetrick255
+BILLS,1,SOLD,brycekruger22
+PANTHERS,3,SOLD,pricelesscardboard
+BENGALS,5,SOLD,kristenober13
+BROWNS,9,SOLD,kristenober13
+BRONCOS,6,SOLD,adrielpaints
+LIONS,14,SOLD,pricelesscardboard
+TEXANS,13,SOLD,keeganmark22
+RAMS,10,SOLD,jawdog
+PATRIOTS,5,SOLD,ryrobruns
+SAINTS,2.7,SOLD,brycekruger22
+JETS,2,SOLD,brycekruger22
+EAGLES,3,SOLD,adrielpaints
+STEELERS,10,SOLD,ryrobruns
+49ERS,2,SOLD,brycekruger22
+SEAHAWKS,3,SOLD,brycekruger22
+BUCCANEERS,3,SOLD,adrielpaints
+TITANS,1,SOLD,brycekruger22
+COMMANDERS,1,SOLD,pricelesscardboard
+SEC,16,SOLD,georgeman31286
+BIG 12,3,SOLD,kristenober13
+ACC,11,SOLD,georgeman31286
+BIG 10,11,SOLD,bdetrick255
+INDEPENDENT,9,SOLD,pricelesscardboard
+BIG SKY,2,SOLD,georgeman31286
+HIGH SCHOOL,42,SOLD,tfret2
+#1,27,SOLD,bdetrick255
+#3,7,SOLD,bdetrick255
+#8,7,SOLD,kristenober13
+#13,13,SOLD,jawdog
+#14,15,SOLD,kristenober13
+#15,18,SOLD,pricelesscardboard
+#17,11,SOLD,kristenober13
+#19,13,SOLD,pricelesscardboard
+#21,15,SOLD,jawdog
+#29,15,SOLD,kristenober13

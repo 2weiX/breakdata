@@ -1,42 +1,53 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-WHOEY #1,,OPEN,
-WHOEY #2,,OPEN,
-WHOEY #3,,OPEN,
-WHOEY #4,,OPEN,
-WHOEY #5,,OPEN,
-WHOEY #6,,OPEN,
-WHOEY #7,,OPEN,
-WHOEY #8,,OPEN,
+Arizona Cardinals,50,SOLD,skarr1338
+Baltimore Ravens,40,SOLD,jameshung
+Buffalo Bills,51,SOLD,skarr1338
+Carolina Panthers,51,SOLD,brunoboys3
+Chicago Bears,64,SOLD,ja_hova_3p
+Cincinnati Bengals,44,SOLD,slantbreaks
+Cleveland Browns,49,SOLD,adampen54240
+Dallas Cowboys,40,SOLD,jameshung
+Denver Broncos,46,SOLD,otoom22
+Detroit Lions,94,SOLD,endzonechasers
+Green Bay Packers,42,SOLD,slantbreaks
+Indianapolis Colts,32,SOLD,skarr1338
+Kansas City Chiefs,98,SOLD,endzonechasers
+Las Vegas Raiders,35,SOLD,ja_hova_3p
+Los Angeles Chargers,38,SOLD,skarr1338
+Los Angeles Rams,34,SOLD,skarr1338
+Miami Dolphins,1,SOLD,skunkycardemporium315
+Minnesota Vikings,81,SOLD,endzonechasers
+New England Patriots,46,SOLD,slantbreaks
+New Orleans Saints,40,SOLD,slantbreaks
+New York Giants,54,SOLD,skarr1338
+New York Jets,12,SOLD,otoom22
+Philadelphia Eagles,34,SOLD,ja_hova_3p
+Pittsburgh Steelers,96,SOLD,endzonechasers
+San Francisco 49ers,90,SOLD,aldog714
+Seattle Seahawks,61,SOLD,skarr1338
+MISC,123,SOLD,aldog714
+WHOEY #1,64,SOLD,slantbreaks
+WHOEY #2,118,SOLD,skunkycardemporium315
+WHOEY #3,120,SOLD,endzonechasers
+WHOEY #4,80,SOLD,ja_hova_3p
+WHOEY #5,123,SOLD,aldog714
+WHOEY #6,144,SOLD,aldog714
+WHOEY #7,59,SOLD,beezythatguy515
+WHOEY #8,110,SOLD,aldog714
+T,133,SOLD,aldog714
+T,101,SOLD,endzonechasers
+T,73,SOLD,ja_hova_3p
+T,81,SOLD,endzonechasers
+T,87,SOLD,aldog714
+T,88,SOLD,ja_hova_3p
+T,60,SOLD,aldog714
+T,62,SOLD,beezythatguy515
+T,60,SOLD,skarr1338
+T,47,SOLD,slantbreaks
+T,49,SOLD,slantbreaks
+T,47,SOLD,slantbreaks
+T,46,SOLD,otoom22
+T,43,SOLD,aldog714
+T,38,SOLD,ja_hova_3p
+T,33,SOLD,aldog714
+#52,1,OPEN,

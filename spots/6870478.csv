@@ -1,34 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+Baltimore Ravens,27,SOLD,josephcha33945
+Buffalo Bills,47,SOLD,emj1989
+Chicago Bears,73,SOLD,charlie0826
+Cincinnati Bengals,54,SOLD,joelikecards
+Cleveland Browns,63,SOLD,cardbreaker42
+Dallas Cowboys,50,SOLD,joelikecards
+Denver Broncos,57,SOLD,cardbreaker42
+Detroit Lions,36,SOLD,josephcha33945
+Green Bay Packers,27,SOLD,dssportscards1
+Kansas City Chiefs,27,SOLD,farmhound51
+Los Angeles Chargers,63,SOLD,zrb847
+Los Angeles Rams,56,SOLD,farmhound51
+Miami Dolphins,40,SOLD,emj1989
+Minnesota Vikings,71,SOLD,charlie0826
+New England Patriots,60,SOLD,farmhound51
+New Orleans Saints,56,SOLD,zrb847
+New York Giants,56,SOLD,zrb847
+Philadelphia Eagles,69,SOLD,pokinets
+Pittsburgh Steelers,75,SOLD,pokinets
+San Francisco 49ers,53,SOLD,goody_rips
+Seattle Seahawks,45,SOLD,farmhound51
+Tampa Bay Buccaneers,43,SOLD,drasor
+NIL,28,SOLD,italian83i
+T,63,SOLD,charlie0826
+T,55,SOLD,zrb847
+T,61,SOLD,zrb847
+T,56,SOLD,joelikecards
+T,58,SOLD,goody_rips
+T,68,SOLD,goody_rips
+T,64,SOLD,goody_rips
+T,58,SOLD,goody_rips
+T,61,SOLD,joelikecards
+T,61,SOLD,goody_rips
+T,58,SOLD,farmhound51
+T,64,SOLD,zrb847
+T,65,SOLD,zrb847
+T,46,SOLD,farmhound51
+T,44,SOLD,joelikecards
+T,42,SOLD,farmhound51
+T,47,SOLD,emj1989
+T,46,SOLD,emj1989
+#42,25,SOLD,josephcha33945
+"Jacksonville Jaguars, Las Vegas Raiders",40,SOLD,cardbreaker42
+"Atlanta Falcons, Indianapolis Colts",23,SOLD,kbiggins79
+"Carolina Panthers, Houston Texans, Tennessee Titans, Washington Commanders",41,SOLD,italian83i
+"Arizona Cardinals, New York Jets",22,SOLD,drasor

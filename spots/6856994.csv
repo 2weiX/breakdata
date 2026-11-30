@@ -1,13 +1,5 @@
 spot,price,state,buyer
-#1,2,OPEN,
 Los Angeles Chargers,2,SOLD,calebada49709
-#3,2,OPEN,
-#4,2,OPEN,
-#5,2,OPEN,
-#6,2,OPEN,
-#7,2,OPEN,
-#8,2,OPEN,
-#9,2,OPEN,
 #10,2,OPEN,
 #11,2,OPEN,
 #12,2,OPEN,
@@ -16,7 +8,6 @@ Los Angeles Chargers,2,SOLD,calebada49709
 #15,2,OPEN,
 #16,2,OPEN,
 #17,2,OPEN,
-#18,2,OPEN,
 #19,2,OPEN,
 #20,2,OPEN,
 #21,2,OPEN,
@@ -31,3 +22,12 @@ Los Angeles Chargers,2,SOLD,calebada49709
 #30,2,OPEN,
 #31,2,OPEN,
 #32,2,OPEN,
+Houston Texans,1,SOLD,dmt_cards86
+Cincinnati Bengals,1,SOLD,dmt_cards86
+Washington Commanders,2,SOLD,bjam1986
+Tennessee Titans,1,SOLD,calebada49709
+Indianapolis Colts,1,SOLD,calebada49709
+Miami Dolphins,1,SOLD,calebada49709
+San Francisco 49ers,1,SOLD,bjam1986
+New Orleans Saints,2,SOLD,jb074
+Minnesota Vikings,2,SOLD,jb074

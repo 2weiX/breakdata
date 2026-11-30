@@ -1,0 +1,32 @@
+spot,price,state,buyer
+"Saints, Pelicans",7,SOLD,mattwhit72
+"Packers, Bucks, Brewers",8,SOLD,dave2613
+"Raiders, Jazz, Athletics, Aces",7,SOLD,death23
+"Seahawks, Trail Blazers, Mariners, Storm",6,SOLD,death23
+"Broncos, Nuggets, Rockies",9,SOLD,death23
+"Lions, Pistons, Tigers",8,SOLD,dave2613
+"Jets, Nets, Mets, Liberty",5.88,SOLD,death23
+"Titans, Grizzlies, STL Cardinals",6,SOLD,death23
+"Eagles, 76ers, Phillies",8,SOLD,death23
+"Patriots, Celtics, Red Sox",7,SOLD,mattwhit72
+"49ers, Warriors, SFGiants, Valkaries",8,SOLD,death23
+"Ravens, SAC Kings, Orioles, Monarchs",8,SOLD,death23
+"Buccaneers, Magic, Rays, Chiefs. Thunder, Royals, Giants, Knicks, Yankees",24,SOLD,death23
+"Steelers, Spurs, Pirates",4.75,SOLD,dave2613
+"Cowboys, Mavericks, Rangers, Wings        
+        ",5,SOLD,mattwhit72
+"Texans, Rockets, Astros, Comets",6,SOLD,wooluk44255
+"Bears, Bulls, Cubs, Sky",6,SOLD,wooluk44255
+"Bills, Raptors, Blue Jays, Tempo",8,SOLD,wooluk44255
+"Chargers, Clippers, Dodgers",8,SOLD,wooluk44255
+"Colts, Pacers, White Sox, Fever",8,SOLD,mr_amazin87
+"Falcons, Hawks, Braves, Dream",8,SOLD,wooluk44255
+"Cardinals, Diamondbacks,Suns, Mercury",8,SOLD,wooluk44255
+"Bengals, Reds, Conn SUN",8,SOLD,death23
+"Jaguars, Padres",9,SOLD,mr_amazin87
+"Rams, Lakers, Angels, Sparks",11,SOLD,wooluk44255
+"Vikings, Wolves, Twins, Lynx",10,SOLD,millionarescloset
+"Dolphins, Heat, Marlins",10,SOLD,dave2613
+"Browns, Cavs, Guardians",8,SOLD,squirrel_dog
+"Panthers, Hornets, POR Fire",7,SOLD,mr_amazin87
+#30,1,OPEN,
