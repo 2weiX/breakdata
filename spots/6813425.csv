@@ -1,51 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,18,OPEN,
 Atlanta Falcons,9,SOLD,joshmor55811
 Buffalo Bills,10.4,SOLD,aidyd
 Carolina Panthers ,8.1,SOLD,chrisall52881
 Chicago Bears ,10.5,SOLD,bbbethh
 Cincinnati Bengals ,8,SOLD,bengalfan710
 Cleveland Browns ,5,SOLD,joshmor55811
-Dallas Cowboys ,24,OPEN,
-Denver Broncos ,21,OPEN,
-Detroit Lions,15,OPEN,
+Dallas Cowboys ,12,SOLD,tbonez13
+Denver Broncos ,10,SOLD,simonbar55185
 Green Bay Packers ,13,SOLD,jd74174
-Houston Texans ,8,OPEN,
 Indianapolis Colts,16.2,SOLD,zacjl71
-Jacksonville Jaguars,8,OPEN,
 Kansas City Chiefs ,9,SOLD,zacjl71
-Las Vegas Raiders ,14,OPEN,
-Los Angeles Chargers,17,OPEN,
-Los Angeles Rams,18,OPEN,
-Miami Dolphins ,9,OPEN,
-Minnesota Vikings ,18,OPEN,
+Los Angeles Chargers,4,SOLD,scottygn
+Los Angeles Rams,7.2,SOLD,samdella23
+Minnesota Vikings ,9,SOLD,simonbar55185
 New England Patriots,11.2,SOLD,davek1970
 New Orleans Saints ,10.4,SOLD,chrisall52881
 New York Giants ,14,SOLD,chrisall52881
 New York Jets,8,SOLD,jamiebfc
 Philadelphia Eagles ,10,SOLD,zacjl71
-Pittsburgh Steelers,18,OPEN,
+Pittsburgh Steelers,9,SOLD,scottygn
 San Francisco 49ers ,12,SOLD,pandemiccardzuk
-Seattle Seahawks ,8,OPEN,
-Tampa Bay Buccaneers,14,OPEN,
+Tampa Bay Buccaneers,8,SOLD,bogbeat1982
 Tennessee Titans ,9,SOLD,scottish_titan
-Washington Commanders ,8,OPEN,
-Alabama Crimson Tide,18,OPEN,
-BYU Cougars,11,OPEN,
-Cal Golden Bears,13,OPEN,
+Washington Commanders ,4,SOLD,scottygn
+Alabama Crimson Tide,8.1,SOLD,charliecoult1878
 "Georgia Bulldogs, Indiana Hoosiers, LSU Tigers",31,SOLD,charliecoult1878
-Miami Hurricanes,23,OPEN,
-Michigan Wolverines,18,OPEN,
-Missouri Tigers,15,OPEN,
 Notre Dame Fighting Irish,16,SOLD,aidyd
 Ohio State Buckeyes,31,SOLD,jamiebfc
-Oklahoma Sooners,14,OPEN,
+Oklahoma Sooners,7,SOLD,bogbeat1982
 Oklahome State Cowboys,10,SOLD,samdella23
-Ole Miss Rebels,30,OPEN,
-Penn State Nittany Lions,16,OPEN,
+Ole Miss Rebels,15,SOLD,bogbeat1982
 Texas A&M Aggies,9.6,SOLD,aidyd
-Texas Longhorns,17,OPEN,
-USC Trojans,20,OPEN,
 All Other Schools N-Z ,19.2,SOLD,davek1970
 All Other Schools A-M + High School,12,SOLD,davek1970
 Baltimore Ravens  & Oregon Ducks,25,SOLD,ellbali07
+"Arizona Cardinals, Texas Longhorns and LAs Vegas Raiders",24,SOLD,uksammo
+Detroit Lions Miami Dolphins,12,SOLD,nfl_experimental
+"Houston Texans , Jacksonville Jaguars and Seattle Seahawks",10,SOLD,chrisall52881
+"BYU Cougars, Cal Golden Bears, Missouri Tigers, Penn State Nittany Lions",25,SOLD,bogbeat1982
+"Michigan Wolverines, USC Trojans, Miami Hurricanes",27,SOLD,davek1970

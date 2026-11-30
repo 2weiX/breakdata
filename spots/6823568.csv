@@ -1,15 +1,14 @@
 spot,price,state,buyer
-Arizona Cardinals,60,OPEN,
+Arizona Cardinals,55,OPEN,
 Atlanta Falcons,20,OPEN,
 Carolina Panthers,30,OPEN,
 Chicago Bears,48,SOLD,abearsfan23
-Detroit Lions,30,OPEN,
 Green Bay Packers,32,SOLD,big_zs_cards
 Houston Texans,25,OPEN,
 Indianapolis Colts,25,OPEN,
-Jacksonville Jaguars,30,OPEN,
+Jacksonville Jaguars,22,SOLD,bangarangandrew
 Los Angeles Chargers,20,SOLD,zucco0120
-Los Angeles Rams,60,OPEN,
+Los Angeles Rams,55,OPEN,
 Miami Dolphins,25,OPEN,
 Minnesota Vikings,24.5,SOLD,ryebread7801
 New England Patriots,45,SOLD,ryebread7801
@@ -20,10 +19,9 @@ San Francisco 49ers,40,SOLD,bangarangandrew
 Tampa Bay Buccaneers,32,SOLD,simdamon
 Washington Commanders,25,OPEN,
 BYU,20,OPEN,
-Big Ten - All Other Schools,30,OPEN,
 California,20,OPEN,
-"Cincinatti, Kentucky, Vanderbilt, Kansas",20,OPEN,
-"Clemson, TCU",20,OPEN,
+"Cincinatti, Kentucky, Vanderbilt, Kansas",15,OPEN,
+"Clemson, TCU",15,OPEN,
 Indiana,20,OPEN,
 Miami,25.5,SOLD,procomfort2026
 Michigan,16,SOLD,big_zs_cards
@@ -31,21 +29,22 @@ Mississippi State,20,OPEN,
 Oklahoma State,14,SOLD,cashcards910
 Ole Miss,20,OPEN,
 SEC & ACC All Remaining Colleges,30,SOLD,jason30643
-"All Remaining Colleges (No SEC, ACC, Big 10)",30,OPEN,
+"All Remaining Colleges (No SEC, ACC, Big 10)",21,SOLD,scrapironsports
 South Carolina,20,OPEN,
 Texas,35,SOLD,abearsfan23
 Texas A&M,20,OPEN,
 USC,18,SOLD,scrapironsports
-Washington,20,OPEN,
+Washington,14,SOLD,scrapironsports
 Baltimore Ravens,35,OPEN,
 Buffalo Bills,45,OPEN,
 Cincinnati Bengals,45,OPEN,
-Cleveland Browns,30,OPEN,
+Cleveland Browns,24,SOLD,khugg2407
 Dallas Cowboys,30,OPEN,
-Las Vegas Raiders,95,OPEN,
+Las Vegas Raiders,90,OPEN,
 New Orleans Saints,35,OPEN,
 New York Giants,45,OPEN,
 Seattle Seahawks,30,OPEN,
 Tennessee Titans,30,OPEN,
 Oklahoma,15,SOLD,jw25721
 Kansas City Chiefs & Notre Dame,65,SOLD,ricardomontez1
+"Big Ten - All Other Schools, Detroit Lions",40,SOLD,frankbre78

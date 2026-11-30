@@ -1,44 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-FBS INDEPENDENT,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-SEC,,OPEN,
-CONF USA,,OPEN,
-MOUNTAIN WEST,,OPEN,
-ACC,,OPEN,
-AMERICAN,,OPEN,
-MAC + JACKSON ST,,OPEN,
-SUN BELT,,OPEN,
-PAC 12,,OPEN,
+Baltimore Ravens,37,SOLD,charleswilson
+Buffalo Bills,24,SOLD,wardal420
+Cincinnati Bengals,24,SOLD,rockytopj
+Cleveland Browns,15,SOLD,charleswilson
+Dallas Cowboys,20,SOLD,jlow0918
+Denver Broncos,24,SOLD,charleswilson
+Detroit Lions,36,SOLD,bentetz
+Indianapolis Colts,20,SOLD,hi_terp
+Jacksonville Jaguars,14,SOLD,ksanders80
+Las Vegas Raiders,17,SOLD,charleswilson
+Los Angeles Rams,16,SOLD,charleswilson
+Miami Dolphins,45,SOLD,charleswilson
+Minnesota Vikings,19,SOLD,ksanders80
+New England Patriots,20,SOLD,charleswilson
+New Orleans Saints,25,SOLD,jlow0918
+Pittsburgh Steelers,14,SOLD,charleswilson
+San Francisco 49ers,24,SOLD,jlow0918
+Tampa Bay Buccaneers,21,SOLD,wallstkid88
+Washington Commanders,16,SOLD,mikeyhow47524
+BIG 10,20,SOLD,ksanders80
+SEC,19,SOLD,ksanders80
+CONF USA,10,SOLD,chrisday54
+MOUNTAIN WEST,19,SOLD,wallstkid88
+AMERICAN,37,SOLD,bentetz
+MAC + JACKSON ST,21,SOLD,jlow0918
+SUN BELT,16,SOLD,charleswilson
+#2,12,SOLD,ksanders80
+#8,14,SOLD,ksanders80
+"Atlanta Falcons, Kansas City Chiefs",22,SOLD,charleswilson
+"Houston Texans, New York Jets, ACC",34,SOLD,bentetz
+"Green Bay Packers, New York Giants",36,SOLD,bentetz
+"Philadelphia Eagles, Seattle Seahawks",36,SOLD,charleswilson
+"Carolina Panthers, BIG 12",46,SOLD,charleswilson
+"Tennessee Titans, PAC 12",43,SOLD,bentetz
+"Chicago Bears, Los Angeles Chargers",43,SOLD,charleswilson
+"Arizona Cardinals, FBS INDEPENDENT",39,SOLD,bentetz

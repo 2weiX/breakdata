@@ -1,0 +1,31 @@
+spot,price,state,buyer
+Arizona Cardinals,50,OPEN,
+Atlanta Falcons,5,SOLD,james00731
+Baltimore Ravens,30,OPEN,
+Carolina Panthers,20,OPEN,
+Chicago Bears,35,OPEN,
+Cincinnati Bengals,45,OPEN,
+Cleveland Browns,35,OPEN,
+Dallas Cowboys,40,OPEN,
+Denver Broncos,30,SOLD,bostonjo33
+Detroit Lions,17,SOLD,carsolis17
+Houston Texans,5,SOLD,javonc420
+Indianapolis Colts,25,OPEN,
+Jacksonville Jaguars,5,SOLD,pterkel
+Kansas City Chiefs,50,OPEN,
+Los Angeles Chargers,5,SOLD,javonc420
+Los Angeles Rams,45,OPEN,
+Miami Dolphins,20,OPEN,
+Minnesota Vikings,25,OPEN,
+New England Patriots,25,SOLD,toddybear52
+New Orleans Saints,30,OPEN,
+New York Giants,30,OPEN,
+New York Jets,35,OPEN,
+Philadelphia Eagles,25,OPEN,
+Pittsburgh Steelers,10,SOLD,javonc420
+San Francisco 49ers,45,OPEN,
+Seattle Seahawks,35,OPEN,
+Tampa Bay Buccaneers,19,SOLD,pterkel
+Tennessee Titans,40,OPEN,
+Washington Commanders,10,SOLD,pterkel
+"LV RAIDERS, GB PACKERS, BUF BILLS",100,SOLD,pterkel

@@ -1,17 +1,14 @@
 spot,price,state,buyer
 Arizona Cardinals,35,OPEN,
-Atlanta Falcons,25,OPEN,
 Baltimore Ravens,30,OPEN,
 Buffalo Bills,35,OPEN,
 Carolina Panthers,25,OPEN,
 Chicago Bears,45,SOLD,jzawada83
 Cincinnati Bengals,25,SOLD,dieselripstx
-Cleveland Browns,25,OPEN,
 Dallas Cowboys,55,OPEN,
 Denver Broncos,45,OPEN,
 Detroit Lions,36,SOLD,lamripssc
 Green Bay Packers,28,SOLD,junque_box
-Houston Texans,20,OPEN,
 Indianapolis Colts,40,OPEN,
 Jacksonville Jaguars,20,OPEN,
 Kansas City Chiefs,20,SOLD,ward056
@@ -34,7 +31,6 @@ Washington Commanders,35,OPEN,
 Alabama Crimson Tide,45,OPEN,
 Clemson Tigers,22,OPEN,
 Florida Gators,25,OPEN,
-Florida State Seminoles,15,OPEN,
 Georgia Bulldogs,45,OPEN,
 Indiana Hoosiers,30,OPEN,
 LSU Tigers,45,OPEN,
@@ -48,7 +44,6 @@ Oklahoma State Cowboys,35,SOLD,jzawada83
 Ole Miss Rebels,45,SOLD,brandonbor13631
 Oregon Ducks,50,OPEN,
 Penn State Nittany Lions,20,OPEN,
-South Carolina Gamecocks,25,OPEN,
 Texas Longhorns,75,OPEN,
 Texas A&M Aggies,45,OPEN,
 Texas Tech Red Raiders,30,OPEN,
@@ -59,3 +54,5 @@ All Other Big 12,27,OPEN,
 All Other ACC,35,OPEN,
 All Other Pac-12,15,OPEN,
 All Other Colleges / High School / Unassigned,35,OPEN,
+Atlanta Falcons/ Florida State ,30,SOLD,lambright84
+Houston Texans/ Cleveland browns,30,SOLD,josh0889
