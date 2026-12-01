@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Los Angeles Chargers,112,SOLD,tyb1659
 Dallas Cowboys,112,SOLD,heep359
-Arizona Cardinals,110,SOLD,heep359
+#3,110,SOLD,heep359
 Carolina Panthers,122,SOLD,thboss202003
 Buffalo Bills,125,SOLD,pbeezy126
 #6,131,SOLD,thboss202003
@@ -12,9 +12,37 @@ Baltimore Ravens,125,SOLD,burroak35
 #11,115,SOLD,pbeezy126
 Cincinnati Bengals,102,SOLD,pbeezy126
 #13,101,SOLD,pbeezy126
-Washington Commanders,112,SOLD,pbeezy126
+#14,112,SOLD,pbeezy126
 San Francisco 49ers,137,SOLD,davdun29360
 Pittsburgh Steelers,130,SOLD,danielwei52125
 New York Giants,140,SOLD,johnmcc67682
 #18,131,SOLD,danielwei52125
-#19,1,OPEN,
+Chicago Bears,120,SOLD,heep359
+#20,93,SOLD,danielwei52125
+#21,93,SOLD,danielwei52125
+#22,94,SOLD,danielwei52125
+Los Angeles Rams,99,SOLD,danielwei52125
+Cleveland Browns,92,SOLD,pbeezy126
+#25,94,SOLD,pbeezy126
+#26,93,SOLD,mjskradski
+#27,96,SOLD,pbeezy126
+Detroit Lions,99,SOLD,pbeezy126
+Washington Commanders,88,SOLD,dannydubcards
+Denver Broncos,85,SOLD,celebritysports
+Jacksonville Jaguars,86,SOLD,pbeezy126
+Atlanta Falcons,82,SOLD,mjskradski
+Minnesota Vikings,76,SOLD,heep359
+#34,75,SOLD,andy5222
+#35,84,SOLD,pbeezy126
+Seattle Seahawks,90,SOLD,andy5222
+Kansas City Chiefs,91,SOLD,heep359
+Miami Dolphins,61,SOLD,pbeezy126
+Green Bay Packers,65,SOLD,heep359
+Las Vegas Raiders,50,SOLD,mjskradski
+Indianapolis Colts,34,SOLD,philbed
+Houston Texans,37,SOLD,mjskradski
+Arizona Cardinals,28,SOLD,danielwei52125
+Tampa Bay Buccaneers,29,SOLD,mjskradski
+Tennessee Titans,34,SOLD,danielwei52125
+New Orleans Saints,21,SOLD,manram84
+New York Jets,25,SOLD,burroak35

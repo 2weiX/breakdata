@@ -1,33 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Kansas City Chiefs,2,SOLD,bluearcsportscards
+Cincinnati Bengals,2,SOLD,bluearcsportscards
+San Francisco 49ers,6,SOLD,bluearcsportscards
+Dallas Cowboys,7,SOLD,cinkio
+Washington Commanders,4,SOLD,bluearcsportscards
+Tennessee Titans,9,SOLD,cinkio
+Arizona Cardinals,7,SOLD,bluearcsportscards
+New England Patriots,2,SOLD,cinkio
+Los Angeles Chargers,2,SOLD,cinkio
+Denver Broncos,9,SOLD,cinkio
+Philadelphia Eagles,2,SOLD,paulie716
+Seattle Seahawks,6,SOLD,marykio25317
+Houston Texans,6,SOLD,cinkio
+Jacksonville Jaguars,5,SOLD,paulie716
+Atlanta Falcons,3,SOLD,cinkio
+#16,3,SOLD,cinkio
+Las Vegas Raiders,2,SOLD,paulie716
+Cleveland Browns,2,SOLD,paulie716
+Baltimore Ravens,2,SOLD,sloan1313
+New York Giants,3,SOLD,paulie716
+Detroit Lions,2,SOLD,marykio25317
+Los Angeles Rams,2,SOLD,paulie716
+Buffalo Bills,3,SOLD,bluearcsportscards
+Pittsburgh Steelers,6,SOLD,paulie716
+Chicago Bears,2,SOLD,sloan1313
+Green Bay Packers,2,SOLD,sloan1313
+"Minnesota Vikings, Tampa Bay Buccaneers",4,SOLD,sloan1313
+#28,1,OPEN,

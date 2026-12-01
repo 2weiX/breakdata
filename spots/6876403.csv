@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Green Bay Packers,18,SOLD,ckorn7
+Arizona Cardinals,21,SOLD,egower291
+Los Angeles Chargers,22,SOLD,chino18025
+Minnesota Vikings,23,SOLD,chino18025
+Seattle Seahawks,22,SOLD,ckorn7
+Philadelphia Eagles,24,SOLD,chino18025
+Baltimore Ravens,46,SOLD,chino18025
+Detroit Lions,41,SOLD,chino18025
+Denver Broncos,34,SOLD,ckorn7
+Houston Texans,36,SOLD,ckorn7
+Indianapolis Colts,34,SOLD,ckorn7
+Los Angeles Rams,28,SOLD,egower291
+Pittsburgh Steelers,37,SOLD,robmil50206
+New York Giants,25,SOLD,egower291
+New Orleans Saints,18,SOLD,rconley115
+Tennessee Titans,21,SOLD,robmil50206
+Las Vegas Raiders,20,SOLD,ckorn7
+Tampa Bay Buccaneers,19,SOLD,robmil50206
+Carolina Panthers,20,SOLD,robmil50206
+Jacksonville Jaguars,20,SOLD,robmil50206
+Cincinnati Bengals,2,SOLD,tc17824
+Kansas City Chiefs,13,SOLD,egower291
+Chicago Bears,13,SOLD,robmil50206
+Cleveland Browns,15,SOLD,camfiddyy
+Miami Dolphins,17,SOLD,camfiddyy
+New York Jets,1,SOLD,robmil50206
+Buffalo Bills,11,SOLD,robmil50206
+Dallas Cowboys,15,SOLD,robmil50206
+"Atlanta Falcons, New England Patriots, San Francisco 49ers, Washington Commanders",7,SOLD,robmil50206

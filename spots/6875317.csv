@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,7,SOLD,huntingforhits
+Carolina Panthers,130,SOLD,dakota27875
+Philadelphia Eagles,120,SOLD,dakota27875
+Buffalo Bills,15,SOLD,huntingforhits
+Los Angeles Rams,110,SOLD,zainshe40714
+New England Patriots,125,SOLD,meykel67
+Washington Commanders,130,SOLD,meykel67
+#8,137,SOLD,meykel67
+Baltimore Ravens,135,SOLD,zainshe40714
+Cincinnati Bengals,135,SOLD,zainshe40714
+#11,135,SOLD,meykel67
+MISC,130,SOLD,zainshe40714
+Kansas City Chiefs,105,SOLD,meykel67
+Chicago Bears,120,SOLD,meykel67
+#15,102,SOLD,dakota27875
+Cleveland Browns,99,SOLD,meykel67
+Tampa Bay Buccaneers,109,SOLD,dakota27875
+Denver Broncos,100,SOLD,dakota27875
+Houston Texans,98,SOLD,meykel67
+New York Giants,88,SOLD,meykel67
+#21,93,SOLD,zainshe40714
+#22,88,SOLD,meykel67
+Las Vegas Raiders,91,SOLD,jojoseef07
+Detroit Lions,96,SOLD,jojoseef07
+#25,95,SOLD,patoc15119
+#26,100,SOLD,patoc15119
+#27,101,SOLD,patoc15119
+Green Bay Packers,110,SOLD,jack757518
+Tennessee Titans,116,SOLD,jack757518
+San Francisco 49ers,130,SOLD,jack757518
+Dallas Cowboys,120,SOLD,jack757518
+Los Angeles Chargers,111,SOLD,jack757518
+Pittsburgh Steelers,105,SOLD,jack757518
+#34,72,SOLD,jack757518
+Minnesota Vikings,7,SOLD,patoc15119
+Atlanta Falcons,22,SOLD,patoc15119
+Jacksonville Jaguars,13,SOLD,chrismiles
+Seattle Seahawks,7,SOLD,patoc15119
+Miami Dolphins,8,SOLD,wickedclutch
+Arizona Cardinals,3,SOLD,veloma39723
+New York Jets,3,SOLD,zainshe40714
+"Indianapolis Colts, New Orleans Saints",4,SOLD,patoc15119

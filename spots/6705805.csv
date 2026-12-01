@@ -1,16 +1,16 @@
 spot,price,state,buyer
-Baltimore Ravens,140,OPEN,
+Baltimore Ravens Lions,187,SOLD,blackravens21
 Buffalo Bills,275,OPEN,
 Carolina Panthers,119,OPEN,
 Cleveland Browns,175,OPEN,
 Denver Broncos,229,OPEN,
-Detroit Lions,170,OPEN,
-Houston Texans,85,OPEN,
+Houston Texans,51,SOLD,rnstrace
 Indianapolis Colts,99,OPEN,
 Jacksonville Jaguars,119,OPEN,
 Kansas City Chiefs,399,OPEN,
 Las Vegas Raiders,549,OPEN,
 Los Angeles Chargers,99,OPEN,
+Los Angeles Rams Steelers,285,SOLD,havoc247
 Miami Dolphins,119,OPEN,
 Minnesota Vikings,119,OPEN,
 New England Patriots,375,OPEN,
@@ -23,5 +23,4 @@ Tampa Bay Buccaneers,219,OPEN,
 Tennessee Titans,219,OPEN,
 Washington Commanders,135,OPEN,
 Cowboys Bengals Packers (jabundle) paid,350,SOLD,jarrenbar
-Los Angeles Rams Steelers,285,SOLD,havoc247
 BEARS HAWKS CARDS FALCONS,490,SOLD,chucknades

@@ -2,11 +2,11 @@ spot,price,state,buyer
 NIL,76,SOLD,chriss54
 Buffalo Bills,64,SOLD,kings95835
 Cincinnati Bengals,66,SOLD,kings95835
-Baltimore Ravens,67,SOLD,chriss54
+#4,67,SOLD,chriss54
 #5,0,SOLD,mase4358
 Cleveland Browns,69,SOLD,mase4358
 Green Bay Packers,70,SOLD,mase4358
-Philadelphia Eagles,74,SOLD,mase4358
+#8,74,SOLD,mase4358
 Chicago Bears,75,SOLD,mase4358
 #10,70,SOLD,mase4358
 Denver Broncos,72,SOLD,chriss54
@@ -26,4 +26,26 @@ Kansas City Chiefs,40,SOLD,mase4358
 New Orleans Saints,42,SOLD,bubba510hwd
 Dallas Cowboys,42,SOLD,bubba510hwd
 San Francisco 49ers,25,SOLD,daburnerdemonnn
-#28,1,OPEN,
+#28,29,SOLD,soniclv
+#29,42,SOLD,soniclv
+Las Vegas Raiders,54,SOLD,soniclv
+Philadelphia Eagles,59,SOLD,soniclv
+Pittsburgh Steelers,61,SOLD,soniclv
+Detroit Lions,48,SOLD,chriss54
+#34,25,SOLD,soniclv
+Indianapolis Colts,31,SOLD,pwow08
+#36,32,SOLD,timgavitt
+Atlanta Falcons,39,SOLD,americasportscards
+#38,32,SOLD,timgavitt
+Miami Dolphins,26,SOLD,captmorgan17
+New York Giants,27,SOLD,timgavitt
+#41,17,SOLD,sparkybuds410847
+Tampa Bay Buccaneers,15,SOLD,cardspinart
+Seattle Seahawks,13,SOLD,cardspinart
+Baltimore Ravens,13,SOLD,pwow08
+#45,14,SOLD,americasportscards
+Washington Commanders,21,SOLD,soniclv
+Carolina Panthers,12,SOLD,daburnerdemonnn
+Tennessee Titans,1,SOLD,pwow08
+New York Jets,17,SOLD,pwow08
+#50,1,OPEN,

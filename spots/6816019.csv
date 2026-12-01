@@ -1,5 +1,6 @@
 spot,price,state,buyer
 Anaheim Ducks,75,SOLD,akavalun
+Arizona Coyotes/Utah Mammoth,120,OPEN,
 Boston Bruins,160,SOLD,chickensoup1929
 Buffalo Sabres,80,SOLD,itsnotastoomah
 Calgary Flames,80,OPEN,
@@ -9,9 +10,9 @@ Colorado Avalanche,170,SOLD,tobiwol
 Columbus Blue Jackets,90,OPEN,
 Dallas Stars,130,OPEN,
 Detroit Red Wings,130,OPEN,
-Edmonton Oilers,220,OPEN,
+Edmonton Oilers,220,SOLD,ryacam34469
 Florida Panthers,150,OPEN,
-Los Angeles Kings,100,OPEN,
+Los Angeles Kings & St. Louis Blues,120,SOLD,mosquitoguy
 Minnesota Wild,130,OPEN,
 Montreal Canadiens,210,OPEN,
 Nashville Predators,90,OPEN,
@@ -23,11 +24,9 @@ Philadelphia Flyers,160,SOLD,mosquitoguy
 Pittsburgh Penguins,120,SOLD,forthechase98
 San Jose Sharks,200,SOLD,tobiwol
 Seattle Kraken,100,OPEN,
-St. Louis Blues,90,OPEN,
 Tampa Bay Lightning,160,OPEN,
 Toronto Maple Leafs,240,SOLD,jkonigsb
 Vancouver Canucks,150,OPEN,
 Vegas Golden Knights,130,OPEN,
 Washington Capitals,110,SOLD,jkonigsb
-Arizona Coyotes/Utah Mammoth,120,OPEN,
 Winnipeg Jets,90,SOLD,buckologist25

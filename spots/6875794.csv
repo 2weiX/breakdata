@@ -1,13 +1,51 @@
 spot,price,state,buyer
 LA Chargers + LA Clippers + LA Dodgers,83,SOLD,ariwasserman
-#2,81,SOLD,ariwasserman
-#3,83,SOLD,ariwasserman
-#4,83,SOLD,ariwasserman
+TB Buccaneers + ORL Magic + TB Rays,81,SOLD,ariwasserman
+JAX Jaguars + SD Padres,83,SOLD,ariwasserman
+WAS Commanders + WAS Wizards + WAS Nationals,83,SOLD,ariwasserman
 SF 49ers + GS Warriors + SF Giants,88,SOLD,ariwasserman
 PIT Steelers + SA Spurs + PIT Pirates,82,SOLD,apeezyopc
-#7,83,SOLD,apeezyopc
-DEN Broncos + DEN Nuggets + CO Rockies,58,SOLD,bigglezworth
+PHI Eagles + PHI 76ers + PHI Phillies,83,SOLD,apeezyopc
+IND Colts + IND Pacers + CHI White Sox,58,SOLD,bigglezworth
 #9,78,SOLD,bigglezworth
 BUF Bills + TOR Raptors + TOR Blue Jays,111,SOLD,bigglezworth
-TEN Titans + MEM Grizzlies + STL Cardinals,110,SOLD,apeezyopc
-SEA Seahawks + POR Trail Blazers + SEA Mariners,115,SOLD,apeezyopc
+NY Giants + NY Knicks + NY Yankees,110,SOLD,apeezyopc
+#12,115,SOLD,apeezyopc
+#13,84,SOLD,steelheaddan
+CHI Bears + CHI Bulls + CHI Cubs,84,SOLD,steelheaddan
+CIN Bengals + CIN Reds,76,SOLD,bigglezworth
+CLE Browns + CLE Cavaliers + CLE Guardians,75,SOLD,apeezyopc
+MISC,62,SOLD,bigglezworth
+#18,61,SOLD,bigglezworth
+#19,58,SOLD,backtoback88
+KC Chiefs + OKC Thunder + KC Royals,63,SOLD,backtoback88
+#21,54,SOLD,apeezyopc
+NY Jets + BK Nets + NY Mets,62,SOLD,terryben04049
+#23,53,SOLD,apeezyopc
+#24,50,SOLD,bigglezworth
+#25,61,SOLD,bigglezworth
+#26,50,SOLD,apeezyopc
+DAL Cowboys + DAL Mavericks + TX Rangers,56,SOLD,steelheaddan
+MIN Vikings + MIN Timberwolves + MIN Twins,44,SOLD,steelheaddan
+#29,46,SOLD,dennispas1997
+GB Packers + MIL Bucks + MIL Brewers,44,SOLD,dennispas1997
+#31,46,SOLD,apeezyopc
+#32,44,SOLD,apeezyopc
+BAL Ravens + SAC Kings + BAL Orioles,44,SOLD,apeezyopc
+#34,41,SOLD,backtoback88
+DET Lions + DET Pistons + DET Tigers,40,SOLD,backtoback88
+#36,62,SOLD,interestedparty
+DEN Broncos + DEN Nuggets + CO Rockies,50,SOLD,interestedparty
+#38,48,SOLD,apeezyopc
+NE Patriots + BOS Celtics + BOS Red Sox,44,SOLD,apeezyopc
+#40,34,SOLD,backtoback88
+#41,34,SOLD,steelheaddan
+#42,29,SOLD,apeezyopc
+#43,39,SOLD,backtoback88
+LA Rams + LA Lakers + LA Angels,185,SOLD,bigglezworth
+#45,1,SOLD,ariwasserman
+#46,1,SOLD,ariwasserman
+#47,17,SOLD,ariwasserman
+SEA Seahawks + POR Trail Blazers + SEA Mariners,11,SOLD,johnnybones97
+TEN Titans + MEM Grizzlies + STL Cardinals,1,SOLD,johnnybones97
+"AZ Cardinals + PHX Suns + AZ Diamondbacks, MIA Dolphins + MIA Heat + MIA Marlins, ATL Falcons + ATL Hawks + ATL Braves, CAR Panthers + CHA Hornets, LV Raiders + UTA Jazz + OK Athletics, NO Saints + NO Pelicans, HOU Texans + HOU Rockets + HOU Astros",36,SOLD,sp12
