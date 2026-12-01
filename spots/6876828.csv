@@ -1,6 +1,6 @@
 spot,price,state,buyer
-San Francisco 49ers,46,OPEN,
-Las Vegas Raiders,120,OPEN,
+San Francisco 49ers,46,SOLD,creamycardsmx
+Las Vegas Raiders,120,SOLD,creamycardsmx
 Dallas Cowboys,24,SOLD,mikmason57207
 Cincinnati Bengals,38,SOLD,drewman5
 Washington Commanders,26,OPEN,
@@ -17,7 +17,7 @@ Minnesota Vikings,21,OPEN,
 Miami Dolphins,20,OPEN,
 Los Angeles Rams,71,OPEN,
 Los Angeles Chargers,18,OPEN,
-Kansas City Chiefs,92,OPEN,
+Kansas City Chiefs,92,SOLD,creamycardsmx
 Jacksonville Jaguars,16,SOLD,wilhelmbillybow
 Indianapolis Colts,16,OPEN,
 Houston Texans,20,OPEN,
@@ -27,7 +27,7 @@ Denver Broncos,41,OPEN,
 Cleveland Browns,30.6,SOLD,breaktoven
 Chicago Bears,50,SOLD,dw2835
 Carolina Panthers,21,OPEN,
-Buffalo Bills,61,OPEN,
+Buffalo Bills,61,SOLD,creamycardsmx
 Baltimore Ravens,26,OPEN,
 Atlanta Falcons,18,OPEN,
 Arizona Cardinals,58,OPEN,

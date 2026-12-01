@@ -1,33 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Washington Commanders,5,SOLD,be_rippen
+Tampa Bay Buccaneers,5,SOLD,be_rippen
+New Orleans Saints,5,SOLD,be_rippen
+Cincinnati Bengals,5,SOLD,be_rippen
+Las Vegas Raiders,5,SOLD,be_rippen
+Tennessee Titans,5,SOLD,be_rippen
+Miami Dolphins,5,SOLD,be_rippen
+Green Bay Packers,5,SOLD,be_rippen
+Kansas City Chiefs,5,SOLD,be_rippen
+Denver Broncos,5,SOLD,be_rippen
+Pittsburgh Steelers,6,SOLD,bigpoppa14
+Detroit Lions,5,SOLD,son_of_biggie
+San Francisco 49ers,8,SOLD,be_rippen
+Cleveland Browns,6,SOLD,be_rippen
+Chicago Bears,5,SOLD,son_of_biggie
+Seattle Seahawks,6,SOLD,coffeeternal
+Indianapolis Colts,8,SOLD,coffeeternal
+Los Angeles Rams,5,SOLD,5ndsu8
+New England Patriots,5,SOLD,5ndsu8
+New York Jets,5,SOLD,coffeeternal
+Arizona Cardinals,5,SOLD,coffeeternal
+Dallas Cowboys,5,SOLD,5ndsu8
+Los Angeles Chargers,5,SOLD,bigpoppa14
+Jacksonville Jaguars,5,SOLD,be_rippen
+New York Giants,6,SOLD,be_rippen
+Minnesota Vikings,5,SOLD,216hits
+Carolina Panthers,5,SOLD,be_rippen
+Baltimore Ravens,5,SOLD,216hits
+Buffalo Bills,5,SOLD,216hits
+Philadelphia Eagles,3,SOLD,coffeeternal
+"Atlanta Falcons, Houston Texans",5,SOLD,be_rippen
