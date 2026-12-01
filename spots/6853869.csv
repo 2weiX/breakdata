@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Arizona Cardinals,79,OPEN,
 Atlanta Falcons,24,OPEN,
 Baltimore Ravens,34,SOLD,zpcardz
 Buffalo Bills,89,SOLD,giltharipper
@@ -31,3 +30,4 @@ Seattle Seahawks,56,OPEN,
 Tampa Bay Buccaneers,68,OPEN,
 Tennessee Titans,79,OPEN,
 Washington Commanders,44,SOLD,curtissmo
+Arizona Cardinals,69,SOLD,nelclinton

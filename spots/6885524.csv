@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Las Vegas Raiders,48,SOLD,jeux
 Los Angeles Chargers,51,SOLD,jeux
 Dallas Cowboys,56,SOLD,mrfunkocardz
 misc,55,SOLD,phill_mianis
@@ -12,11 +11,37 @@ Cincinnati Bengals,66,SOLD,mrfunkocardz
 Chicago Bears,64,SOLD,paxtonkuhlman
 Minnesota Vikings,64,SOLD,paxtonkuhlman
 Buffalo Bills,69,SOLD,mrfunkocardz
-#14,74,SOLD,mrfunkocardz
 #15,74,SOLD,mrfunkocardz
 #16,79,SOLD,mrfunkocardz
 New York Giants,67,SOLD,paxtonkuhlman
-#18,69,SOLD,paxtonkuhlman
 #19,63,SOLD,mrfunkocardz
 Washington Commanders,59,SOLD,rudycardshopog
-#21,1,OPEN,
+#1,48,SOLD,jeux
+Detroit Lions,74,SOLD,mrfunkocardz
+New England Patriots,69,SOLD,paxtonkuhlman
+#21,59,SOLD,mrfunkocardz
+Pittsburgh Steelers,57,SOLD,jeux
+Philadelphia Eagles,53,SOLD,paxtonkuhlman
+#24,57,SOLD,paxtonkuhlman
+#25,48,SOLD,jeux
+Green Bay Packers,53,SOLD,astory306
+#27,54,SOLD,mrfunkocardz
+#28,51,SOLD,astory306
+Denver Broncos,63,SOLD,astory306
+#30,53,SOLD,mrfunkocardz
+Houston Texans,56,SOLD,astory306
+#32,54,SOLD,jeux
+San Francisco 49ers,56,SOLD,astory306
+Los Angeles Rams,48,SOLD,mrfunkocardz
+#35,40,SOLD,jeux
+Tampa Bay Buccaneers,19,SOLD,phill_mianis
+Miami Dolphins,11,SOLD,trentmaxton
+Atlanta Falcons,12,SOLD,trentmaxton
+Seattle Seahawks,16,SOLD,breaksorbust
+Indianapolis Colts,15,SOLD,trentmaxton
+Carolina Panthers,13,SOLD,anotherone149
+Las Vegas Raiders,11,SOLD,phill_mianis
+Jacksonville Jaguars,11,SOLD,trentmaxton
+New Orleans Saints,7,SOLD,juniormart_papa
+Arizona Cardinals,7,SOLD,trentmaxton
+"New York Jets, Tennessee Titans",16,SOLD,mrfunkocardz

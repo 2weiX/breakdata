@@ -1,47 +1,52 @@
 spot,price,state,buyer
-Oregon / Marshall / Washington State / UCF / Delaware / Northwestern ,0,OPEN,
-California / Missouri / Virginia / TCU / Jackson State / FAU ,0,OPEN,
-Texas / Texas Tech / Utah / Minnesota / Duke / Arizona,0,OPEN,
-Washington / Alabama / Wake Forest / UCLA / North Carolina / Purdue ,0,OPEN,
-South Carolina / Florida / Stanford / Kansas / Boise State/ UNLV,0,OPEN,
-Oklahoma State / Penn State / Boston College / Iowa / Tennessee / Tulsa ,0,OPEN,
-USC / Clemson / LSU / Kansas State / Wisconsin / Iowa State,0,OPEN,
-Texas A&M / Florida State / Pittsburgh / Houston/ UCONN,0,OPEN,
-Mississippi State / Georgia / Maryland / Georgia Tech / Baylor /SDSU ,0,OPEN,
-Ole Miss / Arkansas / NC State / Louisville / Rutgers / Texas State ,0,OPEN,
-Indiana / Vanderbilt / Michigan State / Illinois / Syracuse / Louisiana,0,OPEN,
-Kentucky / Oklahoma / Auburn / Arizona State / Virginia Tech / Western Michigan,0,OPEN,
-Miami / Cincinnati / Nebraska / Wyoming / SMU / Fresno State,0,OPEN,
-BYU / Michigan / Ohio State / Colorado / West Virginia,0,OPEN,
-Arizona Cardinals,0,OPEN,
-Atlanta Falcons,0,OPEN,
-Baltimore Ravens,0,OPEN,
-Buffalo Bills,0,OPEN,
-Carolina Panthers,0,OPEN,
-Chicago Bears,0,OPEN,
-Cincinnati Bengals,0,OPEN,
-Cleveland Browns,0,OPEN,
-Dallas Cowboys,0,OPEN,
-Denver Broncos,0,OPEN,
-Detroit Lions,0,OPEN,
-Green Bay Packers,0,OPEN,
-Houston Texans,0,OPEN,
-Indianapolis Colts ,0,OPEN,
-Jacksonville Jaguars,0,OPEN,
-Kansas City Chiefs,0,OPEN,
-Los Angeles Chargers,0,OPEN,
-Los Angeles Rams,0,OPEN,
-Miami Dolphins,0,OPEN,
-Minnesota Vikings,0,OPEN,
-New England Patriots,0,OPEN,
-New Orleans Saints,0,OPEN,
-New York Giants,0,OPEN,
-New York Jets,0,OPEN,
-Philadelphia Eagles,0,OPEN,
-Pittsburgh Steelers,0,OPEN,
-San Francisco 49ers,0,OPEN,
-Seattle Seahawks,0,OPEN,
-Tampa Bay Buccaneers,0,OPEN,
-Tennessee Titans,0,OPEN,
-Washington Commanders,0,OPEN,
-NOTRE DAME + EXTRAS,0,OPEN,
+#1,8,SOLD,jp13oquinn
+Atlanta Falcons,8,SOLD,eyemilkmen
+Buffalo Bills,7,SOLD,eyemilkmen
+Texas A&M / Florida State / Pittsburgh / Houston/ UCONN,8,SOLD,hooper6318
+Tennessee Titans,11,SOLD,eyemilkmen
+Miami / Cincinnati / Nebraska / Wyoming / SMU / Fresno State,2,SOLD,eyemilkmen
+Seattle Seahawks,8,SOLD,curkod
+Los Angeles Rams,9,SOLD,hooper6318
+Green Bay Packers,9,SOLD,almondwolf
+#10,9,SOLD,curkod
+Washington / Alabama / Wake Forest / UCLA / North Carolina / Purdue ,8,SOLD,hooper6318
+New Orleans Saints,8,SOLD,jmorg12
+Washington Commanders,8,SOLD,eyemilkmen
+California / Missouri / Virginia / TCU / Jackson State / FAU ,11,SOLD,eyemilkmen
+Houston Texans,8,SOLD,curkod
+Oregon / Marshall / Washington State / UCF / Delaware / Northwestern ,8,SOLD,hooper6318
+Cincinnati Bengals,10,SOLD,wildoates73
+NOTRE DAME + EXTRAS,8,SOLD,hooper6318
+#19,6,SOLD,eyemilkmen
+Pittsburgh Steelers,7,SOLD,hooper6318
+Carolina Panthers,5,SOLD,almondwolf
+Miami Dolphins,7,SOLD,hooper6318
+Dallas Cowboys,8,SOLD,curkod
+BYU / Michigan / Ohio State / Colorado / West Virginia,7,SOLD,snowman49
+Indianapolis Colts ,4,SOLD,lionelr510
+USC / Clemson / LSU / Kansas State / Wisconsin / Iowa State,6,SOLD,hooper6318
+Mississippi State / Georgia / Maryland / Georgia Tech / Baylor /SDSU ,15,SOLD,bucky20
+San Francisco 49ers,13,SOLD,bucky20
+Ole Miss / Arkansas / NC State / Louisville / Rutgers / Texas State ,8,SOLD,nitepsych
+New York Giants,10,SOLD,wildoates73
+Kansas City Chiefs,8,SOLD,bucky20
+Tampa Bay Buccaneers,7,SOLD,hooper6318
+Chicago Bears,6,SOLD,hooper6318
+Denver Broncos,6,SOLD,centexpawnlive
+Texas / Texas Tech / Utah / Minnesota / Duke / Arizona,10,SOLD,beccimarr
+Detroit Lions,7,SOLD,centexpawnlive
+South Carolina / Florida / Stanford / Kansas / Boise State/ UNLV,11,SOLD,lionelr510
+#38,9,SOLD,bucky20
+Los Angeles Chargers,7,SOLD,beccimarr
+Baltimore Ravens,5,SOLD,hooper6318
+Cleveland Browns,8,SOLD,beccimarr
+Oklahoma State / Penn State / Boston College / Iowa / Tennessee / Tulsa ,7,SOLD,mchitz
+Minnesota Vikings,9,SOLD,beccimarr
+Arizona Cardinals,9,SOLD,beccimarr
+New York Jets,8,SOLD,mchitz
+Kentucky / Oklahoma / Auburn / Arizona State / Virginia Tech / Western Michigan,6,SOLD,snowman49
+Philadelphia Eagles,9,SOLD,t_bagger
+Indiana / Vanderbilt / Michigan State / Illinois / Syracuse / Louisiana,10,SOLD,t_bagger
+New England Patriots,12,SOLD,t_bagger
+Jacksonville Jaguars,5,SOLD,t_bagger
+LAS VEGAS RAIDERS,35,SOLD,beccimarr

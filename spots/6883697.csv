@@ -1,33 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,0,OPEN,
-Atlanta Falcons,0,OPEN,
-Baltimore Ravens,0,OPEN,
-Buffalo Bills,0,OPEN,
-Carolina Panthers,0,OPEN,
-Chicago Bears,0,OPEN,
-Cincinnati Bengals,0,OPEN,
-Cleveland Browns,0,OPEN,
-Dallas Cowboys,0,OPEN,
-Denver Broncos,0,OPEN,
-Detroit Lions,0,OPEN,
-Green Bay Packers,0,OPEN,
-Houston Texans,0,OPEN,
-Indianapolis Colts,0,OPEN,
-Jacksonville Jaguars,0,OPEN,
-Kansas City Chiefs,0,OPEN,
-Las Vegas Raiders,0,OPEN,
-Los Angeles Chargers,0,OPEN,
-Los Angeles Rams,0,OPEN,
-Miami Dolphins,0,OPEN,
-Minnesota Vikings,0,OPEN,
-New England Patriots,0,OPEN,
-New Orleans Saints,0,OPEN,
-New York Giants,0,OPEN,
-New York Jets,0,OPEN,
-Philadelphia Eagles,0,OPEN,
-Pittsburgh Steelers,0,OPEN,
-San Francisco 49ers,0,OPEN,
-Seattle Seahawks,0,OPEN,
-Tampa Bay Buccaneers,0,OPEN,
-Tennessee Titans,0,OPEN,
-Washington Commanders,0,OPEN,
+Dallas Cowboys,47,SOLD,joejohnson1996
+New England Patriots,55,SOLD,joejohnson1996
+Buffalo Bills,42,SOLD,backyardalex
+Carolina Panthers,78,SOLD,joejohnson1996
+Cleveland Browns,83,SOLD,evenflowla
+Seattle Seahawks,74,SOLD,joejohnson1996
+Los Angeles Chargers,78,SOLD,chino18025
+"New York Jets, Tampa Bay Buccaneers",88,SOLD,joejohnson1996
+Chicago Bears,93,SOLD,evenflowla
+New Orleans Saints,81,SOLD,joejohnson1996
+Washington Commanders,21,SOLD,jwbm_rocketcity_breaks
+Pittsburgh Steelers,43,SOLD,chino18025
+Tennessee Titans,50,SOLD,chino18025
+Miami Dolphins,21,SOLD,jwbm_rocketcity_breaks
+Kansas City Chiefs,22,SOLD,jwbm_rocketcity_breaks
+Green Bay Packers,32,SOLD,mikerussell366
+Jacksonville Jaguars,38,SOLD,urban_card_company
+Arizona Cardinals,34,SOLD,mikerussell366
+Las Vegas Raiders,26,SOLD,swiggynix615
+Indianapolis Colts,33,SOLD,evenflowla
+Denver Broncos,39,SOLD,nitemare_hitz
+Cincinnati Bengals,45,SOLD,evenflowla
+Baltimore Ravens,57,SOLD,fisterer12619
+Los Angeles Rams,41,SOLD,fisterer12619
+"Atlanta Falcons, Detroit Lions, Houston Texans, Minnesota Vikings, New York Giants, Philadelphia Eagles, San Francisco 49ers",140,SOLD,fisterer12619

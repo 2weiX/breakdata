@@ -1,33 +1,21 @@
 spot,price,state,buyer
-Arizona Cardinals,0,OPEN,
-Atlanta Falcons,0,OPEN,
-Baltimore Ravens,0,OPEN,
-Buffalo Bills,0,OPEN,
-Carolina Panthers,0,OPEN,
-Chicago Bears,0,OPEN,
-Cincinnati Bengals,0,OPEN,
-Cleveland Browns,0,OPEN,
-Dallas Cowboys,0,OPEN,
-Denver Broncos,0,OPEN,
-Detroit Lions,0,OPEN,
-Green Bay Packers,0,OPEN,
-Houston Texans,0,OPEN,
-Indianapolis Colts,0,OPEN,
-Jacksonville Jaguars,0,OPEN,
-Kansas City Chiefs,0,OPEN,
-Las Vegas Raiders,0,OPEN,
-Los Angeles Chargers,0,OPEN,
-Los Angeles Rams,0,OPEN,
-Miami Dolphins,0,OPEN,
-Minnesota Vikings,0,OPEN,
-New England Patriots,0,OPEN,
-New Orleans Saints,0,OPEN,
-New York Giants,0,OPEN,
-New York Jets,0,OPEN,
-Philadelphia Eagles,0,OPEN,
-Pittsburgh Steelers,0,OPEN,
-San Francisco 49ers,0,OPEN,
-Seattle Seahawks,0,OPEN,
-Tampa Bay Buccaneers,0,OPEN,
-Tennessee Titans,0,OPEN,
-Washington Commanders,0,OPEN,
+New Orleans Saints,66,SOLD,joejohnson1996
+Los Angeles Chargers,45,SOLD,joshuamar75016
+Detroit Lions,48,SOLD,joshuamar75016
+Carolina Panthers,50,SOLD,kingdegen69
+Cincinnati Bengals,50,SOLD,joejohnson1996
+Washington Commanders,32,SOLD,jwbm_rocketcity_breaks
+Tampa Bay Buccaneers,39,SOLD,fisterer12619
+San Francisco 49ers,66,SOLD,joejohnson1996
+Baltimore Ravens,73,SOLD,fisterer12619
+New York Giants,32,SOLD,jwbm_rocketcity_breaks
+"Green Bay Packers, Philadelphia Eagles",91,SOLD,joejohnson1996
+"Atlanta Falcons, Jacksonville Jaguars",72,SOLD,fisterer12619
+Cleveland Browns,39,SOLD,ryanbeck19637
+Los Angeles Rams,40,SOLD,fisterer12619
+Chicago Bears,58,SOLD,fisterer12619
+New England Patriots,41,SOLD,fisterer12619
+New York Jets,34,SOLD,fisterer12619
+"Minnesota Vikings, Pittsburgh Steelers",76,SOLD,fisterer12619
+"Buffalo Bills, Tennessee Titans",37,SOLD,fisterer12619
+"Arizona Cardinals, Dallas Cowboys, Denver Broncos, Houston Texans, Indianapolis Colts, Kansas City Chiefs, Las Vegas Raiders, Miami Dolphins, Seattle Seahawks",49,SOLD,fisterer12619
