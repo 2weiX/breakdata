@@ -1,32 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,60,OPEN,
+Arizona Cardinals-Browns-Steelers,105,SOLD,gmo5984
 Atlanta Falcons,30,SOLD,gmo5984
-Baltimore Ravens,37,OPEN,
+Baltimore Ravens-Jaguars,47.5,SOLD,dcleveland10
 Buffalo Bills,60,SOLD,dcleveland10
-Carolina Panthers,33,OPEN,
+Carolina Panthers,28,SOLD,rippingwithaustin
 Chicago Bears,55,SOLD,makten
-Cincinnati Bengals,60,OPEN,
-Cleveland Browns,45,OPEN,
-Dallas Cowboys,42,OPEN,
+Cincinnati Bengals-Rams-Giants,110,SOLD,thenoth
+Dallas Cowboys,31.5,SOLD,gmo5984
 Denver Broncos,40.85,SOLD,208highdeserthobby
-Detroit Lions,40,OPEN,
+Detroit Lions,36.99,SOLD,stratosberg
 Green Bay Packers,40,SOLD,firedork_54235
-Houston Texans,30,OPEN,
-Indianapolis Colts,33,OPEN,
-Jacksonville Jaguars,40,OPEN,
+Houston Texans,30,SOLD,208highdeserthobby
+Indianapolis Colts,29,SOLD,gmo5984
 Kansas City Chiefs,45,SOLD,dudewheresmycards2025
-Las Vegas Raiders,100,OPEN,
-Los Angeles Chargers,30,OPEN,
-Los Angeles Rams,60,OPEN,
+Las Vegas Raiders,80,SOLD,kent9999
+Los Angeles Chargers,15,SOLD,firedork_54235
 Miami Dolphins,25.5,SOLD,dcleveland10
 Minnesota Vikings-Jets,65,SOLD,stratosberg
-New England Patriots,50,OPEN,
-New Orleans Saints,40,OPEN,
-New York Giants,40,OPEN,
+New England Patriots,45,SOLD,dudewheresmycards2025
+New Orleans Saints,29.75,SOLD,firedork_54235
 Philadelphia Eagles,40,SOLD,gmo5984
-Pittsburgh Steelers,45,OPEN,
 San Francisco 49ers,50,SOLD,makten
-Seattle Seahawks,50,OPEN,
-Tampa Bay Buccaneers,50,OPEN,
-Tennessee Titans,43,OPEN,
-Washington Commanders,37,OPEN,
+Seattle Seahawks,45,SOLD,makten
+Tampa Bay Buccaneers,37,SOLD,gmo5984
+Tennessee Titans,32,SOLD,firedork_54235
+Washington Commanders,37,SOLD,gmo5984

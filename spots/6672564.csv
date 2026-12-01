@@ -1,4 +1,4 @@
 spot,price,state,buyer
-RANDOM SINGLE CARD,0,OPEN,
-REDEMPTION,0,OPEN,
-random single card,0,OPEN,
+RANDOM SINGLE CARD,,OPEN,
+REDEMPTION,,OPEN,
+random single card,,OPEN,

@@ -1,34 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Detroit Lions,16,SOLD,krazam82
+Green Bay Packers,34,SOLD,jamezon777
+#3,26,SOLD,jamezon777
+Los Angeles Rams,26,SOLD,arena2
+Tampa Bay Buccaneers,32,SOLD,jamezon777
+Washington Commanders,26,SOLD,arena2
+Cincinnati Bengals,29,SOLD,jamezon777
+#8,22,SOLD,arena2
+New England Patriots,32,SOLD,jamezon777
+#10,30,SOLD,punoy45
+San Francisco 49ers,34,SOLD,jamezon777
+Jacksonville Jaguars,36,SOLD,admwilson20
+Pittsburgh Steelers,38,SOLD,jamezon777
+#14,36,SOLD,arena2
+New York Giants,37,SOLD,arena2
+Las Vegas Raiders,41,SOLD,jamezon777
+#17,37,SOLD,punoy45
+Baltimore Ravens,46,SOLD,jamezon777
+Seattle Seahawks,40,SOLD,punoy45
+Chicago Bears,40,SOLD,punoy45
+#21,38,SOLD,jamezon777
+#22,27,SOLD,arena2
+Philadelphia Eagles,35,SOLD,wsucoug55
+#24,37,SOLD,wsucoug55
+MISC,38,SOLD,jamezon777
+#26,41,SOLD,jamezon777
+Kansas City Chiefs,38,SOLD,beavg
+#28,39,SOLD,punoy45
+#29,40,SOLD,wsucoug55
+Buffalo Bills,40,SOLD,wsucoug55
+#31,40,SOLD,arena2
+#32,41,SOLD,arena2
+Miami Dolphins,28,SOLD,wsucoug55
+Cleveland Browns,1,SOLD,krazam82
+New York Jets,28,SOLD,wsucoug55
+Minnesota Vikings,28,SOLD,wsucoug55
+Tennessee Titans,20,SOLD,krazam82
+Los Angeles Chargers,15,SOLD,jennaru02
+Denver Broncos,17,SOLD,jennaru02
+Indianapolis Colts,17,SOLD,jamezon777
+Houston Texans,27,SOLD,punoy45
+Arizona Cardinals,22,SOLD,arena2
+New Orleans Saints,34,SOLD,jamezon777
+Carolina Panthers,38,SOLD,jamezon777
+Dallas Cowboys,46,SOLD,jamezon777
+Atlanta Falcons,22,SOLD,beavg

@@ -1,45 +1,27 @@
 spot,price,state,buyer
-CHASER 4,0,OPEN,
-CHASER 12,0,OPEN,
-Minessota Vikings,0,OPEN,
-Buffalo Bills,0,OPEN,
-Carolina Panthers,0,OPEN,
-Chicago Bears,0,OPEN,
-Cincinnati Bengals,0,OPEN,
-Cleveland Browns,0,OPEN,
-CHASER 1,0,OPEN,
-Denver Broncos,0,OPEN,
-CHASER 9,0,OPEN,
-CHASER 11,0,OPEN,
-Houston Texans,0,OPEN,
-Indianapolis Colts,0,OPEN,
-CHASER 5,0,OPEN,
-Kansas City Chiefs,0,OPEN,
-CHASER 3,0,OPEN,
-Los Angeles Chargers,0,OPEN,
-Green Bay Packers,0,OPEN,
-Miami Dolphins,0,OPEN,
-CHASER 10,0,OPEN,
-Atlanta Falcons,0,OPEN,
-New Orleans Saints,0,OPEN,
-CHASER 7,0,OPEN,
-New York Jets,0,OPEN,
-CHASER 2,0,OPEN,
-Pittsburgh Steelers,0,OPEN,
-CHASER 8,0,OPEN,
-Seattle Seahawks,0,OPEN,
-Tampa Bay Buccaneers,0,OPEN,
-Tennessee Titans,0,OPEN,
-Washington Commanders,0,OPEN,
-CHASER 6,0,OPEN,
-BOX 1,0,OPEN,
-BOX 2,0,OPEN,
-BOX 3,0,OPEN,
-BOX 4,0,OPEN,
-BOX 5,0,OPEN,
-BOX 6,0,OPEN,
-BOX 7,0,OPEN,
-BOX 8,0,OPEN,
-BOX 9,0,OPEN,
-BOX 10,0,OPEN,
-BOX 11,0,OPEN,
+Atlanta Falcons,62,SOLD,fountaintreasures
+CHASER 1,56,SOLD,phillyfan00
+Indianapolis Colts,88,SOLD,bambam1924
+BOX 1,71,SOLD,evanber22790
+BOX 6,80,SOLD,schnitzelsdelight
+CHASER 5,79,SOLD,pocket_protector
+CHASER 12,75,SOLD,gadgetman808
+BOX 8,84,SOLD,bobbyandtheboysbreaks
+Denver Broncos,89,SOLD,bambam1924
+Buffalo Bills,93,SOLD,pocket_protector
+CHASER 10,100,SOLD,bambam1924
+CHASER 2,80,SOLD,gadgetman808
+#13,84,SOLD,gadgetman808
+Tampa Bay Buccaneers,83,SOLD,pocket_protector
+BOX 9,84,SOLD,gadgetman808
+Cincinnati Bengals,59,SOLD,evanber22790
+Cleveland Browns,96,SOLD,fountaintreasures
+CHASER 3,74,SOLD,pocket_protector
+CHASER 11,88,SOLD,pnsportscards
+BOX 4,87,SOLD,ratedrookierips
+BOX 3,74,SOLD,pocket_protector
+CHASER 9,80,SOLD,gadgetman808
+Pittsburgh Steelers,80,SOLD,gadgetman808
+CHASER 6,80,SOLD,pocket_protector
+BOX 7,74,SOLD,supa808
+#26,1,OPEN,
