@@ -1,34 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens*,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals*,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys*,,OPEN,
-Denver Broncos*,,OPEN,
-Detroit Lions*,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs*,,OPEN,
-Las Vegas Raiders*,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings*,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers*,,OPEN,
-Seattle Seahawks*,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans*,,OPEN,
-Washington Commanders,,OPEN,
-MISC*,,OPEN,
+Los Angeles Chargers,8,SOLD,jwil1979
+Atlanta Falcons,8,SOLD,jwil1979
+Chicago Bears,9,SOLD,jwil1979
+Kansas City Chiefs,8,SOLD,jwil1979
+Denver Broncos*,8,SOLD,jwil1979
+Green Bay Packers,8,SOLD,jwil1979
+Arizona Cardinals,19,SOLD,mikef0789
+Dallas Cowboys*,14,SOLD,mikef0789
+Los Angeles Rams,10,SOLD,mikef0789
+MISC*,12,SOLD,jwil1979
+Baltimore Ravens*,8,SOLD,mikef0789
+Buffalo Bills,6,SOLD,tonytbone317
+Washington Commanders,9,SOLD,jwil1979
+Cleveland Browns,9,SOLD,jwil1979
+Indianapolis Colts,8,SOLD,jwil1979
+Detroit Lions*,9,SOLD,jwil1979
+Houston Texans,15,SOLD,travis_pontes
+Minnesota Vikings,9,SOLD,travis_pontes
+New York Giants,10,SOLD,travis_pontes
+Carolina Panthers,9,SOLD,travis_pontes
+New York Jets,10,SOLD,travis_pontes
+San Francisco 49ers*,17,SOLD,travis_pontes
+Tennessee Titans*,9,SOLD,jwil1979
+"Miami Dolphins, Philadelphia Eagles",8,SOLD,jwil1979
+#25,9,SOLD,jwil1979
+Tampa Bay Buccaneers,6,SOLD,tonytbone317
+New Orleans Saints,8,SOLD,tonytbone317
+Cincinnati Bengals*,9,SOLD,travis_pontes
+Seattle Seahawks*,8,SOLD,tonytbone317
+Jacksonville Jaguars,6,SOLD,tonytbone317
+Pittsburgh Steelers,6,SOLD,travis_pontes
+New England Patriots,8,SOLD,grab_your_goat
+#34,10,SOLD,hannahbear14
+Las Vegas Raiders*,21,SOLD,seawitch540

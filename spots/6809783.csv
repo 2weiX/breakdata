@@ -1,41 +1,40 @@
 spot,price,state,buyer
+Arizona Cardinals and B12,32.4,SOLD,chipperhank44
+Atlanta Falcons,20,SOLD,sachakel82223
 Baltimore Ravens,36,OPEN,
-Buffalo Bills,39,OPEN,
+Buffalo Bills,31.2,SOLD,slydawg05
+Carolina Panthers,25,OPEN,
 Chicago Bears,50,OPEN,
 Cincinnati Bengals,45,OPEN,
 Cleveland Browns,25,OPEN,
 Dallas Cowboys,35,OPEN,
+Denver Broncos,30,OPEN,
 Detroit Lions,38,SOLD,unfaux
+Green Bay Packers,29,OPEN,
 Houston Texans,27,OPEN,
 Indianapolis Colts,25,OPEN,
-Kansas City Chiefs,44,OPEN,
-Las Vegas Raiders,42,OPEN,
-Los Angeles Rams,29,OPEN,
-Minnesota Vikings,29,OPEN,
-New England Patriots,55,OPEN,
-New York Giants,25,OPEN,
-Pittsburgh Steelers,25,OPEN,
-San Francisco 49ers,37,OPEN,
-Tampa Bay Buccaneers,24,OPEN,
-Indiana,39,OPEN,
-"Big Ten Rest (Penn State, Wisconsin, Iowa, Michigan State + others)",25,OPEN,
-"All ACC plus Rest of SEC (Alabama, Georgia, LSU, Texas A&M + others)",30,SOLD,chipperhank44
-Arizona Cardinals and B12,32.4,SOLD,chipperhank44
-Atlanta Falcons,20,SOLD,sachakel82223
-Carolina Panthers,25,OPEN,
-Denver Broncos,30,OPEN,
-Green Bay Packers,29,OPEN,
 Jacksonville Jaguars,25,OPEN,
+Kansas City Chiefs,44,OPEN,
+Las Vegas Raiders & Rams,50,SOLD,kamiro92
 Los Angeles Chargers,25,OPEN,
 Miami Dolphins,20,OPEN,
+Minnesota Vikings,29,OPEN,
+New England Patriots,55,OPEN,
 New Orleans Saints,30,OPEN,
+New York Giants,19,SOLD,kamiro92
 New York Jets,25,OPEN,
 Philadelphia Eagles,30,OPEN,
+Pittsburgh Steelers,25,OPEN,
+San Francisco 49ers,37,SOLD,slydawg05
 Seattle Seahawks,35,OPEN,
+Tampa Bay Buccaneers,16.8,SOLD,kamiro92
 Tennessee Titans,30,OPEN,
 Washington Commanders,35,OPEN,
+Indiana,39,OPEN,
 Texas,40,OPEN,
 Notre Dame,40,OPEN,
 Michigan,30,OPEN,
 Ohio State,35,OPEN,
+"All ACC plus Rest of SEC (Alabama, Georgia, LSU, Texas A&M + others)",30,SOLD,chipperhank44
+"Big Ten Rest (Penn State, Wisconsin, Iowa, Michigan State + others)",25,OPEN,
 Group of 5 / Rest of College,25,OPEN,

@@ -1,0 +1,22 @@
+spot,price,state,buyer
+"Cleveland Browns, Dallas Cowboys, Detroit Lions",25,SOLD,okie_cardz
+"Green Bay Packers, New Orleans Saints, New York Giants",25,SOLD,big_zs_cards
+"Chicago Bears, Cincinnati Bengals, Pittsburgh Steelers",25,SOLD,wickedgood_11
+Arizona Cardinals,8,SOLD,bradcol19
+Kansas City Chiefs,8,SOLD,big_zs_cards
+"Baltimore Ravens, New York Jets",8,SOLD,okie_cardz
+"Atlanta Falcons, Seattle Seahawks",8,SOLD,big_zs_cards
+"Houston Texans, Philadelphia Eagles",8,SOLD,bradcol19
+"Buffalo Bills, Los Angeles Chargers",8,SOLD,bradcol19
+"Jacksonville Jaguars, Miami Dolphins",8,SOLD,big_zs_cards
+"Carolina Panthers, Las Vegas Raiders",9,SOLD,billielalag
+San Francisco 49ers,5,SOLD,big_zs_cards
+Denver Broncos,6,SOLD,bradcol19
+Indianapolis Colts,6,SOLD,big_zs_cards
+New England Patriots,6,SOLD,big_zs_cards
+Tennessee Titans,3,SOLD,big_zs_cards
+Minnesota Vikings,3,SOLD,big_zs_cards
+Washington Commanders,3,SOLD,bradcol19
+Los Angeles Rams,3,SOLD,big_zs_cards
+Tampa Bay Buccaneers,3,SOLD,big_zs_cards
+NIL,33,SOLD,wickedgood_11

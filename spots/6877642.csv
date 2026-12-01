@@ -1,35 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens*,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals*,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys*,,OPEN,
-Denver Broncos*,,OPEN,
-Detroit Lions*,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs*,,OPEN,
-Las Vegas Raiders*,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings*,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers*,,OPEN,
-Seattle Seahawks*,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans*,,OPEN,
-Washington Commanders,,OPEN,
-MISC*,,OPEN,
-NIL,,OPEN,
+MISC*,8,SOLD,travis_pontes
+NIL,4,SOLD,lawthe
+Seattle Seahawks*,8,SOLD,ackpackrips
+Minnesota Vikings,7,SOLD,ackpackrips
+Washington Commanders,8,SOLD,ackpackrips
+"Baltimore Ravens*, Los Angeles Rams",9,SOLD,travis_pontes
+Detroit Lions*,6,SOLD,hannahbear14
+Houston Texans,9,SOLD,hannahbear14
+Tennessee Titans*,7,SOLD,ackpackrips
+New Orleans Saints,10,SOLD,ackpackrips
+#11,10,SOLD,travis_pontes
+Pittsburgh Steelers,9,SOLD,travis_pontes
+Dallas Cowboys,7,SOLD,ackpackrips
+Arizona Cardinals,9,SOLD,fantasyog
+New York Jets,8,SOLD,hannahbear14
+Atlanta Falcons,9,SOLD,mikef0789
+Jacksonville Jaguars,10,SOLD,ackpackrips
+Las Vegas Raiders*,10,SOLD,ackpackrips
+Cleveland Browns,9,SOLD,ackpackrips
+Chicago Bears,9,SOLD,mikef0789
+Carolina Panthers,7,SOLD,tonytbone317
+Kansas City Chiefs,8,SOLD,travis_pontes
+Green Bay Packers,8,SOLD,tonytbone317
+San Francisco 49ers*,9,SOLD,mikef0789
+New York Giants,6,SOLD,ackpackrips
+Philadelphia Eagles,6,SOLD,tonytbone317
+New England Patriots,6,SOLD,tonytbone317
+Los Angeles Chargers,8,SOLD,travis_pontes
+Indianapolis Colts,9,SOLD,mikef0789
+Denver Broncos*,13,SOLD,hannahbear14
+Tampa Bay Buccaneers,5,SOLD,keelanjon
+Buffalo Bills,9,SOLD,tonytbone317
+Cincinnati Bengals*,10,SOLD,travis_pontes
+Miami Dolphins,3,SOLD,mikef0789

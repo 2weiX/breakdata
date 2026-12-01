@@ -1,0 +1,33 @@
+spot,price,state,buyer
+trade 1,5,SOLD,texasripper
+Pittsburgh Steelers,4,SOLD,texasripper
+Dallas Cowboys,4,SOLD,jacobdec08618
+Buffalo Bills,6,SOLD,texasripper
+San Francisco 49ers,5,SOLD,bigt602
+Atlanta Falcons,1,SOLD,doctor_f
+New England Patriots,3,SOLD,doctor_f
+Minnesota Vikings,5,SOLD,texasripper
+Seattle Seahawks,1,SOLD,jacobdec08618
+Detroit Lions,1,SOLD,doctor_f
+Los Angeles Rams,0,SOLD,bigt602
+New York Giants,5,SOLD,ninorivera12
+Tampa Bay Buccaneers,8,SOLD,ninorivera12
+Cincinnati Bengals,5,SOLD,texasripper
+Kansas City Chiefs,5,SOLD,ninorivera12
+Houston Texans,5,SOLD,ninorivera12
+New Orleans Saints,0,SOLD,kito_x
+Carolina Panthers,5,SOLD,doctor_f
+Miami Dolphins,6,SOLD,kito_x
+Denver Broncos,1,SOLD,texasripper
+Arizona Cardinals,4,SOLD,texasripper
+Chicago Bears,4,SOLD,bigt602
+Philadelphia Eagles,7,SOLD,bigt602
+Baltimore Ravens,3,SOLD,doctor_f
+Jacksonville Jaguars,1,SOLD,kito_x
+Tennessee Titans,8,SOLD,kito_x
+Green Bay Packers,8,SOLD,bigt602
+Los Angeles Chargers,1,SOLD,doctor_f
+New York Jets,2,SOLD,doctor_f
+Washington Commanders,1,SOLD,kito_x
+Cleveland Browns,1,SOLD,texasripper
+Indianapolis Colts,16,SOLD,doctor_f

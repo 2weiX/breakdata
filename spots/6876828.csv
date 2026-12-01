@@ -1,10 +1,10 @@
 spot,price,state,buyer
 San Francisco 49ers,46,OPEN,
 Las Vegas Raiders,120,OPEN,
-Dallas Cowboys,30,OPEN,
+Dallas Cowboys,24,SOLD,mikmason57207
 Cincinnati Bengals,38,SOLD,drewman5
 Washington Commanders,26,OPEN,
-Tennessee Titans,36,OPEN,
+Tennessee Titans,30,SOLD,natmci51716
 Tampa Bay Buccaneers,35,SOLD,jasonlaw35265
 Seattle Seahawks,46,OPEN,
 Pittsburgh Steelers,26,OPEN,
@@ -18,13 +18,13 @@ Miami Dolphins,20,OPEN,
 Los Angeles Rams,71,OPEN,
 Los Angeles Chargers,18,OPEN,
 Kansas City Chiefs,92,OPEN,
-Jacksonville Jaguars,20,OPEN,
+Jacksonville Jaguars,16,SOLD,wilhelmbillybow
 Indianapolis Colts,16,OPEN,
 Houston Texans,20,OPEN,
 Green Bay Packers,20,OPEN,
 Detroit Lions,28,OPEN,
 Denver Broncos,41,OPEN,
-Cleveland Browns,36,OPEN,
+Cleveland Browns,30.6,SOLD,breaktoven
 Chicago Bears,50,SOLD,dw2835
 Carolina Panthers,21,OPEN,
 Buffalo Bills,61,OPEN,

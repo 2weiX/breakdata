@@ -1,0 +1,27 @@
+spot,price,state,buyer
+Baltimore Ravens,3,SOLD,duck_os
+Cleveland Browns,3,SOLD,duck_os
+Los Angeles Chargers,3,SOLD,duck_os
+Las Vegas Raiders,3,SOLD,duck_os
+Philadelphia Eagles,3,SOLD,duck_os
+Pittsburgh Steelers,3,SOLD,duck_os
+Chicago Bears,3,SOLD,duck_os
+Los Angeles Rams,3,SOLD,duck_os
+Atlanta Falcons,4,SOLD,badger509
+Tennessee Titans,3,SOLD,badger509
+Dallas Cowboys,3,SOLD,badger509
+Indianapolis Colts,4,SOLD,badger509
+Buffalo Bills,3,SOLD,badger509
+San Francisco 49ers,5,SOLD,badger509
+Seattle Seahawks,5,SOLD,badger509
+"Carolina Panthers, Miami Dolphins",6,SOLD,badger509
+"New Orleans Saints, Washington Commanders",10,SOLD,badger509
+"Jacksonville Jaguars, New York Jets",8,SOLD,badger509
+"Green Bay Packers, New England Patriots",7,SOLD,duck_os
+Tampa Bay Buccaneers,9,SOLD,duck_os
+"Denver Broncos, Kansas City Chiefs",8,SOLD,duck_os
+Houston Texans,5,SOLD,duck_os
+Minnesota Vikings,5,SOLD,badger509
+Detroit Lions,7,SOLD,duck_os
+Arizona Cardinals,4,SOLD,duck_os
+"Cincinnati Bengals, New York Giants",6,SOLD,duck_os
