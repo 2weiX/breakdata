@@ -1,13 +1,17 @@
 spot,price,state,buyer
+"CARDINALS, SEAHAWKS, STEELERS",100,SOLD,hilltop4g
 Baltimore Ravens,21,SOLD,shashabooiii
 Buffalo Bills,29,SOLD,crizbbacon
 Carolina Panthers,30,SOLD,tjmt38
 Chicago Bears,29,SOLD,wildturkey008
 Cincinnati Bengals,29,SOLD,whodey2020
 Cleveland Browns,87,SOLD,edverkin
+Dallas Cowboys,35,SOLD,wifletch1971
 Denver Broncos,29,SOLD,hvyhtr2543
 Detroit Lions,21,SOLD,masterradar
+Green Bay Packers,30,SOLD,the_house_of_wooooo
 Kansas City Chiefs,43,SOLD,shanks88
+Las Vegas Raiders,90,SOLD,donscardboardchaos
 Los Angeles Chargers,14,SOLD,donscardboardchaos
 Los Angeles Rams,75,SOLD,shanks88
 Miami Dolphins,20,SOLD,wifletch1971
@@ -16,14 +20,8 @@ New Orleans Saints,46.4,SOLD,norbeau
 New York Giants,20.3,SOLD,dhittercards
 New York Jets,30,SOLD,norbeau
 Philadelphia Eagles,50,SOLD,2putts1cup
-Tampa Bay Buccaneers,29,SOLD,mrswildturkey
-"TEXANS, COLTS, JAGUARS, VIKINGS, FALCONS",60,SOLD,wifletch1971
-Arizona Cardinals,50,OPEN,
-Dallas Cowboys,35,SOLD,wifletch1971
-Green Bay Packers,25,OPEN,
-Las Vegas Raiders,90,OPEN,
-Pittsburgh Steelers,35,OPEN,
 San Francisco 49ers,35,SOLD,kingconde
-Seattle Seahawks,35,OPEN,
-Tennessee Titans,40,OPEN,
+Tampa Bay Buccaneers,29,SOLD,mrswildturkey
+Tennessee Titans,40,SOLD,wifletch1971
 Washington Commanders,25,SOLD,kingconde
+"TEXANS, COLTS, JAGUARS, VIKINGS, FALCONS",60,SOLD,wifletch1971
