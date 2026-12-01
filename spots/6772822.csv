@@ -1,14 +1,10 @@
 spot,price,state,buyer
-Arizona Cardinals,33,OPEN,
 Atlanta Falcons,9.9,SOLD,just_flo94
-Baltimore Ravens,14,OPEN,
 Buffalo Bills,26.1,SOLD,michi_dee
 Carolina Panthers,15,SOLD,mislavson
 Chicago Bears,26,SOLD,just_flo94
 Cincinnati Bengals,20,SOLD,djdeeoh
 Cleveland Browns,20,SOLD,njetster
-Dallas Cowboys,20,OPEN,
-Denver Broncos,24,OPEN,
 Detroit Lions,14.4,SOLD,franzsch68772
 Green Bay Packers,10,SOLD,pascal_31
 Houston Texans,11,SOLD,mrsandokan
@@ -21,13 +17,11 @@ Miami Dolphins,11.05,SOLD,just_flo94
 Minnesota Vikings,10,SOLD,simond99
 New England Patriots,34,SOLD,strangers
 New Orleans Saints,16,SOLD,deusmaximus
-New York Giants,24,OPEN,
 New York Jets,16,SOLD,krhab
 Philadelphia Eagles,16.15,SOLD,tomek2407
 Pittsburgh Steelers,18,SOLD,njetster
 San Francisco 49ers,21.6,SOLD,michi_dee
 Seattle Seahawks,23,SOLD,smowhat
-Tampa Bay Buccaneers,24,OPEN,
-Tennessee Titans,23,OPEN,
-Washington Commanders,18,OPEN,
 Los Angeles Rams,34,SOLD,leocollect777
+"Team Bundel #1 - Cardinals, Broncos, Giants, Buccs ",85,SOLD,deusmaximus
+"Team Bündel #2 - Ravens, Cowboys, Titans, Commis",60,SOLD,tampa_greg

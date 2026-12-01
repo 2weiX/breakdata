@@ -1,13 +1,13 @@
 spot,price,state,buyer
-Arizona Cardinals,5,OPEN,
+Arizona Cardinals,3,SOLD,craighar63378
 Atlanta Falcons,2,SOLD,joshmor55811
 Baltimore Ravens,3,SOLD,craighar63378
 Buffalo Bills,6,SOLD,craighar63378
-Carolina Panthers,2,OPEN,
+Carolina Panthers,1,SOLD,bazlightyear
 Chicago Bears,5,SOLD,scottygn
-Cincinnati Bengals,4,OPEN,
-Cleveland Browns,4,OPEN,
-Dallas Cowboys,4,OPEN,
+Cincinnati Bengals,3,SOLD,liljb32
+Cleveland Browns,1,SOLD,bazlightyear
+Dallas Cowboys,2.4,SOLD,joshmor55811
 Denver Broncos,1,SOLD,craighar63378
 Detroit Lions,3,SOLD,jacobnew75656
 Green Bay Packers,1,SOLD,craighar63378
@@ -19,15 +19,15 @@ Las Vegas Raiders,6,SOLD,imerch27
 Los Angeles Chargers,1,SOLD,craighar63378
 Los Angeles Rams,4,SOLD,craighar63378
 Miami Dolphins,1,SOLD,imerch27
-Minnesota Vikings,2,OPEN,
+Minnesota Vikings,1,SOLD,kreugz
 New England Patriots,2,SOLD,craighar63378
 New Orleans Saints,1,SOLD,craighar63378
 New York Giants,3,SOLD,jacobnew75656
-New York Jets,2,OPEN,
-Philadelphia Eagles,3,OPEN,
-Pittsburgh Steelers,3,OPEN,
+New York Jets,1,SOLD,craighar63378
+Philadelphia Eagles,2,SOLD,kreugz
+Pittsburgh Steelers,1,SOLD,kreugz
 San Francisco 49ers,1,SOLD,ninersbaz82
 Seattle Seahawks,2,SOLD,imerch27
-Tampa Bay Buccaneers,2,OPEN,
-Tennessee Titans,3,OPEN,
+Tampa Bay Buccaneers,1,SOLD,liljb32
+Tennessee Titans,1,SOLD,bazlightyear
 Washington Commanders,2,SOLD,craighar63378

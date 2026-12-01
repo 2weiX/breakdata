@@ -1,11 +1,11 @@
 spot,price,state,buyer
 New York Giants,43,SOLD,ari14258
-#2,34,SOLD,ryank123
+Washington Commanders,34,SOLD,ryank123
 Baltimore Ravens,23,SOLD,ari14258
 Atlanta Falcons,48,SOLD,jesgar29487
 Buffalo Bills,72,SOLD,ari14258
 Pittsburgh Steelers,57,SOLD,jesgar29487
-Miami Dolphins,55,SOLD,ryank123
+#7,55,SOLD,ryank123
 #8,24,SOLD,jesgar29487
 Cincinnati Bengals,53,SOLD,coachg3514
 Minnesota Vikings,61,SOLD,coachg3514
@@ -25,4 +25,13 @@ Houston Texans,43,SOLD,txhellrazor
 Carolina Panthers,46,SOLD,jesgar29487
 New Orleans Saints,43,SOLD,jesgar29487
 New York Jets,45,SOLD,ari14258
-#27,1,OPEN,
+Kansas City Chiefs,71,SOLD,ari14258
+Cleveland Browns,45,SOLD,camostan88
+Los Angeles Rams,54,SOLD,camostan88
+Indianapolis Colts,42,SOLD,camostan88
+Tennessee Titans,46,SOLD,bolokay
+Chicago Bears,56,SOLD,camostan88
+Los Angeles Chargers,50,SOLD,bolokay
+Jacksonville Jaguars,42,SOLD,beatsbargainbangers
+Miami Dolphins,31,SOLD,ebn15
+MISC!!!,62,SOLD,camostan88

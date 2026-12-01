@@ -1,33 +1,43 @@
 spot,price,state,buyer
-Atlanta Falcons,48,SOLD,golf25
-Baltimore Ravens,32,SOLD,smwdna
-Buffalo Bills,30,SOLD,smwdna
-Carolina Panthers,37,SOLD,travis_pontes
-Chicago Bears,32,SOLD,krazam82
+Tennessee Titans,32,SOLD,smwdna
+#2,34,SOLD,golf25
 Cincinnati Bengals,36,SOLD,smwdna
-Cleveland Browns,40,SOLD,johnkin92385
-Dallas Cowboys,32,SOLD,travis_pontes
+NUKE,34,SOLD,smwdna
 Denver Broncos,30,SOLD,smwdna
+Los Angeles Chargers,31,SOLD,golf25
+Pittsburgh Steelers,31,SOLD,golf25
+Chicago Bears,32,SOLD,krazam82
+Los Angeles Rams,31.35,SOLD,msphoenix_breaks
+Baltimore Ravens,32,SOLD,smwdna
+Las Vegas Raiders,28,SOLD,travis_pontes
+#12,34,SOLD,travis_pontes
+Jacksonville Jaguars,53,SOLD,msphoenix_breaks
+Atlanta Falcons,48,SOLD,golf25
+Philadelphia Eagles,30,SOLD,certyler02
 Detroit Lions,32,SOLD,certyler02
 Green Bay Packers,34,SOLD,jcgilbe1980
-Jacksonville Jaguars,53,SOLD,msphoenix_breaks
-Kansas City Chiefs,34,SOLD,ackpackrips
-Las Vegas Raiders,28,SOLD,travis_pontes
-Los Angeles Chargers,31,SOLD,golf25
-Los Angeles Rams,31.35,SOLD,msphoenix_breaks
+Buffalo Bills,30,SOLD,smwdna
+Washington Commanders,32,SOLD,ackpackrips
 Minnesota Vikings,34,SOLD,ackpackrips
 New England Patriots,34,SOLD,ackpackrips
-Philadelphia Eagles,30,SOLD,certyler02
-Pittsburgh Steelers,31,SOLD,golf25
+Kansas City Chiefs,34,SOLD,ackpackrips
 San Francisco 49ers,34,SOLD,travis_pontes
 Seattle Seahawks,34,SOLD,smwdna
-Tampa Bay Buccaneers,39,SOLD,johnkin92385
-Tennessee Titans,32,SOLD,smwdna
-Washington Commanders,32,SOLD,ackpackrips
-NUKE,34,SOLD,smwdna
-#2,34,SOLD,golf25
-#12,34,SOLD,travis_pontes
+Dallas Cowboys,32,SOLD,travis_pontes
 #26,36,SOLD,travis_pontes
+Carolina Panthers,37,SOLD,travis_pontes
+Tampa Bay Buccaneers,39,SOLD,johnkin92385
 #29,38,SOLD,johnkin92385
+Cleveland Browns,40,SOLD,johnkin92385
 #31,40,SOLD,golf25
-#32,1,OPEN,
+GOLD/10,40,SOLD,johnkin92385
+New York Jets,36,SOLD,johnkin92385
+New York Giants,34,SOLD,travis_pontes
+#35,1,SOLD,johnkin92385
+NUKE,32,SOLD,johnkin92385
+Houston Texans,16,SOLD,jcgilbe1980
+New Orleans Saints,15,SOLD,certyler02
+Arizona Cardinals,18,SOLD,msphoenix_breaks
+Indianapolis Colts,9,SOLD,travis_pontes
+Miami Dolphins,11,SOLD,golf25
+MISC,46,SOLD,certyler02

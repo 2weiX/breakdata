@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Atlanta Falcons,111,SOLD,endzonechasers
-Baltimore Ravens,136,SOLD,johnkho23
-Buffalo Bills,120,SOLD,johnkho23
-Chicago Bears,110,SOLD,johnkho23
-Cincinnati Bengals,128,SOLD,endzonechasers
+Los Angeles Chargers,163,SOLD,sweensween6
+T,165,SOLD,sweensween6
+Kansas City Chiefs,166,SOLD,sweensween6
+Green Bay Packers,160,SOLD,sweensween6
+Seattle Seahawks,155,SOLD,sweensween6
 Cleveland Browns,155,SOLD,isaaccliff1
+T,175,SOLD,isaaccliff1
+Los Angeles Rams,148,SOLD,delidad3
+T,163,SOLD,delidad3
 Dallas Cowboys,100,SOLD,cheerios12321
 Denver Broncos,125,SOLD,johnkho23
-Green Bay Packers,160,SOLD,sweensween6
 Jacksonville Jaguars,126,SOLD,johnkho23
-Kansas City Chiefs,166,SOLD,sweensween6
-Los Angeles Chargers,163,SOLD,sweensween6
-Los Angeles Rams,148,SOLD,delidad3
+MISC,161,SOLD,sweensween6
 Minnesota Vikings,158,SOLD,endzonechasers
 New England Patriots,149,SOLD,endzonechasers
-Philadelphia Eagles,116,SOLD,johnkho23
-Pittsburgh Steelers,27,SOLD,cheerios12321
+T,100,SOLD,endzonechasers
+Buffalo Bills,120,SOLD,johnkho23
+Cincinnati Bengals,128,SOLD,endzonechasers
+T,128,SOLD,johnkho23
+Baltimore Ravens,136,SOLD,johnkho23
+T,143,SOLD,johnkho23
+T,123,SOLD,skunkycardemporium315
 San Francisco 49ers,111,SOLD,skunkycardemporium315
-Seattle Seahawks,155,SOLD,sweensween6
+T,131,SOLD,endzonechasers
+Pittsburgh Steelers,27,SOLD,cheerios12321
+Las Vegas Raiders,133,SOLD,cheerios12321
+Atlanta Falcons,111,SOLD,endzonechasers
+Philadelphia Eagles,116,SOLD,johnkho23
+Chicago Bears,110,SOLD,johnkho23
+T,84,SOLD,johnkho23
 Tampa Bay Buccaneers,81,SOLD,cheerios12321
-MISC,161,SOLD,sweensween6
-#2,165,SOLD,sweensween6
-#7,175,SOLD,isaaccliff1
-#9,163,SOLD,delidad3
-#16,100,SOLD,endzonechasers
-#19,128,SOLD,johnkho23
-#21,143,SOLD,johnkho23
-#22,123,SOLD,skunkycardemporium315
-#24,131,SOLD,endzonechasers
-#26,133,SOLD,cheerios12321
-#30,84,SOLD,johnkho23
-#32,86,SOLD,cheerios12321
-#33,1,OPEN,
+T,86,SOLD,cheerios12321
+Detroit Lions,74,SOLD,cheerios12321
+Washington Commanders,72,SOLD,johnkho23
+T,53,SOLD,cheerios12321
+T,59,SOLD,cheerios12321
+New York Giants,65,SOLD,cheerios12321
+Tennessee Titans,30,SOLD,drunkenfists
+Miami Dolphins,34,SOLD,johnkho23
+Houston Texans,33,SOLD,cheerios12321
+New York Jets,34,SOLD,cheerios12321
+Arizona Cardinals,40,SOLD,cheerios12321
+Carolina Panthers,38,SOLD,cheerios12321
+New Orleans Saints,36,SOLD,cheerios12321
+Indianapolis Colts,53,SOLD,cheerios12321
