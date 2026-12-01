@@ -1,36 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NUKE,,OPEN,
-GOLD/10,,OPEN,
-NUKE,,OPEN,
+Atlanta Falcons,48,SOLD,golf25
+Baltimore Ravens,32,SOLD,smwdna
+Buffalo Bills,30,SOLD,smwdna
+Carolina Panthers,37,SOLD,travis_pontes
+Chicago Bears,32,SOLD,krazam82
+Cincinnati Bengals,36,SOLD,smwdna
+Cleveland Browns,40,SOLD,johnkin92385
+Dallas Cowboys,32,SOLD,travis_pontes
+Denver Broncos,30,SOLD,smwdna
+Detroit Lions,32,SOLD,certyler02
+Green Bay Packers,34,SOLD,jcgilbe1980
+Jacksonville Jaguars,53,SOLD,msphoenix_breaks
+Kansas City Chiefs,34,SOLD,ackpackrips
+Las Vegas Raiders,28,SOLD,travis_pontes
+Los Angeles Chargers,31,SOLD,golf25
+Los Angeles Rams,31.35,SOLD,msphoenix_breaks
+Minnesota Vikings,34,SOLD,ackpackrips
+New England Patriots,34,SOLD,ackpackrips
+Philadelphia Eagles,30,SOLD,certyler02
+Pittsburgh Steelers,31,SOLD,golf25
+San Francisco 49ers,34,SOLD,travis_pontes
+Seattle Seahawks,34,SOLD,smwdna
+Tampa Bay Buccaneers,39,SOLD,johnkin92385
+Tennessee Titans,32,SOLD,smwdna
+Washington Commanders,32,SOLD,ackpackrips
+NUKE,34,SOLD,smwdna
+#2,34,SOLD,golf25
+#12,34,SOLD,travis_pontes
+#26,36,SOLD,travis_pontes
+#29,38,SOLD,johnkin92385
+#31,40,SOLD,golf25
+#32,1,OPEN,

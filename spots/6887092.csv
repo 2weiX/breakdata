@@ -1,34 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,111,SOLD,endzonechasers
+Baltimore Ravens,136,SOLD,johnkho23
+Buffalo Bills,120,SOLD,johnkho23
+Chicago Bears,110,SOLD,johnkho23
+Cincinnati Bengals,128,SOLD,endzonechasers
+Cleveland Browns,155,SOLD,isaaccliff1
+Dallas Cowboys,100,SOLD,cheerios12321
+Denver Broncos,125,SOLD,johnkho23
+Green Bay Packers,160,SOLD,sweensween6
+Jacksonville Jaguars,126,SOLD,johnkho23
+Kansas City Chiefs,166,SOLD,sweensween6
+Los Angeles Chargers,163,SOLD,sweensween6
+Los Angeles Rams,148,SOLD,delidad3
+Minnesota Vikings,158,SOLD,endzonechasers
+New England Patriots,149,SOLD,endzonechasers
+Philadelphia Eagles,116,SOLD,johnkho23
+Pittsburgh Steelers,27,SOLD,cheerios12321
+San Francisco 49ers,111,SOLD,skunkycardemporium315
+Seattle Seahawks,155,SOLD,sweensween6
+Tampa Bay Buccaneers,81,SOLD,cheerios12321
+MISC,161,SOLD,sweensween6
+#2,165,SOLD,sweensween6
+#7,175,SOLD,isaaccliff1
+#9,163,SOLD,delidad3
+#16,100,SOLD,endzonechasers
+#19,128,SOLD,johnkho23
+#21,143,SOLD,johnkho23
+#22,123,SOLD,skunkycardemporium315
+#24,131,SOLD,endzonechasers
+#26,133,SOLD,cheerios12321
+#30,84,SOLD,johnkho23
+#32,86,SOLD,cheerios12321
+#33,1,OPEN,

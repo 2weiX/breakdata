@@ -2,7 +2,7 @@ spot,price,state,buyer
 Arizona Cardinals,50,OPEN,
 Atlanta Falcons,30,OPEN,
 Baltimore Ravens,25,OPEN,
-Buffalo Bills,30,OPEN,
+Buffalo Bills,25.5,SOLD,jan2407
 Carolina Panthers,30,OPEN,
 Chicago Bears,45,OPEN,
 Cincinnati Bengals,16,SOLD,13cardz
@@ -25,7 +25,7 @@ New Orleans Saints,40,SOLD,bucmk
 New York Giants,75,OPEN,
 New York Jets,40,OPEN,
 Philadelphia Eagles,30,OPEN,
-Pittsburgh Steelers,35,OPEN,
+Pittsburgh Steelers,29.75,SOLD,bokeeh
 San Francisco 49ers,16,SOLD,13cardz
 Seattle Seahawks,30,OPEN,
 Tampa Bay Buccaneers,24,SOLD,bucmk

@@ -1,10 +1,8 @@
 spot,price,state,buyer
 Arizona Cardinals,300,OPEN,
 Atlanta Falcons,20,SOLD,curtisrice1980
-Baltimore Ravens,100,OPEN,
 Buffalo Bills,47,SOLD,curtisrice1980
 Carolina Panthers,25,SOLD,zcustomdrums
-Chicago Bears,125,OPEN,
 Cleveland Browns,28,SOLD,jonny_todd53
 Dallas Cowboys,125,OPEN,
 Denver Broncos,50,SOLD,curtisrice1980
@@ -12,14 +10,10 @@ Detroit Lions,36,SOLD,curtisrice1980
 Green Bay Packers,16,SOLD,shadillac_time
 Houston Texans,13,SOLD,shadillac_time
 Indianapolis Colts,13,SOLD,shadillac_time
-Jacksonville Jaguars,100,OPEN,
 Las Vegas Raiders,400,OPEN,
 Los Angeles Chargers,20,SOLD,shadillac_time
-Los Angeles Rams,175,OPEN,
 Miami Dolphins,11,SOLD,shadillac_time
 New Orleans Saints,175,OPEN,
 New York Jets,175,OPEN,
 Philadelphia Eagles,125,OPEN,
-Seattle Seahawks,175,OPEN,
-Tampa Bay Buccaneers,100,OPEN,
 Tennessee Titans,200,OPEN,

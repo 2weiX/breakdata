@@ -1,23 +1,21 @@
 spot,price,state,buyer
-Arizona Cardinals,30,OPEN,
-Atlanta Falcons,19,OPEN,
-Baltimore Ravens,25,OPEN,
+Atlanta Falcons,12,SOLD,ronnyb805
+Baltimore Ravens,15,SOLD,cabrerascards
 Buffalo Bills,40,OPEN,
 Carolina Panthers,19,OPEN,
 Chicago Bears,39,OPEN,
 Cincinnati Bengals,33,SOLD,jeff_klem
 Cleveland Browns,19,OPEN,
-Dallas Cowboys,35,OPEN,
+Dallas Cowboys,19,SOLD,fasanosportscards
 Denver Broncos,35,OPEN,
-Detroit Lions,35,OPEN,
-Green Bay Packers,30,OPEN,
-Houston Texans,15,OPEN,
+Detroit Lions,17,SOLD,aarong8675309
+Green Bay Packers,24,SOLD,casehitmebaby1moretime
+Houston Texans,9,SOLD,rodb71
 Indianapolis Colts,15,OPEN,
 Jacksonville Jaguars,30,OPEN,
-Kansas City Chiefs,50,OPEN,
-Las Vegas Raiders,75,OPEN,
+Kansas City Chiefs,40,SOLD,fasanosportscards
 Los Angeles Chargers,19,OPEN,
-Los Angeles Rams,36,OPEN,
+Los Angeles Rams,26,SOLD,2sonscards
 Miami Dolphins,15,SOLD,dammitdave561
 Minnesota Vikings,30,OPEN,
 New England Patriots,29,SOLD,dubzzzripzdubzzz
@@ -26,8 +24,9 @@ New York Giants,30.6,SOLD,klatscollectibles
 New York Jets,19,OPEN,
 Philadelphia Eagles,25,OPEN,
 Pittsburgh Steelers,25,OPEN,
-San Francisco 49ers,45,OPEN,
+San Francisco 49ers,45,SOLD,emiljames
 Seattle Seahawks,40,OPEN,
 Tampa Bay Buccaneers,40,OPEN,
 Tennessee Titans,35,OPEN,
 Washington Commanders,30,OPEN,
+Las Vegas Raiders CARDINALS,70,SOLD,barkbreaks
