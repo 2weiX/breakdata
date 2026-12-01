@@ -1,6 +1,5 @@
 spot,price,state,buyer
 Arizona Cardinals,300,OPEN,
-Atlanta Falcons,75,OPEN,
 Baltimore Ravens,100,OPEN,
 Buffalo Bills,75,SOLD,curtisrice1980
 Carolina Panthers,32,SOLD,steroideracollection
@@ -25,9 +24,10 @@ New Orleans Saints,175,OPEN,
 New York Giants,100,OPEN,
 New York Jets,175,OPEN,
 Philadelphia Eagles,125,OPEN,
-Pittsburgh Steelers,75,OPEN,
-San Francisco 49ers,100,OPEN,
 Seattle Seahawks,175,OPEN,
-Tampa Bay Buccaneers,100,OPEN,
 Tennessee Titans,200,OPEN,
 Washington Commanders,100,OPEN,
+Atlanta Falcons,20,SOLD,curtisrice1980
+Pittsburgh Steelers - Both Breaks,75,SOLD,jwoods1969
+San Francisco 49ers - Both Breaks,100,SOLD,scplus
+Tampa Bay Buccaneers - Both Breaks,200,OPEN,

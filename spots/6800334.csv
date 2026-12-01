@@ -1,32 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,15,OPEN,
-Atlanta Falcons,6,OPEN,
-Baltimore Ravens,8,OPEN,
 Buffalo Bills,13,SOLD,jimro20
-Carolina Panthers,9,OPEN,
-Chicago Bears,9,OPEN,
 Cincinnati Bengals,16.15,SOLD,tarheel5023
-Cleveland Browns,11,OPEN,
-Dallas Cowboys,10,OPEN,
-Denver Broncos,10,OPEN,
 Detroit Lions,9,SOLD,kingz_kardz777
 Green Bay Packers,3,SOLD,kingz_kardz777
-Houston Texans,8,OPEN,
 Indianapolis Colts,5,SOLD,tarheel5023
-Jacksonville Jaguars,12,OPEN,
-Kansas City Chiefs,13,OPEN,
-Los Angeles Chargers,6,OPEN,
 Los Angeles Rams,7.2,SOLD,tsweitzer
-Miami Dolphins,8,OPEN,
 Minnesota Vikings,6.4,SOLD,neilmac985
 New England Patriots + Raiders,30,SOLD,tarheel5023
 New Orleans Saints,5,SOLD,rez_ripz
 New York Giants,8,SOLD,giantfan56
-New York Jets,8,OPEN,
-Philadelphia Eagles,9,OPEN,
 Pittsburgh Steelers,1,SOLD,rez_ripz
-San Francisco 49ers,15,OPEN,
-Seattle Seahawks,11,OPEN,
-Tampa Bay Buccaneers,7,OPEN,
-Tennessee Titans,10,OPEN,
 Washington Commanders,6.4,SOLD,neilmac985
+Arizona Cardinals + Seahawks,20,SOLD,kingz_kardz777
+Baltimore Ravens,0,SOLD,giantfan56
+Carolina Panthers,4.5,SOLD,rez_ripz
+Chicago Bears,7,SOLD,kingz_kardz777
+Cleveland Browns,6,SOLD,takintoolonghurryup
+Dallas Cowboys,1,SOLD,waxhouse_rips
+Denver Broncos,1,SOLD,kingz_kardz777
+Houston Texans,5,SOLD,takintoolonghurryup
+Kansas City Chiefs,10.4,SOLD,neilmac985
+Los Angeles Chargers,4.8,SOLD,neilmac985
+New York Jets,4,SOLD,tarheel5023
+Philadelphia Eagles,6.3,SOLD,waxhouse_rips
+Tampa Bay Buccaneers,3,SOLD,rez_ripz
+Tennessee Titans + 49ers + Jaguars + Dolphins,35,SOLD,waxhouse_rips

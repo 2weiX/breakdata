@@ -2,7 +2,6 @@ spot,price,state,buyer
 Tradeback,5,SOLD,kylej415
 New Orleans Saints,6,SOLD,kylej415
 Miami Dolphins,8,SOLD,timelessbrandsofficial
-#4,8,SOLD,timelessbrandsofficial
 All Other Colleges,6,SOLD,wildoates73
 Baltimore Ravens,6,SOLD,kylej415
 Florida Gators,5,SOLD,kylej415
@@ -55,6 +54,6 @@ Detroit Lions,6,SOLD,kamiro92
 Green Bay Packers,6,SOLD,kamiro92
 Texas A&M,9,SOLD,kamiro92
 Tennessee Titans,11,SOLD,kamiro92
-Arizona Cardinals,9,SOLD,breakbusterr
-Denver Broncos,8,SOLD,wildoates73
 Los Angeles Chargers,7,SOLD,kamiro92
+"Arizona Cardinals, Denver Broncos",9,SOLD,breakbusterr
+#58,8,SOLD,wildoates73
