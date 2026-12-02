@@ -1,32 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,35,OPEN,
-Atlanta Falcons,25,OPEN,
-Baltimore Ravens,20,OPEN,
-Buffalo Bills,35,OPEN,
-Carolina Panthers,20,OPEN,
+Atlanta Falcons,1,SOLD,caseycartwright
+Baltimore Ravens,7,SOLD,trongtre1957
+Buffalo Bills,24.5,SOLD,caseycartwright
+Carolina Panthers,10,SOLD,trongtre1957
 Chicago Bears,28,SOLD,nccards92
 Cincinnati Bengals,32,SOLD,dietzelscardstop
-Cleveland Browns,35,OPEN,
+Cleveland Browns,20,SOLD,feltinoh
 Dallas Cowboys,20,SOLD,bigmoneyhits
-Denver Broncos,25,OPEN,
+Denver Broncos,17.5,SOLD,gw17b0
 Detroit Lions,20,SOLD,dietzelscardstop
-Green Bay Packers,20,OPEN,
+Green Bay Packers,8,SOLD,trongtre1957
 Houston Texans,8,SOLD,caseycartwright
-Indianapolis Colts,15,OPEN,
+Indianapolis Colts,10,SOLD,trongtre1957
 Kansas City Chiefs,22,SOLD,chuckeld
 Las Vegas Raiders,60,SOLD,dtiner22
-Los Angeles Chargers,15,OPEN,
+Los Angeles Chargers,10,SOLD,trongtre1957
 Los Angeles Rams,12,SOLD,mackattack2323
-Miami Dolphins,15,OPEN,
-Minnesota Vikings,15,OPEN,
-New England Patriots,25,OPEN,
+Miami Dolphins,5,SOLD,trongtre1957
+Minnesota Vikings,8,SOLD,trongtre1957
+New England Patriots,11,SOLD,trongtre1957
 New Orleans Saints JAGUARS,30,SOLD,caseycartwright
-New York Giants,20,OPEN,
-New York Jets,25,OPEN,
+New York Giants,14,SOLD,gw17b0
+New York Jets,17.5,SOLD,gw17b0
 Philadelphia Eagles,15,SOLD,briansmi2599
-Pittsburgh Steelers,20,OPEN,
-San Francisco 49ers,30,OPEN,
+Pittsburgh Steelers,10,SOLD,trongtre1957
+San Francisco 49ers,20,SOLD,trongtre1957
 Seattle Seahawks,22,SOLD,sssmokincards
 Tampa Bay Buccaneers,20,SOLD,pir84lif
-Tennessee Titans,35,OPEN,
-Washington Commanders,15,OPEN,
+Tennessee Titans,23,SOLD,titancardbreaks
+Washington Commanders,7,SOLD,chuckeld
+CARDINALS,20,SOLD,titancardbreaks

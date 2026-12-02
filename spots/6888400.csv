@@ -3,7 +3,7 @@ spot,price,state,buyer
 "100 - Amon-Ra St. Brown, Detroit Lions",255,OPEN,
 "105 - Jordan Love, Green Bay Packers",165,OPEN,
 "107 - Christian Watson & Sterling Sharpe, Green Bay Packers",105,OPEN,
-"108 - Matthew Golden, Green Bay Packers",135,OPEN,
+"108 - Matthew Golden, Green Bay Packers",100,SOLD,bussx
 "113 - Micah Parsons, Green Bay Packers",135,OPEN,
 "115 - CJ Stroud, Houston Texans",345,OPEN,
 "119 - Jayden Higgins & Andre Johnson, Houston Texans",105,OPEN,
@@ -50,10 +50,8 @@ spot,price,state,buyer
 "237 - Saquon Barkley, Philadelphia Eagles",210,OPEN,
 "245 - Aaron Rodgers, Pittsburgh Steelers",165,OPEN,
 "252 - T.J. Watt, Pittsburgh Steelers",120,OPEN,
-"254 - Brock Purdy & Steve Young, San Francisco 49ers",390,OPEN,
-"255 - Christian McCaffrey, San Francisco 49ers",195,OPEN,
 "257 - Mike Evans & 404 - Jerry Rice, San Francisco 49ers",180,OPEN,
-"260 - George Kittle, San Francisco 49ers",135,OPEN,
+"260 - George Kittle, San Francisco 49ers, 254 - Brock Purdy & Steve Young, San Francisco 49ers, 255 - Christian McCaffrey, San Francisco 49ers",540,SOLD,duhdott
 "264 - Sam Darnold, Seattle Seahawks",210,OPEN,
 "271 - Devon Witherspoon, Seattle Seahawks",75,OPEN,
 "273 - Baker Mayfield, Tampa Bay Buccaneers",195,OPEN,
@@ -83,7 +81,7 @@ spot,price,state,buyer
 "352 - Mike Washington Jr. (RC), Las Vegas Raiders",75,OPEN,
 "357 - Ty Simpson (RC), Los Angeles Rams",600,OPEN,
 "360 - Caleb Douglas (RC), Miami Dolphins",120,OPEN,
-"361 - Jacob Rodriguez (RC), Miami Dolphins",135,OPEN,
+"361 - Jacob Rodriguez (RC), Miami Dolphins",95,SOLD,cakbo35
 "362 - Chris Bell (RC), Miami Dolphins",60,OPEN,
 "369 - Jordyn Tyson (RC), New Orleans Saints",300,OPEN,
 "374 - Arvell Reese (RC), New York Giants",375,OPEN,
@@ -91,6 +89,7 @@ spot,price,state,buyer
 "377 - Omar Cooper Jr. (RC), New York Jets",105,OPEN,
 "378 - Kenyon Sadiq (RC), New York Jets",150,OPEN,
 "379 - David Bailey (RC), New York Jets",225,OPEN,
+"38 - Bryce Young, Carolina Panthers, 266 - Jaxon Smith-Njigba, Seattle Seahawks",900,SOLD,bussx
 "381 - Makai Lemon (RC), Philadelphia Eagles",240,OPEN,
 "383 - Drew Allar (RC), Pittsburgh Steelers",375,OPEN,
 "384 - Germie Bernard (RC), Pittsburgh Steelers",150,OPEN,
@@ -160,4 +159,3 @@ Seattle Seahawks Others (Lombardi & 9 Players),225,OPEN,
 Tampa Bay Buccaneers Others (12 Players),150,OPEN,
 Tenessee Titans Others (12 Players),210,OPEN,
 Washington Commanders Others (13 Players),225,OPEN,
-"38 - Bryce Young, Carolina Panthers, 266 - Jaxon Smith-Njigba, Seattle Seahawks",900,SOLD,bussx

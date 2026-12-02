@@ -1,34 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Philadelphia Eagles,181,SOLD,troymarcyes
+Kansas City Chiefs,189,SOLD,buzzy_sports
+New York Giants,185,SOLD,aldog714
+Pittsburgh Steelers,155,SOLD,aldog714
+#5,146,SOLD,aldog714
+Cleveland Browns,156,SOLD,aldog714
+#7,140,SOLD,aldog714
+Cincinnati Bengals,141,SOLD,aldog714
+Buffalo Bills,138,SOLD,icecoldbruschi
+#10,135,SOLD,aldog714
+Washington Commanders,149,SOLD,endzonechasers
+Los Angeles Chargers,159,SOLD,aldog714
+Green Bay Packers,140,SOLD,endzonechasers
+New England Patriots,127,SOLD,endzonechasers
+#15,110,SOLD,endzonechasers
+#16,115,SOLD,endzonechasers
+"Minnesota Vikings, MISC",283,SOLD,bglenn1522
+#18,130,SOLD,endzonechasers
+Tampa Bay Buccaneers,312,SOLD,bglenn1522
+New Orleans Saints,136,SOLD,endzonechasers
+Chicago Bears,135,SOLD,troymarcyes
+#22,1,OPEN,
