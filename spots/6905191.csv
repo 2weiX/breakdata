@@ -1,0 +1,58 @@
+spot,price,state,buyer
+Denver Broncos,19,SOLD,jane_kicks
+Tampa Bay Buccaneers,23,SOLD,thercv
+New York Giants,27,SOLD,jane_kicks
+#4,34,SOLD,thercv
+Cincinnati Bengals,40,SOLD,thercv
+Detroit Lions,39,SOLD,rags123
+New England Patriots,50,SOLD,thercv
+#8,32,SOLD,jane_kicks
+#9,28,SOLD,rags123
+Baltimore Ravens,25,SOLD,affiliatedbreaks
+Los Angeles Chargers,40,SOLD,themonk63
+Los Angeles Rams,40,SOLD,themonk63
+GOLDENTICKET,51,SOLD,themonk63
+Pittsburgh Steelers,39,SOLD,themonk63
+#15,38,SOLD,themonk63
+#16,26,SOLD,themonk63
+Kansas City Chiefs,33,SOLD,themonk63
+#18,45,SOLD,themonk63
+Arizona Cardinals,42,SOLD,golf25
+#20,44,SOLD,golf25
+#21,46,SOLD,golf25
+Buffalo Bills,59,SOLD,golf25
+#23,45,SOLD,themonk63
+Carolina Panthers,42,SOLD,golf25
+GOLDENTICKET,53,SOLD,themonk63
+#26,20,SOLD,themonk63
+#27,30,SOLD,themonk63
+#28,26,SOLD,themonk63
+#29,27,SOLD,themonk63
+GOLDENTICKET,41,SOLD,themonk63
+San Francisco 49ers,32,SOLD,golf25
+Jacksonville Jaguars,39,SOLD,quentin6
+#33,35,SOLD,themonk63
+#34,1,SOLD,themonk63
+Chicago Bears,25,SOLD,themonk63
+Philadelphia Eagles,37,SOLD,affiliatedbreaks
+Seattle Seahawks,28,SOLD,trentlamb
+#38,27,SOLD,trentlamb
+Dallas Cowboys,27,SOLD,trentlamb
+#40,20,SOLD,affiliatedbreaks
+Green Bay Packers,31,SOLD,affiliatedbreaks
+Atlanta Falcons,35,SOLD,themonk63
+#43,32,SOLD,affiliatedbreaks
+#44,34,SOLD,affiliatedbreaks
+GOLDENTICKET,37,SOLD,affiliatedbreaks
+Washington Commanders,39,SOLD,azurescardvault
+#47,40,SOLD,affiliatedbreaks
+New York Jets,22,SOLD,azurescardvault
+Houston Texans,26,SOLD,azurescardvault
+New Orleans Saints,25,SOLD,azurescardvault
+Cleveland Browns,25,SOLD,azurescardvault
+GOLDENTICKET,28,SOLD,azurescardvault
+Indianapolis Colts,25,SOLD,jake1187
+Las Vegas Raiders,26,SOLD,azurescardvault
+Tennessee Titans,22,SOLD,jake1187
+"Miami Dolphins, Minnesota Vikings",40,SOLD,jake1187
+MISC,42,SOLD,trentlamb

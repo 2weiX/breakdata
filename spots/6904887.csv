@@ -1,0 +1,54 @@
+spot,price,state,buyer
+Arizona Cardinals,50,OPEN,
+Atlanta Falcons,15,SOLD,psa_papi
+Baltimore Ravens,20,OPEN,
+Buffalo Bills,45,OPEN,
+Carolina Panthers,18,OPEN,
+Chicago Bears,35,SOLD,badger509
+Cincinnati Bengals,50,OPEN,
+Cleveland Browns,25,OPEN,
+Dallas Cowboys,25,OPEN,
+Denver Broncos,20,SOLD,steiny89
+Detroit Lions,25,OPEN,
+Green Bay Packers,10,SOLD,chasencardz_54
+Houston Texans,12,OPEN,
+Indianapolis Colts,12,OPEN,
+Jacksonville Jaguars,12,OPEN,
+Kansas City Chiefs,30,SOLD,semperrips
+Las Vegas Raiders,70,OPEN,
+Los Angeles Chargers,15,OPEN,
+Los Angeles Rams,50,OPEN,
+Miami Dolphins,15,OPEN,
+Minnesota Vikings,25,OPEN,
+New England Patriots,45,OPEN,
+New Orleans Saints,20,SOLD,semperrips
+New York Giants,40,OPEN,
+New York Jets,27,OPEN,
+Philadelphia Eagles,30,OPEN,
+Pittsburgh Steelers,25,OPEN,
+San Francisco 49ers,45,OPEN,
+Seattle Seahawks,27,OPEN,
+Tampa Bay Buccaneers,45,OPEN,
+Tennessee Titans,32,OPEN,
+Washington Commanders,17,OPEN,
+BYU,25,OPEN,
+California,17,OPEN,
+Cincinnati,12,OPEN,
+Indiana,17,OPEN,
+Kentucky,12,OPEN,
+Miami,27,OPEN,
+Michigan,40,OPEN,
+Mississippi State,12,SOLD,badger509
+Notre Dame,35,OPEN,
+Oklahoma,15,OPEN,
+Oklahoma State,15,SOLD,wbb21
+Ole Miss,15,OPEN,
+South Carolina,20,OPEN,
+Texas,60,OPEN,
+Texas A&M,17,OPEN,
+USC,20,OPEN,
+Vanderbilt,12,OPEN,
+Washington,18,OPEN,
+"GROUP 1 ( 23 SCHOOLS, 51 AUTOS)",27,SOLD,wbb21
+"GROUP 2 (23 SCHOOLS, 63 AUTOS)",40,OPEN,
+"GROUP3 (24 SCHOOLS, 52 AUTOS)",40,OPEN,

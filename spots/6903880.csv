@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,26,SOLD,cash112011
+Atlanta Falcons,72,SOLD,billybobtheclown
+Baltimore Ravens,96,SOLD,billybobtheclown
+Buffalo Bills,78,SOLD,tyb1659
+Carolina Panthers,48,SOLD,williammil17907
+Chicago Bears,53,SOLD,cboyd8891
+Cincinnati Bengals,54,SOLD,cboyd8891
+Cleveland Browns,48,SOLD,billybobtheclown
+Dallas Cowboys,85,SOLD,steelheaddan
+Denver Broncos,45,SOLD,billybobtheclown
+Detroit Lions,57,SOLD,cboyd8891
+Green Bay Packers,78,SOLD,tyb1659
+Houston Texans,62,SOLD,tyb1659
+Indianapolis Colts,43,SOLD,cash112011
+Jacksonville Jaguars,46,SOLD,billybobtheclown
+Kansas City Chiefs,88,SOLD,lickhitty
+Las Vegas Raiders,42,SOLD,celebritysports
+Los Angeles Chargers,42,SOLD,celebritysports
+Los Angeles Rams,57,SOLD,tyb1659
+Miami Dolphins,23,SOLD,cash112011
+Minnesota Vikings,76,SOLD,tyb1659
+New England Patriots,72,SOLD,steelheaddan
+New Orleans Saints,47,SOLD,billybobtheclown
+New York Giants,72,SOLD,lamarvelous18
+New York Jets,26,SOLD,kencat33459
+Philadelphia Eagles,44,SOLD,lamarvelous18
+Pittsburgh Steelers,70,SOLD,cboyd8891
+San Francisco 49ers,46,SOLD,andersongagee
+Seattle Seahawks,42,SOLD,billybobtheclown
+Tampa Bay Buccaneers,46,SOLD,brandonkurskiaz
+Tennessee Titans,26,SOLD,kencat33459
+Washington Commanders,44,SOLD,evanber22790
+Miscellaneous,71,SOLD,tyb1659
+#6,81,SOLD,tyb1659
+#9,76,SOLD,steelheaddan
+#13,72,SOLD,lamarvelous18
+#15,60,SOLD,cboyd8891
+#19,65,SOLD,tyb1659
+#23,43,SOLD,lamarvelous18
+#28,45,SOLD,brandonkurskiaz
+#33,44,SOLD,billybobtheclown

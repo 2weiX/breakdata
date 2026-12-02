@@ -1,7 +1,7 @@
 spot,price,state,buyer
 "104 - Brian Branch, Detroit Lions",1,OPEN,
-"106 - Josh Jacobs, Green Bay Packers",1,OPEN,
-"112 - Edgerrin Cooper, Green Bay Packers",1,OPEN,
+"106 - Josh Jacobs, Green Bay Packers",5,SOLD,685media
+"112 - Edgerrin Cooper, Green Bay Packers",14,SOLD,saugywaffles
 "117 - Woody Marks, Houston Texans",1,OPEN,
 "118 - Nico Collins, Houston Texans",1,OPEN,
 "125 - Daniel Jones, Indianapolis Colts",1,OPEN,
@@ -15,8 +15,8 @@ spot,price,state,buyer
 "166 - Quentin Johnston, Los Angeles Chargers",1,OPEN,
 "193 - Aaron Jones Sr., Minnesota Vikings",1,OPEN,
 "198 - Dallas Turner, Minnesota Vikings",1,OPEN,
-"336 - Dani Dennis-Sutton (RC), Green Bay Packers",1,OPEN,
-"337 - Brandon Cisse (RC), Green Bay Packers",1,OPEN,
+"336 - Dani Dennis-Sutton (RC), Green Bay Packers",20,SOLD,kervskards
+"337 - Brandon Cisse (RC), Green Bay Packers",38,SOLD,kervskards
 "203 - Kayshon Boutte, New England Patriots",1,OPEN,
 "208 - Christian Gonzalez, New England Patriots",1,OPEN,
 "366 - Behren Morton (RC), New England Patriots",11,SOLD,ryansul14188
@@ -36,7 +36,7 @@ spot,price,state,buyer
 "27 - Nate Wiggins, Baltimore Ravens",1,OPEN,
 "270 - Byron Murphy II, Seattle Seahawks",1,OPEN,
 "272 - Nick Emmanwori, Seattle Seahawks",1,OPEN,
-"274 - Bucky Irving, Tampa Bay Buccaneers",1,OPEN,
+"274 - Bucky Irving, Tampa Bay Buccaneers",27,SOLD,nd19842nd
 "285 - Tyjae Spears, Tennessee Titans",1,OPEN,
 "295 - Terry McLaurin, Washington Commanders",1,OPEN,
 "304 - Zachariah Branch (RC), Atlanta Falcons",1,OPEN,
@@ -45,7 +45,7 @@ spot,price,state,buyer
 "77 - George Pickens, Dallas Cowboys",1,OPEN,
 "310 - Skyler Bell (RC), Buffalo Bills",1,OPEN,
 "32 - Keon Coleman, Buffalo Bills",1,OPEN,
-"393 - Rueben Bain Jr. (RC), Tampa Bay Buccaneers",1,OPEN,
+"393 - Rueben Bain Jr. (RC), Tampa Bay Buccaneers",10,SOLD,nd19842nd
 "395 - Nick Singleton (RC), Tennessee Titans",1,OPEN,
 "42 - Xavier Legette, Carolina Panthers",1,OPEN,
 "90 - Marvin Mims Jr., Denver Broncos",1,OPEN,

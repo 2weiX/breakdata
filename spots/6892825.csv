@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,50,SOLD,thedean
+Atlanta Falcons,32,SOLD,backtoback88
+Baltimore Ravens,49,SOLD,chino18025
+Buffalo Bills,45,SOLD,mmcrae2323
+Carolina Panthers,36,SOLD,6capper
+Chicago Bears,32,SOLD,kmac1234
+Cincinnati Bengals,40,SOLD,6capper
+Cleveland Browns,43,SOLD,6capper
+Dallas Cowboys,47,SOLD,mmcrae2323
+Denver Broncos,41,SOLD,6capper
+Detroit Lions,43,SOLD,6capper
+Green Bay Packers,47,SOLD,backtoback88
+Houston Texans,40,SOLD,chrisbol18022
+Indianapolis Colts,36,SOLD,6capper
+Jacksonville Jaguars,40,SOLD,kmac1234
+Kansas City Chiefs,40,SOLD,chino18025
+Las Vegas Raiders,30,SOLD,kmac1234
+Los Angeles Chargers,41,SOLD,kmac1234
+Los Angeles Rams,44,SOLD,6capper
+Miami Dolphins,1,SOLD,backtoback88
+Minnesota Vikings,45,SOLD,chino18025
+New England Patriots,45,SOLD,mmcrae2323
+New Orleans Saints,40,SOLD,kmac1234
+New York Giants,42,SOLD,kmac1234
+New York Jets,36,SOLD,kmac1234
+Philadelphia Eagles,44,SOLD,kmac1234
+Pittsburgh Steelers,46,SOLD,kmac1234
+San Francisco 49ers,46,SOLD,backtoback88
+Seattle Seahawks,1,SOLD,backtoback88
+Tampa Bay Buccaneers,45,SOLD,chrisbol18022
+Tennessee Titans,2,SOLD,daltonmay56956
+Washington Commanders,40,SOLD,kmac1234
+MISC,1,SOLD,backtoback88
+#3,46,SOLD,chino18025
+#4,36,SOLD,6capper
+#9,37,SOLD,backtoback88
+#11,38,SOLD,backtoback88
+#12,37,SOLD,kmac1234
+#15,45,SOLD,6capper
+#16,43,SOLD,kmac1234
+#20,45,SOLD,mmcrae2323
+#22,45,SOLD,6capper
+#24,41,SOLD,chrisbol18022
+#25,44,SOLD,6capper

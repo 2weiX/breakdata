@@ -1,10 +1,8 @@
 spot,price,state,buyer
 "10 - Michael Penix Jr., Atlanta Falcons",90,OPEN,
 "100 - Amon-Ra St. Brown, Detroit Lions",255,OPEN,
-"105 - Jordan Love, Green Bay Packers",165,OPEN,
-"107 - Christian Watson & Sterling Sharpe, Green Bay Packers",105,OPEN,
+"107 - Christian Watson & Sterling Sharpe, Green Bay Packers",70,SOLD,saugywaffles
 "108 - Matthew Golden, Green Bay Packers",100,SOLD,bussx
-"113 - Micah Parsons, Green Bay Packers",135,OPEN,
 "115 - CJ Stroud, Houston Texans",345,OPEN,
 "119 - Jayden Higgins & Andre Johnson, Houston Texans",105,OPEN,
 "12 - Bijan Robinson, Atlanta Falcons",300,OPEN,
@@ -39,11 +37,11 @@ spot,price,state,buyer
 "202 - TreVeyon Henderson, New England Patriots",75,OPEN,
 "206 - Hunter Henry & Rob Gronkoski, New England Patriots",150,OPEN,
 "209 - Tyler Shough & Drew Brees, New Orleans Saints",300,OPEN,
-"213 - Chris Olave, New Orleans Saints",90,OPEN,
+"213 - Chris Olave, New Orleans Saints",63,SOLD,rrw0002
 "218 - Jaxson Dart, New York Giants",600,OPEN,
 "219 - Cam Skattebo, New York Giants",120,OPEN,
 "221 - Malik Nabers, New York Giants",120,OPEN,
-"228 - Breece Hall, New York Jets",60,OPEN,
+"228 - Breece Hall, New York Jets",42,SOLD,rrw0002
 "23 - Zay Flowers, Baltimore Ravens",60,OPEN,
 "231 - Garrett Wilson, New York Jets",105,OPEN,
 "236 - Jalen Hurts, Philadelphia Eagles",225,OPEN,
@@ -73,8 +71,8 @@ spot,price,state,buyer
 "325 - Emmanuel McNeil-Warren (RC), Cleveland Browns",60,OPEN,
 "328 - Caleb Downs (RC), Dallas Cowboys",375,OPEN,
 "329 - Jonah Coleman (RC), Denver Broncos",90,OPEN,
-"347 - Garrett Nussmeier (RC), Kansas City Chiefs",120,OPEN,
-"348 - Emmett Johnson (RC), Kansas City Chiefs",180,OPEN,
+"347 - Garrett Nussmeier (RC), Kansas City Chiefs",84,SOLD,rrw0002
+"348 - Emmett Johnson (RC), Kansas City Chiefs",135,SOLD,tpullz
 "35 - Dalton Kincaid & 34 - Dawson Knox, Buffalo Bills",70,SOLD,joey1582
 "350 - Mansoor Delane (RC), Kansas City Chiefs",75,OPEN,
 "351 - Fernando Mendoza (RC), Las Vegas Raiders",2100,OPEN,
@@ -100,7 +98,6 @@ spot,price,state,buyer
 "400 - Sonny Styles (RC), Washington Commanders",375,OPEN,
 402 - Brett Favre & Troy Aikman & Joe Montana,270,OPEN,
 "403 - Dan Marino & 183 - Malik Willis & 184 - Quinn Ewers & Bob Griese, Miami Dolphins",105,OPEN,
-"405 - Tom Brady, Tampa Bay Buccaneers ",1200,OPEN,
 "41 - Tetairoa McMillan, Carolina Panthers",300,OPEN,
 "47 - Caleb Williams, Chicago Bears",1350,OPEN,
 "48 - D'Andre Swift & 49 K. Monangai, Chicago Bears",90,OPEN,
@@ -135,7 +132,6 @@ Cleveland Browns Others (7 Players),120,OPEN,
 Dallas Cowboys Others (12 Players),210,OPEN,
 Denver Broncos Others (11 Players),150,OPEN,
 Detroit Lions Others (8 Players),165,OPEN,
-Green Bay Packers Others (12 Players),180,OPEN,
 Houston Texans Others (11 Players),150,OPEN,
 Indianapolis Colts Others (12 Players),165,OPEN,
 Jacksonville Jaguars Others (9 Players),135,OPEN,
@@ -146,7 +142,7 @@ Los Angeles Chargers Others (12 Players),120,OPEN,
 Los Angeles Rams Others (13 Players),120,OPEN,
 Miami Dolphins Others (6 Players),90,OPEN,
 Michael Irvin & Dez Bryant,90,OPEN,
-Minnesota Vikings Others (10 Players),210,OPEN,
+Minnesota Vikings Others (10 Players),155,SOLD,hoik
 New England Patriots Others (8 Players),150,OPEN,
 New Orleans Saints Others (6 Players),120,OPEN,
 New York Giants Others (10 Players),150,OPEN,
@@ -156,6 +152,8 @@ Philadelphia Eagles Others (9 Players),180,OPEN,
 Pittsburgh Steelers Others (13 Players),210,OPEN,
 San Francisco 49ers Others (9 Players),120,OPEN,
 Seattle Seahawks Others (Lombardi & 9 Players),225,OPEN,
-Tampa Bay Buccaneers Others (12 Players),150,OPEN,
+Tampa Bay Buccaneers Others (12 Players),105,SOLD,nd19842nd
 Tenessee Titans Others (12 Players),210,OPEN,
 Washington Commanders Others (13 Players),225,OPEN,
+"405 - Tom Brady, Tampa Bay Buccaneers/New England Patriots",1200,OPEN,
+"Green Bay Packers Others (12 Players), 113 - Micah Parsons, Green Bay Packers, 105 - Jordan Love, Green Bay Packers",350,SOLD,saugywaffles
