@@ -1,20 +1,43 @@
 spot,price,state,buyer
 Baltimore Ravens,12,SOLD,levarias
-Houston Texans,13,SOLD,hudsco5151
 Cincinnati Bengals,14,SOLD,levarias
 Chicago Bears,14,SOLD,notsospecialk
 Jacksonville Jaguars,15,SOLD,hudsco5151
-#6,14,SOLD,jackmor20828
 Tampa Bay Buccaneers,15,SOLD,jackmor20828
-New York Jets,14,SOLD,hudsco5151
-#9,16,SOLD,jamieful23972
 New England Patriots,16,SOLD,jamieful23972
 Seattle Seahawks,16,SOLD,jamieful23972
 Washington Commanders,16,SOLD,jackscoff12
-Minnesota Vikings,15,SOLD,pokerref
 Arizona Cardinals,15,SOLD,pokerref
 Los Angeles Rams,16,SOLD,guymac291298
 Cleveland Browns,16,SOLD,danieljones84962
-Green Bay Packers,17,SOLD,guymac291298
 Tennessee Titans,17,SOLD,guymac291298
-#19,1,OPEN,
+TB 3,13,SOLD,hudsco5151
+TB 6,14,SOLD,jackmor20828
+Denver Broncos,14,SOLD,hudsco5151
+TB 7,16,SOLD,jamieful23972
+tb 9,15,SOLD,pokerref
+TB 1,17,SOLD,guymac291298
+Dallas Cowboys,17,SOLD,guymac291298
+TB 10,19,SOLD,guymac291298
+Miami Dolphins,20.9,SOLD,uksammo
+Kansas City Chiefs,24,SOLD,twinbreaks_mike
+TB 2,27,SOLD,danf2611
+Green Bay Packers,27,SOLD,twinbreaks_mike
+Las Vegas Raiders,28,SOLD,danf2611
+TB 4,25,SOLD,twinbreaks_mike
+TB 5,20,SOLD,danf2611
+Detroit Lions,17,SOLD,twinbreaks_mike
+Pittsburgh Steelers,19,SOLD,danf2611
+Carolina Panthers,16,SOLD,hudsco5151
+Buffalo Bills,18,SOLD,folben
+New Orleans Saints,20,SOLD,twinbreaks_mike
+Philadelphia Eagles,20,SOLD,folben
+New York Jets,17,SOLD,pokerref
+New York Giants,16,SOLD,rskfinds
+San Francisco 49ers,17,SOLD,guymac291298
+TB 11,15,SOLD,toasterkettle
+Houston Texans,14,SOLD,guymac291298
+Minnesota Vikings,13,SOLD,guymac291298
+Atlanta Falcons,11,SOLD,toasterkettle
+Indianapolis Colts,8,SOLD,levarias
+Los Angeles Chargers,10,SOLD,jackscoff12

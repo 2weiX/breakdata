@@ -1,31 +1,18 @@
 spot,price,state,buyer
-Arizona Cardinals,75,OPEN,
-Atlanta Falcons,30,OPEN,
-Baltimore Ravens,45,OPEN,
 Chicago Bears,85,SOLD,nelclinton
-Cleveland Browns,45,OPEN,
 Dallas Cowboys (SOUTHERNBREAKERS),48,SOLD,southernbreakers
 Denver Broncos,45,SOLD,elprimotx
-Green Bay Packers,30,OPEN,
-Houston Texans,25,OPEN,
 Indianapolis Colts,30,OPEN,
 Kansas City Chiefs,109,SOLD,marine4lifeinco
 Las Vegas Raiders,199,SOLD,gooner82
 Los Angeles Chargers,30,OPEN,
-Los Angeles Rams,75,OPEN,
-Miami Dolphins,35,OPEN,
-Minnesota Vikings,44,OPEN,
 New Orleans Saints,45,SOLD,robrobertf
 New York Jets,44,SOLD,maverick_breaks
-Philadelphia Eagles,45,OPEN,
 San Francisco 49ers,74,SOLD,scotka
 Seattle Seahawks,49,SOLD,sleeves2slabs
 Tampa Bay Buccaneers,75,SOLD,cahill1984
-Tennessee Titans,75,OPEN,
 BYU Cougars,35,SOLD,mgarmy123
-California Golden Bears,40,OPEN,
 Cincinnati Bearcats,22,OPEN,
-Indiana Hoosiers,40,OPEN,
 Kentucky Wildcats,24,OPEN,
 Miami Hurricanes,75,OPEN,
 Michigan Wolverines,45,OPEN,
@@ -36,7 +23,6 @@ Oklahoma State Cowboys,75,OPEN,
 Ole Miss Rebels,50,OPEN,
 South Carolina Gamecocks,50,OPEN,
 Texas Longhorns,100,SOLD,gooner82
-Texas A&M Aggies,25,OPEN,
 USC Trojans,50,OPEN,
 Vanderbilt Commodores,36,OPEN,
 Washington Huskies,45,OPEN,
@@ -45,3 +31,10 @@ New England Patriots,85,SOLD,glass_cannon
 STRINITY19,1,SOLD,strinity19
 Pittsburgh Steelers,48,SOLD,allison_1318
 "Carolina Panthers, Jaguars",60,SOLD,czip
+"Arizona Cardinals, VIKINGS",106,SOLD,mpullman1009
+Baltimore Ravens,45,SOLD,marine4lifeinco
+Houston Texans,20,SOLD,musgrove938
+Los Angeles Rams,70,SOLD,shootershootsbreaks2
+Miami Dolphins,35,SOLD,dalinsi
+Philadelphia Eagles,45,SOLD,mpullman1009
+California Golden Bears,40,SOLD,mgarmy123

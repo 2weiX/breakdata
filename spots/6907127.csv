@@ -1,0 +1,102 @@
+spot,price,state,buyer
+#1,1,SOLD,bigdolo
+"JAX - Trevor Lawrence | JAX Others - A. Regis, J. Allen, J. Cameron, J. Meyers, J. Taylor, N. Boerkircher, P. Washington, T. Kozoil, T. Walker",1,SOLD,cardkafka
+PIT - Aaron Rodgers | PIT - Rod Woodson | PIT - Jerome Bettis,4,SOLD,cardkafka
+SEA/NYJ - Sam Darnold | SEA - Byron Murphy II | SEA - Richard Sherman | SEA - Kam Chancellor | SEA - Zach Charbonnet,3,SOLD,cardkafka
+LAC - Omarion Hampton | LAC - Quentin Johnston | LAC - Dan Fouts | LAC - Ladd McConkey | LAC - Antonio Gates | LAC - Joe Alt,3,SOLD,cardkafka
+"NYJ - Cade Klubnik | NYJ Others - A. Mitchell, D. Davis, D. Ponds, G. Smith, M. Fitzpatrick, M. Taylor, T. Sweat",8,SOLD,cardkafka
+IND - Jonathan Taylor | IND - Alec Pierce | IND - Edgerrin James | IND - Tyler Warren | IND - Daniel Jones | IND - Josh Downs,6,SOLD,cardkafka
+NYG - Arvell Reese | NYG - Eli Manning | NYG - Lawrence Taylor,5,SOLD,bigmike2111
+DAL - CeeDee Lamb | DAL - Javonte Williams | DAL - Michael Irvin,7,SOLD,cardkafka
+AZ - Trey McBride | AZ - Larry Fitzgerald | AZ - Reggie Virgil | AZ - Pat Tillman | AZ - Michael Wilson,5,SOLD,chuckiecau
+PIT - Germie Bernard | PIT - T. J. Watt | PIT - Troy Polamalu,6,SOLD,chuckiecau
+"CIN - Joe Burrow | CIN Others - A. Mims, C. Howell, C. Young, D. Lawrence, E. McPherson, J. Allen, J. Endries, K. Jenkins, T. Davis, T. Higgins",7,SOLD,bigmike2111
+"TEN - Carnell Tate | TEN Others - A. Hill Jr., C. Dike, C. Ridley, E. Ayomanor, G. Helm, J. Simmons, K. Faulk, K. Winston Jr., T. Pollard, T. Sweat, W. Levis",10,SOLD,chuckiecau
+"IND/DEN - Peyton Manning | IND Others - A. Richardson, A. Gould, A. Haulcy, C. Allen, C. Curry, D. Buckner, D. Burks, L. Latu, Q. Nelson, R. Leonard, S. Gardner, S. Mcgowan",7,SOLD,chuckiecau
+"CLE - KC Concepcion | CLE Others - A. Anderson, C. Tillman, D. Sampson, D. Ward, G. Delpit, J. Jeudy, J. Royer, M. Graham",6,SOLD,chuckiecau
+LV - Ashton Jeanty | LV - Jermod McCoy,13,SOLD,chuckiecau
+JAX - Brian Thomas Jr. | JAX - Maurice Jones-Drew | JAX - Tony Boselli,8,SOLD,chuckiecau
+LAR - Matthew Stafford | LAR - Blake Corum | LAR - Eric Dickerson,11,SOLD,chuckiecheese19
+CLE - Carson Schwesinger | CLE - Emmanuel McNeil-Warren | CLE - Spencer Fano,10,SOLD,chuckiecheese19
+"NE - Drake Maye | NE Others - B. Morton, C. Lomu, H. Henry, J. Polk, J. Milton III, K. Williams, M. Hollins, R. Spillane, R. Stevenson",19,SOLD,chuckiecheese19
+"PIT - Drew Allar | PIT Others - C. Heyward, D. Everette, D. Metcalf, D. Washington, J. Porter Jr., J. Warren, K. Johnson, L. Mcree, P. Freiermuth, P. Wilson, W. Howard",10,SOLD,chuckiecau
+"SF - Brock Purdy | SF Others - C. Kirk, E. Prysock, J. Cowing, J. Moody, M. Evans, N. Bosa, R. Height, R. Pearsall, T. Williams | SF - Steve Young",10,SOLD,chuckiecheese19
+BAL/TEN - Derrick Henry | BAL - Nate Wiggins | BAL - Terrell Suggs,13,SOLD,chuckiecheese19
+"LAR - Ty Simpson | LAR Others - B. Young, C. Daniels, C. Turner, D. Adams, J. Karty, J. Whittington, J. Verse, K. Kinchens, T. Ferguson, T. Keenan III, T. Mcduffie",11,SOLD,jeremyjbay1717
+SF - De'Zhaun Stribling | SF - Jerry Rice,13,SOLD,chuckiecheese19
+BUF - James Cook | BUF - Jim Kelly | BUF - Thurman Thomas | BUF - Dalton Kincaid | BUF - Keon Coleman | BUF - Skyler Bell | BUF - Cornelius Bennett,5,SOLD,jeremyjbay1717
+"SEA - Jaxon Smith-Njigba | SEA Others - A. Barner, B. Clark, C. Kupp, D. Witherspoon, E. Henderson Jr., G. Holani, J. Neal, N. Emanwori, R. Shaheed",16,SOLD,chuckiecheese19
+WAS - Sonny Styles | WAS - DeAngelo Hall | WAS - John Riggins | WAS - Sean Taylor | WAS - Art Monk | WAS - Terry McLaurin,8,SOLD,chuckiecau
+LAR/CLE - Myles Garrett | LAR - Max Klare,9,SOLD,jeremyjbay1717
+MIA - Jacob Rodriguez | MIA - Bob Griese | MIA - Caleb Douglas | MIA - Dan Marino,9,SOLD,chuckiecheese19
+"GB - Jordan Love | GB Others - B. Cisse, C. McCellan, C. Watson, D. Jackson, D. Sutton, D. Wicks, J. Bullard, J. Reed, L. Musgrave, L. Ness, M. Lloyd, S. Williams, T. Kraft, X. Mckinney",14,SOLD,chuckiecheese19
+CHI - Colston Loveland | CHI - William Perry | CHI - Jim McMahon,9,SOLD,chuckiecau
+"PHI - Makai Lemon | PHI Others - C. Dejean, D. Goedert, D. Lawson, D. Smith, E. Stowers, J. Campbell, J. Trotter, J. Mailata, W. Shipley",18,SOLD,huejaynus74
+"LV - Fernando Mendoza | LV Others - A. O'Connell, D. Thornton, J. Bech, J. Chinn, K. Cousins, M. Mayer, N. Dean, Q. Walker, R. Hemby",11,SOLD,chuckiecau
+DEN - Jonah Coleman | DEN - Marvin Mims Jr.,10,SOLD,chuckiecheese19
+CHI - Luther Burden III | CHI - Zavion Thomas | CHI - Mike Singletary,7,SOLD,chuckiecau
+PHI - Jalen Hurts | PHI - LeSean McCoy | PHI - Tank Bigsby,1,SOLD,chuckiecheese19
+WAS - Antonio Williams | WAS - Deebo Samuel,1,SOLD,chuckiecheese19
+NE - Rob Gronkowski | NE - Adam Vinatieri | NE - Christian Gonzalez | NE - Eli Raridon,6,SOLD,daniellegil1113
+AZ - Carson Beck | AZ/LAR - Kurt Warner | AZ - Trey Benson,7,SOLD,daniellegil1113
+CHI - Rome Odunze | CHI - Dillon Thieneman,13,SOLD,chuckiecheese19
+BAL - Ja'Kobi Lane | BAL - Ray Lewis | BAL - Jonathan Ogden | BAL - Elijah Sarratt | BAL - Joe Flacco | BAL - Zay Flowers | BAL - Kyle Hamilton,8,SOLD,huejaynus74
+SF - George Kittle | SF/KC - Joe Montana | SF - Kyle Juszczyk,15,SOLD,chuckiecheese19
+"CAR - Bryce Young | CAR Others - C. Hubbard, D. Brown, J. Coker, J. Horn, J. Horn Jr., J. Mingo, J. Sanders, L. Hunter, M. Freeling, T. Etienne, T. Tremble, W. Lee III, Z. Wheatley",1,SOLD,chuckiecheese19
+"WAS - Jayden Daniels | WAS Others - C. Okonkwo, J. Merritt, K. Allen, K. Chaisson, L. McCaffrey, L. Tunsil, M. Sainristil, R. Henry Jr., R. White",8,SOLD,chuckiecheese19
+"CHI - Caleb Williams | CHI Others - D. Swift, D. Wright, J. Johnson, J. Thuney, K. Monangai, M. Moss, M. Muhammad, M. Sweat, R. Johnson, T. Bagent, S. Roush",10,SOLD,huejaynus74
+DET - Amon-Ra St. Brown | DET - Sam LaPorta | DET - Brian Branch,11,SOLD,forgerips
+TEN - Cam Ward | TEN - Tyjae Spears | TEN - Bruce Matthews | TEN - Nick Singleton | TEN - Warren Moon,11,SOLD,chuckiecheese19
+NYJ - David Bailey | NYJ - Braelon Allen | NYJ - Darrelle Revis,10,SOLD,huejaynus74
+MIN - Randy Moss | MIN - Cris Carter | MIN - Dallas Turner | MIN - Jordan Addison | MIN - Aaron Jones Sr.,11,SOLD,chuckiecheese19
+"KC - Patrick Mahomes II | KC Others - C. Humphrey, G. Karlaftis, N. Bolton, T. Thornton",19,SOLD,ckessler4533
+NYJ - Garrett Wilson | NYJ - Breece Hall,8,SOLD,huejaynus74
+KC - Kenneth Walker III | KC - Christian Okoye | KC - Rashee Rice,8.55,SOLD,chuckiecheese19
+JAX - Bhayshul Tuten | JAX - Cam Little | JAX - Travis Hunter | JAX - Brenton Strange,12,SOLD,forgerips
+TB - Emeka Egbuka | TB - Warren Sapp | TB - Ted Hurst,9,SOLD,forgerips
+"NE/TB - Tom Brady | TB Others - A. Winfield, C. Braswell, C. Godwin, C. Otton, G. Barton, J. McMillan, J. Trotter, K. Gainwell, T. Johnson, V. Vea",17,SOLD,huejaynus74
+NO - Tyler Shough | NO - Archie Manning | NO - Drew Brees | NO - Alvin Kamara,9,SOLD,rjhumes17
+TB - Rueben Bain Jr. | TB - Bucky Irving,4,SOLD,rjhumes17
+ATL - Drake London | ATL/PHI - Michael Vick | ATL - Tua Tagovailoa | ATL - Zachariah Branch | ATL - Tony Gonzalez | ATL - Deion Sanders | ATL - Michael Penix Jr.,8,SOLD,forgerips
+LV - Mike Washington Jr. | LV - Bo Jackson,8,SOLD,mybelovedmemorabilia
+SEA - Jadarian Price | SEA - Steve Largent | SEA - Malcolm Smith,18,SOLD,forgerips
+"NYG - Jaxson Dart | NYG Others - A. Carter, B. Burns, C. Hood, D. Slayton, F. Mauigoa, I. Likely, T. Johnson, T. Tracy Jr.",8,SOLD,rjhumes17
+"BAL - Lamar Jackson | BAL Others - A. Randall, D. Walker, J. Cuevas, M. Andrews, R. Bateman, R. Smith, T. Hendrickson, Z. Young",11,SOLD,forgerips
+TB/CLE - Baker Mayfield | TB - Jalon Daniels | TB - Mike Alstott,3,SOLD,chuckiecheese19
+"HOU - CJ Stroud | HOU Others - C. Bullock, C. Stover, D. Montgomery, D. Schultz, D. Stingley Jr., H. To'oTo'o K. Lassiter, K. McDonald, K. Rutledge, L. Bond, M. Klein, N. Whittington, R. Blankenship",6,SOLD,chuckiecheese19
+"DEN - Bo Nix | DEN Others - A. Estime, C. Sutton, D. Bentley, J. Dobbins, J. Joly, N. Bonitto, Q. Meinerz, T. Hufanga, T. York, Z. Allen",9,SOLD,chuckiecheese19
+"DAL - Dak Prescott | DAL Others - A. Smith, B. Spann-Ford, C. Beebe, D. Bland, D. Overshown, G. Pickens, J. Barham, J. Ferguson, K. Clark, L. Overton, L. Schoonmaker, M. Liufau, M. Trigg, T. Guyton, Q. Williams | DAL - Tony Romo",5,SOLD,hamberg99
+"NO - Jordyn Tyson | NO Others - B. Bresee, B. Lance, C. Miller, C. Olave, J. Johnson, K. McKinstry, O. Delp, S. Rattler, T. Etienne Jr., T. Hill",7,SOLD,daniellegil1113
+"MIA - De'Von Achane | MIA Others - C. Robinson, J. Wright, K. Coleman Jr., K. Grant, O. Gordon II, Q. Ewers",7,SOLD,daniellegil1113
+"DET - Jahmyr Gibbs | DET Others - A. Hutchinson, B. Miller, D. Moore, I. Pacheco, I. Teslaa, J. Campbell, J. Williams, K. Abney II, K. Law, L. Altmyer",14,SOLD,huejaynus74
+DAL - Brandon Aubrey | DAL - Malachi Lawrence | DAL - Jason Witten | DAL - Troy Aikman | DAL - Dez Bryant,7,SOLD,chuckiecheese19
+CLE - Quinshon Judkins | CLE - Joe Thomas | CLE - Bernie Kosar | CLE - Taylen Green | CLE - Shedeur Sanders,8,SOLD,huejaynus74
+MIA - Chris Bell | MIA - Malik Washington | MIA - Malik Willis,8,SOLD,jason1922
+DEN - Jaylen Waddle | DEN - Terrell Davis | DEN - John Elway | DEN - RJ Harvey,9,SOLD,mgoose18
+CLE - Denzel Boston | CLE - Harold Fannin Jr. | CLE - Ozzie Newsome,8,SOLD,jason1922
+DET/LAR - Jared Goff | DET - Barry Sanders,14,SOLD,huejaynus74
+LAR - Puka Nacua | LAR - Kyren Williams,9,SOLD,jeremyjbay1717
+KC - Emmett Johnson | KC - Chris Jones | KC - Tyreek Hill,9,SOLD,randydsix9
+NYJ - Kenyon Sadiq | NYJ - Omar Cooper Jr.,8,SOLD,randydsix9
+CAR - Tetairoa McMillan | CAR - Xavier Legette | CAR - Chris Brazzell II | CAR - Luke Kuechly,17,SOLD,ben_harrington1988
+DEN - Pat Surtain II | DEN - Von Miller | DEN - Steve Atwater,15,SOLD,thepenskefile
+"BUF - Josh Allen | BUF Others - C. Benford, C. Bishop, D. Dawkins, D. Igbinosun, D. Knox, D. Moore, J. Kilgore, K. Shakir, T. Parker, Z. Durant",14,SOLD,thepenskefile
+PHI/NYG - Saquon Barkley | PHI - Brian Westbrook | PHI - Eric Allen,9,SOLD,daniellegil1113
+HOU - Will Anderson Jr. | HOU - Jayden Higgins | HOU - Andre Johnson | HOU - Nico Collins | HOU - Woody Marks,10,SOLD,geeeeeez21
+CIN - Ja'Marr Chase | CIN - Andrei Iosivas | CIN - Anthony Muñoz | CIN - Chase Brown | CIN - Boomer Esiason,13,SOLD,jasontur57554
+KC - Garrett Nussmeier | KC - Cyrus Allen | KC - Dante Hall,11,SOLD,geeeeeez21
+SF/CAR - Christian McCaffrey | SF - Frank Gore | SF - Roger Craig,13,SOLD,jasontur57554
+GB - Josh Jacobs | GB - Brett Favre,13,SOLD,geeeeeez21
+GB - Micah Parsons | GB - Edgerrin Cooper | GB - LeRoy Butler,15,SOLD,randydsix9
+NE - TreVeyon Henderson | NE - Ty Law | NE - Kayshon Boutte,14,SOLD,randydsix9
+"ATL - Bijan Robinson | ATL Others - A. Terrell, B. Robinson, C. Lindstrom, H. Perkins Jr, J. Walker, K. Pitts Sr., O. Zaccheaus, X. Watts",12,SOLD,gemfirebreaks
+"LAC - Justin Herbert | LAC Others - A. Mesidor, B. Thompson, C. Dicker, D. James, G. Smith, I. World, J. Colson, J. Salughter, K. Mack, O. Gadsden, T. Harris III",14,SOLD,selcuky
+"AZ - Jeremiyah Love | AZ Others - B. Baker, C. Bistontis, D. Burke, J. Brissett, J. Conner, M. Harrison Jr., W. Johnson",13,SOLD,daniellegil1113
+NYG - Malik Nabers | NYG - Cam Skattebo | NYG - Malachi Fields,15,SOLD,jasontur57554
+KC - Mansoor Delane | KC - Xavier Worthy | KC - Travis Kelce | KC - Peter Woods,13,SOLD,geeeeeez21
+PHI - Cole Payton | PHI - Brian Dawkins | PHI - Jalen Carter,9,SOLD,mgoose18
+"MIN - Justin Jefferson | MIN Others - B. Murphy Jr., C. Banks, C. Tiernan, D. Claiborne, J. Golday, J. Jennings, J. Mccarthy, K. Murray, T. Hockenson, W. Reichard",13,SOLD,randydsix9
+SF - Kaelon Black | SF - Fred Warner,15,SOLD,joshuapee86969
+GB - Matthew Golden | GB - Sterling Sharpe | GB - James Lofton,12,SOLD,ckov42
+DAL - Caleb Downs | DAL - DeMarco Murray,16,SOLD,geeeeeez21
+LV - Brock Bowers | LV - Tim Brown | LV - Tre Tucker | LV - Maxx Crosby | LV - Howie Long,10,SOLD,geeeeeez21

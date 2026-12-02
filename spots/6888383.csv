@@ -1,11 +1,7 @@
 spot,price,state,buyer
-"104 - Brian Branch, Detroit Lions",1,OPEN,
 "106 - Josh Jacobs, Green Bay Packers",5,SOLD,685media
 "112 - Edgerrin Cooper, Green Bay Packers",14,SOLD,saugywaffles
-"117 - Woody Marks, Houston Texans",1,OPEN,
-"118 - Nico Collins, Houston Texans",1,OPEN,
 "125 - Daniel Jones, Indianapolis Colts",1,OPEN,
-"129 - Josh Downs, Indianapolis Colts",1,OPEN,
 "136 - Bhayshul Tuten, Jacksonville Jaguars",1,OPEN,
 "139 - Travis Hunter, Jacksonville Jaguars",1,OPEN,
 "140 - Brenton Strange, Jacksonville Jaguars",1,OPEN,
@@ -18,44 +14,48 @@ spot,price,state,buyer
 "336 - Dani Dennis-Sutton (RC), Green Bay Packers",20,SOLD,kervskards
 "337 - Brandon Cisse (RC), Green Bay Packers",38,SOLD,kervskards
 "203 - Kayshon Boutte, New England Patriots",1,OPEN,
-"208 - Christian Gonzalez, New England Patriots",1,OPEN,
 "366 - Behren Morton (RC), New England Patriots",11,SOLD,ryansul14188
-"367 - Eli Raridon (RC), New England Patriots",1,OPEN,
 "368 - Caleb Lomu (RC), New England Patriots",1,OPEN,
 "212 - Alvin Kamara & 211 - Travis Etienne Jr., New Orleans Saints",1,OPEN,
-"229 - Braelon Allen, New York Jets",1,OPEN,
 "238 - Tank Bigsby, Philadelphia Eagles",1,OPEN,
-"242 - Jalen Carter, Philadelphia Eagles",1,OPEN,
-"243 - Jihaad Campbell, Philadelphia Eagles",1,OPEN,
 "244 - Cooper DeJean, Philadelphia Eagles",1,OPEN,
-"262 - Nick Bosa, San Francisco 49ers",1,OPEN,
-"263 - Fred Warner, San Francisco 49ers",1,OPEN,
 "265 - Zach Charbonnet, Seattle Seahawks",1,OPEN,
 "267 - Rashid Shaheed, Seattle Seahawks",1,OPEN,
-"268 - Cooper Kupp, Seattle Seahawks",1,OPEN,
 "27 - Nate Wiggins, Baltimore Ravens",1,OPEN,
 "270 - Byron Murphy II, Seattle Seahawks",1,OPEN,
-"272 - Nick Emmanwori, Seattle Seahawks",1,OPEN,
 "274 - Bucky Irving, Tampa Bay Buccaneers",27,SOLD,nd19842nd
 "285 - Tyjae Spears, Tennessee Titans",1,OPEN,
-"295 - Terry McLaurin, Washington Commanders",1,OPEN,
-"304 - Zachariah Branch (RC), Atlanta Falcons",1,OPEN,
-"5 - Michael Wilson, Arizona Cardinals",1,OPEN,
-"76 - Javonte Williams, Dallas Cowboys",1,OPEN,
 "77 - George Pickens, Dallas Cowboys",1,OPEN,
-"310 - Skyler Bell (RC), Buffalo Bills",1,OPEN,
 "32 - Keon Coleman, Buffalo Bills",1,OPEN,
 "393 - Rueben Bain Jr. (RC), Tampa Bay Buccaneers",10,SOLD,nd19842nd
-"395 - Nick Singleton (RC), Tennessee Titans",1,OPEN,
 "42 - Xavier Legette, Carolina Panthers",1,OPEN,
 "90 - Marvin Mims Jr., Denver Broncos",1,OPEN,
 "60 - Tee Higgins, Cincinnati Bengals",14,SOLD,houseorandom
-"61 - Andrei Iosivas, Cincinnati Bengals",1,OPEN,
 "69 - Harold Fannin Jr., Cleveland Browns",11,SOLD,rob_christ
-"70 - Mason Graham & 73 - Denzel Ward & 74 - Grant Delpit, Cleveland Browns",1,OPEN,
-"101 - Sam LaPorta, Detroit Lions",1,OPEN,
-"399 - Antonio Williams (RC), Washington Commanders",1,OPEN,
-"87 - RJ Harvey, Denver Broncos",1,OPEN,
-"372 - Malachi Fields (RC), New York Giants",1,OPEN,
-"380 - Cole Payton (RC), Philadelphia Eagles",1,OPEN,
 "382 - Eli Stowers (RC), Philadelphia Eagles",1,OPEN,
+"104 - Brian Branch, Detroit Lions",12,SOLD,685media
+"117 - Woody Marks, Houston Texans",34,SOLD,hustlenflowmane
+"118 - Nico Collins, Houston Texans",25,SOLD,sportsop247
+"129 - Josh Downs, Indianapolis Colts",10,SOLD,sportsop247
+"208 - Christian Gonzalez, New England Patriots",15,SOLD,blackravens21
+"367 - Eli Raridon (RC), New England Patriots",17,SOLD,ryansul14188
+"229 - Braelon Allen, New York Jets",15,SOLD,benito1313
+"242 - Jalen Carter, Philadelphia Eagles",15,SOLD,houseorandom
+"243 - Jihaad Campbell, Philadelphia Eagles",11,SOLD,coreymo541
+"262 - Nick Bosa, San Francisco 49ers",13,SOLD,sportsop247
+"263 - Fred Warner, San Francisco 49ers",61,SOLD,blackravens21
+"268 - Cooper Kupp, Seattle Seahawks",21,SOLD,sportsop247
+"272 - Nick Emmanwori, Seattle Seahawks",14,SOLD,sportsop247
+"295 - Terry McLaurin, Washington Commanders",12,SOLD,nd19842nd
+"304 - Zachariah Branch (RC), Atlanta Falcons",10,SOLD,2shanezzz
+"5 - Michael Wilson, Arizona Cardinals",11,SOLD,benito1313
+"76 - Javonte Williams, Dallas Cowboys",15,SOLD,dlclegacytrading
+"310 - Skyler Bell (RC), Buffalo Bills",21,SOLD,depgaryryan
+"395 - Nick Singleton (RC), Tennessee Titans",34,SOLD,ryansul14188
+"61 - Andrei Iosivas, Cincinnati Bengals",14,SOLD,nd19842nd
+"70 - Mason Graham & 73 - Denzel Ward & 74 - Grant Delpit, Cleveland Browns",17,SOLD,coreymo541
+"101 - Sam LaPorta, Detroit Lions",27,SOLD,blackravens21
+"399 - Antonio Williams (RC), Washington Commanders",33,SOLD,hals2026
+"87 - RJ Harvey, Denver Broncos",20,SOLD,montylover
+"372 - Malachi Fields (RC), New York Giants",53,SOLD,flawlessflips
+"380 - Cole Payton (RC), Philadelphia Eagles",11,SOLD,benito1313

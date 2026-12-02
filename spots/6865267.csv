@@ -1,39 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,1,OPEN,
-Atlanta Falcons,1,OPEN,
-Baltimore Ravens,1,OPEN,
-Buffalo Bills,1,OPEN,
-Carolina Panthers,1,OPEN,
-Chicago Bears,1,OPEN,
-Cincinnati Bengals,1,OPEN,
-Cleveland Browns,1,OPEN,
-Dallas Cowboys,1,OPEN,
-Denver Broncos,1,OPEN,
-Detroit Lions,1,OPEN,
-Green Bay Packers,1,OPEN,
-Houston Texans,1,OPEN,
-Indianapolis Colts,1,OPEN,
-Jacksonville Jaguars,1,OPEN,
-Kansas City Chiefs,1,OPEN,
-Las Vegas Raiders,1,OPEN,
-Los Angeles Chargers,1,OPEN,
-Los Angeles Rams,1,OPEN,
-Miami Dolphins,1,OPEN,
-Minnesota Vikings,1,OPEN,
-New England Patriots,1,OPEN,
-New Orleans Saints,1,OPEN,
-New York Giants,1,OPEN,
-New York Jets,1,OPEN,
-Philadelphia Eagles,1,OPEN,
-Pittsburgh Steelers,1,OPEN,
-San Francisco 49ers,1,OPEN,
-Seattle Seahawks,1,OPEN,
-Tampa Bay Buccaneers,1,OPEN,
-Tennessee Titans,1,OPEN,
-Washington Commanders,1,OPEN,
-PAC-12 (COLLEGE),1,OPEN,
-SEC (COLLEGE),1,OPEN,
-G6 (COLLEGE),1,OPEN,
-BIG 12 (COLLEGE),1,OPEN,
-ACC (COLLEGE),1,OPEN,
-BIG TEN (COLLEGE),1,OPEN,
+Arizona Cardinals,7,SOLD,ter_stenz1
+Atlanta Falcons,2,SOLD,bighoffes80
+Baltimore Ravens,2,SOLD,murmel74
+Buffalo Bills,5,SOLD,bighoffes80
+Carolina Panthers,3,SOLD,rayleigh_j_b
+Chicago Bears,11,SOLD,ldocards
+Cincinnati Bengals,4,SOLD,embrob62007
+Cleveland Browns,3,SOLD,bighoffes80
+Dallas Cowboys,8,SOLD,murmel74
+Denver Broncos,3,SOLD,bayerndjango
+Detroit Lions,0,SOLD,carbau79
+Green Bay Packers,4,SOLD,embrob62007
+Houston Texans,0,SOLD,phca
+Indianapolis Colts,3,SOLD,carbau79
+Jacksonville Jaguars,4,SOLD,murmel74
+Kansas City Chiefs,5,SOLD,toppscards2025
+Las Vegas Raiders,8,SOLD,ldocards
+Los Angeles Chargers,4,SOLD,murmel74
+Los Angeles Rams,6,SOLD,bighitchris1
+Miami Dolphins,4,SOLD,bayerndjango
+Minnesota Vikings,6,SOLD,enso_hamburg
+New England Patriots,6,SOLD,87hollywood87
+New Orleans Saints,3,SOLD,finstephan
+New York Giants,8,SOLD,ter_stenz1
+New York Jets,4,SOLD,niklaspro
+Philadelphia Eagles,4,SOLD,bighoffes80
+Pittsburgh Steelers,5,SOLD,darkmachinereloaded
+San Francisco 49ers,5,SOLD,rayleigh_j_b
+Seattle Seahawks,4,SOLD,bayerndjango
+Tampa Bay Buccaneers,0,SOLD,rayleigh_j_b
+Tennessee Titans,6,SOLD,bayerndjango
+Washington Commanders,2,SOLD,ldocards
+PAC-12 (COLLEGE),12,SOLD,ldocards
+SEC (COLLEGE),29,SOLD,popstephan
+G6 (COLLEGE),10,SOLD,bighoffes80
+BIG 12 (COLLEGE),19,SOLD,bayerndjango
+ACC (COLLEGE),14,SOLD,carstencollectz
+BIG TEN (COLLEGE),16,SOLD,bighoffes80

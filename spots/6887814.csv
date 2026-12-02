@@ -1,74 +1,74 @@
 spot,price,state,buyer
-1. FC Heidenheim 1846,,OPEN,
-1. FC Kaiserslautern,,OPEN,
-1. FC Köln - Said El Mala,,OPEN,
-1. FC Köln - Others,,OPEN,
-1. FC Magdeburg,,OPEN,
-1. FC Nürnberg,,OPEN,
-1. FC Union Berlin,,OPEN,
-1. FSV Mainz 05,,OPEN,
-Bayer 04 Leverkusen - Christian Kofane / Eliesse Ben Seghir / Kerim Alajbegović,,OPEN,
-Bayer 04 Leverkusen - Florian Wirtz / Dimitar Berbatov,,OPEN,
-Bayer 04 Leverkusen - Ibrahim Maza,,OPEN,
-Bayer 04 Leverkusen - Kennet Eichhorn (RC),,OPEN,
-Bayer 04 Leverkusen - Montrell Culbreath (RC),,OPEN,
-Bayer 04 Leverkusen - Others,,OPEN,
-Borussia Dortmund - Erling Haaland,,OPEN,
-Borussia Dortmund - Jobe Bellingham,,OPEN,
-Borussia Dortmund - Justin Lerma (RC),,OPEN,
-Borussia Dortmund - Kauã Prates (RC),,OPEN,
-Borussia Dortmund - Luca Reggiani (RC),,OPEN,
-Borussia Dortmund - Mathis Albert (RC),,OPEN,
-Borussia Dortmund - Others,,OPEN,
-Borussia Dortmund - Samuele Inácio (RC),,OPEN,
-Borussia Mönchengladbach - Hugo Bolin (RC),,OPEN,
-Borussia Mönchengladbach - Others,,OPEN,
-Borussia Mönchengladbach - Wael Mohya,,OPEN,
-DSC Arminia Bielefeld,,OPEN,
-Eintracht Braunschweig,,OPEN,
-Eintracht Frankfurt - Can Uzun,,OPEN,
-Eintracht Frankfurt - Jean-Matteo Bahoya,,OPEN,
-Eintracht Frankfurt - Keita Kosugi / Love Arrhov / Marvin Dills (RC's),,OPEN,
-Eintracht Frankfurt - Others,,OPEN,
-FC Augsburg - Others,,OPEN,
-FC Augsburg - Anton Kade (RC),,OPEN,
-FC Bayern München - Arjen Robben,,OPEN,
-FC Bayern München - Cassiano Kiala / Maycon Cardozo / David Santos Daiber (RC's),,OPEN,
-FC Bayern München - Franz Beckenbauer / Oliver Kahn / Dietmar Hamann,,OPEN,
-FC Bayern München - Harry Kane,,OPEN,
-FC Bayern München - Jamal Musiala,,OPEN,
-FC Bayern München - Lennart Karl,,OPEN,
-FC Bayern München - Luis Díaz,,OPEN,
-FC Bayern München - Michael Olise,,OPEN,
-FC Bayern München - Others,,OPEN,
-FC Energie Cottbus,,OPEN,
-FC Schalke 04 - Mertcan Ayhan / Soufiane El-Faouzi (RC's),,OPEN,
-FC Schalke 04 - Others,,OPEN,
-FC St. Pauli,,OPEN,
-Hamburger SV - Others,,OPEN,
-Hamburger SV - Otto Stange / Kofi Amoako (RC's),,OPEN,
-Hannover 96,,OPEN,
-Hertha BSC,,OPEN,
-Holstein Kiel,,OPEN,
-Karlsruher SC,,OPEN,
-RB Leipzig - Abdoul Koné / Ayodele Thomas (RC's),,OPEN,
-RB Leipzig - Antonio Nusa,,OPEN,
-RB Leipzig - Others,,OPEN,
-RB Leipzig - Samba Konaté (RC),,OPEN,
-RB Leipzig - Yan Diomande,,OPEN,
-SC Freiburg - Others,,OPEN,
-SC Freiburg - Vincenzo Grifo,,OPEN,
-SC Paderborn,,OPEN,
-SG Dynamo Dresden,,OPEN,
-SpVgg Greuther Fürth,,OPEN,
-SV Darmstadt 98,,OPEN,
-SV Elversberg - Francis Onyeka (RC),,OPEN,
-SV Elversberg - Others,,OPEN,
-SV Werder Bremen,,OPEN,
-TSG 1899 Hoffenheim - Fisnik Asllani,,OPEN,
-TSG 1899 Hoffenheim - Others,,OPEN,
-VfB Stuttgart,,OPEN,
-VfL Bochum 1848,,OPEN,
-VfL Osnabrück,,OPEN,
-VfL Wolfsburg,,OPEN,
-BULK,,OPEN,
+SV Elversberg - Francis Onyeka (RC),11,SOLD,zasoket
+FC Energie Cottbus,10,SOLD,faboom90
+Bayer 04 Leverkusen - Montrell Culbreath (RC),18,SOLD,leonwiss22
+Eintracht Frankfurt - Keita Kosugi / Love Arrhov / Marvin Dills (RC's),17,SOLD,leonwiss22
+RB Leipzig - Yan Diomande,18,SOLD,luca23x
+VfL Osnabrück,20,SOLD,flyo86
+Karlsruher SC,21,SOLD,flyo86
+RB Leipzig - Samba Konaté (RC),22,SOLD,dejanjug
+BULK,21,SOLD,flyo86
+Borussia Dortmund - Mathis Albert (RC),21,SOLD,flyo86
+1. FC Magdeburg,22,SOLD,leonwiss22
+Hertha BSC,20,SOLD,cgnlax
+Borussia Dortmund - Samuele Inácio (RC),17,SOLD,dejanjug
+SC Paderborn,20,SOLD,dejanjug
+Borussia Dortmund - Kauã Prates (RC),20,SOLD,dejanjug
+Bayer 04 Leverkusen - Florian Wirtz / Dimitar Berbatov,20,SOLD,dejanjug
+TSG 1899 Hoffenheim - Others,20,SOLD,michaelkoc01361
+Bayer 04 Leverkusen - Christian Kofane / Eliesse Ben Seghir / Kerim Alajbegović,19,SOLD,curling73
+Holstein Kiel,20,SOLD,michaelkoc01361
+1. FC Union Berlin,20,SOLD,michaelkoc01361
+Borussia Dortmund - Luca Reggiani (RC),20,SOLD,michaelkoc01361
+Eintracht Frankfurt - Others,19,SOLD,dejanjug
+Eintracht Frankfurt - Jean-Matteo Bahoya,21,SOLD,cgnlax
+FC Bayern München - Cassiano Kiala / Maycon Cardozo / David Santos Daiber (RC's),18,SOLD,nick_der_eine
+FC St. Pauli,21,SOLD,dejanjug
+VfL Bochum 1848,18,SOLD,bohosoccer
+Borussia Dortmund - Erling Haaland,18,SOLD,nick_der_eine
+Borussia Dortmund - Jobe Bellingham,20,SOLD,flagada_27
+Hannover 96,18,SOLD,reueric40118
+1. FC Köln - Others,26,SOLD,dejanjug
+FC Bayern München - Luis Díaz,18,SOLD,tikra91
+SpVgg Greuther Fürth,15,SOLD,tikra91
+Eintracht Frankfurt - Can Uzun,17,SOLD,mic12345678
+FC Bayern München - Lennart Karl,17,SOLD,bahli892
+FC Bayern München - Harry Kane,14,SOLD,chesterdesmond
+Hamburger SV - Otto Stange / Kofi Amoako (RC's),14,SOLD,lukazz_19
+SC Freiburg - Vincenzo Grifo,14,SOLD,leonwiss22
+FC Augsburg - Others,20,SOLD,haucki_498
+SV Elversberg - Others,19,SOLD,pettola
+Hamburger SV - Others,20,SOLD,haucki_498
+Bayer 04 Leverkusen - Ibrahim Maza,20,SOLD,bastianrs
+1. FC Köln - Said El Mala,18,SOLD,mic12345678
+FC Bayern München - Michael Olise,18,SOLD,isasil20405
+SV Werder Bremen,16,SOLD,cgnlax
+Bayer 04 Leverkusen - Kennet Eichhorn (RC),16,SOLD,matthias741
+1. FSV Mainz 05,13,SOLD,tobsencard
+Eintracht Braunschweig,13,SOLD,lukazz_19
+1. FC Nürnberg,14,SOLD,lukazz_19
+Borussia Mönchengladbach - Wael Mohya,15,SOLD,repnil
+TSG 1899 Hoffenheim - Fisnik Asllani,14,SOLD,nick_der_eine
+FC Bayern München - Others,14,SOLD,leonwiss22
+SV Darmstadt 98,14,SOLD,repnil
+1. FC Heidenheim 1846,14,SOLD,kevkut
+FC Bayern München - Franz Beckenbauer / Oliver Kahn / Dietmar Hamann,19,SOLD,kevkut
+Borussia Dortmund - Justin Lerma (RC),20,SOLD,pettola
+VfB Stuttgart,20,SOLD,reueric40118
+Borussia Mönchengladbach - Hugo Bolin (RC),14,SOLD,law_hendricks_reverse
+FC Schalke 04 - Others,18,SOLD,nick_der_eine
+SG Dynamo Dresden,20,SOLD,zasoket
+FC Augsburg - Anton Kade (RC),33,SOLD,packmac
+FC Bayern München - Arjen Robben,19,SOLD,manuel59294
+Borussia Mönchengladbach - Others,21,SOLD,curling73
+Bayer 04 Leverkusen - Others,22,SOLD,alzi09
+Borussia Dortmund - Others,20,SOLD,curling73
+RB Leipzig - Abdoul Koné / Ayodele Thomas (RC's),20,SOLD,curling73
+RB Leipzig - Antonio Nusa,20,SOLD,reueric40118
+RB Leipzig - Others,20,SOLD,alzi09
+SC Freiburg - Others,16,SOLD,matthias741
+FC Bayern München - Jamal Musiala,16,SOLD,emvy23
+DSC Arminia Bielefeld,10,SOLD,txm023
+VfL Wolfsburg,10,SOLD,alzi09
+1. FC Kaiserslautern,7,SOLD,alzi09
+FC Schalke 04 - Mertcan Ayhan / Soufiane El-Faouzi (RC's),12,SOLD,double__u

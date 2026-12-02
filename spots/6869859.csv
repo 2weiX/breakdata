@@ -1,33 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Detroit Lions,18,SOLD,guymac291298
+tb 1,18,SOLD,jonny_kelsey
+Chicago Bears,20,SOLD,guymac291298
+New York Jets,21,SOLD,guymac291298
+Philadelphia Eagles,20,SOLD,jonny_kelsey
+tb 2,20,SOLD,guymac291298
+TB 3,17,SOLD,guymac291298
+tb 4,17,SOLD,jamieful23972
+Tampa Bay Buccaneers,17,SOLD,jamieful23972
+tb 6,17,SOLD,mattyjones87
+Cincinnati Bengals,21,SOLD,guymac291298
+New York Giants,22,SOLD,guymac291298
+Baltimore Ravens,20,SOLD,twinbreaks_mike
+Denver Broncos,20,SOLD,bigmushroomhog
+Atlanta Falcons,21,SOLD,folben
+tb 5,21,SOLD,jamieful23972
+Las Vegas Raiders,26,SOLD,jamieful23972
+Houston Texans,22,SOLD,mattyjones87
+tb 8,18,SOLD,guymac291298
+Cleveland Browns,22,SOLD,guymac291298
+tb 9,20,SOLD,guymac291298
+tb 10,16,SOLD,guymac291298
+tb 12,18,SOLD,guymac291298
+New England Patriots,21,SOLD,liamgreig97
+Arizona Cardinals,21,SOLD,guymac291298
+Dallas Cowboys,22,SOLD,guymac291298
+Los Angeles Rams,22,SOLD,twinbreaks_mike
+Seattle Seahawks,21,SOLD,gridironbreaksuk
+Washington Commanders,16,SOLD,twinbreaks_mike
+Indianapolis Colts,21,SOLD,guymac291298
+Green Bay Packers,18,SOLD,twinbreaks_mike
+Jacksonville Jaguars,18,SOLD,cailanmurphy
+San Francisco 49ers,20,SOLD,guymac291298
+Kansas City Chiefs,21,SOLD,reumeister
+Pittsburgh Steelers,16,SOLD,primulasoftcheese
+Los Angeles Chargers,15,SOLD,twinbreaks_mike
+Miami Dolphins,17,SOLD,sainty123
+New Orleans Saints,13,SOLD,primulasoftcheese
+#39,13,SOLD,cailanmurphy
+Buffalo Bills,13,SOLD,pokerref
+Tennessee Titans,12,SOLD,twinbreaks_mike
+Minnesota Vikings,10,SOLD,pokerref
+Carolina Panthers,11,SOLD,reumeister
