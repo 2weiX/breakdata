@@ -41,7 +41,8 @@ take_eur, asks_eur, first_seen, spots_file, sha1, stream_uuid, description, stre
 | `wn_transaction_type` | `BUY_IT_NOW` 230, `AUCTION` 91 | use this; do not infer mechanic from price spread |
 | `wn_status` | `completed` 186, `breaking` 95, `filling` 39, `cancelled` 1 | per-unit statistics should require a sold-out board. `breaking` is sticky: boards sit in it long after the show ends, so it does not mean live. |
 | `wn_sold_spot_count` vs `wn_filled_break_spots` | differ on 37 breaks | filled includes spots that are not sold; use `sold` for market stats |
-| `boxes` | present on 233 of 321 | parsed from the title by the private repo's build chain. **Weakest column here** — it feeds every per-box number |
+| `boxes` | Inception: 283 of 377 priced | the count of boxes **of that product**, not of a mixer's whole pot. Parsed from title and description by `tools/parse_boxes.py`; see below |
+| `box_kind` | Hobby, FDI, Jumbo, Mega, Value, Blaster, Hanger, Fat Pack | the kind of **that product's** box |
 | `first_seen` | date | when this ledger first saw the board, *not* when Whatnot created it |
 | `sha1` | 12 hex | of the spot file; unchanged hash means unchanged board, skip without parsing |
 | `stream_uuid` | uuid | the show the board was found in. Captured since 13 Nov 2026, so blank on older boards |
