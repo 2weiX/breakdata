@@ -1,33 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,30,SOLD,edverkin
+Buffalo Bills,23,SOLD,chuckapp
+Carolina Panthers,10,SOLD,foofighters1
+Chicago Bears,9,SOLD,foofighters1
+Cincinnati Bengals,12,SOLD,chuckapp
+Dallas Cowboys,14,SOLD,foofighters1
+Denver Broncos,24,SOLD,foofighters1
+Green Bay Packers,15,SOLD,turboedcards
+Houston Texans,11,SOLD,chuckapp
+Jacksonville Jaguars,12,SOLD,foofighters1
+Kansas City Chiefs,10,SOLD,foofighters1
+Las Vegas Raiders,13,SOLD,foofighters1
+Los Angeles Rams,13,SOLD,foofighters1
+Miami Dolphins,22,SOLD,foofighters1
+New England Patriots,23,SOLD,foofighters1
+New Orleans Saints,12,SOLD,chuckapp
+New York Giants,12,SOLD,sparky_hammer
+New York Jets,24,SOLD,foofighters1
+Philadelphia Eagles,21,SOLD,lastpackmagic880
+San Francisco 49ers,24,SOLD,foofighters1
+Seattle Seahawks,16,SOLD,foofighters1
+Tampa Bay Buccaneers,26,SOLD,edverkin
+Tennessee Titans,13,SOLD,armandobro73029
+Washington Commanders,10,SOLD,chuckapp
+"Baltimore Ravens, Detroit Lions",23,SOLD,foofighters1
+"Atlanta Falcons, Cleveland Browns",24,SOLD,deetee1992
+"Los Angeles Chargers, Minnesota Vikings",18,SOLD,patpisca
+"Indianapolis Colts, Pittsburgh Steelers",19,SOLD,nateconk415

@@ -1,14 +1,14 @@
 spot,price,state,buyer
-NFC EAST,,OPEN,
-NFC NORTH,,OPEN,
-NFC SOUTH,,OPEN,
-NFC WEST,,OPEN,
-AFC NORTH,,OPEN,
-AFC SOUTH,,OPEN,
-AFC EAST,,OPEN,
-AFC WEST,,OPEN,
-NBA,,OPEN,
-Miscelaneous,,OPEN,
-Black Pandora,,OPEN,
-NFL Autos,,OPEN,
-MLB,,OPEN,
+NFC EAST,17,SOLD,matasavage
+NFC NORTH,16,SOLD,matasavage
+NFC SOUTH,16,SOLD,agriffith63
+NFC WEST,20,SOLD,agriffith63
+AFC NORTH,14,SOLD,matasavage
+AFC SOUTH,16,SOLD,agriffith63
+AFC EAST,20,SOLD,cashyou92293
+AFC WEST,22,SOLD,agriffith63
+NBA,20,SOLD,agriffith63
+Miscelaneous,20,SOLD,cashyou92293
+Black Pandora,21,SOLD,agriffith63
+NFL Autos,22,SOLD,agriffith63
+MLB,13,SOLD,matasavage
