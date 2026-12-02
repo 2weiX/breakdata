@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+Baltimore Ravens,98,SOLD,gavman1904
+Buffalo Bills,16,SOLD,kings95835
+Chicago Bears,1,SOLD,incognit0
+Cincinnati Bengals,145,SOLD,greboo7484
+Cleveland Browns,220,SOLD,greboo7484
+Dallas Cowboys,99,SOLD,incognit0
+Denver Broncos,165,SOLD,tysonfuj
+Detroit Lions,177,SOLD,greboo7484
+Green Bay Packers,98,SOLD,oneputt4bird
+Indianapolis Colts,3,SOLD,mkruchten23
+Jacksonville Jaguars,55,SOLD,cflexster007
+Kansas City Chiefs,103,SOLD,szpitt100
+Los Angeles Chargers,127,SOLD,tysonfuj
+Los Angeles Rams,225,SOLD,greboo7484
+Minnesota Vikings,145,SOLD,tysonfuj
+New England Patriots,215,SOLD,greboo7484
+New Orleans Saints,103,SOLD,szpitt100
+New York Giants,236,SOLD,tysonfuj
+Philadelphia Eagles,99,SOLD,incognit0
+Pittsburgh Steelers,68,SOLD,oneputt4bird
+San Francisco 49ers,0,SOLD,kings95835
+Tennessee Titans,102,SOLD,szpitt100
+Washington Commanders,92,SOLD,lickhitty
+NIL,140,SOLD,greboo7484
+#4,221,SOLD,greboo7484
+#8,89,SOLD,greboo7484
+#9,140,SOLD,greboo7484
+#11,163,SOLD,tysonfuj
+#16,138,SOLD,incognit0
+#17,145,SOLD,greboo7484
+#18,145,SOLD,tysonfuj
+#23,106,SOLD,incognit0
+#26,91,SOLD,oneputt4bird
+#27,99,SOLD,kingbut31973
+#35,94,SOLD,gavman1904
+#36,104,SOLD,oneputt4bird
+"Arizona Cardinals, Carolina Panthers",61,SOLD,sergiocis
+"Atlanta Falcons, Miami Dolphins, New York Jets",66,SOLD,greboo7484
+"Las Vegas Raiders, Tampa Bay Buccaneers",80,SOLD,oneputt4bird
+"Houston Texans, Seattle Seahawks",62,SOLD,oneputt4bird

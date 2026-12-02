@@ -20,7 +20,7 @@ spot,price,state,buyer
 22. Boston College (Auto),24,SOLD,legend1114
 11. Northwestern (Auto),23,SOLD,chestnutpuck
 12. Ohio State (Auto),21,SOLD,chestnutpuck
-66. Texas Tech (Auto),15,SOLD,dbukovac
+66. Texas Tech (Auto),44,SOLD,bigjsports32
 14. Minnesota (Auto),8,SOLD,olas81
 87. Texas State (Auto),13,SOLD,emaztic
 16. Wisconsin (Auto),23,SOLD,jordanhon
@@ -31,4 +31,80 @@ spot,price,state,buyer
 "118. Tampa Bay Buccaneers (GPK, Anime, Auto, Spotlight)",15,SOLD,spudcoin
 "68. California (GPK, Anime, Auto, Crystallized, Etched in Glass, Spotlight)",16,SOLD,chestnutpuck
 93. Carolina Panthers (Auto),18,SOLD,adammorton3
-#33,1,OPEN,
+#22,15,SOLD,dbukovac
+62. San Diego State (Auto),9,SOLD,adammorton3
+47. Akron (Auto),21,SOLD,jgj1111
+101. Houston Texans (Auto),21,SOLD,jgj1111
+45. TCU (Auto),22,SOLD,jgj1111
+64. Marshall (Auto),24,SOLD,jgj1111
+"72. Miami (GPK, Auto, Etched in Glass, Spotlight)",25,SOLD,adammorton3
+61. Southern Miss (Auto),26,SOLD,just1once
+15. Purdue (Auto),18,SOLD,jgj1111
+48. New Mexico (Auto),25,SOLD,jgj1111
+53. Wyoming (Auto),19,SOLD,adammorton3
+24. Clemson (Auto),27,SOLD,jgj1111
+60. Tulsa (Auto),27,SOLD,adammorton3
+21. Louisville (Auto),27,SOLD,adammorton3
+96. Cleveland Browns (Auto),27,SOLD,adammorton3
+28. Pittsburgh (Auto),5,SOLD,dbukovac
+44. Kansas (Auto),9,SOLD,adammorton3
+"73. Michigan (Anime, Auto, Spotlight)",17,SOLD,jordanhon
+"94. Chicago Bears (Anime, Auto, Crystallized, Spotlight)",19,SOLD,connorfri00986
+#51,23,SOLD,billgol88051
+"80. Texas (GPK, Anime, Auto, Crystallized, Etched in Glass)",42,SOLD,502cardboard
+"105. Las Vegas Raiders (GPK, Anime, Auto, Crystallized, Etched in Glass, Spotlight)",24,SOLD,jasontur57554
+"113. New York Jets (Auto, Crystallized, Spotlight)",39,SOLD,502cardboard
+30. Virginia Tech (Auto),38,SOLD,ghetandgo
+33. Stanford (Auto),34,SOLD,adammorton3
+2. Florida (Auto),27,SOLD,nonamecardsla
+"92. Buffalo Bills (GPK, Anime, Auto, Crystallized, Etched in Glass, Spotlight)",32,SOLD,nonamecardsla
+98. Denver Broncos (Auto),42,SOLD,socalart31
+"112. New York Giants (GPK, Auto, Crystallized, Etched in Glass, Spotlight)",28,SOLD,jasontur57554
+55. Illinois (Auto),26,SOLD,adammorton3
+114. Philadelphia Eagles (Auto),17,SOLD,nonamecardsla
+13. Oregon (Auto),26,SOLD,leroyjenkins083
+32. SMU (Auto),28,SOLD,bdiddy419
+"104. Kansas City Chiefs (GPK, Anime, Auto, Crystallized, Etched in Glass, Spotlight)",34,SOLD,bdiddy419
+"67. BYU (Anime, Auto, Crystallized, Spotlight)",27,SOLD,bdiddy419
+54. Boise State (Auto),32,SOLD,bdiddy419
+25. Florida State (Auto),31,SOLD,adammorton3
+35. Baylor (Auto),33,SOLD,bdiddy419
+65. Western Kentucky (Auto),35,SOLD,jasontur57554
+6. Tennessee (Auto),11,SOLD,bdiddy419
+"75. Notre Dame (GPK, Anime, Auto, Crystallized, Etched in Glass, Spotlight)",25,SOLD,adammorton3
+108. Miami Dolphins (Auto),23,SOLD,leroyjenkins083
+3. Alabama (Auto),27,SOLD,antoniocs
+1. Auburn (Auto),21,SOLD,antoniocs
+49. Western Michigan (Auto),19,SOLD,jasontur57554
+"84. Washington (Anime, Auto, Crystallized, Etched in Glass, Spotlight)",25,SOLD,antoniocs
+31. Wake Forest (Auto),25,SOLD,antoniocs
+"107. Los Angeles Rams (Anime, Auto, Crystallized, Etched in Glass)",25,SOLD,antoniocs
+86. Fresno State (Auto),30,SOLD,adammorton3
+"116. San Francisco 49ers (Anime, Auto, Crystallized)",39,SOLD,502cardboard
+46. Iowa State (Auto),27,SOLD,tj_tic
+63. UConn (Auto),21,SOLD,bevbryan
+"109. Minnesota Vikings (Anime, Auto, Crystallized, Etched in Glass)",22,SOLD,tj_tic
+120. Washington Commanders (Auto),8,SOLD,bevbryan
+52. Louisiana (Auto),14,SOLD,bevbryan
+"91. Baltimore Ravens (Anime, Auto)",16,SOLD,bevbryan
+"99. Detroit Lions (Auto, Etched in Glass)",17,SOLD,antoniocs
+102. Indianapolis Colts (Auto),18,SOLD,antoniocs
+43. Arizona State (Auto),27,SOLD,jasontur57554
+"76. Oklahoma (Auto, Etched in Glass)",13,SOLD,bevbryan
+59. Syracuse (Auto),14,SOLD,adammorton3
+56. Charlotte (Auto),17,SOLD,adammorton3
+"106. Los Angeles Chargers (Auto, Etched in Glass)",19,SOLD,adammorton3
+8. Missouri (Auto),14,SOLD,nonamecardsla
+37. Houston (Auto),13,SOLD,bevbryan
+"51. Delaware (Auto), 119. Tennessee Titans (GPK, Anime, Auto, Etched in Glass, Spotlight)",44,SOLD,leroyjenkins083
+"38. Kansas State (Auto), 58. UNLV (Auto)",42,SOLD,adammorton3
+"117. Seattle Seahawks (Auto, Spotlight)",21,SOLD,jasontur57554
+"9. Iowa (Auto), 57. Jackson State (Retrofractor)",38,SOLD,tj_tic
+"23. Virginia (Auto), 36. Arizona (Auto), 89. Arizona Cardinals (Anime, Auto, Crystallized, Etched in Glass, Spotlight)",41,SOLD,adammorton3
+40. Utah (Auto),11,SOLD,zigzagzer0
+"34. Georgia Tech (Auto), 71. Kentucky (Auto, Crystallized, Etched in Glass, Spotlight)",20,SOLD,nonamecardsla
+"18. UCLA (Auto), 26. NC State (Auto), 42. Colorado (Auto)",42,SOLD,leroyjenkins083
+"5. Arkansas (Auto), 7. Georgia (Auto), 41. UCF (Auto)",27,SOLD,tj_tic
+"4. LSU (Auto), 19. Rutgers (Auto), 20. Nebraska (Auto), 83. Vanderbilt (GPK, Auto)",30,SOLD,tj_tic
+#108,31,SOLD,goobergator
+"29. North Carolina (Auto), 39. West Virginia (Auto), 85. Florida Atlantic (Auto), 90. Atlanta Falcons (Auto, Spotlight)",29,SOLD,tj_tic

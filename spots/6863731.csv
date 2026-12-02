@@ -1,33 +1,7 @@
 spot,price,state,buyer
-Arizona Cardinals,40,OPEN,
-Atlanta Falcons,20,OPEN,
-Baltimore Ravens,25,OPEN,
-Buffalo Bills,45,SOLD,billsmafia93_1
-Carolina Panthers,20,OPEN,
-Chicago Bears,40,OPEN,
+Buffalo Bills,60,OPEN,
 Cincinnati Bengals,55,OPEN,
-Cleveland Browns,40,OPEN,
-Dallas Cowboys,45,OPEN,
-Denver Broncos,35,OPEN,
-Detroit Lions,21,SOLD,strinity19
-Green Bay Packers,30,OPEN,
-Houston Texans,17,OPEN,
-Indianapolis Colts,17,OPEN,
-Jacksonville Jaguars,35,OPEN,
-Kansas City Chiefs,55,OPEN,
-Las Vegas Raiders,100,OPEN,
-Los Angeles Chargers,20,OPEN,
-Los Angeles Rams,50,OPEN,
-Miami Dolphins,25,OPEN,
-Minnesota Vikings,30,OPEN,
-New England Patriots,45,OPEN,
-New Orleans Saints,40,OPEN,
-New York Giants,60,OPEN,
-New York Jets,30,OPEN,
-Philadelphia Eagles,30,OPEN,
-Pittsburgh Steelers,35,OPEN,
-San Francisco 49ers,50,OPEN,
-Seattle Seahawks,40,OPEN,
-Tampa Bay Buccaneers,40,OPEN,
-Tennessee Titans,45,OPEN,
-Washington Commanders,30,OPEN,
+Detroit Lions,30,OPEN,
+#1,60,SOLD,billsmafia93_1
+#2,55,SOLD,geneoscollectibles
+#3,30,SOLD,strinity19

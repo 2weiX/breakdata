@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Misc,,OPEN,
+Arizona Cardinals,60,SOLD,mrfunkocardz
+Atlanta Falcons,15,SOLD,kohlercollectr
+Baltimore Ravens,66,SOLD,backyarddavid
+Buffalo Bills,45,SOLD,mrfunkocardz
+Carolina Panthers,69,SOLD,kohlercollectr
+Chicago Bears,58,SOLD,backyarddavid
+Cincinnati Bengals,70,SOLD,mrfunkocardz
+Cleveland Browns,65,SOLD,mrfunkocardz
+Dallas Cowboys,90,SOLD,mrfunkocardz
+Denver Broncos,53,SOLD,mrfunkocardz
+Detroit Lions,40,SOLD,csponable
+Green Bay Packers,57,SOLD,backyarddavid
+Houston Texans,20,SOLD,kdckid
+Indianapolis Colts,52,SOLD,mrfunkocardz
+Jacksonville Jaguars,21,SOLD,kohlercollectr
+Kansas City Chiefs,73,SOLD,ezmonkee012
+Las Vegas Raiders,71,SOLD,winstonpt
+Los Angeles Chargers,58,SOLD,backyarddavid
+Los Angeles Rams,76,SOLD,csponable
+Miami Dolphins,97,SOLD,mrfunkocardz
+Minnesota Vikings,54,SOLD,scuddmissle
+New England Patriots,240,SOLD,kohlercollectr
+New Orleans Saints,11,SOLD,csponable
+New York Giants,60,SOLD,mrfunkocardz
+New York Jets,11,SOLD,coltoncravens
+Philadelphia Eagles,58,SOLD,patricksoup
+Pittsburgh Steelers,76,SOLD,scuddmissle
+San Francisco 49ers,115,SOLD,backyarddavid
+Seattle Seahawks,64,SOLD,csponable
+Tampa Bay Buccaneers,70,SOLD,kohlercollectr
+Tennessee Titans,21,SOLD,titansfan612
+Washington Commanders,69,SOLD,csponable
+Misc,71,SOLD,ezmonkee012
+#6,56,SOLD,mrfunkocardz
+#10,58,SOLD,mrfunkocardz
+#12,58,SOLD,backyarddavid
+#14,59,SOLD,ezmonkee012
+#16,58,SOLD,ezmonkee012
+#21,70,SOLD,kohlercollectr
+#25,73,SOLD,mrfunkocardz
+#26,67,SOLD,csponable
+#30,48,SOLD,mrfunkocardz

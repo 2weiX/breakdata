@@ -1,38 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-BIG 12,,OPEN,
-Notre Dame/ Other,,OPEN,
-SEC,,OPEN,
-ACC,,OPEN,
-BIG 10,,OPEN,
+Arizona Cardinals,13,SOLD,urban_card_company
+Atlanta Falcons,20,SOLD,urban_card_company
+Baltimore Ravens,15,SOLD,g48419
+Buffalo Bills,16,SOLD,g48419
+Carolina Panthers,19,SOLD,1justme
+Chicago Bears,11,SOLD,g48419
+Cincinnati Bengals,10,SOLD,g48419
+Cleveland Browns,10,SOLD,rustyeast
+Dallas Cowboys,15,SOLD,whodey915
+Denver Broncos,10,SOLD,g48419
+Detroit Lions,15,SOLD,g48419
+Green Bay Packers,15,SOLD,g48419
+Houston Texans,7,SOLD,g48419
+Indianapolis Colts,15,SOLD,g48419
+Jacksonville Jaguars,11,SOLD,g48419
+Kansas City Chiefs,19,SOLD,g48419
+Las Vegas Raiders,14,SOLD,g48419
+Los Angeles Chargers,18,SOLD,druc1fer
+Los Angeles Rams,15,SOLD,g48419
+Miami Dolphins,17,SOLD,g48419
+Minnesota Vikings,11,SOLD,seanzer83
+New England Patriots,10,SOLD,ejacobs0611
+New Orleans Saints,15,SOLD,g48419
+New York Giants,18,SOLD,urban_card_company
+New York Jets,9,SOLD,seanzer83
+Philadelphia Eagles,9,SOLD,seanzer83
+Pittsburgh Steelers,13,SOLD,urban_card_company
+San Francisco 49ers,16,SOLD,g48419
+Seattle Seahawks,8,SOLD,reigncardcollecting253
+Tampa Bay Buccaneers,13,SOLD,urban_card_company
+Tennessee Titans,12,SOLD,g48419
+Washington Commanders,10,SOLD,g48419
+BIG 12,21,SOLD,urban_card_company
+Notre Dame/ Other,13,SOLD,urban_card_company
+SEC,16,SOLD,1justme
+ACC,13,SOLD,g48419
+BIG 10,15,SOLD,urban_card_company

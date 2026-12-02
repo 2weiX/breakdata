@@ -1,37 +1,35 @@
 spot,price,state,buyer
-Cardinals/Suns/Diamondbacks  ,,OPEN,
-Falcons/Hawks/Braves   ,,OPEN,
-Ravens/Kings/Orioles ,,OPEN,
-ills/Raptors/Blue Jays ,,OPEN,
-Panthers/Hornets  ,,OPEN,
-Bears/Bulls/Cubs  ,,OPEN,
-Bengals/Reds ,,OPEN,
-Browns/Cavaliers/Guardians ,,OPEN,
-Cowboys/Mavericks/Rangers    ,,OPEN,
-Broncos/Nuggets/Rockies,,OPEN,
-Lions/Pistons/Tigers   ,,OPEN,
-Packers/Bucks/Brewers    ,,OPEN,
-Texans/Rockets/Astros  ,,OPEN,
-Colts/Pacers/White Sox  ,,OPEN,
-Jaguars/Padres ,,OPEN,
-Chiefs/Thunder/Royals  ,,OPEN,
-Raiders/Jazz/Athletics  ,,OPEN,
-Chargers/Clippers/Dodgers ,,OPEN,
-Rams/Lakers/Angels  ,,OPEN,
-Dolphins/Heat/Marlins ,,OPEN,
-Vikings/Timberwolves/Twins ,,OPEN,
-Patriots/Celtics/Red Sox   ,,OPEN,
-Saints/Pelicans ,,OPEN,
-Giants/Knicks/Yankees,,OPEN,
-Jets/Nets/Mets ,,OPEN,
-Eagles/76ers/Phillies      ,,OPEN,
-Steelers/Spurs/Pirates ,,OPEN,
-49ers/Warriors/Giants ,,OPEN,
-Seahawks/Trail Blazers/Mariners ,,OPEN,
-Buccaneers/Magic/Rays  ,,OPEN,
-Titans/Grizzlies/Cardinals ,,OPEN,
-Commanders/Wizards/Nationals,,OPEN,
-MISC    ,,OPEN,
-P1,,OPEN,
-P2,,OPEN,
-P3,,OPEN,
+Cardinals/Suns/Diamondbacks  ,10,SOLD,eddieg86
+Falcons/Hawks/Braves   ,8,SOLD,traviss44
+Ravens/Kings/Orioles ,3,SOLD,ericvan05188
+ills/Raptors/Blue Jays ,3,SOLD,fatherbear336
+Panthers/Hornets  ,7,SOLD,tylerspa23324
+Bengals/Reds ,5,SOLD,ericvan05188
+Cowboys/Mavericks/Rangers    ,1,SOLD,nocturnuspwf
+Broncos/Nuggets/Rockies,4,SOLD,traviss44
+Lions/Pistons/Tigers   ,5,SOLD,fatherbear336
+Packers/Bucks/Brewers    ,1,SOLD,nocturnuspwf
+Texans/Rockets/Astros  ,5,SOLD,ericvan05188
+Colts/Pacers/White Sox  ,1,SOLD,nocturnuspwf
+Jaguars/Padres ,1,SOLD,nocturnuspwf
+Chiefs/Thunder/Royals  ,8,SOLD,traviss44
+Raiders/Jazz/Athletics  ,1,SOLD,nocturnuspwf
+Chargers/Clippers/Dodgers ,1,SOLD,ericvan05188
+Rams/Lakers/Angels  ,6,SOLD,nocturnuspwf
+Dolphins/Heat/Marlins ,3,SOLD,ericvan05188
+Vikings/Timberwolves/Twins ,9,SOLD,traviss44
+Patriots/Celtics/Red Sox   ,8,SOLD,tylerspa23324
+Saints/Pelicans ,6,SOLD,michaelmen91029
+Giants/Knicks/Yankees,10,SOLD,traviss44
+Jets/Nets/Mets ,5,SOLD,fatherbear336
+Eagles/76ers/Phillies      ,1,SOLD,nocturnuspwf
+Steelers/Spurs/Pirates ,8,SOLD,eddieg86
+Seahawks/Trail Blazers/Mariners ,6,SOLD,fatherbear336
+Buccaneers/Magic/Rays  ,5,SOLD,nocturnuspwf
+Titans/Grizzlies/Cardinals ,6,SOLD,tylerspa23324
+MISC    ,11,SOLD,ericvan05188
+P1,4,SOLD,fatherbear336
+P2,1,SOLD,nocturnuspwf
+P3,3,SOLD,ericvan05188
+"Bears/Bulls/Cubs  , Commanders/Wizards/Nationals",17,SOLD,traviss44
+"Browns/Cavaliers/Guardians , 49ers/Warriors/Giants ",14,SOLD,ericvan05188
