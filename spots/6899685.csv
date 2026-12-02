@@ -1,96 +1,293 @@
 spot,price,state,buyer
-Tom Brady,11,SOLD,jeffbel24091
-Fernando Mendoza,8,SOLD,natedogg123321
-Josh Allen,5,SOLD,lao666
-Caleb Williams,13,SOLD,montymont7795
-Cam Ward,10,SOLD,gengargang
-Lamar Jackson,10,SOLD,russty0311
-Carson Beck,7,SOLD,initiativewon
 Bo Nix,11,SOLD,gengargang
-Jaxson Dart,4,SOLD,smon20
-Kenny Minchey,8,SOLD,lao666
-Matthew Stafford,42,SOLD,montymont7795
-Christian McCaffrey,3,SOLD,smon20
-Jaxon Smith-Njigba,9,SOLD,lao666
-Jordyn Tyson,13,SOLD,gengargang
-Tetairoa McMillan,4,SOLD,crenny_cards
-Josh Cameron,7,SOLD,traviss44
-Josh Jacobs,8,SOLD,meech69
-Joshua Karty / Joshua Moore,10,SOLD,montymont7795
-Kaelon Black,8,SOLD,russty0311
-Katin Houser / Kayshon Boutte,4,SOLD,babalongoggles
-Kaytron Allen,1,SOLD,initiativewon
-Kenneth Gainwell / Kenneth Grant,7,SOLD,shawnsshare420
-Kenny Clark / Kevin Riley,6,SOLD,russty0311
-Khalil Shakir / Khobie Martin,10,SOLD,russty0311
-Kirk Cousins,10,SOLD,gengargang
-Kris Jenkins / Kwazi Gilmer,9,SOLD,derickhedge02
-Kurt Warner,4,SOLD,montymont7795
-Kyle Hamilton,9,SOLD,montymont7795
-Kyler Murray,5,SOLD,babalongoggles
-Ladd McConkey,10,SOLD,yellowcoinl_l_c_
-LeSean McCoy,6,SOLD,smack_yo_self
-London Humphreys / Lotzeir Brooks,9,SOLD,lao666
-Lukas Van Ness / Luke Kuechly,10,SOLD,montymont7795
-Malachi Fields,5,SOLD,babalongoggles
-MarShawn Lloyd / Marvin Mims Jr.,4,SOLD,babalongoggles
-Marvis Parrish / Mason Graham,5,SOLD,russty0311
-Mason Heintschel / Mason Mini,13,SOLD,jeffbel24091
-Mason Taylor,8,SOLD,meech69
-Maurice Jones-Drew,5,SOLD,lao666
-Max Iheanachor / Micah Ford,9,SOLD,yellowcoinl_l_c_
-Michael Irvin,4,SOLD,ackcards
-Mike Sainristil / Mike Singletary,23,SOLD,gengargang
-Mikey Matthews / Minkah Fitzpatrick,13,SOLD,jeffbel24091
-Monroe Freeling,1,SOLD,russty0311
-Nakobe Dean / Nate Wiggins,5,SOLD,babalongoggles
-Nate Boerkircher,11,SOLD,yellowcoinl_l_c_
-Nolan James Jr. / Olamide Zaccheaus,7,SOLD,gengargang
-Omarion Hampton,5,SOLD,initiativewon
+Tom Brady,11,SOLD,jeffbel24091
 Seth McGowan,10,SOLD,jordyjordi
+Jordyn Tyson,13,SOLD,gengargang
+Caleb Williams,13,SOLD,montymont7795
+Mikey Matthews / Minkah Fitzpatrick,13,SOLD,jeffbel24091
+Mason Heintschel / Mason Mini,13,SOLD,jeffbel24091
+Kyle Hamilton,9,SOLD,montymont7795
 Steve Young,15,SOLD,gengargang
+Lamar Jackson,10,SOLD,russty0311
 Terrell Suggs,14,SOLD,gengargang
 Walter Payton,9,SOLD,russty0311
 Trevor Etienne,8,SOLD,gengargang
 Xavier Legette,10,SOLD,gengargang
+Lukas Van Ness / Luke Kuechly,10,SOLD,montymont7795
 Tyjae Spears,10,SOLD,gengargang
+Mason Taylor,8,SOLD,meech69
 Tre Tucker,8,SOLD,slone5
+London Humphreys / Lotzeir Brooks,9,SOLD,lao666
+Max Iheanachor / Micah Ford,9,SOLD,yellowcoinl_l_c_
+Nolan James Jr. / Olamide Zaccheaus,7,SOLD,gengargang
+Nate Boerkircher,11,SOLD,yellowcoinl_l_c_
+Ladd McConkey,10,SOLD,yellowcoinl_l_c_
 Tyquan Thornton,10,SOLD,gengargang
 Tucker Kraft,10,SOLD,russty0311
+Joshua Karty / Joshua Moore,10,SOLD,montymont7795
 #27,11,SOLD,apexgod141
 Talanoa Hufanga,11,SOLD,gengargang
 Von Miller,9,SOLD,yellowcoinl_l_c_
 Taylen Green,11,SOLD,gengargang
 Spencer Rattler,10,SOLD,montymont7795
+Jaxon Smith-Njigba,9,SOLD,lao666
 Wayne Knight,9,SOLD,russty0311
+Kirk Cousins,10,SOLD,gengargang
+Kris Jenkins / Kwazi Gilmer,9,SOLD,derickhedge02
 Xavier McKinney,9,SOLD,montymont7795
+Josh Jacobs,8,SOLD,meech69
 Ricky Pearsall,11,SOLD,gengargang
 Tyrone Tracy Jr.,6,SOLD,slone5
 Rashee Rice,9,SOLD,montymont7795
+Kenny Clark / Kevin Riley,6,SOLD,russty0311
 Will Levis,6,SOLD,montymont7795
+Michael Irvin,4,SOLD,ackcards
+Mike Sainristil / Mike Singletary,23,SOLD,gengargang
 Tommy Tremble,22,SOLD,montymont7795
+Matthew Stafford,42,SOLD,montymont7795
 Roger Craig,6,SOLD,gengargang
+Cam Ward,10,SOLD,gengargang
+Khalil Shakir / Khobie Martin,10,SOLD,russty0311
+Christian McCaffrey,3,SOLD,smon20
 Tez Johnson,7,SOLD,lao666
 Rodney Tisdale Jr.,8,SOLD,lao666
 Zay Flowers,8,SOLD,lao666
+Kenny Minchey,8,SOLD,lao666
+Kaelon Black,8,SOLD,russty0311
+Fernando Mendoza,8,SOLD,natedogg123321
 Tre Brown III,7,SOLD,lao666
+Josh Allen,5,SOLD,lao666
 Shedeur Sanders,1,SOLD,smon20
+Josh Cameron,7,SOLD,traviss44
+Kurt Warner,4,SOLD,montymont7795
 Vince Young,5,SOLD,mheki26
+Jaxson Dart,4,SOLD,smon20
+Marvis Parrish / Mason Graham,5,SOLD,russty0311
+Kenneth Gainwell / Kenneth Grant,7,SOLD,shawnsshare420
 Troy Polamalu,6,SOLD,montymont7795
 Will Lee III,5,SOLD,initiativewon
 Waymond Jordan,8,SOLD,montymont7795
 Re'Shaun Sanford,7,SOLD,russty0311
 Trent Williams,6,SOLD,initiativewon
 #71,9,SOLD,shawnsshare420
+Maurice Jones-Drew,5,SOLD,lao666
 Robert Spillane,6,SOLD,montymont7795
 Will Shipley,7,SOLD,montymont7795
 Terrell Anderson,5,SOLD,lao666
+Carson Beck,7,SOLD,initiativewon
+Monroe Freeling,1,SOLD,russty0311
+Kaytron Allen,1,SOLD,initiativewon
 T.J. Watt,5,SOLD,smon20
+Nakobe Dean / Nate Wiggins,5,SOLD,babalongoggles
 TreVeyon Henderson,5,SOLD,babalongoggles
+Kyler Murray,5,SOLD,babalongoggles
 Xavier Worthy,6,SOLD,smon20
+Omarion Hampton,5,SOLD,initiativewon
 Tyreek Hill,5,SOLD,smon20
+Malachi Fields,5,SOLD,babalongoggles
+LeSean McCoy,6,SOLD,smack_yo_self
 Reggie Virgil,6,SOLD,smack_yo_self
 Travis Etienne Jr.,4,SOLD,mheki26
+Tetairoa McMillan,4,SOLD,crenny_cards
+MarShawn Lloyd / Marvin Mims Jr.,4,SOLD,babalongoggles
 Ty Law,4,SOLD,initiativewon
+Katin Houser / Kayshon Boutte,4,SOLD,babalongoggles
 Spencer Fano,4,SOLD,russty0311
-#95,4,SOLD,babalongoggles
+Mike Evans,4,SOLD,babalongoggles
+King Miller / Kirby Vorhees,4,SOLD,initiativewon
+Keenan Allen,4,SOLD,russty0311
+Leonard Moore / LeRoy Butler,4,SOLD,babalongoggles
+Michael Penix Jr.,2,SOLD,crenny_cards
+Travis Kelce,4,SOLD,smon20
+Luke McCaffrey / Luke Musgrave,3,SOLD,babalongoggles
+Kyri Shoels / Laiatu Latu,4,SOLD,initiativewon
+Sauce Gardner,3,SOLD,pdxripper
+Sonny Styles,4,SOLD,russty0311
+Skyler Bell,5,SOLD,montymont7795
+Joe Burrow,5,SOLD,natedogg123321
+William Perry,2,SOLD,pdxripper
+Malik Nabers,4,SOLD,pdxripper
+Michael Pittman Jr.,2,SOLD,smon20
+Tank Bigsby,4,SOLD,montymont7795
+Jayden Maiava,2,SOLD,kennygscardz_gurrkenny
+Omar Cooper Jr.,3,SOLD,smon20
+Reed Blankenship,3,SOLD,knucklepuck37
+Kamari Lassiter / Kamario Taylor,5,SOLD,russty0311
+Tyson Bagent,6,SOLD,subzer013
+Kyle Pitts,6,SOLD,teles77
+Will Howard,6,SOLD,subzer013
+T'Vondre Sweat,6,SOLD,subzer013
+Teitum Tuioti,7,SOLD,knucklepuck37
+Zach Allen,4,SOLD,subzer013
+Tory Blaylock,6,SOLD,subzer013
+Rhamondre Stevenson,6,SOLD,subzer013
+Carnell Tate,6,SOLD,subzer013
+Taysom Hill,5,SOLD,kennygscardz_gurrkenny
+Malachi Lawrence,5,SOLD,knucklepuck37
+Tiger Bachmeier,6,SOLD,subzer013
+Terrance Carter Jr.,5,SOLD,subzer013
+Drew Mestemaker,5,SOLD,kennygscardz_gurrkenny
+Sean Taylor,5,SOLD,montymont7795
+Kendrick Law / Kendrick Raphael,4,SOLD,babalongoggles
+Ryan Browne,5,SOLD,ackcards
+Kevin Winston Jr. / Keon Coleman,5,SOLD,knucklepuck37
+Marlin Klein,6,SOLD,stevenporfin
+Lee Hunter,6,SOLD,jeffbel24091
+Warren Sapp,6,SOLD,jeffbel24091
+Sire Gaines,6,SOLD,montymont7795
+Kyren Williams,4,SOLD,pdxripper
+Omarion Miller / Ozzie Newsome,6,SOLD,knucklepuck37
+Richard Sherman,3,SOLD,montymont7795
+T.J. Parker,4,SOLD,knucklepuck37
+Tre Harris III,4,SOLD,smon20
+Tony Boselli,4,SOLD,montymont7795
+Sammy Brown,3,SOLD,russty0311
+Steve Atwater,5,SOLD,montymont7795
+Sidney Stewart,5,SOLD,bezchristian
+Bear Bachmeier,4,SOLD,montymont7795
+Matthew Golden,4,SOLD,russty0311
+Tre Richardson,6,SOLD,bezchristian
+Rome Odunze,5,SOLD,bezchristian
+Ted Hurst,4,SOLD,knucklepuck37
+Will Reichard,6,SOLD,montymont7795
+Parker Livingstone / Parker Washington,6,SOLD,lao666
+Mike Washington Jr.,7,SOLD,montymont7795
+Mack Hollins / Makhi Hughes,3,SOLD,russty0311
+Rueben Bain Jr.,7,SOLD,montymont7795
+Will Johnson,4,SOLD,smon20
+Micahi Danzy / Michael Mayer,4,SOLD,lao666
+Sam Roush,5,SOLD,lao666
+Troy Aikman,4,SOLD,lao666
+Tony Pollard,4,SOLD,lao666
+Steve Largent,5,SOLD,montymont7795
+CJ Stroud,2,SOLD,smon20
+Michael Wilson,6,SOLD,mattpro18231
+Trey Hendrickson,2,SOLD,knucklepuck37
+Micah Parsons,6,SOLD,montymont7795
+Nick Marsh / Nick Minicucci,3,SOLD,ctro20
+Montez Sweat / Na'eem Abdul-Rahim Gladding,2,SOLD,smon20
+Russell Wilson,5,SOLD,lao666
+Mansoor Delane,5,SOLD,lao666
+Sutton Smith,6,SOLD,montymont7795
+Kyle Monangai,5,SOLD,lao666
+Vita Vea,4,SOLD,lao666
+Trent McDuffie,3,SOLD,lao666
+Khalil Mack,4,SOLD,lao666
+Maxx Crosby,4,SOLD,knucklepuck37
+Laremy Tunsil / Lawson Luckie,5,SOLD,russty0311
+Trey McBride,4,SOLD,ctro20
+Will Hammond,4,SOLD,knucklepuck37
+"Nick Singleton, Payton Wilson / Quay Walker",4,SOLD,reidsmi23780
+"LT Overton / Lucky Sutton, Zach Charbonnet",3,SOLD,ctro20
+"KK Smith / K'Lavon Chaisson, Tae Meadows",6,SOLD,montymont7795
+"Pat Freiermuth / Pat Tillman, Tacario Davis",7,SOLD,russty0311
+"Kenyon Sadiq, Sam LaPorta",7,SOLD,montymont7795
+"Oronde Gadsden, Xavier Watts",5,SOLD,knucklepuck37
+"Romello Height, Yhonzae Pierre",9,SOLD,russty0311
+"Scotty Fox Jr., Tony Gonzalez",5,SOLD,pdxripper
+Keyjuan Brown / Keylan Rutledge,4,SOLD,reidsmi23780
+Josh Downs / Josh Hines-Allen,5,SOLD,russty0311
+Ronde Barber,6,SOLD,lao666
+Kam Chancellor / Kamren Kinchens,4,SOLD,ctro20
+Kadyn Proctor,1,SOLD,trejaxon
+Ryan Niblett,5,SOLD,lao666
+Roquan Smith,5,SOLD,trejaxon
+Marcel Reed,3,SOLD,ctro20
+Caleb Downs,2,SOLD,mheki26
+Woody Marks,4,SOLD,russty0311
+Yannick Smith,4,SOLD,ctro20
+Josiah Trotter / Juelz Goff,5,SOLD,theliquidbreaker
+KJ Duff / KJ Jackson,7,SOLD,theliquidbreaker
+Rodney Fields Jr.,8,SOLD,khampho
+Turbo Richard,7,SOLD,theliquidbreaker
+Zavion Thomas,7,SOLD,theliquidbreaker
+Terrell Davis,6,SOLD,theliquidbreaker
+Kyle Juszczyk / Kyle Williams,6,SOLD,khampho
+T.J. Hockenson,6,SOLD,natedogg123321
+Ollie Gordon II,5,SOLD,ctro20
+Justin Joly,7,SOLD,khampho
+Malachi Hosley / Malcolm Smith,6,SOLD,lukemiller22
+Terry McLaurin,4,SOLD,ctro20
+Makai Lemon,3,SOLD,trejaxon
+Zahir Mathis,3,SOLD,trejaxon
+Quentin Johnston / Quenton Nelson,4,SOLD,khampho
+Wyatt Young,4,SOLD,trejaxon
+Luther Burden III,4,SOLD,lao666
+Marco Jones / Marist Liufau,4,SOLD,smon20
+Keldric Faulk,3,SOLD,pdxripper
+Tim Brown,3,SOLD,trejaxon
+Thurman Thomas,3,SOLD,smon20
+Kobie Turner / Kool-Aid McKinstry,3,SOLD,smon20
+Terrance Ferguson,2,SOLD,knucklepuck37
+Pat Surtain II,6,SOLD,traviss44
+Julian Neal / Junior Colson,3,SOLD,pdxripper
+Vicari Swain,3,SOLD,traviss44
+Malik Willis,2,SOLD,traviss44
+Quinshon Judkins,3,SOLD,traviss44
+Yamir Knight,3,SOLD,waugcards
+#227,4,SOLD,traviss44
+Puka Nacua,1,SOLD,dpulizzi20
+Tony Romo,1,SOLD,dpulizzi20
+Cade Klubnik,2,SOLD,dpulizzi20
+Savion Williams,2,SOLD,knucklepuck37
+Nik Bonitto / Nik McMillan,2,SOLD,ctro20
+Uchenna Nwosu,2,SOLD,ctro20
+Keith Abney II,2,SOLD,knucklepuck37
+Theo Johnson,3,SOLD,ctro20
+Travon Walker,1,SOLD,trejaxon
+Michael Turner / Mike Alstott,2,SOLD,ctro20
+Randy Moss,3,SOLD,lao666
+T.J. Moore,3,SOLD,lao666
+Nick Bolton / Nick Emmanwori,3,SOLD,pdxripper
+Peyton Manning,4,SOLD,dpulizzi20
+Tua Tagovailoa,2,SOLD,pdxripper
+Trey Benson,3,SOLD,lao666
+Rob Gronkowski,3,SOLD,lao666
+Tee Higgins,3,SOLD,pdxripper
+Marvin Harrison Jr.,3,SOLD,babalongoggles
+Olaivavega Ioane,2,SOLD,pdxripper
+Juwan Johnson / Kaden Shields-Dutton,2,SOLD,lao666
+Mark Andrews,2,SOLD,winston_wolf
+Riley Leonard,3,SOLD,lao666
+Ray Lewis,3,SOLD,winston_wolf
+Quinn Ewers,3,SOLD,trejaxon
+#253,3,SOLD,trejaxon
+Jadarian Price,3,SOLD,smon20
+KC Concepcion,2,SOLD,pdxripper
+Josh Hoover,2,SOLD,babalongoggles
+Kaden Wetjen / Kaelan Chudzinski,2,SOLD,pdxripper
+Rachaad White,2,SOLD,pdxripper
+Nico Collins,2,SOLD,winston_wolf
+Luke Schoonmaker / Lunch Winfield,2,SOLD,pdxripper
+TJ Abrams,2,SOLD,smon20
+Sterling Sharpe,2,SOLD,klarqueskards
+Zion Young,2,SOLD,smon20
+Michael Strahan,3,SOLD,winston_wolf
+Tre Spivey,2,SOLD,ackcards
+Kayden McDonald,2,SOLD,winston_wolf
+Sam Darnold,2,SOLD,knucklepuck37
+Larry Fitzgerald,2,SOLD,winston_wolf
+RJ Harvey,2,SOLD,winston_wolf
+Kenneth Walker III,2,SOLD,ackcards
+Rod Woodson,1,SOLD,ctro20
+Lawrence Taylor,3,SOLD,winston_wolf
+#273,3,SOLD,ogbobbymac
+Jared Goff,3,SOLD,lao666
+Kaleb Johnson,1,SOLD,ctro20
+Warren Moon,2,SOLD,nocturnuspwf
+Que'Sean Brown / Quinnen Williams,1,SOLD,nocturnuspwf
+Travis Hunter,2,SOLD,nocturnuspwf
+Tyler Guyton,2,SOLD,lifty2007
+Malik Washington / Mandrell Desir,2,SOLD,smon20
+Tyler Shough,2,SOLD,geejaygee
+Nick Bosa,3,SOLD,nocturnuspwf
+Tyler Warren,2,SOLD,lifty2007
+Will Anderson Jr.,2,SOLD,russty0311
+Victor Snow,1,SOLD,initiativewon
+Peter Woods,1,SOLD,lao666
+Zachariah Branch,1,SOLD,smon20
+Max Klare,1,SOLD,nocturnuspwf
+Roschon Johnson,1,SOLD,lao666
+Quinn Meinerz / Rashid Shaheed,1,SOLD,lao666
+Michael Vick,1,SOLD,lao666
+Rashod Bateman ,1,SOLD,lao666
