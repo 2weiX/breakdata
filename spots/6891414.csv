@@ -1,0 +1,38 @@
+spot,price,state,buyer
+Atlanta Falcons,105,SOLD,skunkstreet
+#2,110,SOLD,uniquefinds314
+#3,125,SOLD,prosciutto_
+Baltimore Ravens,125,SOLD,prosciutto_
+#5,135,SOLD,vegasmann
+New York Giants,130,SOLD,vegasmann
+Seattle Seahawks,135,SOLD,prosciutto_
+Cleveland Browns,130,SOLD,vegasmann
+Chicago Bears,145,SOLD,vegasmann
+Philadelphia Eagles,130,SOLD,vegasmann
+New England Patriots,137,SOLD,uniquefinds314
+Los Angeles Rams,120,SOLD,uniquefinds314
+Kansas City Chiefs,130,SOLD,uniquefinds314
+San Francisco 49ers,136,SOLD,prosciutto_
+Jacksonville Jaguars,75,SOLD,calmer_than_you_are
+Pittsburgh Steelers,90,SOLD,calmer_than_you_are
+Minnesota Vikings,141,SOLD,patoc15119
+#18,105,SOLD,uniquefinds314
+Denver Broncos,58,SOLD,patoc15119
+Cincinnati Bengals,110.2,SOLD,tantan86904
+Green Bay Packers,77,SOLD,willzcardzz
+Miami Dolphins,69,SOLD,argyleeaglecards11
+Los Angeles Chargers,63,SOLD,argyleeaglecards11
+Dallas Cowboys,57,SOLD,phill_mianis
+Houston Texans,30,SOLD,pantayoyo13
+Indianapolis Colts,23,SOLD,bagelscards2
+#27,34,SOLD,rudycardshopog
+Washington Commanders,40,SOLD,rudycardshopog
+MISC,34,SOLD,pantayoyo13
+Tampa Bay Buccaneers,31,SOLD,rudycardshopog
+New Orleans Saints,34,SOLD,pantayoyo13
+Tennessee Titans,24,SOLD,ja_hova_3p
+Detroit Lions,23,SOLD,phill_mianis
+Buffalo Bills,85,SOLD,calmer_than_you_are
+Carolina Panthers,1,SOLD,phill_mianis
+Las Vegas Raiders,5,SOLD,phill_mianis
+"Arizona Cardinals, New York Jets",3,SOLD,phill_mianis

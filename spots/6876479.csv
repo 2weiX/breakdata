@@ -1,48 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,99,OPEN,
-Atlanta Falcons,44,OPEN,
-Baltimore Ravens,64,OPEN,
-Carolina Panthers,44,OPEN,
+Arizona Cardinals,75,OPEN,
+Atlanta Falcons,30,OPEN,
+Baltimore Ravens,45,OPEN,
+"Carolina Panthers, Jaguars",60,SOLD,czip
 Chicago Bears,85,SOLD,nelclinton
-Cleveland Browns,64,OPEN,
+Cleveland Browns,45,OPEN,
 Dallas Cowboys (SOUTHERNBREAKERS),48,SOLD,southernbreakers
 Denver Broncos,45,SOLD,elprimotx
-Green Bay Packers,49,OPEN,
-Houston Texans,39,OPEN,
-Indianapolis Colts,39,OPEN,
-Jacksonville Jaguars,44,OPEN,
-Kansas City Chiefs,109,OPEN,
+Green Bay Packers,30,OPEN,
+Houston Texans,25,OPEN,
+Indianapolis Colts,30,OPEN,
+Kansas City Chiefs,109,SOLD,marine4lifeinco
 Las Vegas Raiders,199,SOLD,gooner82
-Los Angeles Chargers,44,OPEN,
-Los Angeles Rams,99,OPEN,
-Miami Dolphins,49,OPEN,
-Minnesota Vikings,59,OPEN,
-New Orleans Saints,69,OPEN,
+Los Angeles Chargers,30,OPEN,
+Los Angeles Rams,75,OPEN,
+Miami Dolphins,35,OPEN,
+Minnesota Vikings,44,OPEN,
+New Orleans Saints,50,OPEN,
 New York Jets,44,SOLD,maverick_breaks
-Philadelphia Eagles,64,OPEN,
+Philadelphia Eagles,45,OPEN,
 San Francisco 49ers,74,SOLD,scotka
 Seattle Seahawks,49,SOLD,sleeves2slabs
 Tampa Bay Buccaneers,75,SOLD,cahill1984
-Tennessee Titans,99,OPEN,
-BYU Cougars,59,OPEN,
-California Golden Bears,59,OPEN,
-Cincinnati Bearcats,29,OPEN,
-Indiana Hoosiers,59,OPEN,
-Kentucky Wildcats,34,OPEN,
-Miami Hurricanes,99,OPEN,
-Michigan Wolverines,59,OPEN,
+Tennessee Titans,75,OPEN,
+BYU Cougars,40,OPEN,
+California Golden Bears,40,OPEN,
+Cincinnati Bearcats,22,OPEN,
+Indiana Hoosiers,40,OPEN,
+Kentucky Wildcats,24,OPEN,
+Miami Hurricanes,75,OPEN,
+Michigan Wolverines,45,OPEN,
 Mississippi State Bulldogs,1,SOLD,tman15cards
-Notre Dame Fighting Irish,124,OPEN,
+Notre Dame Fighting Irish,90,OPEN,
 Oklahoma Sooners,39,OPEN,
-Oklahoma State Cowboys,99,OPEN,
-Ole Miss Rebels,69,OPEN,
-South Carolina Gamecocks,69,OPEN,
-Texas Longhorns,149,OPEN,
-Texas A&M Aggies,34,OPEN,
-USC Trojans,69,OPEN,
-Vanderbilt Commodores,49,OPEN,
-Washington Huskies,64,OPEN,
+Oklahoma State Cowboys,75,OPEN,
+Ole Miss Rebels,50,OPEN,
+South Carolina Gamecocks,50,OPEN,
+Texas Longhorns,100,SOLD,gooner82
+Texas A&M Aggies,25,OPEN,
+USC Trojans,50,OPEN,
+Vanderbilt Commodores,36,OPEN,
+Washington Huskies,45,OPEN,
 All Non Case Hit Teams (70 TEAMS),129,SOLD,codyc94
 New England Patriots,85,SOLD,glass_cannon
 STRINITY19,1,SOLD,strinity19
-Pittsburgh Steelers,48,OPEN,
+Pittsburgh Steelers,48,SOLD,allison_1318

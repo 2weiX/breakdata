@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+#1,133,SOLD,barndog_67
+#2,133,SOLD,barndog_67
+Pittsburgh Steelers,133,SOLD,barndog_67
+Cincinnati Bengals,125,SOLD,lickhitty
+Chicago Bears,133,SOLD,heyjoesportscards
+#6,125,SOLD,lickhitty
+Detroit Lions,126,SOLD,barndog_67
+Los Angeles Chargers,113,SOLD,heyjoesportscards
+Los Angeles Rams,121,SOLD,zeevang
+#10,113,SOLD,heyjoesportscards
+Miami Dolphins,116,SOLD,joshuabarton81
+Kansas City Chiefs,113,SOLD,ifyouskunkmeurg4y
+Philadelphia Eagles,110,SOLD,ifyouskunkmeurg4y
+#14,127,SOLD,rog56607
+Dallas Cowboys,130,SOLD,rog56607
+#16,130,SOLD,joshuabarton81
+Indianapolis Colts,116,SOLD,jason97732
+Atlanta Falcons,117,SOLD,jason97732
+#19,165,SOLD,dawgstyle
+Denver Broncos,128,SOLD,dawgstyle
+Green Bay Packers,115,SOLD,heep359
+#22,130,SOLD,heep359
+Las Vegas Raiders,120,SOLD,dawgstyle
+Minnesota Vikings,125,SOLD,dawgstyle
+New York Giants,120,SOLD,just4fun211
+#26,140,SOLD,1cesick
+Cleveland Browns,145,SOLD,zeevang
+Jacksonville Jaguars,145,SOLD,1cesick
+Washington Commanders,150,SOLD,billybobtheclown
+San Francisco 49ers,170,SOLD,zeevang
+Baltimore Ravens,165,SOLD,dawgstyle
+Buffalo Bills,165,SOLD,dawgstyle
+Miscellaneous,137,SOLD,dawgstyle
+#34,117,SOLD,just4fun211
+Tennessee Titans,62,SOLD,dawgstyle
+New England Patriots,64,SOLD,jason97732
+#37,49,SOLD,jason97732
+Tampa Bay Buccaneers,41,SOLD,heep359
+New Orleans Saints,51,SOLD,ifyouskunkmeurg4y
+Seattle Seahawks,50,SOLD,heep359
+New York Jets,47,SOLD,mjskradski
+Carolina Panthers,51,SOLD,mjskradski
+Arizona Cardinals,56,SOLD,ifyouskunkmeurg4y
+Houston Texans,59,SOLD,heep359
