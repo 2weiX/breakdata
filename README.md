@@ -62,3 +62,28 @@ is stale and nothing in the file says so.
 - No `reference/` or `bids/` yet; those are proposed, not built.
 
 Model, scripts and method live in a separate private repo.
+
+## `team_rollup.csv` — pick-your-player boards folded to team level
+
+A pick-your-player board never sells a team as one spot, so it contributes nothing to a
+per-team figure until its player spots are summed. This file does that summing for the
+Inception boards whose spots are team-prefixed (`Arizona Cardinals - Budda Baker`,
+`Arizona Cardinals: Carson Beck (RC) (8 Autos)`, `Arizona Cardinals - Others`).
+
+**It is derived, and the watch never writes it.** The watch may only touch `breaks.csv` and
+`spots/`, so nothing here is overwritten by an hourly run. The cost of that is staleness:
+when a board is re-pulled its spot file changes and these rows no longer describe it.
+
+| column | meaning |
+|---|---|
+| `break_id`, `team` | the key |
+| `eur_sold`, `spots_sold` | sum and count of that team's SOLD spots |
+| `eur_open`, `spots_open` | same for spots still open |
+| `teams_covered` | how many of the 32 teams have at least one sold spot on this board. **Only 32 means the board can carry a share-of-pot.** Anything less is a set of individual team observations |
+| `multi_team_spots` | sold spots naming more than one team (`Arizona Cardinals & Houston Oilers / Tennessee Titans`), skipped because the split is unknowable |
+| `unmatched_spots` | sold spots that did not start with a team name, skipped |
+| `src_sha1` | the `spots/<break_id>.csv` sha1 this row was built from. **If it no longer matches the live file, the row is stale** — rebuild rather than trust it |
+
+Boards whose spots are bare player names (`Rome Odunze`, `Zay Flowers`) are not in here.
+They need a player-to-team map, and 106 of the 115 are mixers carrying Chrome or Midnight
+alongside Inception, so a team total from them would not be an Inception price anyway.

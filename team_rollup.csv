@@ -1,0 +1,822 @@
+break_id,team,eur_sold,eur_open,spots_sold,spots_open,teams_covered,multi_team_spots,unmatched_spots,src_sha1
+5955532,Arizona Cardinals,151.0,0.0,7,0,32,0,2,0d057ffefbb7
+5955532,Atlanta Falcons,43.8,0.0,6,0,32,0,2,0d057ffefbb7
+5955532,Baltimore Ravens,112.0,0.0,9,0,32,0,2,0d057ffefbb7
+5955532,Buffalo Bills,71.0,0.0,7,0,32,0,2,0d057ffefbb7
+5955532,Carolina Panthers,39.0,0.0,6,0,32,0,2,0d057ffefbb7
+5955532,Chicago Bears,229.0,0.0,7,0,32,0,2,0d057ffefbb7
+5955532,Cincinnati Bengals,57.0,0.0,5,0,32,0,2,0d057ffefbb7
+5955532,Cleveland Browns,166.1,0.0,8,0,32,0,2,0d057ffefbb7
+5955532,Dallas Cowboys,100.0,0.0,7,0,32,0,2,0d057ffefbb7
+5955532,Denver Broncos,69.0,0.0,8,0,32,0,2,0d057ffefbb7
+5955532,Detroit Lions,49.0,0.0,6,0,32,0,2,0d057ffefbb7
+5955532,Green Bay Packers,59.0,0.0,6,0,32,0,2,0d057ffefbb7
+5955532,Houston Texans,27.0,0.0,6,0,32,0,2,0d057ffefbb7
+5955532,Indianapolis Colts,55.0,0.0,7,0,32,0,2,0d057ffefbb7
+5955532,Jacksonville Jaguars,35.0,0.0,4,0,32,0,2,0d057ffefbb7
+5955532,Kansas City Chiefs,181.4,0.0,10,0,32,0,2,0d057ffefbb7
+5955532,Las Vegas Raiders,367.0,0.0,7,0,32,0,2,0d057ffefbb7
+5955532,Los Angeles Chargers,27.0,0.0,5,0,32,0,2,0d057ffefbb7
+5955532,Los Angeles Rams,171.0,0.0,7,0,32,0,2,0d057ffefbb7
+5955532,Miami Dolphins,109.0,0.0,7,0,32,0,2,0d057ffefbb7
+5955532,Minnesota Vikings,80.0,0.0,7,0,32,0,2,0d057ffefbb7
+5955532,New England Patriots,118.0,0.0,5,0,32,0,2,0d057ffefbb7
+5955532,New Orleans Saints,109.0,0.0,7,0,32,0,2,0d057ffefbb7
+5955532,New York Giants,274.0,0.0,8,0,32,0,2,0d057ffefbb7
+5955532,New York Jets,136.0,0.0,9,0,32,0,2,0d057ffefbb7
+5955532,Philadelphia Eagles,137.0,0.0,9,0,32,0,2,0d057ffefbb7
+5955532,Pittsburgh Steelers,109.0,0.0,8,0,32,0,2,0d057ffefbb7
+5955532,San Francisco 49ers,120.0,0.0,9,0,32,0,2,0d057ffefbb7
+5955532,Seattle Seahawks,85.0,0.0,6,0,32,0,2,0d057ffefbb7
+5955532,Tampa Bay Buccaneers,92.5,0.0,6,0,32,0,2,0d057ffefbb7
+5955532,Tennessee Titans,138.0,0.0,6,0,32,0,2,0d057ffefbb7
+5955532,Washington Commanders,95.0,0.0,6,0,32,0,2,0d057ffefbb7
+6148414,Arizona Cardinals,249.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Atlanta Falcons,55.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Baltimore Ravens,103.2,0.0,1,0,32,0,0,a88bfc721219
+6148414,Buffalo Bills,199.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Carolina Panthers,79.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Chicago Bears,275.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Cincinnati Bengals,35.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Cleveland Browns,169.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Dallas Cowboys,149.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Denver Broncos,169.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Detroit Lions,49.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Green Bay Packers,69.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Houston Texans,35.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Indianapolis Colts,80.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Jacksonville Jaguars,35.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Kansas City Chiefs,199.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Las Vegas Raiders,449.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Los Angeles Chargers,99.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Los Angeles Rams,149.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Miami Dolphins,129.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Minnesota Vikings,89.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,New England Patriots,349.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,New Orleans Saints,109.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,New York Giants,159.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,New York Jets,159.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Philadelphia Eagles,119.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Pittsburgh Steelers,149.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,San Francisco 49ers,159.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Seattle Seahawks,90.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Tampa Bay Buccaneers,99.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Tennessee Titans,149.0,0.0,1,0,32,0,0,a88bfc721219
+6148414,Washington Commanders,149.0,0.0,1,0,32,0,0,a88bfc721219
+6252372,Arizona Cardinals,69.0,0.0,3,0,32,0,0,ff306ab429a3
+6252372,Atlanta Falcons,6.0,0.0,2,0,32,0,0,ff306ab429a3
+6252372,Baltimore Ravens,29.0,0.0,3,0,32,0,0,ff306ab429a3
+6252372,Buffalo Bills,39.0,0.0,2,0,32,0,0,ff306ab429a3
+6252372,Carolina Panthers,9.0,0.0,2,0,32,0,0,ff306ab429a3
+6252372,Chicago Bears,86.0,0.0,3,0,32,0,0,ff306ab429a3
+6252372,Cincinnati Bengals,9.0,0.0,1,0,32,0,0,ff306ab429a3
+6252372,Cleveland Browns,56.0,0.0,4,0,32,0,0,ff306ab429a3
+6252372,Dallas Cowboys,29.0,0.0,2,0,32,0,0,ff306ab429a3
+6252372,Denver Broncos,25.0,0.0,3,0,32,0,0,ff306ab429a3
+6252372,Detroit Lions,6.0,0.0,1,0,32,0,0,ff306ab429a3
+6252372,Green Bay Packers,17.0,0.0,1,0,32,0,0,ff306ab429a3
+6252372,Houston Texans,7.0,0.0,2,0,32,0,0,ff306ab429a3
+6252372,Indianapolis Colts,6.0,0.0,2,0,32,0,0,ff306ab429a3
+6252372,Jacksonville Jaguars,6.0,0.0,1,0,32,0,0,ff306ab429a3
+6252372,Kansas City Chiefs,71.0,0.0,5,0,32,0,0,ff306ab429a3
+6252372,Las Vegas Raiders,145.0,0.0,5,0,32,0,0,ff306ab429a3
+6252372,Los Angeles Chargers,3.0,0.0,1,0,32,0,0,ff306ab429a3
+6252372,Los Angeles Rams,50.0,0.0,3,0,32,0,0,ff306ab429a3
+6252372,Miami Dolphins,22.0,0.0,4,0,32,0,0,ff306ab429a3
+6252372,Minnesota Vikings,9.0,0.0,2,0,32,0,0,ff306ab429a3
+6252372,New England Patriots,52.0,0.0,2,0,32,0,0,ff306ab429a3
+6252372,New Orleans Saints,34.0,0.0,2,0,32,0,0,ff306ab429a3
+6252372,New York Giants,48.0,0.0,4,0,32,0,0,ff306ab429a3
+6252372,New York Jets,68.0,0.0,5,0,32,0,0,ff306ab429a3
+6252372,Philadelphia Eagles,51.0,0.0,4,0,32,0,0,ff306ab429a3
+6252372,Pittsburgh Steelers,50.0,0.0,3,0,32,0,0,ff306ab429a3
+6252372,San Francisco 49ers,57.0,0.0,3,0,32,0,0,ff306ab429a3
+6252372,Seattle Seahawks,25.0,0.0,2,0,32,0,0,ff306ab429a3
+6252372,Tampa Bay Buccaneers,13.0,0.0,3,0,32,0,0,ff306ab429a3
+6252372,Tennessee Titans,54.0,0.0,4,0,32,0,0,ff306ab429a3
+6252372,Washington Commanders,45.0,0.0,3,0,32,0,0,ff306ab429a3
+6264871,Arizona Cardinals,192.15,0.0,2,0,32,1,0,4c8522160119
+6264871,Atlanta Falcons,53.0,0.0,1,0,32,1,0,4c8522160119
+6264871,Baltimore Ravens,99.0,0.0,1,0,32,1,0,4c8522160119
+6264871,Buffalo Bills,121.0,0.0,2,0,32,1,0,4c8522160119
+6264871,Carolina Panthers,59.0,0.0,1,0,32,1,0,4c8522160119
+6264871,Chicago Bears,278.4,0.0,2,0,32,1,0,4c8522160119
+6264871,Cincinnati Bengals,63.2,0.0,1,0,32,1,0,4c8522160119
+6264871,Cleveland Browns,125.0,0.0,1,0,32,1,0,4c8522160119
+6264871,Dallas Cowboys,147.65,0.0,2,0,32,1,0,4c8522160119
+6264871,Denver Broncos,121.2,0.0,2,0,32,1,0,4c8522160119
+6264871,Detroit Lions,70.0,0.0,1,0,32,1,0,4c8522160119
+6264871,Green Bay Packers,79.0,0.0,1,0,32,1,0,4c8522160119
+6264871,Houston Texans,42.0,0.0,1,0,32,1,0,4c8522160119
+6264871,Indianapolis Colts,47.0,0.0,1,0,32,1,0,4c8522160119
+6264871,Jacksonville Jaguars,16.15,0.0,1,0,32,1,0,4c8522160119
+6264871,Kansas City Chiefs,199.2,0.0,1,0,32,1,0,4c8522160119
+6264871,Las Vegas Raiders,353.2,0.0,2,0,32,1,0,4c8522160119
+6264871,Los Angeles Chargers,63.2,0.0,1,0,32,1,0,4c8522160119
+6264871,Los Angeles Rams,224.0,0.0,2,0,32,1,0,4c8522160119
+6264871,Miami Dolphins,103.2,0.0,1,0,32,1,0,4c8522160119
+6264871,Minnesota Vikings,79.2,0.0,1,0,32,1,0,4c8522160119
+6264871,New England Patriots,294.05,0.0,2,0,32,1,0,4c8522160119
+6264871,New Orleans Saints,121.15,0.0,2,0,32,1,0,4c8522160119
+6264871,New York Giants,149.0,0.0,1,0,32,1,0,4c8522160119
+6264871,New York Jets,110.0,0.0,1,0,32,1,0,4c8522160119
+6264871,Philadelphia Eagles,153.0,0.0,2,0,32,1,0,4c8522160119
+6264871,Pittsburgh Steelers,149.0,0.0,1,0,32,1,0,4c8522160119
+6264871,San Francisco 49ers,99.51,0.0,1,0,32,1,0,4c8522160119
+6264871,Seattle Seahawks,115.0,0.0,2,0,32,1,0,4c8522160119
+6264871,Tampa Bay Buccaneers,99.0,0.0,1,0,32,1,0,4c8522160119
+6264871,Tennessee Titans,145.0,0.0,3,0,32,1,0,4c8522160119
+6264871,Washington Commanders,135.0,0.0,2,0,32,1,0,4c8522160119
+6311681,Arizona Cardinals,28.0,0.0,7,0,32,0,2,c7854dbe6783
+6311681,Atlanta Falcons,12.9,0.0,6,0,32,0,2,c7854dbe6783
+6311681,Baltimore Ravens,14.0,0.0,9,0,32,0,2,c7854dbe6783
+6311681,Buffalo Bills,20.0,0.0,7,0,32,0,2,c7854dbe6783
+6311681,Carolina Panthers,8.0,0.0,6,0,32,0,2,c7854dbe6783
+6311681,Chicago Bears,33.0,0.0,7,0,32,0,2,c7854dbe6783
+6311681,Cincinnati Bengals,8.0,0.0,5,0,32,0,2,c7854dbe6783
+6311681,Cleveland Browns,21.65,0.0,8,0,32,0,2,c7854dbe6783
+6311681,Dallas Cowboys,17.0,0.0,7,0,32,0,2,c7854dbe6783
+6311681,Denver Broncos,16.0,0.0,8,0,32,0,2,c7854dbe6783
+6311681,Detroit Lions,6.0,0.0,6,0,32,0,2,c7854dbe6783
+6311681,Green Bay Packers,10.95,0.0,6,0,32,0,2,c7854dbe6783
+6311681,Houston Texans,7.0,0.0,6,0,32,0,2,c7854dbe6783
+6311681,Indianapolis Colts,11.0,0.0,7,0,32,0,2,c7854dbe6783
+6311681,Jacksonville Jaguars,7.0,0.0,4,0,32,0,2,c7854dbe6783
+6311681,Kansas City Chiefs,37.0,0.0,10,0,32,0,2,c7854dbe6783
+6311681,Las Vegas Raiders,67.8,0.0,7,0,32,0,2,c7854dbe6783
+6311681,Los Angeles Chargers,7.0,0.0,5,0,32,0,2,c7854dbe6783
+6311681,Los Angeles Rams,28.0,0.0,7,0,32,0,2,c7854dbe6783
+6311681,Miami Dolphins,14.0,0.0,7,0,32,0,2,c7854dbe6783
+6311681,Minnesota Vikings,8.0,0.0,7,0,32,0,2,c7854dbe6783
+6311681,New England Patriots,24.0,0.0,5,0,32,0,2,c7854dbe6783
+6311681,New Orleans Saints,18.75,0.0,7,0,32,0,2,c7854dbe6783
+6311681,New York Giants,24.75,0.0,8,0,32,0,2,c7854dbe6783
+6311681,New York Jets,18.0,0.0,9,0,32,0,2,c7854dbe6783
+6311681,Philadelphia Eagles,16.0,0.0,9,0,32,0,2,c7854dbe6783
+6311681,Pittsburgh Steelers,21.0,0.0,8,0,32,0,2,c7854dbe6783
+6311681,San Francisco 49ers,36.5,0.0,9,0,32,0,2,c7854dbe6783
+6311681,Seattle Seahawks,17.0,0.0,6,0,32,0,2,c7854dbe6783
+6311681,Tampa Bay Buccaneers,7.0,0.0,6,0,32,0,2,c7854dbe6783
+6311681,Tennessee Titans,21.0,0.0,6,0,32,0,2,c7854dbe6783
+6311681,Washington Commanders,14.0,0.0,6,0,32,0,2,c7854dbe6783
+6321699,Arizona Cardinals,199.2,0.0,1,0,32,0,0,349702663f5a
+6321699,Atlanta Falcons,69.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Baltimore Ravens,103.2,0.0,1,0,32,0,0,349702663f5a
+6321699,Buffalo Bills,159.2,0.0,1,0,32,0,0,349702663f5a
+6321699,Carolina Panthers,63.2,0.0,1,0,32,0,0,349702663f5a
+6321699,Chicago Bears,220.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Cincinnati Bengals,35.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Cleveland Browns,135.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Dallas Cowboys,120.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Denver Broncos,169.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Detroit Lions,49.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Green Bay Packers,49.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Houston Texans,38.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Indianapolis Colts,80.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Jacksonville Jaguars,31.2,0.0,1,0,32,0,0,349702663f5a
+6321699,Kansas City Chiefs,179.1,0.0,1,0,32,0,0,349702663f5a
+6321699,Las Vegas Raiders,399.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Los Angeles Chargers,80.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Los Angeles Rams,149.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Miami Dolphins,100.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Minnesota Vikings,71.2,0.0,1,0,32,0,0,349702663f5a
+6321699,New England Patriots,289.0,0.0,1,0,32,0,0,349702663f5a
+6321699,New Orleans Saints,103.2,0.0,1,0,32,0,0,349702663f5a
+6321699,New York Giants,159.0,0.0,1,0,32,0,0,349702663f5a
+6321699,New York Jets,127.2,0.0,1,0,32,0,0,349702663f5a
+6321699,Philadelphia Eagles,119.0,0.0,1,0,32,0,0,349702663f5a
+6321699,Pittsburgh Steelers,120.0,0.0,1,0,32,0,0,349702663f5a
+6321699,San Francisco 49ers,127.2,0.0,1,0,32,0,0,349702663f5a
+6321699,Seattle Seahawks,95.2,0.0,1,0,32,0,0,349702663f5a
+6321699,Tampa Bay Buccaneers,79.2,0.0,1,0,32,0,0,349702663f5a
+6321699,Tennessee Titans,119.2,0.0,1,0,32,0,0,349702663f5a
+6321699,Washington Commanders,119.2,0.0,1,0,32,0,0,349702663f5a
+6325746,Arizona Cardinals,199.2,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Atlanta Falcons,50.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Baltimore Ravens,98.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Buffalo Bills,147.75,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Carolina Panthers,46.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Chicago Bears,220.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Cincinnati Bengals,39.2,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Cleveland Browns,125.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Dallas Cowboys,120.01,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Denver Broncos,145.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Detroit Lions,39.2,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Green Bay Packers,48.3,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Houston Texans,32.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Indianapolis Colts,63.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Jacksonville Jaguars,36.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Kansas City Chiefs,150.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Las Vegas Raiders,449.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Los Angeles Chargers,64.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Los Angeles Rams,149.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Miami Dolphins,103.2,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Minnesota Vikings,49.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,New England Patriots,250.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,New Orleans Saints,109.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,New York Giants,159.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,New York Jets,127.2,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Philadelphia Eagles,99.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Pittsburgh Steelers,105.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,San Francisco 49ers,127.2,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Seattle Seahawks,89.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Tampa Bay Buccaneers,99.0,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Tennessee Titans,119.2,0.0,1,0,32,0,0,afcfb7e7f566
+6325746,Washington Commanders,119.2,0.0,1,0,32,0,0,afcfb7e7f566
+6345323,Arizona Cardinals,34.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Atlanta Falcons,11.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Baltimore Ravens,8.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Buffalo Bills,25.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Carolina Panthers,11.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Chicago Bears,25.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Cleveland Browns,20.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Dallas Cowboys,18.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Denver Broncos,17.6,0.0,1,0,27,0,2,86cec78a9711
+6345323,Detroit Lions,6.8,0.0,1,0,27,0,2,86cec78a9711
+6345323,Green Bay Packers,8.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Kansas City Chiefs,29.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Las Vegas Raiders,48.6,0.0,1,0,27,0,2,86cec78a9711
+6345323,Los Angeles Chargers,6.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Los Angeles Rams,32.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Miami Dolphins,13.6,0.0,1,0,27,0,2,86cec78a9711
+6345323,Minnesota Vikings,6.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,New England Patriots,33.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,New Orleans Saints,20.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,New York Giants,32.3,0.0,1,0,27,0,2,86cec78a9711
+6345323,Philadelphia Eagles,19.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Pittsburgh Steelers,22.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,San Francisco 49ers,16.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Seattle Seahawks,18.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Tampa Bay Buccaneers,6.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Tennessee Titans,25.0,0.0,1,0,27,0,2,86cec78a9711
+6345323,Washington Commanders,17.0,0.0,1,0,27,0,2,86cec78a9711
+6372685,Arizona Cardinals,161.0,0.0,2,0,32,1,0,66c983aac364
+6372685,Atlanta Falcons,38.0,0.0,1,0,32,1,0,66c983aac364
+6372685,Baltimore Ravens,56.0,0.0,1,0,32,1,0,66c983aac364
+6372685,Buffalo Bills,153.0,0.0,2,0,32,1,0,66c983aac364
+6372685,Carolina Panthers,47.2,0.0,1,0,32,1,0,66c983aac364
+6372685,Chicago Bears,188.0,0.0,2,0,32,1,0,66c983aac364
+6372685,Cincinnati Bengals,52.0,0.0,1,0,32,1,0,66c983aac364
+6372685,Cleveland Browns,126.65,0.0,1,0,32,1,0,66c983aac364
+6372685,Dallas Cowboys,76.0,0.0,2,0,32,1,0,66c983aac364
+6372685,Denver Broncos,91.0,0.0,2,0,32,1,0,66c983aac364
+6372685,Detroit Lions,63.2,0.0,1,0,32,1,0,66c983aac364
+6372685,Green Bay Packers,39.0,0.0,1,0,32,1,0,66c983aac364
+6372685,Houston Texans,24.0,0.0,1,0,32,1,0,66c983aac364
+6372685,Indianapolis Colts,32.0,0.0,1,0,32,1,0,66c983aac364
+6372685,Jacksonville Jaguars,29.0,0.0,1,0,32,1,0,66c983aac364
+6372685,Kansas City Chiefs,175.75,0.0,1,0,32,1,0,66c983aac364
+6372685,Las Vegas Raiders,362.0,0.0,2,0,32,1,0,66c983aac364
+6372685,Los Angeles Chargers,40.0,0.0,1,0,32,1,0,66c983aac364
+6372685,Los Angeles Rams,177.5,0.0,2,0,32,1,0,66c983aac364
+6372685,Miami Dolphins,109.0,0.0,1,0,32,1,0,66c983aac364
+6372685,Minnesota Vikings,46.0,0.0,1,0,32,1,0,66c983aac364
+6372685,New England Patriots,126.0,0.0,2,0,32,1,0,66c983aac364
+6372685,New Orleans Saints,110.2,0.0,2,0,32,1,0,66c983aac364
+6372685,New York Giants,112.0,0.0,1,0,32,1,0,66c983aac364
+6372685,New York Jets,110.0,0.0,1,0,32,1,0,66c983aac364
+6372685,Philadelphia Eagles,130.15,0.0,2,0,32,1,0,66c983aac364
+6372685,Pittsburgh Steelers,83.0,0.0,1,0,32,1,0,66c983aac364
+6372685,San Francisco 49ers,114.95,0.0,1,0,32,1,0,66c983aac364
+6372685,Seattle Seahawks,122.35,0.0,2,0,32,1,0,66c983aac364
+6372685,Tampa Bay Buccaneers,99.0,0.0,1,0,32,1,0,66c983aac364
+6372685,Tennessee Titans,154.15,0.0,3,0,32,1,0,66c983aac364
+6372685,Washington Commanders,128.0,0.0,2,0,32,1,0,66c983aac364
+6432334,Atlanta Falcons,14.0,0.0,1,0,9,0,1,28c0eb623ad7
+6432334,Denver Broncos,40.8,0.0,1,0,9,0,1,28c0eb623ad7
+6432334,Detroit Lions,34.0,0.0,1,0,9,0,1,28c0eb623ad7
+6432334,Houston Texans,22.4,0.0,1,0,9,0,1,28c0eb623ad7
+6432334,Jacksonville Jaguars,15.0,0.0,1,0,9,0,1,28c0eb623ad7
+6432334,Los Angeles Chargers,15.0,0.0,1,0,9,0,1,28c0eb623ad7
+6432334,Los Angeles Rams,56.0,0.0,1,0,9,0,1,28c0eb623ad7
+6432334,Minnesota Vikings,24.0,0.0,1,0,9,0,1,28c0eb623ad7
+6432334,New York Jets,48.0,0.0,1,0,9,0,1,28c0eb623ad7
+6451917,Arizona Cardinals,45.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Atlanta Falcons,16.8,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Baltimore Ravens,23.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Buffalo Bills,0.0,40.0,0,1,21,0,0,5c71bb3e4951
+6451917,Carolina Panthers,19.2,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Chicago Bears,32.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Cincinnati Bengals,17.6,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Cleveland Browns,37.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Dallas Cowboys,37.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Denver Broncos,0.0,42.0,0,1,21,0,0,5c71bb3e4951
+6451917,Detroit Lions,15.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Green Bay Packers,0.0,24.0,0,1,21,0,0,5c71bb3e4951
+6451917,Houston Texans,13.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Indianapolis Colts,20.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Jacksonville Jaguars,15.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Kansas City Chiefs,40.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Las Vegas Raiders,78.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Los Angeles Rams,0.0,62.0,0,1,21,0,0,5c71bb3e4951
+6451917,Miami Dolphins,22.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Minnesota Vikings,42.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,New England Patriots,0.0,50.0,0,1,21,0,0,5c71bb3e4951
+6451917,New Orleans Saints,0.0,40.0,0,1,21,0,0,5c71bb3e4951
+6451917,New York Giants,44.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,New York Jets,0.0,55.0,0,1,21,0,0,5c71bb3e4951
+6451917,Philadelphia Eagles,44.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Pittsburgh Steelers,20.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,San Francisco 49ers,35.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Seattle Seahawks,0.0,45.0,0,1,21,0,0,5c71bb3e4951
+6451917,Tampa Bay Buccaneers,17.0,0.0,1,0,21,0,0,5c71bb3e4951
+6451917,Washington Commanders,0.0,42.0,0,1,21,0,0,5c71bb3e4951
+6632225,Arizona Cardinals,65.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Atlanta Falcons,30.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Buffalo Bills,52.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Carolina Panthers,30.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Chicago Bears,50.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Cincinnati Bengals,36.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Cleveland Browns,42.5,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Dallas Cowboys,50.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Denver Broncos,55.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Detroit Lions,40.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Green Bay Packers,48.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Houston Texans,25.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Indianapolis Colts,45.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Jacksonville Jaguars,25.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Kansas City Chiefs,60.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Las Vegas Raiders,90.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Los Angeles Chargers,28.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Los Angeles Rams,65.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Miami Dolphins,28.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,New England Patriots,52.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,New Orleans Saints,38.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,New York Giants,44.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,New York Jets,55.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Philadelphia Eagles,38.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Pittsburgh Steelers,36.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,San Francisco 49ers,50.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Seattle Seahawks,48.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Tampa Bay Buccaneers,44.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Tennessee Titans,49.0,0.0,1,0,30,0,1,5d0f15165ee6
+6632225,Washington Commanders,40.0,0.0,1,0,30,0,1,5d0f15165ee6
+6712317,Arizona Cardinals,45.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Buffalo Bills,50.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Chicago Bears,60.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Cleveland Browns,35.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Denver Broncos,25.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Green Bay Packers,25.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Houston Texans,20.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Indianapolis Colts,25.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Kansas City Chiefs,55.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Las Vegas Raiders,100.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Los Angeles Chargers,15.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Los Angeles Rams,35.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Miami Dolphins,20.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Minnesota Vikings,20.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,New England Patriots,40.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,New Orleans Saints,35.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,New York Jets,20.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Philadelphia Eagles,20.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,San Francisco 49ers,35.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Tampa Bay Buccaneers,20.0,0.0,1,0,21,3,0,d3c11ae7e622
+6712317,Washington Commanders,20.0,0.0,1,0,21,3,0,d3c11ae7e622
+6764077,Buffalo Bills,23.0,0.0,1,0,9,2,0,056e0d28688f
+6764077,Denver Broncos,26.0,0.0,1,0,9,2,0,056e0d28688f
+6764077,Green Bay Packers,15.0,0.0,1,0,9,2,0,056e0d28688f
+6764077,Los Angeles Rams,37.0,0.0,1,0,9,2,0,056e0d28688f
+6764077,New England Patriots,35.0,0.0,1,0,9,2,0,056e0d28688f
+6764077,New Orleans Saints,22.0,0.0,1,0,9,2,0,056e0d28688f
+6764077,New York Jets,27.0,0.0,1,0,9,2,0,056e0d28688f
+6764077,Seattle Seahawks,25.0,0.0,1,0,9,2,0,056e0d28688f
+6764077,Washington Commanders,21.0,0.0,1,0,9,2,0,056e0d28688f
+6788330,Atlanta Falcons,25.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Baltimore Ravens,20.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Buffalo Bills,25.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Carolina Panthers,20.4,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Chicago Bears,32.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Cincinnati Bengals,17.6,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Cleveland Browns,33.6,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Dallas Cowboys,48.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Denver Broncos,42.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Detroit Lions,14.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Green Bay Packers,15.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Houston Texans,12.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Indianapolis Colts,25.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Jacksonville Jaguars,22.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Los Angeles Rams,36.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Miami Dolphins,22.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Minnesota Vikings,20.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,New England Patriots,35.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,New Orleans Saints,32.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,New York Giants,38.5,0.0,1,0,27,3,0,386c3f7b4896
+6788330,New York Jets,38.5,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Philadelphia Eagles,35.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Pittsburgh Steelers,25.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,San Francisco 49ers,31.5,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Seattle Seahawks,22.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Tampa Bay Buccaneers,25.0,0.0,1,0,27,3,0,386c3f7b4896
+6788330,Washington Commanders,21.0,0.0,1,0,27,3,0,386c3f7b4896
+6803765,Arizona Cardinals,50.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Atlanta Falcons,15.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Baltimore Ravens,45.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Buffalo Bills,35.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Carolina Panthers,25.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Chicago Bears,55.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Cincinnati Bengals,20.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Cleveland Browns,40.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Dallas Cowboys,30.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Denver Broncos,25.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Detroit Lions,10.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Green Bay Packers,20.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Houston Texans,20.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Indianapolis Colts,15.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Jacksonville Jaguars,10.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Kansas City Chiefs,70.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Las Vegas Raiders,110.5,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Los Angeles Chargers,15.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Los Angeles Rams,45.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Miami Dolphins,20.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Minnesota Vikings,10.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,New England Patriots,90.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,New Orleans Saints,25.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,New York Giants,55.25,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,New York Jets,18.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Philadelphia Eagles,40.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Pittsburgh Steelers,22.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,San Francisco 49ers,45.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Seattle Seahawks,25.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Tampa Bay Buccaneers,25.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Tennessee Titans,50.0,0.0,1,0,32,0,0,afee77ceb8e8
+6803765,Washington Commanders,25.0,0.0,1,0,32,0,0,afee77ceb8e8
+6812337,Arizona Cardinals,32.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Atlanta Falcons,15.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Baltimore Ravens,17.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Buffalo Bills,25.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Carolina Panthers,3.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Chicago Bears,30.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Cincinnati Bengals,5.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Cleveland Browns,19.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Dallas Cowboys,26.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Denver Broncos,16.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Detroit Lions,7.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Green Bay Packers,5.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Houston Texans,12.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Indianapolis Colts,5.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Jacksonville Jaguars,3.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Kansas City Chiefs,35.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Las Vegas Raiders,68.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Los Angeles Chargers,4.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Miami Dolphins,16.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Minnesota Vikings,6.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,New England Patriots,30.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,New Orleans Saints,21.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,New York Giants,40.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Pittsburgh Steelers,19.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,San Francisco 49ers,17.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Seattle Seahawks,25.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Tampa Bay Buccaneers,12.0,0.0,1,0,28,1,2,d668569aa59b
+6812337,Washington Commanders,10.0,0.0,1,0,28,1,2,d668569aa59b
+6850652,Arizona Cardinals,24.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Atlanta Falcons,25.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Baltimore Ravens,21.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Buffalo Bills,7.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Carolina Panthers,19.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Chicago Bears,19.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Cincinnati Bengals,22.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Cleveland Browns,21.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Dallas Cowboys,12.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Denver Broncos,20.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Detroit Lions,24.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Green Bay Packers,10.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Houston Texans,17.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Indianapolis Colts,18.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Jacksonville Jaguars,23.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Kansas City Chiefs,24.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Las Vegas Raiders,17.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Los Angeles Chargers,17.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Los Angeles Rams,16.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Miami Dolphins,20.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Minnesota Vikings,19.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,New England Patriots,24.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,New Orleans Saints,21.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,New York Giants,24.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,New York Jets,7.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Philadelphia Eagles,21.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Pittsburgh Steelers,14.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,San Francisco 49ers,20.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Seattle Seahawks,21.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Tampa Bay Buccaneers,20.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Tennessee Titans,18.0,0.0,1,0,32,0,0,16098a66c5fd
+6850652,Washington Commanders,6.3,0.0,1,0,32,0,0,16098a66c5fd
+6850657,Arizona Cardinals,21.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Atlanta Falcons,20.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Baltimore Ravens,23.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Buffalo Bills,23.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Carolina Panthers,23.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Chicago Bears,22.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Cincinnati Bengals,19.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Cleveland Browns,17.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Dallas Cowboys,17.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Denver Broncos,23.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Detroit Lions,17.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Green Bay Packers,14.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Houston Texans,21.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Indianapolis Colts,20.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Jacksonville Jaguars,30.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Kansas City Chiefs,21.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Las Vegas Raiders,23.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Los Angeles Chargers,21.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Los Angeles Rams,20.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Miami Dolphins,17.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Minnesota Vikings,20.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,New England Patriots,20.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,New Orleans Saints,20.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,New York Giants,18.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,New York Jets,20.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Philadelphia Eagles,19.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Pittsburgh Steelers,20.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,San Francisco 49ers,24.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Seattle Seahawks,19.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Tampa Bay Buccaneers,23.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Tennessee Titans,24.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850657,Washington Commanders,24.0,0.0,1,0,32,0,0,d4f08ba6e0a5
+6850661,Arizona Cardinals,21.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Atlanta Falcons,17.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Baltimore Ravens,22.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Buffalo Bills,22.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Carolina Panthers,17.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Chicago Bears,20.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Cincinnati Bengals,17.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Cleveland Browns,13.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Dallas Cowboys,16.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Denver Broncos,25.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Detroit Lions,19.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Green Bay Packers,17.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Houston Texans,25.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Indianapolis Colts,12.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Jacksonville Jaguars,17.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Kansas City Chiefs,12.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Las Vegas Raiders,21.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Los Angeles Chargers,16.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Los Angeles Rams,18.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Miami Dolphins,10.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Minnesota Vikings,14.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,New England Patriots,7.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,New Orleans Saints,17.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,New York Giants,16.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,New York Jets,21.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Philadelphia Eagles,14.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Pittsburgh Steelers,17.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,San Francisco 49ers,14.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Seattle Seahawks,16.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Tampa Bay Buccaneers,17.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Tennessee Titans,8.0,0.0,1,0,32,0,0,27f4c139816a
+6850661,Washington Commanders,20.0,0.0,1,0,32,0,0,27f4c139816a
+6892757,Arizona Cardinals,11.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Atlanta Falcons,12.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Baltimore Ravens,12.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Buffalo Bills,13.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Carolina Panthers,15.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Chicago Bears,9.9,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Cincinnati Bengals,13.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Cleveland Browns,11.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Dallas Cowboys,13.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Denver Broncos,16.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Detroit Lions,13.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Green Bay Packers,11.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Houston Texans,20.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Indianapolis Colts,12.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Jacksonville Jaguars,11.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Kansas City Chiefs,16.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Las Vegas Raiders,16.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Los Angeles Chargers,22.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Los Angeles Rams,14.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Miami Dolphins,17.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Minnesota Vikings,13.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,New England Patriots,15.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,New Orleans Saints,14.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,New York Giants,18.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,New York Jets,17.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Philadelphia Eagles,11.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Pittsburgh Steelers,12.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,San Francisco 49ers,14.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Seattle Seahawks,16.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Tampa Bay Buccaneers,17.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Tennessee Titans,21.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892757,Washington Commanders,15.0,0.0,1,0,32,0,2,f2f60b4d48d7
+6892765,Arizona Cardinals,44.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Atlanta Falcons,21.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Baltimore Ravens,21.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Buffalo Bills,21.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Carolina Panthers,36.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Chicago Bears,12.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Cincinnati Bengals,13.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Cleveland Browns,18.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Dallas Cowboys,21.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Denver Broncos,14.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Detroit Lions,20.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Green Bay Packers,21.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Houston Texans,17.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Indianapolis Colts,32.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Jacksonville Jaguars,5.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Kansas City Chiefs,11.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Las Vegas Raiders,30.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Los Angeles Chargers,22.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Los Angeles Rams,14.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Miami Dolphins,25.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Minnesota Vikings,15.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,New England Patriots,11.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,New Orleans Saints,22.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,New York Giants,36.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,New York Jets,20.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Philadelphia Eagles,18.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Pittsburgh Steelers,17.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,San Francisco 49ers,18.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Seattle Seahawks,13.6,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Tampa Bay Buccaneers,18.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Tennessee Titans,17.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892765,Washington Commanders,23.0,0.0,1,0,32,0,0,2f9c5d81b1ba
+6892774,Arizona Cardinals,11.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Atlanta Falcons,13.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Baltimore Ravens,13.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Buffalo Bills,14.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Carolina Panthers,16.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Chicago Bears,22.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Cincinnati Bengals,26.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Cleveland Browns,21.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Dallas Cowboys,10.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Denver Broncos,20.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Detroit Lions,17.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Green Bay Packers,26.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Houston Texans,15.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Indianapolis Colts,22.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Jacksonville Jaguars,19.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Kansas City Chiefs,17.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Las Vegas Raiders,19.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Los Angeles Chargers,9.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Los Angeles Rams,11.05,0.0,1,0,32,0,0,035d842abb6c
+6892774,Miami Dolphins,17.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Minnesota Vikings,13.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,New England Patriots,17.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,New Orleans Saints,11.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,New York Giants,14.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,New York Jets,15.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Philadelphia Eagles,23.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Pittsburgh Steelers,12.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,San Francisco 49ers,18.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Seattle Seahawks,18.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Tampa Bay Buccaneers,22.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Tennessee Titans,16.0,0.0,1,0,32,0,0,035d842abb6c
+6892774,Washington Commanders,15.0,0.0,1,0,32,0,0,035d842abb6c
+6892782,Arizona Cardinals,23.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Atlanta Falcons,16.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Baltimore Ravens,17.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Buffalo Bills,31.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Carolina Panthers,17.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Chicago Bears,15.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Cincinnati Bengals,17.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Cleveland Browns,19.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Dallas Cowboys,15.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Denver Broncos,15.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Detroit Lions,14.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Green Bay Packers,15.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Houston Texans,9.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Indianapolis Colts,24.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Jacksonville Jaguars,18.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Kansas City Chiefs,21.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Las Vegas Raiders,27.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Los Angeles Chargers,16.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Los Angeles Rams,16.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Miami Dolphins,14.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Minnesota Vikings,17.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,New England Patriots,15.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,New Orleans Saints,18.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,New York Giants,17.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,New York Jets,22.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Philadelphia Eagles,11.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Pittsburgh Steelers,22.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,San Francisco 49ers,19.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Seattle Seahawks,18.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Tampa Bay Buccaneers,19.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Tennessee Titans,19.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892782,Washington Commanders,16.0,0.0,1,0,32,0,0,cdf930ed5f0f
+6892790,Arizona Cardinals,18.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Atlanta Falcons,16.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Baltimore Ravens,16.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Buffalo Bills,20.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Carolina Panthers,11.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Chicago Bears,15.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Cincinnati Bengals,5.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Cleveland Browns,17.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Dallas Cowboys,17.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Denver Broncos,12.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Detroit Lions,19.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Green Bay Packers,21.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Houston Texans,17.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Indianapolis Colts,17.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Jacksonville Jaguars,10.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Kansas City Chiefs,8.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Las Vegas Raiders,17.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Los Angeles Chargers,7.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Los Angeles Rams,16.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Miami Dolphins,5.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Minnesota Vikings,20.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,New England Patriots,20.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,New Orleans Saints,13.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,New York Giants,28.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,New York Jets,20.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Philadelphia Eagles,15.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Pittsburgh Steelers,18.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,San Francisco 49ers,17.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Seattle Seahawks,18.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Tampa Bay Buccaneers,7.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Tennessee Titans,17.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892790,Washington Commanders,16.0,0.0,1,0,32,0,2,8f2bdaf50078
+6892796,Arizona Cardinals,18.0,0.0,1,0,32,0,3,f62963215264
+6892796,Atlanta Falcons,16.0,0.0,1,0,32,0,3,f62963215264
+6892796,Baltimore Ravens,18.0,0.0,1,0,32,0,3,f62963215264
+6892796,Buffalo Bills,24.0,0.0,1,0,32,0,3,f62963215264
+6892796,Carolina Panthers,7.0,0.0,1,0,32,0,3,f62963215264
+6892796,Chicago Bears,19.0,0.0,1,0,32,0,3,f62963215264
+6892796,Cincinnati Bengals,17.0,0.0,1,0,32,0,3,f62963215264
+6892796,Cleveland Browns,22.0,0.0,1,0,32,0,3,f62963215264
+6892796,Dallas Cowboys,9.0,0.0,1,0,32,0,3,f62963215264
+6892796,Denver Broncos,18.0,0.0,1,0,32,0,3,f62963215264
+6892796,Detroit Lions,16.0,0.0,1,0,32,0,3,f62963215264
+6892796,Green Bay Packers,19.0,0.0,1,0,32,0,3,f62963215264
+6892796,Houston Texans,8.0,0.0,1,0,32,0,3,f62963215264
+6892796,Indianapolis Colts,8.0,0.0,1,0,32,0,3,f62963215264
+6892796,Jacksonville Jaguars,16.0,0.0,1,0,32,0,3,f62963215264
+6892796,Kansas City Chiefs,18.0,0.0,1,0,32,0,3,f62963215264
+6892796,Las Vegas Raiders,24.0,0.0,1,0,32,0,3,f62963215264
+6892796,Los Angeles Chargers,19.0,0.0,1,0,32,0,3,f62963215264
+6892796,Los Angeles Rams,16.0,0.0,1,0,32,0,3,f62963215264
+6892796,Miami Dolphins,19.0,0.0,1,0,32,0,3,f62963215264
+6892796,Minnesota Vikings,14.0,0.0,1,0,32,0,3,f62963215264
+6892796,New England Patriots,18.0,0.0,1,0,32,0,3,f62963215264
+6892796,New Orleans Saints,25.0,0.0,1,0,32,0,3,f62963215264
+6892796,New York Giants,3.0,0.0,1,0,32,0,3,f62963215264
+6892796,New York Jets,16.0,0.0,1,0,32,0,3,f62963215264
+6892796,Philadelphia Eagles,21.0,0.0,1,0,32,0,3,f62963215264
+6892796,Pittsburgh Steelers,22.0,0.0,1,0,32,0,3,f62963215264
+6892796,San Francisco 49ers,20.0,0.0,1,0,32,0,3,f62963215264
+6892796,Seattle Seahawks,17.0,0.0,1,0,32,0,3,f62963215264
+6892796,Tampa Bay Buccaneers,21.0,0.0,1,0,32,0,3,f62963215264
+6892796,Tennessee Titans,16.0,0.0,1,0,32,0,3,f62963215264
+6892796,Washington Commanders,18.0,0.0,1,0,32,0,3,f62963215264
+6892801,Arizona Cardinals,15.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Atlanta Falcons,15.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Baltimore Ravens,16.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Buffalo Bills,84.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Carolina Panthers,16.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Chicago Bears,7.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Cincinnati Bengals,19.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Cleveland Browns,20.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Dallas Cowboys,16.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Denver Broncos,16.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Detroit Lions,19.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Green Bay Packers,15.3,0.0,1,0,32,0,0,b2803a400b78
+6892801,Houston Texans,1.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Indianapolis Colts,17.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Jacksonville Jaguars,14.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Kansas City Chiefs,16.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Las Vegas Raiders,19.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Los Angeles Chargers,21.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Los Angeles Rams,13.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Miami Dolphins,10.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Minnesota Vikings,18.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,New England Patriots,16.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,New Orleans Saints,7.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,New York Giants,17.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,New York Jets,51.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Philadelphia Eagles,18.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Pittsburgh Steelers,10.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,San Francisco 49ers,13.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Seattle Seahawks,19.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Tampa Bay Buccaneers,24.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Tennessee Titans,14.0,0.0,1,0,32,0,0,b2803a400b78
+6892801,Washington Commanders,20.0,0.0,1,0,32,0,0,b2803a400b78
+6892806,Arizona Cardinals,23.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Atlanta Falcons,20.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Baltimore Ravens,21.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Buffalo Bills,20.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Carolina Panthers,15.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Chicago Bears,20.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Cincinnati Bengals,20.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Cleveland Browns,17.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Dallas Cowboys,17.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Denver Broncos,14.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Detroit Lions,14.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Green Bay Packers,21.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Houston Texans,24.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Indianapolis Colts,20.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Jacksonville Jaguars,23.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Kansas City Chiefs,16.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Las Vegas Raiders,15.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Los Angeles Chargers,13.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Los Angeles Rams,16.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Miami Dolphins,20.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Minnesota Vikings,18.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,New England Patriots,18.9,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,New Orleans Saints,23.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,New York Giants,15.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,New York Jets,21.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Philadelphia Eagles,11.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Pittsburgh Steelers,14.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,San Francisco 49ers,21.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Seattle Seahawks,18.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Tampa Bay Buccaneers,10.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Tennessee Titans,21.0,0.0,1,0,32,0,0,1c2c68fd1cbc
+6892806,Washington Commanders,16.0,0.0,1,0,32,0,0,1c2c68fd1cbc
