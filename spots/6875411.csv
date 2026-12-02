@@ -1,16 +1,17 @@
 spot,price,state,buyer
 A,78,OPEN,
-bgscd ONLY - B & C,110,SOLD,bgscd
+B,58,OPEN,
+C,78,OPEN,
 D,9,SOLD,va_wildman
 F,11.2,SOLD,hobottnews
 G,18,SOLD,curtiscas12252
 H,9.6,SOLD,shellz1306
 I,58,OPEN,
 K,50,OPEN,
-L,25,SOLD,tuckfreyer
-M1,86,SOLD,curtiscas12252
-M2,65,SOLD,tommypar03434
-N,75,SOLD,diamondflushaa
+L,30,OPEN,
+M1,100,OPEN,
+M2,78,OPEN,
+N,90,OPEN,
 O1,43.2,SOLD,kritessportscards
 O2,72,SOLD,birddawg85
 P,32,OPEN,

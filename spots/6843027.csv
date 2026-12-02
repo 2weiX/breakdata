@@ -1,31 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,17,OPEN,
+Arizona Cardinals,21,OPEN,
 Atlanta Falcons,8,SOLD,squeals
 Baltimore Ravens,2,SOLD,lestercsmith
 Buffalo Bills,16,SOLD,czajka77
 Chicago Bears,14,SOLD,lamonte712
-Cleveland Browns,15,OPEN,
-Dallas Cowboys,11,OPEN,
-Denver Broncos,11,OPEN,
-Detroit Lions,10,OPEN,
-Houston Texans,8,OPEN,
-Jacksonville Jaguars,9,OPEN,
+Cleveland Browns,18,OPEN,
+Dallas Cowboys,14,OPEN,
+Denver Broncos,14,OPEN,
+Detroit Lions,13,OPEN,
+Houston Texans,10,OPEN,
+Jacksonville Jaguars,11,OPEN,
 Kansas City Chiefs,12,SOLD,bobcat2106
-Las Vegas Raiders,20,OPEN,
+Las Vegas Raiders,24,OPEN,
 Los Angeles Chargers,7,SOLD,squeals
-Los Angeles Rams,17,OPEN,
+Los Angeles Rams,20,OPEN,
 "Miami Dolphins, Saints, Packers",25,SOLD,elcoqui72
-New England Patriots,14,OPEN,
-New York Giants,11,OPEN,
-New York Jets,11,OPEN,
-Philadelphia Eagles,9,OPEN,
+New England Patriots,17,OPEN,
+New York Giants,14,OPEN,
+New York Jets,14,OPEN,
+Philadelphia Eagles,12,OPEN,
 "Pittsburgh Steelers, Bengels",15,SOLD,huffyinz_hobbies
-San Francisco 49ers,16,OPEN,
-Seattle Seahawks,12,OPEN,
+San Francisco 49ers,19,OPEN,
+Seattle Seahawks,15,OPEN,
 Tampa Bay Buccaneers,7,SOLD,thankful_always_first_of_1
-Tennessee Titans,14,OPEN,
-Washington Commanders,9,OPEN,
+Tennessee Titans,17,OPEN,
+Washington Commanders,12,OPEN,
 "NIL A - Oregon, Ohio State, Georgia & Texas",14.4,SOLD,zaygotone
 "NIL B - Alabama, Notre Dame, USC, LSU, Ole Miss",11.2,SOLD,squeals
-"NIL C - Oklahoma, Texas A&M, Indiana, Clemson, Penn State, Florida State, Miami, VIKINGS and COLTS",21,SOLD,lestercsmith
 "NIL D - All other schools, including Texas Tech, plus high school and no-team NIL cards, Carolina Panthers",15,SOLD,lestercsmith
+"NIL C - Oklahoma, Texas A&M, Indiana, Clemson, Penn State, Florida State, Miami, VIKINGS and COLTS",21,SOLD,lestercsmith

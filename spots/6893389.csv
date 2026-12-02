@@ -1,21 +1,35 @@
 spot,price,state,buyer
-Tennessee Titans,4,SOLD,krazam82
-Tampa Bay Buccaneers*,6,SOLD,robc23golf
-Washington Commanders,7,SOLD,robc23golf
-Arizona Cardinals*,6,SOLD,coin_card_collectibles
-Miami Dolphins,5,SOLD,coin_card_collectibles
-Chicago Bears,5,SOLD,robc23golf
-New Orleans Saints,6,SOLD,robc23golf
-Seattle Seahawks*,13,SOLD,chris0482
-Carolina Panthers,13,SOLD,chris0482
-#10,9,SOLD,quiznatodd_bidness
-Denver Broncos*,6,SOLD,robc23golf
-Dallas Cowboys,6,SOLD,robc23golf
-New York Giants,7,SOLD,dwebb1120
-#14,8,SOLD,seawitch540
-"Green Bay Packers, Los Angeles Chargers",9,SOLD,balloonknots22
-Baltimore Ravens*,8,SOLD,neeesh5
-Buffalo Bills,7,SOLD,robc23golf
-Pittsburgh Steelers,9,SOLD,robc23golf
-Las Vegas Raiders,6,SOLD,krazam82
-#20,1,OPEN,
+Arizona Cardinals*,,OPEN,
+Atlanta Falcons,,OPEN,
+Baltimore Ravens*,,OPEN,
+Buffalo Bills,,OPEN,
+Carolina Panthers,,OPEN,
+Chicago Bears*,,OPEN,
+Cincinnati Bengals*,,OPEN,
+Cleveland Browns,,OPEN,
+Dallas Cowboys,,OPEN,
+Denver Broncos*,,OPEN,
+Detroit Lions*,,OPEN,
+Green Bay Packers,,OPEN,
+Houston Texans,,OPEN,
+Indianapolis Colts,,OPEN,
+Jacksonville Jaguars,,OPEN,
+Kansas City Chiefs,,OPEN,
+Las Vegas Raiders*,,OPEN,
+Los Angeles Chargers,,OPEN,
+Los Angeles Rams,,OPEN,
+Miami Dolphins,,OPEN,
+Minnesota Vikings,,OPEN,
+New England Patriots*,,OPEN,
+New Orleans Saints,,OPEN,
+New York Giants,,OPEN,
+New York Jets,,OPEN,
+Philadelphia Eagles,,OPEN,
+Pittsburgh Steelers,,OPEN,
+San Francisco 49ers*,,OPEN,
+Seattle Seahawks*,,OPEN,
+Tampa Bay Buccaneers*,,OPEN,
+Tennessee Titans,,OPEN,
+Washington Commanders,,OPEN,
+MISC*,,OPEN,
+NIL,,OPEN,

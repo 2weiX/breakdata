@@ -1,13 +1,33 @@
 spot,price,state,buyer
-Tennessee Titans,11,SOLD,1hellofanoutlaw_74
-Chaser,11,SOLD,goonmitts
-New Orleans Saints,14,SOLD,1hellofanoutlaw_74
-Denver Broncos,19,SOLD,1hellofanoutlaw_74
-Arizona Cardinals,15,SOLD,necardco
-Minnesota Vikings,18,SOLD,necardco
-Philadelphia Eagles,17,SOLD,necardco
-Chaser,21,SOLD,1hellofanoutlaw_74
-San Francisco 49ers,13,SOLD,necardco
-Baltimore Ravens,11,SOLD,necardco
-Indianapolis Colts,11,SOLD,necardco
-Dallas Cowboys,12,SOLD,necardco
+Arizona Cardinals,,OPEN,
+Atlanta Falcons,,OPEN,
+Baltimore Ravens,,OPEN,
+Buffalo Bills,,OPEN,
+Carolina Panthers,,OPEN,
+Chicago Bears,,OPEN,
+Cincinnati Bengals,,OPEN,
+Cleveland Browns,,OPEN,
+Dallas Cowboys,,OPEN,
+Denver Broncos,,OPEN,
+Detroit Lions,,OPEN,
+Green Bay Packers,,OPEN,
+Houston Texans,,OPEN,
+Indianapolis Colts,,OPEN,
+Jacksonville Jaguars,,OPEN,
+Kansas City Chiefs,,OPEN,
+Las Vegas Raiders,,OPEN,
+Los Angeles Chargers,,OPEN,
+Los Angeles Rams,,OPEN,
+Miami Dolphins,,OPEN,
+Minnesota Vikings,,OPEN,
+New England Patriots,,OPEN,
+New Orleans Saints,,OPEN,
+New York Giants,,OPEN,
+New York Jets,,OPEN,
+Philadelphia Eagles,,OPEN,
+Pittsburgh Steelers,,OPEN,
+San Francisco 49ers,,OPEN,
+Seattle Seahawks,,OPEN,
+Tampa Bay Buccaneers,,OPEN,
+Tennessee Titans,,OPEN,
+Washington Commanders,,OPEN,

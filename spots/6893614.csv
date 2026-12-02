@@ -1,11 +1,11 @@
 spot,price,state,buyer
-Spot 1,9,SOLD,cardboardchaserz_millz
-Spot 2,9,SOLD,folben
-Spot 6,7,SOLD,cardboardchaserz_millz
-Spot 4,10,SOLD,brendan12345
-Spot 5,4,SOLD,brendan12345
-Spot 3,6,SOLD,r1s3n
-Spot 9,7,SOLD,mspencertonks
-Spot 8,10,SOLD,sammybarnes787
-Spot 7,7,SOLD,levarias
-Spot 10,10,SOLD,brendan12345
+#1,9,SOLD,cardboardchaserz_millz
+#2,9,SOLD,folben
+#3,7,SOLD,cardboardchaserz_millz
+#4,10,SOLD,brendan12345
+#5,10,OPEN,
+#6,10,OPEN,
+#7,10,OPEN,
+#8,10,SOLD,sammybarnes787
+#9,10,OPEN,
+#10,10,OPEN,

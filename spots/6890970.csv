@@ -1,24 +1,16 @@
 spot,price,state,buyer
-Atlanta Falcons,11,OPEN,
-Baltimore Ravens,15,OPEN,
 Carolina Panthers,12,SOLD,mcbarnes1970
 Chicago Bears,17,SOLD,spurg3
-Cleveland Browns,23,OPEN,
-Dallas Cowboys,17,OPEN,
-Green Bay Packers,12,OPEN,
 Kansas City Chiefs,18,SOLD,kaukris
 Las Vegas Raiders,33.6,SOLD,kent9999
-Los Angeles Chargers,14,OPEN,
-Los Angeles Rams,25,OPEN,
 Miami Dolphins,10,SOLD,nadeau24
-Minnesota Vikings,14,OPEN,
+Minnesota Vikings,7,SOLD,karsten808
 New York Giants,16.5,SOLD,damonip77
 New York Jets,17,SOLD,monsterhitsclub
-Philadelphia Eagles,16,OPEN,
 Steelers. Broncos & Colts,25,SOLD,mcbarnes1970
 Bills and San Fran,20,SOLD,karsten808
 "Bucs, Texans, Lions",25,SOLD,mcbarnes1970
 Titans & Commanders,20,SOLD,christopher53264
 "Cardinals, Patriots & Saints",35,SOLD,declanfr
 Seattle & Jacksonville,18,SOLD,damonip77
-Dallas & Eagles,19,OPEN,
+"Atlanta, Baltimore, Cleveland, Dallas, Green Bay, LA Chargers, LA Rams, Eagles.",85,SOLD,bubblegumbreaks

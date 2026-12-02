@@ -1,5 +1,5 @@
 spot,price,state,buyer
-SEC,75,OPEN,
+SEC,55,SOLD,queenybids
 Las Vegas Raiders,60,SOLD,queenybids
 Tennessee Titans,34,SOLD,wiz714sportscards
 Los Angeles Rams,60,OPEN,
@@ -24,7 +24,7 @@ Baltimore Ravens,39,OPEN,
 Washington Commanders,39,OPEN,
 Pittsburgh Steelers,20,SOLD,bryceneel34
 ACC,55,OPEN,
-Tampa Bay Buccaneers,45,OPEN,
+Tampa Bay Buccaneers,36,SOLD,queenybids
 Detroit Lions & Packers,55,SOLD,akroll
 Minnesota Vikings,34,OPEN,
 Carolina Panthers,34,OPEN,

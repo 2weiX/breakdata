@@ -2,7 +2,6 @@ spot,price,state,buyer
 Arizona Cardinals,75,OPEN,
 Atlanta Falcons,30,OPEN,
 Baltimore Ravens,45,OPEN,
-"Carolina Panthers, Jaguars",60,SOLD,czip
 Chicago Bears,85,SOLD,nelclinton
 Cleveland Browns,45,OPEN,
 Dallas Cowboys (SOUTHERNBREAKERS),48,SOLD,southernbreakers
@@ -36,7 +35,7 @@ Oklahoma Sooners,39,OPEN,
 Oklahoma State Cowboys,75,OPEN,
 Ole Miss Rebels,50,OPEN,
 South Carolina Gamecocks,50,OPEN,
-Texas Longhorns,100,SOLD,gooner82
+Texas Longhorns,114,OPEN,
 Texas A&M Aggies,25,OPEN,
 USC Trojans,50,OPEN,
 Vanderbilt Commodores,36,OPEN,
@@ -45,3 +44,4 @@ All Non Case Hit Teams (70 TEAMS),129,SOLD,codyc94
 New England Patriots,85,SOLD,glass_cannon
 STRINITY19,1,SOLD,strinity19
 Pittsburgh Steelers,48,SOLD,allison_1318
+"Carolina Panthers, Jaguars",60,SOLD,czip

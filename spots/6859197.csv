@@ -1,9 +1,8 @@
 spot,price,state,buyer
-Arizona Cardinals,22,SOLD,cbarls
+Arizona Cardinals,30,OPEN,
 Atlanta Falcons,11,SOLD,gmo5984
 Baltimore Ravens,14.4,SOLD,madcap158
 Buffalo Bills,20,SOLD,cbarls
-Vikings &Panthers,19,SOLD,highsteaks
 Chicago Bears,32,SOLD,coolio_collects
 Cleveland Browns,12.8,SOLD,216hits
 Dallas Cowboys,12,SOLD,gmo5984
@@ -18,7 +17,8 @@ Los Angeles Rams,14,SOLD,roldy07
 New Orleans Saints,10,SOLD,highsteaks
 New York Giants,18,SOLD,booker_b
 Jets Eagles Steelers  ,40,SOLD,vatorade
-San Francisco 49ers and Denver Broncos and Commanders ,34,SOLD,gmo5984
 Seattle Seahawks,11.2,SOLD,hawkslady7
 Tampa Bay Buccaneers,14.4,SOLD,madcap158
 Tennessee Titans,24,SOLD,booker_b
+Vikings &Panthers,19,SOLD,highsteaks
+San Francisco 49ers and Denver Broncos and Commanders ,34,SOLD,gmo5984
