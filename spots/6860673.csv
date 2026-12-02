@@ -1,9 +1,9 @@
 spot,price,state,buyer
-AFC West,140,OPEN,
-NFC North,125,OPEN,
-NFC East,120,OPEN,
-NFC West,115,OPEN,
-AFC East,110,OPEN,
-AFC North,100,OPEN,
+AFC West,125,SOLD,maidenbronco
+NFC North,100,SOLD,nofly
+NFC East,105,SOLD,swurl
+NFC West,95,SOLD,maidenbronco
+AFC East,100,OPEN,
+AFC North,85,OPEN,
 NFC South,90,SOLD,maverickrus1273
-AFC South,80,OPEN,
+AFC South,60,SOLD,swurl

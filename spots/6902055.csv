@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,11,SOLD,bglenn1522
+Atlanta Falcons,19,SOLD,dnome
+Baltimore Ravens,29,SOLD,bglenn1522
+Buffalo Bills,240,SOLD,sweensween6
+Carolina Panthers,141,SOLD,buzzy_sports
+Chicago Bears,133,SOLD,allen2626
+Cincinnati Bengals,131,SOLD,buzzy_sports
+Cleveland Browns,126,SOLD,buzzy_sports
+Dallas Cowboys,120,SOLD,allen2626
+Denver Broncos,170,SOLD,buzzy_sports
+Detroit Lions,138,SOLD,buzzy_sports
+Green Bay Packers,140,SOLD,buzzy_sports
+Houston Texans,5,SOLD,allen2626
+Indianapolis Colts,116,SOLD,allen2626
+Jacksonville Jaguars,131,SOLD,endzonechasers
+Kansas City Chiefs,139,SOLD,buzzy_sports
+Las Vegas Raiders,106,SOLD,buzzy_sports
+Los Angeles Chargers,166,SOLD,sweensween6
+Los Angeles Rams,121,SOLD,allen2626
+Miami Dolphins,13,SOLD,andrewcoo33488
+Minnesota Vikings,106,SOLD,endzonechasers
+New England Patriots,146,SOLD,buzzy_sports
+New Orleans Saints,17,SOLD,allen2626
+New York Giants,123,SOLD,buzzy_sports
+New York Jets,19,SOLD,coachg3514
+Philadelphia Eagles,116,SOLD,blaketx
+Pittsburgh Steelers,165,SOLD,sweensween6
+San Francisco 49ers,113,SOLD,buzzy_sports
+Seattle Seahawks,116,SOLD,buzzy_sports
+Tampa Bay Buccaneers,31,SOLD,buzzy_sports
+Tennessee Titans,124,SOLD,sweensween6
+Washington Commanders,112,SOLD,buzzy_sports
+MISC,43,SOLD,buzzy_sports
+T,141,SOLD,sweensween6
+#18,116,SOLD,327cards
+T,119,SOLD,buzzy_sports
+T,125,SOLD,buzzy_sports
+T,98,SOLD,endzonechasers
+T,128,SOLD,endzonechasers
+T,123,SOLD,endzonechasers
+T,81,SOLD,buzzy_sports

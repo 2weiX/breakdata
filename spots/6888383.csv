@@ -19,7 +19,7 @@ spot,price,state,buyer
 "337 - Brandon Cisse (RC), Green Bay Packers",1,OPEN,
 "203 - Kayshon Boutte, New England Patriots",1,OPEN,
 "208 - Christian Gonzalez, New England Patriots",1,OPEN,
-"366 - Behren Morton (RC), New England Patriots",1,OPEN,
+"366 - Behren Morton (RC), New England Patriots",11,SOLD,ryansul14188
 "367 - Eli Raridon (RC), New England Patriots",1,OPEN,
 "368 - Caleb Lomu (RC), New England Patriots",1,OPEN,
 "212 - Alvin Kamara & 211 - Travis Etienne Jr., New Orleans Saints",1,OPEN,
@@ -51,7 +51,7 @@ spot,price,state,buyer
 "90 - Marvin Mims Jr., Denver Broncos",1,OPEN,
 "60 - Tee Higgins, Cincinnati Bengals",1,OPEN,
 "61 - Andrei Iosivas, Cincinnati Bengals",1,OPEN,
-"69 - Harold Fannin Jr., Cleveland Browns",1,OPEN,
+"69 - Harold Fannin Jr., Cleveland Browns",11,SOLD,rob_christ
 "70 - Mason Graham & 73 - Denzel Ward & 74 - Grant Delpit, Cleveland Browns",1,OPEN,
 "101 - Sam LaPorta, Detroit Lions",1,OPEN,
 "399 - Antonio Williams (RC), Washington Commanders",1,OPEN,

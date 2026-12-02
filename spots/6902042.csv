@@ -1,38 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
+Arizona Cardinals,83,SOLD,cw9c
+Atlanta Falcons,57,SOLD,jack757518
+Baltimore Ravens,98,SOLD,sweensween6
+Buffalo Bills,90,SOLD,travis1742
+Carolina Panthers,42,SOLD,sweensween6
+Chicago Bears,130,SOLD,weijulia09976
+Cincinnati Bengals,68,SOLD,jack757518
+Cleveland Browns,165,SOLD,weijulia09976
+Dallas Cowboys,135,SOLD,cybinder
+Denver Broncos,98,SOLD,cybinder
+Detroit Lions,71,SOLD,brunoboys3
+Green Bay Packers,110,SOLD,cybinder
+Houston Texans,58,SOLD,sweensween6
+Indianapolis Colts,105,SOLD,sweensween6
+Jacksonville Jaguars,56,SOLD,slantbreaks
+Kansas City Chiefs,99,SOLD,cybinder
+Las Vegas Raiders,88,SOLD,paulie89
+Los Angeles Chargers,150,SOLD,paulie89
+Los Angeles Rams,140,SOLD,cybinder
+Miami Dolphins,59,SOLD,xmac15x
+Minnesota Vikings,110,SOLD,slantbreaks
+New England Patriots,100,SOLD,mitchcman
+New Orleans Saints,65,SOLD,drunkenfists
+New York Giants,125,SOLD,327cards
+New York Jets,150,SOLD,paulie89
+Philadelphia Eagles,99,SOLD,cybinder
+Pittsburgh Steelers,201,SOLD,weijulia09976
+San Francisco 49ers,89,SOLD,travis1742
+Seattle Seahawks,102,SOLD,travis1742
+Tampa Bay Buccaneers,122,SOLD,327cards
+Tennessee Titans,68,SOLD,cw9c
+Washington Commanders,64,SOLD,drunkenfists
+MISC,110,SOLD,cybinder
+DOWNTOWN,136,SOLD,cybinder
+DOWNTOWN,125,SOLD,mitchcman
+DOWNTOWN,110,SOLD,xmac15x
+DOWNTOWN,90,SOLD,travis1742
+T,105,SOLD,slantbreaks
+T,135,SOLD,cybinder
+#11,125,SOLD,ryancro33395
+T,110,SOLD,travis1742
+T,111,SOLD,cybinder
+T,110,SOLD,sweensween6
+T,89,SOLD,travis1742
+T,93,SOLD,sweensween6
+T,35,SOLD,drunkenfists
+T,54,SOLD,drunkenfists

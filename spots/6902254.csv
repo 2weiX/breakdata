@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-misc,,OPEN,
+Arizona Cardinals,154,SOLD,lyricaldreidel44
+Atlanta Falcons,213,SOLD,incognit0
+Baltimore Ravens,26,SOLD,neatplans3385
+Buffalo Bills,285,SOLD,cordobesn1usa
+Carolina Panthers,36,SOLD,neatplans3385
+Chicago Bears,238,SOLD,packheights
+Cincinnati Bengals,275,SOLD,lutherburden
+Cleveland Browns,325,SOLD,cordobesn1usa
+Dallas Cowboys,350,SOLD,cordobesn1usa
+Denver Broncos,155,SOLD,packheights
+Detroit Lions,267,SOLD,karim1995
+Green Bay Packers,120,SOLD,leafbeer
+Houston Texans,270,SOLD,incognit0
+Jacksonville Jaguars,79,SOLD,ditty23
+Kansas City Chiefs,190,SOLD,ditty23
+Las Vegas Raiders,398,SOLD,karim1995
+Los Angeles Chargers,315,SOLD,lutherburden
+Los Angeles Rams,330,SOLD,karim1995
+Miami Dolphins,250,SOLD,chasesports22
+Minnesota Vikings,330,SOLD,cordobesn1usa
+New England Patriots,225,SOLD,ditty23
+New York Giants,321,SOLD,karim1995
+Philadelphia Eagles,340,SOLD,cordobesn1usa
+Pittsburgh Steelers,290,SOLD,cordobesn1usa
+San Francisco 49ers,216,SOLD,lyricaldreidel44
+Seattle Seahawks,225,SOLD,neatplans3385
+Tampa Bay Buccaneers,10,SOLD,stovejobs
+Washington Commanders,44,SOLD,incognit0
+misc,283,SOLD,cordobesn1usa
+#4,230,SOLD,lutherburden
+#10,360,SOLD,karim1995
+#11,350,SOLD,karim1995
+#12,335,SOLD,cordobesn1usa
+#13,335,SOLD,cordobesn1usa
+#15,265,SOLD,cordobesn1usa
+#16,225,SOLD,dangsheeesh
+#17,250,SOLD,cordobesn1usa
+#18,250,SOLD,cordobesn1usa
+#20,240,SOLD,karim1995
+#22,230,SOLD,incognit0
+#24,272,SOLD,cordobesn1usa
+#29,218,SOLD,packheights
+#34,195,SOLD,lyricaldreidel44
+"New Orleans Saints, Tennessee Titans",18,SOLD,neatplans3385
+"Indianapolis Colts, New York Jets",3,SOLD,brandonharbert

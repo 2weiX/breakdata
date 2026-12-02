@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,12,OPEN,
-Atlanta Falcons,10,OPEN,
-Baltimore Ravens,17,OPEN,
-Buffalo Bills,23,OPEN,
+Arizona Cardinals,3,SOLD,rodero87
+Atlanta Falcons,11,SOLD,drewfreer
+Baltimore Ravens,15,SOLD,ziingerrr
+Buffalo Bills,20.7,SOLD,zergbreaks
 Carolina Panthers,24,OPEN,
-Chicago Bears,26,OPEN,
-Cincinnati Bengals,20,OPEN,
+Chicago Bears,26,SOLD,rorman69
+Cincinnati Bengals,9,SOLD,ennennio18234
 Cleveland Browns,34,OPEN,
 Dallas Cowboys,23,OPEN,
-Denver Broncos,29,OPEN,
+Denver Broncos,15,SOLD,ziingerrr
 Detroit Lions,17.1,SOLD,james_bond1235
 Green Bay Packers,24,OPEN,
-Houston Texans,11,OPEN,
+Houston Texans,5,SOLD,ennennio18234
 Indianapolis Colts,13,OPEN,
-Jacksonville Jaguars,34,OPEN,
+Jacksonville Jaguars,34,SOLD,rorman69
 Kansas City Chiefs,25,OPEN,
-Las Vegas Raiders,35,OPEN,
+Las Vegas Raiders,35,SOLD,rorman69
 Los Angeles Chargers,26,OPEN,
-Los Angeles Rams,13,OPEN,
+Los Angeles Rams,10.4,SOLD,rodero87
 Miami Dolphins,16,OPEN,
 Minnesota Vikings,6,SOLD,big27dog
 New England Patriots,20,OPEN,
 New Orleans Saints,30,OPEN,
 New York Giants,35,SOLD,mikeb1313
-New York Jets,10,OPEN,
+New York Jets,9,SOLD,ennennio18234
 Philadelphia Eagles,17,OPEN,
 Pittsburgh Steelers,21,OPEN,
-San Francisco 49ers,12,OPEN,
+San Francisco 49ers,12,SOLD,cpassingham
 Seattle Seahawks,22,OPEN,
 Tampa Bay Buccaneers,22,OPEN,
-Tennessee Titans,35,OPEN,
+Tennessee Titans,35,SOLD,rorman69
 Washington Commanders,15,SOLD,blancoz98
