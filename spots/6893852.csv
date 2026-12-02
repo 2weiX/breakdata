@@ -1,38 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-SEC,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-ACC,,OPEN,
-Notre Dame/ Other,,OPEN,
+Arizona Cardinals,6,SOLD,1williamjeacker
+Atlanta Falcons,6,SOLD,vincentcar78449
+Baltimore Ravens,6,SOLD,vincentcar78449
+Buffalo Bills,6,SOLD,tamkrey17
+Carolina Panthers,6,SOLD,cj8282
+Chicago Bears,6,SOLD,trotroy86810
+Cleveland Browns,6,SOLD,vincentcar78449
+Dallas Cowboys,8,SOLD,cj8282
+Denver Broncos,14,SOLD,1williamjeacker
+Detroit Lions,10,SOLD,jayvtv
+Green Bay Packers,6,SOLD,jayvtv
+Indianapolis Colts,6,SOLD,justicecards2026
+Jacksonville Jaguars,6,SOLD,1williamjeacker
+Kansas City Chiefs,6,SOLD,perchnperkins
+Las Vegas Raiders,13,SOLD,dylan_95
+Los Angeles Chargers,6,SOLD,1williamjeacker
+Los Angeles Rams,6,SOLD,1williamjeacker
+Miami Dolphins,6,SOLD,jayvtv
+Minnesota Vikings,6,SOLD,cj8282
+New England Patriots,6,SOLD,vincentcar78449
+New Orleans Saints,13,SOLD,trotroy86810
+New York Giants,6,SOLD,squirrel_dog
+New York Jets,6,SOLD,cj8282
+Philadelphia Eagles,6,SOLD,trotroy86810
+Pittsburgh Steelers,6,SOLD,cj8282
+San Francisco 49ers,6,SOLD,trotroy86810
+Seattle Seahawks,6,SOLD,trotroy86810
+Tampa Bay Buccaneers,6,SOLD,jayvtv
+Tennessee Titans,6,SOLD,timot85
+Washington Commanders,6,SOLD,derekgg2020
+SEC,13,SOLD,trotroy86810
+BIG 10,12,SOLD,jgraf8005
+BIG 12,13,SOLD,dylan_95
+ACC,12,SOLD,dylan_95
+Notre Dame/ Other,13,SOLD,dylan_95
+"Cincinnati Bengals, Houston Texans",8,SOLD,vincentcar78449

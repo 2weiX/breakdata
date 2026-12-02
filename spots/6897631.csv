@@ -1,0 +1,36 @@
+spot,price,state,buyer
+Arizona Cardinals,69,OPEN,
+Atlanta Falcons,10,SOLD,blueharborcards
+Buffalo Bills,69,SOLD,brittanyw142026
+Carolina Panthers,49,OPEN,
+Chicago Bears,110,SOLD,repeetoom
+Cincinnati Bengals,69,SOLD,brittanyw142026
+Cleveland Browns,69,OPEN,
+Dallas Cowboys,69,OPEN,
+Denver Broncos,69,OPEN,
+Detroit Lions,39,SOLD,strinity19
+Green Bay Packers,33,SOLD,kimmat86167
+Houston Texans,39,OPEN,
+Indianapolis Colts,30,SOLD,wed33
+Jacksonville Jaguars,49,OPEN,
+Kansas City Chiefs,71.2,SOLD,smitty8891
+Las Vegas Raiders,119,OPEN,
+Los Angeles Chargers,39.2,SOLD,mookb7982
+Los Angeles Rams,59,OPEN,
+New England Patriots,79,OPEN,
+New Orleans Saints,59,OPEN,
+New York Giants,79,OPEN,
+New York Jets,39,OPEN,
+Philadelphia Eagles,49,OPEN,
+Pittsburgh Steelers,49,OPEN,
+Seattle Seahawks,49,SOLD,dream_team
+Tampa Bay Buccaneers,89,OPEN,
+Tennessee Titans,69,OPEN,
+Washington Commanders,49,OPEN,
+"COLLEGE: ENTIRE BIG TEN: Michigan, Ohio State, Penn State, Oregon, USC, Washington, Illinois, Indiana, Iowa, Maryland, Michigan State, Minnesota, Nebraska, Northwestern, Purdue, Rutgers, UCLA, and Wisconsin",29,SOLD,smitty8891
+"COLLEGE: Entire SEC EXCEPT TEXAS (TEXAS SOLD INDVIDUALLY): ALABAMA, ARKANSAS, AUBURN, FLORIDA, GEORGIA, KENTUCKY, LSU, MISSISSIPI STATE, MISSOURI, OKLAHAMA, OLE MISS, SOUTH CAROLINA, TENNESSEE, TEXAS A & M, VANDERBILT",29,SOLD,n_unit864
+"COLLEGE: ENTIRE BIG TWELVE: Arizona, Baylor, Colorado, Utah, Arizona State, BYU, Cincinnati, Houston, Iowa State, Kansas, Kansas State, Oklahoma State, TCU, Texas Tech, UCF, and West Virginia",33,OPEN,
+"COLLEGE: ENTIRE ACC: Clemson, Florida State, Miami, Stanford, Boston College, California, Duke, Louisville, NC State, Pittsburgh, SMU, Syracuse, UNC, Virginia, and Wake Forest",33,OPEN,
+TEXAS,9,SOLD,jamesdav49900
+"COLLEGE: GROUP OF FIVE AND UCONN AND HIGH SCHOOLS: Akron, Boise State, Delaware, Fresno State, Louisiana (ULL), New Mexico, San Diego State, Texas State, Tulsa, UNLV, Western Kentucky, Western Michigan, Washington State, and Wyoming",8,SOLD,n_unit864
+NOTRE DAME,15,SOLD,brittanyw142026

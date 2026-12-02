@@ -1,25 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,13,OPEN,
 Atlanta Falcons,6,SOLD,phatzdomino
-Baltimore Ravens,9,OPEN,
 Carolina Panthers,8,OPEN,
 Cincinnati Bengals,16,SOLD,tommy_2spins
 Denver Broncos,7,OPEN,
-Detroit Lions,8,OPEN,
+Detroit Lions,6.8,SOLD,mstonilynn
 Green Bay Packers,7.65,SOLD,paullucas23
 Houston Texans,5,SOLD,nickgideon
 Indianapolis Colts,5,OPEN,
-Jacksonville Jaguars,14,OPEN,
+Jacksonville Jaguars,14,SOLD,flexxdaripper
 Las Vegas Raiders,26.4,SOLD,tommy_2spins
 Los Angeles Chargers,6,OPEN,
-Los Angeles Rams,12,OPEN,
+Los Angeles Rams,9.6,SOLD,breadzybones88
 Miami Dolphins,5,OPEN,
 Minnesota Vikings,9,OPEN,
-New Orleans Saints,10,OPEN,
 New York Giants,17.6,SOLD,tommy_2spins
-Philadelphia Eagles,6,OPEN,
+Philadelphia Eagles,6,SOLD,nickgideon
 "Pittsburgh Steelers, JETS, COWBOYS",17,SOLD,dbl1162
-Seattle Seahawks,12,OPEN,
-Tampa Bay Buccaneers,10,OPEN,
+Seattle Seahawks,9.6,SOLD,mstonilynn
+Tampa Bay Buccaneers,8,SOLD,breadzybones88
 Tennessee Titans,10,OPEN,
 Washington Commanders,8,OPEN,
+"Arizona Cardinals, RAVENS, SAINTS ",25,SOLD,ohiohiahoosier

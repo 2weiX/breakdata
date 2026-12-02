@@ -1,44 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Independants,,OPEN,
-BIG 10,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-PAC 12,,OPEN,
-American ,,OPEN,
-Mountain West,,OPEN,
-Sun Belt,,OPEN,
-Conference USA,,OPEN,
-MAC/ SWAC,,OPEN,
+Arizona Cardinals,8,SOLD,caba187
+Atlanta Falcons,5,SOLD,jacobtho32085
+Baltimore Ravens,6,SOLD,austinpatella
+Buffalo Bills,6,SOLD,eyemilkmen
+Carolina Panthers,7,SOLD,icebreakerrips
+Chicago Bears,7,SOLD,austinpatella
+Cincinnati Bengals,10,SOLD,spudcoin
+Cleveland Browns,6,SOLD,caba187
+Dallas Cowboys,5,SOLD,spudcoin
+Denver Broncos,6,SOLD,eyemilkmen
+Detroit Lions,4,SOLD,jacobtho32085
+Green Bay Packers,6,SOLD,acoraptor
+Houston Texans,1,SOLD,caba187
+Indianapolis Colts,6,SOLD,jameslvlup
+Jacksonville Jaguars,7,SOLD,myninja_rips
+Kansas City Chiefs,6,SOLD,austinpatella
+Las Vegas Raiders,7,SOLD,gobears99
+Los Angeles Chargers,4,SOLD,caba187
+Los Angeles Rams,6,SOLD,austinpatella
+Miami Dolphins,3,SOLD,eyemilkmen
+Minnesota Vikings,7,SOLD,spudcoin
+New England Patriots,7,SOLD,austinpatella
+New Orleans Saints,4,SOLD,eyemilkmen
+New York Giants,6,SOLD,austinpatella
+New York Jets,6,SOLD,acoraptor
+Philadelphia Eagles,7,SOLD,bizonap
+Pittsburgh Steelers,6,SOLD,gobears99
+San Francisco 49ers,11,SOLD,austinpatella
+Seattle Seahawks,7,SOLD,bizonap
+Tampa Bay Buccaneers,11,SOLD,myninja_rips
+Tennessee Titans,6,SOLD,caba187
+Washington Commanders,6,SOLD,spudcoin
+Independants,6,SOLD,eyemilkmen
+BIG 10,7,SOLD,myninja_rips
+ACC,6,SOLD,eyemilkmen
+SEC,5,SOLD,austinpatella
+BIG 12,7,SOLD,caba187
+PAC 12,4,SOLD,jacobtho32085
+Mountain West,6,SOLD,austinpatella
+#14,1,SOLD,spudcoin
+#17,6,SOLD,austinpatella
+#21,7,SOLD,caba187
+"American , Sun Belt, Conference USA, MAC/ SWAC",8,SOLD,jacobtho32085

@@ -1,0 +1,48 @@
+spot,price,state,buyer
+Los Angeles Chargers,320,SOLD,prost
+San Francisco 49ers,348.5,SOLD,openthebeaches
+New York Giants,310,SOLD,prost
+Minnesota Vikings,300,SOLD,openthebeaches
+Cleveland Browns,320,SOLD,openthebeaches
+MISC,330,SOLD,openthebeaches
+Seattle Seahawks,330,SOLD,str8cashhomey
+Green Bay Packers,335,SOLD,str8cashhomey
+Chicago Bears,350,SOLD,str8cashhomey
+Kansas City Chiefs,330,SOLD,str8cashhomey
+Pittsburgh Steelers,320,SOLD,jonand81600
+#12,320,SOLD,prost
+#13,290,SOLD,str8cashhomey
+Buffalo Bills,335,SOLD,openthebeaches
+#15,333,SOLD,openthebeaches
+#16,286,SOLD,str8cashhomey
+#17,302,SOLD,openthebeaches
+Baltimore Ravens,262,SOLD,jonand81600
+#19,310,SOLD,openthebeaches
+#20,330,SOLD,openthebeaches
+Tampa Bay Buccaneers,340,SOLD,dkass75
+#22,297.5,SOLD,dkass75
+#23,370,SOLD,dkass75
+Detroit Lions,380,SOLD,tawilo
+Los Angeles Rams,421,SOLD,tawilo
+#26,438,SOLD,tawilo
+New England Patriots,380,SOLD,tawilo
+#28,310,SOLD,openthebeaches
+Cincinnati Bengals,300,SOLD,jonand81600
+Denver Broncos,310,SOLD,tawilo
+Dallas Cowboys,263,SOLD,jonand81600
+New Orleans Saints,413,SOLD,tawilo
+#33,180,SOLD,jonand81600
+Arizona Cardinals,58,SOLD,tawilo
+Philadelphia Eagles,60,SOLD,tawilo
+#36,16,SOLD,tawilo
+#37,16,SOLD,tawilo
+Carolina Panthers,11,SOLD,coarct_sports
+Miami Dolphins,11,SOLD,coarct_sports
+Las Vegas Raiders,16,SOLD,funkyripper
+Jacksonville Jaguars,17,SOLD,funkyripper
+Houston Texans,1,SOLD,coarct_sports
+Indianapolis Colts,6,SOLD,coarct_sports
+Washington Commanders,33,SOLD,coarct_sports
+Atlanta Falcons,17,SOLD,fatman101
+New York Jets,1,SOLD,dogjuice17
+Tennessee Titans,7,SOLD,fatman101

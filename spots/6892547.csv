@@ -1,12 +1,34 @@
 spot,price,state,buyer
-#1,25,SOLD,stephenwestina
 Las Vegas Raiders,25,SOLD,pcas63
 Tennessee Titans,25,SOLD,stephenwestina
 Baltimore Ravens,26,SOLD,pcas63
 New York Giants,25,SOLD,stephenwestina
 Arizona Cardinals,25,SOLD,pcas63
-#7,30,SOLD,justhereforripz
 Kansas City Chiefs,25,SOLD,pcas63
 New England Patriots,25,SOLD,ashtonhaw73294
 Jacksonville Jaguars,25,SOLD,pcas63
-#11,1,OPEN,
+T,25,SOLD,stephenwestina
+New York Jets,30,SOLD,justhereforripz
+Buffalo Bills,25,SOLD,asassen
+Carolina Panthers,25,SOLD,asassen
+Minnesota Vikings,25,SOLD,alecburke23
+Detroit Lions,25,SOLD,reefdtb
+New Orleans Saints,25,SOLD,juicereef
+Denver Broncos,25,SOLD,picklessbc
+Houston Texans,25,SOLD,whizsbc
+Green Bay Packers,25,SOLD,juicereef
+Pittsburgh Steelers,25,SOLD,joeburrow4prez
+Los Angeles Rams,25,SOLD,juicereef
+Tampa Bay Buccaneers,25,SOLD,joeburrow4prez
+Chicago Bears,50,SOLD,juicereef
+San Francisco 49ers,25,SOLD,reefcheef
+Indianapolis Colts,25,SOLD,pcas63
+Dallas Cowboys,25,SOLD,browntowncards34
+Cincinnati Bengals,35,SOLD,joeburrow4prez
+Cleveland Browns,35,SOLD,juicereef
+Seattle Seahawks,35,SOLD,kjlewey
+Washington Commanders,30,SOLD,kjlewey
+Los Angeles Chargers,30,SOLD,asassen
+Atlanta Falcons,22,SOLD,asassen
+Philadelphia Eagles,3,SOLD,reefdtb
+Miami Dolphins,3,SOLD,reefcheef

@@ -1,44 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Independants,,OPEN,
-BIG 10,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-PAC 12,,OPEN,
-American ,,OPEN,
-Mountain West,,OPEN,
-Sun Belt,,OPEN,
-Conference USA,,OPEN,
-MAC/ SWAC,,OPEN,
+Arizona Cardinals,11,SOLD,austinpatella
+Atlanta Falcons,6,SOLD,maszk1
+Baltimore Ravens,3,SOLD,austinpatella
+Buffalo Bills,8,SOLD,xfactorripps
+Carolina Panthers,7,SOLD,maszk1
+Chicago Bears,6,SOLD,maszk1
+Cincinnati Bengals,5,SOLD,maszk1
+Cleveland Browns,5,SOLD,maszk1
+Dallas Cowboys,4,SOLD,acoraptor
+Denver Broncos,8,SOLD,maszk1
+Detroit Lions,7,SOLD,totsteven
+Green Bay Packers,6,SOLD,maszk1
+Houston Texans,1,SOLD,acoraptor
+Indianapolis Colts,7,SOLD,maszk1
+Jacksonville Jaguars,6,SOLD,rcdorato
+Kansas City Chiefs,4,SOLD,austinpatella
+Las Vegas Raiders,8,SOLD,spudcoin
+Los Angeles Chargers,7,SOLD,totsteven
+Los Angeles Rams,5,SOLD,maszk1
+Miami Dolphins,15,SOLD,xfactorripps
+Minnesota Vikings,4,SOLD,austinpatella
+New England Patriots,9,SOLD,xfactorripps
+New Orleans Saints,7,SOLD,maszk1
+New York Giants,7,SOLD,maszk1
+New York Jets,5,SOLD,supraman925
+Philadelphia Eagles,7,SOLD,maszk1
+Pittsburgh Steelers,7,SOLD,maszk1
+San Francisco 49ers,6,SOLD,maszk1
+Seattle Seahawks,5,SOLD,maszk1
+Tampa Bay Buccaneers,5,SOLD,spudcoin
+Tennessee Titans,7,SOLD,maszk1
+Independants,8,SOLD,acoraptor
+BIG 10,4,SOLD,austinpatella
+ACC,7,SOLD,maszk1
+SEC,9,SOLD,xfactorripps
+BIG 12,7,SOLD,maszk1
+PAC 12,1,SOLD,acoraptor
+American ,6,SOLD,maszk1
+Sun Belt,7,SOLD,acoraptor
+Conference USA,8,SOLD,dericktur82953
+#9,5,SOLD,maszk1
+#13,5,SOLD,maszk1
+#21,6,SOLD,maszk1
+#29,9,SOLD,totsteven
+#33,8,SOLD,maszk1
+#37,10,SOLD,maszk1
+"Washington Commanders, Mountain West, MAC/ SWAC",1,SOLD,royale747

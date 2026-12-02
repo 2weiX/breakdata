@@ -1,32 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,65,OPEN,
 Atlanta Falcons,25,OPEN,
-Baltimore Ravens,55,OPEN,
-Buffalo Bills,65,OPEN,
-Carolina Panthers,40,OPEN,
+Baltimore Ravens,40,OPEN,
+Carolina Panthers,35,OPEN,
 Chicago Bears,50,SOLD,abearsfan23
-Cincinnati Bengals,65,OPEN,
-Cleveland Browns,45,OPEN,
-Dallas Cowboys,45,OPEN,
+Cleveland Browns,35,OPEN,
 Detroit Lions,39,SOLD,cast1973
-Green Bay Packers,45,OPEN,
+Green Bay Packers,30,SOLD,big_zs_cards
 Houston Texans,25,OPEN,
-Indianapolis Colts,30,OPEN,
-Jacksonville Jaguars,40,OPEN,
-Kansas City Chiefs,85,OPEN,
-Las Vegas Raiders,105,OPEN,
+Indianapolis Colts,25,OPEN,
+Kansas City Chiefs,70,OPEN,
+Las Vegas Raiders,95,OPEN,
 Los Angeles Chargers,19,SOLD,zucco0120
-Los Angeles Rams,65,OPEN,
+Los Angeles Rams,60,OPEN,
 Miami Dolphins,25,OPEN,
 Minnesota Vikings,25,SOLD,ryebread7801
-New England Patriots,65,OPEN,
-New Orleans Saints,40,OPEN,
+New England Patriots,55,OPEN,
+New Orleans Saints,35,OPEN,
 New York Giants,40,SOLD,key09
 New York Jets,25,SOLD,mackattack2323
-Philadelphia Eagles,40,OPEN,
+Philadelphia Eagles,30,OPEN,
 Pittsburgh Steelers,28,SOLD,jacksonk24
 San Francisco 49ers,40,SOLD,bangarangandrew
 Seattle Seahawks,21,SOLD,mackattack2323
 Tampa Bay Buccaneers,30,SOLD,simdamon
 Tennessee Titans,21,SOLD,mackattack2323
-Washington Commanders,30,OPEN,
+Washington Commanders,21,SOLD,wsummers25
+"Arizona Cardinals, Buffalo Bills, Cincinnati Bengals",105,SOLD,bangarangandrew
+Jacksonville Jaguars & Dallas Cowboys,55,SOLD,big_zs_cards

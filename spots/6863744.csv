@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,8,SOLD,ksm2
+Atlanta Falcons,2,SOLD,sutterman90
+Baltimore Ravens,2,SOLD,jimsim97882
+Buffalo Bills,8,SOLD,ksm2
+Carolina Panthers,8,SOLD,sir_broseph
+Chicago Bears,3,SOLD,jimsim97882
+Cincinnati Bengals,2,SOLD,jimsim97882
+Cleveland Browns,2,SOLD,jimsim97882
+Dallas Cowboys,2,SOLD,sutterman90
+Denver Broncos,1,SOLD,sutterman90
+Detroit Lions,4,SOLD,jimsim97882
+Green Bay Packers,3,SOLD,sutterman90
+Houston Texans,2,SOLD,sutterman90
+Indianapolis Colts,2,SOLD,jimsim97882
+Jacksonville Jaguars,8,SOLD,ksm2
+Kansas City Chiefs,3,SOLD,sir_broseph
+Las Vegas Raiders,2,SOLD,jimsim97882
+Los Angeles Chargers,3,SOLD,jimsim97882
+Los Angeles Rams,2,SOLD,jimsim97882
+Miami Dolphins,2,SOLD,sutterman90
+Minnesota Vikings,8,SOLD,sir_broseph
+New England Patriots,3,SOLD,jimsim97882
+New Orleans Saints,8,SOLD,sir_broseph
+New York Giants,4,SOLD,jimsim97882
+New York Jets,2,SOLD,sutterman90
+Philadelphia Eagles,2,SOLD,sutterman90
+Pittsburgh Steelers,2,SOLD,jimsim97882
+San Francisco 49ers,1,SOLD,sutterman90
+Seattle Seahawks,8,SOLD,sir_broseph
+Tampa Bay Buccaneers,8,SOLD,ksm2
+Tennessee Titans,2,SOLD,sutterman90
+Washington Commanders,8,SOLD,sir_broseph
+NIL SPOT,36,SOLD,jimsim97882

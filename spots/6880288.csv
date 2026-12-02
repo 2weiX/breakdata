@@ -1,31 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,100,OPEN,
-Atlanta Falcons,25,OPEN,
+Arizona Cardinals,90,SOLD,sodano33
 Baltimore Ravens,50,OPEN,
 Buffalo Bills/New England Patriots/Seattle Seahawks,170,SOLD,g_johnson19
 Carolina Panthers,30,OPEN,
 Chicago Bears,44,SOLD,dw2835
-Cincinnati Bengals,55,OPEN,
-Cleveland Browns,45,OPEN,
-Dallas Cowboys,60,OPEN,
-Denver Broncos,48,OPEN,
+Cincinnati Bengals,40,SOLD,showtime61555
+Cleveland Browns,40,OPEN,
+Dallas Cowboys,55,OPEN,
+Denver Broncos,42,OPEN,
 Detroit Lions,40,SOLD,hollywoodzcards
-Green Bay Packers,45,OPEN,
-Houston Texans,25,OPEN,
-Indianapolis Colts,25,OPEN,
+Green Bay Packers,40,OPEN,
 Jacksonville Jaguars,48,OPEN,
-Kansas City Chiefs,65,OPEN,
+Kansas City Chiefs,50,SOLD,flexxdaripper
 Las Vegas Raiders,85,SOLD,tyland82
 Los Angeles Chargers,45,OPEN,
-Los Angeles Rams,75,OPEN,
+Los Angeles Rams,62,SOLD,sodano33
 Miami Dolphins,25,SOLD,tankerman57
 Minnesota Vikings,45,OPEN,
-New Orleans Saints,65,OPEN,
-New York Giants,50,OPEN,
-New York Jets,30,OPEN,
+New Orleans Saints,55,OPEN,
+New York Giants,46,OPEN,
+New York Jets,25.5,SOLD,dark_lord_collectibles
 Philadelphia Eagles,35,OPEN,
-Pittsburgh Steelers,48,OPEN,
-San Francisco 49ers,60,OPEN,
-Tampa Bay Buccaneers,60,OPEN,
-Tennessee Titans,70,OPEN,
-Washington Commanders,40,OPEN,
+Pittsburgh Steelers,42,OPEN,
+San Francisco 49ers,55,OPEN,
+Tampa Bay Buccaneers,50,SOLD,g_johnson19
+Tennessee Titans,60,SOLD,flexxdaripper
+Washington Commanders,40,SOLD,sodano33
+Indianapolis Colts/Houston Texans/Atlanta Falcons,60,SOLD,g_johnson19

@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,27,SOLD,shlahtty
+Baltimore Ravens,51,SOLD,claydry
+Buffalo Bills,51,SOLD,uniquefinds314
+Chicago Bears,48,SOLD,uniquefinds314
+Cincinnati Bengals,37,SOLD,jeux
+Cleveland Browns,58,SOLD,shlahtty
+Dallas Cowboys,54,SOLD,uniquefinds314
+Denver Broncos,23,SOLD,shlahtty
+Detroit Lions,65,SOLD,nholland164
+Green Bay Packers,57,SOLD,shlahtty
+Houston Texans,45,SOLD,shlahtty
+Jacksonville Jaguars,51,SOLD,shlahtty
+Kansas City Chiefs,46,SOLD,uniquefinds314
+Las Vegas Raiders,48,SOLD,shlahtty
+Los Angeles Chargers,54,SOLD,goonies_gunna_goon
+Los Angeles Rams,53,SOLD,uniquefinds314
+Miami Dolphins,27,SOLD,shlahtty
+Minnesota Vikings,59,SOLD,uniquefinds314
+New England Patriots,59,SOLD,uniquefinds314
+New Orleans Saints,35,SOLD,shlahtty
+New York Giants,61,SOLD,uniquefinds314
+Philadelphia Eagles,51,SOLD,kadyndil
+Pittsburgh Steelers,37,SOLD,willzcardzz
+San Francisco 49ers,54,SOLD,uniquefinds314
+Seattle Seahawks,46,SOLD,willzcardzz
+Tampa Bay Buccaneers,50,SOLD,shlahtty
+Tennessee Titans,46,SOLD,shlahtty
+Washington Commanders,48,SOLD,adafug
+MISC,37,SOLD,shlahtty
+#1,53,SOLD,uniquefinds314
+#9,47,SOLD,uniquefinds314
+#10,45,SOLD,kadyndil
+#13,60,SOLD,noahf71738
+#15,50,SOLD,jeux
+#20,58,SOLD,uniquefinds314
+"Arizona Cardinals, Carolina Panthers, Indianapolis Colts, New York Jets",1,SOLD,robo12

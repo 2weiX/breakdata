@@ -1,83 +1,73 @@
 spot,price,state,buyer
-Akron,6,OPEN,
-Alabama,12,OPEN,
-Arizona,8,OPEN,
-Arizona State,9,OPEN,
-Arkansas,8,OPEN,
-Auburn,7,OPEN,
-Baylor,6,OPEN,
-Boise State,6,OPEN,
-Boston College,6,OPEN,
-BYU,23,OPEN,
-California,15,OPEN,
-Cincinnati,6,OPEN,
-Clemson,12,OPEN,
-Colorado,7,OPEN,
-Delaware,6,OPEN,
-Duke,6,OPEN,
-Florida,9,OPEN,
+Akron,2,SOLD,black_mask_cards
+Alabama,9.6,SOLD,twidustin58497
+Arizona,1,SOLD,cstewart24
+Arkansas,2,SOLD,dw2835
+Auburn,5.6,SOLD,deerkiller1970
+Baylor,4,SOLD,pittknightbuyingacc
+Boise State,3,SOLD,cstewart24
+Boston College,5,SOLD,taterhead4568
+BYU,18.4,SOLD,horns24trading
+California,12,SOLD,prestobandz7
+Cincinnati,2,SOLD,horns24trading
+Clemson,9.6,SOLD,va_wildman
+Colorado,2,SOLD,dw2835
+Delaware,4.8,SOLD,va_wildman
+Duke,3.5,SOLD,pittknightbuyingacc
+Florida,6,SOLD,horns24trading
 Florida State,7.2,SOLD,aguguillermo
-Fresno State,6,OPEN,
-Georgia,13,OPEN,
-Houston,7,OPEN,
-Illinois,6,OPEN,
-Indiana,19,OPEN,
-Iowa,8,OPEN,
-Iowa State,7,OPEN,
-Kansas,8,OPEN,
-Kansas State,7,OPEN,
-Kentucky,9,OPEN,
-Louisiana (ULL),7,OPEN,
-Louisville,7,OPEN,
-LSU,13,OPEN,
-Maryland,8,OPEN,
-Miami,29,OPEN,
-Michigan,18,OPEN,
-Michigan State,8,OPEN,
-Minnesota,6,OPEN,
+Fresno State,2,SOLD,dw2835
+Georgia,10.4,SOLD,twidustin58497
+Houston,3,SOLD,deerkiller1970
+Illinois,1,SOLD,pittknightbuyingacc
+Iowa,2,SOLD,deerkiller1970
+Iowa State,5.6,SOLD,va_wildman
+Kansas State,4,SOLD,dw2835
+Kentucky,7,SOLD,va_wildman
+Louisiana (ULL),5.75,SOLD,cstewart24
+Louisville,2,SOLD,taterhead4568
+LSU,9,SOLD,deerkiller1970
+Maryland,2,SOLD,jodietm23
+Miami,29,SOLD,black_mask_cards
+Michigan,6,SOLD,va_wildman
+Michigan State,6.4,SOLD,cstewart24
+Minnesota,1,SOLD,taterhead4568
 Mississippi State,16,SOLD,tommypar03434
-Missouri,8,OPEN,
-NC State,6,OPEN,
-Nebraska,8,OPEN,
-New Mexico,6,OPEN,
-Northwestern,6,OPEN,
-Ohio State,21,OPEN,
-Oklahoma,12,OPEN,
+Missouri,6,SOLD,jodietm23
+NC State,2,SOLD,deerkiller1970
+New Mexico,1,SOLD,deerkiller1970
+Northwestern,5,SOLD,deerkiller1970
+Ohio State,6,SOLD,va_wildman
+Oklahoma,9.6,SOLD,deerkiller1970
 Oklahoma State and Notre Dame,60,SOLD,dw2835
-Ole Miss,13,OPEN,
-Oregon,14,OPEN,
-Penn State,9,OPEN,
-Purdue,7,OPEN,
-Rutgers,12,OPEN,
-San Diego State,6,OPEN,
-SMU,6,OPEN,
-South Carolina,15,OPEN,
-Stanford,9,OPEN,
-Syracuse,6,OPEN,
-TCU,7,OPEN,
-Tennessee,11,OPEN,
-Texas,39,OPEN,
-Texas A&M,16,OPEN,
-Texas State,8,OPEN,
-Texas Tech,10,OPEN,
-Tulsa,6,OPEN,
-UCF,6,OPEN,
-UCLA,6,OPEN,
-UConn,6,OPEN,
-UNC,6,OPEN,
-UNLV,6,OPEN,
-USC,12,OPEN,
-Utah,8,OPEN,
-Vanderbilt,10,OPEN,
-Virginia,6,OPEN,
+Ole Miss,9.1,SOLD,horns24trading
+Oregon,10,SOLD,horns24trading
+Penn State,7.2,SOLD,twidustin58497
+Purdue,3,SOLD,trevorgeo
+Rutgers,6,SOLD,horns24trading
+San Diego State,2,SOLD,tio_sam
+SMU,4.8,SOLD,deerkiller1970
+South Carolina,2,SOLD,pittknightbuyingacc
+Syracuse,4.8,SOLD,twidustin58497
+Tennessee,8.8,SOLD,william67
+Texas A&M,0,SOLD,dw2835
+Texas State,6,SOLD,wbb21
+Tulsa,4.8,SOLD,wbb21
+UCF,6,SOLD,dw2835
+UConn,1,SOLD,cstewart24
+UNLV,2,SOLD,deerkiller1970
+USC,10,SOLD,bamsquad
+Vanderbilt,5,SOLD,bamsquad
+Virginia,2,SOLD,trevorgeo
 Wake Forest,6,SOLD,dw2835
-Washington,18,OPEN,
-West Virginia,6,OPEN,
-Western Kentucky,6,OPEN,
-Western Michigan,6,OPEN,
-Wisconsin,7,OPEN,
-WSU,6,OPEN,
-Wyoming,7,OPEN,
-Firebaugh High School (Josh Allen High School Card),8,OPEN,
-Isidore Newman School (Peyton Manning High School Card),8,OPEN,
+Washington,18,SOLD,jodyjod67763
+West Virginia,3,SOLD,taterhead4568
+Western Michigan,1,SOLD,taterhead4568
+Wisconsin,3,SOLD,taterhead4568
+WSU,2,SOLD,taterhead4568
+Wyoming,2,SOLD,taterhead4568
+Firebaugh High School (Josh Allen High School Card),6,SOLD,kgcollectable17
+Isidore Newman School (Peyton Manning High School Card),5.6,SOLD,horns24trading
 Caleb Williams High School,6,SOLD,dw2835
+"Arizona State, ucla, unc, western kentucky, kansas, nebraska, texas tech, utah, stanford, tcu",63,SOLD,dw2835
+Indiana and Texas,43,SOLD,horns24trading

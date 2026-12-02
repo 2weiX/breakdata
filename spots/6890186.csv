@@ -1,34 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,118,SOLD,brokerbros
+Atlanta Falcons,108,SOLD,victorysports_
+Baltimore Ravens,132,SOLD,brennerant
+Buffalo Bills,170,SOLD,spartyy15
+Carolina Panthers,83,SOLD,victorysports_
+Chicago Bears,175,SOLD,ryantaca
+Cincinnati Bengals,142,SOLD,brennerant
+Cleveland Browns,145,SOLD,spartyy15
+Dallas Cowboys,190,SOLD,ryantaca
+Denver Broncos,116,SOLD,harveyiscool
+Detroit Lions,100,SOLD,victorysports_
+Green Bay Packers,185,SOLD,327cards
+Houston Texans,145,SOLD,ryantaca
+Indianapolis Colts,155,SOLD,spartyy15
+Jacksonville Jaguars,180,SOLD,ryantaca
+Kansas City Chiefs,106,SOLD,327cards
+Las Vegas Raiders,164,SOLD,327cards
+Los Angeles Chargers,145,SOLD,ejchap
+Los Angeles Rams,151,SOLD,victorysports_
+Miami Dolphins,120,SOLD,steveo0052
+Minnesota Vikings,86,SOLD,victorysports_
+New England Patriots,174,SOLD,327cards
+New Orleans Saints,99,SOLD,victorysports_
+New York Giants,155,SOLD,bglenn1522
+New York Jets,145,SOLD,ryantaca
+Philadelphia Eagles,175,SOLD,brokerbros
+Pittsburgh Steelers,160,SOLD,327cards
+San Francisco 49ers,150,SOLD,harveyiscool
+Seattle Seahawks,185,SOLD,ryantaca
+Tampa Bay Buccaneers,120,SOLD,ryantaca
+Tennessee Titans,83,SOLD,victorysports_
+Washington Commanders,115,SOLD,steveo0052
+MISC,175,SOLD,brennerant
+T2,175,SOLD,ryantaca
+T1,150,SOLD,spartyy15
+#11,165,SOLD,bstreasures
+T3,110,SOLD,ryantaca

@@ -1,44 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Independants,,OPEN,
-BIG 10,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-PAC 12,,OPEN,
-American ,,OPEN,
-Mountain West,,OPEN,
-Sun Belt,,OPEN,
-Conference USA,,OPEN,
-MAC/ SWAC,,OPEN,
+Arizona Cardinals,11,SOLD,henrymuddybut
+Atlanta Falcons,9,SOLD,matthou41188
+Buffalo Bills,10,SOLD,keithezo
+Carolina Panthers,12,SOLD,rswoish
+Chicago Bears,8,SOLD,henrymuddybut
+Cincinnati Bengals,9,SOLD,loney1010
+Cleveland Browns,6,SOLD,classy72
+Dallas Cowboys,6,SOLD,acoraptor
+Denver Broncos,2,SOLD,acoraptor
+Detroit Lions,1,SOLD,acoraptor
+Green Bay Packers,6,SOLD,spudcoin
+Jacksonville Jaguars,12,SOLD,henrymuddybut
+Kansas City Chiefs,8,SOLD,keithezo
+Las Vegas Raiders,10,SOLD,austinpatella
+Los Angeles Chargers,6,SOLD,eyemilkmen
+Los Angeles Rams,7,SOLD,keithezo
+Miami Dolphins,7,SOLD,keithezo
+Minnesota Vikings,7,SOLD,classy72
+New England Patriots,8,SOLD,austinpatella
+New Orleans Saints,12,SOLD,henrymuddybut
+New York Giants,6,SOLD,austinpatella
+New York Jets,6,SOLD,acoraptor
+Philadelphia Eagles,6,SOLD,acoraptor
+Pittsburgh Steelers,6,SOLD,henrymuddybut
+San Francisco 49ers,6,SOLD,caba187
+Seattle Seahawks,2,SOLD,henrymuddybut
+Tampa Bay Buccaneers,7,SOLD,papasausagelink
+Tennessee Titans,5,SOLD,msal04926
+Washington Commanders,14,SOLD,matthou41188
+BIG 10,10,SOLD,keithezo
+ACC,11,SOLD,matthou41188
+SEC,14,SOLD,loney1010
+PAC 12,6,SOLD,caba187
+American ,11,SOLD,loney1010
+Sun Belt,9,SOLD,austinpatella
+#1,6,SOLD,caba187
+#24,11,SOLD,henrymuddybut
+"Indianapolis Colts, Independants",23,SOLD,henrymuddybut
+"Baltimore Ravens, BIG 12",13,SOLD,henrymuddybut
+"Houston Texans, Mountain West, Conference USA, MAC/ SWAC",8,SOLD,kpow01
