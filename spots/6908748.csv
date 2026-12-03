@@ -1,59 +1,49 @@
 spot,price,state,buyer
 Arizona Cardinals,1,SOLD,cj_shake_and_breakz
-Atlanta Falcons,1,OPEN,
-Baltimore Ravens,1,OPEN,
-Buffalo Bills,1,OPEN,
-Carolina Panthers,1,OPEN,
 Chicago Bears,1,SOLD,abearsfan23
 Cincinnati Bengals,1,SOLD,ryebread7801
-Cleveland Browns,1,OPEN,
 Dallas Cowboys,1,SOLD,cj_shake_and_breakz
 Detroit Lions,1,SOLD,cj_shake_and_breakz
 Green Bay Packers,1,SOLD,abearsfan23
-Houston Texans,1,OPEN,
-Indianapolis Colts,1,OPEN,
-Jacksonville Jaguars,1,OPEN,
-Kansas City Chiefs,1,OPEN,
 Las Vegas Raiders,1,SOLD,cj_shake_and_breakz
-Los Angeles Chargers,1,OPEN,
-Los Angeles Rams,1,OPEN,
 Miami Dolphins,1,SOLD,cj_shake_and_breakz
 Minnesota Vikings,1,SOLD,ryebread7801
 New England Patriots,1,SOLD,ryebread7801
-New Orleans Saints,1,OPEN,
 New York Giants,1,SOLD,cj_shake_and_breakz
-New York Jets,1,OPEN,
-Philadelphia Eagles,1,OPEN,
 Pittsburgh Steelers,1,SOLD,cj_shake_and_breakz
-San Francisco 49ers,1,OPEN,
-Seattle Seahawks,1,OPEN,
-Tampa Bay Buccaneers,1,OPEN,
-Tennessee Titans,1,OPEN,
-Washington Commanders,1,OPEN,
-"TCU, Tennessee, Utah, Virginia, West Virginia, Washington, Wisconsin",1,OPEN,
 Texas A&M & Texas Tech,1,SOLD,cj_shake_and_breakz
 Texas,1,SOLD,cj_shake_and_breakz
 USC,1,SOLD,cj_shake_and_breakz
-"Stanford, SMU, South Carolina",1,OPEN,
-Notre Dame,1,OPEN,
-Ohio State,1,OPEN,
 Alabama,1,SOLD,cj_shake_and_breakz
 Oklahoma,1,SOLD,cj_shake_and_breakz
 Oklahoma State,1,SOLD,cj_shake_and_breakz
-Ole Miss,1,OPEN,
 Oregon,2,SOLD,cj_shake_and_breakz
-"Penn State, SMU",1,OPEN,
-"ASU, Arkansas, Auburn, Boston College",1,OPEN,
-BYU,1,OPEN,
-Clemson,1,OPEN,
-"California, Colorado, Duke",1,OPEN,
 "Florida, FSU",1,SOLD,cj_shake_and_breakz
-Georgia,1,OPEN,
-"High School, Houston, Illinois",1,OPEN,
-Indiana,1,OPEN,
-"Kansas, Kansas State, Kentucky, Michigan State",1,OPEN,
-LSU,1,OPEN,
-Miami,1,OPEN,
-Michigan,1,OPEN,
-Missouri,1,OPEN,
-"NC State, Nebraska, UNC",1,OPEN,
+Atlanta Falcons & Carolina Panthers,1,SOLD,tyonfye
+Baltimore Ravens,1,SOLD,abearsfan23
+Buffalo Bills,1,SOLD,abearsfan23
+Cleveland Browns & Houston Texans & Indy Colts,2,SOLD,frankbre78
+Jacksonville Jaguars & KC Chiefs,1,SOLD,abearsfan23
+Los Angeles Chargers & Rams,1,SOLD,ryebread7801
+New Orleans Saints & Philly Birds & SF 9ers,0,SOLD,bangarangandrew
+New York Jets,1,SOLD,oklahomaflickcardmerchant
+Tampa Bay Buccaneers,1,SOLD,frankbre78
+Tennessee Titans & Washington Commanders,1,SOLD,tyonfye
+"TCU, Tennessee, Utah, Virginia, West Virginia, Washington, Wisconsin",1,SOLD,frankbre78
+"Stanford, SMU, South Carolina & Seattle Seahawks",2,SOLD,simdamon
+Notre Dame,6,SOLD,cj_shake_and_breakz
+Ohio State,5,SOLD,frankbre78
+Ole Miss,1,SOLD,abearsfan23
+"Penn State, SMU, BYU",1,SOLD,cj_shake_and_breakz
+"ASU, Arkansas, Auburn, Boston College",1,SOLD,simdamon
+Clemson,1,SOLD,simdamon
+"California, Colorado, Duke",1,SOLD,simdamon
+Georgia,1,SOLD,oklahomaflickcardmerchant
+"High School, Houston, Illinois",1,SOLD,abearsfan23
+Indiana,3,SOLD,simdamon
+"Kansas, Kansas State, Kentucky, Michigan State",1,SOLD,simdamon
+LSU,1,SOLD,simdamon
+Miami,3,SOLD,cj_shake_and_breakz
+Michigan,3,SOLD,cj_shake_and_breakz
+Missouri,1,SOLD,cj_shake_and_breakz
+"NC State, Nebraska, UNC",1,SOLD,simdamon

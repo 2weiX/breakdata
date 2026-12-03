@@ -1,44 +1,49 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Independants,,OPEN,
-BIG 10,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-PAC 12,,OPEN,
-American ,,OPEN,
-Mountain West,,OPEN,
-Sun Belt,,OPEN,
-Conference USA,,OPEN,
-MAC/ SWAC,,OPEN,
+#1,9,SOLD,kt2gt01
+Arizona Cardinals,3,SOLD,loney1010
+#3,8,SOLD,loney1010
+#4,9,SOLD,loney1010
+Carolina Panthers,5,SOLD,retromountaineer
+New York Jets,5,SOLD,retromountaineer
+Cleveland Browns,6,SOLD,loney1010
+Atlanta Falcons,7,SOLD,retromountaineer
+Tennessee Titans,6,SOLD,loney1010
+New York Giants,9,SOLD,loney1010
+BIG 10,1,SOLD,retromountaineer
+Sun Belt,7,SOLD,marioflo25969
+Buffalo Bills,7,SOLD,retromountaineer
+Cincinnati Bengals,8,SOLD,loney1010
+Green Bay Packers,6,SOLD,marioflo25969
+Independants,9,SOLD,xfactorripps
+BIG 12,7,SOLD,retromountaineer
+New England Patriots,7,SOLD,xfactorripps
+Los Angeles Rams,26,SOLD,xfactorripps
+#20,8,SOLD,pb_nco
+#21,9,SOLD,pb_nco
+Minnesota Vikings,10,SOLD,pb_nco
+"Las Vegas Raiders, Tampa Bay Buccaneers",22,SOLD,pb_nco
+#24,8,SOLD,loney1010
+Chicago Bears,9,SOLD,tony5003
+ACC,8,SOLD,retromountaineer
+Dallas Cowboys,8,SOLD,loney1010
+Baltimore Ravens,9,SOLD,pb_nco
+#29,8,SOLD,retromountaineer
+PAC 12,9,SOLD,pb_nco
+#31,9,SOLD,loney1010
+Denver Broncos,10,SOLD,loney1010
+Pittsburgh Steelers,10,SOLD,xfactorripps
+Kansas City Chiefs,10,SOLD,pb_nco
+Jacksonville Jaguars,10,SOLD,loney1010
+New Orleans Saints,9,SOLD,beebizzle02
+Miami Dolphins,9,SOLD,loney1010
+Los Angeles Chargers,8,SOLD,loney1010
+#39,13,SOLD,rippinautos
+Detroit Lions,16,SOLD,rippinautos
+Seattle Seahawks,14,SOLD,loney1010
+Indianapolis Colts,15,SOLD,rippinautos
+Houston Texans,13,SOLD,loney1010
+San Francisco 49ers,11,SOLD,loney1010
+Washington Commanders,9,SOLD,beebizzle02
+MAC/ SWAC,11,SOLD,pb_nco
+SEC,10,SOLD,loney1010
+"Philadelphia Eagles, American , Mountain West, Conference USA",1,SOLD,modelo0526

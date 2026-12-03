@@ -1,0 +1,33 @@
+spot,price,state,buyer
+Arizona Cardinals,75,OPEN,
+Atlanta Falcons,30,OPEN,
+Baltimore Ravens,40,OPEN,
+Buffalo Bills,60,OPEN,
+Carolina Panthers,40,OPEN,
+Chicago Bears,40,SOLD,denniskal70811
+Cincinnati Bengals,28,SOLD,franksantillan
+Cleveland Browns,35,OPEN,
+Dallas Cowboys,55,OPEN,
+Denver Broncos,44,OPEN,
+Detroit Lions,40,OPEN,
+Green Bay Packers,30,OPEN,
+Houston Texans,30,OPEN,
+Indianapolis Colts,25,OPEN,
+Jacksonville Jaguars,50,OPEN,
+Kansas City Chiefs,60,OPEN,
+Las Vegas Raiders,125,SOLD,franksantillan
+Los Angeles Chargers,35,OPEN,
+Los Angeles Rams,60,OPEN,
+Miami Dolphins,25,OPEN,
+Minnesota Vikings,28,OPEN,
+New England Patriots,60,OPEN,
+New Orleans Saints,35,OPEN,
+New York Giants,55,OPEN,
+New York Jets,45,OPEN,
+Philadelphia Eagles,45,OPEN,
+Pittsburgh Steelers,55,OPEN,
+San Francisco 49ers,40,SOLD,denniskal70811
+Seattle Seahawks,35,OPEN,
+Tampa Bay Buccaneers,30,OPEN,
+Tennessee Titans,55,OPEN,
+Washington Commanders,40,OPEN,

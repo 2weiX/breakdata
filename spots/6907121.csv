@@ -1,44 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Independants,,OPEN,
-BIG 10,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-PAC 12,,OPEN,
-American ,,OPEN,
-Mountain West,,OPEN,
-Sun Belt,,OPEN,
-Conference USA,,OPEN,
-MAC/ SWAC,,OPEN,
+Las Vegas Raiders,13,SOLD,modelo0526
+Indianapolis Colts,7,SOLD,modelo0526
+Arizona Cardinals,7,SOLD,joshualac
+Los Angeles Rams,6,SOLD,modelo0526
+Buffalo Bills,6,SOLD,joshualac
+#6,13,SOLD,tony5003
+Baltimore Ravens,12,SOLD,tony5003
+Minnesota Vikings,12,SOLD,joshualac
+Chicago Bears,11,SOLD,sheedytc11
+New Orleans Saints,9,SOLD,sheedytc11
+Tampa Bay Buccaneers,10,SOLD,joshualac
+BIG 10,5,SOLD,petpresto11
+ACC,6,SOLD,petpresto11
+Independants,7,SOLD,joshualac
+American ,6,SOLD,petpresto11
+Tennessee Titans,10,SOLD,joshualac
+Washington Commanders,1,SOLD,petpresto11
+#18,6,SOLD,gmxcards29
+Los Angeles Chargers,6,SOLD,petpresto11
+San Francisco 49ers,10,SOLD,sheedytc11
+New York Giants,10,SOLD,sheedytc11
+Philadelphia Eagles,6,SOLD,gmxcards29
+Kansas City Chiefs,5,SOLD,gmxcards29
+SEC,19,SOLD,tony5003
+Atlanta Falcons,10,SOLD,sheedytc11
+Pittsburgh Steelers,6,SOLD,sheedytc11
+Jacksonville Jaguars,8,SOLD,sheedytc11
+Carolina Panthers,8,SOLD,gmxcards29
+Cleveland Browns,7,SOLD,sheedytc11
+"Denver Broncos, Green Bay Packers",14,SOLD,gmxcards29
+New England Patriots,8,SOLD,joshualac
+"New York Jets, BIG 12",28,SOLD,joshualac
+Miami Dolphins,6,SOLD,sheedytc11
+Cincinnati Bengals,6,SOLD,sheedytc11
+Detroit Lions,6,SOLD,sheedytc11
+Seattle Seahawks,4,SOLD,a55h013
+Dallas Cowboys,4,SOLD,petpresto11
+"Houston Texans, PAC 12, Mountain West, Sun Belt, Conference USA, MAC/ SWAC",5,SOLD,modelo0526

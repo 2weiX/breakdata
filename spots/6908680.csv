@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+T1,200,SOLD,nicolascosta
+Los Angeles Rams,201,SOLD,nicolascosta
+San Francisco 49ers,180,SOLD,robertbeddd
+Seattle Seahawks,165,SOLD,charlie_ribs
+Los Angeles Chargers,166,SOLD,xxxsnoop213xxx
+Detroit Lions,165,SOLD,billyd13
+Kansas City Chiefs,165,SOLD,billyd13
+Denver Broncos,166,SOLD,xxxsnoop213xxx
+New England Patriots,166,SOLD,robertbeddd
+T2,165,SOLD,billyd13
+Chicago Bears,145,SOLD,charlie_ribs
+Tennessee Titans,155,SOLD,nicolascosta
+Cincinnati Bengals,169,SOLD,nicolascosta
+T3,140,SOLD,billyd13
+Dallas Cowboys,140,SOLD,billyd13
+T4,130,SOLD,charlie_ribs
+Pittsburgh Steelers,125,SOLD,billyd13
+Tampa Bay Buccaneers,125,SOLD,charlie_ribs
+T5,125,SOLD,joshkelly55rc
+Washington Commanders,125,SOLD,joshkelly55rc
+Green Bay Packers,125,SOLD,joshkelly55rc
+Philadelphia Eagles,143,SOLD,philstreasuremb
+T6,140,SOLD,joshkelly55rc
+Baltimore Ravens,145,SOLD,joshkelly55rc
+MISC,145,SOLD,joshkelly55rc
+Minnesota Vikings,138,SOLD,joshkelly55rc
+T8,138,SOLD,brennerant
+T7,148,SOLD,brennerant
+Cleveland Browns,158,SOLD,philstreasuremb
+Buffalo Bills,140,SOLD,brennerant
+Jacksonville Jaguars,118,SOLD,nathsteecards
+Las Vegas Raiders,115,SOLD,nathsteecards
+Miami Dolphins,120,SOLD,nathsteecards
+Carolina Panthers,120,SOLD,ozzie2397
+Indianapolis Colts,125,SOLD,xxxsnoop213xxx
+New York Giants,122,SOLD,ejchap
+Atlanta Falcons,68,SOLD,brennerant
+New York Jets,70,SOLD,saltymikecards
+Houston Texans,70,SOLD,saltymikecards
+Arizona Cardinals,70,SOLD,saltymikecards
+New Orleans Saints,41,SOLD,philstreasuremb

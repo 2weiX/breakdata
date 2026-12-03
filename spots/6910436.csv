@@ -1,34 +1,49 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Chicago Bears,3005,SOLD,sam_nubz
+#2,3150,SOLD,sam_nubz
+Pittsburgh Steelers,3350,SOLD,sam_nubz
+Cleveland Browns,3250,SOLD,sam_nubz
+Los Angeles Rams,3250,SOLD,sam_nubz
+Buffalo Bills,3150,SOLD,sam_nubz
+Detroit Lions,2905,SOLD,primepullsyakima
+#8,3500,SOLD,primepullsyakima
+Minnesota Vikings,3050,SOLD,sam_nubz
+#10,3150,SOLD,jo3flo
+#11,3250,SOLD,sam_nubz
+New England Patriots,3450,SOLD,jo3flo
+#13,2950,SOLD,sam_nubz
+Denver Broncos,3500,SOLD,owinthehouse
+#15,3550,SOLD,owinthehouse
+#16,3300,SOLD,sam_nubz
+Cincinnati Bengals,3600,SOLD,owinthehouse
+Dallas Cowboys,3950,SOLD,owinthehouse
+Kansas City Chiefs,3950,SOLD,owinthehouse
+New York Giants,3550,SOLD,sam_nubz
+#21,3550,SOLD,owinthehouse
+#22,3650,SOLD,sam_nubz
+#23,3250,SOLD,primepullsyakima
+Atlanta Falcons,3400,SOLD,harlan2007
+Indianapolis Colts,3400,SOLD,harlan2007
+#26,3651,SOLD,owinthehouse
+Los Angeles Chargers,3400,SOLD,harlan2007
+San Francisco 49ers,3850,SOLD,harlan2007
+Tampa Bay Buccaneers,3550,SOLD,harlan2007
+Washington Commanders,7050,SOLD,harlan2007
+#31,3250,SOLD,sam_nubz
+Green Bay Packers,265,SOLD,harlan2007
+Carolina Panthers,200,SOLD,jwilly3100
+Houston Texans,205,SOLD,harlan2007
+Seattle Seahawks,205,SOLD,lhord_12
+Miami Dolphins,201,SOLD,harlan2007
+Jacksonville Jaguars,286,SOLD,harlan2007
+MISC,220,SOLD,harlan2007
+New Orleans Saints,261,SOLD,harlan2007
+Tennessee Titans,294,SOLD,harlan2007
+Arizona Cardinals,254,SOLD,harlan2007
+New York Jets,249,SOLD,harlan2007
+Baltimore Ravens,279,SOLD,harlan2007
+#44,404,SOLD,harlan2007
+#45,394,SOLD,harlan2007
+Las Vegas Raiders,440,SOLD,harlan2007
+Philadelphia Eagles,500,SOLD,harlan2007
+#48,200,SOLD,harlan2007

@@ -1,33 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,15,SOLD,cash112011
+San Francisco 49ers,17,SOLD,cash112011
+Las Vegas Raiders,16,SOLD,cdub624
+Cleveland Browns,16,SOLD,cash112011
+#5,19,SOLD,ryamissy
+Buffalo Bills,16,SOLD,cash112011
+Dallas Cowboys,23,SOLD,cash112011
+#8,20,SOLD,dakcards
+Miscellaneous,18,SOLD,cash112011
+Jacksonville Jaguars,17,SOLD,mpake
+Houston Texans,21,SOLD,mpake
+Seattle Seahawks,17,SOLD,straydog2323
+New York Giants,18,SOLD,straydog2323
+New England Patriots,21,SOLD,straydog2323
+Carolina Panthers,18,SOLD,straydog2323
+Detroit Lions,22,SOLD,mpake
+#17,19,SOLD,ryamissy
+New Orleans Saints,18,SOLD,robertsmi52693
+Minnesota Vikings,20,SOLD,robertsmi52693
+Washington Commanders,18,SOLD,packersfan111
+Green Bay Packers,21,SOLD,straydog2323
+#22,18,SOLD,cash112011
+Cincinnati Bengals,20,SOLD,cash112011
+Pittsburgh Steelers,18,SOLD,cash112011
+Miami Dolphins,18,SOLD,cash112011
+#26,17,SOLD,cash112011
+Indianapolis Colts,18,SOLD,mooch1523
+Los Angeles Rams,16,SOLD,cash112011
+Los Angeles Chargers,18,SOLD,straydog2323
+#30,1,SOLD,cash112011
+Denver Broncos,17,SOLD,straydog2323
+New York Jets,15,SOLD,cash112011
+Baltimore Ravens,18,SOLD,phinsup_sportscards
+Tennessee Titans,17,SOLD,cash112011
+Philadelphia Eagles,17,SOLD,xxalexcluexx
+Atlanta Falcons,17,SOLD,cash112011
+Kansas City Chiefs,18,SOLD,cash112011
+Tampa Bay Buccaneers,41,SOLD,phinsup_sportscards

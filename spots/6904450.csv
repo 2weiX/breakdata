@@ -1,0 +1,41 @@
+spot,price,state,buyer
+Milwaukee Bucks,36,SOLD,disco954
+#2,37,SOLD,notoriousbad
+#3,47,SOLD,disco954
+Washington Wizards,54,SOLD,disco954
+#5,51,SOLD,disco954
+Oklahoma City Thunder,51,SOLD,riverredd99
+#7,60,SOLD,riverredd99
+#8,56,SOLD,riverredd99
+San Antonio Spurs,1,SOLD,disco954
+Orlando Magic,57,SOLD,riverredd99
+Portland Trail Blazers,42,SOLD,disco954
+LA Lakers,68,SOLD,sachsel
+Chicago Bulls,73,SOLD,sachsel
+Memphis Grizzlies,75,SOLD,sachsel
+Golden State Warriors,74,SOLD,riverredd99
+Boston Celtics,30,SOLD,disco954
+Dallas Mavericks,65,SOLD,sachsel
+Minnesota Timberwolves,50,SOLD,disco954
+Utah Jazz,34,SOLD,mikeyc1018
+#20,76,SOLD,sachsel
+#21,77,SOLD,disco954
+Sacramento Kings,53,SOLD,mikeyc1018
+#23,43,SOLD,sachsel
+Atlanta Hawks,1,SOLD,mikeyc1018
+New Orleans Pelicans,38,SOLD,bjung3
+#26,38,SOLD,bjung3
+#27,42,SOLD,bjung3
+#28,42,SOLD,bjung3
+Cleveland Cavaliers,37,SOLD,sachsel
+New York Knicks,43,SOLD,barash725
+Toronto Raptors,44,SOLD,sachsel
+Detroit Pistons,1,SOLD,mikeyc1018
+Houston Rockets,46,SOLD,sachsel
+Indiana Pacers,46,SOLD,ale_coholic
+LA Clippers,42,SOLD,ale_coholic
+Phoenix Suns,46,SOLD,mikeyc1018
+Philadelphia Sixers,53,SOLD,ale_coholic
+#38,1,SOLD,mikeyc1018
+"Charlotte Hornets, Denver Nuggets, Miami Heat",3,SOLD,mikeyc1018
+Brooklyn Nets,17,SOLD,bjung3

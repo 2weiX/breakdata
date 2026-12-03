@@ -1,0 +1,38 @@
+spot,price,state,buyer
+Buffalo Bills,32,SOLD,kennedysgoldenbreaks
+#2,32,SOLD,ackpackrips
+#3,36,SOLD,ackpackrips
+Kansas City Chiefs,38,SOLD,letsgetthis23
+Cincinnati Bengals,34,SOLD,ackpackrips
+Pittsburgh Steelers,37,SOLD,letsgetthis23
+San Francisco 49ers,32,SOLD,ackpackrips
+Baltimore Ravens,37,SOLD,ackpackrips
+New England Patriots,37,SOLD,ackpackrips
+Cleveland Browns,39,SOLD,ackpackrips
+Washington Commanders,26,SOLD,hodge_podge_
+Carolina Panthers,39,SOLD,camfrmne
+Detroit Lions,39,SOLD,ttran1044
+New York Jets,39,SOLD,whizwitcardz
+New York Giants,32,SOLD,hodge_podge_
+Tampa Bay Buccaneers,38,SOLD,in_the_hyphen
+New Orleans Saints,36,SOLD,camfrmne
+Houston Texans,40,SOLD,in_the_hyphen
+Minnesota Vikings,37,SOLD,ttran1044
+Green Bay Packers,38,SOLD,in_the_hyphen
+Miami Dolphins,32,SOLD,ttran1044
+Dallas Cowboys,32,SOLD,in_the_hyphen
+Philadelphia Eagles,38,SOLD,hodge_podge_
+Los Angeles Rams,33,SOLD,ttran1044
+Las Vegas Raiders,29,SOLD,whizwitcardz
+Chicago Bears,29,SOLD,whizwitcardz
+NUKE,36,SOLD,in_the_hyphen
+Arizona Cardinals,28,SOLD,in_the_hyphen
+Jacksonville Jaguars,28,SOLD,travis_pontes
+Los Angeles Chargers,30,SOLD,travis_pontes
+Denver Broncos,32,SOLD,ttran1044
+Tennessee Titans,27,SOLD,travis_pontes
+Seattle Seahawks,28,SOLD,travis_pontes
+NUKE,30,SOLD,kennedysgoldenbreaks
+Atlanta Falcons,7,SOLD,kennedysgoldenbreaks
+Indianapolis Colts,3,SOLD,camfrmne
+MISC,24,SOLD,travis_pontes

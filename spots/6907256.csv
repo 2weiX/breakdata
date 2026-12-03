@@ -2,7 +2,6 @@ spot,price,state,buyer
 Arizona Cardinals and Las Vegas Raiders,210,SOLD,robstace2014
 Atlanta Falcons and Miami Dolphins,40,SOLD,dangerlogan
 Baltimore Ravens,20,SOLD,zacwil50
-Carolina Panthers,50,OPEN,
 Chicago Bears,50,SOLD,sullyscards10
 Cincinnati Bengals,56,SOLD,robstace2014
 Cleveland Browns and Houston Texans,58.5,SOLD,spencera24453
@@ -11,14 +10,14 @@ Detroit Lions,30,SOLD,teknickles
 Green Bay Packers,10,SOLD,bril986
 Indianapolis Colts,28,SOLD,scottris11634
 Kansas City Chiefs,70,SOLD,briangoe48013
-Los Angeles Chargers,45,OPEN,
 New England Patriots,49.5,SOLD,sparky_hammer
-New Orleans Saints,70,OPEN,
 New York Giants,60,SOLD,sparky_hammer
-New York Jets,45,OPEN,
 Philadelphia Eagles,35,SOLD,zacwil50
-Pittsburgh Steelers,70,OPEN,
 San Francisco 49ers,46.75,SOLD,dunross19400
 Seattle Seahawks,40,SOLD,briangoe48013
 Tennessee Titans and Jacksonville Jaguars,70,SOLD,robstace2014
 Washington Commanders Tampa Bay Buccaneers,100,SOLD,pc_nashville
+Carolina Panthers,22.5,SOLD,zacwil50
+Los Angeles Chargers,20,SOLD,briangoe48013
+New York Jets,21,SOLD,teknickles
+"Steelers, Saints",72,SOLD,robstace2014

@@ -1,0 +1,39 @@
+spot,price,state,buyer
+Pittsburgh Steelers,374,SOLD,bfred
+Minnesota Vikings,369.75,SOLD,dkass75
+Washington Commanders,445,SOLD,dkass75
+Dallas Cowboys,378.25,SOLD,mettaworldpeace
+#5,611,SOLD,mettaworldpeace
+New England Patriots,460,SOLD,mettaworldpeace
+Los Angeles Chargers,451,SOLD,mettaworldpeace
+Kansas City Chiefs,369.75,SOLD,prost
+Chicago Bears,391,SOLD,chambergs
+Cleveland Browns,425,SOLD,prost
+San Francisco 49ers,411,SOLD,prost
+Los Angeles Rams,460,SOLD,prost
+Cincinnati Bengals,610,SOLD,prost
+#14,450,SOLD,prost
+#15,310,SOLD,prost
+#16,310,SOLD,prost
+#17,330,SOLD,dkass75
+#18,330,SOLD,dkass75
+Philadelphia Eagles,340,SOLD,krzkev9
+Denver Broncos,331,SOLD,krzkev9
+#21,295,SOLD,prost
+#22,295,SOLD,prost
+#23,295,SOLD,prost
+MISC,270,SOLD,bfred
+Detroit Lions,235,SOLD,krzkev9
+#26,245,SOLD,prost
+"Indianapolis Colts, New York Jets, Las Vegas Raiders, New Orleans Saints",15,SOLD,sitball
+"Arizona Cardinals, Jacksonville Jaguars",16,SOLD,coarct_sports
+Tennessee Titans,5,SOLD,sitball
+"Miami Dolphins, Carolina Panthers",16,SOLD,treverdur
+Seattle Seahawks,22,SOLD,sitball
+Houston Texans,10,SOLD,sitball
+Atlanta Falcons,25,SOLD,chambergs
+Baltimore Ravens,53,SOLD,chambergs
+Tampa Bay Buccaneers,37,SOLD,coarct_sports
+Buffalo Bills,286,SOLD,chambergs
+Green Bay Packers,291.55,SOLD,patoc15119
+New York Giants,600,SOLD,patoc15119
