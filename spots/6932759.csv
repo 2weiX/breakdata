@@ -1,33 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Indianapolis Colts,22,SOLD,xmasbabypickleog
+Tampa Bay Buccaneers,19,SOLD,xmasbabypickleog
+Atlanta Falcons,16,SOLD,jwbm_rocketcity_breaks
+Los Angeles Rams,16,SOLD,jwbm_rocketcity_breaks
+Washington Commanders,18,SOLD,xmasbabypickleog
+Houston Texans,19,SOLD,xmasbabypickleog
+Seattle Seahawks,17,SOLD,xmasbabypickleog
+Miami Dolphins,19,SOLD,xmasbabypickleog
+Minnesota Vikings,20,SOLD,xmasbabypickleog
+Arizona Cardinals,51,SOLD,xmasbabypickleog
+New York Jets,50,SOLD,xmasbabypickleog
+Dallas Cowboys,44,SOLD,xmasbabypickleog
+Buffalo Bills,39,SOLD,xmasbabypickleog
+San Francisco 49ers,41,SOLD,xmasbabypickleog
+"Las Vegas Raiders, Tennessee Titans",63,SOLD,xmasbabypickleog
+"Carolina Panthers, New York Giants",68,SOLD,xmasbabypickleog
+"Detroit Lions, Green Bay Packers, Pittsburgh Steelers",74,SOLD,xmasbabypickleog
+New England Patriots,38,SOLD,xmasbabypickleog
+Kansas City Chiefs,51,SOLD,xmasbabypickleog
+Philadelphia Eagles,63,SOLD,xmasbabypickleog
+Denver Broncos,51,SOLD,xmasbabypickleog
+Cincinnati Bengals,58,SOLD,xmasbabypickleog
+New Orleans Saints,63,SOLD,xmasbabypickleog
+"Cleveland Browns, Los Angeles Chargers",85,SOLD,xmasbabypickleog
+Baltimore Ravens,188,SOLD,xmasbabypickleog

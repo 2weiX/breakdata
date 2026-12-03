@@ -2,9 +2,42 @@ spot,price,state,buyer
 Atlanta Falcons,7,SOLD,uptickmiami
 #2,7,SOLD,uptickmiami
 San Francisco 49ers,10,SOLD,redman27
-Washington Commanders,9,SOLD,uptickmiami
+Green Bay Packers,9,SOLD,uptickmiami
 Chicago Bears,9,SOLD,redman27
 Houston Texans,10,SOLD,jimsim97882
 Denver Broncos,9,SOLD,jvr1985
 Minnesota Vikings,13,SOLD,scott8gk
-#9,1,OPEN,
+#9,12,SOLD,uptickmiami
+Miami Dolphins,10,SOLD,jbouchie
+Detroit Lions,9,SOLD,jvr1985
+Indianapolis Colts,9,SOLD,jbouchie
+Seattle Seahawks,11,SOLD,mikei6
+Dallas Cowboys,11,SOLD,mikei6
+Tampa Bay Buccaneers,11,SOLD,ryrooney15
+New England Patriots,11,SOLD,ryrooney15
+#17,11,SOLD,nickolasgri
+New Orleans Saints,14,SOLD,mikei6
+Buffalo Bills,11,SOLD,nickolasgri
+Los Angeles Chargers,9,SOLD,nickolasgri
+Pittsburgh Steelers,7,SOLD,uptickmiami
+Arizona Cardinals,7,SOLD,ryrooney15
+Los Angeles Rams,7,SOLD,jimsim97882
+New York Jets,6,SOLD,jbouchie
+New York Giants,6,SOLD,jimsim97882
+Tennessee Titans,7,SOLD,rob2003
+#27,6,SOLD,jbouchie
+Washington Commanders,5,SOLD,jimsim97882
+Cincinnati Bengals,5,SOLD,jbouchie
+#30,1,SOLD,jimsim97882
+Cleveland Browns,3,SOLD,jimsim97882
+Jacksonville Jaguars,4,SOLD,pullsbydonald
+Las Vegas Raiders,5,SOLD,pullsbydonald
+Philadelphia Eagles,5,SOLD,ryrooney15
+Carolina Panthers,5,SOLD,muddawg1986
+Kansas City Chiefs,1,SOLD,jimsim97882
+Baltimore Ravens,8,SOLD,cdogg05
+ALL OTHER,44,SOLD,cardkillacorey
+SEC,52,SOLD,bvollmer
+BIG 10,43,SOLD,jbouchie
+BIG 12,30,SOLD,jvr1985
+ACC,36,SOLD,amy_heussinger

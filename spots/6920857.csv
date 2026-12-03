@@ -2,12 +2,12 @@ spot,price,state,buyer
 Tampa Bay Buccaneers,170,SOLD,bglenn1522
 T,205,SOLD,bglenn1522
 Cleveland Browns,205,SOLD,327cards
-#4,220,SOLD,327cards
+T,220,SOLD,327cards
 Minnesota Vikings,213,SOLD,weijulia09976
 Cincinnati Bengals,193,SOLD,undisclosedinformation
-#7,218,SOLD,ryanhan41096
+T,218,SOLD,ryanhan41096
 Los Angeles Chargers,216,SOLD,undisclosedinformation
-#9,225,SOLD,ryanhan41096
+T,225,SOLD,ryanhan41096
 F,230,SOLD,undisclosedinformation
 GOAT,240,SOLD,undisclosedinformation
 Tennessee Titans,250,SOLD,penguincards97
@@ -18,37 +18,41 @@ T,235,SOLD,undisclosedinformation
 T,235,SOLD,christopher_cards
 T,245,SOLD,christopher_cards
 Chicago Bears,222,SOLD,docholidaydoc
-#20,200,SOLD,tylerwing33346
 San Francisco 49ers,197,SOLD,ryanhan41096
 Pittsburgh Steelers,179,SOLD,ryanhan41096
 T,200,SOLD,undisclosedinformation
-#24,103,SOLD,initiativewon
+T,103,SOLD,initiativewon
 New England Patriots,135,SOLD,initiativewon
 Los Angeles Rams,220,SOLD,undisclosedinformation
 MISC,166,SOLD,ryanhan41096
 New York Giants,174,SOLD,undisclosedinformation
 Kansas City Chiefs,133,SOLD,ryanhan41096
 Philadelphia Eagles,120,SOLD,ryanhan41096
-#31,129,SOLD,ryanhan41096
-#32,106,SOLD,drunkenfists
-#33,122,SOLD,ryanhan41096
+T,129,SOLD,ryanhan41096
+Y,106,SOLD,drunkenfists
+T,122,SOLD,ryanhan41096
 Denver Broncos,136,SOLD,327cards
 Buffalo Bills,166,SOLD,undisclosedinformation
-#36,155,SOLD,skunkycardemporium315
+T,155,SOLD,skunkycardemporium315
 Las Vegas Raiders,170,SOLD,drunkenfists
 Detroit Lions,179,SOLD,ryanhan41096
-#39,175,SOLD,skunkycardemporium315
+T,175,SOLD,skunkycardemporium315
 Carolina Panthers,190,SOLD,stephenbra41107
-#41,201,SOLD,stephenbra41107
-#42,205,SOLD,everythinginsurance
+T,201,SOLD,stephenbra41107
+T,205,SOLD,everythinginsurance
 Jacksonville Jaguars,235,SOLD,everythinginsurance
 Washington Commanders,227,SOLD,everythinginsurance
 Green Bay Packers,165,SOLD,skunkycardemporium315
-#46,195,SOLD,everythinginsurance
+T,195,SOLD,everythinginsurance
 GOAT,210,SOLD,everythinginsurance
 Miami Dolphins,46,SOLD,gdione
 Atlanta Falcons,136,SOLD,celebritysports
-#50,140,SOLD,everythinginsurance
+T,140,SOLD,everythinginsurance
 Baltimore Ravens,165,SOLD,undisclosedinformation
 Arizona Cardinals,175,SOLD,stephenbra41107
-#53,1,OPEN,
+GOAT,175,SOLD,everythinginsurance
+Seattle Seahawks,70,SOLD,marbrent
+New Orleans Saints,17,SOLD,marbrent
+Houston Texans,20,SOLD,gdione
+Indianapolis Colts,15,SOLD,327cards
+New York Jets,26,SOLD,gdione

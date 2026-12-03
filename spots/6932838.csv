@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,7,SOLD,colemannelson
+Las Vegas Raiders,6,SOLD,colemannelson
+New Orleans Saints,7,SOLD,dwoodru76
+New York Jets,3,SOLD,colemannelson
+Tennessee Titans,1,SOLD,colemannelson
+Atlanta Falcons,4,SOLD,hookem83
+Seattle Seahawks,5,SOLD,fantasy09
+Dallas Cowboys,6,SOLD,bearsfan5485
+Miami Dolphins,8,SOLD,evan7906
+Denver Broncos,6,SOLD,fantasy09
+Pittsburgh Steelers,7,SOLD,bearsfan5485
+Carolina Panthers,7,SOLD,elialag
+Chicago Bears,7,SOLD,thaeric
+Buffalo Bills,7,SOLD,thaeric
+Cincinnati Bengals,9,SOLD,thaeric
+Tampa Bay Buccaneers,8,SOLD,thaeric
+Los Angeles Rams,8,SOLD,hookem83
+Baltimore Ravens,7,SOLD,fantasy09
+Indianapolis Colts,11,SOLD,thaeric
+New York Giants,7,SOLD,bronco901
+Kansas City Chiefs,8,SOLD,bronco901
+Los Angeles Chargers,13,SOLD,brandonsmi94377
+San Francisco 49ers,10,SOLD,thaeric
+New England Patriots,10,SOLD,brandonsmi94377
+Green Bay Packers,8,SOLD,bronco901
+Houston Texans,5,SOLD,fantasy09
+Minnesota Vikings,7,SOLD,thaeric
+Detroit Lions,7,SOLD,fantasy09
+Philadelphia Eagles,6,SOLD,fantasy09
+Washington Commanders,5,SOLD,bearsfan5485
+Jacksonville Jaguars,6,SOLD,slipperygoat
+Cleveland Browns,6,SOLD,thaeric
+NIL,29,SOLD,bronco901

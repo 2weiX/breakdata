@@ -1,0 +1,45 @@
+spot,price,state,buyer
+#1,6,SOLD,uptickmiami
+Miami Dolphins,7,SOLD,uptickmiami
+Carolina Panthers,13,SOLD,msilvia89
+New England Patriots,12,SOLD,uptickmiami
+Arizona Cardinals,12,SOLD,cdogg05
+#6,7,SOLD,uptickmiami
+New Orleans Saints,7,SOLD,arips78
+Philadelphia Eagles,6,SOLD,uptickmiami
+#9,7,SOLD,arips78
+Denver Broncos,7,SOLD,uptickmiami
+Atlanta Falcons,7,SOLD,pullsbydonald
+Chicago Bears,7,SOLD,arips78
+#13,7,SOLD,arips78
+Houston Texans,7,SOLD,pullsbydonald
+New York Jets,7,SOLD,cdogg05
+#16,6,SOLD,pullsbydonald
+Jacksonville Jaguars,7,SOLD,cdogg05
+Minnesota Vikings,7,SOLD,cdogg05
+Los Angeles Rams,8,SOLD,herbwil72508
+Green Bay Packers,8,SOLD,herbwil72508
+Tennessee Titans,8,SOLD,harper7138
+#22,10,SOLD,harper7138
+#23,9,SOLD,arips78
+Las Vegas Raiders,8,SOLD,harper7138
+Detroit Lions,8,SOLD,arips78
+Cincinnati Bengals,9,SOLD,harper7138
+Washington Commanders,8,SOLD,harper7138
+Seattle Seahawks,9,SOLD,timmypotpi
+Pittsburgh Steelers,9,SOLD,timmypotpi
+New York Giants,9,SOLD,herbwil72508
+San Francisco 49ers,10,SOLD,jdweeks
+Cleveland Browns,10,SOLD,timmypotpi
+Kansas City Chiefs,9,SOLD,andrewmor96351
+Buffalo Bills,8,SOLD,pullsbydonald
+Los Angeles Chargers,1,SOLD,jdweeks
+Dallas Cowboys,7,SOLD,patduf76224
+Indianapolis Colts,5,SOLD,patduf76224
+Tampa Bay Buccaneers,7,SOLD,patduf76224
+Baltimore Ravens,8,SOLD,djcollectables2024
+SEC,88,SOLD,timmypotpi
+ACC,79,SOLD,djcollectables2024
+ALL OTHERS,44,SOLD,handcuffs
+BIG 12,77,SOLD,herbwil72508
+BIG 10,68,SOLD,djcollectables2024

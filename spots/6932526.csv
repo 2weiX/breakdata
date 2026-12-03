@@ -1,34 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,247,SOLD,dj_jay_keez
+Los Angeles Chargers,310,SOLD,packheights
+Cincinnati Bengals,345,SOLD,codykylo
+Minnesota Vikings,385,SOLD,packheights
+New York Giants,401,SOLD,packheights
+#6,435,SOLD,packheights
+Kansas City Chiefs,380,SOLD,packheights
+Green Bay Packers,445,SOLD,packheights
+Cleveland Browns,385,SOLD,packheights
+#10,381,SOLD,packheights
+Buffalo Bills,331,SOLD,dj_jay_keez
+San Francisco 49ers,331,SOLD,mahomesfan1
+Los Angeles Rams,290,SOLD,mahomesfan1
+#14,261,SOLD,packheights
+#15,1,SOLD,dj_jay_keez
+#16,266,SOLD,ya_hear_breaks
+Denver Broncos,256,SOLD,joshkelly55rc
+New England Patriots,261,SOLD,joshkelly55rc
+#19,265,SOLD,dan00201
+Chicago Bears,265,SOLD,dan00201
+Houston Texans,285,SOLD,ya_hear_breaks
+MISC,245,SOLD,ya_hear_breaks
+Detroit Lions,270,SOLD,dan00201
+Philadelphia Eagles,250,SOLD,dan00201
+#25,224,SOLD,ya_hear_breaks
+New York Jets,270,SOLD,texasfeelion
+Dallas Cowboys,220,SOLD,ya_hear_breaks
+Jacksonville Jaguars,200,SOLD,texansfan3030
+Washington Commanders,195,SOLD,ya_hear_breaks
+Las Vegas Raiders,201,SOLD,edgarflo209
+Carolina Panthers,210,SOLD,texansfan3030
+#32,201,SOLD,texansfan3030
+Miami Dolphins,165,SOLD,njones1122
+#34,1,OPEN,

@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,5,OPEN,
-Atlanta Falcons,3,OPEN,
+Arizona Cardinals,5,SOLD,craighar63378
+Atlanta Falcons,1,SOLD,richardj_merle
 Baltimore Ravens,2,SOLD,craighar63378
 Buffalo Bills,5,SOLD,pdprimecollectables
-Carolina Panthers,3,OPEN,
-Chicago Bears,5,OPEN,
-Cincinnati Bengals,5,OPEN,
-Cleveland Browns,4,OPEN,
-Dallas Cowboys,4,OPEN,
+Carolina Panthers,1,SOLD,craighar63378
+Chicago Bears,5,SOLD,craighar63378
+Cincinnati Bengals,5,SOLD,craighar63378
+Cleveland Browns,1,SOLD,craighar63378
+Dallas Cowboys,1,SOLD,richardj_merle
 Denver Broncos,1,SOLD,streetfighterii
 Detroit Lions,2.4,SOLD,dbig9308
-Green Bay Packers,3,OPEN,
-Houston Texans,2,OPEN,
-Indianapolis Colts,2,OPEN,
-Jacksonville Jaguars,3,OPEN,
-Kansas City Chiefs,6,OPEN,
+Green Bay Packers,2,SOLD,craighar63378
+Houston Texans,1,SOLD,craighar63378
+Indianapolis Colts,2,SOLD,craighar63378
+Jacksonville Jaguars,1,SOLD,craighar63378
+Kansas City Chiefs,6,SOLD,richardj_merle
 Las Vegas Raiders,4,SOLD,bjam1986
-Los Angeles Chargers,2,OPEN,
-Los Angeles Rams,4,OPEN,
-Miami Dolphins,2,OPEN,
+Los Angeles Chargers,1,SOLD,craighar63378
+Los Angeles Rams,2,SOLD,craighar63378
+Miami Dolphins,2,SOLD,craighar63378
 Minnesota Vikings,2,SOLD,jasperbhamra
-New England Patriots,4,OPEN,
+New England Patriots,2,SOLD,richardj_merle
 New Orleans Saints,1.6,SOLD,dbig9308
-New York Giants,4,OPEN,
-New York Jets,4,OPEN,
-Philadelphia Eagles,3,OPEN,
-Pittsburgh Steelers,3,OPEN,
-San Francisco 49ers,4,OPEN,
+New York Giants,4,SOLD,richardj_merle
+New York Jets,1,SOLD,craighar63378
+Philadelphia Eagles,2,SOLD,richardj_merle
+Pittsburgh Steelers,1,SOLD,craighar63378
+San Francisco 49ers,3.2,SOLD,dbig9308
 Seattle Seahawks,3,SOLD,kiranhol
-Tampa Bay Buccaneers,3,OPEN,
-Tennessee Titans,3,OPEN,
-Washington Commanders,3,OPEN,
+Tampa Bay Buccaneers,2,SOLD,chris_cjw_cards
+Tennessee Titans,2,SOLD,richardj_merle
+Washington Commanders,2,SOLD,craighar63378

@@ -2,31 +2,19 @@ spot,price,state,buyer
 Arizona Cardinals,40,SOLD,60543john
 Atlanta Falcons,30,OPEN,
 Baltimore Ravens,30,OPEN,
-Buffalo Bills,40,OPEN,
-Carolina Panthers,30,OPEN,
+Buffalo Bills,40,SOLD,tw3129
 Chicago Bears,40,SOLD,60543john
 "Cincinnati Bengals, Miami Dolphins",65,SOLD,liltex2red
-Cleveland Browns,40,OPEN,
-Dallas Cowboys,40,OPEN,
-Denver Broncos,35,OPEN,
+"Cleveland Browns, Tampa Bay Bucs",70,SOLD,tw3129
 Detroit Lions,35,SOLD,scruffix
 Green Bay Packers,30,SOLD,scruffix
-Houston Texans,30,OPEN,
 Indianapolis Colts,30,OPEN,
 Jacksonville Jaguars,40,OPEN,
 Las Vegas Raiders,40,SOLD,60543john
 Los Angeles Chargers,30,OPEN,
-Los Angeles Rams,35,OPEN,
-Miami Dolphins,30,OPEN,
-Minnesota Vikings,30,OPEN,
 New England Patriots,35,SOLD,60543john
-New Orleans Saints,35,OPEN,
-New York Giants,40,OPEN,
 New York Jets,30,OPEN,
 Philadelphia Eagles,30,OPEN,
 Pittsburgh Steelers,35,SOLD,sodano33
-San Francisco 49ers,40,OPEN,
 Seattle Seahawks,30,OPEN,
-Tampa Bay Buccaneers,35,OPEN,
-Tennessee Titans,40,OPEN,
 Washington Commanders,30,SOLD,sodano33
