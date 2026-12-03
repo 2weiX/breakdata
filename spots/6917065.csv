@@ -1,33 +1,33 @@
 spot,price,state,buyer
-#2,25,OPEN,
-#5,25,OPEN,
-#6,25,OPEN,
-#8,25,OPEN,
-#9,25,OPEN,
-#10,25,OPEN,
-#11,25,OPEN,
-#14,25,OPEN,
-#15,25,OPEN,
-#16,25,OPEN,
-#17,25,OPEN,
-#18,25,SOLD,jamieful23972
-#19,25,SOLD,3rddownteej
-#20,25,OPEN,
-#21,25,OPEN,
-#22,25,OPEN,
-#23,25,OPEN,
-#24,25,OPEN,
-#25,25,OPEN,
-#26,25,OPEN,
-#27,25,OPEN,
-#28,25,OPEN,
-#29,25,SOLD,jamieful23972
-#30,25,OPEN,
-#32,25,OPEN,
-#1,25,SOLD,masonjeremy5
-#3,20,SOLD,hudsco5151
-#4,25,SOLD,sophiecas46525
-#7,20,SOLD,alihil86400
-#12,25,SOLD,hudsco5151
-#13,20,SOLD,sophiecas46525
-#31,25,SOLD,alihil86400
+Arizona Cardinals,25,SOLD,masonjeremy5
+Cincinnati Bengals,20,SOLD,jwjw52902
+New England Patriots,20,SOLD,hudsco5151
+Baltimore Ravens,25,SOLD,sophiecas46525
+Philadelphia Eagles,19,SOLD,jwjw52902
+Detroit Lions,20,SOLD,jwjw52902
+Carolina Panthers,20,SOLD,alihil86400
+Kansas City Chiefs,25,SOLD,3rddown_ben
+New York Giants,20,SOLD,folben
+Green Bay Packers,20,SOLD,vaughny01
+Jacksonville Jaguars,15,SOLD,3rddownteej
+Atlanta Falcons,25,SOLD,hudsco5151
+Buffalo Bills,20,SOLD,sophiecas46525
+Cleveland Browns,15,SOLD,limabravo17
+Washington Commanders,25,SOLD,aglaf
+Los Angeles Rams,20,SOLD,vaughny01
+New Orleans Saints,20,SOLD,3rddown_ben
+Dallas Cowboys,25,SOLD,jamieful23972
+Denver Broncos,25,SOLD,3rddownteej
+Minnesota Vikings,20,SOLD,vaughny01
+Chicago Bears,20,SOLD,vaughny01
+Tennessee Titans,20,SOLD,3rddown_ben
+Indianapolis Colts,20,SOLD,jwjw52902
+Houston Texans,20,SOLD,folben
+Las Vegas Raiders,25,SOLD,matthewmes74808
+Seattle Seahawks,20,SOLD,jwjw52902
+Pittsburgh Steelers,25,SOLD,limabravo17
+Tampa Bay Buccaneers,25,SOLD,dimsumbear
+Miami Dolphins,25,SOLD,jamieful23972
+Los Angeles Chargers,13,SOLD,jwjw52902
+New York Jets,25,SOLD,alihil86400
+San Francisco 49ers,20,SOLD,jwjw52902

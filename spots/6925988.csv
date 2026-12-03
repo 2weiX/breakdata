@@ -1,34 +1,20 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Dallas Cowboys,240,SOLD,packheights
+New York Giants,300,SOLD,packheights
+Washington Commanders,300,SOLD,packheights
+Los Angeles Chargers,341,SOLD,packheights
+Kansas City Chiefs,331,SOLD,packheights
+Cleveland Browns,304,SOLD,packheights
+San Francisco 49ers,330,SOLD,pokinets
+Buffalo Bills,270,SOLD,packheights
+Chicago Bears,170,SOLD,packheights
+Pittsburgh Steelers,2,SOLD,packheights
+Green Bay Packers,144,SOLD,coryslo
+#12,130,SOLD,packheights
+#13,246,SOLD,packheights
+#14,290,SOLD,packheights
+#15,250,SOLD,packheights
+#16,150,SOLD,chasingmonsters
+Denver Broncos,175,SOLD,chasingmonsters
+Miami Dolphins,145,SOLD,bigdaddy71423
+#19,150,SOLD,packheights

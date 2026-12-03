@@ -1,31 +1,20 @@
 spot,price,state,buyer
 Arizona Cardinals + Cleveland Browns + Las Vegas Raiders ,460,SOLD,sayitaintsmo
-Atlanta Falcons,39,OPEN,
 Baltimore Ravens,49,OPEN,
-Buffalo Bills,169,OPEN,
-Carolina Panthers,39,OPEN,
+Buffalo Bills + Tampa Bay Buccaneers+ Atlanta Falcons + Houston Texans + Indianapolis Colts + Los Angeles Chargers + Miami Dolphins ,350,SOLD,swachr06031
 Chicago Bears,169,OPEN,
 Cincinnati Bengals,89,OPEN,
 Dallas Cowboys,79,SOLD,calebdownscardsplz
-Denver Broncos,79,OPEN,
-Green Bay Packers,39,OPEN,
-Houston Texans,29,OPEN,
-Indianapolis Colts,29,OPEN,
-Jacksonville Jaguars,29,OPEN,
+Denver Broncos + Carolina Panthers,100,SOLD,fowmatt
+Detroit Lions,59,SOLD,chrissch61027
+Jacksonville Jaguars,25,SOLD,masonbowen
 Kansas City Chiefs,169,OPEN,
-Los Angeles Chargers,39,OPEN,
 Los Angeles Rams,119,OPEN,
-Miami Dolphins,39,OPEN,
-Minnesota Vikings,49,OPEN,
 New England Patriots,179,OPEN,
 New Orleans Saints,79,OPEN,
 New York Giants,99,OPEN,
 New York Jets,69,OPEN,
-Philadelphia Eagles,79,OPEN,
-Pittsburgh Steelers,69,OPEN,
-Seattle Seahawks,79,OPEN,
-Tampa Bay Buccaneers,79,OPEN,
-Tennessee Titans,99,OPEN,
-Washington Commanders,69,OPEN,
-Detroit Lions,59,SOLD,chrissch61027
 San Francisco 49ers,79,SOLD,marcosmartinez916
+Seattle Seahawks,79,OPEN,
+Tennessee Titans + Pittsburgh Steelers + Green Bay Packers,165,SOLD,sayitaintsmo
+Washington Commanders + Philadelphia Eagles + Minnesota Vikings,180,SOLD,swachr06031

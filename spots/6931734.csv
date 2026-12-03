@@ -1,0 +1,44 @@
+spot,price,state,buyer
+#1,13,SOLD,dg_1265
+Buffalo Bills,1,SOLD,uptickmiami
+Arizona Cardinals,14,SOLD,omazehcnas
+#4,13,SOLD,omazehcnas
+New Orleans Saints,13,SOLD,dg_1265
+Pittsburgh Steelers,16,SOLD,herbwil72508
+#7,14,SOLD,omazehcnas
+Miami Dolphins,18,SOLD,jfranklin_2226
+Las Vegas Raiders,25,SOLD,jfranklin_2226
+San Francisco 49ers,25,SOLD,jfranklin_2226
+#11,21,SOLD,omazehcnas
+Denver Broncos,20,SOLD,jfranklin_2226
+Atlanta Falcons,17,SOLD,omazehcnas
+Chicago Bears,17,SOLD,omazehcnas
+New England Patriots,17,SOLD,dg_1265
+#16,15,SOLD,omazehcnas
+Jacksonville Jaguars,17,SOLD,aw2106
+Kansas City Chiefs,7,SOLD,herbwil72508
+Philadelphia Eagles,13,SOLD,jfranklin_2226
+Detroit Lions,8,SOLD,dg_1265
+Los Angeles Chargers,8,SOLD,dg_1265
+Carolina Panthers,13,SOLD,dg_1265
+Los Angeles Rams,1,SOLD,uptickmiami
+Cincinnati Bengals,15,SOLD,indovina
+Minnesota Vikings,13,SOLD,guzdavid
+#26,7,SOLD,indovina
+Tampa Bay Buccaneers,5,SOLD,spideymma86
+New York Giants,7,SOLD,kidcollects
+Green Bay Packers,7,SOLD,indovina
+Cleveland Browns,7,SOLD,caliboy27
+Seattle Seahawks,6,SOLD,jvr1985
+Dallas Cowboys,8,SOLD,jvr1985
+New York Jets,6,SOLD,jvr1985
+Houston Texans,6,SOLD,jfranklin_2226
+Washington Commanders,7,SOLD,jfranklin_2226
+Tennessee Titans,5,SOLD,spideymma86
+Indianapolis Colts,2,SOLD,dg_1265
+Baltimore Ravens,5,SOLD,timpat07181
+ALL OTHERS,27,SOLD,caliboy27
+SEC,38,SOLD,jvr1985
+BIG 12,38,SOLD,herbwil72508
+ACC,32,SOLD,caliboy27
+BIG 10,36,SOLD,caliboy27

@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Cardinals/Suns/Diamondbacks,,OPEN,
-Falcons/Hawks/Braves,11,SOLD,tonyb1211
-Ravens/Kings/Orioles,,OPEN,
-Bills/Raptors/Blue Jays,9,SOLD,dougd123
-Panthers/Hornets,10,SOLD,dougd123
 Bears/Bulls/Cubs,18,SOLD,dw2835
-Bengals/Reds,,OPEN,
-Browns/Cavaliers/Guardians,10,SOLD,dougd123
-Cowboys/Mavericks/Rangers,,OPEN,
-Broncos/Nuggets/Rockies,,OPEN,
-Lions/Pistons/Tigers,,OPEN,
-Packers/Bucks/Brewers,,OPEN,
-Texans/Rockets/Astros,,OPEN,
-Colts/Pacers/White Sox,,OPEN,
-Jaguars/Padres,,OPEN,
-Chiefs/Thunder/Royals,,OPEN,
-Raiders/Jazz/Athletics,,OPEN,
-Chargers/Clippers/Dodgers,,OPEN,
-Rams/Lakers/Angels,14,SOLD,asmoothoperata
-Dolphins/Heat/Marlins,,OPEN,
-Vikings/Timberwolves/Twins,,OPEN,
-Patriots/Celtics/Red Sox,,OPEN,
-Saints/Pelicans,,OPEN,
 Giants/Knicks/Yankees,18,SOLD,dw2835
-Jets/Nets/Mets,,OPEN,
-Eagles/76ers/Phillies,11,SOLD,tonyb1211
-Steelers/Spurs/Pirates,13,SOLD,tonyb1211
 49ers/Warriors/Giants,17,SOLD,tonyb1211
-Seahawks/Trail Blazers/Mariners,,OPEN,
-Buccaneers/Magic/Rays,13,SOLD,tonyb1211
-Titans/Grizzlies/Cardinals,,OPEN,
-Commanders/Wizards/Nationals,,OPEN,
-MISC,,OPEN,
+MISC,10,SOLD,dougd123
+Rams/Lakers/Angels,14,SOLD,asmoothoperata
+#6,11,SOLD,tonyb1211
+Chiefs/Thunder/Royals,13,SOLD,tonyb1211
+Steelers/Spurs/Pirates,13,SOLD,tonyb1211
+Bills/Raptors/Blue Jays,9,SOLD,dougd123
+#10,11,SOLD,tonyb1211
+#11,10,SOLD,dougd123
+Lions/Pistons/Tigers,9,SOLD,mattfrankus
+#13,6,SOLD,dougd123
+Buccaneers/Magic/Rays,8,SOLD,big__jolly
+Commanders/Wizards/Nationals,8,SOLD,jdmoore08
+Jaguars/Padres,7,SOLD,jarrodrshort1978
+Chargers/Clippers/Dodgers,10,SOLD,tonyb1211
+Patriots/Celtics/Red Sox,6,SOLD,dougd123
+#19,6,SOLD,dougd123
+Cowboys/Mavericks/Rangers,6,SOLD,dougd123
+Broncos/Nuggets/Rockies,6,SOLD,dougd123
+Raiders/Jazz/Athletics,6,SOLD,chargrove73
+Vikings/Timberwolves/Twins,6,SOLD,jazminehendrix2523
+Colts/Pacers/White Sox,6,SOLD,tonytbone317
+Bengals/Reds,7,SOLD,tonytbone317
+Eagles/76ers/Phillies,8,SOLD,tonytbone317
+Browns/Cavaliers/Guardians,8,SOLD,bryandev02065
+Packers/Bucks/Brewers,8,SOLD,dougd123
+Titans/Grizzlies/Cardinals,8,SOLD,cbennettsports
+Dolphins/Heat/Marlins,8,SOLD,jimmysny
+Ravens/Kings/Orioles,7,SOLD,big__jolly
+Saints/Pelicans,7,SOLD,cbennettsports
+Panthers/Hornets,7,SOLD,cbennettsports
+Seahawks/Trail Blazers/Mariners,6,SOLD,cbennettsports
+Jets/Nets/Mets,6,SOLD,cbennettsports
+Cardinals/Suns/Diamondbacks,6,SOLD,mattfrankus
+Texans/Rockets/Astros,6,SOLD,asmoothoperata
+Falcons/Hawks/Braves,5,SOLD,dougd123

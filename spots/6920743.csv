@@ -1,34 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+MISC,111,SOLD,r8ted_rookie
+New York Giants,151,SOLD,johnkho23
+Baltimore Ravens,149,SOLD,johnkho23
+T,149,SOLD,johnkho23
+Pittsburgh Steelers,130,SOLD,tylerwing33346
+Chicago Bears,62,SOLD,initiativewon
+San Francisco 49ers,54,SOLD,jasonscottmcfarland
+Los Angeles Chargers,87,SOLD,iheartjohnkho
+T,106,SOLD,iheartjohnkho
+T,106,SOLD,ryanhan41096
+New England Patriots,118,SOLD,ryanhan41096
+Cincinnati Bengals,80,SOLD,johnkho23
+Buffalo Bills,107,SOLD,johnkho23
+Los Angeles Rams,101,SOLD,r8ted_rookie
+Tampa Bay Buccaneers,85,SOLD,iheartjohnkho
+T,100,SOLD,iheartjohnkho
+Dallas Cowboys,73,SOLD,iheartjohnkho
+T,88,SOLD,johnkho23
+Las Vegas Raiders,95,SOLD,iheartjohnkho
+T,95,SOLD,johnkho23
+T,91,SOLD,iheartjohnkho
+Minnesota Vikings,91,SOLD,johnkho23
+Washington Commanders,90,SOLD,r8ted_rookie
+Green Bay Packers,80,SOLD,ryanhan41096
+Atlanta Falcons,6,SOLD,iheartjohnkho
+Kansas City Chiefs,84,SOLD,johnkho23
+Seattle Seahawks,38,SOLD,ryanhan41096
+Cleveland Browns,6,SOLD,initiativewon
+T,42,SOLD,r8ted_rookie
+T,0,SOLD,iheartjohnkho
+Denver Broncos,76,SOLD,iheartjohnkho
+T,56,SOLD,iheartjohnkho
+T,59,SOLD,iheartjohnkho
+T,46,SOLD,r8ted_rookie
+T,86,SOLD,iheartjohnkho
+Philadelphia Eagles,80,SOLD,initiativewon
+Detroit Lions,48,SOLD,kylejennings2213
+Carolina Panthers,34,SOLD,initiativewon
+Jacksonville Jaguars,20,SOLD,johnkho23
+Houston Texans,17,SOLD,norcalcardco
+Indianapolis Colts,17,SOLD,norcalcardco
+Tennessee Titans,20,SOLD,johnkho23
+New Orleans Saints,20,SOLD,jaykukula
+Miami Dolphins,16,SOLD,norcalcardco
+Arizona Cardinals,17,SOLD,norcalcardco
+New York Jets,17,SOLD,norcalcardco
