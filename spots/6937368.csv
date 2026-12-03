@@ -1,0 +1,40 @@
+spot,price,state,buyer
+#1,17,SOLD,daynemah
+Baltimore Ravens,22,SOLD,daynemah
+p3,26,SOLD,daynemah
+Pittsburgh Steelers,34,SOLD,daynemah
+New York Giants,33,SOLD,daynemah
+Detroit Lions,26,SOLD,daynemah
+Philadelphia Eagles,36,SOLD,daynemah
+Dallas Cowboys,36,SOLD,daynemah
+#9,36,SOLD,daynemah
+#10,31,SOLD,bryanb0604
+Cincinnati Bengals,32,SOLD,daynemah
+p5,40,SOLD,daynemah
+New Orleans Saints,44,SOLD,daynemah
+Jacksonville Jaguars,41,SOLD,bryanb0604
+Minnesota Vikings,28,SOLD,daynemah
+#16,29,SOLD,daynemah
+Green Bay Packers,44,SOLD,daynemah
+Buffalo Bills,31,SOLD,alpha_ripz
+p1,26,SOLD,daynemah
+Kansas City Chiefs,26,SOLD,daynemah
+p6,28,SOLD,daynemah
+#22,26,SOLD,daynemah
+Los Angeles Chargers,29,SOLD,alpha_ripz
+Chicago Bears,27,SOLD,alpha_ripz
+San Francisco 49ers,30,SOLD,natebruch54
+Cleveland Browns,30,SOLD,natebruch54
+Seattle Seahawks,24,SOLD,alpha_ripz
+#28,28,SOLD,natebruch54
+#29,30,SOLD,daynemah
+New England Patriots,32,SOLD,nazynate
+p2,33,SOLD,nazynate
+Miami Dolphins,31,SOLD,nazynate
+Las Vegas Raiders,31,SOLD,nazynate
+Los Angeles Rams,30,SOLD,nazynate
+Atlanta Falcons,26,SOLD,daynemah
+Arizona Cardinals,27,SOLD,daynemah
+New York Jets,28,SOLD,natebruch54
+Washington Commanders,32,SOLD,daynemah
+#39,1,OPEN,

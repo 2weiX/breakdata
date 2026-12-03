@@ -1,6 +1,6 @@
 spot,price,state,buyer
-ACC,,OPEN,
-BIG10,,OPEN,
-BIG12,,OPEN,
-SEC,,OPEN,
-REST OF NIL,,OPEN,
+BIG10,10,SOLD,gholtman13
+SEC,1,SOLD,johnnyma2323
+ACC,2,SOLD,klest2013
+BIG12,3,SOLD,gholtman13
+REST OF NIL,7,SOLD,klest2013

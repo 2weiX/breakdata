@@ -7,7 +7,6 @@ spot,price,state,buyer
 #6,9,SOLD,jackiedaytona0605
 #7,9,OPEN,
 #8,9,SOLD,queen_cards
-#9,9,OPEN,
 #10,9,OPEN,
 #11,9,OPEN,
 #12,9,SOLD,jackiedaytona0605
@@ -15,7 +14,6 @@ spot,price,state,buyer
 #14,9,OPEN,
 #15,9,OPEN,
 #16,9,OPEN,
-#17,9,OPEN,
 #18,9,SOLD,queen_cards
 #19,9,OPEN,
 #20,9,OPEN,
@@ -31,3 +29,5 @@ spot,price,state,buyer
 #30,9,OPEN,
 #31,9,OPEN,
 #32,9,OPEN,
+#9,9,SOLD,raidersdowntown
+#17,9,SOLD,raidersdowntown

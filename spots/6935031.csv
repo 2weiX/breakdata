@@ -1,151 +1,119 @@
 spot,price,state,buyer
-Tom Brady,,OPEN,
-Fernando Mendoza,,OPEN,
-Joe Burrow,,OPEN,
-Josh Allen,,OPEN,
-Drew Mestemaker,,OPEN,
-Caleb Williams,,OPEN,
-Bear Bachmeier,,OPEN,
-Cam Ward,,OPEN,
-Lamar Jackson,,OPEN,
-Carson Beck,,OPEN,
-Bo Nix,,OPEN,
-CJ Stroud,,OPEN,
-Jared Goff,,OPEN,
-Jaxson Dart,,OPEN,
-Jayden Maiava,,OPEN,
-Josh Hoover,,OPEN,
-Kenny Minchey,,OPEN,
-Matthew Stafford,,OPEN,
-Peyton Manning,,OPEN,
-Cade Klubnik,,OPEN,
-Caleb Downs,,OPEN,
-Carnell Tate,,OPEN,
-Christian McCaffrey,,OPEN,
-Jadarian Price,,OPEN,
-Jaxon Smith-Njigba,,OPEN,
-Jordyn Tyson,,OPEN,
-KC Concepcion,,OPEN,
-Makai Lemon,,OPEN,
-Puka Nacua,,OPEN,
-Tetairoa McMillan,,OPEN,
-Josh Cameron,,OPEN,
-Josh Downs / Josh Hines-Allen,,OPEN,
-Josh Jacobs,,OPEN,
-Joshua Karty / Joshua Moore,,OPEN,
-Josiah Trotter / Juelz Goff,,OPEN,
-Julian Neal / Junior Colson,,OPEN,
-Justin Joly,,OPEN,
-Juwan Johnson / Kaden Shields-Dutton,,OPEN,
-Kaden Wetjen / Kaelan Chudzinski,,OPEN,
-Kadyn Proctor,,OPEN,
-Kaelon Black,,OPEN,
-Kaleb Johnson,,OPEN,
-Kamari Lassiter / Kamario Taylor,,OPEN,
-Kam Chancellor / Kamren Kinchens,,OPEN,
-Katin Houser / Kayshon Boutte,,OPEN,
-Kayden McDonald,,OPEN,
-Kaytron Allen,,OPEN,
-Keenan Allen,,OPEN,
-Keith Abney II,,OPEN,
-Keldric Faulk,,OPEN,
-Kendrick Law / Kendrick Raphael,,OPEN,
-Kenneth Gainwell / Kenneth Grant,,OPEN,
-Kenneth Walker III,,OPEN,
-Kenny Clark / Kevin Riley,,OPEN,
-Kenyon Sadiq,,OPEN,
-Kevin Winston Jr. / Keon Coleman,,OPEN,
-Keyjuan Brown / Keylan Rutledge,,OPEN,
-Khalil Mack,,OPEN,
-Khalil Shakir / Khobie Martin,,OPEN,
-King Miller / Kirby Vorhees,,OPEN,
-Kirk Cousins,,OPEN,
-KJ Duff / KJ Jackson,,OPEN,
-KK Smith / K'Lavon Chaisson,,OPEN,
-Kobie Turner / Kool-Aid McKinstry,,OPEN,
-Kris Jenkins / Kwazi Gilmer,,OPEN,
-Kurt Warner,,OPEN,
-Kyle Hamilton,,OPEN,
-Kyle Juszczyk / Kyle Williams,,OPEN,
-Kyle Monangai,,OPEN,
-Kyle Pitts,,OPEN,
-Kyler Murray,,OPEN,
-Kyren Williams,,OPEN,
-Kyri Shoels / Laiatu Latu,,OPEN,
-Ladd McConkey,,OPEN,
-Laremy Tunsil / Lawson Luckie,,OPEN,
-Larry Fitzgerald,,OPEN,
-Lawrence Taylor,,OPEN,
-Lee Hunter,,OPEN,
-Leonard Moore / LeRoy Butler,,OPEN,
-LeSean McCoy,,OPEN,
-London Humphreys / Lotzeir Brooks,,OPEN,
-LT Overton / Lucky Sutton,,OPEN,
-Lukas Van Ness / Luke Kuechly,,OPEN,
-Luke McCaffrey / Luke Musgrave,,OPEN,
-Luke Schoonmaker / Lunch Winfield,,OPEN,
-Luther Burden III,,OPEN,
-Mack Hollins / Makhi Hughes,,OPEN,
-Malachi Fields,,OPEN,
-Malachi Hosley / Malcolm Smith,,OPEN,
-Malachi Lawrence,,OPEN,
-Malik Nabers,,OPEN,
-Malik Washington / Mandrell Desir,,OPEN,
-Malik Willis,,OPEN,
-Mansoor Delane,,OPEN,
-Marcel Reed,,OPEN,
-Marco Jones / Marist Liufau,,OPEN,
-Mark Andrews,,OPEN,
-Marlin Klein,,OPEN,
-MarShawn Lloyd / Marvin Mims Jr.,,OPEN,
-Marvin Harrison Jr.,,OPEN,
-Marvis Parrish / Mason Graham,,OPEN,
-Mason Heintschel / Mason Mini,,OPEN,
-Mason Taylor,,OPEN,
-Matthew Golden,,OPEN,
-Maurice Jones-Drew,,OPEN,
-Max Iheanachor / Micah Ford,,OPEN,
-Max Klare,,OPEN,
-Maxx Crosby,,OPEN,
-Micahi Danzy / Michael Mayer,,OPEN,
-Micah Parsons,,OPEN,
-Michael Irvin,,OPEN,
-Michael Penix Jr.,,OPEN,
-Michael Pittman Jr.,,OPEN,
-Michael Strahan,,OPEN,
-Michael Turner / Mike Alstott,,OPEN,
-Michael Vick,,OPEN,
-Michael Wilson,,OPEN,
-Mike Evans,,OPEN,
-Mike Sainristil / Mike Singletary,,OPEN,
-Mike Washington Jr.,,OPEN,
-Mikey Matthews / Minkah Fitzpatrick,,OPEN,
-Monroe Freeling,,OPEN,
-Montez Sweat / Na'eem Abdul-Rahim Gladding,,OPEN,
-Nakobe Dean / Nate Wiggins,,OPEN,
-Nate Boerkircher,,OPEN,
-Nick Bolton / Nick Emmanwori,,OPEN,
-Nick Bosa,,OPEN,
-Nick Marsh / Nick Minicucci,,OPEN,
-Nick Singleton,,OPEN,
-Nico Collins,,OPEN,
-Nik Bonitto / Nik McMillan,,OPEN,
-Nolan James Jr. / Olamide Zaccheaus,,OPEN,
-Olaivavega Ioane,,OPEN,
-Ollie Gordon II,,OPEN,
-Omar Cooper Jr.,,OPEN,
-Omarion Hampton,,OPEN,
-Omarion Miller / Ozzie Newsome,,OPEN,
-Oronde Gadsden,,OPEN,
-Parker Livingstone / Parker Washington,,OPEN,
-Pat Freiermuth / Pat Tillman,,OPEN,
-Pat Surtain II,,OPEN,
-Payton Wilson / Quay Walker,,OPEN,
-Peter Woods,,OPEN,
-Quentin Johnston / Quenton Nelson,,OPEN,
-Que'Sean Brown / Quinnen Williams,,OPEN,
-Quinn Ewers,,OPEN,
-Quinn Meinerz / Rashid Shaheed,,OPEN,
-Quinshon Judkins,,OPEN,
-Rachaad White,,OPEN,
-Randy Moss,,OPEN,
+Tony Boselli,6,SOLD,scarr73
+Jayden Maiava,6,SOLD,scarr73
+Zachariah Branch,8,SOLD,gibby3305
+Jaxon Smith-Njigba,8,SOLD,miguelben63338
+Lawrence Taylor,6,SOLD,scarr73
+T.J. Moore,5,SOLD,scarr73
+Will Reichard,5,SOLD,scarr73
+Xavier McKinney,6,SOLD,scarr73
+London Humphreys / Lotzeir Brooks,7,SOLD,silverandgold56
+Steve Atwater,6,SOLD,scarr73
+Luther Burden III,7,SOLD,scarr73
+Kris Jenkins / Kwazi Gilmer,8,SOLD,rival_rips
+Teitum Tuioti,7,SOLD,rival_rips
+Tyreek Hill,8,SOLD,gibby3305
+Laremy Tunsil / Lawson Luckie,8,SOLD,slone5
+Rashee Rice,7,SOLD,diegorips__
+Vince Young,8,SOLD,silverandgold56
+Joe Burrow,8,SOLD,diegorips__
+Xavier Worthy,7,SOLD,ajblais09
+Trey Benson,7,SOLD,roy64872
+Kam Chancellor / Kamren Kinchens,8,SOLD,miguelben63338
+Travis Hunter,5,SOLD,ajblais09
+Michael Wilson,3,SOLD,ajblais09
+Kadyn Proctor,6,SOLD,roy64872
+Nick Marsh / Nick Minicucci,1,SOLD,ajblais09
+Travis Etienne Jr.,9,SOLD,brianfrom1968
+Josh Cameron,7,SOLD,silverandgold56
+Tom Brady,10,SOLD,upsmike
+Tacario Davis,8,SOLD,brianfrom1968
+Quentin Johnston / Quenton Nelson,10,SOLD,fonzi911
+Troy Aikman,10,SOLD,billymaj1313
+Yamir Knight,11,SOLD,chuckiecheese19
+Mansoor Delane,11,SOLD,chuckiecheese19
+Tre Spivey,11,SOLD,billymaj1313
+Michael Turner / Mike Alstott,10,SOLD,chuckiecheese19
+Josiah Trotter / Juelz Goff,11,SOLD,fonzi911
+Vita Vea,11,SOLD,chuckiecheese19
+Theo Johnson,9,SOLD,billymaj1313
+KK Smith / K'Lavon Chaisson,10,SOLD,brianfrom1968
+Carson Beck,10,SOLD,chuckiecheese19
+Lee Hunter,9,SOLD,billymaj1313
+Reggie Virgil,11,SOLD,chuckiecheese19
+Tre Harris III,16,SOLD,cimseb
+Michael Strahan,14,SOLD,chuckiecheese19
+Xavier Watts,9,SOLD,billymaj1313
+Malachi Lawrence,9,SOLD,chuckiecheese19
+Kaelon Black,8,SOLD,moxydave
+Will Johnson,8,SOLD,jakefis
+Puka Nacua,10,SOLD,chuckiecheese19
+Wyatt Young,7,SOLD,rjuniort
+Payton Wilson / Quay Walker,7,SOLD,chuckiecheese19
+Kenny Minchey,9,SOLD,travis_shielddefense
+Tiger Bachmeier,9,SOLD,chuckiecheese19
+Steve Young,8,SOLD,chuckiecheese19
+Michael Pittman Jr.,8,SOLD,silverandgold56
+Katin Houser / Kayshon Boutte,14,SOLD,chuckiecheese19
+Pat Surtain II,9,SOLD,ryansul14188
+Pat Freiermuth / Pat Tillman,9,SOLD,rjuniort
+Tetairoa McMillan,8,SOLD,chuckiecheese19
+Josh Allen,8,SOLD,rjuniort
+Trent Williams,7,SOLD,chuckiecheese19
+Vicari Swain,7,SOLD,timanthonyalex
+Omarion Hampton,8,SOLD,chuckiecheese19
+T.J. Parker,9,SOLD,silverandgold56
+Trevor Etienne,8,SOLD,chuckiecheese19
+Bear Bachmeier,6,SOLD,chuckiecheese19
+Rashod Bateman ,7,SOLD,silverandgold56
+Mason Heintschel / Mason Mini,9,SOLD,chuckiecheese19
+KJ Duff / KJ Jackson,4,SOLD,chuckiecheese19
+Kenneth Walker III,7,SOLD,chuckiecheese19
+Nolan James Jr. / Olamide Zaccheaus,14,SOLD,chuckiecheese19
+Fernando Mendoza,7,SOLD,chuckiecheese19
+Kurt Warner,6,SOLD,soccergrl8
+Mikey Matthews / Minkah Fitzpatrick,8,SOLD,chuckiecheese19
+Tre Tucker,3,SOLD,soccergrl8
+Ty Law,8,SOLD,crabrick
+Steve Largent,7,SOLD,soccergrl8
+Peter Woods,7,SOLD,chuckiecheese19
+Quinn Ewers,5,SOLD,soccergrl8
+Sam Roush,7,SOLD,crabrick
+Julian Neal / Junior Colson,5,SOLD,soccergrl8
+Skyler Bell,7,SOLD,silverandgold56
+William Perry,1,SOLD,soccergrl8
+Maurice Jones-Drew,6,SOLD,soccergrl8
+RJ Harvey,7,SOLD,chuckiecheese19
+Quinshon Judkins,6,SOLD,soccergrl8
+Randy Moss,14,SOLD,chuckiecheese19
+KC Concepcion,19,SOLD,vaughny01
+Waymond Jordan,7,SOLD,soccergrl8
+Tony Gonzalez,6,SOLD,billymaj1313
+Yhonzae Pierre,7,SOLD,chuckiecheese19
+T.J. Watt,6,SOLD,soccergrl8
+Yannick Smith,7,SOLD,vaughny01
+Ryan Browne,7,SOLD,vaughny01
+Rueben Bain Jr.,7,SOLD,vaughny01
+Roger Craig,7,SOLD,soccergrl8
+Ricky Pearsall,7,SOLD,billymaj1313
+Terrell Davis,7,SOLD,silverandgold56
+Kobie Turner / Kool-Aid McKinstry,8,SOLD,vaughny01
+Lamar Jackson,8,SOLD,gibby3305
+Sutton Smith,8,SOLD,chuckiecheese19
+Tua Tagovailoa,8,SOLD,soccergrl8
+Tez Johnson,8,SOLD,billymaj1313
+Savion Williams,3,SOLD,chuckiecheese19
+Kenneth Gainwell / Kenneth Grant,8,SOLD,vaughny01
+Travon Walker,1,SOLD,soccergrl8
+Will Levis,7,SOLD,vaughny01
+Nick Bolton / Nick Emmanwori,11,SOLD,chuckiecheese19
+Kaden Wetjen / Kaelan Chudzinski,7,SOLD,vaughny01
+Mack Hollins / Makhi Hughes,7,SOLD,vaughny01
+MarShawn Lloyd / Marvin Mims Jr.,6,SOLD,soccergrl8
+Makai Lemon,7,SOLD,vaughny01
+Joshua Karty / Joshua Moore,7,SOLD,soccergrl8
+Ray Lewis,6,SOLD,soccergrl8
+Tory Blaylock,5,SOLD,coltim49969
+Sam Darnold,7,SOLD,diegorips__
+Max Iheanachor / Micah Ford,7,SOLD,chuckiecheese19
+#118,1,OPEN,

@@ -1,39 +1,38 @@
 spot,price,state,buyer
-"Arizona Cardinals (Kurt Warner Downtown, Kurt Warner/Larry Fitzgerald Dual Downtown, Larry Fitzgerald Uptown, Pat Tillman Uptown)",,OPEN,
-"Atlanta Falcons (Deion Sanders/Deion Sanders Dual Downtown, Michael Vick Uptown)",,OPEN,
-"Baltimore Ravens (Ed Reed Downtown, Ray Lewis Uptown)",,OPEN,
-"Buffalo Bills (Jim Kelly Downtown, Bruce Smith Uptown)",,OPEN,
-"Carolina Panthers (Steve Smith Sr. Downtown, Luke Kuechly Uptown)",,OPEN,
-"Chicago Bears (Brian Urlacher Downtown, Mike Singletary Uptown)",,OPEN,
-Cincinnati Bengals (Chad Johnson Uptown),,OPEN,
-Cleveland Browns (Ozzie Newsome Uptown),,OPEN,
-"Dallas Cowboys (Michael Irvin Downtown, Emmitt Smith Downtown, Troy Aikman/Emmitt Smith Dual Downtown, Emmitt Smith Uptown)",,OPEN,
-"Denver Broncos (John Elway Downtown, John Elway/Peyton Manning Dual Downtown, Peyton Manning Uptown)",,OPEN,
-"Detroit Lions (Barry Sanders/Calvin Johnson Dual Downtown, Calvin Johnson Uptown)",,OPEN,
-"Green Bay Packers (Brett Favre Downtown, Sterling Sharpe Uptown)",,OPEN,
-Houston Texans,,OPEN,
-"Indianapolis Colts (Marshall Faulk Downtown, Edgerrin James Uptown)",,OPEN,
-Jacksonville Jaguars (Maurice Jones-Drew Uptown),,OPEN,
-Kansas City Chiefs (Joe Montana Uptown),,OPEN,
-"Las Vegas Raiders (Tim Brown Downtown, Howie Long Uptown)",,OPEN,
-"Los Angeles Chargers (Dan Fouts Downtown, Dan Fouts/Kellen Winslow Dual Downtown)",,OPEN,
-"Los Angeles Rams (Aaron Donald Downtown, Eric Dickerson Uptown)",,OPEN,
-Miami Dolphins (Dan Marino Uptown),,OPEN,
-"Minnesota Vikings (Randy Moss Downtown, Randy Moss/Daunte Culpepper Dual Downtown, Cris Carter Uptown)",,OPEN,
-"New England Patriots (Mike Vrabel Downtown, Randy Moss Uptown)",,OPEN,
-"New Orleans Saints (Jimmy Graham/Drew Brees Dual Downtown, Drew Brees Uptown)",,OPEN,
-"New York Giants (Michael Strahan Downtown, Eli Manning Uptown)",,OPEN,
-New York Jets (Keyshawn Johnson Uptown),,OPEN,
-Philadelphia Eagles (LeSean McCoy Uptown),,OPEN,
-"Pittsburgh Steelers (Lynn Swann Downtown, Joe Greene/Jack Ham Dual Downtown, Le'Veon Bell Uptown)",,OPEN,
-"San Francisco 49ers (Steve Young/Joe Montana Dual Downtown, Steve Young Uptown)",,OPEN,
-Seattle Seahawks,,OPEN,
-"Tampa Bay Buccaneers (Warren Sapp Downtown, Rob Gronkowski Uptown)",,OPEN,
-"Tennessee Titans (Eddie George Downtown, Warren Moon Downtown, Chris Johnson Uptown)",,OPEN,
-Washington Commanders (Art Monk Uptown),,OPEN,
-"ACC (Jaron-Keawe Sagapolutele Downtown, Darian Mensah Downtown)",,OPEN,
-"BIG TEN (Lamar Bo Jackson Downtown, Julian Sayin Downtown, Jayden Maiava Downtown, Rocco Becht Downtown, Dante Moore Downtown, Bryce Underwood Downtown, Julian Sayin/Lamar Bo Jackson Dual Downtown, Dante Moore/Dakorien Moore Dual Downtown)",,OPEN,
-BIG 12,,OPEN,
-"SEC (John Mateer Downtown, Kewan Lacy Downtown, Ahmad Hardy Downtown, Keelon Russell Downtown, Trinidad Chambliss Downtown, Chauncey Bowens/Nate Frazier Dual Downtown)",,OPEN,
-"OTHER (CJ Carr Downtown, CJ Carr/Nolan James Jr. Dual Downtown)",,OPEN,
-DONRUSS FOOTBALL MEGA BOX,,OPEN,
+Cincinnati Bengals (Chad Johnson Uptown),1,SOLD,rayzor55
+#2,6,SOLD,michealb_cards
+BIG 12,6,SOLD,michealb_cards
+#4,6,SOLD,michealb_cards
+"Detroit Lions (Barry Sanders/Calvin Johnson Dual Downtown, Calvin Johnson Uptown)",1,SOLD,rayzor55
+#6,7,SOLD,michealb_cards
+"Los Angeles Rams (Aaron Donald Downtown, Eric Dickerson Uptown)",1,SOLD,rayzor55
+"BIG TEN (Lamar Bo Jackson Downtown, Julian Sayin Downtown, Jayden Maiava Downtown, Rocco Becht Downtown, Dante Moore Downtown, Bryce Underwood Downtown, Julian Sayin/Lamar Bo Jackson Dual Downtown, Dante Moore/Dakorien Moore Dual Downtown)",6,SOLD,michealb_cards
+"Las Vegas Raiders (Tim Brown Downtown, Howie Long Uptown)",10,SOLD,blabble
+"Minnesota Vikings (Randy Moss Downtown, Randy Moss/Daunte Culpepper Dual Downtown, Cris Carter Uptown)",5,SOLD,rayzor55
+"ACC (Jaron-Keawe Sagapolutele Downtown, Darian Mensah Downtown)",10,SOLD,blabble
+Seattle Seahawks,7,SOLD,johnlikescards11
+Jacksonville Jaguars (Maurice Jones-Drew Uptown),17,SOLD,rayzor55
+"Chicago Bears (Brian Urlacher Downtown, Mike Singletary Uptown)",5,SOLD,johnlikescards11
+DONRUSS FOOTBALL MEGA BOX,6,SOLD,adub246
+"New Orleans Saints (Jimmy Graham/Drew Brees Dual Downtown, Drew Brees Uptown)",8,SOLD,adub246
+Miami Dolphins (Dan Marino Uptown),6,SOLD,johnlikescards11
+Philadelphia Eagles (LeSean McCoy Uptown),6,SOLD,adub246
+Washington Commanders (Art Monk Uptown),7,SOLD,adub246
+New York Jets (Keyshawn Johnson Uptown),11,SOLD,blabble
+"Pittsburgh Steelers (Lynn Swann Downtown, Joe Greene/Jack Ham Dual Downtown, Le'Veon Bell Uptown)",6,SOLD,adub246
+"OTHER (CJ Carr Downtown, CJ Carr/Nolan James Jr. Dual Downtown)",7,SOLD,adub246
+"Arizona Cardinals (Kurt Warner Downtown, Kurt Warner/Larry Fitzgerald Dual Downtown, Larry Fitzgerald Uptown, Pat Tillman Uptown)",7,SOLD,adub246
+Kansas City Chiefs (Joe Montana Uptown),7,SOLD,michealb_cards
+"Tampa Bay Buccaneers (Warren Sapp Downtown, Rob Gronkowski Uptown)",6,SOLD,adub246
+"San Francisco 49ers (Steve Young/Joe Montana Dual Downtown, Steve Young Uptown)",7,SOLD,adub246
+"Indianapolis Colts (Marshall Faulk Downtown, Edgerrin James Uptown)",4,SOLD,johnlikescards11
+"Los Angeles Chargers (Dan Fouts Downtown, Dan Fouts/Kellen Winslow Dual Downtown)",4,SOLD,cory_kenshin
+"Tennessee Titans (Eddie George Downtown, Warren Moon Downtown, Chris Johnson Uptown)",7,SOLD,adub246
+"SEC (John Mateer Downtown, Kewan Lacy Downtown, Ahmad Hardy Downtown, Keelon Russell Downtown, Trinidad Chambliss Downtown, Chauncey Bowens/Nate Frazier Dual Downtown)",7,SOLD,adub246
+"Denver Broncos (John Elway Downtown, John Elway/Peyton Manning Dual Downtown, Peyton Manning Uptown)",3,SOLD,johnlikescards11
+"Atlanta Falcons (Deion Sanders/Deion Sanders Dual Downtown, Michael Vick Uptown)",3,SOLD,johnlikescards11
+Cleveland Browns (Ozzie Newsome Uptown),1,SOLD,johnlikescards11
+"Buffalo Bills (Jim Kelly Downtown, Bruce Smith Uptown)",5,SOLD,johnlikescards11
+"Baltimore Ravens (Ed Reed Downtown, Ray Lewis Uptown)",3,SOLD,johnlikescards11
+"New York Giants (Michael Strahan Downtown, Eli Manning Uptown)",1,SOLD,johnlikescards11
+"Green Bay Packers (Brett Favre Downtown, Sterling Sharpe Uptown)",3,SOLD,michealb_cards

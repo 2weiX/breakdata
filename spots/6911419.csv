@@ -1,20 +1,11 @@
 spot,price,state,buyer
 Atlanta Falcons,39,SOLD,lyonsh1
-Carolina Panthers,86,OPEN,
 Cincinnati Bengals,101.5,SOLD,trtr013
-Cleveland Browns,145,OPEN,
 Dallas Cowboys,96.8,SOLD,cr_
-Denver Broncos,129,OPEN,
 Green Bay Packers,49,SOLD,mikecam15323
-Indianapolis Colts,59,OPEN,
-Kansas City Chiefs,349,OPEN,
 Los Angeles Chargers,69,SOLD,miket_0417
-Los Angeles Rams,269,OPEN,
 Minnesota Vikings,65,SOLD,aliciaflanigan
 New Orleans Saints,77,SOLD,miket_0417
-New York Giants,169,OPEN,
-Philadelphia Eagles,117,OPEN,
-Pittsburgh Steelers,129,OPEN,
 San Francisco 49ers,189,SOLD,aliciaflanigan
 Tennessee Titans,85.4,SOLD,kingnid0
 Washington Commanders,79.2,SOLD,kobebry56749
@@ -23,3 +14,5 @@ DAUS,69,SOLD,dauswel
 Tampa Bay Buccaneers,76.3,SOLD,kingnid0
 SLYON -TEXANS - JAGS,75,SOLD,lyonsh1
 KYLE,430,SOLD,kmbush
+KINGNID0 - EAGLES,75,SOLD,kingnid0
+SLYONS,200,SOLD,lyonsh1

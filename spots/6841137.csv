@@ -1,6 +1,5 @@
 spot,price,state,buyer
 San Francisco 49ers,110,OPEN,
-Chicago Bears,116,SOLD,cohiba262
 Cincinnati Bengals,95,OPEN,
 Buffalo Bills,140,OPEN,
 Denver Broncos,85,OPEN,
@@ -9,17 +8,11 @@ Tampa Bay Buccaneers,85,OPEN,
 Arizona Cardinals,150,OPEN,
 Los Angeles Chargers,45,OPEN,
 Kansas City Chiefs,240,OPEN,
-Indianapolis Colts,28,SOLD,grahamcracker1017
-Washington Commanders,40,SOLD,notriouswrx
-Dallas Cowboys,49,SOLD,ashleyhad58800
-Miami Dolphins,32,SOLD,overexcel
 Philadelphia Eagles,90,OPEN,
 Atlanta Falcons,45,OPEN,
 New York Giants,100,OPEN,
 Jacksonville Jaguars,65,OPEN,
 New York Jets,65,OPEN,
-Detroit Lions,55.25,SOLD,mattspears26
-Green Bay Packers,28,SOLD,grahamcracker1017
 Carolina Panthers,50,OPEN,
 New England Patriots,210,OPEN,
 Las Vegas Raiders,275,OPEN,
@@ -27,7 +20,19 @@ Los Angeles Rams,160,OPEN,
 Baltimore Ravens,65,OPEN,
 New Orleans Saints,95,OPEN,
 Seattle Seahawks,115,OPEN,
-Pittsburgh Steelers,60,SOLD,pence2025
 Houston Texans,35,OPEN,
 Tennessee Titans,90,OPEN,
 Minnesota Vikings,60,OPEN,
+#2,145,SOLD,cohiba262
+#11,35,SOLD,grahamcracker1017
+#13,70,SOLD,ashleyhad58800
+#14,40,SOLD,overexcel
+#20,65,SOLD,mattspears26
+#21,35,SOLD,grahamcracker1017
+Dallas Cowboys,70,OPEN,
+Pittsburgh Steelers,60,OPEN,
+Detroit Lions,65,OPEN,
+Miami Dolphins,40,OPEN,
+Chicago Bears,145,OPEN,
+Green Bay Packers,35,OPEN,
+Indianapolis Colts,35,OPEN,

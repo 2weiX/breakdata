@@ -1,38 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-SEC,,OPEN,
-Notre Dame/ Other,,OPEN,
-BIG 12,,OPEN,
-BIG 10,,OPEN,
-ACC,,OPEN,
+Atlanta Falcons,9,SOLD,toneloc32
+Denver Broncos,13,SOLD,toneloc32
+Chicago Bears,10,SOLD,markgri36266
+Indianapolis Colts,10,SOLD,toneloc32
+Green Bay Packers,10,SOLD,chrisinks162
+Philadelphia Eagles,13,SOLD,craventhehunter143
+Dallas Cowboys,13,SOLD,toneloc32
+Buffalo Bills,14,SOLD,craventhehunter143
+BIG 10,15,SOLD,toneloc32
+#10,14,SOLD,illinoisriverbottombreaks
+Los Angeles Chargers,8,SOLD,chrisinks162
+Arizona Cardinals,6,SOLD,markgri36266
+New York Giants,6,SOLD,vincentcar78449
+Cincinnati Bengals,7,SOLD,vincentcar78449
+Tampa Bay Buccaneers,6,SOLD,markgri36266
+Tennessee Titans,6,SOLD,vincentcar78449
+Minnesota Vikings,7,SOLD,vincentcar78449
+Jacksonville Jaguars,6,SOLD,markgri36266
+Los Angeles Rams,12,SOLD,joshuabib
+Notre Dame/ Other,12,SOLD,joshuabib
+Detroit Lions,7,SOLD,nchristncoach2020
+Kansas City Chiefs,6,SOLD,nchristncoach2020
+BIG 12,8,SOLD,heisenberg24
+SEC,12,SOLD,bronco901
+New Orleans Saints,6,SOLD,martinmil57972
+Washington Commanders,8,SOLD,craventhehunter143
+New York Jets,8,SOLD,toneloc32
+Cleveland Browns,8,SOLD,jgraf8005
+Seattle Seahawks,8,SOLD,scottygarr2005
+San Francisco 49ers,6,SOLD,toneloc32
+ACC,6,SOLD,vincentcar78449
+Houston Texans,6,SOLD,vincentcar78449
+Miami Dolphins,6,SOLD,scottygarr2005
+Baltimore Ravens,6,SOLD,chad205
+Las Vegas Raiders,6,SOLD,tatepowers
+New England Patriots,6,SOLD,chad205
+Pittsburgh Steelers,6,SOLD,joshuabib
+Carolina Panthers,6,SOLD,bronco901
