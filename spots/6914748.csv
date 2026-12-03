@@ -1,34 +1,54 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,28,SOLD,la002
+Atlanta Falcons,55,SOLD,la002
+Baltimore Ravens,300,SOLD,dan00201
+Buffalo Bills,535,SOLD,vegasmann
+Carolina Panthers,101,SOLD,la002
+Chicago Bears,490,SOLD,abcjesse123
+Cincinnati Bengals,495,SOLD,dan00201
+Cleveland Browns,270,SOLD,numbersonnumbers
+Dallas Cowboys,540,SOLD,mahomesfan1
+Denver Broncos,480,SOLD,abcjesse123
+Detroit Lions,180,SOLD,la002
+Green Bay Packers,335,SOLD,gsco43
+Houston Texans,285,SOLD,worththesleeve
+Indianapolis Colts,52,SOLD,rookiemoney
+Jacksonville Jaguars,61,SOLD,la002
+Kansas City Chiefs,485,SOLD,numbersonnumbers
+Las Vegas Raiders,61,SOLD,la002
+Los Angeles Chargers,545,SOLD,coachcarterz
+Los Angeles Rams,540,SOLD,texasfeelion
+Miami Dolphins,55,SOLD,la002
+Minnesota Vikings,490,SOLD,dan00201
+New England Patriots,310,SOLD,dan00201
+New Orleans Saints,61,SOLD,la002
+New York Giants,515,SOLD,vegasmann
+New York Jets,73,SOLD,rookiemoney
+Philadelphia Eagles,454,SOLD,coachcarterz
+Pittsburgh Steelers,490,SOLD,abcjesse123
+San Francisco 49ers,530,SOLD,coachcarterz
+Seattle Seahawks,68,SOLD,la002
+Tampa Bay Buccaneers,300,SOLD,tkim
+Tennessee Titans,286,SOLD,tkim
+Washington Commanders,48,SOLD,la002
+MISC,486,SOLD,dan00201
+#2,510,SOLD,vegasmann
+#4,485,SOLD,vegasmann
+#5,535,SOLD,vegasmann
+#7,555,SOLD,texasfeelion
+#10,487,SOLD,dan00201
+#11,532,SOLD,mahomesfan1
+#13,475,SOLD,dan00201
+#16,350,SOLD,dan00201
+#17,415,SOLD,dan00201
+#18,405,SOLD,dan00201
+#19,415,SOLD,abcjesse123
+#22,510,SOLD,abcjesse123
+#25,395,SOLD,numbersonnumbers
+#29,395,SOLD,dan00201
+#31,255,SOLD,dan00201
+#32,280,SOLD,tkim
+#35,295,SOLD,numbersonnumbers
+#36,265,SOLD,dan00201
+#38,270,SOLD,numbersonnumbers
+#39,240,SOLD,worththesleeve

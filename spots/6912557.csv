@@ -2,9 +2,7 @@ spot,price,state,buyer
 BOX 1,59,SOLD,sferri9
 CHASER 3,49,SOLD,scubasteve8006
 Los Angeles Chargers,48,SOLD,scubasteve8006
-#4,50,SOLD,scubasteve8006
 Baltimore Ravens,54,SOLD,scubasteve8006
-#6,48,SOLD,down_town_hits
 Pittsburgh Steelers,50,SOLD,scubasteve8006
 BOX 4,62,SOLD,scubasteve8006
 CHASER 7,1,SOLD,down_town_hits
@@ -25,4 +23,24 @@ CHASER 8,53,SOLD,scubasteve8006
 New England Patriots,40,SOLD,plainspower
 CHASER 5,50,SOLD,scubasteve8006
 BOX 8,48,SOLD,plainspower
-#27,1,OPEN,
+T,50,SOLD,scubasteve8006
+T,48,SOLD,down_town_hits
+Buffalo Bills,50,SOLD,scubasteve8006
+New Orleans Saints,36,SOLD,plainspower
+BOX 6,71,SOLD,wade1022
+Chicago Bears,48,SOLD,scubasteve8006
+BOX 3,52,SOLD,wade1022
+Denver Broncos,50,SOLD,scubasteve8006
+Cincinnati Bengals,61,SOLD,wade1022
+Houston Texans,56,SOLD,kevinxh14
+New York Jets,47,SOLD,scubasteve8006
+Miami Dolphins,48,SOLD,fulford50
+Carolina Panthers,54,SOLD,teamtimm
+BOX 5,64,SOLD,teamtimm
+Tennessee Titans,46,SOLD,adaren46550
+CHASER 12,52,SOLD,scubasteve8006
+Seattle Seahawks,1,SOLD,fulford50
+CHASER 11,36,SOLD,scubasteve8006
+Los Angeles Rams,60,SOLD,teamtimm
+Cleveland Browns,60,SOLD,scubasteve8006
+"Tampa Bay Buccaneers, Washington Commanders",100,SOLD,scubasteve8006

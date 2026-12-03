@@ -1,33 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,49,SOLD,jbraxton1228
+Atlanta Falcons,25,SOLD,arg1330
+Chicago Bears,21,SOLD,jmerenda4460
+Cincinnati Bengals,15,SOLD,_scotty
+Dallas Cowboys,11,SOLD,nikwag91
+Denver Broncos,15,SOLD,arg1330
+Houston Texans,14,SOLD,bjb12322
+Jacksonville Jaguars,26,SOLD,dividedcollector
+Kansas City Chiefs,9,SOLD,xzeegx
+Las Vegas Raiders,31,SOLD,jmerenda4460
+Los Angeles Chargers,16,SOLD,jasenjas
+Los Angeles Rams,15,SOLD,howjac33290
+New England Patriots,24,SOLD,arg1330
+Philadelphia Eagles,25,SOLD,jmerenda4460
+San Francisco 49ers,10,SOLD,dpike23
+Seattle Seahawks,9,SOLD,hendiiiiii
+Tennessee Titans,25,SOLD,jmerenda4460
+#8,15,SOLD,howjac33290
+#14,35,SOLD,arg1330
+"Baltimore Ravens, Tampa Bay Buccaneers",67,SOLD,jmerenda4460
+"Green Bay Packers, Washington Commanders",60,SOLD,bjb12322
+"Indianapolis Colts, New Orleans Saints",43,SOLD,jbraxton1228
+"Buffalo Bills, Detroit Lions",65,SOLD,bjb12322
+"Carolina Panthers, New York Jets",66,SOLD,jbraxton1228
+"Minnesota Vikings, Pittsburgh Steelers",44,SOLD,jmerenda4460
+"Cleveland Browns, New York Giants",26,SOLD,jmerenda4460
