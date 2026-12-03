@@ -1,0 +1,34 @@
+spot,price,state,buyer
+Arizona Cardinals,2500,OPEN,
+Atlanta Falcons,280,SOLD,dcamcity
+Baltimore Ravens,85,SOLD,rday27
+Buffalo Bills,799.2,SOLD,slabghost
+Carolina Panthers,699,OPEN,
+Chicago Bears,999,OPEN,
+Cincinnati Bengals,650,SOLD,geauxripperz
+Cleveland Browns,1350,OPEN,
+Dallas Cowboys,750,OPEN,
+Denver Broncos,600,OPEN,
+Detroit Lions,550,OPEN,
+Green Bay Packers,102,SOLD,jrspaeth
+Indianapolis Colts,450,OPEN,
+Jacksonville Jaguars,600,OPEN,
+Kansas City Chiefs,2200,OPEN,
+Las Vegas Raiders,3500,OPEN,
+Los Angeles Chargers,69,SOLD,dcamcity
+Los Angeles Rams,1900,OPEN,
+Miami Dolphins,400,OPEN,
+New England Patriots,2750,SOLD,husak
+New Orleans Saints,750,OPEN,
+New York Giants,850,OPEN,
+New York Jets,750,OPEN,
+Philadelphia Eagles,750,OPEN,
+Pittsburgh Steelers,1150,OPEN,
+San Francisco 49ers,599,SOLD,callthebuyerasap
+Seattle Seahawks,799,OPEN,
+Tennessee Titans,1550,OPEN,
+Washington Commanders,850,OPEN,
+ACC,999,OPEN,
+BIG 10,550,OPEN,
+BIG 12,350,SOLD,geauxripperz
+SEC,1500,OPEN,

@@ -1,0 +1,27 @@
+spot,price,state,buyer
+Arizona Cardinals,35,OPEN,
+Atlanta Falcons,16,OPEN,
+Baltimore Ravens,25,OPEN,
+Carolina Panthers,12,OPEN,
+"Cleveland Browns, Rams, Chiefs, Titans (for tornado)",105,SOLD,lbtornado
+Dallas Cowboys,25,OPEN,
+Denver Broncos,30,OPEN,
+Detroit Lions,25,OPEN,
+Green Bay Packers,20,OPEN,
+Houston Texans,15,OPEN,
+Indianapolis Colts,15,OPEN,
+Jacksonville Jaguars,20,OPEN,
+Las Vegas Raiders,80,OPEN,
+Los Angeles Chargers,20,OPEN,
+Miami Dolphins,15,OPEN,
+Minnesota Vikings,25,SOLD,thegreatone07
+New England Patriots,45,OPEN,
+New Orleans Saints,30,OPEN,
+New York Giants,40,OPEN,
+New York Jets,20,OPEN,
+Philadelphia Eagles,20,OPEN,
+Pittsburgh Steelers,20,OPEN,
+San Francisco 49ers,35,OPEN,
+Seattle Seahawks,12,SOLD,shokrips
+Washington Commanders,20,OPEN,
+Tampa Bay buccs,25,OPEN,

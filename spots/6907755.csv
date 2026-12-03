@@ -1,33 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+New York Giants,34,SOLD,rrk12
+New England Patriots,34,SOLD,rrk12
+Tennessee Titans,23,SOLD,motorboatin_sob
+Buffalo Bills,20,SOLD,motorboatin_sob
+Las Vegas Raiders,16,SOLD,nlefever10
+Atlanta Falcons,24,SOLD,rrk12
+Los Angeles Rams,18,SOLD,pcas63
+Denver Broncos,15,SOLD,pcas63
+Arizona Cardinals,18,SOLD,pcas63
+Cincinnati Bengals,32,SOLD,pcas63
+Tampa Bay Buccaneers,22,SOLD,goat_chase
+San Francisco 49ers,14,SOLD,civicblaza29
+Detroit Lions,15,SOLD,goat_chase
+"Minnesota Vikings, Pittsburgh Steelers",42,SOLD,bigyetti
+Los Angeles Chargers,21,SOLD,djnono23
+Baltimore Ravens,18,SOLD,djnono23
+Washington Commanders,22,SOLD,djnono23
+Kansas City Chiefs,19,SOLD,djnono23
+New York Jets,19,SOLD,djnono23
+Philadelphia Eagles,17,SOLD,djnono23
+Carolina Panthers,17,SOLD,djnono23
+Seattle Seahawks,16,SOLD,djnono23
+Cleveland Browns,16,SOLD,nlefever10
+New Orleans Saints,18,SOLD,djnono23
+Houston Texans,16,SOLD,nlefever10
+Green Bay Packers,21,SOLD,glennlow
+Dallas Cowboys,19,SOLD,djnono23
+Chicago Bears,19,SOLD,nlefever10
+Indianapolis Colts,19,SOLD,djnono23
+"Jacksonville Jaguars, Miami Dolphins",56,SOLD,djnono23

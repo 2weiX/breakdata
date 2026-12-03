@@ -1,56 +1,53 @@
 spot,price,state,buyer
-Arizona Cardinals,50,OPEN,
+Arizona Cardinals,50,SOLD,rhino_da1_an_only
 Atlanta Falcons,15,SOLD,psa_papi
-Baltimore Ravens,20,OPEN,
-Carolina Panthers,18,OPEN,
-Chicago Bears,35,SOLD,badger509
-Cincinnati Bengals,50,OPEN,
-Cleveland Browns,25,OPEN,
-Dallas Cowboys,25,OPEN,
-Denver Broncos,20,SOLD,steiny89
-Detroit Lions,25,OPEN,
-Green Bay Packers,10,SOLD,chasencardz_54
-Houston Texans,12,OPEN,
-Indianapolis Colts,12,OPEN,
-Jacksonville Jaguars,12,OPEN,
-Kansas City Chiefs,30,SOLD,semperrips
-Los Angeles Chargers,15,OPEN,
-Los Angeles Rams,50,OPEN,
-Minnesota Vikings,25,OPEN,
-New Orleans Saints,20,SOLD,semperrips
-New York Giants,40,OPEN,
-New York Jets,27,OPEN,
-Philadelphia Eagles,30,OPEN,
-Pittsburgh Steelers,25,OPEN,
-San Francisco 49ers,45,OPEN,
-Seattle Seahawks,27,OPEN,
-Tampa Bay Buccaneers,45,OPEN,
-Washington Commanders,17,OPEN,
-California,17,OPEN,
-Cincinnati,12,OPEN,
-Indiana,17,OPEN,
-Kentucky,12,OPEN,
-Miami,27,OPEN,
-Michigan,40,OPEN,
-Mississippi State,12,SOLD,badger509
-Oklahoma,15,OPEN,
-Oklahoma State,15,SOLD,wbb21
-Ole Miss,15,OPEN,
-South Carolina,20,OPEN,
-Texas,60,OPEN,
-Vanderbilt,12,OPEN,
-Washington,18,OPEN,
-"GROUP 1 ( 23 SCHOOLS, 51 AUTOS)",27,SOLD,wbb21
+Baltimore Ravens,13,SOLD,jasonkin50019
 Buffalo Bills,36,SOLD,hotrodzbreaks
+Carolina Panthers,11,SOLD,williamfox93125
+Chicago Bears,35,SOLD,badger509
+Cincinnati Bengals,50,SOLD,williamfox93125
+Cleveland Browns,16,SOLD,mrs_badger509
+Dallas Cowboys,20,SOLD,rhino_da1_an_only
+Denver Broncos,20,SOLD,steiny89
+Detroit Lions,25,SOLD,jasonkin50019
+Green Bay Packers,10,SOLD,chasencardz_54
+Houston Texans,12,SOLD,joebush15
+Jacksonville Jaguars,8,SOLD,steiny89
+Kansas City Chiefs,30,SOLD,semperrips
 Las Vegas Raiders,60,SOLD,mikecurran1980
+Los Angeles Chargers,11,SOLD,mikecurran1980
+Los Angeles Rams & EAGLES,58,SOLD,williamfox93125
 Miami Dolphins,12,SOLD,jeremy26323
 New England Patriots,45,SOLD,mikecurran1980
+New Orleans Saints,20,SOLD,semperrips
+New York Giants,40,SOLD,yourfuturestepdad01
+New York Jets,21.6,SOLD,yourfuturestepdad01
+Pittsburgh Steelers,22.5,SOLD,booobooo_steelah
+San Francisco 49ers,45,SOLD,yourfuturestepdad01
+Seattle Seahawks,19,SOLD,rykas_vault
+Tampa Bay Buccaneers,39,SOLD,jasonkin50019
 Tennessee Titans,18,SOLD,semmanuele
+Washington Commanders,12,SOLD,yourfuturestepdad01
 BYU,20,SOLD,fire_jlaw
+California,13,SOLD,scullyhd
+Cincinnati,8,SOLD,jasonkin50019
+Indiana,2,SOLD,jeremy26323
+Kentucky,7,SOLD,steiny89
+Miami,21.6,SOLD,rhino_da1_an_only
+Michigan,26,SOLD,joebush15
+Mississippi State,12,SOLD,badger509
 Notre Dame,50,SOLD,lotes_53
+Oklahoma,11,SOLD,jasonkin50019
+Oklahoma State,15,SOLD,wbb21
+Ole Miss,9,SOLD,b_bcruz2001
+South Carolina,20,SOLD,jasonkin50019
+Texas,40,SOLD,joebush15
 Texas A&M,13.6,SOLD,mybelovedmemorabilia
 USC,15,SOLD,hotrodzbreaks
-"GROUP 2 (23 SCHOOLS, 63 AUTOS)",35,OPEN,
+Vanderbilt,5,SOLD,steiny89
+Washington,9,SOLD,scullyhd
+"GROUP 1 ( 23 SCHOOLS, 51 AUTOS)",27,SOLD,wbb21
+"GROUP 2 (23 SCHOOLS, 63 AUTOS)",27,SOLD,mrs_badger509
 "GROUP3 (24 SCHOOLS, 52 AUTOS)",15,SOLD,steiny89
 TEXAS TECH,5,SOLD,jeremy26323
 STEINY,15,SOLD,steiny89

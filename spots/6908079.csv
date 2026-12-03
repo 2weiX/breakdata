@@ -1,34 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Green Bay Packers,250,SOLD,schett_bag
+Buffalo Bills,250,SOLD,schett_bag
+New York Giants,254,SOLD,schett_bag
+Minnesota Vikings,350,SOLD,schett_bag
+Chicago Bears,255,SOLD,stovejobs
+Houston Texans,265,SOLD,stovejobs
+Cleveland Browns,250,SOLD,stovejobs
+Pittsburgh Steelers,290,SOLD,schett_bag
+Los Angeles Chargers,250,SOLD,schett_bag
+#10,270,SOLD,stovejobs
+#11,260,SOLD,schett_bag
+San Francisco 49ers,300,SOLD,schett_bag
+#13,80,SOLD,schett_bag
+#14,216,SOLD,schett_bag
+Cincinnati Bengals,225,SOLD,oaklee10843
+Kansas City Chiefs,370,SOLD,oaklee10843
+#17,200,SOLD,oaklee10843
+#18,215,SOLD,schett_bag
+Las Vegas Raiders,175,SOLD,rayo2000
+Seattle Seahawks,200,SOLD,rayo2000
+"Dallas Cowboys, Denver Broncos, MISC",615,SOLD,chasingmonsters
+"Detroit Lions, New England Patriots",540,SOLD,waga4what
+"Los Angeles Rams, Philadelphia Eagles",880,SOLD,waga4what
+"Arizona Cardinals, Atlanta Falcons, Baltimore Ravens, Carolina Panthers, Indianapolis Colts, Jacksonville Jaguars, Miami Dolphins, New Orleans Saints, New York Jets, Tampa Bay Buccaneers, Tennessee Titans, Washington Commanders",6,SOLD,waga4what

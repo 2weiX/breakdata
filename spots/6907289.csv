@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,144.15,SOLD,used82827
+Buffalo Bills,155,SOLD,used82827
+Dallas Cowboys,161.5,SOLD,used82827
+San Francisco 49ers,155,SOLD,esteban58
+#5,150,SOLD,esteban58
+Cincinnati Bengals,170,SOLD,vegasmann
+#7,165,SOLD,vegasmann
+Houston Texans,150,SOLD,esteban58
+#9,140,SOLD,esteban58
+Indianapolis Colts,138,SOLD,esteban58
+Los Angeles Chargers,143,SOLD,esteban58
+New York Giants,143,SOLD,esteban58
+Baltimore Ravens,140,SOLD,esteban58
+Pittsburgh Steelers,136,SOLD,esteban58
+MISC,130,SOLD,esteban58
+Detroit Lions,115,SOLD,esteban58
+Denver Broncos,137,SOLD,rcustodio13
+#18,131,SOLD,rcustodio13
+New England Patriots,125,SOLD,esteban58
+Los Angeles Rams,130,SOLD,esteban58
+"Cleveland Browns, Tampa Bay Buccaneers",25,SOLD,huntingforhits
+Tennessee Titans,105,SOLD,esteban58
+#23,110,SOLD,esteban58
+Washington Commanders,3,SOLD,huntingforhits
+Chicago Bears,97,SOLD,esteban58
+#26,99,SOLD,esteban58
+Las Vegas Raiders,98,SOLD,mooseknucklez
+Atlanta Falcons,105,SOLD,huntingforhits
+#29,119,SOLD,esteban58
+#30,119,SOLD,gbabyy86
+Kansas City Chiefs,120,SOLD,gbabyy86
+Green Bay Packers,115,SOLD,esteban58
+Minnesota Vikings,106,SOLD,huntingforhits
+#34,115,SOLD,esteban58
+Philadelphia Eagles,43,SOLD,huntingforhits
+Jacksonville Jaguars,64,SOLD,huntingforhits
+Carolina Panthers,102,SOLD,huntingforhits
+Seattle Seahawks,1,SOLD,huntingforhits
+"New Orleans Saints, New York Jets",26,SOLD,jesgar29487
+#40,13,SOLD,jesgar29487
