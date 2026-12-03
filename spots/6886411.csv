@@ -11,7 +11,6 @@ spot,price,state,buyer
 #10,7,OPEN,
 #11,7,OPEN,
 #12,7,OPEN,
-#13,7,OPEN,
 #14,7,OPEN,
 #15,7,OPEN,
 #16,7,OPEN,
@@ -31,3 +30,4 @@ spot,price,state,buyer
 #30,7,OPEN,
 #31,7,OPEN,
 #32,7,OPEN,
+#13,7,SOLD,ter_stenz1

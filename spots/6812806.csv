@@ -1,10 +1,8 @@
 spot,price,state,buyer
-Arizona Cardinals,18,OPEN,
 Atlanta Falcons,4,SOLD,michaelkramer29
 Baltimore Ravens,8,SOLD,kawara
 Buffalo Bills,12,SOLD,carlosgc
 Carolina Panthers,4,SOLD,fabian_klr
-Chicago Bears,25,OPEN,
 Cincinnati Bengals,4.8,SOLD,michaelkramer29
 Cleveland Browns,6,SOLD,krizzcards
 Denver Broncos,8,SOLD,craden1181
@@ -25,5 +23,7 @@ Pittsburgh Steelers,10,SOLD,bokeeh
 San Francisco 49ers,12,SOLD,rayleigh_j_b
 Seattle Seahawks,12,SOLD,fabian_klr
 Tampa Bay Buccaneers,5,SOLD,brayce90
-Tennessee Titans,10,OPEN,
 Cowboys + Colts + Rams + Jets + Commanders,31,SOLD,bobbytail
+Arizona Cardinals,15.3,SOLD,mosquitotito
+Chicago Bears,21.25,SOLD,mosquitotito
+Tennessee Titans,10,SOLD,maurices5

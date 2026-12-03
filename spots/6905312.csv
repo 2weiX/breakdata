@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Akron,8,OPEN,
 Alabama Crimson Tide (Stadium / Crest),111,OPEN,
 Arizona State Sun Devils (Mascot / Kahuna),74,OPEN,
 Arizona Wildcats (Crest),11,OPEN,
@@ -76,4 +75,5 @@ West Virginia Mountaineers,30,OPEN,
 Western Kentucky Hilltoppers (Mascot),20,OPEN,
 Western Michigan Broncos,8,OPEN,
 Wisconsin Badgers (Kahuna),40,OPEN,
-Wyoming Cowboys (Josh Allen),75,OPEN,
+Akron,6,SOLD,tunanocrust89
+Wyoming Cowboys (Josh Allen),75,SOLD,kruegs
