@@ -1,37 +1,28 @@
 spot,price,state,buyer
+Arizona Cardinals,40,SOLD,mikecurran1980
 Atlanta Falcons,10,SOLD,thl_kilboy
 Baltimore Ravens,20,SOLD,godforgiveizzy
+Buffalo Bills,31.5,SOLD,semperrips
 Carolina Panthers,8,SOLD,djadin3
 Chicago Bears,45,SOLD,mrs_badger509
-Cincinnati Bengals,50,OPEN,
+Cincinnati Bengals,39,SOLD,buckedupcards85
 Cleveland Browns,25,SOLD,overhereoverthere
-Dallas Cowboys,25,OPEN,
 Denver Broncos,25,SOLD,steiny89
 Detroit Lions,25,SOLD,godforgiveizzy
 Green Bay Packers,12,SOLD,godforgiveizzy
 Houston Texans,12,SOLD,joebush15
 Indianapolis Colts,5,SOLD,steiny89
 Jacksonville Jaguars,12,SOLD,thl_kilboy
+Kansas City Chiefs,34.2,SOLD,buckedupcards85
 Las Vegas Raiders,60,SOLD,thl_kilboy
 Los Angeles Chargers,9,SOLD,joebush15
 Los Angeles Rams & 49ERS,70,SOLD,semperrips
 Miami Dolphins,8,SOLD,steiny89
-New England Patriots,45,SOLD,kennethric02805
-New York Jets,27,OPEN,
-Pittsburgh Steelers,25,OPEN,
-Oklahoma State,15,SOLD,wbb21
-South Carolina,20,SOLD,lostcausejohn
-Texas,50,SOLD,joebush15
-Vanderbilt,3,SOLD,scullyhd
-"GROUP 1 ( 22 SCHOOLS, 51 AUTOS)",20,SOLD,godforgiveizzy
-"GROUP 3 (23 SCHOOLS, 52 AUTOS)",34,SOLD,robhal53814
-OHIO STATE,12,SOLD,thl_kilboy
-Arizona Cardinals,40,SOLD,mikecurran1980
-Buffalo Bills,31.5,SOLD,semperrips
-Kansas City Chiefs,34.2,SOLD,buckedupcards85
 Minnesota Vikings,16,SOLD,semperrips
+New England Patriots,45,SOLD,kennethric02805
 New York Giants,25,SOLD,godforgiveizzy
 Philadelphia Eagles,10,SOLD,semperrips
+"Pittsburgh Steelers, JETS, COWBOYS",50,SOLD,buckedupcards85
 "Seattle Seahawks, MISS ST, WASH",40,SOLD,rykas_vault
 Tampa Bay Buccaneers,32,SOLD,buckedupcards85
 "Tennessee Titans, SAINTS, USC",50,SOLD,scullyhd
@@ -42,4 +33,11 @@ Miami,15,SOLD,overhereoverthere
 Michigan,21,SOLD,semperrips
 Notre Dame,20,SOLD,semperrips
 Oklahoma,4,SOLD,scullyhd
+Oklahoma State,15,SOLD,wbb21
+South Carolina,20,SOLD,lostcausejohn
+Texas,50,SOLD,joebush15
+Vanderbilt,3,SOLD,scullyhd
+"GROUP 1 ( 22 SCHOOLS, 51 AUTOS)",20,SOLD,godforgiveizzy
 "GROUP 2 (23 SCHOOLS, 63 AUTOS)",19,SOLD,steiny89
+"GROUP 3 (23 SCHOOLS, 52 AUTOS)",34,SOLD,robhal53814
+OHIO STATE,12,SOLD,thl_kilboy

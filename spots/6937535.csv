@@ -1,10 +1,10 @@
 spot,price,state,buyer
 Cleveland Browns,4,SOLD,igotyou6345
 Arizona Cardinals,4,SOLD,igotyou6345
-Atlanta Falcons,1,SOLD,igotyou6345
+trade,1,SOLD,igotyou6345
 Philadelphia Eagles,1,SOLD,dawgs2b
 Buffalo Bills,2,SOLD,igotyou6345
-Carolina Panthers,3,SOLD,igotyou6345
+Los Angeles Chargers,3,SOLD,igotyou6345
 Kansas City Chiefs,4,SOLD,igotyou6345
 trade,4,SOLD,igotyou6345
 trade,5,SOLD,igotyou6345
@@ -14,5 +14,26 @@ Tampa Bay Buccaneers,4,SOLD,hummmmmm
 New York Jets,4,SOLD,dawgs2b
 Detroit Lions,5,SOLD,igotyou6345
 Cincinnati Bengals,1,SOLD,dawgs2b
-Indianapolis Colts,7,SOLD,igotyou6345
-#17,1,OPEN,
+trade,7,SOLD,igotyou6345
+Las Vegas Raiders,6,SOLD,ericlin82691
+New York Giants,5,SOLD,ericlin82691
+Jacksonville Jaguars,6,SOLD,ericlin82691
+Dallas Cowboys,8,SOLD,ericlin82691
+Chicago Bears,8,SOLD,bigbossman707925
+New Orleans Saints,5,SOLD,ericlin82691
+New England Patriots,7,SOLD,doktajs
+San Francisco 49ers,6,SOLD,dillavedder
+trade,5,SOLD,ericlin82691
+Seattle Seahawks,5,SOLD,doktajs
+Los Angeles Rams,5,SOLD,doktajs
+Indianapolis Colts,5,SOLD,dillavedder
+Minnesota Vikings,5,SOLD,igotyou6345
+#30,5,SOLD,samjalomo
+Denver Broncos,5,SOLD,ericlin82691
+Tennessee Titans,5,SOLD,ericlin82691
+Miami Dolphins,1,SOLD,dillavedder
+Houston Texans,2,SOLD,bigbossman707925
+Pittsburgh Steelers,3,SOLD,ericlin82691
+Atlanta Falcons,2,SOLD,dawgs2b
+Carolina Panthers,2,SOLD,dawgs2b
+Green Bay Packers,2,SOLD,dawgs2b

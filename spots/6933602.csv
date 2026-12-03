@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+#1,130,SOLD,masch
+Los Angeles Chargers,135,SOLD,masch
+Los Angeles Rams,120,SOLD,bythebeach
+Las Vegas Raiders,125,SOLD,masch
+New York Giants,125,SOLD,masch
+Miscellaneous,120,SOLD,rocky_ripz
+Philadelphia Eagles,120,SOLD,tshroll
+New York Jets,91,SOLD,nicktay46811
+Jacksonville Jaguars,100,SOLD,nicktay46811
+Indianapolis Colts,93,SOLD,317cardboard
+#11,100,SOLD,heep359
+Pittsburgh Steelers,105,SOLD,heep359
+Green Bay Packers,101,SOLD,heep359
+Carolina Panthers,101,SOLD,rocky_ripz
+Denver Broncos,117,SOLD,chase_theory
+#16,121,SOLD,chase_theory
+#17,122,SOLD,chase_theory
+New England Patriots,121,SOLD,chase_theory
+Kansas City Chiefs,126,SOLD,chase_theory
+Washington Commanders,120,SOLD,andy5222
+Dallas Cowboys,151,SOLD,chase_theory
+Chicago Bears,106,SOLD,bigwack55
+#23,112,SOLD,bigwack55
+Cincinnati Bengals,120,SOLD,sobtristan
+Cleveland Browns,122,SOLD,chase_theory
+Buffalo Bills,120,SOLD,bythebeach
+#27,120,SOLD,chase_theory
+#28,117,SOLD,bigwack55
+Atlanta Falcons,90,SOLD,thechroniccollector
+#30,94,SOLD,thechroniccollector
+San Francisco 49ers,99,SOLD,chase_theory
+Baltimore Ravens,80,SOLD,thechroniccollector
+Miami Dolphins,59,SOLD,masch
+#34,72,SOLD,nicktay46811
+Seattle Seahawks,82,SOLD,jtcollects6195
+Detroit Lions,82,SOLD,jtcollects6195
+Arizona Cardinals,53,SOLD,jtcollects6195
+Houston Texans,53,SOLD,jtcollects6195
+New Orleans Saints,59,SOLD,jtcollects6195
+Tennessee Titans,65,SOLD,bigwack55
+Minnesota Vikings,79,SOLD,jtcollects6195
+Tampa Bay Buccaneers,32,SOLD,chase_theory
