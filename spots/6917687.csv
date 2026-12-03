@@ -1,0 +1,33 @@
+spot,price,state,buyer
+Indianapolis Colts,10,SOLD,pokebugg
+New York Giants,9,SOLD,grueman1
+Chicago Bears,12,SOLD,scottpio
+Pittsburgh Steelers,16,SOLD,scottpio
+New England Patriots,11,SOLD,scottpio
+Baltimore Ravens,13,SOLD,pokebugg
+New Orleans Saints,12,SOLD,schiff_the_rip
+Washington Commanders,15,SOLD,schiff_the_rip
+Detroit Lions,7,SOLD,grueman1
+Los Angeles Chargers,14,SOLD,pokebugg
+Jacksonville Jaguars,18,SOLD,rossbra84975
+Buffalo Bills,10,SOLD,scottpio
+Seattle Seahawks,10,SOLD,rossbra84975
+Cincinnati Bengals,15,SOLD,scottpio
+Miami Dolphins,11,SOLD,scottpio
+Dallas Cowboys,17,SOLD,etaylor76
+Philadelphia Eagles,18,SOLD,scottpio
+Kansas City Chiefs,17,SOLD,jacgil04610
+Cleveland Browns,14,SOLD,jacgil04610
+Denver Broncos,15,SOLD,bigred0608
+Tennessee Titans,13,SOLD,scottpio
+Los Angeles Rams,15,SOLD,scottpio
+Tampa Bay Buccaneers,15,SOLD,bigred0608
+New York Jets,15,SOLD,scottpio
+San Francisco 49ers,17,SOLD,bigred0608
+Green Bay Packers,16,SOLD,josebir09069
+Houston Texans,19,SOLD,josebir09069
+Atlanta Falcons,24,SOLD,bigred0608
+Carolina Panthers,28,SOLD,josebir09069
+Arizona Cardinals,35,SOLD,josebir09069
+Minnesota Vikings,36,SOLD,josebir09069
+Las Vegas Raiders,82,SOLD,josebir09069
