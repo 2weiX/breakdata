@@ -1,34 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,165,SOLD,johnkho23
+Los Angeles Chargers,165,SOLD,johnkho23
+Cincinnati Bengals,140,SOLD,undisclosedinformation
+Denver Broncos,171,SOLD,fredhoov0808
+San Francisco 49ers,164,SOLD,johnkho23
+#6,166,SOLD,fredhoov0808
+Chicago Bears,162,SOLD,buzzy_sports
+Baltimore Ravens,151,SOLD,fredhoov0808
+Detroit Lions,156,SOLD,fredhoov0808
+Seattle Seahawks,154,SOLD,undisclosedinformation
+Kansas City Chiefs,160,SOLD,undisclosedinformation
+Dallas Cowboys,129,SOLD,spyy134
+#13,144,SOLD,ryanhan41096
+New England Patriots,149,SOLD,ryanhan41096
+New York Giants,115,SOLD,fredhoov0808
+MISC,121,SOLD,ryanhan41096
+Tennessee Titans,97,SOLD,jaxpav
+Arizona Cardinals,91,SOLD,spyy134
+Washington Commanders,115,SOLD,ryanhan41096
+#20,120,SOLD,undisclosedinformation
+#21,125,SOLD,ryanhan41096
+Buffalo Bills,107,SOLD,fredhoov0808
+Minnesota Vikings,106,SOLD,jaxpav
+#24,106,SOLD,undisclosedinformation
+#25,107,SOLD,undisclosedinformation
+Los Angeles Rams,110,SOLD,undisclosedinformation
+#27,1,OPEN,

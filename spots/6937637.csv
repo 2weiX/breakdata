@@ -7,7 +7,8 @@ spot,price,state,buyer
 #6,14,OPEN,
 #7,14,OPEN,
 #8,14,OPEN,
-#9,14,OPEN,
+Seattle Seahawks,14,SOLD,rayleigh_j_b
+Indianapolis Colts,14,SOLD,bokeeh
 #11,14,OPEN,
 #12,14,OPEN,
 #13,14,OPEN,
@@ -21,13 +22,12 @@ spot,price,state,buyer
 New England Patriots,14,SOLD,bighoffes80
 #22,14,OPEN,
 #23,14,OPEN,
+Philadelphia Eagles,13,SOLD,bokeeh
 Los Angeles Rams,14,SOLD,bighoffes80
+Baltimore Ravens,14,SOLD,bokeeh
 #27,14,OPEN,
 #28,14,OPEN,
 Miami Dolphins,14,SOLD,bighoffes80
 #30,14,OPEN,
 #31,14,OPEN,
 #32,14,OPEN,
-Indianapolis Colts,14,SOLD,bokeeh
-Philadelphia Eagles,13,SOLD,bokeeh
-Baltimore Ravens,14,SOLD,bokeeh

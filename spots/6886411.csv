@@ -1,9 +1,9 @@
 spot,price,state,buyer
 #1,7,OPEN,
 #2,7,OPEN,
-#3,7,OPEN,
+#3,7,SOLD,ernie474
 #4,7,OPEN,
-#5,7,OPEN,
+#5,7,SOLD,valentino2104
 #6,7,OPEN,
 #7,7,OPEN,
 #8,7,OPEN,
@@ -11,6 +11,7 @@ spot,price,state,buyer
 #10,7,OPEN,
 #11,7,OPEN,
 #12,7,OPEN,
+#13,7,SOLD,ter_stenz1
 #14,7,OPEN,
 #15,7,OPEN,
 #16,7,OPEN,
@@ -25,9 +26,8 @@ spot,price,state,buyer
 #25,7,OPEN,
 #26,7,OPEN,
 #27,7,OPEN,
-#28,7,OPEN,
+#28,7,SOLD,thenotorious123
 #29,7,OPEN,
 #30,7,OPEN,
 #31,7,OPEN,
 #32,7,OPEN,
-#13,7,SOLD,ter_stenz1

@@ -1,8 +1,8 @@
 spot,price,state,buyer
-Akron,5,OPEN,
-Alabama,69,OPEN,
-Appalacian St.,19,OPEN,
-Arizona,6,OPEN,
+Akron,4,SOLD,johnvol55685
+Alabama,50,SOLD,tysinhale
+Appalacian St.,10,SOLD,kylesch98756
+Arizona,4,SOLD,tumandrew
 Arizona State,35,OPEN,
 Arkansas,25,OPEN,
 Auburn,25,OPEN,
@@ -11,68 +11,68 @@ Boise State,19,SOLD,bceagle515
 Boston College,11.6,SOLD,bceagle515
 BYU,119,OPEN,
 Cal,75,OPEN,
-Charlotte,5,OPEN,
-Cincinatti,14,OPEN,
-Clemson,25,OPEN,
+Charlotte,1,SOLD,phish01247
+Cincinatti,9.8,SOLD,fruech7
+Clemson,15,SOLD,tysinhale
 Colorado,16,OPEN,
-Deleware,18,OPEN,
+Deleware,18,SOLD,va_wildman
 Florida,155,OPEN,
 Florida State,19,OPEN,
-Fresno State,5,OPEN,
+Fresno State,3,SOLD,tipzripz
 Georgia,59,OPEN,
-Georgia Tech,5,OPEN,
-Houston,17,OPEN,
+Georgia Tech,10,SOLD,tumandrew
+Houston,5,SOLD,cardboard_club
 Illinois,20,OPEN,
-Indiana,59,OPEN,
-Iowa,15,OPEN,
-Iowa State,10,OPEN,
+Indiana,45,SOLD,dpendleton04
+Iowa,5,SOLD,biggyal
+Iowa State,2,SOLD,phish01247
 Kansas,19,OPEN,
 Kansas State,15,OPEN,
 Kentucky,45,OPEN,
-Louisiana,10,OPEN,
+Louisiana,5,SOLD,riverboatronnn
 Louisville,30,OPEN,
 LSU,110,OPEN,
-Marshall,5,OPEN,
-Maryland,15,OPEN,
+Marshall,1,SOLD,phish01247
+Maryland,4,SOLD,cardboard_club
 Miami,175,OPEN,
-Michigan,165,OPEN,
-Michigan State,15,OPEN,
-Minnesota,5,OPEN,
+Michigan,130,SOLD,kylesch98756
+Michigan State,5,SOLD,cardboard_club
+Minnesota,3,SOLD,phish01247
 Mississippi State,139,OPEN,
-Missouri,19,OPEN,
-Navy,19,OPEN,
-NC State,7,OPEN,
+Missouri,17.1,SOLD,jeezythesnowman
+Navy,11,SOLD,mickar20018
+NC State,2,SOLD,phish01247
 Nebraska,55,OPEN,
-New Mexico,5,OPEN,
+New Mexico,1,SOLD,phish01247
 Northwestern,28,OPEN,
-North Carolina,9,OPEN,
+North Carolina,1,SOLD,tonycards1373
 Notre Dame,195,OPEN,
-Ohio State,79,OPEN,
-Oklahoma,45,OPEN,
-Oklahoma State,175,OPEN,
+Ohio State,65,SOLD,j_part30
+Oklahoma,35,SOLD,kobelyon
+Oklahoma State,140,SOLD,cardsbychayse27
 Ole Miss,49,OPEN,
 Oregon,59,OPEN,
 Penn State,12,OPEN,
 Pittsburgh,29,OPEN,
-Purdue,10,OPEN,
+Purdue,5,SOLD,phish01247
 Rutgers,39,OPEN,
 San Diego St.,17,OPEN,
-SMU,17,OPEN,
-Southern Miss,5,OPEN,
+SMU,1,SOLD,tonycards1373
+Southern Miss,2,SOLD,phish01247
 South Carolina,59,OPEN,
 Stanford,12,OPEN,
-Syracuse,5,OPEN,
+Syracuse,1,SOLD,phish01247
 TCU,15,OPEN,
 Tennessee,55,OPEN,
 Texas,195,OPEN,
 Texas A&M,50,OPEN,
 Texas State,22,OPEN,
 Texas Tech,39,OPEN,
-Tulsa,9,OPEN,
+Tulsa,3,SOLD,billyeva24458
 UCF,15,OPEN,
 UCLA,30,OPEN,
 UConn,10,OPEN,
-UNLV,7,OPEN,
+UNLV,2,SOLD,phish01247
 USC,95,OPEN,
 Utah,45,OPEN,
 Vanderbilt,37,OPEN,

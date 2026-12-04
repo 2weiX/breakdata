@@ -1,17 +1,17 @@
 spot,price,state,buyer
-Brock Bowers,10,SOLD,jaerobert
-Dak Prescott,10,SOLD,cooper123449
-Joe Montana,10,SOLD,tonyhar10254
-Justin Herbert,10,SOLD,denhil05439
-Matthew Stafford,10,SOLD,denhil05439
-Peyton Manning,10,SOLD,denhil05439
-Will Howard,11,SOLD,tonyhar10254
-"Chicago Bears excl. Caleb Williams, Colston Loveland, Luther Burden III",10,SOLD,denhil05439
-"Cincinnati Bengals excl. Ja'Marr Chase, Joe Burrow",10,SOLD,adamjoh66220
-"Minnesota Vikings excl. J.J. McCarthy, Justin Jefferson",6,SOLD,fisha43
-New Orleans Saints excl. Tyler Shough,10,SOLD,denhil05439
 "Pittsburgh Steelers excl. Aaron Rodgers, Kaleb Johnson, Will Howard",10,SOLD,jaerobert
+Dak Prescott,10,SOLD,cooper123449
+New Orleans Saints excl. Tyler Shough,10,SOLD,denhil05439
+Peyton Manning,10,SOLD,denhil05439
+"Chicago Bears excl. Caleb Williams, Colston Loveland, Luther Burden III",10,SOLD,denhil05439
+Joe Montana,10,SOLD,tonyhar10254
+Will Howard,11,SOLD,tonyhar10254
+"Minnesota Vikings excl. J.J. McCarthy, Justin Jefferson",6,SOLD,fisha43
+Matthew Stafford,10,SOLD,denhil05439
+Justin Herbert,10,SOLD,denhil05439
+Brock Bowers,10,SOLD,jaerobert
 #12,10,SOLD,kefihaia
+"Cincinnati Bengals excl. Ja'Marr Chase, Joe Burrow",10,SOLD,adamjoh66220
 Matthew Golden,10,SOLD,adamjoh66220
 Arizona Cardinals excl. Trey McBride,10,SOLD,adamjoh66220
 Ladd McConkey,10,SOLD,adamjoh66220
@@ -62,4 +62,37 @@ CeeDee Lamb,10,SOLD,heyray1
 Miami Dolphins excl. Quinn Ewers,10,SOLD,brettkelly84
 RJ Harvey,10,SOLD,franticsearch
 Quinn Ewers,10,SOLD,franticsearch
-#64,1,OPEN,
+Jaxon Smith-Njigba,10,SOLD,thunter21
+Baker Mayfield,10,SOLD,heyray1
+"Green Bay Packers excl. Jordan Love, Matthew Golden",10,SOLD,bignate666
+Bryce Young,10,SOLD,bignate666
+"Denver Broncos excl. Bo Nix, Peyton Manning, RJ Harvey",10,SOLD,bvg1310
+Jacory Croskey-Merritt,10,SOLD,sal_tooch
+Bucky Irving,11,SOLD,sal_tooch
+"Tampa Bay Buccaneers excl. Baker Mayfield, Bucky Irving, Emeka Egbuka, Tom Brady",11,SOLD,franticsearch
+Garrett Wilson,10,SOLD,bignate666
+Omarion Hampton,10,SOLD,denhil05439
+Cam Skattebo,10,SOLD,bvg1310
+Ja'Marr Chase,13,SOLD,jaem9
+"Carolina Panthers excl. Bryce Young, Tetairoa McMillan",13,SOLD,bignate666
+J.J. McCarthy,11,SOLD,bignate666
+Shedeur Sanders,11,SOLD,jaem9
+Luther Burden III,13,SOLD,bvg1310
+Quinshon Judkins,13,SOLD,bignate666
+"Jacksonville Jaguars excl. Travis Hunter, Trevor Lawrence",11,SOLD,sal_tooch
+Justin Jefferson,13,SOLD,bignate666
+Tyler Shough,11,SOLD,sal_tooch
+TreVeyon Henderson,13,SOLD,bvg1310
+"Washington Commanders excl. Jacory Croskey-Merritt, Jayden Daniels",10,SOLD,sal_tooch
+"Las Vegas Raiders excl. Ashton Jeanty, Brock Bowers",13,SOLD,paulhoop1731129
+"New England Patriots excl. Drake Maye, Tom Brady, TreVeyon Henderson",10,SOLD,stacky27
+Dillon Gabriel,11,SOLD,paulhoop1731129
+Tyler Warren,10,SOLD,bvg1310
+Ashton Jeanty,11,SOLD,adamjoh66220
+Travis Kelce,11,SOLD,sal_tooch
+CJ Stroud,10,SOLD,franticsearch
+Amon-Ra St. Brown,10,SOLD,bvg1310
+"San Francisco 49ers excl. Brock Purdy, Christian McCaffrey, Joe Montana",11,SOLD,adamjoh66220
+Tetairoa McMillan,13,SOLD,degenbreaks123
+"Cleveland Browns excl. Dillon Gabriel, Quinshon Judkins, Shedeur Sanders",16,SOLD,degenbreaks123
+Caleb Williams,22,SOLD,stacky27
