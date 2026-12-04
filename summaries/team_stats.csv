@@ -1,0 +1,598 @@
+product,team,n_breaks,n_sold_spots,eur_min,eur_p25,eur_median,eur_p75,eur_max,eur_avg,last30_n,last90_n,last_seen
+Bowman,Arizona Cardinals,1,1,20.0,20.0,20.0,20.0,20.0,20.0,1,1,2026-11-20
+Bowman,Atlanta Falcons,1,1,10.0,10.0,10.0,10.0,10.0,10.0,1,1,2026-11-20
+Bowman,Baltimore Ravens,1,1,25.0,25.0,25.0,25.0,25.0,25.0,1,1,2026-11-20
+Bowman,Buffalo Bills,1,1,15.0,15.0,15.0,15.0,15.0,15.0,1,1,2026-11-20
+Bowman,Carolina Panthers,1,1,15.0,15.0,15.0,15.0,15.0,15.0,1,1,2026-11-20
+Bowman,Chicago Bears,1,1,15.0,15.0,15.0,15.0,15.0,15.0,1,1,2026-11-20
+Bowman,Cincinnati Bengals,1,1,10.5,10.5,10.5,10.5,10.5,10.5,1,1,2026-11-20
+Bowman,Cleveland Browns,1,1,17.0,17.0,17.0,17.0,17.0,17.0,1,1,2026-11-20
+Bowman,Dallas Cowboys,1,1,25.0,25.0,25.0,25.0,25.0,25.0,1,1,2026-11-20
+Bowman,Denver Broncos,1,1,12.0,12.0,12.0,12.0,12.0,12.0,1,1,2026-11-20
+Bowman,Green Bay Packers,1,1,15.0,15.0,15.0,15.0,15.0,15.0,1,1,2026-11-20
+Bowman,Houston Texans,1,1,15.0,15.0,15.0,15.0,15.0,15.0,1,1,2026-11-20
+Bowman,Indianapolis Colts,1,1,15.0,15.0,15.0,15.0,15.0,15.0,1,1,2026-11-20
+Bowman,Jacksonville Jaguars,1,1,10.5,10.5,10.5,10.5,10.5,10.5,1,1,2026-11-20
+Bowman,Kansas City Chiefs,1,1,15.0,15.0,15.0,15.0,15.0,15.0,1,1,2026-11-20
+Bowman,Las Vegas Raiders,1,1,20.0,20.0,20.0,20.0,20.0,20.0,1,1,2026-11-20
+Bowman,Los Angeles Chargers,1,1,25.0,25.0,25.0,25.0,25.0,25.0,1,1,2026-11-20
+Bowman,Minnesota Vikings,1,1,12.0,12.0,12.0,12.0,12.0,12.0,1,1,2026-11-20
+Bowman,New England Patriots,1,1,20.0,20.0,20.0,20.0,20.0,20.0,1,1,2026-11-20
+Bowman,New Orleans Saints,1,1,10.0,10.0,10.0,10.0,10.0,10.0,1,1,2026-11-20
+Bowman,New York Giants,1,1,12.8,12.8,12.8,12.8,12.8,12.8,1,1,2026-11-20
+Bowman,New York Jets,1,1,20.0,20.0,20.0,20.0,20.0,20.0,1,1,2026-11-20
+Bowman,Philadelphia Eagles,1,1,12.0,12.0,12.0,12.0,12.0,12.0,1,1,2026-11-20
+Bowman,Pittsburgh Steelers,1,1,12.0,12.0,12.0,12.0,12.0,12.0,1,1,2026-11-20
+Bowman,Seattle Seahawks,1,1,10.0,10.0,10.0,10.0,10.0,10.0,1,1,2026-11-20
+Bowman,Tennessee Titans,1,1,17.0,17.0,17.0,17.0,17.0,17.0,1,1,2026-11-20
+Chrome,Arizona Cardinals,159,159,1.0,12.4,34.0,85.0,459.0,78.6,157,159,2026-12-04
+Chrome,Atlanta Falcons,156,156,1.0,5.4,12.5,30.0,149.0,25.4,154,156,2026-12-04
+Chrome,Baltimore Ravens,157,157,0.0,7.0,19.0,48.0,209.0,37.6,155,157,2026-12-04
+Chrome,Buffalo Bills,167,167,1.0,15.0,34.0,66.8,949.0,77.3,165,167,2026-12-04
+Chrome,Carolina Panthers,157,158,1.0,5.6,16.0,39.0,169.0,33.5,156,157,2026-12-04
+Chrome,Chicago Bears,161,161,1.0,14.4,33.1,69.0,479.0,74.6,160,161,2026-12-04
+Chrome,Cincinnati Bengals,163,163,0.0,14.5,30.0,59.0,299.0,56.3,162,163,2026-12-04
+Chrome,Cleveland Browns,156,157,0.0,7.9,22.9,54.5,276.5,47.9,155,156,2026-12-04
+Chrome,Dallas Cowboys,158,158,1.0,8.8,25.0,49.8,415.0,47.8,156,158,2026-12-04
+Chrome,Denver Broncos,155,155,1.0,8.0,21.0,49.0,336.0,52.9,154,155,2026-12-04
+Chrome,Detroit Lions,166,166,1.0,9.0,20.0,45.0,229.0,43.3,164,166,2026-12-04
+Chrome,Green Bay Packers,158,158,1.0,7.3,16.0,37.4,200.0,30.6,157,158,2026-12-04
+Chrome,Houston Texans,158,159,1.0,5.0,11.0,26.8,119.0,23.8,156,158,2026-12-04
+Chrome,Indianapolis Colts,154,154,1.0,4.2,10.0,25.0,109.0,21.5,152,154,2026-12-04
+Chrome,Jacksonville Jaguars,148,148,1.0,8.0,17.0,36.7,145.0,31.8,147,148,2026-12-04
+Chrome,Kansas City Chiefs,160,160,0.0,14.0,41.8,90.3,689.0,98.5,159,160,2026-12-04
+Chrome,Las Vegas Raiders,155,155,1.0,21.0,57.8,125.0,1200.0,138.3,153,155,2026-12-04
+Chrome,Los Angeles Chargers,148,148,0.8,5.0,10.0,29.0,144.0,23.6,147,148,2026-12-04
+Chrome,Los Angeles Rams,150,151,1.0,12.0,33.0,75.8,479.0,83.8,149,150,2026-12-04
+Chrome,Miami Dolphins,156,156,1.0,5.0,11.0,31.2,180.0,28.2,154,156,2026-12-04
+Chrome,Minnesota Vikings,156,156,1.0,7.0,16.0,40.0,275.0,34.9,154,156,2026-12-04
+Chrome,New England Patriots,154,154,2.0,12.8,34.0,78.0,1078.0,98.4,153,154,2026-12-04
+Chrome,New Orleans Saints,148,148,1.0,8.6,20.5,54.5,270.0,46.8,146,148,2026-12-04
+Chrome,New York Giants,165,165,1.0,11.0,28.0,60.0,379.0,61.3,164,165,2026-12-04
+Chrome,New York Jets,148,148,0.0,6.4,15.0,36.8,239.0,38.8,147,148,2026-12-04
+Chrome,Philadelphia Eagles,149,149,1.0,10.0,19.2,50.0,259.0,44.5,148,149,2026-12-04
+Chrome,Pittsburgh Steelers,163,163,0.7,8.0,20.0,42.6,219.0,37.7,162,163,2026-12-04
+Chrome,San Francisco 49ers,171,171,1.0,12.0,30.0,62.0,369.0,59.8,169,171,2026-12-04
+Chrome,Seattle Seahawks,158,158,1.0,8.1,23.2,50.0,369.0,56.6,157,158,2026-12-04
+Chrome,Tampa Bay Buccaneers,152,152,1.0,8.0,26.1,63.8,312.0,57.2,152,152,2026-12-04
+Chrome,Tennessee Titans,146,146,1.0,9.0,27.1,53.8,279.0,46.9,145,146,2026-12-04
+Chrome,Washington Commanders,150,150,1.0,7.0,17.9,44.8,450.0,40.7,149,150,2026-12-04
+Cosmic Chrome,Arizona Cardinals,2,2,25.0,26.0,27.0,28.0,29.0,27.0,0,2,2026-09-18
+Cosmic Chrome,Atlanta Falcons,2,2,16.0,17.8,19.6,21.4,23.2,19.6,0,2,2026-09-18
+Cosmic Chrome,Baltimore Ravens,2,2,29.0,34.3,39.6,44.9,50.1,39.6,0,2,2026-09-18
+Cosmic Chrome,Buffalo Bills,2,2,79.0,79.0,79.1,79.2,79.2,79.1,0,2,2026-09-18
+Cosmic Chrome,Carolina Panthers,2,2,40.0,41.8,43.6,45.4,47.2,43.6,0,2,2026-09-18
+Cosmic Chrome,Chicago Bears,2,2,79.2,86.7,94.1,101.5,109.0,94.1,0,2,2026-09-18
+Cosmic Chrome,Cincinnati Bengals,2,2,63.2,69.7,76.2,82.6,89.1,76.2,0,2,2026-09-18
+Cosmic Chrome,Cleveland Browns,1,1,40.0,40.0,40.0,40.0,40.0,40.0,0,1,2026-09-15
+Cosmic Chrome,Dallas Cowboys,2,2,30.0,32.5,35.0,37.5,40.0,35.0,0,2,2026-09-18
+Cosmic Chrome,Denver Broncos,2,2,41.0,43.3,45.6,47.9,50.1,45.6,0,2,2026-09-18
+Cosmic Chrome,Detroit Lions,2,2,49.0,49.2,49.5,49.8,50.0,49.5,0,2,2026-09-18
+Cosmic Chrome,Green Bay Packers,2,2,33.0,39.2,45.5,51.8,58.0,45.5,0,2,2026-09-18
+Cosmic Chrome,Houston Texans,2,2,29.0,29.6,30.1,30.6,31.2,30.1,0,2,2026-09-18
+Cosmic Chrome,Indianapolis Colts,2,2,49.0,49.3,49.6,49.9,50.1,49.6,0,2,2026-09-18
+Cosmic Chrome,Jacksonville Jaguars,2,2,30.0,32.3,34.6,36.9,39.2,34.6,0,2,2026-09-18
+Cosmic Chrome,Kansas City Chiefs,2,2,99.0,100.0,101.1,102.2,103.2,101.1,0,2,2026-09-18
+Cosmic Chrome,Las Vegas Raiders,2,2,84.2,85.4,86.6,87.9,89.1,86.6,0,2,2026-09-18
+Cosmic Chrome,Los Angeles Chargers,2,2,33.1,37.1,41.1,45.0,49.0,41.1,0,2,2026-09-18
+Cosmic Chrome,Los Angeles Rams,2,2,29.0,33.5,38.0,42.5,47.0,38.0,0,2,2026-09-18
+Cosmic Chrome,Miami Dolphins,2,2,14.0,19.0,24.0,29.0,34.0,24.0,0,2,2026-09-18
+Cosmic Chrome,Minnesota Vikings,1,1,55.2,55.2,55.2,55.2,55.2,55.2,0,1,2026-09-15
+Cosmic Chrome,New England Patriots,2,2,62.0,69.7,77.3,85.0,92.7,77.3,0,2,2026-09-18
+Cosmic Chrome,New Orleans Saints,2,2,28.0,30.8,33.6,36.4,39.2,33.6,0,2,2026-09-18
+Cosmic Chrome,New York Giants,2,2,134.1,140.6,147.1,153.5,160.0,147.1,0,2,2026-09-18
+Cosmic Chrome,New York Jets,2,2,13.0,13.8,14.5,15.2,16.0,14.5,0,2,2026-09-18
+Cosmic Chrome,Philadelphia Eagles,2,2,58.6,62.9,67.2,71.4,75.7,67.2,0,2,2026-09-18
+Cosmic Chrome,Pittsburgh Steelers,1,1,24.0,24.0,24.0,24.0,24.0,24.0,0,1,2026-09-15
+Cosmic Chrome,San Francisco 49ers,2,2,39.2,39.2,39.2,39.2,39.2,39.2,0,2,2026-09-18
+Cosmic Chrome,Seattle Seahawks,2,2,29.0,32.2,35.3,38.5,41.6,35.3,0,2,2026-09-18
+Cosmic Chrome,Tampa Bay Buccaneers,1,1,69.0,69.0,69.0,69.0,69.0,69.0,0,1,2026-09-15
+Cosmic Chrome,Tennessee Titans,1,1,85.0,85.0,85.0,85.0,85.0,85.0,0,1,2026-09-15
+Cosmic Chrome,Washington Commanders,2,2,39.0,41.8,44.6,47.4,50.1,44.6,0,2,2026-09-18
+Donruss,Arizona Cardinals,3,3,1.0,3.5,6.0,8.0,10.0,5.7,3,3,2026-12-02
+Donruss,Atlanta Falcons,3,3,1.0,3.5,6.0,8.0,10.0,5.7,3,3,2026-12-02
+Donruss,Baltimore Ravens,3,3,4.0,8.0,12.0,16.0,20.0,12.0,3,3,2026-12-02
+Donruss,Buffalo Bills,4,4,4.0,4.8,8.5,15.8,27.0,12.0,4,4,2026-12-02
+Donruss,Carolina Panthers,3,3,3.0,4.0,5.0,6.5,8.0,5.3,3,3,2026-12-02
+Donruss,Chicago Bears,3,3,5.0,5.5,6.0,13.0,20.0,10.3,3,3,2026-12-02
+Donruss,Cincinnati Bengals,4,4,1.0,2.5,5.5,9.0,12.0,6.0,4,4,2026-12-02
+Donruss,Cleveland Browns,3,3,3.0,5.5,8.0,14.0,20.0,10.3,3,3,2026-12-02
+Donruss,Dallas Cowboys,4,4,1.0,4.0,7.5,10.0,10.0,6.5,4,4,2026-12-02
+Donruss,Denver Broncos,2,2,3.0,4.8,6.5,8.2,10.0,6.5,2,2,2026-12-02
+Donruss,Detroit Lions,3,3,1.0,6.5,12.0,12.0,12.0,8.3,3,3,2026-12-02
+Donruss,Green Bay Packers,4,4,3.0,11.2,17.0,20.2,21.0,14.5,4,4,2026-12-02
+Donruss,Houston Texans,3,3,1.0,1.5,2.0,4.0,6.0,3.0,3,3,2026-12-02
+Donruss,Indianapolis Colts,3,3,1.0,5.0,9.0,12.0,15.0,8.3,3,3,2026-12-02
+Donruss,Jacksonville Jaguars,4,4,3.0,5.2,6.0,7.0,10.0,6.2,4,4,2026-12-02
+Donruss,Kansas City Chiefs,4,4,2.8,4.5,7.0,10.2,14.0,7.7,4,4,2026-12-02
+Donruss,Las Vegas Raiders,5,5,3.0,5.0,12.0,12.0,20.0,10.4,5,5,2026-12-02
+Donruss,Los Angeles Chargers,2,2,2.0,3.5,5.0,6.5,8.0,5.0,2,2,2026-12-02
+Donruss,Los Angeles Rams,4,4,3.0,3.8,5.0,7.5,12.0,6.2,4,4,2026-12-02
+Donruss,Miami Dolphins,3,3,0.0,3.0,6.0,6.5,7.0,4.3,3,3,2026-12-02
+Donruss,Minnesota Vikings,3,3,2.0,5.5,9.0,14.5,20.0,10.3,3,3,2026-12-02
+Donruss,New England Patriots,3,3,5.0,6.5,8.0,11.0,14.0,9.0,3,3,2026-12-02
+Donruss,New Orleans Saints,3,3,6.0,8.0,10.0,15.0,20.0,12.0,3,3,2026-12-02
+Donruss,New York Giants,5,5,4.0,5.0,9.0,10.0,15.0,8.6,5,5,2026-12-02
+Donruss,New York Jets,3,3,2.0,2.5,3.0,7.0,11.0,5.3,3,3,2026-12-02
+Donruss,Philadelphia Eagles,3,3,5.0,5.5,6.0,7.0,8.0,6.3,3,3,2026-12-02
+Donruss,Pittsburgh Steelers,3,3,5.0,5.0,5.0,7.5,10.0,6.7,3,3,2026-12-02
+Donruss,San Francisco 49ers,4,4,1.0,3.2,4.5,8.0,17.0,6.8,4,4,2026-12-02
+Donruss,Seattle Seahawks,4,4,5.0,11.0,14.0,21.0,39.0,18.0,4,4,2026-12-02
+Donruss,Tampa Bay Buccaneers,4,4,4.0,4.8,12.0,19.2,20.0,12.0,4,4,2026-12-02
+Donruss,Tennessee Titans,3,3,4.0,4.0,4.0,12.0,20.0,9.3,3,3,2026-12-02
+Donruss,Washington Commanders,3,3,2.0,6.5,11.0,15.5,20.0,11.0,3,3,2026-12-02
+Donruss Optic,Arizona Cardinals,2,2,2.0,2.5,3.0,3.5,4.0,3.0,2,2,2026-11-16
+Donruss Optic,Atlanta Falcons,2,2,4.0,5.2,6.5,7.8,9.0,6.5,2,2,2026-11-16
+Donruss Optic,Baltimore Ravens,2,2,5.0,5.8,6.5,7.2,8.0,6.5,2,2,2026-11-16
+Donruss Optic,Buffalo Bills,2,2,6.0,6.8,7.5,8.2,9.0,7.5,2,2,2026-11-16
+Donruss Optic,Carolina Panthers,2,2,4.0,5.5,7.0,8.5,10.0,7.0,2,2,2026-11-16
+Donruss Optic,Chicago Bears,1,1,5.0,5.0,5.0,5.0,5.0,5.0,1,1,2026-11-16
+Donruss Optic,Cincinnati Bengals,2,2,4.0,5.2,6.5,7.8,9.0,6.5,2,2,2026-11-16
+Donruss Optic,Cleveland Browns,2,2,3.0,3.2,3.5,3.8,4.0,3.5,2,2,2026-11-16
+Donruss Optic,Dallas Cowboys,2,2,3.0,3.8,4.5,5.2,6.0,4.5,2,2,2026-11-16
+Donruss Optic,Denver Broncos,2,2,4.0,4.5,5.0,5.5,6.0,5.0,2,2,2026-11-16
+Donruss Optic,Detroit Lions,2,2,5.0,8.5,12.0,15.5,19.0,12.0,2,2,2026-11-16
+Donruss Optic,Green Bay Packers,2,2,4.0,5.5,7.0,8.5,10.0,7.0,2,2,2026-11-16
+Donruss Optic,Houston Texans,2,2,1.0,3.2,5.5,7.8,10.0,5.5,2,2,2026-11-16
+Donruss Optic,Indianapolis Colts,2,2,7.0,7.2,7.5,7.8,8.0,7.5,2,2,2026-11-16
+Donruss Optic,Jacksonville Jaguars,2,2,3.0,3.5,4.0,4.5,5.0,4.0,2,2,2026-11-16
+Donruss Optic,Kansas City Chiefs,2,2,5.0,6.8,8.5,10.2,12.0,8.5,2,2,2026-11-16
+Donruss Optic,Las Vegas Raiders,2,2,15.0,16.0,17.0,18.0,19.0,17.0,2,2,2026-11-16
+Donruss Optic,Los Angeles Chargers,2,2,2.0,2.8,3.5,4.2,5.0,3.5,2,2,2026-11-16
+Donruss Optic,Los Angeles Rams,2,2,5.0,6.5,8.0,9.5,11.0,8.0,2,2,2026-11-16
+Donruss Optic,Miami Dolphins,2,2,2.0,3.8,5.5,7.2,9.0,5.5,2,2,2026-11-16
+Donruss Optic,Minnesota Vikings,2,2,4.0,5.0,6.0,7.0,8.0,6.0,2,2,2026-11-16
+Donruss Optic,New England Patriots,1,1,9.0,9.0,9.0,9.0,9.0,9.0,1,1,2026-11-16
+Donruss Optic,New Orleans Saints,2,2,3.0,4.0,5.0,6.0,7.0,5.0,2,2,2026-11-16
+Donruss Optic,New York Giants,2,2,8.0,8.0,8.0,8.0,8.0,8.0,2,2,2026-11-16
+Donruss Optic,New York Jets,2,2,3.0,3.2,3.5,3.8,4.0,3.5,2,2,2026-11-16
+Donruss Optic,Philadelphia Eagles,2,2,2.0,3.2,4.5,5.8,7.0,4.5,2,2,2026-11-16
+Donruss Optic,Pittsburgh Steelers,2,2,4.0,5.5,7.0,8.5,10.0,7.0,2,2,2026-11-16
+Donruss Optic,San Francisco 49ers,2,2,5.0,8.8,12.5,16.2,20.0,12.5,2,2,2026-11-16
+Donruss Optic,Seattle Seahawks,2,2,21.0,21.0,21.0,21.0,21.0,21.0,2,2,2026-11-16
+Donruss Optic,Tampa Bay Buccaneers,2,2,4.0,5.2,6.5,7.8,9.0,6.5,2,2,2026-11-16
+Donruss Optic,Tennessee Titans,2,2,4.0,4.2,4.5,4.8,5.0,4.5,2,2,2026-11-16
+Donruss Optic,Washington Commanders,2,2,1.0,2.2,3.5,4.8,6.0,3.5,2,2,2026-11-16
+Finest,Arizona Cardinals,1,1,33.1,33.1,33.1,33.1,33.1,33.1,0,1,2026-10-23
+Finest,Atlanta Falcons,1,1,35.0,35.0,35.0,35.0,35.0,35.0,0,1,2026-10-23
+Finest,Baltimore Ravens,1,1,45.0,45.0,45.0,45.0,45.0,45.0,0,1,2026-10-23
+Finest,Carolina Panthers,1,1,63.2,63.2,63.2,63.2,63.2,63.2,0,1,2026-10-23
+Finest,Chicago Bears,1,1,99.0,99.0,99.0,99.0,99.0,99.0,0,1,2026-10-23
+Finest,Cincinnati Bengals,1,1,81.0,81.0,81.0,81.0,81.0,81.0,0,1,2026-10-23
+Finest,Cleveland Browns,1,1,119.0,119.0,119.0,119.0,119.0,119.0,0,1,2026-10-23
+Finest,Dallas Cowboys,1,1,57.0,57.0,57.0,57.0,57.0,57.0,0,1,2026-10-23
+Finest,Detroit Lions,1,1,50.0,50.0,50.0,50.0,50.0,50.0,0,1,2026-10-23
+Finest,Green Bay Packers,1,1,55.5,55.5,55.5,55.5,55.5,55.5,0,1,2026-10-23
+Finest,Houston Texans,1,1,40.0,40.0,40.0,40.0,40.0,40.0,0,1,2026-10-23
+Finest,Indianapolis Colts,1,1,51.0,51.0,51.0,51.0,51.0,51.0,0,1,2026-10-23
+Finest,Jacksonville Jaguars,1,1,99.0,99.0,99.0,99.0,99.0,99.0,0,1,2026-10-23
+Finest,Kansas City Chiefs,1,1,144.0,144.0,144.0,144.0,144.0,144.0,0,1,2026-10-23
+Finest,Las Vegas Raiders,1,1,99.0,99.0,99.0,99.0,99.0,99.0,0,1,2026-10-23
+Finest,Los Angeles Chargers,1,1,34.3,34.3,34.3,34.3,34.3,34.3,0,1,2026-10-23
+Finest,Los Angeles Rams,1,1,42.0,42.0,42.0,42.0,42.0,42.0,0,1,2026-10-23
+Finest,Miami Dolphins,1,1,31.2,31.2,31.2,31.2,31.2,31.2,0,1,2026-10-23
+Finest,Minnesota Vikings,1,1,49.0,49.0,49.0,49.0,49.0,49.0,0,1,2026-10-23
+Finest,New Orleans Saints,1,1,63.2,63.2,63.2,63.2,63.2,63.2,0,1,2026-10-23
+Finest,New York Giants,1,1,230.0,230.0,230.0,230.0,230.0,230.0,0,1,2026-10-23
+Finest,New York Jets,1,1,39.0,39.0,39.0,39.0,39.0,39.0,0,1,2026-10-23
+Finest,Philadelphia Eagles,1,1,70.0,70.0,70.0,70.0,70.0,70.0,0,1,2026-10-23
+Finest,Pittsburgh Steelers,1,1,20.0,20.0,20.0,20.0,20.0,20.0,0,1,2026-10-23
+Finest,San Francisco 49ers,1,1,107.0,107.0,107.0,107.0,107.0,107.0,0,1,2026-10-23
+Finest,Seattle Seahawks,1,1,50.0,50.0,50.0,50.0,50.0,50.0,0,1,2026-10-23
+Finest,Tennessee Titans,1,1,103.2,103.2,103.2,103.2,103.2,103.2,0,1,2026-10-23
+Flagship,Arizona Cardinals,38,38,1.0,15.5,28.0,43.8,199.0,37.7,2,29,2026-12-02
+Flagship,Atlanta Falcons,39,39,0.0,6.0,12.0,16.8,75.0,14.6,2,30,2026-12-02
+Flagship,Baltimore Ravens,39,39,1.0,8.9,14.0,20.0,111.2,19.5,2,30,2026-12-02
+Flagship,Buffalo Bills,39,39,1.0,12.0,19.0,25.0,130.0,26.5,2,30,2026-12-02
+Flagship,Carolina Panthers,39,39,0.0,7.5,11.0,19.4,85.0,16.8,2,30,2026-12-02
+Flagship,Chicago Bears,38,39,1.0,10.0,19.5,28.0,207.2,29.5,2,30,2026-12-02
+Flagship,Cincinnati Bengals,38,38,1.0,8.2,16.0,25.8,130.0,22.9,2,30,2026-12-02
+Flagship,Cleveland Browns,37,37,1.0,9.6,15.0,28.0,135.0,24.4,2,29,2026-12-02
+Flagship,Dallas Cowboys,39,39,1.0,12.5,19.0,35.0,160.0,28.9,2,30,2026-12-02
+Flagship,Denver Broncos,38,38,1.0,10.2,15.6,22.4,147.9,23.7,2,30,2026-12-02
+Flagship,Detroit Lions,39,39,1.0,8.0,14.0,21.1,200.0,22.3,2,30,2026-12-02
+Flagship,Green Bay Packers,39,39,0.0,7.5,13.0,19.5,86.0,17.9,2,30,2026-12-02
+Flagship,Houston Texans,38,38,1.0,6.0,8.0,10.0,59.0,10.8,2,29,2026-12-02
+Flagship,Indianapolis Colts,38,38,1.0,6.6,10.0,14.8,56.0,13.3,2,29,2026-12-02
+Flagship,Jacksonville Jaguars,39,39,1.0,5.5,10.0,12.0,82.0,13.5,2,30,2026-12-02
+Flagship,Kansas City Chiefs,39,39,2.0,15.0,24.0,38.2,191.2,35.1,2,30,2026-12-02
+Flagship,Las Vegas Raiders,39,39,2.0,30.0,49.0,65.8,305.1,65.8,2,30,2026-12-02
+Flagship,Los Angeles Chargers,39,39,1.0,7.0,12.0,17.7,105.0,18.2,2,30,2026-12-02
+Flagship,Los Angeles Rams,38,38,1.0,14.0,28.5,39.8,215.0,37.5,2,29,2026-12-02
+Flagship,Miami Dolphins,39,39,1.0,6.7,10.0,17.5,80.0,16.7,2,30,2026-12-02
+Flagship,Minnesota Vikings,39,39,0.0,7.5,10.2,18.0,94.5,16.7,2,30,2026-12-02
+Flagship,New England Patriots,39,39,1.0,19.5,31.2,40.0,230.0,43.2,2,30,2026-12-02
+Flagship,New Orleans Saints,39,39,0.0,9.5,16.2,24.0,115.0,22.9,2,30,2026-12-02
+Flagship,New York Giants,39,39,1.0,15.5,30.0,36.5,220.2,38.6,2,30,2026-12-02
+Flagship,New York Jets,39,39,1.0,12.5,20.0,28.5,135.0,27.2,2,30,2026-12-02
+Flagship,Philadelphia Eagles,37,37,1.0,11.0,21.0,32.0,170.0,31.1,2,29,2026-12-02
+Flagship,Pittsburgh Steelers,38,38,1.0,9.9,16.0,22.0,135.0,22.5,2,29,2026-12-02
+Flagship,San Francisco 49ers,39,39,1.0,10.5,16.0,20.5,111.2,21.9,2,30,2026-12-02
+Flagship,Seattle Seahawks,39,39,1.0,11.0,19.0,27.6,170.1,28.9,2,30,2026-12-02
+Flagship,Tampa Bay Buccaneers,39,39,1.0,11.9,17.6,27.5,149.0,26.4,2,30,2026-12-02
+Flagship,Tennessee Titans,37,37,1.0,12.0,25.0,34.0,259.0,35.1,2,29,2026-12-02
+Flagship,Washington Commanders,38,38,1.0,9.8,15.7,21.0,115.0,22.7,2,30,2026-12-02
+Heritage,Arizona Cardinals,14,14,3.0,9.2,13.5,19.0,68.0,18.8,5,14,2026-11-27
+Heritage,Atlanta Falcons,15,15,2.0,4.5,6.0,13.1,24.0,8.7,5,15,2026-11-27
+Heritage,Baltimore Ravens,16,16,1.0,4.0,7.0,11.4,44.0,11.2,6,16,2026-11-27
+Heritage,Buffalo Bills,16,16,0.0,8.4,13.5,20.5,53.0,17.4,6,16,2026-11-27
+Heritage,Carolina Panthers,15,15,3.6,4.5,8.0,12.0,37.0,11.3,6,15,2026-11-27
+Heritage,Chicago Bears,15,15,1.0,17.0,19.0,21.1,90.0,24.9,6,15,2026-11-27
+Heritage,Cincinnati Bengals,15,15,3.0,4.4,6.0,10.1,27.0,8.9,6,15,2026-11-27
+Heritage,Cleveland Browns,16,16,3.0,6.8,8.8,16.1,30.0,12.4,6,16,2026-11-27
+Heritage,Dallas Cowboys,14,14,3.0,7.2,9.2,19.5,42.0,14.1,4,14,2026-11-26
+Heritage,Denver Broncos,16,16,3.0,6.8,8.5,11.0,55.0,12.2,6,16,2026-11-27
+Heritage,Detroit Lions,16,16,4.0,6.5,9.5,13.8,42.0,13.3,6,16,2026-11-27
+Heritage,Green Bay Packers,15,15,4.0,6.0,8.0,11.5,34.0,10.1,6,15,2026-11-27
+Heritage,Houston Texans,16,16,3.0,4.8,6.5,8.0,19.2,7.6,6,16,2026-11-27
+Heritage,Indianapolis Colts,14,14,2.0,4.0,6.5,9.3,18.0,7.5,4,14,2026-11-26
+Heritage,Jacksonville Jaguars,16,16,2.0,5.0,7.0,10.2,24.0,8.9,6,16,2026-11-27
+Heritage,Kansas City Chiefs,16,16,4.0,9.4,13.5,18.8,51.0,18.3,6,16,2026-11-27
+Heritage,Las Vegas Raiders,16,16,2.0,16.6,25.6,35.8,90.0,32.4,6,16,2026-11-27
+Heritage,Los Angeles Chargers,14,14,3.0,3.0,4.9,7.9,20.0,7.0,5,14,2026-11-27
+Heritage,Los Angeles Rams,14,14,3.0,7.0,14.0,22.1,32.0,14.9,5,14,2026-11-26
+Heritage,Miami Dolphins,16,16,4.0,5.0,6.0,11.1,18.0,8.3,6,16,2026-11-27
+Heritage,Minnesota Vikings,13,13,4.0,5.1,7.0,12.0,25.0,9.6,5,13,2026-11-27
+Heritage,New England Patriots,14,14,5.0,10.3,13.5,21.0,68.0,19.2,6,14,2026-11-27
+Heritage,New Orleans Saints,15,15,2.7,5.5,8.0,12.5,47.0,12.4,6,15,2026-11-27
+Heritage,New York Giants,15,15,3.0,6.0,14.0,19.5,41.0,15.9,6,15,2026-11-27
+Heritage,New York Jets,14,14,3.0,6.2,10.8,14.8,71.0,15.6,4,14,2026-11-26
+Heritage,Philadelphia Eagles,16,16,3.0,6.8,9.8,12.8,43.0,12.5,6,16,2026-11-27
+Heritage,Pittsburgh Steelers,16,16,5.0,7.8,10.0,16.2,40.0,14.9,6,16,2026-11-27
+Heritage,San Francisco 49ers,15,15,5.0,8.5,11.9,14.7,45.0,14.6,6,15,2026-11-27
+Heritage,Seattle Seahawks,16,16,3.0,6.8,9.5,14.8,46.0,13.6,6,16,2026-11-27
+Heritage,Tampa Bay Buccaneers,16,16,1.0,5.8,7.0,13.5,35.2,11.1,6,16,2026-11-27
+Heritage,Tennessee Titans,13,13,3.0,7.0,13.0,18.0,36.0,15.6,4,13,2026-11-27
+Heritage,Washington Commanders,13,13,4.0,7.0,9.0,11.1,27.0,10.4,4,13,2026-11-26
+Holiday,Arizona Cardinals,3,3,10.0,22.0,34.0,34.5,35.0,26.3,1,3,2026-11-13
+Holiday,Atlanta Falcons,4,4,7.0,8.5,11.5,14.2,15.0,11.2,2,4,2026-11-13
+Holiday,Baltimore Ravens,4,4,10.2,13.1,19.5,28.0,37.0,21.6,2,4,2026-11-13
+Holiday,Buffalo Bills,4,4,12.0,21.0,28.0,33.0,36.0,26.0,2,4,2026-11-13
+Holiday,Carolina Panthers,4,4,10.0,10.3,14.2,18.8,21.0,14.8,2,4,2026-11-13
+Holiday,Chicago Bears,4,4,11.0,17.8,25.0,32.0,38.0,24.8,2,4,2026-11-13
+Holiday,Cincinnati Bengals,3,3,12.0,16.0,20.0,24.0,28.0,20.0,1,3,2026-11-13
+Holiday,Cleveland Browns,4,4,9.5,13.6,19.5,24.0,24.0,18.1,2,4,2026-11-13
+Holiday,Dallas Cowboys,4,4,12.0,14.2,23.5,32.5,34.0,23.2,2,4,2026-11-13
+Holiday,Denver Broncos,3,3,8.0,14.5,21.0,23.0,25.0,18.0,1,3,2026-11-13
+Holiday,Detroit Lions,4,4,12.0,13.1,16.2,21.8,30.0,18.6,2,4,2026-11-13
+Holiday,Green Bay Packers,4,4,11.0,14.0,15.2,16.2,19.0,15.1,2,4,2026-11-13
+Holiday,Houston Texans,4,4,5.0,8.0,11.0,13.5,15.0,10.5,2,4,2026-11-13
+Holiday,Indianapolis Colts,4,4,8.5,9.6,10.0,10.0,10.0,9.6,2,4,2026-11-13
+Holiday,Jacksonville Jaguars,4,4,4.0,8.5,11.5,13.8,16.0,10.8,2,4,2026-11-13
+Holiday,Kansas City Chiefs,4,4,16.0,26.5,37.5,47.0,53.0,36.0,2,4,2026-11-13
+Holiday,Las Vegas Raiders,4,4,18.0,38.2,51.0,57.0,57.0,44.2,2,4,2026-11-13
+Holiday,Los Angeles Chargers,4,4,5.0,5.8,6.5,8.0,11.0,7.2,2,4,2026-11-13
+Holiday,Los Angeles Rams,3,3,16.0,21.5,27.0,35.5,44.0,29.0,1,3,2026-11-13
+Holiday,Miami Dolphins,4,4,6.0,8.2,12.0,15.0,15.0,11.2,2,4,2026-11-13
+Holiday,Minnesota Vikings,4,4,4.0,8.5,12.0,16.0,22.0,12.5,2,4,2026-11-13
+Holiday,New England Patriots,3,3,10.0,22.0,34.0,36.0,38.0,27.3,1,3,2026-11-13
+Holiday,New Orleans Saints,4,4,8.0,15.5,19.0,20.0,20.0,16.5,2,4,2026-11-13
+Holiday,New York Giants,4,4,10.4,18.7,22.2,24.0,27.0,20.5,2,4,2026-11-13
+Holiday,New York Jets,4,4,7.0,11.5,14.0,15.2,16.0,12.8,2,4,2026-11-13
+Holiday,Philadelphia Eagles,4,4,7.7,10.9,17.0,25.5,36.0,19.4,2,4,2026-11-13
+Holiday,Pittsburgh Steelers,4,4,8.0,10.2,13.0,18.2,28.0,15.5,2,4,2026-11-13
+Holiday,San Francisco 49ers,4,4,10.0,17.5,28.0,37.2,41.0,26.8,2,4,2026-11-13
+Holiday,Seattle Seahawks,4,4,8.4,18.6,23.0,26.0,32.0,21.6,2,4,2026-11-13
+Holiday,Tampa Bay Buccaneers,3,3,6.4,10.2,14.0,15.0,16.0,12.1,1,3,2026-11-13
+Holiday,Tennessee Titans,4,4,8.0,11.0,14.0,16.2,17.0,13.2,2,4,2026-11-13
+Holiday,Washington Commanders,4,4,6.5,9.1,11.0,13.2,17.0,11.4,2,4,2026-11-13
+Inception,Arizona Cardinals,52,52,16.0,21.8,25.5,40.5,499.0,46.0,51,51,2026-12-02
+Inception,Atlanta Falcons,52,52,4.0,6.0,7.0,11.0,92.0,12.2,51,51,2026-12-02
+Inception,Baltimore Ravens,53,53,6.0,10.0,12.8,20.0,179.0,23.7,52,52,2026-12-02
+Inception,Buffalo Bills,51,51,14.0,18.0,23.0,30.5,349.0,38.6,50,50,2026-12-02
+Inception,Carolina Panthers,53,53,3.0,7.0,9.0,20.0,129.0,18.5,52,52,2026-12-02
+Inception,Chicago Bears,52,52,5.0,19.0,21.5,31.9,419.0,41.0,51,51,2026-12-02
+Inception,Cincinnati Bengals,53,53,3.0,6.0,7.0,11.0,89.1,12.8,52,52,2026-12-02
+Inception,Cleveland Browns,52,52,11.0,14.0,18.0,27.3,359.0,33.4,51,51,2026-12-02
+Inception,Dallas Cowboys,51,51,6.0,11.0,14.0,20.0,149.0,23.5,50,50,2026-11-27
+Inception,Denver Broncos,52,52,6.0,12.0,14.0,27.4,229.0,29.0,51,51,2026-12-02
+Inception,Detroit Lions,51,51,4.0,7.0,9.0,15.5,129.0,16.5,50,50,2026-12-02
+Inception,Green Bay Packers,51,51,5.0,7.0,9.0,12.8,119.0,15.0,50,50,2026-11-27
+Inception,Houston Texans,52,52,3.0,5.0,6.0,10.8,99.0,11.8,51,51,2026-12-02
+Inception,Indianapolis Colts,51,51,5.0,7.0,9.0,18.4,129.0,17.6,50,50,2026-12-02
+Inception,Jacksonville Jaguars,52,52,1.0,4.8,6.0,8.2,89.1,11.0,51,51,2026-12-02
+Inception,Kansas City Chiefs,51,51,15.0,18.5,23.0,43.5,202.5,37.2,50,50,2026-11-27
+Inception,Las Vegas Raiders,53,53,30.0,45.0,54.0,92.0,999.0,90.1,52,52,2026-12-02
+Inception,Los Angeles Chargers,50,50,4.0,6.0,7.5,11.5,109.0,13.5,49,49,2026-11-27
+Inception,Los Angeles Rams,51,51,17.0,21.0,24.0,37.5,475.0,47.5,50,50,2026-12-02
+Inception,Miami Dolphins,51,51,4.0,8.0,10.0,17.4,169.0,21.1,50,50,2026-12-02
+Inception,Minnesota Vikings,52,52,4.0,7.0,9.0,18.0,99.0,16.9,51,51,2026-12-02
+Inception,New England Patriots,50,50,13.0,23.2,27.0,36.1,139.0,37.9,49,49,2026-11-27
+Inception,New Orleans Saints,52,52,10.0,14.0,16.5,32.1,319.0,31.4,51,51,2026-12-02
+Inception,New York Giants,50,50,13.0,20.0,23.5,34.1,100.0,33.1,49,49,2026-11-27
+Inception,New York Jets,52,52,10.0,17.8,19.5,27.4,299.0,34.1,51,51,2026-12-02
+Inception,Philadelphia Eagles,50,50,9.0,16.2,19.0,34.8,379.0,36.2,49,49,2026-12-02
+Inception,Pittsburgh Steelers,51,51,9.0,14.0,17.0,27.5,333.3,32.6,50,50,2026-12-02
+Inception,San Francisco 49ers,53,53,9.0,14.0,17.0,35.0,299.0,31.6,52,52,2026-12-02
+Inception,Seattle Seahawks,51,51,9.0,12.0,15.0,22.0,229.0,27.2,50,50,2026-12-02
+Inception,Tampa Bay Buccaneers,52,52,6.0,9.0,11.0,20.4,113.0,17.9,51,51,2026-11-27
+Inception,Tennessee Titans,51,51,9.0,16.0,20.0,34.4,409.0,37.3,50,50,2026-12-02
+Inception,Washington Commanders,51,51,8.0,10.5,13.5,25.0,275.0,28.3,50,50,2026-12-02
+Midnight,Arizona Cardinals,30,30,13.0,28.5,45.0,110.2,299.0,84.6,30,30,2026-12-04
+Midnight,Atlanta Falcons,29,29,5.0,8.0,12.0,27.0,160.0,28.3,29,29,2026-12-04
+Midnight,Baltimore Ravens,29,30,4.0,11.0,17.1,38.2,99.0,30.4,29,29,2026-12-04
+Midnight,Buffalo Bills,28,28,15.0,21.0,28.5,60.0,249.0,65.5,28,28,2026-12-04
+Midnight,Carolina Panthers,28,28,8.0,11.0,15.1,37.5,99.0,31.2,28,28,2026-12-04
+Midnight,Chicago Bears,29,29,14.0,28.0,36.0,68.0,249.0,71.6,29,29,2026-12-04
+Midnight,Cincinnati Bengals,29,29,10.0,16.0,20.0,56.0,169.0,49.9,29,29,2026-12-04
+Midnight,Cleveland Browns,29,29,14.0,20.0,28.0,65.0,179.0,54.9,29,29,2026-12-04
+Midnight,Dallas Cowboys,28,28,7.0,16.1,24.0,53.0,199.0,51.5,28,28,2026-12-04
+Midnight,Denver Broncos,30,30,12.0,17.1,22.0,51.0,199.0,52.0,30,30,2026-12-04
+Midnight,Detroit Lions,30,30,9.0,14.0,19.2,31.1,129.0,36.0,30,30,2026-12-04
+Midnight,Green Bay Packers,30,30,5.0,8.9,10.0,24.9,60.0,18.8,30,30,2026-12-04
+Midnight,Houston Texans,26,26,4.0,7.2,9.0,18.0,49.0,16.6,26,26,2026-12-04
+Midnight,Indianapolis Colts,29,29,6.0,9.0,14.2,33.0,79.0,24.6,29,29,2026-12-04
+Midnight,Jacksonville Jaguars,28,28,6.0,12.1,16.0,28.1,89.0,27.0,28,28,2026-12-04
+Midnight,Kansas City Chiefs,29,29,16.0,26.1,39.0,85.0,249.0,74.2,29,29,2026-12-04
+Midnight,Las Vegas Raiders,27,27,38.0,66.1,73.0,167.5,499.0,153.0,27,27,2026-12-04
+Midnight,Los Angeles Chargers,27,27,2.0,7.0,12.0,30.5,79.0,24.2,27,27,2026-12-04
+Midnight,Los Angeles Rams,27,27,15.0,21.0,35.1,85.0,259.0,75.6,27,27,2026-12-04
+Midnight,Miami Dolphins,27,27,5.0,9.0,11.2,27.0,79.0,24.3,27,27,2026-12-04
+Midnight,Minnesota Vikings,28,28,7.0,11.8,18.5,33.6,79.0,28.2,28,28,2026-12-04
+Midnight,New England Patriots,28,28,21.0,28.0,45.5,101.8,329.0,93.9,28,28,2026-12-04
+Midnight,New Orleans Saints,28,28,10.0,18.8,24.5,50.8,179.0,49.5,28,28,2026-12-04
+Midnight,New York Giants,29,29,13.0,22.0,30.0,61.6,199.0,60.5,29,29,2026-12-04
+Midnight,New York Jets,28,28,9.0,17.0,21.5,60.0,179.0,49.5,28,28,2026-12-04
+Midnight,Philadelphia Eagles,28,28,8.0,17.5,25.0,71.5,179.0,53.7,28,28,2026-12-04
+Midnight,Pittsburgh Steelers,28,28,13.0,20.7,27.5,52.9,179.0,49.4,28,28,2026-12-04
+Midnight,San Francisco 49ers,30,30,13.0,22.0,28.5,61.5,199.0,57.8,30,30,2026-12-04
+Midnight,Seattle Seahawks,30,30,12.0,20.5,31.5,49.5,149.0,47.2,30,30,2026-12-04
+Midnight,Tampa Bay Buccaneers,26,26,15.0,21.2,27.0,69.8,279.0,70.0,26,26,2026-12-04
+Midnight,Tennessee Titans,28,28,11.0,20.0,35.0,73.0,179.0,59.1,28,28,2026-12-04
+Midnight,Washington Commanders,28,28,8.0,15.1,23.2,57.8,149.0,46.4,28,28,2026-12-04
+Mixed,Arizona Cardinals,12,12,2.0,26.9,49.1,85.9,400.0,79.2,12,12,2026-12-03
+Mixed,Atlanta Falcons,17,17,1.0,9.0,15.2,30.0,149.0,24.2,17,17,2026-12-03
+Mixed,Baltimore Ravens,12,12,3.0,8.8,21.2,38.0,230.0,54.2,12,12,2026-12-03
+Mixed,Buffalo Bills,13,13,0.0,10.0,35.0,45.0,250.0,54.0,13,13,2026-12-03
+Mixed,Carolina Panthers,14,14,1.0,10.8,20.0,33.8,149.0,29.5,14,14,2026-12-03
+Mixed,Chicago Bears,15,15,4.0,19.5,54.0,79.6,599.0,90.7,15,15,2026-12-03
+Mixed,Cincinnati Bengals,14,14,3.0,15.8,37.5,77.8,349.0,75.0,14,14,2026-12-03
+Mixed,Cleveland Browns,15,15,1.0,25.7,40.0,67.0,160.0,52.1,15,15,2026-12-03
+Mixed,Dallas Cowboys,15,15,3.0,8.9,32.0,51.5,175.0,47.0,15,15,2026-12-03
+Mixed,Denver Broncos,14,14,1.0,12.5,33.5,59.0,175.0,49.1,14,14,2026-12-03
+Mixed,Detroit Lions,13,13,2.0,13.0,30.0,40.0,149.0,35.1,13,13,2026-12-03
+Mixed,Green Bay Packers,12,12,1.0,6.0,12.0,22.2,40.0,15.3,12,12,2026-12-03
+Mixed,Houston Texans,15,15,1.0,6.0,12.0,16.0,89.0,16.0,15,15,2026-12-03
+Mixed,Indianapolis Colts,14,14,1.0,10.0,18.5,24.9,33.1,17.3,14,14,2026-12-03
+Mixed,Jacksonville Jaguars,13,13,1.0,12.0,15.0,25.0,50.0,20.3,13,13,2026-12-03
+Mixed,Kansas City Chiefs,14,14,1.0,15.0,43.6,84.2,165.0,60.0,14,14,2026-12-03
+Mixed,Las Vegas Raiders,14,14,7.0,27.0,94.5,181.2,325.0,117.0,14,14,2026-12-03
+Mixed,Los Angeles Chargers,11,11,1.0,6.5,16.0,26.0,92.0,22.5,11,11,2026-12-03
+Mixed,Los Angeles Rams,12,12,2.0,7.5,46.6,74.0,175.0,55.3,12,12,2026-12-03
+Mixed,Miami Dolphins,15,15,2.0,6.5,16.0,26.5,99.0,21.1,15,15,2026-12-03
+Mixed,Minnesota Vikings,16,16,3.0,15.8,27.2,40.4,115.0,31.6,16,16,2026-12-03
+Mixed,New England Patriots,12,12,1.0,27.5,42.2,133.9,179.0,73.5,12,12,2026-12-03
+Mixed,New Orleans Saints,13,13,2.0,15.0,23.0,59.0,199.0,42.9,13,13,2026-12-03
+Mixed,New York Giants,12,12,1.0,19.5,40.0,52.0,299.0,69.5,12,12,2026-12-03
+Mixed,New York Jets,15,15,2.0,10.0,25.0,36.8,169.0,37.8,15,15,2026-12-03
+Mixed,Philadelphia Eagles,11,11,3.0,14.0,22.0,50.0,130.0,37.5,11,11,2026-12-03
+Mixed,Pittsburgh Steelers,13,13,0.0,8.0,16.0,33.3,249.0,40.2,13,13,2026-12-03
+Mixed,San Francisco 49ers,10,10,4.3,8.5,28.0,47.2,150.0,38.7,10,10,2026-12-03
+Mixed,Seattle Seahawks,16,16,2.0,14.2,32.5,55.0,160.0,41.4,16,16,2026-12-03
+Mixed,Tampa Bay Buccaneers,14,14,2.0,16.2,39.5,64.2,95.0,41.9,14,14,2026-12-03
+Mixed,Tennessee Titans,15,15,2.0,24.5,43.0,66.0,230.0,55.3,15,15,2026-12-03
+Mixed,Washington Commanders,14,14,1.0,17.5,24.7,58.9,200.0,43.2,14,14,2026-12-03
+Mixed (Topps),Arizona Cardinals,1,1,25.0,25.0,25.0,25.0,25.0,25.0,1,1,2026-11-13
+Mixed (Topps),Atlanta Falcons,1,1,10.0,10.0,10.0,10.0,10.0,10.0,1,1,2026-11-13
+Mixed (Topps),Baltimore Ravens,1,1,14.0,14.0,14.0,14.0,14.0,14.0,1,1,2026-11-13
+Mixed (Topps),Buffalo Bills,1,1,25.0,25.0,25.0,25.0,25.0,25.0,1,1,2026-11-13
+Mixed (Topps),Carolina Panthers,1,1,10.0,10.0,10.0,10.0,10.0,10.0,1,1,2026-11-13
+Mixed (Topps),Chicago Bears,1,1,31.0,31.0,31.0,31.0,31.0,31.0,1,1,2026-11-13
+Mixed (Topps),Cincinnati Bengals,1,1,21.0,21.0,21.0,21.0,21.0,21.0,1,1,2026-11-13
+Mixed (Topps),Cleveland Browns,1,1,24.0,24.0,24.0,24.0,24.0,24.0,1,1,2026-11-13
+Mixed (Topps),Dallas Cowboys,1,1,17.0,17.0,17.0,17.0,17.0,17.0,1,1,2026-11-13
+Mixed (Topps),Denver Broncos,1,1,23.0,23.0,23.0,23.0,23.0,23.0,1,1,2026-11-13
+Mixed (Topps),Detroit Lions,1,1,12.0,12.0,12.0,12.0,12.0,12.0,1,1,2026-11-13
+Mixed (Topps),Green Bay Packers,1,1,12.0,12.0,12.0,12.0,12.0,12.0,1,1,2026-11-13
+Mixed (Topps),Houston Texans,1,1,5.0,5.0,5.0,5.0,5.0,5.0,1,1,2026-11-13
+Mixed (Topps),Indianapolis Colts,1,1,10.0,10.0,10.0,10.0,10.0,10.0,1,1,2026-11-13
+Mixed (Topps),Jacksonville Jaguars,1,1,14.0,14.0,14.0,14.0,14.0,14.0,1,1,2026-11-13
+Mixed (Topps),Kansas City Chiefs,1,1,34.4,34.4,34.4,34.4,34.4,34.4,1,1,2026-11-13
+Mixed (Topps),Las Vegas Raiders,1,1,69.0,69.0,69.0,69.0,69.0,69.0,1,1,2026-11-13
+Mixed (Topps),Los Angeles Chargers,1,1,10.0,10.0,10.0,10.0,10.0,10.0,1,1,2026-11-13
+Mixed (Topps),Los Angeles Rams,1,1,32.0,32.0,32.0,32.0,32.0,32.0,1,1,2026-11-13
+Mixed (Topps),Miami Dolphins,1,1,10.0,10.0,10.0,10.0,10.0,10.0,1,1,2026-11-13
+Mixed (Topps),Minnesota Vikings,1,1,12.0,12.0,12.0,12.0,12.0,12.0,1,1,2026-11-13
+Mixed (Topps),New England Patriots,1,1,50.0,50.0,50.0,50.0,50.0,50.0,1,1,2026-11-13
+Mixed (Topps),New Orleans Saints,1,1,20.0,20.0,20.0,20.0,20.0,20.0,1,1,2026-11-13
+Mixed (Topps),New York Giants,1,1,28.0,28.0,28.0,28.0,28.0,28.0,1,1,2026-11-13
+Mixed (Topps),New York Jets,1,1,17.0,17.0,17.0,17.0,17.0,17.0,1,1,2026-11-13
+Mixed (Topps),Philadelphia Eagles,1,1,20.0,20.0,20.0,20.0,20.0,20.0,1,1,2026-11-13
+Mixed (Topps),Pittsburgh Steelers,1,1,22.9,22.9,22.9,22.9,22.9,22.9,1,1,2026-11-13
+Mixed (Topps),San Francisco 49ers,1,1,24.0,24.0,24.0,24.0,24.0,24.0,1,1,2026-11-13
+Mixed (Topps),Seattle Seahawks,1,1,18.4,18.4,18.4,18.4,18.4,18.4,1,1,2026-11-13
+Mixed (Topps),Tampa Bay Buccaneers,1,1,32.0,32.0,32.0,32.0,32.0,32.0,1,1,2026-11-13
+Mixed (Topps),Tennessee Titans,1,1,33.0,33.0,33.0,33.0,33.0,33.0,1,1,2026-11-13
+Mixed (Topps),Washington Commanders,1,1,20.0,20.0,20.0,20.0,20.0,20.0,1,1,2026-11-13
+Mosaic,Arizona Cardinals,1,1,6.0,6.0,6.0,6.0,6.0,6.0,1,1,2026-11-28
+Mosaic,Atlanta Falcons,1,1,9.0,9.0,9.0,9.0,9.0,9.0,1,1,2026-11-28
+Mosaic,Baltimore Ravens,1,1,9.0,9.0,9.0,9.0,9.0,9.0,1,1,2026-11-28
+Mosaic,Buffalo Bills,1,1,10.0,10.0,10.0,10.0,10.0,10.0,1,1,2026-11-28
+Mosaic,Carolina Panthers,1,1,8.0,8.0,8.0,8.0,8.0,8.0,1,1,2026-11-28
+Mosaic,Chicago Bears,1,1,10.0,10.0,10.0,10.0,10.0,10.0,1,1,2026-11-28
+Mosaic,Cincinnati Bengals,1,1,15.0,15.0,15.0,15.0,15.0,15.0,1,1,2026-11-28
+Mosaic,Cleveland Browns,1,1,13.0,13.0,13.0,13.0,13.0,13.0,1,1,2026-11-28
+Mosaic,Dallas Cowboys,1,1,9.0,9.0,9.0,9.0,9.0,9.0,1,1,2026-11-28
+Mosaic,Denver Broncos,1,1,6.0,6.0,6.0,6.0,6.0,6.0,1,1,2026-11-28
+Mosaic,Detroit Lions,1,1,9.0,9.0,9.0,9.0,9.0,9.0,1,1,2026-11-28
+Mosaic,Green Bay Packers,1,1,11.0,11.0,11.0,11.0,11.0,11.0,1,1,2026-11-28
+Mosaic,Houston Texans,1,1,6.0,6.0,6.0,6.0,6.0,6.0,1,1,2026-11-28
+Mosaic,Indianapolis Colts,1,1,6.0,6.0,6.0,6.0,6.0,6.0,1,1,2026-11-28
+Mosaic,Jacksonville Jaguars,1,1,17.0,17.0,17.0,17.0,17.0,17.0,1,1,2026-11-28
+Mosaic,Kansas City Chiefs,1,1,11.0,11.0,11.0,11.0,11.0,11.0,1,1,2026-11-28
+Mosaic,Las Vegas Raiders,1,1,12.0,12.0,12.0,12.0,12.0,12.0,1,1,2026-11-28
+Mosaic,Los Angeles Chargers,1,1,5.0,5.0,5.0,5.0,5.0,5.0,1,1,2026-11-28
+Mosaic,Los Angeles Rams,1,1,7.0,7.0,7.0,7.0,7.0,7.0,1,1,2026-11-28
+Mosaic,Miami Dolphins,1,1,5.0,5.0,5.0,5.0,5.0,5.0,1,1,2026-11-28
+Mosaic,Minnesota Vikings,1,1,9.0,9.0,9.0,9.0,9.0,9.0,1,1,2026-11-28
+Mosaic,New England Patriots,1,1,5.0,5.0,5.0,5.0,5.0,5.0,1,1,2026-11-28
+Mosaic,New Orleans Saints,1,1,8.0,8.0,8.0,8.0,8.0,8.0,1,1,2026-11-28
+Mosaic,New York Giants,1,1,10.0,10.0,10.0,10.0,10.0,10.0,1,1,2026-11-28
+Mosaic,New York Jets,1,1,5.0,5.0,5.0,5.0,5.0,5.0,1,1,2026-11-28
+Mosaic,Philadelphia Eagles,1,1,2.0,2.0,2.0,2.0,2.0,2.0,1,1,2026-11-28
+Mosaic,Pittsburgh Steelers,1,1,6.0,6.0,6.0,6.0,6.0,6.0,1,1,2026-11-28
+Mosaic,San Francisco 49ers,1,1,11.0,11.0,11.0,11.0,11.0,11.0,1,1,2026-11-28
+Mosaic,Seattle Seahawks,1,1,7.0,7.0,7.0,7.0,7.0,7.0,1,1,2026-11-28
+Mosaic,Tampa Bay Buccaneers,1,1,9.0,9.0,9.0,9.0,9.0,9.0,1,1,2026-11-28
+Mosaic,Tennessee Titans,1,1,9.0,9.0,9.0,9.0,9.0,9.0,1,1,2026-11-28
+Mosaic,Washington Commanders,1,1,8.0,8.0,8.0,8.0,8.0,8.0,1,1,2026-11-28
+Prizm,Arizona Cardinals,5,5,1.0,3.0,6.0,12.0,14.0,7.2,2,5,2026-11-27
+Prizm,Atlanta Falcons,5,5,1.0,2.0,12.0,12.0,33.0,12.0,2,5,2026-11-27
+Prizm,Baltimore Ravens,5,5,2.0,2.0,11.1,19.0,27.0,12.2,2,5,2026-11-27
+Prizm,Buffalo Bills,6,6,4.0,6.0,12.0,18.6,30.0,13.8,3,6,2026-12-04
+Prizm,Carolina Panthers,5,5,1.0,4.0,9.0,30.0,41.6,17.1,2,5,2026-11-27
+Prizm,Chicago Bears,5,5,3.0,4.0,6.0,21.6,35.0,13.9,2,5,2026-11-27
+Prizm,Cincinnati Bengals,5,5,2.0,3.0,12.0,18.0,39.0,14.8,2,5,2026-11-27
+Prizm,Cleveland Browns,5,5,3.0,3.4,4.0,9.0,33.1,10.5,2,5,2026-11-27
+Prizm,Dallas Cowboys,5,5,1.0,5.0,10.4,12.0,25.0,10.7,2,5,2026-11-27
+Prizm,Denver Broncos,4,4,1.0,2.5,11.3,20.9,25.0,12.1,2,4,2026-11-27
+Prizm,Detroit Lions,6,6,2.0,6.7,18.4,27.2,35.0,17.8,3,6,2026-12-04
+Prizm,Green Bay Packers,5,5,2.0,5.0,15.0,20.0,30.0,14.4,2,5,2026-11-27
+Prizm,Houston Texans,5,5,1.0,3.0,10.6,12.2,40.0,13.3,2,5,2026-11-27
+Prizm,Indianapolis Colts,5,5,2.0,4.0,8.0,15.4,15.8,9.0,2,5,2026-11-27
+Prizm,Jacksonville Jaguars,5,5,1.0,3.0,15.5,19.0,33.0,14.3,2,5,2026-11-27
+Prizm,Kansas City Chiefs,6,6,2.0,4.2,11.0,31.2,69.0,22.2,3,6,2026-12-04
+Prizm,Las Vegas Raiders,5,5,2.0,6.0,10.0,19.0,47.0,16.8,2,5,2026-11-27
+Prizm,Los Angeles Chargers,6,6,1.0,4.8,11.5,22.0,60.0,18.7,3,6,2026-12-04
+Prizm,Los Angeles Rams,5,5,1.0,2.0,12.0,25.0,35.0,15.0,2,5,2026-11-27
+Prizm,Miami Dolphins,5,5,1.0,3.0,13.0,16.0,19.0,10.4,2,5,2026-11-27
+Prizm,Minnesota Vikings,4,4,1.0,2.5,8.0,16.0,25.0,10.5,2,4,2026-11-27
+Prizm,New England Patriots,5,5,3.0,5.0,15.0,25.0,30.0,15.6,2,5,2026-11-27
+Prizm,New Orleans Saints,6,6,1.0,5.0,7.5,26.5,52.0,17.5,3,6,2026-12-04
+Prizm,New York Giants,6,6,5.0,11.5,14.2,22.6,63.0,22.1,3,6,2026-12-04
+Prizm,New York Jets,6,6,1.0,1.2,4.0,8.2,12.0,5.2,3,6,2026-12-04
+Prizm,Philadelphia Eagles,5,5,1.0,4.0,13.0,14.0,35.0,13.4,2,5,2026-11-27
+Prizm,Pittsburgh Steelers,6,6,1.0,3.0,6.0,9.8,25.0,8.5,3,6,2026-12-04
+Prizm,San Francisco 49ers,5,5,2.0,6.0,15.0,15.2,25.0,12.6,2,5,2026-11-27
+Prizm,Seattle Seahawks,5,5,1.0,6.0,11.0,15.8,35.0,13.8,2,5,2026-11-27
+Prizm,Tampa Bay Buccaneers,5,5,1.0,7.0,7.2,35.0,43.0,18.6,3,5,2026-12-04
+Prizm,Tennessee Titans,6,6,2.0,6.5,10.5,18.2,44.0,15.5,3,6,2026-12-04
+Prizm,Washington Commanders,5,5,1.0,3.0,5.0,17.0,20.0,9.2,2,5,2026-11-27
+Resurgence,Arizona Cardinals,3,3,19.0,22.0,25.0,29.5,34.0,26.0,0,3,2026-10-16
+Resurgence,Atlanta Falcons,3,3,15.0,16.5,18.0,25.0,32.0,21.7,0,3,2026-10-16
+Resurgence,Baltimore Ravens,3,3,22.0,25.5,29.0,44.5,60.0,37.0,0,3,2026-10-16
+Resurgence,Buffalo Bills,3,3,30.0,30.3,30.6,46.3,62.0,40.9,0,3,2026-10-16
+Resurgence,Carolina Panthers,3,3,31.2,37.6,44.0,172.0,300.0,125.1,0,3,2026-10-16
+Resurgence,Chicago Bears,3,3,32.0,39.6,47.2,63.1,79.0,52.7,0,3,2026-10-16
+Resurgence,Cincinnati Bengals,2,2,28.0,29.5,31.0,32.5,34.0,31.0,0,2,2026-09-17
+Resurgence,Cleveland Browns,3,3,31.2,34.1,37.0,60.5,84.0,50.7,0,3,2026-10-16
+Resurgence,Dallas Cowboys,3,3,23.2,24.1,25.0,36.0,47.0,31.7,0,3,2026-10-16
+Resurgence,Denver Broncos,2,2,21.0,24.5,28.0,31.5,35.0,28.0,0,2,2026-09-17
+Resurgence,Detroit Lions,3,3,19.0,22.0,25.0,39.5,54.0,32.7,0,3,2026-10-16
+Resurgence,Green Bay Packers,3,3,23.0,30.3,37.6,38.3,39.0,33.2,0,3,2026-10-16
+Resurgence,Houston Texans,3,3,12.0,18.0,24.0,29.6,35.2,23.7,0,3,2026-10-16
+Resurgence,Indianapolis Colts,3,3,9.0,21.5,34.0,40.6,47.2,30.1,0,3,2026-10-16
+Resurgence,Jacksonville Jaguars,2,2,31.2,32.9,34.6,36.3,38.0,34.6,0,2,2026-10-16
+Resurgence,Kansas City Chiefs,3,3,39.2,45.6,52.0,60.5,69.0,53.4,0,3,2026-10-16
+Resurgence,Las Vegas Raiders,3,3,40.0,54.5,68.9,74.5,80.0,63.0,0,3,2026-10-16
+Resurgence,Los Angeles Chargers,2,2,29.0,33.8,38.5,43.2,48.0,38.5,0,2,2026-10-16
+Resurgence,Los Angeles Rams,3,3,29.0,34.0,39.0,46.0,53.0,40.3,0,3,2026-10-16
+Resurgence,Miami Dolphins,3,3,15.2,16.4,17.6,23.3,29.0,20.6,0,3,2026-10-16
+Resurgence,Minnesota Vikings,3,3,17.0,17.0,17.0,27.5,38.0,24.0,0,3,2026-10-16
+Resurgence,New England Patriots,2,2,60.0,79.8,99.5,119.2,139.0,99.5,0,2,2026-10-16
+Resurgence,New Orleans Saints,2,2,47.2,55.4,63.6,71.8,80.0,63.6,0,2,2026-10-16
+Resurgence,New York Giants,2,2,80.0,97.5,115.0,132.5,150.0,115.0,0,2,2026-10-16
+Resurgence,New York Jets,3,3,19.0,21.1,23.2,24.1,25.0,22.4,0,3,2026-10-16
+Resurgence,Philadelphia Eagles,3,3,28.0,29.6,31.2,36.6,42.0,33.7,0,3,2026-10-16
+Resurgence,Pittsburgh Steelers,2,2,23.2,28.1,33.1,38.0,43.0,33.1,0,2,2026-10-16
+Resurgence,San Francisco 49ers,3,3,24.0,31.6,39.2,49.6,60.0,41.1,0,3,2026-10-16
+Resurgence,Seattle Seahawks,3,3,23.2,26.8,30.4,35.2,40.0,31.2,0,3,2026-10-16
+Resurgence,Tampa Bay Buccaneers,2,2,34.0,52.0,70.1,88.2,106.2,70.1,0,2,2026-10-16
+Resurgence,Tennessee Titans,1,1,65.0,65.0,65.0,65.0,65.0,65.0,0,1,2026-09-17
+Resurgence,Washington Commanders,3,3,20.0,22.8,25.6,34.8,44.0,29.9,0,3,2026-10-16
+Score,Arizona Cardinals,3,3,1.0,1.0,1.0,4.0,7.0,3.0,0,3,2026-10-23
+Score,Atlanta Falcons,3,3,1.0,1.0,1.0,5.7,10.4,4.1,0,3,2026-10-23
+Score,Baltimore Ravens,1,1,7.2,7.2,7.2,7.2,7.2,7.2,0,1,2026-10-01
+Score,Buffalo Bills,3,3,1.0,1.0,1.0,5.5,10.0,4.0,0,3,2026-10-23
+Score,Carolina Panthers,1,1,10.0,10.0,10.0,10.0,10.0,10.0,0,1,2026-10-01
+Score,Chicago Bears,3,3,1.0,1.0,1.0,8.2,15.3,5.8,0,3,2026-10-23
+Score,Cincinnati Bengals,3,3,1.0,1.0,1.0,6.5,12.0,4.7,0,3,2026-10-23
+Score,Cleveland Browns,3,3,1.0,1.0,1.0,2.5,4.0,2.0,0,3,2026-10-23
+Score,Dallas Cowboys,3,3,1.0,1.0,1.0,7.0,13.0,5.0,0,3,2026-10-23
+Score,Denver Broncos,3,3,0.0,0.5,1.0,6.5,12.0,4.3,0,3,2026-10-23
+Score,Detroit Lions,3,3,1.0,1.0,1.0,7.0,13.0,5.0,0,3,2026-10-23
+Score,Green Bay Packers,3,3,1.0,1.0,1.0,7.0,13.0,5.0,0,3,2026-10-23
+Score,Houston Texans,1,1,4.0,4.0,4.0,4.0,4.0,4.0,0,1,2026-10-01
+Score,Indianapolis Colts,3,3,1.0,1.0,1.0,4.0,7.0,3.0,0,3,2026-10-23
+Score,Jacksonville Jaguars,1,1,8.0,8.0,8.0,8.0,8.0,8.0,0,1,2026-10-01
+Score,Kansas City Chiefs,3,3,1.0,1.0,1.0,7.3,13.6,5.2,0,3,2026-10-23
+Score,Las Vegas Raiders,3,3,1.0,1.0,1.0,7.5,14.0,5.3,0,3,2026-10-23
+Score,Los Angeles Chargers,3,3,0.0,0.5,1.0,3.0,5.0,2.0,0,3,2026-10-23
+Score,Los Angeles Rams,3,3,1.0,1.0,1.0,4.5,8.0,3.3,0,3,2026-10-23
+Score,Miami Dolphins,3,3,1.0,1.0,1.0,6.0,11.0,4.3,0,3,2026-10-23
+Score,Minnesota Vikings,3,3,1.0,1.0,1.0,6.0,11.0,4.3,0,3,2026-10-23
+Score,New England Patriots,3,3,1.0,1.0,1.0,8.0,15.0,5.7,0,3,2026-10-23
+Score,New Orleans Saints,3,3,1.0,1.0,1.0,2.5,4.0,2.0,0,3,2026-10-23
+Score,New York Giants,3,3,1.0,1.0,1.0,4.0,7.0,3.0,0,3,2026-10-23
+Score,New York Jets,3,3,1.0,1.0,1.0,4.0,7.0,3.0,0,3,2026-10-23
+Score,Philadelphia Eagles,2,2,1.0,2.0,3.0,4.0,5.0,3.0,0,2,2026-10-23
+Score,Pittsburgh Steelers,3,3,1.0,1.0,1.0,5.5,10.0,4.0,0,3,2026-10-23
+Score,San Francisco 49ers,3,3,1.0,1.0,1.0,7.5,14.0,5.3,0,3,2026-10-23
+Score,Seattle Seahawks,3,3,1.0,1.0,1.0,6.0,11.0,4.3,0,3,2026-10-23
+Score,Tampa Bay Buccaneers,1,1,1.0,1.0,1.0,1.0,1.0,1.0,0,1,2026-10-23
+Score,Tennessee Titans,3,3,1.0,1.0,1.0,3.5,6.0,2.7,0,3,2026-10-23
+Score,Washington Commanders,3,3,0.0,0.5,1.0,7.2,13.5,4.8,0,3,2026-10-23
+Select,Arizona Cardinals,3,3,1.0,1.5,2.0,28.0,54.0,19.0,2,3,2026-11-12
+Select,Atlanta Falcons,3,3,2.0,2.5,3.0,11.9,20.8,8.6,2,3,2026-11-12
+Select,Baltimore Ravens,3,3,2.0,2.0,2.0,15.5,29.0,11.0,2,3,2026-11-12
+Select,Buffalo Bills,3,3,2.0,2.0,2.0,25.5,49.0,17.7,2,3,2026-11-12
+Select,Carolina Panthers,3,3,4.0,4.0,4.0,15.0,26.0,11.3,2,3,2026-11-12
+Select,Chicago Bears,3,3,3.0,3.0,3.0,27.1,51.2,19.1,2,3,2026-11-12
+Select,Cincinnati Bengals,3,3,3.0,3.0,3.0,10.9,18.9,8.3,2,3,2026-11-12
+Select,Cleveland Browns,3,3,3.0,4.0,5.0,27.0,49.0,19.0,2,3,2026-11-12
+Select,Dallas Cowboys,3,3,1.0,2.5,4.0,23.5,43.0,16.0,2,3,2026-11-12
+Select,Denver Broncos,3,3,3.0,4.0,5.0,19.7,34.4,14.1,2,3,2026-11-12
+Select,Detroit Lions,3,3,3.0,3.0,3.0,9.5,16.0,7.3,2,3,2026-11-12
+Select,Green Bay Packers,3,3,2.0,3.0,4.0,11.5,19.0,8.3,2,3,2026-11-12
+Select,Houston Texans,3,3,3.0,3.5,4.0,8.0,12.0,6.3,2,3,2026-11-12
+Select,Indianapolis Colts,3,3,3.0,3.5,4.0,12.4,20.8,9.3,2,3,2026-11-12
+Select,Jacksonville Jaguars,3,3,4.0,4.5,5.0,9.5,14.0,7.7,2,3,2026-11-12
+Select,Kansas City Chiefs,3,3,4.0,6.0,8.0,36.0,64.0,25.3,2,3,2026-11-12
+Select,Las Vegas Raiders,3,3,6.0,7.0,8.0,55.6,103.2,39.1,2,3,2026-11-12
+Select,Los Angeles Chargers,3,3,3.0,3.5,4.0,12.0,20.0,9.0,2,3,2026-11-12
+Select,Los Angeles Rams,3,3,3.0,4.0,5.0,30.5,56.0,21.3,2,3,2026-11-12
+Select,Miami Dolphins,3,3,1.0,2.0,3.0,18.1,33.3,12.4,2,3,2026-11-12
+Select,Minnesota Vikings,3,3,3.0,4.0,5.0,12.0,19.0,9.0,2,3,2026-11-12
+Select,New England Patriots,3,3,5.0,5.0,5.0,34.5,64.0,24.7,2,3,2026-11-12
+Select,New Orleans Saints,3,3,3.0,3.5,4.0,10.5,17.0,8.0,2,3,2026-11-12
+Select,New York Giants,3,3,8.0,10.5,13.0,24.0,35.0,18.7,2,3,2026-11-12
+Select,New York Jets,3,3,2.0,2.5,3.0,20.7,38.4,14.5,2,3,2026-11-12
+Select,Philadelphia Eagles,3,3,3.0,3.0,3.0,19.0,35.0,13.7,2,3,2026-11-12
+Select,Pittsburgh Steelers,3,3,3.0,3.5,4.0,22.0,40.0,15.7,2,3,2026-11-12
+Select,San Francisco 49ers,3,3,1.0,3.5,6.0,24.0,42.0,16.3,2,3,2026-11-12
+Select,Seattle Seahawks,3,3,2.0,4.5,7.0,18.3,29.6,12.9,2,3,2026-11-12
+Select,Tampa Bay Buccaneers,3,3,1.0,1.5,2.0,15.4,28.8,10.6,2,3,2026-11-12
+Select,Tennessee Titans,3,3,3.0,4.5,6.0,23.4,40.8,16.6,2,3,2026-11-12
+Select,Washington Commanders,3,3,2.0,4.0,6.0,20.2,34.4,14.1,2,3,2026-11-12
+Signature Class,Arizona Cardinals,4,4,2.0,4.2,6.5,13.2,29.0,11.0,0,4,2026-10-02
+Signature Class,Atlanta Falcons,4,4,2.0,6.9,9.8,14.8,26.0,11.9,0,4,2026-10-02
+Signature Class,Baltimore Ravens,4,4,4.0,10.6,14.9,25.0,49.0,20.7,0,4,2026-10-02
+Signature Class,Buffalo Bills,4,4,3.0,17.2,22.5,31.1,55.2,25.8,0,4,2026-10-02
+Signature Class,Carolina Panthers,4,4,3.0,15.0,22.0,31.0,49.0,24.0,0,4,2026-10-02
+Signature Class,Chicago Bears,4,4,4.0,15.4,29.2,47.2,71.0,33.4,0,4,2026-10-02
+Signature Class,Cincinnati Bengals,4,4,3.0,17.2,28.0,42.8,69.0,32.0,0,4,2026-10-02
+Signature Class,Cleveland Browns,4,4,3.0,22.4,28.9,39.0,69.0,32.5,0,4,2026-10-02
+Signature Class,Dallas Cowboys,3,3,3.0,9.1,15.2,17.2,19.2,12.5,0,3,2026-10-02
+Signature Class,Denver Broncos,3,3,2.0,13.0,24.0,29.0,34.0,20.0,0,3,2026-10-02
+Signature Class,Detroit Lions,4,4,3.0,10.3,16.4,22.8,31.2,16.7,0,4,2026-10-02
+Signature Class,Green Bay Packers,4,4,3.0,14.8,20.4,28.3,47.2,22.7,0,4,2026-10-02
+Signature Class,Houston Texans,4,4,2.0,8.4,12.8,18.8,30.0,14.4,0,4,2026-10-02
+Signature Class,Indianapolis Colts,4,4,4.0,9.2,15.5,23.8,35.0,17.5,0,4,2026-10-02
+Signature Class,Jacksonville Jaguars,4,4,5.0,12.6,17.6,26.0,44.0,21.1,0,4,2026-10-02
+Signature Class,Kansas City Chiefs,4,4,11.0,23.8,30.0,46.2,89.0,40.0,0,4,2026-10-02
+Signature Class,Las Vegas Raiders,4,4,7.0,20.5,32.5,48.8,75.0,36.8,0,4,2026-10-02
+Signature Class,Los Angeles Chargers,4,4,5.0,9.5,13.0,19.5,33.1,16.0,0,4,2026-10-02
+Signature Class,Los Angeles Rams,4,4,3.0,8.6,14.8,24.0,39.0,17.9,0,4,2026-10-02
+Signature Class,Miami Dolphins,4,4,3.0,8.2,12.5,17.5,25.0,13.2,0,4,2026-10-02
+Signature Class,Minnesota Vikings,4,4,5.0,12.6,15.5,22.3,42.0,19.5,0,4,2026-10-02
+Signature Class,New England Patriots,4,4,9.0,28.0,43.1,59.5,82.0,44.3,0,4,2026-10-02
+Signature Class,New Orleans Saints,4,4,4.0,12.5,22.6,31.2,35.0,21.1,0,4,2026-10-02
+Signature Class,New York Giants,4,4,9.0,46.2,67.3,94.2,149.0,73.2,0,4,2026-10-02
+Signature Class,New York Jets,4,4,1.0,5.5,7.5,12.5,26.0,10.5,0,4,2026-10-02
+Signature Class,Philadelphia Eagles,3,3,4.0,11.2,18.5,19.4,20.4,14.3,0,3,2026-10-02
+Signature Class,Pittsburgh Steelers,4,4,3.0,9.8,15.0,23.2,39.0,18.0,0,4,2026-10-02
+Signature Class,San Francisco 49ers,4,4,7.0,15.0,18.4,29.1,59.0,25.7,0,4,2026-10-02
+Signature Class,Seattle Seahawks,4,4,7.0,13.0,16.1,22.8,40.0,19.8,0,4,2026-10-02
+Signature Class,Tampa Bay Buccaneers,3,3,4.0,15.5,27.0,36.0,45.0,25.3,0,3,2026-10-02
+Signature Class,Tennessee Titans,4,4,7.0,32.5,41.3,53.5,89.0,44.7,0,4,2026-10-02
+Signature Class,Washington Commanders,3,3,4.0,12.0,20.0,24.4,28.9,17.6,0,3,2026-10-02
