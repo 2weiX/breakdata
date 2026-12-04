@@ -1,2 +1,5 @@
 spot,price,state,buyer
-#1,1,OPEN,
+"Los Angeles Chargers, KENTUCKY",6,SOLD,hey_eh_ron
+"Las Vegas Raiders, VIRGINIA, WEST VIRGINIA",8,SOLD,hey_eh_ron
+#3,6,SOLD,hey_eh_ron
+#4,1,OPEN,

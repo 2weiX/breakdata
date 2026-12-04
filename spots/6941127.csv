@@ -2,7 +2,7 @@ spot,price,state,buyer
 Arizona Cardinals,56,OPEN,
 Atlanta Falcons,19,OPEN,
 Baltimore Ravens,33,OPEN,
-Buffalo Bills,46,OPEN,
+Buffalo Bills,40,SOLD,deusmaximus
 Carolina Panthers,22,OPEN,
 Chicago Bears,74,OPEN,
 Cincinnati Bengals,22,OPEN,
@@ -21,7 +21,7 @@ Los Angeles Rams,83,OPEN,
 Miami Dolphins,26,OPEN,
 Minnesota Vikings,22,OPEN,
 New England Patriots,83,OPEN,
-New Orleans Saints,41,OPEN,
+New Orleans Saints,34.85,SOLD,deusmaximus
 New York Giants,56,OPEN,
 New York Jets,41,OPEN,
 Philadelphia Eagles,46,OPEN,

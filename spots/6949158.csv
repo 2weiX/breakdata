@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+San Francisco 49ers,86,SOLD,pruffolo
+Detroit Lions,92,SOLD,brian7184
+Kansas City Chiefs,92,SOLD,hot_dog_breaks
+Denver Broncos,59,SOLD,bigglezworth
+Washington Commanders,77,SOLD,gatesmarke
+Los Angeles Rams,83,SOLD,gatesmarke
+Houston Texans,70,SOLD,6capper
+Los Angeles Chargers,65,SOLD,6capper
+MISC,75,SOLD,zskconan
+Dallas Cowboys,78,SOLD,zskconan
+Green Bay Packers,62,SOLD,6capper
+#12,53,SOLD,pruffolo
+#13,78,SOLD,pruffolo
+Chicago Bears,70,SOLD,6capper
+Minnesota Vikings,59,SOLD,pruffolo
+Cleveland Browns,78,SOLD,bigrips420
+New York Giants,62,SOLD,6capper
+Baltimore Ravens,66,SOLD,bigglezworth
+#19,91,SOLD,lasoju
+#20,66,SOLD,lasoju
+Buffalo Bills,71,SOLD,6capper
+Pittsburgh Steelers,115,SOLD,golfer4444
+New England Patriots,113,SOLD,golfer4444
+#24,80,SOLD,golfer4444
+Philadelphia Eagles,60,SOLD,6capper
+Jacksonville Jaguars,63,SOLD,lasoju
+Cincinnati Bengals,63,SOLD,6capper
+New York Jets,1,SOLD,6capper
+#29,50,SOLD,6capper
+#30,135,SOLD,6capper
+New Orleans Saints,40,SOLD,hyperpullz
+Atlanta Falcons,40,SOLD,hyperpullz
+#33,38,SOLD,gatesmarke
+Tampa Bay Buccaneers,38,SOLD,gatesmarke
+Miami Dolphins,20,SOLD,hyperpullz
+Las Vegas Raiders,16,SOLD,bsbs95055
+Seattle Seahawks,16,SOLD,zak911
+Tennessee Titans,11,SOLD,hyperpullz
+Carolina Panthers,14,SOLD,pruffolo
+"Arizona Cardinals, Indianapolis Colts",14,SOLD,hyperpullz
