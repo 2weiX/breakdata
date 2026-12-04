@@ -1,32 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,79,OPEN,
 Atlanta Falcons,8,SOLD,gmuns96
-Baltimore Ravens,34,OPEN,
-Buffalo Bills,70,OPEN,
-Carolina Panthers,29,OPEN,
-Chicago Bears,70,OPEN,
+Baltimore Ravens,25,SOLD,jasonhenze469
+Carolina Panthers,11,SOLD,jasonhenze469
 Cincinnati Bengals,45,SOLD,gmuns96
-Cleveland Browns,55,OPEN,
 Dallas Cowboys,48,SOLD,unclemesse
 Denver Broncos,36,SOLD,beanius
-Detroit Lions,45,OPEN,
-Green Bay Packers,39,OPEN,
-Houston Texans,40,OPEN,
-Indianapolis Colts,35,OPEN,
-Jacksonville Jaguars,45,OPEN,
-Las Vegas Raiders,250,OPEN,
+Detroit Lions,31,SOLD,unclemesse
+Green Bay Packers,28,SOLD,jasonhenze469
+Indianapolis Colts,2,SOLD,kippo1800
+Jacksonville Jaguars,21,SOLD,emilmuzz
 Los Angeles Chargers,17,SOLD,stellzzz
-Los Angeles Rams,70,OPEN,
-Miami Dolphins,35,OPEN,
-Minnesota Vikings,35,OPEN,
-New England Patriots,90,OPEN,
-New Orleans Saints,50,OPEN,
-New York Giants,70,OPEN,
-New York Jets,50,OPEN,
-Philadelphia Eagles,50,OPEN,
-Pittsburgh Steelers,45,OPEN,
-San Francisco 49ers,65,OPEN,
+Miami Dolphins,13,SOLD,unclemesse
+Minnesota Vikings,11,SOLD,weasel7
+New England Patriots,32,SOLD,willdic
+New York Jets,18,SOLD,arstinice
+San Francisco 49ers,43,SOLD,arichtradingcards
 Seattle Seahawks,44,SOLD,unclemesse
-Tennessee Titans,80,OPEN,
-Washington Commanders,60,OPEN,
+Washington Commanders,26,SOLD,arichtradingcards
 Chiefs + Bucs,85,SOLD,j3z
+Cardinals +Titans,100,SOLD,arichtradingcards
+Bears +Saints,80,SOLD,waxslay
+Eagles + Steelers ,60,SOLD,weasel7
+Browns + Giants,80,SOLD,weasel7
+Bills + Texans,70,SOLD,emilmuzz
+Raiders + Rams,190,SOLD,arichtradingcards

@@ -1,34 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-CHASER 8,,OPEN,
-Atlanta Falcons,,OPEN,
-CHASER 4,,OPEN,
-Carolina Panthers,,OPEN,
-CHASER 6,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-CHASER 2,,OPEN,
-Detroit Lions,,OPEN,
-Houston Texans,,OPEN,
-CHASER 9,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 3,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-CHASER 5,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 1,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-CHASER 7,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Tennessee Titans,,OPEN,
-CHASER 10,,OPEN,
+Arizona Cardinals,30,SOLD,eyecrush
+CHASER 8,31,SOLD,eyecrush
+Atlanta Falcons,15,SOLD,jrobbindabank
+CHASER 4,21,SOLD,eyecrush
+Carolina Panthers,26,SOLD,eyecrush
+CHASER 6,26,SOLD,eyecrush
+Cincinnati Bengals,19,SOLD,eyecrush
+Cleveland Browns,19,SOLD,whens_the_giveaway
+Dallas Cowboys,13,SOLD,eyecrush
+CHASER 2,12,SOLD,swiggynix615
+Detroit Lions,25,SOLD,eyecrush
+CHASER 9,26,SOLD,whens_the_giveaway
+Jacksonville Jaguars,21,SOLD,waterview9320
+Kansas City Chiefs,26,SOLD,chrdau55814
+CHASER 3,20,SOLD,eyecrush
+Los Angeles Chargers,26,SOLD,chrdau55814
+Los Angeles Rams,15,SOLD,swiggynix615
+Miami Dolphins,18,SOLD,waterview9320
+Minnesota Vikings,16,SOLD,waterview9320
+CHASER 5,21,SOLD,swiggynix615
+New Orleans Saints,27,SOLD,eyecrush
+CHASER 1,26,SOLD,waterview9320
+Philadelphia Eagles,17,SOLD,waterview9320
+CHASER 7,19,SOLD,jrobbindabank
+San Francisco 49ers,27,SOLD,eyecrush
+Seattle Seahawks,14,SOLD,whens_the_giveaway
+Tampa Bay Buccaneers,19,SOLD,eyecrush
+Tennessee Titans,24,SOLD,waterview9320
+CHASER 10,26,SOLD,chrdau55814
+"Houston Texans, Indianapolis Colts, New York Jets, Pittsburgh Steelers",8,SOLD,eyecrush

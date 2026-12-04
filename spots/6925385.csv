@@ -1,40 +1,70 @@
 spot,price,state,buyer
-Chaser 1🔥,,OPEN,
-Chaser 2🔥,,OPEN,
-Chaser 3🔥,,OPEN,
-Chaser 4🔥,,OPEN,
-Chaser 5🔥,,OPEN,
-Chaser 6🔥,,OPEN,
-Chaser 7🔥,,OPEN,
-Chaser 8🔥,,OPEN,
-Chaser 9🔥,,OPEN,
-Chaser 10🔥,,OPEN,
-Chaser 11🔥,,OPEN,
-Chaser 12🔥,,OPEN,
-Chaser 13🔥,,OPEN,
-CARDINALS,,OPEN,
-FALCONS,,OPEN,
-RAVENS,,OPEN,
-BEARS,,OPEN,
-BRONCOS,,OPEN,
-LIONS,,OPEN,
-PACKERS,,OPEN,
-TEXANS,,OPEN,
-COLTS,,OPEN,
-CHIEFS,,OPEN,
-RAMS,,OPEN,
-DOLPHINS,,OPEN,
-VIKINGS,,OPEN,
-SAINTS,,OPEN,
-JETS,,OPEN,
-STEELERS,,OPEN,
-TITANS,,OPEN,
-COMMANDERS,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-ACC,,OPEN,
-BIG 10,,OPEN,
-INDEPENDENT,,OPEN,
-BIG SKY,,OPEN,
-HIGH SCHOOL,,OPEN,
-SANTA / SNOWMAN,,OPEN,
+Chaser 1🔥,17,SOLD,dk_28
+Chaser 2🔥,16,SOLD,dk_28
+Chaser 3🔥,18,SOLD,dk_28
+Chaser 4🔥,20,SOLD,jerlar43951
+Chaser 5🔥,8,SOLD,dk_28
+Chaser 6🔥,9,SOLD,chadillac19802
+Chaser 7🔥,10,SOLD,bdeegs
+Chaser 8🔥,11,SOLD,bdeegs
+Chaser 9🔥,11,SOLD,bdeegs
+Chaser 10🔥,4,SOLD,jerlar43951
+Chaser 11🔥,7,SOLD,bdeegs
+Chaser 12🔥,14,SOLD,bdeegs
+Chaser 13🔥,12,SOLD,dk_28
+CARDINALS,5,SOLD,derekwhi00812
+FALCONS,1,SOLD,jerlar43951
+RAVENS,9,SOLD,igotabowner
+BEARS,5,SOLD,chadillac19802
+BRONCOS,6,SOLD,chadillac19802
+LIONS,3,SOLD,tank122
+PACKERS,4,SOLD,chadillac19802
+TEXANS,6,SOLD,peezy44
+COLTS,4,SOLD,chadillac19802
+CHIEFS,10,SOLD,peezy44
+RAMS,4,SOLD,chadillac19802
+DOLPHINS,1,SOLD,chadillac19802
+VIKINGS,9,SOLD,bdeegs
+SAINTS,11,SOLD,bradylyn
+JETS,11,SOLD,chadillac19802
+STEELERS,1,SOLD,chadillac19802
+TITANS,5,SOLD,chadillac19802
+COMMANDERS,38,SOLD,dcoco11
+SEC,8,SOLD,jerlar43951
+BIG 12,13,SOLD,dk_28
+ACC,11,SOLD,chadillac19802
+BIG 10,4,SOLD,chadillac19802
+INDEPENDENT,6,SOLD,igotabowner
+BIG SKY,6,SOLD,peezy44
+HIGH SCHOOL,5,SOLD,peezy44
+SANTA / SNOWMAN,11,SOLD,bradylyn
+#5,6,SOLD,tank122
+#6,3,SOLD,dk_28
+#7,15,SOLD,dk_28
+#9,15,SOLD,jerlar43951
+#11,16,SOLD,jerlar43951
+#15,12,SOLD,jerlar43951
+#16,13,SOLD,bdeegs
+#17,14,SOLD,bdeegs
+#19,3,SOLD,jerlar43951
+#21,9,SOLD,jerlar43951
+#22,10,SOLD,bdeegs
+#24,9,SOLD,jerlar43951
+#26,10,SOLD,tank122
+#29,10,SOLD,bdeegs
+#30,10,SOLD,bdeegs
+#31,10,SOLD,bdeegs
+#33,3,SOLD,tank122
+#34,6,SOLD,bdeegs
+#35,3,SOLD,tank122
+#37,8,SOLD,chadillac19802
+#38,8,SOLD,chadillac19802
+#39,8,SOLD,chadillac19802
+#40,9,SOLD,bdeegs
+#43,5,SOLD,chadillac19802
+#48,5,SOLD,chadillac19802
+#50,4,SOLD,chadillac19802
+#53,4,SOLD,chadillac19802
+#55,4,SOLD,chadillac19802
+#57,4,SOLD,chadillac19802
+#59,4,SOLD,chadillac19802

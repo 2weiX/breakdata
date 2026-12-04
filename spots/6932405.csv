@@ -1,7 +1,7 @@
 spot,price,state,buyer
-#1,9,OPEN,
+#1,80,SOLD,jackiedaytona0605
 #2,9,OPEN,
-#3,9,OPEN,
+#3,9,SOLD,h2oboy99
 #4,9,SOLD,queen_cards
 #5,9,OPEN,
 #6,9,SOLD,jackiedaytona0605
@@ -20,7 +20,7 @@ spot,price,state,buyer
 #21,9,OPEN,
 #22,9,OPEN,
 #23,9,SOLD,jackiedaytona0605
-#24,9,OPEN,
+#24,9,SOLD,h2oboy99
 #25,9,OPEN,
 #26,9,OPEN,
 #27,9,OPEN,

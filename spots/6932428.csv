@@ -1,15 +1,13 @@
 spot,price,state,buyer
 Buffalo Bills,28,SOLD,uksammo
-Chicago Bears,35,OPEN,
 Cincinnati Bengals,25,OPEN,
-Cleveland Browns,35,OPEN,
 Dallas Cowboys,30,OPEN,
 Denver Broncos,28,OPEN,
-Green Bay Packers,11,OPEN,
-Houston Texans,11,OPEN,
+Green Bay Packers,8.8,SOLD,doosar
+Houston Texans,11,SOLD,doosar
 Indianapolis Colts,16,OPEN,
 Jacksonville Jaguars,18,OPEN,
-Las Vegas Raiders,60,OPEN,
+Las Vegas Raiders,45,SOLD,whiterosesportscards
 Los Angeles Chargers,15,OPEN,
 Minnesota Vikings,13,SOLD,jasperbhamra
 New England Patriots,30,SOLD,hf_south_west
@@ -19,3 +17,5 @@ Pittsburgh Steelers,25,OPEN,
 Seattle Seahawks,20,OPEN,
 Tampa Bay Buccaneers,32,OPEN,
 Washington Commanders,25,OPEN,
+Chicago Bears ,25,SOLD,huddlebreakz
+Cleveland Browns ,35,OPEN,

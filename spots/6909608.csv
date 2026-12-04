@@ -2,13 +2,12 @@ spot,price,state,buyer
 Arizona Cardinals,70,OPEN,
 Atlanta Falcons,30,OPEN,
 Baltimore Ravens,40,OPEN,
-Carolina Panthers,30,OPEN,
+Carolina Panthers,27,SOLD,big_zs_cards
 Chicago Bears,40,SOLD,abearsfan23
 Cincinnati Bengals,55,OPEN,
 Cleveland Browns,40,OPEN,
-Dallas Cowboys,40,OPEN,
 Detroit Lions,35,OPEN,
-Green Bay Packers,40,OPEN,
+Green Bay Packers,36,SOLD,big_zs_cards
 Indianapolis Colts,25,OPEN,
 Jacksonville Jaguars,30,OPEN,
 Kansas City Chiefs,65,OPEN,
@@ -31,19 +30,15 @@ California,20,OPEN,
 "Clemson, TCU",20,OPEN,
 Indiana,20,OPEN,
 Miami,30,OPEN,
-Michigan,20,OPEN,
+Michigan,18,SOLD,big_zs_cards
 Mississippi State,25,OPEN,
-Notre Dame,35,OPEN,
-Oklahoma,15,OPEN,
 Ole Miss,20,OPEN,
 SEC & ACC All Remaining Colleges,40,OPEN,
 "All Remaining Colleges (No SEC, ACC, Big 10)",30,OPEN,
 South Carolina,20,OPEN,
-Texas,40,OPEN,
 Texas A&M,20,OPEN,
 USC,25,OPEN,
 Washington,20,OPEN,
-Georgia,15,OPEN,
 Florida / FSU,20,OPEN,
 Houston Texans & Alabama,30,SOLD,johnnythebarber77
 Las Vegas Raiders & Buffalo Bills,105,SOLD,johnnythebarber77
@@ -51,3 +46,5 @@ Minnesota Vikings,15,SOLD,ryebread7801
 New England Patriots,35,SOLD,ryebread7801
 Tennessee Titans,35,OPEN,
 Oklahoma State,16,SOLD,postman_515
+Dallas  & Texas Longhorns,50,SOLD,johnnythebarber77
+"Notre Dame, Oklahoma & Georgia",50,SOLD,johnnythebarber77

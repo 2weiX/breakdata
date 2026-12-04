@@ -1,33 +1,31 @@
 spot,price,state,buyer
 Arizona Cardinals,28,SOLD,toopiar
-Atlanta Falcons,15,OPEN,
-Baltimore Ravens,20,OPEN,
-Buffalo Bills,42,OPEN,
+Baltimore Ravens,16,SOLD,toopiar
 Carolina Panthers,16,SOLD,bigfuncards
-Chicago Bears,30,OPEN,
-Cincinnati Bengals,40,OPEN,
-Cleveland Browns,25,OPEN,
+Chicago Bears,29.1,SOLD,toopiar
+Cincinnati Bengals,28,SOLD,iowahawks12
+Cleveland Browns,17.5,SOLD,ohioseth
 Dallas Cowboys,25,SOLD,elitecardshq
-Denver Broncos,20,OPEN,
-Detroit Lions,32,OPEN,
-Green Bay Packers,20,OPEN,
-Houston Texans,16,OPEN,
-Indianapolis Colts,15,OPEN,
-Jacksonville Jaguars,30,OPEN,
-Kansas City Chiefs,45,OPEN,
+Denver Broncos,20,SOLD,toopiar
+Detroit Lions,32,SOLD,s3xyparts
+Green Bay Packers,16,SOLD,bad_dadvice_cards
+Houston Texans,16,SOLD,beasleybunch91
+Indianapolis Colts,15,SOLD,jimmydil
+Jacksonville Jaguars,16,SOLD,bad_dadvice_robo
+Kansas City Chiefs,30,SOLD,toopiar
 Las Vegas Raiders,55,SOLD,bigfuncards
-Los Angeles Chargers,15,OPEN,
-Los Angeles Rams,36,OPEN,
-Miami Dolphins,15,OPEN,
+Los Angeles Chargers,12,SOLD,bad_dadvice_cards
+Los Angeles Rams,28.8,SOLD,toopiar
+Miami Dolphins,12,SOLD,bad_dadvice_cards
 Minnesota Vikings,16,SOLD,carvercardcollector
-New England Patriots,50,OPEN,
-New Orleans Saints,25,OPEN,
-New York Giants,25,OPEN,
-New York Jets,20,OPEN,
-Philadelphia Eagles,20,OPEN,
-Pittsburgh Steelers,20,OPEN,
-San Francisco 49ers,38,OPEN,
-Seattle Seahawks,30,OPEN,
-Tampa Bay Buccaneers,32,OPEN,
-Tennessee Titans,30,OPEN,
-Washington Commanders,20,OPEN,
+New Orleans Saints,25,SOLD,sasquatch__rips
+New York Giants,25,SOLD,kingskards_
+Philadelphia Eagles,16,SOLD,bad_dadvice_robo
+Pittsburgh Steelers,18,SOLD,bigfuncards
+San Francisco 49ers,38,SOLD,toopiar
+Seattle Seahawks,30,SOLD,jimmydil
+Tampa Bay Buccaneers,32,SOLD,toopiar
+Tennessee Titans,22,SOLD,toopiar
+Washington Commanders,20,SOLD,jimmydil
+New England Patriots + BILLS,85,SOLD,515_cards_collectibles
+New York Jets / FALCONS,20,SOLD,bigfuncards

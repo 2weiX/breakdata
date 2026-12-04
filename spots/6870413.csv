@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Atlanta Falcons,26,OPEN,
 Baltimore Ravens,28,SOLD,rimrap
-Buffalo Bills,26,SOLD,jakkg
 Carolina Panthers,24,OPEN,
 Chicago Bears,30,OPEN,
 Cincinnati Bengals,17,SOLD,chrispott10
@@ -12,7 +11,6 @@ Green Bay Packers,36,OPEN,
 Houston Texans,16,OPEN,
 Indianapolis Colts,36,OPEN,
 Jacksonville Jaguars,16,OPEN,
-Kansas City Chiefs,14.4,SOLD,wazzawarhamog
 Las Vegas Raiders,28,OPEN,
 Los Angeles Chargers,34,OPEN,
 Minnesota Vikings,36,OPEN,
@@ -42,3 +40,4 @@ NIL Texas A&M Aggies,24,OPEN,
 NIL USC Trojans,40,OPEN,
 NIL All Other Schools A–M + High School,48,OPEN,
 NIL All Other Schools N–Z,48,OPEN,
+#16,14.4,SOLD,wazzawarhamog

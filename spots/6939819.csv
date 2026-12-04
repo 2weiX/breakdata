@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,4,OPEN,
-Atlanta Falcons,2,OPEN,
-Baltimore Ravens,3,OPEN,
-Buffalo Bills,5,OPEN,
-Carolina Panthers,2,OPEN,
-Chicago Bears,5,OPEN,
-Cincinnati Bengals,3,OPEN,
+Arizona Cardinals,2.5,SOLD,rglt28
+Atlanta Falcons,2,SOLD,sven984
+Baltimore Ravens,3,SOLD,bajingo
+Buffalo Bills,4.5,SOLD,bajingo
+Carolina Panthers,1,SOLD,aquaorangecollector_1
+Chicago Bears,4,SOLD,schuetzim79
+Cincinnati Bengals,3,SOLD,schuetzim79
 Cleveland Browns,2.7,SOLD,maurices5
-Dallas Cowboys,4,OPEN,
-Denver Broncos,3,OPEN,
-Detroit Lions,3,OPEN,
+Dallas Cowboys,3,SOLD,sven984
+Denver Broncos,3,SOLD,schuetzim79
+Detroit Lions,3,SOLD,bajingo
 Green Bay Packers,2.5,SOLD,maverick2281
-Houston Texans,2,OPEN,
-Indianapolis Colts,3,OPEN,
-Jacksonville Jaguars,3,OPEN,
+Houston Texans,2,SOLD,vlogbyaaron
+Indianapolis Colts,1,SOLD,rglt28
+Jacksonville Jaguars,3,SOLD,bajingo
 Kansas City Chiefs,4.5,SOLD,maverick2281
 Las Vegas Raiders,7,SOLD,maverick2281
-Los Angeles Chargers,3,OPEN,
+Los Angeles Chargers,3,SOLD,vlogbyaaron
 Los Angeles Rams,4.5,SOLD,maverick2281
 Miami Dolphins,3,SOLD,aquaorangecollector_1
-Minnesota Vikings,3,OPEN,
+Minnesota Vikings,3,SOLD,sven984
 New England Patriots,4.5,SOLD,aquaorangecollector_1
-New Orleans Saints,3,OPEN,
+New Orleans Saints,2,SOLD,maverick2281
 New York Giants,3,SOLD,maurices5
-New York Jets,3,OPEN,
-Philadelphia Eagles,3,OPEN,
-Pittsburgh Steelers,3,OPEN,
+New York Jets,2,SOLD,rglt28
+Philadelphia Eagles,3,SOLD,bajingo
+Pittsburgh Steelers,3,SOLD,vlogbyaaron
 San Francisco 49ers,4.3,SOLD,maverick2281
 Seattle Seahawks,2.7,SOLD,maverick2281
 Tampa Bay Buccaneers,3,SOLD,aquaorangecollector_1
-Tennessee Titans,3,OPEN,
-Washington Commanders,3,OPEN,
+Tennessee Titans,2,SOLD,maverick2281
+Washington Commanders,1,SOLD,aquaorangecollector_1

@@ -1,40 +1,90 @@
 spot,price,state,buyer
-Chaser 1🔥,,OPEN,
-Chaser 2🔥,,OPEN,
-Chaser 3🔥,,OPEN,
-Chaser 4🔥,,OPEN,
-Chaser 5🔥,,OPEN,
-Chaser 6🔥,,OPEN,
-Chaser 7🔥,,OPEN,
-Chaser 8🔥,,OPEN,
-Chaser 9🔥,,OPEN,
-Chaser 10🔥,,OPEN,
-Chaser 11🔥,,OPEN,
-Chaser 12🔥,,OPEN,
-Chaser 13🔥,,OPEN,
-CARDINALS,,OPEN,
-FALCONS,,OPEN,
-RAVENS,,OPEN,
-BEARS,,OPEN,
-BRONCOS,,OPEN,
-LIONS,,OPEN,
-PACKERS,,OPEN,
-TEXANS,,OPEN,
-COLTS,,OPEN,
-CHIEFS,,OPEN,
-RAMS,,OPEN,
-DOLPHINS,,OPEN,
-VIKINGS,,OPEN,
-SAINTS,,OPEN,
-JETS,,OPEN,
-STEELERS,,OPEN,
-TITANS,,OPEN,
-COMMANDERS,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-ACC,,OPEN,
-BIG 10,,OPEN,
-INDEPENDENT,,OPEN,
-BIG SKY,,OPEN,
-HIGH SCHOOL,,OPEN,
-SANTA / SNOWMAN,,OPEN,
+Chaser 1🔥,11,SOLD,cpakman918
+Chaser 2🔥,13,SOLD,cpakman918
+Chaser 3🔥,7,SOLD,bdeegs
+Chaser 4🔥,14,SOLD,kxc9630
+Chaser 5🔥,14,SOLD,cpakman918
+Chaser 6🔥,11,SOLD,dk_28
+Chaser 7🔥,12,SOLD,benny_wayne
+Chaser 8🔥,17,SOLD,dk_28
+Chaser 9🔥,13,SOLD,kxc9630
+Chaser 10🔥,14,SOLD,dk_28
+Chaser 11🔥,25,SOLD,cpakman918
+Chaser 12🔥,13,SOLD,kxc9630
+Chaser 13🔥,16,SOLD,benny_wayne
+CARDINALS,6,SOLD,mccloudcards
+FALCONS,7,SOLD,ghost_of_clam
+RAVENS,15,SOLD,bdeegs
+BEARS,6,SOLD,mccloudcards
+BRONCOS,11,SOLD,cudamike426
+LIONS,11,SOLD,benny_wayne
+PACKERS,21,SOLD,motownthundercrack
+TEXANS,10,SOLD,cpakman918
+COLTS,7,SOLD,ghost_of_clam
+CHIEFS,5,SOLD,mkhali
+RAMS,7,SOLD,cudamike426
+DOLPHINS,7,SOLD,kxc9630
+VIKINGS,14,SOLD,ghost_of_clam
+SAINTS,4,SOLD,benny_wayne
+JETS,4,SOLD,ghost_of_clam
+STEELERS,6,SOLD,mkhali
+TITANS,4,SOLD,derekwhi00812
+COMMANDERS,13,SOLD,tmurr555
+SEC,14,SOLD,ghost_of_clam
+BIG 12,37,SOLD,benny_wayne
+ACC,5,SOLD,ghost_of_clam
+BIG 10,6,SOLD,cpakman918
+INDEPENDENT,6,SOLD,mkhali
+BIG SKY,10,SOLD,benny_wayne
+HIGH SCHOOL,10,SOLD,tidzack
+SANTA / SNOWMAN,9,SOLD,mccloudcards
+#2,2,SOLD,dk_28
+#6,11,SOLD,dk_28
+#7,18,SOLD,dk_28
+#8,15,SOLD,cpakman918
+#11,17,SOLD,cpakman918
+#12,16,SOLD,cpakman918
+#13,16,SOLD,dk_28
+#15,18,SOLD,kxc9630
+#16,18,SOLD,cpakman918
+#17,15,SOLD,cpakman918
+#18,13,SOLD,cpakman918
+#20,15,SOLD,kxc9630
+#22,15,SOLD,benny_wayne
+#23,13,SOLD,cpakman918
+#24,13,SOLD,benny_wayne
+#25,12,SOLD,cpakman918
+#26,13,SOLD,benny_wayne
+#29,14,SOLD,benny_wayne
+#31,9,SOLD,cpakman918
+#32,10,SOLD,cpakman918
+#33,10,SOLD,cpakman918
+#34,1,SOLD,cpakman918
+#35,13,SOLD,cpakman918
+#36,12,SOLD,benny_wayne
+#37,10,SOLD,cpakman918
+#38,12,SOLD,benny_wayne
+#39,11,SOLD,cpakman918
+#40,15,SOLD,tidzack
+#41,19,SOLD,tidzack
+#42,21,SOLD,benny_wayne
+#43,20,SOLD,tidzack
+#44,15,SOLD,tidzack
+#45,15,SOLD,tidzack
+#46,13,SOLD,tidzack
+#47,15,SOLD,cpakman918
+#48,13,SOLD,tidzack
+#49,17,SOLD,ghost_of_clam
+#50,15,SOLD,ghost_of_clam
+#51,11,SOLD,ghost_of_clam
+#52,14,SOLD,tidzack
+#53,10.8,SOLD,benny_wayne
+#55,14,SOLD,benny_wayne
+#56,14,SOLD,bdeegs
+#57,14,SOLD,ghost_of_clam
+#59,11,SOLD,bdeegs
+#65,6,SOLD,kxc9630
+#67,11,SOLD,benny_wayne
+#71,10,SOLD,cudamike426
+#72,8,SOLD,cudamike426
+#75,7,SOLD,kxc9630

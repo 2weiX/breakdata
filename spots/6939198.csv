@@ -1,14 +1,12 @@
 spot,price,state,buyer
-Arizona Cardinals,2500,OPEN,
+Arizona Cardinals,2500,SOLD,grishane
 Dallas Cowboys,365,SOLD,bk_cardcollection
-Kansas City Chiefs,2200,OPEN,
-Las Vegas Raiders,3500,OPEN,
-Los Angeles Rams,1900,OPEN,
-New Orleans Saints,750,OPEN,
+Kansas City Chiefs,2200,SOLD,grishane
+Las Vegas Raiders,3500,SOLD,grishane
+Los Angeles Rams,1900,SOLD,grishane
 New York Giants,850,SOLD,mcgdustin
-New York Jets,750,OPEN,
-Pittsburgh Steelers,1150,OPEN,
+Pittsburgh Steelers,1150,SOLD,grishane
 Seattle Seahawks,720,SOLD,jsnsbigtoe
-Tennessee Titans,1550,OPEN,
-Washington Commanders,850,OPEN,
-ACC,999,OPEN,
+Tennessee Titans,1550,SOLD,grishane
+Washington Commanders,850,SOLD,rippedripper13
+ACC,999,SOLD,grishane

@@ -1,0 +1,54 @@
+spot,price,state,buyer
+Arizona Cardinals,24,OPEN,
+Atlanta Falcons,12,OPEN,
+Baltimore Ravens,14,OPEN,
+Buffalo Bills,13.3,SOLD,brianlin51276
+Carolina Panthers,15,OPEN,
+Chicago Bears,26,OPEN,
+Cincinnati Bengals,19,OPEN,
+Cleveland Browns,17,OPEN,
+Dallas Cowboys,17,OPEN,
+Denver Broncos,15,OPEN,
+Detroit Lions,13.3,SOLD,brianlin51276
+Green Bay Packers,9,OPEN,
+Houston Texans,13,OPEN,
+Indianapolis Colts,12,OPEN,
+Jacksonville Jaguars,17,OPEN,
+Kansas City Chiefs,22,OPEN,
+Los Angeles Chargers,11,OPEN,
+Los Angeles Rams,24,OPEN,
+Miami Dolphins,7.7,SOLD,jdrudd2
+Minnesota Vikings,11,OPEN,
+New England Patriots,26,OPEN,
+New Orleans Saints,15,OPEN,
+New York Giants,20,OPEN,
+New York Jets,17,OPEN,
+Philadelphia Eagles,17,OPEN,
+Pittsburgh Steelers,10.5,SOLD,tjm293
+San Francisco 49ers,19,OPEN,
+Tampa Bay Buccaneers,22,OPEN,
+Tennessee Titans,20,OPEN,
+Washington Commanders,20,OPEN,
+Alabama,7,OPEN,
+BYU,13,OPEN,
+California,19,OPEN,
+Georgia,9,SOLD,vonphilster
+Indiana,11,OPEN,
+Miami,19,OPEN,
+Michigan,27,OPEN,
+Mississippi State,4,SOLD,mills285
+Notre Dame,22,OPEN,
+Oklahoma,7,OPEN,
+Oklahoma State,11,SOLD,mills285
+Ole Miss,7,OPEN,
+Oregon,7,OPEN,
+South Carolina,9,OPEN,
+Texas,25,SOLD,scrapironsports
+Texas A&M,7,OPEN,
+All Other ACC,20,OPEN,
+All Other B12,20,OPEN,
+All Other Big Ten,26,OPEN,
+All Other Schools,19,OPEN,
+All Other SEC,16.8,SOLD,brianlin51276
+All Pac12,11,OPEN,
+"scrapironsports bundle - Seattle, Las Vegas, UWashington, USC",72.5,SOLD,scrapironsports
