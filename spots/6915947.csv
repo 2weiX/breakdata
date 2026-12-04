@@ -1,12 +1,9 @@
 spot,price,state,buyer
-Arizona Cardinals,24,OPEN,
-Atlanta Falcons,12,OPEN,
 Baltimore Ravens,14,OPEN,
 Buffalo Bills,13.3,SOLD,brianlin51276
 Carolina Panthers,15,OPEN,
 Chicago Bears,26,OPEN,
 Cincinnati Bengals,19,OPEN,
-Cleveland Browns,17,OPEN,
 Dallas Cowboys,17,OPEN,
 Denver Broncos,15,OPEN,
 Detroit Lions,13.3,SOLD,brianlin51276
@@ -19,15 +16,12 @@ Minnesota Vikings,8.8,SOLD,rigbed300
 New England Patriots,26,OPEN,
 New Orleans Saints,10.5,SOLD,timelessbrandsofficial
 New York Giants,20,OPEN,
-New York Jets,17,OPEN,
-Philadelphia Eagles,17,OPEN,
 Pittsburgh Steelers,10.5,SOLD,tjm293
 San Francisco 49ers,19,OPEN,
 Tampa Bay Buccaneers,22,OPEN,
 Tennessee Titans,20,OPEN,
 Washington Commanders,20,OPEN,
 Alabama,5,SOLD,bulldozier47
-BYU,13,OPEN,
 California,19,OPEN,
 Georgia,9,SOLD,vonphilster
 Miami,19,OPEN,
@@ -52,3 +46,9 @@ Oregon - reduced price,5,OPEN,
 South Carolina - reduced price,7,OPEN,
 Texas A&M - reduced price,5,OPEN,
 All Pac12 - reduced price,9,OPEN,
+Arizona Cardinals - reduced price,20,OPEN,
+Atlanta Falcons - reduced price,9,OPEN,
+Cleveland Browns - reduced price,13,OPEN,
+New York Jets - reduced price,13,OPEN,
+Philadelphia Eagles - reduced price,13,OPEN,
+BYU - reduced price,10,OPEN,

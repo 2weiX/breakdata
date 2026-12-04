@@ -1,33 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,5,SOLD,dillow15
+Baltimore Ravens,2,SOLD,bigjoshua775
+Buffalo Bills,7,SOLD,dillow15
+Carolina Panthers,2,SOLD,jimsom
+Chicago Bears,1,SOLD,dillow15
+Cleveland Browns,4,SOLD,bigjoshua775
+Dallas Cowboys,3,SOLD,jimsom
+Detroit Lions,5,SOLD,turkturk808
+Houston Texans,4,SOLD,shaneox85
+Kansas City Chiefs,1,SOLD,shaneox85
+Las Vegas Raiders,5,SOLD,zink93
+Los Angeles Rams,6,SOLD,turkturk808
+Minnesota Vikings,2,SOLD,jimsom
+New England Patriots,5,SOLD,jimsom
+New Orleans Saints,4,SOLD,bigjoshua775
+New York Jets,1,SOLD,bigjoshua775
+Philadelphia Eagles,2,SOLD,jimsom
+Pittsburgh Steelers,4,SOLD,ro_dawg
+San Francisco 49ers,4,SOLD,bigjoshua775
+Seattle Seahawks,5,SOLD,turkturk808
+Tampa Bay Buccaneers,3,SOLD,bigjoshua775
+Tennessee Titans,5,SOLD,dillow15
+Washington Commanders,2,SOLD,bigjoshua775
+"Indianapolis Colts, Jacksonville Jaguars",7,SOLD,dillow15
+"Cincinnati Bengals, Denver Broncos",6,SOLD,fatquackers
+"Atlanta Falcons, Los Angeles Chargers",9,SOLD,amandagro71299
+"Green Bay Packers, New York Giants",14,SOLD,turkturk808

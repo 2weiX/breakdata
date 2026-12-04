@@ -1,33 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,4,SOLD,ro_dawg
+Atlanta Falcons,8,SOLD,nateboldt327
+Buffalo Bills,6,SOLD,ogbobbymac
+Carolina Panthers,5,SOLD,turkturk808
+Chicago Bears,2,SOLD,turkturk808
+Cincinnati Bengals,5,SOLD,ro_dawg
+Cleveland Browns,5,SOLD,turkturk808
+Denver Broncos,3,SOLD,turkturk808
+Detroit Lions,5,SOLD,ro_dawg
+Green Bay Packers,3,SOLD,sneezy98
+Houston Texans,4,SOLD,ro_dawg
+Indianapolis Colts,6,SOLD,nateboldt327
+Jacksonville Jaguars,5,SOLD,nateboldt327
+Los Angeles Chargers,6,SOLD,ogbobbymac
+Los Angeles Rams,1,SOLD,nateboldt327
+New Orleans Saints,5,SOLD,nateboldt327
+New York Jets,1,SOLD,nateboldt327
+Pittsburgh Steelers,1,SOLD,turkturk808
+San Francisco 49ers,6,SOLD,nateboldt327
+Tampa Bay Buccaneers,4,SOLD,turkturk808
+Washington Commanders,5,SOLD,turkturk808
+"Las Vegas Raiders, Minnesota Vikings",15,SOLD,brushgoblin
+"Baltimore Ravens, Tennessee Titans",10,SOLD,nateboldt327
+"New York Giants, Seattle Seahawks",7,SOLD,turkturk808
+"Dallas Cowboys, Philadelphia Eagles",1,SOLD,brushgoblin
+"Kansas City Chiefs, New England Patriots",3,SOLD,turkturk808

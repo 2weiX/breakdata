@@ -1,12 +1,14 @@
 spot,price,state,buyer
-AFC North,,OPEN,
-AFC East,,OPEN,
-AFC West,,OPEN,
-AFC South,,OPEN,
-NFC North,,OPEN,
-NFC East,,OPEN,
-NFC West,,OPEN,
-NFC South,,OPEN,
-1/1,,OPEN,
-MISC,,OPEN,
-Downtown/Uptown,,OPEN,
+AFC North,15,SOLD,fabjos
+AFC East,15,SOLD,beans365
+AFC West,15,SOLD,fabjos
+AFC South,15,SOLD,chinobili20
+NFC North,15,SOLD,thateffinguy42
+NFC East,15,SOLD,raywhite317
+NFC West,15,SOLD,thateffinguy42
+NFC South,15,SOLD,investtolose
+1/1,15,SOLD,beans365
+MISC,15,SOLD,beans365
+Downtown/Uptown,15,SOLD,thateffinguy42
+#10,15,SOLD,beans365
+#12,23,SOLD,danispen

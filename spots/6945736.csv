@@ -1,33 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,25,SOLD,tinicardpicks
+Atlanta Falcons,23,SOLD,tinicardpicks
+Baltimore Ravens,24,SOLD,passthefranks
+Buffalo Bills,27,SOLD,tinicardpicks
+Carolina Panthers,22,SOLD,akbigben81
+Chicago Bears,25,SOLD,mac941
+Cincinnati Bengals,38,SOLD,jamessoldier
+Cleveland Browns,29,SOLD,chef_jason1
+Dallas Cowboys,22,SOLD,tinicardpicks
+Denver Broncos,24,SOLD,jamessoldier
+Detroit Lions,28,SOLD,jvtugs
+Green Bay Packers,27,SOLD,akasuki
+Houston Texans,17,SOLD,connormackenz1e
+Indianapolis Colts,22,SOLD,tinicardpicks
+Jacksonville Jaguars,27,SOLD,shavski
+Kansas City Chiefs,36,SOLD,kjsando2
+Las Vegas Raiders,30,SOLD,akbigben81
+Los Angeles Chargers,39,SOLD,connormackenz1e
+Los Angeles Rams,22,SOLD,passthefranks
+Miami Dolphins,36,SOLD,kjsando2
+Minnesota Vikings,40,SOLD,tinicardpicks
+New England Patriots,26,SOLD,salomontinoco
+New Orleans Saints,28,SOLD,tinicardpicks
+New York Giants,26,SOLD,passthefranks
+New York Jets,27,SOLD,breakingbred
+Philadelphia Eagles,24,SOLD,passthefranks
+Pittsburgh Steelers,34,SOLD,tinicardpicks
+San Francisco 49ers,30,SOLD,jamessoldier
+Seattle Seahawks,24,SOLD,atb92
+Tampa Bay Buccaneers,13,SOLD,passthefranks
+Tennessee Titans,44,SOLD,atb92
+Washington Commanders,25,SOLD,atb92
+#3,31,SOLD,jamessoldier
+#5,30,SOLD,chef_jason1
+#14,27,SOLD,passthefranks
+#33,26,SOLD,tinicardpicks

@@ -1,56 +1,56 @@
 spot,price,state,buyer
-Alabama / NC State,,OPEN,
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-BYU / Kansas,,OPEN,
-Cal / TCU,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Clemson / Tennessee Vols,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Detroit Lions,,OPEN,
-Duke / Florida,,OPEN,
-Florida State / Kansas State,,OPEN,
-Georgia / Pitt,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indiana / Wisconsin,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Kentucky / Illinois,,OPEN,
-"Las Vegas Raiders, includes Oakland, LA and the Bo Jackson Royals dual",,OPEN,
-"Los Angeles Chargers, includes San Diego",,OPEN,
-"Los Angeles Rams, includes St. Louis",,OPEN,
-LSU / Washington Huskies,,OPEN,
-Miami (FL) / San Diego State,,OPEN,
-Miami Dolphins,,OPEN,
-Michigan / Rutgers,,OPEN,
-Minnesota Vikings,,OPEN,
-Missouri / Stanford,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Notre Dame / Hawaii,,OPEN,
-Oklahoma / Northwestern,,OPEN,
-Oklahoma State / SMU,,OPEN,
-Ole Miss / Montana State,,OPEN,
-Oregon / High School,,OPEN,
-Penn State / Arkansas,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-South Carolina / Houston Cougars,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-"Tennessee Titans, includes the Houston Oilers",,OPEN,
-Texas / Michigan State,,OPEN,
-Texas A&M / Virginia,,OPEN,
-Texas Tech / Nebraska,,OPEN,
-USC / North Carolina,,OPEN,
-Washington Commanders,,OPEN,
+Alabama / NC State,14,SOLD,blue_973
+Arizona Cardinals,13,SOLD,blue_973
+Atlanta Falcons,16,SOLD,blue_973
+Baltimore Ravens,13,SOLD,blue_973
+Buffalo Bills,6,SOLD,pulld
+BYU / Kansas,16,SOLD,blue_973
+Cal / TCU,15,SOLD,pulld
+Carolina Panthers,1,SOLD,blue_973
+Chicago Bears,10,SOLD,what_up_kid22
+Cincinnati Bengals,13,SOLD,blue_973
+Clemson / Tennessee Vols,14,SOLD,blue_973
+Cleveland Browns,13,SOLD,blue_973
+Dallas Cowboys,9,SOLD,pulld
+Detroit Lions,13,SOLD,pulld
+Duke / Florida,1,SOLD,blue_973
+Florida State / Kansas State,13,SOLD,blue_973
+Georgia / Pitt,6,SOLD,pulld
+Green Bay Packers,14,SOLD,blue_973
+Houston Texans,1,SOLD,blue_973
+Indiana / Wisconsin,14,SOLD,blue_973
+Indianapolis Colts,14,SOLD,blue_973
+Jacksonville Jaguars,9,SOLD,pulld
+Kansas City Chiefs,13,SOLD,what_up_kid22
+Kentucky / Illinois,13,SOLD,blue_973
+"Las Vegas Raiders, includes Oakland, LA and the Bo Jackson Royals dual",9,SOLD,pulld
+"Los Angeles Chargers, includes San Diego",7,SOLD,pulld
+"Los Angeles Rams, includes St. Louis",19,SOLD,pulld
+LSU / Washington Huskies,9,SOLD,pulld
+Miami (FL) / San Diego State,12,SOLD,blue_973
+Miami Dolphins,5,SOLD,blue_973
+Michigan / Rutgers,27,SOLD,pulld
+Minnesota Vikings,13,SOLD,blue_973
+Missouri / Stanford,9,SOLD,pulld
+New England Patriots,14,SOLD,blue_973
+New Orleans Saints,13,SOLD,blue_973
+New York Giants,1,SOLD,blue_973
+New York Jets,8,SOLD,pulld
+Notre Dame / Hawaii,13,SOLD,blue_973
+Oklahoma / Northwestern,14,SOLD,pulld
+Oklahoma State / SMU,8,SOLD,pulld
+Ole Miss / Montana State,13,SOLD,blue_973
+Oregon / High School,10,SOLD,pulld
+Penn State / Arkansas,14,SOLD,blue_973
+Philadelphia Eagles,25,SOLD,pulld
+Pittsburgh Steelers,10,SOLD,what_up_kid22
+San Francisco 49ers,9,SOLD,pulld
+Seattle Seahawks,13,SOLD,blue_973
+South Carolina / Houston Cougars,3,SOLD,blue_973
+Tampa Bay Buccaneers,1,SOLD,blue_973
+"Tennessee Titans, includes the Houston Oilers",14,SOLD,blue_973
+Texas / Michigan State,1,SOLD,blue_973
+Texas A&M / Virginia,14,SOLD,blue_973
+Texas Tech / Nebraska,7,SOLD,pulld
+USC / North Carolina,13,SOLD,blue_973
+Washington Commanders,10,SOLD,pulld
