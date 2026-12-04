@@ -1,0 +1,1416 @@
+product,box_kind,team,n_boards,eur_per_box_min,eur_per_box_median,eur_per_box_p75,eur_per_box_max,last90_n,calculable,basis
+Chrome,Blaster,Arizona Cardinals,8,1.0,2.08,3.1,6.67,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Atlanta Falcons,5,0.5,1.2,1.4,1.7,5,yes,median of 5 boards in 90d
+Chrome,Blaster,Baltimore Ravens,8,0.0,1.0,1.25,2.8,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Buffalo Bills,9,1.5,3.33,4.33,7.8,9,yes,median of 9 boards in 90d
+Chrome,Blaster,Carolina Panthers,8,0.4,0.95,1.23,1.5,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Chicago Bears,7,1.0,3.0,3.25,3.9,7,yes,median of 7 boards in 90d
+Chrome,Blaster,Cincinnati Bengals,7,1.5,3.7,4.83,5.38,7,yes,median of 7 boards in 90d
+Chrome,Blaster,Cleveland Browns,8,1.0,1.83,2.0,2.4,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Dallas Cowboys,7,0.33,1.5,1.78,3.0,7,yes,median of 7 boards in 90d
+Chrome,Blaster,Denver Broncos,8,0.33,1.1,1.55,2.8,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Detroit Lions,8,1.0,1.83,2.35,3.0,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Green Bay Packers,8,0.2,1.0,1.2,1.5,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Houston Texans,8,0.1,0.65,1.05,2.0,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Indianapolis Colts,8,0.2,0.74,1.02,2.0,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Jacksonville Jaguars,5,1.0,1.2,1.5,3.4,5,yes,median of 5 boards in 90d
+Chrome,Blaster,Kansas City Chiefs,7,2.0,4.0,4.6,6.9,7,yes,median of 7 boards in 90d
+Chrome,Blaster,Las Vegas Raiders,6,4.0,6.15,8.18,23.3,6,yes,median of 6 boards in 90d
+Chrome,Blaster,Los Angeles Chargers,8,0.33,1.15,1.52,1.67,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Los Angeles Rams,7,0.67,2.0,2.4,3.0,7,yes,median of 7 boards in 90d
+Chrome,Blaster,Miami Dolphins,7,0.6,1.0,1.1,2.0,7,yes,median of 7 boards in 90d
+Chrome,Blaster,Minnesota Vikings,8,0.2,1.5,1.78,2.13,8,yes,median of 8 boards in 90d
+Chrome,Blaster,New England Patriots,8,1.6,2.6,3.32,10.0,8,yes,median of 8 boards in 90d
+Chrome,Blaster,New Orleans Saints,8,0.33,1.45,1.67,2.0,8,yes,median of 8 boards in 90d
+Chrome,Blaster,New York Giants,7,0.5,2.2,2.48,2.8,7,yes,median of 7 boards in 90d
+Chrome,Blaster,New York Jets,8,0.33,1.15,1.31,1.6,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Philadelphia Eagles,7,0.4,1.43,2.0,2.1,7,yes,median of 7 boards in 90d
+Chrome,Blaster,Pittsburgh Steelers,8,0.33,1.64,2.0,2.0,8,yes,median of 8 boards in 90d
+Chrome,Blaster,San Francisco 49ers,8,1.0,2.45,3.6,5.2,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Seattle Seahawks,7,0.6,1.7,2.3,4.5,7,yes,median of 7 boards in 90d
+Chrome,Blaster,Tampa Bay Buccaneers,8,0.5,1.53,1.73,1.9,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Tennessee Titans,8,1.0,2.79,3.23,11.67,8,yes,median of 8 boards in 90d
+Chrome,Blaster,Washington Commanders,8,0.6,1.3,1.78,2.13,8,yes,median of 8 boards in 90d
+Chrome,Delight,Arizona Cardinals,1,76.5,76.5,76.5,76.5,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Atlanta Falcons,1,24.83,24.83,24.83,24.83,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Baltimore Ravens,1,31.5,31.5,31.5,31.5,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Buffalo Bills,1,77.33,77.33,77.33,77.33,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Carolina Panthers,1,26.5,26.5,26.5,26.5,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Chicago Bears,1,76.5,76.5,76.5,76.5,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Cincinnati Bengals,1,44.83,44.83,44.83,44.83,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Cleveland Browns,1,46.08,46.08,46.08,46.08,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Dallas Cowboys,1,31.67,31.67,31.67,31.67,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Denver Broncos,1,43.17,43.17,43.17,43.17,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Detroit Lions,1,38.17,38.17,38.17,38.17,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Green Bay Packers,1,22.33,22.33,22.33,22.33,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Houston Texans,1,18.17,18.17,18.17,18.17,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Indianapolis Colts,1,16.5,16.5,16.5,16.5,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Jacksonville Jaguars,1,23.17,23.17,23.17,23.17,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Kansas City Chiefs,1,114.83,114.83,114.83,114.83,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Las Vegas Raiders,1,133.17,133.17,133.17,133.17,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Los Angeles Chargers,1,24.0,24.0,24.0,24.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Los Angeles Rams,1,76.5,76.5,76.5,76.5,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Miami Dolphins,1,19.83,19.83,19.83,19.83,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Minnesota Vikings,1,24.83,24.83,24.83,24.83,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,New England Patriots,1,126.5,126.5,126.5,126.5,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,New Orleans Saints,1,43.17,43.17,43.17,43.17,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,New York Giants,1,59.83,59.83,59.83,59.83,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,New York Jets,1,21.67,21.67,21.67,21.67,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Philadelphia Eagles,1,43.17,43.17,43.17,43.17,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Pittsburgh Steelers,1,36.5,36.5,36.5,36.5,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,San Francisco 49ers,1,61.5,61.5,61.5,61.5,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Seattle Seahawks,1,58.17,58.17,58.17,58.17,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Tampa Bay Buccaneers,1,46.5,46.5,46.5,46.5,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Tennessee Titans,1,46.5,46.5,46.5,46.5,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Delight,Washington Commanders,1,38.17,38.17,38.17,38.17,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Hanger,Arizona Cardinals,6,1.75,5.12,6.75,26.0,6,yes,median of 6 boards in 90d
+Chrome,Hanger,Atlanta Falcons,4,0.7,0.75,3.1,10.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Baltimore Ravens,5,1.0,1.2,4.0,24.0,5,yes,median of 5 boards in 90d
+Chrome,Hanger,Buffalo Bills,6,1.6,3.08,6.6,20.0,6,yes,median of 6 boards in 90d
+Chrome,Hanger,Carolina Panthers,4,0.8,0.9,8.75,32.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Chicago Bears,5,1.5,2.15,6.0,20.0,5,yes,median of 5 boards in 90d
+Chrome,Hanger,Cincinnati Bengals,5,0.75,2.0,2.8,16.0,5,yes,median of 5 boards in 90d
+Chrome,Hanger,Cleveland Browns,4,1.0,1.23,10.94,40.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Dallas Cowboys,4,1.0,1.32,5.24,16.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Denver Broncos,6,0.8,1.35,1.5,20.0,6,yes,median of 6 boards in 90d
+Chrome,Hanger,Detroit Lions,4,0.8,1.1,1.21,1.25,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Green Bay Packers,3,0.8,0.85,7.62,14.4,3,thin,"only 3 boards total - median shown, treat as a range"
+Chrome,Hanger,Houston Texans,3,0.7,0.96,0.98,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Chrome,Hanger,Indianapolis Colts,4,0.65,0.78,4.42,15.3,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Jacksonville Jaguars,4,1.0,1.0,5.25,18.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Kansas City Chiefs,4,2.0,2.38,6.88,20.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Las Vegas Raiders,2,2.8,13.4,18.7,24.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,Hanger,Los Angeles Chargers,5,0.8,1.0,1.5,18.0,5,yes,median of 5 boards in 90d
+Chrome,Hanger,Los Angeles Rams,4,1.75,2.0,6.0,18.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Miami Dolphins,4,0.75,0.8,0.85,1.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Minnesota Vikings,5,0.8,1.0,4.5,9.0,5,yes,median of 5 boards in 90d
+Chrome,Hanger,New England Patriots,4,1.5,1.88,1.99,2.1,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,New Orleans Saints,3,1.4,1.5,1.8,2.1,3,thin,"only 3 boards total - median shown, treat as a range"
+Chrome,Hanger,New York Giants,6,1.5,1.6,1.79,26.0,6,yes,median of 6 boards in 90d
+Chrome,Hanger,New York Jets,5,0.2,1.0,1.5,14.0,5,yes,median of 5 boards in 90d
+Chrome,Hanger,Philadelphia Eagles,4,1.0,1.24,5.05,16.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Pittsburgh Steelers,6,1.0,1.23,1.81,12.8,6,yes,median of 6 boards in 90d
+Chrome,Hanger,San Francisco 49ers,6,1.4,2.55,3.94,18.0,6,yes,median of 6 boards in 90d
+Chrome,Hanger,Seattle Seahawks,4,1.25,1.55,4.7,14.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Tampa Bay Buccaneers,4,1.2,1.95,6.19,18.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Tennessee Titans,4,0.8,1.3,1.64,1.75,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hanger,Washington Commanders,4,1.0,1.08,3.86,12.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Hobby,Arizona Cardinals,14,3.8,34.15,52.25,100.0,14,yes,median of 14 boards in 90d
+Chrome,Hobby,Atlanta Falcons,16,3.0,10.62,14.68,19.5,16,yes,median of 16 boards in 90d
+Chrome,Hobby,Baltimore Ravens,17,2.0,14.5,18.33,25.6,17,yes,median of 17 boards in 90d
+Chrome,Hobby,Buffalo Bills,12,13.78,31.75,37.13,39.5,12,yes,median of 12 boards in 90d
+Chrome,Hobby,Carolina Panthers,15,2.5,12.5,14.15,19.8,15,yes,median of 15 boards in 90d
+Chrome,Hobby,Chicago Bears,14,15.0,30.52,31.63,45.5,14,yes,median of 14 boards in 90d
+Chrome,Hobby,Cincinnati Bengals,16,12.0,21.5,23.11,66.67,16,yes,median of 16 boards in 90d
+Chrome,Hobby,Cleveland Browns,14,2.0,20.92,30.8,36.0,14,yes,median of 14 boards in 90d
+Chrome,Hobby,Dallas Cowboys,14,1.5,23.0,24.79,35.0,14,yes,median of 14 boards in 90d
+Chrome,Hobby,Denver Broncos,14,8.0,19.5,22.5,28.0,14,yes,median of 14 boards in 90d
+Chrome,Hobby,Detroit Lions,16,4.5,15.25,19.62,22.5,16,yes,median of 16 boards in 90d
+Chrome,Hobby,Green Bay Packers,15,3.0,12.5,18.85,21.0,15,yes,median of 15 boards in 90d
+Chrome,Hobby,Houston Texans,13,2.5,7.5,10.0,28.33,13,yes,median of 13 boards in 90d
+Chrome,Hobby,Indianapolis Colts,15,1.0,8.17,11.75,16.0,15,yes,median of 15 boards in 90d
+Chrome,Hobby,Jacksonville Jaguars,16,1.5,11.09,12.88,21.38,16,yes,median of 16 boards in 90d
+Chrome,Hobby,Kansas City Chiefs,15,20.25,41.5,49.06,55.2,15,yes,median of 15 boards in 90d
+Chrome,Hobby,Las Vegas Raiders,12,35.0,49.5,60.5,100.0,12,yes,median of 12 boards in 90d
+Chrome,Hobby,Los Angeles Chargers,14,0.42,10.0,13.88,17.5,14,yes,median of 14 boards in 90d
+Chrome,Hobby,Los Angeles Rams,14,9.0,31.76,38.03,47.2,14,yes,median of 14 boards in 90d
+Chrome,Hobby,Miami Dolphins,16,2.0,9.83,15.05,19.5,16,yes,median of 16 boards in 90d
+Chrome,Hobby,Minnesota Vikings,14,2.0,11.28,14.75,40.0,14,yes,median of 14 boards in 90d
+Chrome,Hobby,New England Patriots,13,16.0,37.5,41.5,63.33,13,yes,median of 13 boards in 90d
+Chrome,Hobby,New Orleans Saints,13,4.5,19.33,24.5,29.0,13,yes,median of 13 boards in 90d
+Chrome,Hobby,New York Giants,15,9.5,26.5,32.45,40.0,15,yes,median of 15 boards in 90d
+Chrome,Hobby,New York Jets,12,9.0,16.84,21.12,28.0,12,yes,median of 12 boards in 90d
+Chrome,Hobby,Philadelphia Eagles,15,5.0,20.0,27.59,32.9,15,yes,median of 15 boards in 90d
+Chrome,Hobby,Pittsburgh Steelers,15,4.5,20.0,22.81,28.0,15,yes,median of 15 boards in 90d
+Chrome,Hobby,San Francisco 49ers,15,12.0,29.0,32.0,40.0,15,yes,median of 15 boards in 90d
+Chrome,Hobby,Seattle Seahawks,16,6.0,22.59,25.63,36.67,16,yes,median of 16 boards in 90d
+Chrome,Hobby,Tampa Bay Buccaneers,13,5.0,22.95,25.0,44.0,13,yes,median of 13 boards in 90d
+Chrome,Hobby,Tennessee Titans,14,2.5,21.48,26.57,34.5,14,yes,median of 14 boards in 90d
+Chrome,Hobby,Washington Commanders,14,7.5,14.25,21.31,39.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Arizona Cardinals,13,41.25,43.62,47.25,97.5,13,yes,median of 13 boards in 90d
+Chrome,Jumbo,Atlanta Falcons,14,8.25,13.62,16.09,73.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Baltimore Ravens,16,12.5,19.88,22.31,111.75,16,yes,median of 16 boards in 90d
+Chrome,Jumbo,Buffalo Bills,14,38.75,46.12,49.54,220.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Carolina Panthers,15,10.0,16.12,18.37,119.2,15,yes,median of 15 boards in 90d
+Chrome,Jumbo,Chicago Bears,14,45.5,46.12,49.85,289.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Cincinnati Bengals,14,26.9,28.62,33.28,167.2,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Cleveland Browns,14,15.38,27.38,33.62,135.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Dallas Cowboys,14,20.0,23.62,27.65,70.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Denver Broncos,15,24.88,31.12,31.81,159.2,15,yes,median of 15 boards in 90d
+Chrome,Jumbo,Detroit Lions,15,20.5,22.25,25.56,179.0,15,yes,median of 15 boards in 90d
+Chrome,Jumbo,Green Bay Packers,13,8.38,14.88,17.38,100.0,13,yes,median of 13 boards in 90d
+Chrome,Jumbo,Houston Texans,15,7.5,14.88,14.88,79.2,15,yes,median of 15 boards in 90d
+Chrome,Jumbo,Indianapolis Colts,14,8.12,12.38,13.31,95.2,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Jacksonville Jaguars,15,14.25,14.88,18.44,96.75,15,yes,median of 15 boards in 90d
+Chrome,Jumbo,Kansas City Chiefs,12,47.5,69.88,72.32,355.0,12,yes,median of 12 boards in 90d
+Chrome,Jumbo,Las Vegas Raiders,13,58.12,91.12,94.75,375.0,13,yes,median of 13 boards in 90d
+Chrome,Jumbo,Los Angeles Chargers,14,10.0,13.62,13.62,110.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Los Angeles Rams,15,40.0,53.62,54.81,370.0,15,yes,median of 15 boards in 90d
+Chrome,Jumbo,Miami Dolphins,16,8.62,14.88,14.88,87.2,16,yes,median of 16 boards in 90d
+Chrome,Jumbo,Minnesota Vikings,14,15.5,16.69,22.09,111.2,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,New England Patriots,13,48.75,74.88,82.5,295.2,13,yes,median of 13 boards in 90d
+Chrome,Jumbo,New Orleans Saints,14,15.12,27.38,28.88,70.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,New York Giants,15,29.38,34.88,43.69,189.0,15,yes,median of 15 boards in 90d
+Chrome,Jumbo,New York Jets,14,10.5,22.38,26.13,55.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Philadelphia Eagles,14,17.5,27.38,27.38,126.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Pittsburgh Steelers,14,10.0,19.88,22.31,55.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,San Francisco 49ers,14,30.88,34.88,37.35,179.25,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Seattle Seahawks,14,17.5,34.88,36.7,161.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Tampa Bay Buccaneers,14,28.0,28.69,34.32,225.0,14,yes,median of 14 boards in 90d
+Chrome,Jumbo,Tennessee Titans,12,20.0,27.31,27.69,82.5,12,yes,median of 12 boards in 90d
+Chrome,Jumbo,Washington Commanders,15,9.75,19.88,21.5,119.0,15,yes,median of 15 boards in 90d
+Chrome,Value,Arizona Cardinals,2,2.5,2.62,2.69,2.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,Value,Atlanta Falcons,4,0.75,1.02,1.19,1.6,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,Baltimore Ravens,5,0.8,2.0,2.0,2.75,5,yes,median of 5 boards in 90d
+Chrome,Value,Buffalo Bills,5,2.4,3.0,3.5,4.0,5,yes,median of 5 boards in 90d
+Chrome,Value,Carolina Panthers,4,1.0,1.5,1.62,2.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,Chicago Bears,4,2.4,2.6,2.8,3.4,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,Cincinnati Bengals,5,1.8,2.0,3.0,3.19,5,yes,median of 5 boards in 90d
+Chrome,Value,Cleveland Browns,4,1.0,1.75,1.93,2.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,Dallas Cowboys,5,1.8,2.0,2.0,2.8,5,yes,median of 5 boards in 90d
+Chrome,Value,Denver Broncos,3,1.5,1.75,1.98,2.2,3,thin,"only 3 boards total - median shown, treat as a range"
+Chrome,Value,Detroit Lions,4,1.6,1.81,2.08,2.25,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,Green Bay Packers,5,0.8,2.25,2.25,10.0,5,yes,median of 5 boards in 90d
+Chrome,Value,Houston Texans,3,1.0,1.5,1.95,2.4,3,thin,"only 3 boards total - median shown, treat as a range"
+Chrome,Value,Indianapolis Colts,5,0.55,1.0,1.2,1.5,5,yes,median of 5 boards in 90d
+Chrome,Value,Jacksonville Jaguars,3,1.6,1.8,1.9,2.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Chrome,Value,Kansas City Chiefs,5,0.0,4.0,4.5,5.0,5,yes,median of 5 boards in 90d
+Chrome,Value,Las Vegas Raiders,4,4.0,5.35,5.62,6.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,Los Angeles Chargers,4,0.75,1.0,1.25,2.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,Los Angeles Rams,4,3.2,3.77,3.8,3.8,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,Miami Dolphins,5,1.0,2.0,2.0,3.0,5,yes,median of 5 boards in 90d
+Chrome,Value,Minnesota Vikings,4,1.6,1.88,2.19,2.75,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,New England Patriots,3,3.0,3.25,3.42,3.6,3,thin,"only 3 boards total - median shown, treat as a range"
+Chrome,Value,New Orleans Saints,4,0.6,1.75,2.1,2.4,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,New York Giants,4,2.6,3.25,4.62,8.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,New York Jets,4,0.65,1.3,1.62,1.7,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,Philadelphia Eagles,3,1.5,1.6,1.8,2.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Chrome,Value,Pittsburgh Steelers,4,1.0,2.33,2.42,2.5,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,San Francisco 49ers,4,2.4,3.0,3.12,3.5,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,Seattle Seahawks,4,2.4,2.75,3.06,3.25,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,Tampa Bay Buccaneers,4,1.8,2.3,3.89,7.75,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,Value,Tennessee Titans,1,2.55,2.55,2.55,2.55,1,no,"1 board(s) - observations only, no fair price"
+Chrome,Value,Washington Commanders,4,1.0,2.0,2.03,2.12,4,thin,"only 4 boards total - median shown, treat as a range"
+Chrome,hobby,Arizona Cardinals,1,25.0,25.0,25.0,25.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Atlanta Falcons,1,6.0,6.0,6.0,6.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Baltimore Ravens,1,11.0,11.0,11.0,11.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Buffalo Bills,1,18.0,18.0,18.0,18.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Carolina Panthers,1,12.0,12.0,12.0,12.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Chicago Bears,1,26.0,26.0,26.0,26.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Cincinnati Bengals,1,15.0,15.0,15.0,15.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Cleveland Browns,1,13.0,13.0,13.0,13.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Dallas Cowboys,1,18.0,18.0,18.0,18.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Denver Broncos,1,28.0,28.0,28.0,28.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Detroit Lions,1,18.0,18.0,18.0,18.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Green Bay Packers,1,9.0,9.0,9.0,9.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Houston Texans,1,7.0,7.0,7.0,7.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Indianapolis Colts,1,6.0,6.0,6.0,6.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Jacksonville Jaguars,1,11.0,11.0,11.0,11.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Kansas City Chiefs,1,39.0,39.0,39.0,39.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Las Vegas Raiders,1,46.0,46.0,46.0,46.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Los Angeles Chargers,1,5.0,5.0,5.0,5.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Los Angeles Rams,1,33.0,33.0,33.0,33.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Miami Dolphins,1,15.0,15.0,15.0,15.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Minnesota Vikings,1,10.0,10.0,10.0,10.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,New England Patriots,1,36.0,36.0,36.0,36.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,New Orleans Saints,1,10.0,10.0,10.0,10.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,New York Giants,1,26.0,26.0,26.0,26.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,New York Jets,1,16.0,16.0,16.0,16.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Philadelphia Eagles,1,13.0,13.0,13.0,13.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Pittsburgh Steelers,1,12.0,12.0,12.0,12.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,San Francisco 49ers,1,20.0,20.0,20.0,20.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Seattle Seahawks,1,16.0,16.0,16.0,16.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Tampa Bay Buccaneers,1,26.0,26.0,26.0,26.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Tennessee Titans,1,15.0,15.0,15.0,15.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,hobby,Washington Commanders,1,14.0,14.0,14.0,14.0,1,no,"1 board(s) - observations only, no fair price"
+Chrome,jumbo,Arizona Cardinals,2,43.0,43.0,43.0,43.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Atlanta Falcons,2,10.0,10.0,10.0,10.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Baltimore Ravens,2,19.0,19.0,19.0,19.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Buffalo Bills,2,31.0,31.0,31.0,31.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Carolina Panthers,2,22.0,22.0,22.0,22.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Chicago Bears,2,46.0,46.0,46.0,46.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Cincinnati Bengals,2,26.0,26.0,26.0,26.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Cleveland Browns,2,23.0,23.0,23.0,23.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Dallas Cowboys,2,32.0,32.0,32.0,32.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Denver Broncos,2,49.0,49.0,49.0,49.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Detroit Lions,2,32.0,32.0,32.0,32.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Green Bay Packers,2,15.0,15.0,15.0,15.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Houston Texans,2,12.0,12.0,12.0,12.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Indianapolis Colts,2,10.0,10.0,10.0,10.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Jacksonville Jaguars,2,18.0,18.0,18.0,18.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Kansas City Chiefs,2,68.0,68.0,68.0,68.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Las Vegas Raiders,2,80.0,80.0,80.0,80.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Los Angeles Chargers,2,9.0,9.0,9.0,9.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Los Angeles Rams,2,57.0,57.0,57.0,57.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Miami Dolphins,2,26.0,26.0,26.0,26.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Minnesota Vikings,2,17.0,17.0,17.0,17.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,New England Patriots,2,63.0,63.0,63.0,63.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,New Orleans Saints,2,17.0,17.0,17.0,17.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,New York Giants,2,46.0,46.0,46.0,46.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,New York Jets,2,28.0,28.0,28.0,28.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Philadelphia Eagles,2,23.0,23.0,23.0,23.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Pittsburgh Steelers,2,20.0,20.0,20.0,20.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,San Francisco 49ers,2,34.0,34.0,34.0,34.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Seattle Seahawks,2,28.0,28.0,28.0,28.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Tampa Bay Buccaneers,2,46.0,46.0,46.0,46.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Tennessee Titans,2,26.0,26.0,26.0,26.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,jumbo,Washington Commanders,2,25.0,25.0,25.0,25.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Chrome,mixed,Arizona Cardinals,24,0.1,8.34,21.58,49.75,24,yes,median of 24 boards in 90d
+Chrome,mixed,Atlanta Falcons,22,0.67,3.33,7.17,18.17,22,yes,median of 22 boards in 90d
+Chrome,mixed,Baltimore Ravens,22,1.0,3.33,12.27,24.83,22,yes,median of 22 boards in 90d
+Chrome,mixed,Buffalo Bills,23,1.45,4.67,20.8,56.5,23,yes,median of 23 boards in 90d
+Chrome,mixed,Carolina Panthers,24,0.4,3.88,10.2,20.0,24,yes,median of 24 boards in 90d
+Chrome,mixed,Chicago Bears,24,1.38,5.45,16.79,50.0,24,yes,median of 24 boards in 90d
+Chrome,mixed,Cincinnati Bengals,25,1.29,4.4,14.75,34.83,25,yes,median of 25 boards in 90d
+Chrome,mixed,Cleveland Browns,23,0.72,3.33,18.6,34.0,23,yes,median of 23 boards in 90d
+Chrome,mixed,Dallas Cowboys,22,1.29,4.62,22.35,30.0,22,yes,median of 22 boards in 90d
+Chrome,mixed,Denver Broncos,23,0.96,3.83,14.62,40.0,23,yes,median of 23 boards in 90d
+Chrome,mixed,Detroit Lions,24,1.0,3.83,13.75,28.17,24,yes,median of 24 boards in 90d
+Chrome,mixed,Green Bay Packers,22,0.6,3.21,8.62,17.33,22,yes,median of 22 boards in 90d
+Chrome,mixed,Houston Texans,23,0.5,2.5,8.25,16.5,23,yes,median of 23 boards in 90d
+Chrome,mixed,Indianapolis Colts,21,0.4,2.33,8.4,18.0,21,yes,median of 21 boards in 90d
+Chrome,mixed,Jacksonville Jaguars,21,0.6,5.0,12.0,18.17,21,yes,median of 21 boards in 90d
+Chrome,mixed,Kansas City Chiefs,23,1.71,5.31,29.4,84.0,23,yes,median of 23 boards in 90d
+Chrome,mixed,Las Vegas Raiders,24,3.56,9.38,42.8,103.17,24,yes,median of 24 boards in 90d
+Chrome,mixed,Los Angeles Chargers,22,0.52,2.5,7.0,18.17,22,yes,median of 22 boards in 90d
+Chrome,mixed,Los Angeles Rams,23,1.6,4.17,23.12,55.0,23,yes,median of 23 boards in 90d
+Chrome,mixed,Miami Dolphins,21,0.5,4.5,10.4,21.4,21,yes,median of 21 boards in 90d
+Chrome,mixed,Minnesota Vikings,21,0.86,4.17,12.25,22.0,21,yes,median of 21 boards in 90d
+Chrome,mixed,New England Patriots,23,1.5,7.0,23.75,88.17,23,yes,median of 23 boards in 90d
+Chrome,mixed,New Orleans Saints,21,0.86,6.33,14.2,33.17,21,yes,median of 21 boards in 90d
+Chrome,mixed,New York Giants,22,1.0,7.58,31.23,44.83,22,yes,median of 22 boards in 90d
+Chrome,mixed,New York Jets,21,0.0,2.33,14.0,28.17,21,yes,median of 21 boards in 90d
+Chrome,mixed,Philadelphia Eagles,22,1.0,2.92,11.3,22.75,22,yes,median of 22 boards in 90d
+Chrome,mixed,Pittsburgh Steelers,23,1.07,4.0,13.66,27.0,23,yes,median of 23 boards in 90d
+Chrome,mixed,San Francisco 49ers,24,1.25,4.71,19.43,43.17,24,yes,median of 24 boards in 90d
+Chrome,mixed,Seattle Seahawks,23,1.0,4.0,17.75,42.33,23,yes,median of 23 boards in 90d
+Chrome,mixed,Tampa Bay Buccaneers,20,1.35,8.16,23.81,37.2,20,yes,median of 20 boards in 90d
+Chrome,mixed,Tennessee Titans,21,1.55,5.0,21.4,34.0,21,yes,median of 21 boards in 90d
+Chrome,mixed,Washington Commanders,20,0.95,5.6,15.64,26.5,20,yes,median of 20 boards in 90d
+Cosmic Chrome,hobby,Arizona Cardinals,2,12.5,13.5,14.0,14.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Atlanta Falcons,2,8.0,9.8,10.7,11.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Baltimore Ravens,2,14.5,19.79,22.43,25.07,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Buffalo Bills,2,39.5,39.55,39.58,39.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Carolina Panthers,2,20.0,21.8,22.7,23.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Chicago Bears,2,39.6,47.05,50.77,54.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Cincinnati Bengals,2,31.6,38.08,41.31,44.55,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Cleveland Browns,1,20.0,20.0,20.0,20.0,1,no,"1 board(s) - observations only, no fair price"
+Cosmic Chrome,hobby,Dallas Cowboys,2,15.0,17.5,18.75,20.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Denver Broncos,2,20.5,22.79,23.93,25.07,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Detroit Lions,2,24.5,24.75,24.88,25.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Green Bay Packers,2,16.5,22.75,25.88,29.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Houston Texans,2,14.5,15.05,15.32,15.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Indianapolis Colts,2,24.5,24.79,24.93,25.07,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Jacksonville Jaguars,2,15.0,17.3,18.45,19.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Kansas City Chiefs,2,49.5,50.55,51.08,51.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Las Vegas Raiders,2,42.08,43.31,43.93,44.55,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Los Angeles Chargers,2,16.57,20.54,22.52,24.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Los Angeles Rams,2,14.5,19.0,21.25,23.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Miami Dolphins,2,7.0,12.0,14.5,17.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Minnesota Vikings,1,27.6,27.6,27.6,27.6,1,no,"1 board(s) - observations only, no fair price"
+Cosmic Chrome,hobby,New England Patriots,2,31.0,38.66,42.5,46.33,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,New Orleans Saints,2,14.0,16.8,18.2,19.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,New York Giants,2,67.05,73.53,76.76,80.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,New York Jets,2,6.5,7.25,7.62,8.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Philadelphia Eagles,2,29.32,33.58,35.7,37.83,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Pittsburgh Steelers,1,12.0,12.0,12.0,12.0,1,no,"1 board(s) - observations only, no fair price"
+Cosmic Chrome,hobby,San Francisco 49ers,2,19.6,19.6,19.6,19.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Seattle Seahawks,2,14.5,17.66,19.24,20.82,2,thin,"only 2 boards total - median shown, treat as a range"
+Cosmic Chrome,hobby,Tampa Bay Buccaneers,1,34.5,34.5,34.5,34.5,1,no,"1 board(s) - observations only, no fair price"
+Cosmic Chrome,hobby,Tennessee Titans,1,42.5,42.5,42.5,42.5,1,no,"1 board(s) - observations only, no fair price"
+Cosmic Chrome,hobby,Washington Commanders,2,19.5,22.29,23.68,25.07,2,thin,"only 2 boards total - median shown, treat as a range"
+Donruss,mixed,Arizona Cardinals,1,0.2,0.2,0.2,0.2,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Atlanta Falcons,1,0.2,0.2,0.2,0.2,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Baltimore Ravens,1,0.8,0.8,0.8,0.8,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Buffalo Bills,2,1.0,2.5,3.25,4.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Donruss,mixed,Carolina Panthers,1,0.6,0.6,0.6,0.6,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Chicago Bears,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Cincinnati Bengals,1,0.6,0.6,0.6,0.6,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Cleveland Browns,1,0.6,0.6,0.6,0.6,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Dallas Cowboys,2,0.2,2.6,3.8,5.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Donruss,mixed,Denver Broncos,1,0.6,0.6,0.6,0.6,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Detroit Lions,1,0.2,0.2,0.2,0.2,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Green Bay Packers,1,0.6,0.6,0.6,0.6,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Houston Texans,1,0.4,0.4,0.4,0.4,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Indianapolis Colts,1,0.2,0.2,0.2,0.2,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Jacksonville Jaguars,1,0.6,0.6,0.6,0.6,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Kansas City Chiefs,2,1.0,1.9,2.35,2.8,2,thin,"only 2 boards total - median shown, treat as a range"
+Donruss,mixed,Las Vegas Raiders,2,0.6,2.8,3.9,5.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Donruss,mixed,Los Angeles Chargers,1,0.4,0.4,0.4,0.4,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Los Angeles Rams,2,0.6,2.3,3.15,4.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Donruss,mixed,Miami Dolphins,1,0.0,0.0,0.0,0.0,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Minnesota Vikings,1,0.4,0.4,0.4,0.4,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,New England Patriots,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,New Orleans Saints,1,1.2,1.2,1.2,1.2,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,New York Giants,2,1.0,2.5,3.25,4.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Donruss,mixed,New York Jets,1,0.4,0.4,0.4,0.4,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Philadelphia Eagles,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Pittsburgh Steelers,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,San Francisco 49ers,2,0.2,2.1,3.05,4.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Donruss,mixed,Seattle Seahawks,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Donruss,mixed,Tampa Bay Buccaneers,2,1.0,2.5,3.25,4.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Donruss,mixed,Tennessee Titans,2,0.8,2.4,3.2,4.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Donruss,mixed,Washington Commanders,1,0.4,0.4,0.4,0.4,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Arizona Cardinals,1,11.05,11.05,11.05,11.05,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Atlanta Falcons,1,11.67,11.67,11.67,11.67,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Baltimore Ravens,1,15.0,15.0,15.0,15.0,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Carolina Panthers,1,21.07,21.07,21.07,21.07,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Chicago Bears,1,33.0,33.0,33.0,33.0,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Cincinnati Bengals,1,27.0,27.0,27.0,27.0,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Cleveland Browns,1,39.67,39.67,39.67,39.67,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Dallas Cowboys,1,19.0,19.0,19.0,19.0,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Detroit Lions,1,16.67,16.67,16.67,16.67,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Green Bay Packers,1,18.5,18.5,18.5,18.5,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Houston Texans,1,13.33,13.33,13.33,13.33,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Indianapolis Colts,1,17.0,17.0,17.0,17.0,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Jacksonville Jaguars,1,33.0,33.0,33.0,33.0,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Kansas City Chiefs,1,48.0,48.0,48.0,48.0,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Las Vegas Raiders,1,33.0,33.0,33.0,33.0,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Los Angeles Chargers,1,11.43,11.43,11.43,11.43,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Los Angeles Rams,1,14.0,14.0,14.0,14.0,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Miami Dolphins,1,10.4,10.4,10.4,10.4,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Minnesota Vikings,1,16.33,16.33,16.33,16.33,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,New Orleans Saints,1,21.07,21.07,21.07,21.07,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,New York Giants,1,76.67,76.67,76.67,76.67,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,New York Jets,1,13.0,13.0,13.0,13.0,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Philadelphia Eagles,1,23.33,23.33,23.33,23.33,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Pittsburgh Steelers,1,6.67,6.67,6.67,6.67,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,San Francisco 49ers,1,35.67,35.67,35.67,35.67,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Seattle Seahawks,1,16.67,16.67,16.67,16.67,1,no,"1 board(s) - observations only, no fair price"
+Finest,hobby,Tennessee Titans,1,34.4,34.4,34.4,34.4,1,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Arizona Cardinals,1,3.5,3.5,3.5,3.5,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Atlanta Falcons,1,1.5,1.5,1.5,1.5,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Baltimore Ravens,1,2.0,2.0,2.0,2.0,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Buffalo Bills,1,2.5,2.5,2.5,2.5,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Carolina Panthers,1,1.4,1.4,1.4,1.4,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Chicago Bears,1,2.2,2.2,2.2,2.2,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Cincinnati Bengals,1,2.5,2.5,2.5,2.5,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Cleveland Browns,1,3.4,3.4,3.4,3.4,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Dallas Cowboys,1,2.5,2.5,2.5,2.5,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Denver Broncos,1,1.1,1.1,1.1,1.1,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Detroit Lions,1,1.9,1.9,1.9,1.9,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Green Bay Packers,1,1.7,1.7,1.7,1.7,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Houston Texans,1,0.8,0.8,0.8,0.8,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Indianapolis Colts,1,1.5,1.5,1.5,1.5,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Jacksonville Jaguars,1,1.5,1.5,1.5,1.5,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Kansas City Chiefs,1,2.9,2.9,2.9,2.9,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Las Vegas Raiders,1,5.9,5.9,5.9,5.9,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Los Angeles Chargers,1,1.2,1.2,1.2,1.2,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Los Angeles Rams,1,2.9,2.9,2.9,2.9,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Miami Dolphins,1,1.5,1.5,1.5,1.5,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Minnesota Vikings,1,1.9,1.9,1.9,1.9,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,New England Patriots,1,3.9,3.9,3.9,3.9,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,New Orleans Saints,1,2.2,2.2,2.2,2.2,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,New York Giants,1,3.7,3.7,3.7,3.7,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,New York Jets,1,2.9,2.9,2.9,2.9,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Philadelphia Eagles,1,2.9,2.9,2.9,2.9,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Pittsburgh Steelers,1,2.5,2.5,2.5,2.5,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,San Francisco 49ers,1,1.98,1.98,1.98,1.98,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Seattle Seahawks,1,2.2,2.2,2.2,2.2,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Tampa Bay Buccaneers,1,2.9,2.9,2.9,2.9,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Tennessee Titans,1,2.8,2.8,2.8,2.8,0,no,"1 board(s) - observations only, no fair price"
+Flagship,Mega,Washington Commanders,1,2.0,2.0,2.0,2.0,0,no,"1 board(s) - observations only, no fair price"
+Flagship,hobby,Arizona Cardinals,6,4.38,8.52,9.17,10.67,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Atlanta Falcons,6,2.09,3.42,3.69,4.25,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Baltimore Ravens,6,2.93,3.83,4.83,5.33,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Buffalo Bills,6,4.8,5.21,5.44,5.5,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Carolina Panthers,6,2.0,3.12,3.44,3.75,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Chicago Bears,5,4.11,6.5,7.16,8.63,4,thin,"only 5 boards total - median shown, treat as a range"
+Flagship,hobby,Cincinnati Bengals,5,3.0,4.7,5.44,5.5,4,thin,"only 5 boards total - median shown, treat as a range"
+Flagship,hobby,Cleveland Browns,5,5.17,5.97,6.35,6.4,4,thin,"only 5 boards total - median shown, treat as a range"
+Flagship,hobby,Dallas Cowboys,6,5.67,5.92,6.17,6.67,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Denver Broncos,5,3.33,3.82,4.25,5.0,4,thin,"only 5 boards total - median shown, treat as a range"
+Flagship,hobby,Detroit Lions,6,2.67,3.96,5.77,8.33,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Green Bay Packers,6,3.33,3.38,3.52,3.83,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Houston Texans,5,2.27,2.5,2.59,2.68,3,thin,"only 5 boards total - median shown, treat as a range"
+Flagship,hobby,Indianapolis Colts,5,1.67,3.2,3.23,3.26,3,thin,"only 5 boards total - median shown, treat as a range"
+Flagship,hobby,Jacksonville Jaguars,6,2.83,3.17,3.35,3.42,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Kansas City Chiefs,6,6.5,6.96,7.24,7.97,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Las Vegas Raiders,6,10.21,13.16,14.62,16.5,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Los Angeles Chargers,6,2.88,3.83,4.0,4.0,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Los Angeles Rams,6,3.75,9.16,9.46,9.83,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Miami Dolphins,6,2.0,2.73,3.33,3.33,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Minnesota Vikings,6,2.0,3.0,3.36,3.94,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,New England Patriots,6,7.92,8.34,8.75,9.0,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,New Orleans Saints,6,3.5,4.67,5.38,6.5,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,New York Giants,6,6.25,7.08,7.71,8.33,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,New York Jets,6,3.6,5.14,5.42,5.67,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Philadelphia Eagles,5,5.33,6.5,7.02,7.08,4,thin,"only 5 boards total - median shown, treat as a range"
+Flagship,hobby,Pittsburgh Steelers,6,3.32,4.92,5.67,5.67,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,San Francisco 49ers,6,4.63,5.21,5.46,5.83,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Seattle Seahawks,6,6.67,7.04,7.32,8.0,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Tampa Bay Buccaneers,6,4.79,5.42,5.59,5.87,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,hobby,Tennessee Titans,5,5.62,6.58,7.25,9.0,4,thin,"only 5 boards total - median shown, treat as a range"
+Flagship,hobby,Washington Commanders,5,3.72,4.95,5.45,6.5,4,thin,"only 5 boards total - median shown, treat as a range"
+Flagship,jumbo,Arizona Cardinals,4,15.0,15.75,19.12,22.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Atlanta Falcons,4,6.8,8.0,9.5,11.0,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Baltimore Ravens,4,8.5,9.5,10.25,11.0,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Buffalo Bills,4,12.5,13.0,13.03,13.05,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Carolina Panthers,4,7.5,9.9,11.2,12.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Chicago Bears,4,10.84,12.32,13.41,14.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Cincinnati Bengals,4,10.0,13.05,13.78,14.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Cleveland Browns,4,10.12,14.0,15.75,17.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Dallas Cowboys,4,12.5,18.0,19.0,20.0,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Denver Broncos,4,11.0,12.75,13.12,13.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Detroit Lions,4,10.0,10.62,10.93,11.25,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Green Bay Packers,4,8.5,11.0,11.75,12.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Houston Texans,4,5.6,8.07,8.48,8.88,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Indianapolis Colts,4,8.0,8.5,9.0,9.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Jacksonville Jaguars,4,3.0,6.8,7.65,8.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Kansas City Chiefs,4,15.0,16.5,17.0,17.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Las Vegas Raiders,4,30.0,31.5,32.62,33.75,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Los Angeles Chargers,4,9.5,11.47,11.98,12.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Los Angeles Rams,4,17.5,17.55,18.52,19.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Miami Dolphins,4,7.5,9.0,9.75,10.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Minnesota Vikings,4,8.5,10.0,10.5,11.0,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,New England Patriots,4,17.55,19.5,20.38,21.25,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,New Orleans Saints,4,9.0,11.0,13.5,16.0,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,New York Giants,4,15.0,17.5,17.5,17.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,New York Jets,4,12.5,14.0,14.5,15.0,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Philadelphia Eagles,4,11.88,15.3,15.9,16.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Pittsburgh Steelers,4,11.0,11.0,11.0,11.0,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,San Francisco 49ers,4,11.0,11.0,11.12,11.25,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Seattle Seahawks,4,12.75,13.05,13.28,13.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Tampa Bay Buccaneers,4,10.84,16.0,16.75,17.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Tennessee Titans,4,13.0,13.5,14.0,14.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,jumbo,Washington Commanders,4,10.5,11.0,11.75,12.5,3,thin,"only 4 boards total - median shown, treat as a range"
+Flagship,mixed,Arizona Cardinals,10,1.7,15.75,28.0,30.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Atlanta Falcons,10,0.64,7.0,10.65,16.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Baltimore Ravens,10,0.8,10.05,12.56,22.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Buffalo Bills,10,1.4,14.25,21.7,22.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Carolina Panthers,10,0.8,8.15,11.77,19.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Chicago Bears,10,1.1,11.36,19.75,25.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Cincinnati Bengals,10,1.1,11.15,17.5,22.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Cleveland Browns,10,1.0,9.0,14.1,14.5,8,yes,median of 8 boards in 90d
+Flagship,mixed,Dallas Cowboys,10,0.95,13.29,21.25,24.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Denver Broncos,10,1.1,13.11,18.25,19.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Detroit Lions,10,1.0,7.61,14.8,16.5,8,yes,median of 8 boards in 90d
+Flagship,mixed,Green Bay Packers,10,0.8,9.75,12.25,16.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Houston Texans,10,0.6,5.75,8.5,10.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Indianapolis Colts,10,0.64,6.77,9.0,12.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Jacksonville Jaguars,10,0.8,7.25,9.75,12.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Kansas City Chiefs,10,1.5,17.5,25.25,40.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Las Vegas Raiders,10,3.8,29.75,45.52,64.6,8,yes,median of 8 boards in 90d
+Flagship,mixed,Los Angeles Chargers,10,1.0,6.19,12.8,18.4,8,yes,median of 8 boards in 90d
+Flagship,mixed,Los Angeles Rams,10,1.8,21.25,28.25,31.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Miami Dolphins,10,0.8,7.3,11.47,21.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Minnesota Vikings,10,0.8,8.05,10.5,14.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,New England Patriots,10,2.2,21.27,31.9,41.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,New Orleans Saints,10,1.0,10.75,16.4,18.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,New York Giants,10,1.9,21.11,30.25,35.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,New York Jets,10,1.1,12.5,18.75,32.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Philadelphia Eagles,10,1.5,13.44,20.17,25.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Pittsburgh Steelers,10,0.99,10.3,14.55,17.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,San Francisco 49ers,10,1.0,11.45,16.0,21.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Seattle Seahawks,10,1.1,13.8,18.25,20.0,8,yes,median of 8 boards in 90d
+Flagship,mixed,Tampa Bay Buccaneers,10,0.99,12.24,19.5,21.6,8,yes,median of 8 boards in 90d
+Flagship,mixed,Tennessee Titans,10,1.2,19.7,25.0,26.5,8,yes,median of 8 boards in 90d
+Flagship,mixed,Washington Commanders,10,0.9,9.8,15.48,17.0,8,yes,median of 8 boards in 90d
+Flagship,retail mega,Arizona Cardinals,6,1.0,3.44,4.2,5.0,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,retail mega,Atlanta Falcons,7,1.0,1.1,1.27,1.76,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Baltimore Ravens,7,1.33,1.6,2.0,3.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Buffalo Bills,7,1.42,2.6,3.0,6.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Carolina Panthers,7,1.0,1.25,1.33,4.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Chicago Bears,7,1.42,2.4,2.75,4.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Cincinnati Bengals,7,1.2,2.0,2.14,3.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Cleveland Browns,6,1.0,1.77,1.91,2.0,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,retail mega,Dallas Cowboys,7,1.0,2.4,3.0,3.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Denver Broncos,7,1.2,2.0,2.0,2.21,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Detroit Lions,7,0.9,1.42,1.76,2.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Green Bay Packers,7,1.0,1.53,1.67,2.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Houston Texans,7,0.8,1.0,1.0,1.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Indianapolis Colts,7,0.85,1.0,1.22,1.4,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Jacksonville Jaguars,7,0.8,1.0,1.0,3.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Kansas City Chiefs,7,1.98,4.0,4.0,6.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Las Vegas Raiders,7,3.0,5.8,7.0,8.5,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Los Angeles Chargers,7,1.0,1.45,1.5,2.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Los Angeles Rams,6,2.8,3.5,4.25,5.0,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,retail mega,Miami Dolphins,7,0.8,1.0,1.0,1.75,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Minnesota Vikings,7,1.0,1.6,2.0,3.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,New England Patriots,7,3.5,3.8,4.0,6.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,New Orleans Saints,7,1.0,1.33,2.0,2.8,5,yes,median of 5 boards in 90d
+Flagship,retail mega,New York Giants,7,2.4,3.0,3.75,6.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,New York Jets,7,1.0,2.5,2.72,3.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Philadelphia Eagles,6,1.0,2.05,2.16,2.33,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,retail mega,Pittsburgh Steelers,6,1.2,1.75,2.25,3.0,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,retail mega,San Francisco 49ers,7,1.33,1.8,3.0,3.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Seattle Seahawks,7,1.76,2.0,2.72,3.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Tampa Bay Buccaneers,7,1.0,2.2,2.5,3.0,5,yes,median of 5 boards in 90d
+Flagship,retail mega,Tennessee Titans,6,1.87,2.19,2.79,4.0,4,thin,"only 6 boards total - median shown, treat as a range"
+Flagship,retail mega,Washington Commanders,7,1.0,1.57,1.92,2.0,5,yes,median of 5 boards in 90d
+Flagship,retail super,Arizona Cardinals,1,6.4,6.4,6.4,6.4,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Atlanta Falcons,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Baltimore Ravens,1,4.5,4.5,4.5,4.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Buffalo Bills,1,4.5,4.5,4.5,4.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Carolina Panthers,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Chicago Bears,1,6.0,6.0,6.0,6.0,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Cincinnati Bengals,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Cleveland Browns,1,3.5,3.5,3.5,3.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Dallas Cowboys,1,4.5,4.5,4.5,4.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Denver Broncos,1,3.25,3.25,3.25,3.25,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Detroit Lions,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Green Bay Packers,1,3.5,3.5,3.5,3.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Houston Texans,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Indianapolis Colts,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Jacksonville Jaguars,1,2.25,2.25,2.25,2.25,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Kansas City Chiefs,1,7.0,7.0,7.0,7.0,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Las Vegas Raiders,1,10.5,10.5,10.5,10.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Los Angeles Chargers,1,3.5,3.5,3.5,3.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Los Angeles Rams,1,7.0,7.0,7.0,7.0,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Miami Dolphins,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Minnesota Vikings,1,3.5,3.5,3.5,3.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,New England Patriots,1,7.5,7.5,7.5,7.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,New Orleans Saints,1,4.5,4.5,4.5,4.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,New York Giants,1,6.75,6.75,6.75,6.75,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,New York Jets,1,4.5,4.5,4.5,4.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Philadelphia Eagles,1,7.6,7.6,7.6,7.6,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Pittsburgh Steelers,1,5.0,5.0,5.0,5.0,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,San Francisco 49ers,1,5.5,5.5,5.5,5.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Seattle Seahawks,1,5.0,5.0,5.0,5.0,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Tampa Bay Buccaneers,1,3.6,3.6,3.6,3.6,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Tennessee Titans,1,5.53,5.53,5.53,5.53,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail super,Washington Commanders,1,4.5,4.5,4.5,4.5,1,no,"1 board(s) - observations only, no fair price"
+Flagship,retail value,Arizona Cardinals,3,1.0,2.0,2.12,2.25,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Atlanta Falcons,3,0.64,0.65,0.82,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Baltimore Ravens,3,0.88,0.88,0.94,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Buffalo Bills,3,1.0,1.12,1.12,1.12,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Carolina Panthers,3,0.68,0.68,0.84,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Chicago Bears,3,1.5,1.57,1.79,2.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Cincinnati Bengals,3,1.0,1.1,1.12,1.15,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Cleveland Browns,3,0.97,0.98,0.99,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Dallas Cowboys,3,1.0,1.48,1.67,1.85,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Denver Broncos,3,1.0,1.12,1.12,1.12,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Detroit Lions,3,1.0,1.05,1.52,2.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Green Bay Packers,3,0.68,0.75,0.88,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Houston Texans,3,0.45,0.5,0.75,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Indianapolis Colts,3,0.5,0.5,0.75,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Jacksonville Jaguars,3,0.5,0.5,0.75,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Kansas City Chiefs,3,2.0,2.0,2.0,2.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Las Vegas Raiders,3,2.0,2.5,2.79,3.09,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Los Angeles Chargers,3,0.85,0.85,0.93,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Los Angeles Rams,3,1.65,1.89,1.94,2.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Miami Dolphins,3,0.8,0.8,0.9,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Minnesota Vikings,3,0.8,0.8,0.9,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,New England Patriots,3,1.75,1.75,1.88,2.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,New Orleans Saints,3,1.0,1.0,1.5,2.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,New York Giants,3,1.0,2.0,2.0,2.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,New York Jets,3,1.0,1.2,1.23,1.25,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Philadelphia Eagles,3,1.0,1.1,1.1,1.1,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Pittsburgh Steelers,3,0.8,0.81,0.91,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,San Francisco 49ers,3,0.86,0.9,0.95,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Seattle Seahawks,3,0.9,0.95,0.97,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Tampa Bay Buccaneers,3,1.0,1.25,1.25,1.25,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Tennessee Titans,3,1.0,2.0,2.12,2.25,3,thin,"only 3 boards total - median shown, treat as a range"
+Flagship,retail value,Washington Commanders,3,0.93,1.0,1.02,1.05,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,Mega,Arizona Cardinals,1,3.83,3.83,3.83,3.83,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Atlanta Falcons,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Baltimore Ravens,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Buffalo Bills,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Carolina Panthers,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Chicago Bears,1,5.31,5.31,5.31,5.31,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Cincinnati Bengals,1,1.2,1.2,1.2,1.2,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Cleveland Browns,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Denver Broncos,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Detroit Lions,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Green Bay Packers,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Houston Texans,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Jacksonville Jaguars,1,1.2,1.2,1.2,1.2,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Kansas City Chiefs,1,3.5,3.5,3.5,3.5,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Las Vegas Raiders,1,6.3,6.3,6.3,6.3,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Los Angeles Chargers,1,0.75,0.75,0.75,0.75,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Miami Dolphins,1,1.25,1.25,1.25,1.25,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Minnesota Vikings,1,1.27,1.27,1.27,1.27,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,New England Patriots,1,2.5,2.5,2.5,2.5,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,New Orleans Saints,1,2.25,2.25,2.25,2.25,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,New York Giants,1,3.5,3.5,3.5,3.5,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Philadelphia Eagles,1,2.4,2.4,2.4,2.4,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Pittsburgh Steelers,1,2.5,2.5,2.5,2.5,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,San Francisco 49ers,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Seattle Seahawks,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Tampa Bay Buccaneers,1,1.25,1.25,1.25,1.25,1,no,"1 board(s) - observations only, no fair price"
+Heritage,Mega,Tennessee Titans,1,2.5,2.5,2.5,2.5,1,no,"1 board(s) - observations only, no fair price"
+Heritage,hobby,Arizona Cardinals,3,7.0,8.0,9.2,10.4,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,hobby,Atlanta Falcons,4,1.0,2.85,3.25,3.4,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Baltimore Ravens,4,0.5,2.21,3.31,4.25,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Buffalo Bills,4,1.62,7.5,8.25,9.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Carolina Panthers,4,1.42,2.88,3.62,4.75,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Chicago Bears,3,9.0,10.0,10.62,11.25,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,hobby,Cincinnati Bengals,3,3.0,3.5,4.0,4.5,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,hobby,Cleveland Browns,4,1.13,4.55,5.95,7.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Dallas Cowboys,4,1.17,4.62,4.96,5.6,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Denver Broncos,4,0.99,4.0,4.62,5.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Detroit Lions,4,1.42,4.65,5.1,6.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Green Bay Packers,4,1.42,3.62,4.25,5.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Houston Texans,4,0.8,2.25,2.75,3.5,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Indianapolis Colts,4,0.75,2.75,3.12,3.5,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Jacksonville Jaguars,4,0.92,2.5,3.0,3.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Kansas City Chiefs,4,2.04,6.75,7.12,7.5,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Las Vegas Raiders,4,3.75,14.65,15.98,16.5,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Los Angeles Chargers,3,3.25,3.5,3.75,4.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,hobby,Los Angeles Rams,3,7.2,8.0,8.5,9.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,hobby,Miami Dolphins,4,0.75,2.25,2.83,3.83,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Minnesota Vikings,3,4.5,5.0,5.5,6.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,hobby,New England Patriots,3,8.0,9.78,10.89,12.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,hobby,New Orleans Saints,4,1.3,5.38,5.88,7.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,New York Giants,3,7.0,8.0,8.0,8.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,hobby,New York Jets,4,1.0,3.12,4.31,6.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Philadelphia Eagles,4,1.12,5.12,5.31,5.5,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Pittsburgh Steelers,4,1.62,5.62,6.44,7.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,San Francisco 49ers,4,1.13,6.1,6.35,6.65,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Seattle Seahawks,4,1.42,5.0,5.12,5.5,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Tampa Bay Buccaneers,4,1.47,3.88,4.62,5.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,hobby,Tennessee Titans,3,7.0,7.5,8.25,9.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,hobby,Washington Commanders,3,3.0,3.75,4.38,5.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,mixed,Arizona Cardinals,1,5.67,5.67,5.67,5.67,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Atlanta Falcons,1,1.33,1.33,1.33,1.33,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Baltimore Ravens,1,3.67,3.67,3.67,3.67,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Buffalo Bills,1,4.42,4.42,4.42,4.42,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Carolina Panthers,1,3.08,3.08,3.08,3.08,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Chicago Bears,1,7.5,7.5,7.5,7.5,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Cincinnati Bengals,1,2.25,2.25,2.25,2.25,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Cleveland Browns,1,2.5,2.5,2.5,2.5,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Dallas Cowboys,1,3.5,3.5,3.5,3.5,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Denver Broncos,1,4.58,4.58,4.58,4.58,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Detroit Lions,1,3.5,3.5,3.5,3.5,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Green Bay Packers,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Houston Texans,1,1.33,1.33,1.33,1.33,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Indianapolis Colts,1,1.25,1.25,1.25,1.25,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Jacksonville Jaguars,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Kansas City Chiefs,1,4.25,4.25,4.25,4.25,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Las Vegas Raiders,1,7.33,7.33,7.33,7.33,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Los Angeles Chargers,1,1.67,1.67,1.67,1.67,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Los Angeles Rams,1,2.67,2.67,2.67,2.67,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Miami Dolphins,1,1.42,1.42,1.42,1.42,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Minnesota Vikings,1,2.08,2.08,2.08,2.08,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,New England Patriots,1,5.67,5.67,5.67,5.67,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,New Orleans Saints,1,3.92,3.92,3.92,3.92,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,New York Giants,1,3.42,3.42,3.42,3.42,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,New York Jets,1,5.92,5.92,5.92,5.92,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Philadelphia Eagles,1,3.58,3.58,3.58,3.58,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Pittsburgh Steelers,1,3.33,3.33,3.33,3.33,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,San Francisco 49ers,1,3.75,3.75,3.75,3.75,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Seattle Seahawks,1,3.83,3.83,3.83,3.83,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Tampa Bay Buccaneers,1,2.67,2.67,2.67,2.67,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Tennessee Titans,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,mixed,Washington Commanders,1,2.25,2.25,2.25,2.25,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Arizona Cardinals,1,4.0,4.0,4.0,4.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Atlanta Falcons,1,1.8,1.8,1.8,1.8,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Baltimore Ravens,1,1.92,1.92,1.92,1.92,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Buffalo Bills,1,2.8,2.8,2.8,2.8,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Carolina Panthers,1,2.2,2.2,2.2,2.2,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Chicago Bears,1,4.2,4.2,4.2,4.2,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Cincinnati Bengals,1,2.24,2.24,2.24,2.24,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Cleveland Browns,1,2.2,2.2,2.2,2.2,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Dallas Cowboys,1,2.2,2.2,2.2,2.2,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Denver Broncos,1,1.92,1.92,1.92,1.92,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Detroit Lions,1,2.2,2.2,2.2,2.2,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Green Bay Packers,1,2.6,2.6,2.6,2.6,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Houston Texans,1,1.44,1.44,1.44,1.44,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Indianapolis Colts,1,1.44,1.44,1.44,1.44,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Jacksonville Jaguars,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Kansas City Chiefs,1,3.2,3.2,3.2,3.2,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Las Vegas Raiders,1,5.2,5.2,5.2,5.2,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Los Angeles Chargers,1,1.54,1.54,1.54,1.54,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Los Angeles Rams,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Miami Dolphins,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Minnesota Vikings,1,2.8,2.8,2.8,2.8,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,New England Patriots,1,4.4,4.4,4.4,4.4,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,New Orleans Saints,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,New York Giants,1,4.2,4.2,4.2,4.2,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,New York Jets,1,2.8,2.8,2.8,2.8,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Philadelphia Eagles,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Pittsburgh Steelers,1,2.4,2.4,2.4,2.4,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,San Francisco 49ers,1,2.6,2.6,2.6,2.6,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Seattle Seahawks,1,2.6,2.6,2.6,2.6,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Tampa Bay Buccaneers,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Tennessee Titans,1,2.56,2.56,2.56,2.56,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail mega,Washington Commanders,1,2.21,2.21,2.21,2.21,1,no,"1 board(s) - observations only, no fair price"
+Heritage,retail value,Arizona Cardinals,4,1.0,1.15,1.34,1.45,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Atlanta Falcons,4,0.4,0.67,0.7,0.8,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Baltimore Ravens,4,0.4,0.93,1.25,2.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Buffalo Bills,4,0.0,1.31,1.44,1.75,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Carolina Panthers,4,0.65,1.0,1.23,1.33,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Chicago Bears,4,0.33,2.09,2.58,4.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Cincinnati Bengals,4,0.4,1.05,1.16,1.33,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Cleveland Browns,4,0.7,1.0,1.1,1.4,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Dallas Cowboys,4,0.7,1.2,1.47,1.67,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Denver Broncos,4,0.7,0.95,1.0,1.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Detroit Lions,4,1.1,1.27,1.33,1.33,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Green Bay Packers,3,0.4,1.33,1.67,2.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,retail value,Houston Texans,4,0.4,0.82,1.08,1.33,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Indianapolis Colts,4,0.4,0.68,0.76,1.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Jacksonville Jaguars,4,0.4,0.7,0.87,1.33,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Kansas City Chiefs,4,1.3,1.35,1.69,2.67,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Las Vegas Raiders,4,0.67,2.08,2.42,3.4,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Los Angeles Chargers,4,0.4,0.85,1.0,1.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Los Angeles Rams,4,1.0,1.15,1.33,1.44,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Miami Dolphins,4,0.4,1.19,1.83,2.33,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Minnesota Vikings,3,0.6,1.33,1.5,1.67,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,retail value,New England Patriots,3,1.67,1.8,2.56,3.33,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,retail value,New Orleans Saints,3,0.5,0.9,0.95,1.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,retail value,New York Giants,4,1.0,1.83,1.89,2.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,New York Jets,4,0.7,1.2,1.47,1.67,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Philadelphia Eagles,4,0.8,0.95,1.0,1.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Pittsburgh Steelers,4,0.7,1.41,2.42,4.67,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,San Francisco 49ers,3,1.6,1.67,1.83,2.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Heritage,retail value,Seattle Seahawks,4,0.9,1.05,1.33,2.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Tampa Bay Buccaneers,4,0.33,0.7,1.02,1.67,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Tennessee Titans,4,1.0,1.61,1.77,2.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Heritage,retail value,Washington Commanders,4,0.7,1.13,1.58,2.33,4,thin,"only 4 boards total - median shown, treat as a range"
+Holiday,Mega,Arizona Cardinals,1,2.5,2.5,2.5,2.5,1,no,"1 board(s) - observations only, no fair price"
+Holiday,Mega,Atlanta Falcons,2,0.45,1.1,1.43,1.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Baltimore Ravens,2,0.7,1.62,2.09,2.55,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Buffalo Bills,2,1.2,2.1,2.55,3.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Carolina Panthers,2,0.5,1.55,2.08,2.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Chicago Bears,2,1.0,1.88,2.31,2.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Cincinnati Bengals,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Holiday,Mega,Cleveland Browns,2,0.75,1.56,1.97,2.38,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Dallas Cowboys,2,0.75,1.88,2.44,3.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Denver Broncos,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Holiday,Mega,Detroit Lions,2,0.68,1.84,2.42,3.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Green Bay Packers,2,0.77,1.76,2.25,2.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Houston Texans,2,0.45,0.85,1.05,1.25,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Indianapolis Colts,2,0.42,1.46,1.98,2.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Jacksonville Jaguars,2,0.5,0.75,0.88,1.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Kansas City Chiefs,2,1.5,2.75,3.38,4.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Las Vegas Raiders,2,2.25,3.38,3.94,4.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Los Angeles Chargers,2,0.35,0.92,1.21,1.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Los Angeles Rams,1,4.0,4.0,4.0,4.0,1,no,"1 board(s) - observations only, no fair price"
+Holiday,Mega,Miami Dolphins,2,0.45,0.98,1.24,1.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Minnesota Vikings,2,0.5,0.75,0.88,1.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,New England Patriots,1,2.5,2.5,2.5,2.5,1,no,"1 board(s) - observations only, no fair price"
+Holiday,Mega,New Orleans Saints,2,0.9,1.45,1.73,2.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,New York Giants,2,1.07,1.83,2.22,2.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,New York Jets,2,0.75,1.25,1.5,1.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Philadelphia Eagles,2,0.6,1.27,1.6,1.93,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Pittsburgh Steelers,2,0.55,1.27,1.64,2.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,San Francisco 49ers,2,1.0,1.75,2.12,2.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Seattle Seahawks,2,1.1,1.6,1.85,2.1,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Tampa Bay Buccaneers,1,1.6,1.6,1.6,1.6,1,no,"1 board(s) - observations only, no fair price"
+Holiday,Mega,Tennessee Titans,2,0.6,1.3,1.65,2.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,Mega,Washington Commanders,2,0.6,1.11,1.36,1.62,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Arizona Cardinals,2,2.83,2.88,2.9,2.92,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Atlanta Falcons,2,1.17,1.21,1.23,1.25,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Baltimore Ravens,2,2.08,2.58,2.83,3.08,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Buffalo Bills,2,2.67,2.83,2.92,3.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Carolina Panthers,2,1.5,1.62,1.69,1.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Chicago Bears,2,2.5,2.83,3.0,3.17,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Cincinnati Bengals,2,1.67,2.0,2.17,2.33,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Cleveland Browns,2,2.0,2.0,2.0,2.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Dallas Cowboys,2,2.67,2.75,2.79,2.83,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Denver Broncos,2,1.75,1.92,2.0,2.08,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Detroit Lions,2,1.58,2.04,2.27,2.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Green Bay Packers,2,1.25,1.42,1.5,1.58,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Houston Texans,2,1.08,1.17,1.21,1.25,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Indianapolis Colts,2,0.83,0.83,0.83,0.83,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Jacksonville Jaguars,2,1.08,1.21,1.27,1.33,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Kansas City Chiefs,2,3.75,4.08,4.25,4.42,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Las Vegas Raiders,2,4.75,4.75,4.75,4.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Los Angeles Chargers,2,0.42,0.67,0.79,0.92,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Los Angeles Rams,2,2.25,2.96,3.31,3.67,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Miami Dolphins,2,1.25,1.25,1.25,1.25,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Minnesota Vikings,2,1.17,1.5,1.67,1.83,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,New England Patriots,2,2.83,3.0,3.08,3.17,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,New Orleans Saints,2,1.67,1.67,1.67,1.67,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,New York Giants,2,1.92,2.08,2.17,2.25,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,New York Jets,2,1.08,1.21,1.27,1.33,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Philadelphia Eagles,2,1.83,2.42,2.71,3.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Pittsburgh Steelers,2,1.25,1.79,2.06,2.33,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,San Francisco 49ers,2,3.0,3.21,3.31,3.42,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Seattle Seahawks,2,2.0,2.33,2.5,2.67,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Tampa Bay Buccaneers,2,1.17,1.25,1.29,1.33,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Tennessee Titans,2,1.33,1.38,1.4,1.42,2,thin,"only 2 boards total - median shown, treat as a range"
+Holiday,retail mega,Washington Commanders,2,0.83,1.12,1.27,1.42,2,thin,"only 2 boards total - median shown, treat as a range"
+Inception,Hobby,Arizona Cardinals,8,19.0,23.84,27.62,33.15,8,yes,median of 8 boards in 90d
+Inception,Hobby,Atlanta Falcons,8,5.0,9.25,11.09,14.0,8,yes,median of 8 boards in 90d
+Inception,Hobby,Baltimore Ravens,9,6.0,12.5,14.0,17.0,9,yes,median of 9 boards in 90d
+Inception,Hobby,Buffalo Bills,7,15.0,20.5,23.75,28.0,7,yes,median of 7 boards in 90d
+Inception,Hobby,Carolina Panthers,9,5.0,10.0,11.5,35.0,9,yes,median of 9 boards in 90d
+Inception,Hobby,Chicago Bears,8,12.0,23.66,25.12,33.0,8,yes,median of 8 boards in 90d
+Inception,Hobby,Cincinnati Bengals,9,4.5,6.0,7.5,10.2,9,yes,median of 9 boards in 90d
+Inception,Hobby,Cleveland Browns,8,14.0,22.0,23.0,32.0,8,yes,median of 8 boards in 90d
+Inception,Hobby,Dallas Cowboys,8,8.0,17.1,18.12,21.5,8,yes,median of 8 boards in 90d
+Inception,Hobby,Denver Broncos,8,9.0,17.5,22.92,26.0,8,yes,median of 8 boards in 90d
+Inception,Hobby,Detroit Lions,8,6.0,8.0,11.11,19.8,8,yes,median of 8 boards in 90d
+Inception,Hobby,Green Bay Packers,8,2.5,8.0,10.7,17.85,8,yes,median of 8 boards in 90d
+Inception,Hobby,Houston Texans,8,4.0,6.0,6.62,13.5,8,yes,median of 8 boards in 90d
+Inception,Hobby,Indianapolis Colts,8,6.8,9.5,12.38,17.85,8,yes,median of 8 boards in 90d
+Inception,Hobby,Jacksonville Jaguars,8,1.0,4.25,6.0,12.0,8,yes,median of 8 boards in 90d
+Inception,Hobby,Kansas City Chiefs,8,20.0,27.3,32.62,38.0,8,yes,median of 8 boards in 90d
+Inception,Hobby,Las Vegas Raiders,9,32.0,53.0,57.5,58.0,9,yes,median of 9 boards in 90d
+Inception,Hobby,Los Angeles Chargers,7,5.0,8.0,8.5,9.5,7,yes,median of 7 boards in 90d
+Inception,Hobby,Los Angeles Rams,7,20.0,29.0,32.5,36.0,7,yes,median of 7 boards in 90d
+Inception,Hobby,Miami Dolphins,7,6.0,14.4,15.47,19.8,7,yes,median of 7 boards in 90d
+Inception,Hobby,Minnesota Vikings,8,7.0,10.5,12.19,15.3,8,yes,median of 8 boards in 90d
+Inception,Hobby,New England Patriots,7,20.0,30.4,32.75,33.6,7,yes,median of 7 boards in 90d
+Inception,Hobby,New Orleans Saints,8,16.0,20.7,21.54,23.0,8,yes,median of 8 boards in 90d
+Inception,Hobby,New York Giants,7,18.0,27.5,28.5,31.5,7,yes,median of 7 boards in 90d
+Inception,Hobby,New York Jets,8,17.0,21.82,23.55,29.0,8,yes,median of 8 boards in 90d
+Inception,Hobby,Philadelphia Eagles,6,16.0,23.2,27.0,28.5,6,yes,median of 6 boards in 90d
+Inception,Hobby,Pittsburgh Steelers,7,15.0,17.0,18.75,23.8,7,yes,median of 7 boards in 90d
+Inception,Hobby,San Francisco 49ers,9,13.0,17.0,20.0,24.5,9,yes,median of 9 boards in 90d
+Inception,Hobby,Seattle Seahawks,7,12.0,13.95,16.66,20.4,7,yes,median of 7 boards in 90d
+Inception,Hobby,Tampa Bay Buccaneers,9,7.0,13.2,15.0,19.0,9,yes,median of 9 boards in 90d
+Inception,Hobby,Tennessee Titans,7,10.0,20.0,23.25,28.8,7,yes,median of 7 boards in 90d
+Inception,Hobby,Washington Commanders,7,8.0,15.0,17.5,22.5,7,yes,median of 7 boards in 90d
+Inception,hobby,Arizona Cardinals,6,25.29,27.6,29.75,39.0,5,yes,median of 5 boards in 90d
+Inception,hobby,Atlanta Falcons,6,5.6,9.5,11.0,11.25,5,yes,median of 5 boards in 90d
+Inception,hobby,Baltimore Ravens,6,10.0,15.5,18.75,18.75,5,yes,median of 5 boards in 90d
+Inception,hobby,Buffalo Bills,6,16.5,20.25,20.5,23.5,5,yes,median of 5 boards in 90d
+Inception,hobby,Carolina Panthers,6,8.0,10.62,10.62,13.0,5,yes,median of 5 boards in 90d
+Inception,hobby,Chicago Bears,6,19.8,22.0,24.75,25.0,5,yes,median of 5 boards in 90d
+Inception,hobby,Cincinnati Bengals,6,6.0,7.5,9.75,11.03,5,yes,median of 5 boards in 90d
+Inception,hobby,Cleveland Browns,6,19.0,19.8,21.25,25.0,5,yes,median of 5 boards in 90d
+Inception,hobby,Dallas Cowboys,6,14.0,17.5,19.5,19.75,5,yes,median of 5 boards in 90d
+Inception,hobby,Denver Broncos,6,12.0,17.5,20.0,23.0,5,yes,median of 5 boards in 90d
+Inception,hobby,Detroit Lions,6,7.5,10.35,12.25,12.5,5,yes,median of 5 boards in 90d
+Inception,hobby,Green Bay Packers,6,6.0,9.8,11.5,13.75,5,yes,median of 5 boards in 90d
+Inception,hobby,Houston Texans,6,4.0,7.5,9.0,9.75,5,yes,median of 5 boards in 90d
+Inception,hobby,Indianapolis Colts,6,8.0,11.6,12.25,13.28,5,yes,median of 5 boards in 90d
+Inception,hobby,Jacksonville Jaguars,6,3.5,7.5,8.5,11.03,5,yes,median of 5 boards in 90d
+Inception,hobby,Kansas City Chiefs,6,24.65,27.41,28.0,29.5,5,yes,median of 5 boards in 90d
+Inception,hobby,Las Vegas Raiders,6,45.0,47.26,50.0,51.5,5,yes,median of 5 boards in 90d
+Inception,hobby,Los Angeles Chargers,6,9.0,11.0,11.69,12.5,5,yes,median of 5 boards in 90d
+Inception,hobby,Los Angeles Rams,6,27.5,32.5,34.75,39.0,5,yes,median of 5 boards in 90d
+Inception,hobby,Miami Dolphins,6,7.5,12.8,14.5,16.25,5,yes,median of 5 boards in 90d
+Inception,hobby,Minnesota Vikings,6,7.0,11.5,12.0,12.25,5,yes,median of 5 boards in 90d
+Inception,hobby,New England Patriots,6,18.5,29.54,30.4,32.5,5,yes,median of 5 boards in 90d
+Inception,hobby,New Orleans Saints,6,17.77,18.7,19.75,20.5,5,yes,median of 5 boards in 90d
+Inception,hobby,New York Giants,6,18.75,24.52,27.5,29.0,5,yes,median of 5 boards in 90d
+Inception,hobby,New York Jets,6,17.0,21.0,21.38,25.2,5,yes,median of 5 boards in 90d
+Inception,hobby,Philadelphia Eagles,6,17.5,20.82,22.0,23.8,5,yes,median of 5 boards in 90d
+Inception,hobby,Pittsburgh Steelers,6,18.75,20.0,20.25,25.0,5,yes,median of 5 boards in 90d
+Inception,hobby,San Francisco 49ers,6,17.5,20.25,21.0,21.25,5,yes,median of 5 boards in 90d
+Inception,hobby,Seattle Seahawks,6,15.53,16.0,18.0,19.5,5,yes,median of 5 boards in 90d
+Inception,hobby,Tampa Bay Buccaneers,6,10.2,12.32,13.0,13.5,5,yes,median of 5 boards in 90d
+Inception,hobby,Tennessee Titans,6,20.0,21.0,21.25,27.0,5,yes,median of 5 boards in 90d
+Inception,hobby,Washington Commanders,6,12.0,17.5,18.0,20.0,5,yes,median of 5 boards in 90d
+Inception,mixed,Arizona Cardinals,36,14.88,24.0,26.0,62.38,36,yes,median of 36 boards in 90d
+Inception,mixed,Atlanta Falcons,36,0.62,6.0,7.62,11.5,36,yes,median of 36 boards in 90d
+Inception,mixed,Baltimore Ravens,36,6.0,11.0,13.12,22.38,36,yes,median of 36 boards in 90d
+Inception,mixed,Buffalo Bills,36,14.0,20.5,24.0,43.62,36,yes,median of 36 boards in 90d
+Inception,mixed,Carolina Panthers,36,3.0,8.0,10.0,16.12,36,yes,median of 36 boards in 90d
+Inception,mixed,Chicago Bears,36,5.0,21.0,24.25,52.38,36,yes,median of 36 boards in 90d
+Inception,mixed,Cincinnati Bengals,36,3.0,7.0,8.06,11.14,36,yes,median of 36 boards in 90d
+Inception,mixed,Cleveland Browns,36,11.0,15.0,18.0,44.88,36,yes,median of 36 boards in 90d
+Inception,mixed,Dallas Cowboys,35,6.0,12.0,15.0,19.5,35,yes,median of 35 boards in 90d
+Inception,mixed,Denver Broncos,36,6.0,13.0,14.25,28.62,36,yes,median of 36 boards in 90d
+Inception,mixed,Detroit Lions,35,4.0,8.0,11.44,17.5,35,yes,median of 35 boards in 90d
+Inception,mixed,Green Bay Packers,35,5.0,8.0,9.89,14.88,35,yes,median of 35 boards in 90d
+Inception,mixed,Houston Texans,36,3.0,6.0,8.0,12.38,36,yes,median of 36 boards in 90d
+Inception,mixed,Indianapolis Colts,35,5.0,7.0,9.0,16.12,35,yes,median of 35 boards in 90d
+Inception,mixed,Jacksonville Jaguars,36,1.0,6.0,7.12,11.14,36,yes,median of 36 boards in 90d
+Inception,mixed,Kansas City Chiefs,35,15.0,22.0,23.0,41.0,35,yes,median of 35 boards in 90d
+Inception,mixed,Las Vegas Raiders,36,22.38,52.0,60.25,124.88,36,yes,median of 36 boards in 90d
+Inception,mixed,Los Angeles Chargers,35,4.0,7.0,8.0,14.0,35,yes,median of 35 boards in 90d
+Inception,mixed,Los Angeles Rams,36,17.0,22.0,26.0,59.38,36,yes,median of 36 boards in 90d
+Inception,mixed,Miami Dolphins,36,4.0,10.0,11.0,21.12,36,yes,median of 36 boards in 90d
+Inception,mixed,Minnesota Vikings,36,4.0,8.0,11.26,18.0,36,yes,median of 36 boards in 90d
+Inception,mixed,New England Patriots,35,8.12,26.0,28.5,39.5,35,yes,median of 35 boards in 90d
+Inception,mixed,New Orleans Saints,36,10.0,15.0,16.25,39.88,36,yes,median of 36 boards in 90d
+Inception,mixed,New York Giants,35,10.62,20.0,24.0,35.0,35,yes,median of 35 boards in 90d
+Inception,mixed,New York Jets,36,10.0,18.0,20.0,37.38,36,yes,median of 36 boards in 90d
+Inception,mixed,Philadelphia Eagles,36,9.0,18.0,19.0,47.38,36,yes,median of 36 boards in 90d
+Inception,mixed,Pittsburgh Steelers,36,9.0,15.0,18.07,41.67,36,yes,median of 36 boards in 90d
+Inception,mixed,San Francisco 49ers,36,9.0,16.0,18.07,37.38,36,yes,median of 36 boards in 90d
+Inception,mixed,Seattle Seahawks,36,9.0,13.62,16.25,28.62,36,yes,median of 36 boards in 90d
+Inception,mixed,Tampa Bay Buccaneers,35,6.0,10.0,11.5,16.15,35,yes,median of 35 boards in 90d
+Inception,mixed,Tennessee Titans,36,9.0,18.5,22.0,51.12,36,yes,median of 36 boards in 90d
+Inception,mixed,Washington Commanders,36,9.0,11.5,14.25,34.38,36,yes,median of 36 boards in 90d
+Midnight,Hobby,Arizona Cardinals,3,30.0,39.0,40.75,42.5,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Atlanta Falcons,3,3.0,8.33,11.66,15.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Baltimore Ravens,3,10.0,12.75,16.12,19.5,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Buffalo Bills,3,21.0,26.0,26.95,27.9,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Carolina Panthers,3,10.0,13.0,13.02,13.03,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Chicago Bears,3,32.3,33.33,33.66,34.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Cincinnati Bengals,3,18.88,19.0,20.66,22.33,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Cleveland Browns,3,22.33,23.6,26.68,29.75,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Dallas Cowboys,3,21.0,23.33,24.16,25.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Denver Broncos,3,19.0,19.6,23.14,26.67,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Detroit Lions,3,15.0,15.0,18.16,21.33,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Green Bay Packers,3,5.0,6.33,7.67,9.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Houston Texans,3,5.0,5.67,7.33,9.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Indianapolis Colts,3,6.0,11.0,14.25,17.5,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Jacksonville Jaguars,3,7.0,9.0,11.25,13.5,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Kansas City Chiefs,3,30.0,31.0,36.75,42.5,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Las Vegas Raiders,3,61.66,69.0,72.0,75.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Los Angeles Chargers,3,7.0,13.0,14.0,15.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Los Angeles Rams,3,35.0,45.0,45.0,45.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Miami Dolphins,3,8.0,8.0,8.84,9.67,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Minnesota Vikings,3,10.0,12.5,12.91,13.33,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,New England Patriots,3,39.2,43.33,43.47,43.6,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,New Orleans Saints,3,18.67,23.0,23.75,24.5,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,New York Giants,3,29.5,30.0,31.09,32.17,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,New York Jets,3,20.0,24.0,24.5,25.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Philadelphia Eagles,3,22.4,28.33,31.41,34.5,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Pittsburgh Steelers,3,17.4,22.0,23.5,25.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,San Francisco 49ers,3,20.0,25.0,27.5,30.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Seattle Seahawks,3,20.0,21.0,22.5,24.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Tampa Bay Buccaneers,3,19.6,23.1,24.55,26.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Tennessee Titans,3,22.0,26.0,29.66,33.33,3,thin,"only 3 boards total - median shown, treat as a range"
+Midnight,Hobby,Washington Commanders,2,18.0,18.25,18.38,18.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Midnight,hobby,Arizona Cardinals,7,24.0,30.0,33.05,37.5,7,yes,median of 7 boards in 90d
+Midnight,hobby,Atlanta Falcons,7,6.67,8.0,9.5,15.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Baltimore Ravens,7,9.0,10.0,14.16,17.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Buffalo Bills,7,15.0,17.0,24.1,25.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Carolina Panthers,7,8.0,10.0,11.0,13.88,7,yes,median of 7 boards in 90d
+Midnight,hobby,Chicago Bears,7,28.0,34.0,35.5,36.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Cincinnati Bengals,7,13.0,16.0,18.0,21.33,7,yes,median of 7 boards in 90d
+Midnight,hobby,Cleveland Browns,7,18.0,20.0,22.5,26.33,7,yes,median of 7 boards in 90d
+Midnight,hobby,Dallas Cowboys,7,16.0,16.15,17.0,21.33,7,yes,median of 7 boards in 90d
+Midnight,hobby,Denver Broncos,7,14.0,17.0,20.5,25.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Detroit Lions,7,9.0,13.07,16.0,22.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Green Bay Packers,7,8.0,8.22,9.0,9.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Houston Texans,6,6.0,7.0,7.75,9.0,6,yes,median of 6 boards in 90d
+Midnight,hobby,Indianapolis Colts,7,7.0,9.0,9.7,15.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Jacksonville Jaguars,7,8.0,14.0,15.5,18.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Kansas City Chiefs,7,22.0,26.0,28.05,35.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Las Vegas Raiders,7,65.0,69.0,73.0,75.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Los Angeles Chargers,7,6.0,8.0,10.34,12.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Los Angeles Rams,6,17.0,20.0,21.5,35.1,6,yes,median of 6 boards in 90d
+Midnight,hobby,Miami Dolphins,7,8.0,10.0,11.0,11.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Minnesota Vikings,7,9.0,11.0,15.5,24.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,New England Patriots,7,24.0,28.0,35.84,48.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,New Orleans Saints,7,14.0,18.0,19.0,25.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,New York Giants,7,15.0,20.0,23.34,27.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,New York Jets,7,14.0,17.0,20.5,22.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Philadelphia Eagles,7,14.0,18.0,21.5,28.33,7,yes,median of 7 boards in 90d
+Midnight,hobby,Pittsburgh Steelers,7,19.0,23.0,27.5,28.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,San Francisco 49ers,7,20.0,22.0,23.5,25.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Seattle Seahawks,7,18.0,26.0,30.5,32.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Tampa Bay Buccaneers,7,17.0,24.0,25.16,28.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Tennessee Titans,7,15.0,20.0,24.5,30.0,7,yes,median of 7 boards in 90d
+Midnight,hobby,Washington Commanders,7,10.0,16.0,16.0,23.33,7,yes,median of 7 boards in 90d
+Midnight,mixed,Arizona Cardinals,10,13.0,25.0,30.41,85.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Atlanta Falcons,9,5.0,9.25,9.88,11.05,9,yes,median of 9 boards in 90d
+Midnight,mixed,Baltimore Ravens,10,4.0,12.07,12.85,16.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Buffalo Bills,10,19.0,28.3,30.5,32.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Carolina Panthers,10,9.0,12.38,13.0,15.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Chicago Bears,10,14.0,28.94,30.96,31.88,10,yes,median of 10 boards in 90d
+Midnight,mixed,Cincinnati Bengals,9,10.0,20.0,20.5,21.12,9,yes,median of 9 boards in 90d
+Midnight,mixed,Cleveland Browns,10,14.0,22.38,24.82,32.5,10,yes,median of 10 boards in 90d
+Midnight,mixed,Dallas Cowboys,10,7.0,22.12,24.88,25.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Denver Broncos,10,12.0,22.19,24.72,25.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Detroit Lions,10,9.0,14.44,15.96,16.12,10,yes,median of 10 boards in 90d
+Midnight,mixed,Green Bay Packers,10,5.5,7.5,10.21,13.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Houston Texans,10,4.0,6.56,9.0,11.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Indianapolis Colts,10,6.0,9.0,9.72,12.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Jacksonville Jaguars,10,6.0,10.81,11.12,15.75,10,yes,median of 10 boards in 90d
+Midnight,mixed,Kansas City Chiefs,10,16.0,29.02,30.5,31.12,10,yes,median of 10 boards in 90d
+Midnight,mixed,Las Vegas Raiders,9,38.0,61.75,62.38,62.5,9,yes,median of 9 boards in 90d
+Midnight,mixed,Los Angeles Chargers,10,2.0,9.57,9.88,13.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Los Angeles Rams,10,21.0,30.88,32.38,37.4,10,yes,median of 10 boards in 90d
+Midnight,mixed,Miami Dolphins,10,5.0,9.57,9.88,17.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Minnesota Vikings,10,7.0,10.19,12.0,15.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,New England Patriots,10,21.0,37.0,40.5,41.12,10,yes,median of 10 boards in 90d
+Midnight,mixed,New Orleans Saints,10,10.0,20.88,22.22,25.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,New York Giants,10,13.0,24.45,24.88,30.8,10,yes,median of 10 boards in 90d
+Midnight,mixed,New York Jets,10,9.0,21.25,22.38,32.73,10,yes,median of 10 boards in 90d
+Midnight,mixed,Philadelphia Eagles,9,8.0,22.38,22.38,52.0,9,yes,median of 9 boards in 90d
+Midnight,mixed,Pittsburgh Steelers,10,10.88,20.8,22.38,25.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,San Francisco 49ers,10,13.0,24.56,24.88,28.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Seattle Seahawks,10,12.0,18.31,18.62,20.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Tampa Bay Buccaneers,10,15.0,23.39,34.88,35.0,10,yes,median of 10 boards in 90d
+Midnight,mixed,Tennessee Titans,9,11.0,21.75,22.38,30.8,9,yes,median of 9 boards in 90d
+Midnight,mixed,Washington Commanders,9,8.0,18.62,18.62,22.0,9,yes,median of 9 boards in 90d
+Mixed,Hobby,Atlanta Falcons,2,3.33,5.42,6.46,7.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Baltimore Ravens,2,1.67,29.59,43.54,57.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Buffalo Bills,2,0.0,17.5,26.25,35.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Carolina Panthers,2,9.75,9.88,9.94,10.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Chicago Bears,2,18.0,35.66,44.5,53.33,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Cincinnati Bengals,2,46.25,48.12,49.06,50.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Cleveland Browns,2,40.0,42.5,43.75,45.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Dallas Cowboys,2,25.0,32.5,36.25,40.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Denver Broncos,2,18.75,34.04,41.69,49.33,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Detroit Lions,1,8.75,8.75,8.75,8.75,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Hobby,Green Bay Packers,2,0.33,2.67,3.83,5.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Houston Texans,2,0.33,2.17,3.08,4.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Indianapolis Colts,2,5.0,5.0,5.0,5.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Jacksonville Jaguars,2,2.5,3.75,4.38,5.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Kansas City Chiefs,1,25.0,25.0,25.0,25.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Hobby,Las Vegas Raiders,2,42.5,75.41,91.87,108.33,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Los Angeles Chargers,1,30.67,30.67,30.67,30.67,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Hobby,Los Angeles Rams,2,16.67,30.21,36.98,43.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Miami Dolphins,2,1.67,5.21,6.98,8.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Minnesota Vikings,2,6.67,8.34,9.17,10.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,New England Patriots,2,21.25,36.88,44.69,52.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,New Orleans Saints,1,12.5,12.5,12.5,12.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Hobby,New York Giants,1,75.0,75.0,75.0,75.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Hobby,New York Jets,2,5.1,13.8,18.15,22.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Pittsburgh Steelers,1,0.0,0.0,0.0,0.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Hobby,San Francisco 49ers,1,50.0,50.0,50.0,50.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Hobby,Seattle Seahawks,2,13.75,33.54,43.44,53.33,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Tampa Bay Buccaneers,2,12.5,22.09,26.88,31.67,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Hobby,Tennessee Titans,1,26.25,26.25,26.25,26.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Hobby,Washington Commanders,2,6.67,11.71,14.23,16.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Jumbo,Arizona Cardinals,1,43.33,43.33,43.33,43.33,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Atlanta Falcons,1,37.25,37.25,37.25,37.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Baltimore Ravens,1,57.25,57.25,57.25,57.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Carolina Panthers,1,37.25,37.25,37.25,37.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Chicago Bears,2,39.67,94.71,122.23,149.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Jumbo,Cincinnati Bengals,1,87.25,87.25,87.25,87.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Cleveland Browns,1,18.33,18.33,18.33,18.33,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Dallas Cowboys,2,17.67,30.71,37.23,43.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Jumbo,Denver Broncos,2,20.0,31.88,37.81,43.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Jumbo,Detroit Lions,1,37.25,37.25,37.25,37.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Green Bay Packers,1,10.0,10.0,10.0,10.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Houston Texans,2,6.67,14.46,18.36,22.25,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Jumbo,Indianapolis Colts,1,8.33,8.33,8.33,8.33,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Jacksonville Jaguars,1,16.67,16.67,16.67,16.67,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Kansas City Chiefs,1,55.0,55.0,55.0,55.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Las Vegas Raiders,1,83.33,83.33,83.33,83.33,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Miami Dolphins,2,10.0,17.38,21.06,24.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Jumbo,Minnesota Vikings,2,16.67,22.71,25.73,28.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Jumbo,New England Patriots,1,42.0,42.0,42.0,42.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,New Orleans Saints,1,49.75,49.75,49.75,49.75,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,New York Giants,1,74.75,74.75,74.75,74.75,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,New York Jets,2,11.67,26.96,34.6,42.25,2,thin,"only 2 boards total - median shown, treat as a range"
+Mixed,Jumbo,Philadelphia Eagles,1,32.5,32.5,32.5,32.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Pittsburgh Steelers,1,62.25,62.25,62.25,62.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Seattle Seahawks,1,17.33,17.33,17.33,17.33,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Tampa Bay Buccaneers,1,30.33,30.33,30.33,30.33,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Tennessee Titans,1,57.5,57.5,57.5,57.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Jumbo,Washington Commanders,1,50.0,50.0,50.0,50.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Arizona Cardinals,1,35.0,35.0,35.0,35.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Atlanta Falcons,1,9.0,9.0,9.0,9.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Baltimore Ravens,1,13.0,13.0,13.0,13.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Buffalo Bills,1,35.0,35.0,35.0,35.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Carolina Panthers,1,13.0,13.0,13.0,13.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Chicago Bears,1,24.0,24.0,24.0,24.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Cincinnati Bengals,1,20.0,20.0,20.0,20.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Cleveland Browns,1,50.0,50.0,50.0,50.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Dallas Cowboys,1,45.0,45.0,45.0,45.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Denver Broncos,1,20.0,20.0,20.0,20.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Detroit Lions,1,13.0,13.0,13.0,13.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Green Bay Packers,1,7.0,7.0,7.0,7.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Houston Texans,1,7.0,7.0,7.0,7.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Indianapolis Colts,1,10.0,10.0,10.0,10.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Jacksonville Jaguars,1,12.0,12.0,12.0,12.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Kansas City Chiefs,1,30.0,30.0,30.0,30.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Las Vegas Raiders,1,48.0,48.0,48.0,48.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Los Angeles Chargers,1,15.0,15.0,15.0,15.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Miami Dolphins,1,17.0,17.0,17.0,17.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Minnesota Vikings,1,16.0,16.0,16.0,16.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,New Orleans Saints,1,20.0,20.0,20.0,20.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,New York Giants,1,20.0,20.0,20.0,20.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,New York Jets,1,19.0,19.0,19.0,19.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Philadelphia Eagles,1,22.0,22.0,22.0,22.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Pittsburgh Steelers,1,15.0,15.0,15.0,15.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,San Francisco 49ers,1,28.0,28.0,28.0,28.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Seattle Seahawks,1,15.0,15.0,15.0,15.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Tampa Bay Buccaneers,1,23.0,23.0,23.0,23.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Tennessee Titans,1,27.0,27.0,27.0,27.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Mega,Washington Commanders,1,19.0,19.0,19.0,19.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Arizona Cardinals,1,1.25,1.25,1.25,1.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Atlanta Falcons,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Baltimore Ravens,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Buffalo Bills,1,2.25,2.25,2.25,2.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Carolina Panthers,1,0.5,0.5,0.5,0.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Chicago Bears,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Cincinnati Bengals,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Cleveland Browns,1,1.35,1.35,1.35,1.35,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Dallas Cowboys,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Denver Broncos,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Detroit Lions,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Green Bay Packers,1,1.25,1.25,1.25,1.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Houston Texans,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Indianapolis Colts,1,0.5,0.5,0.5,0.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Jacksonville Jaguars,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Kansas City Chiefs,1,2.25,2.25,2.25,2.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Las Vegas Raiders,1,3.5,3.5,3.5,3.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Los Angeles Chargers,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Los Angeles Rams,1,2.25,2.25,2.25,2.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Miami Dolphins,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Minnesota Vikings,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,New England Patriots,1,2.25,2.25,2.25,2.25,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,New Orleans Saints,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,New York Giants,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,New York Jets,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Philadelphia Eagles,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Pittsburgh Steelers,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,San Francisco 49ers,1,2.15,2.15,2.15,2.15,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Seattle Seahawks,1,1.35,1.35,1.35,1.35,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Tampa Bay Buccaneers,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Tennessee Titans,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Mixed,Value,Washington Commanders,1,0.5,0.5,0.5,0.5,1,no,"1 board(s) - observations only, no fair price"
+Mixed,mixed,Arizona Cardinals,5,1.0,43.2,103.5,400.0,5,yes,median of 5 boards in 90d
+Mixed,mixed,Atlanta Falcons,7,1.5,16.0,33.1,35.0,7,yes,median of 7 boards in 90d
+Mixed,mixed,Baltimore Ravens,5,1.5,12.0,18.4,44.0,5,yes,median of 5 boards in 90d
+Mixed,mixed,Buffalo Bills,5,5.0,20.0,30.6,76.0,5,yes,median of 5 boards in 90d
+Mixed,mixed,Carolina Panthers,6,2.5,15.2,31.25,44.0,6,yes,median of 6 boards in 90d
+Mixed,mixed,Chicago Bears,5,6.5,27.0,42.0,84.15,5,yes,median of 5 boards in 90d
+Mixed,mixed,Cincinnati Bengals,6,2.0,18.61,63.0,79.0,6,yes,median of 6 boards in 90d
+Mixed,mixed,Cleveland Browns,5,12.5,26.35,79.0,84.15,5,yes,median of 5 boards in 90d
+Mixed,mixed,Dallas Cowboys,5,3.88,5.0,16.0,18.4,5,yes,median of 5 boards in 90d
+Mixed,mixed,Denver Broncos,5,3.0,19.0,28.0,56.0,5,yes,median of 5 boards in 90d
+Mixed,mixed,Detroit Lions,5,4.0,15.3,44.0,59.0,5,yes,median of 5 boards in 90d
+Mixed,mixed,Green Bay Packers,3,6.0,12.0,20.5,29.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Mixed,mixed,Houston Texans,5,3.0,7.6,12.0,27.2,5,yes,median of 5 boards in 90d
+Mixed,mixed,Indianapolis Colts,5,4.5,18.0,24.65,33.15,5,yes,median of 5 boards in 90d
+Mixed,mixed,Jacksonville Jaguars,4,6.4,12.0,19.38,32.5,4,thin,"only 4 boards total - median shown, treat as a range"
+Mixed,mixed,Kansas City Chiefs,6,5.0,32.6,82.05,155.0,6,yes,median of 6 boards in 90d
+Mixed,mixed,Las Vegas Raiders,5,10.0,75.0,185.0,255.0,5,yes,median of 5 boards in 90d
+Mixed,mixed,Los Angeles Chargers,5,1.5,11.0,17.0,39.0,5,yes,median of 5 boards in 90d
+Mixed,mixed,Los Angeles Rams,6,3.0,36.6,97.88,119.0,6,yes,median of 6 boards in 90d
+Mixed,mixed,Miami Dolphins,5,1.5,11.5,12.8,32.0,5,yes,median of 5 boards in 90d
+Mixed,mixed,Minnesota Vikings,6,3.2,29.95,41.04,45.0,6,yes,median of 6 boards in 90d
+Mixed,mixed,New England Patriots,5,10.0,26.25,165.0,179.0,5,yes,median of 5 boards in 90d
+Mixed,mixed,New Orleans Saints,6,3.0,19.5,50.0,65.0,6,yes,median of 6 boards in 90d
+Mixed,mixed,New York Giants,5,9.0,22.05,40.8,75.65,5,yes,median of 5 boards in 90d
+Mixed,mixed,New York Jets,4,3.0,22.66,40.25,83.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Mixed,mixed,Philadelphia Eagles,3,2.5,18.0,43.5,69.0,3,thin,"only 3 boards total - median shown, treat as a range"
+Mixed,mixed,Pittsburgh Steelers,6,4.0,19.83,50.0,69.0,6,yes,median of 6 boards in 90d
+Mixed,mixed,San Francisco 49ers,3,4.0,5.0,12.25,19.5,3,thin,"only 3 boards total - median shown, treat as a range"
+Mixed,mixed,Seattle Seahawks,6,3.5,38.6,58.8,69.0,6,yes,median of 6 boards in 90d
+Mixed,mixed,Tampa Bay Buccaneers,4,5.0,45.5,71.5,79.0,4,thin,"only 4 boards total - median shown, treat as a range"
+Mixed,mixed,Tennessee Titans,6,8.0,28.35,65.8,85.0,6,yes,median of 6 boards in 90d
+Mixed,mixed,Washington Commanders,5,4.0,22.0,58.65,59.0,5,yes,median of 5 boards in 90d
+Prizm,Hobby,Arizona Cardinals,1,12.0,12.0,12.0,12.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Atlanta Falcons,1,12.0,12.0,12.0,12.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Baltimore Ravens,1,27.0,27.0,27.0,27.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Buffalo Bills,1,30.0,30.0,30.0,30.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Carolina Panthers,1,30.0,30.0,30.0,30.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Chicago Bears,1,35.0,35.0,35.0,35.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Cincinnati Bengals,1,39.0,39.0,39.0,39.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Cleveland Browns,1,33.15,33.15,33.15,33.15,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Dallas Cowboys,1,25.0,25.0,25.0,25.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Denver Broncos,1,25.0,25.0,25.0,25.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Detroit Lions,1,25.0,25.0,25.0,25.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Green Bay Packers,1,30.0,30.0,30.0,30.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Houston Texans,1,10.55,10.55,10.55,10.55,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Indianapolis Colts,1,15.75,15.75,15.75,15.75,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Jacksonville Jaguars,1,33.0,33.0,33.0,33.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Kansas City Chiefs,1,69.0,69.0,69.0,69.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Las Vegas Raiders,1,47.0,47.0,47.0,47.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Los Angeles Chargers,1,25.0,25.0,25.0,25.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Los Angeles Rams,1,25.0,25.0,25.0,25.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Miami Dolphins,1,19.0,19.0,19.0,19.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Minnesota Vikings,1,25.0,25.0,25.0,25.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,New England Patriots,1,30.0,30.0,30.0,30.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,New Orleans Saints,1,32.0,32.0,32.0,32.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,New York Giants,1,63.0,63.0,63.0,63.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,New York Jets,1,12.0,12.0,12.0,12.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Philadelphia Eagles,1,35.0,35.0,35.0,35.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Pittsburgh Steelers,1,25.0,25.0,25.0,25.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,San Francisco 49ers,1,25.0,25.0,25.0,25.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Seattle Seahawks,1,15.75,15.75,15.75,15.75,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Tampa Bay Buccaneers,1,35.0,35.0,35.0,35.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Tennessee Titans,1,44.0,44.0,44.0,44.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,Hobby,Washington Commanders,1,17.0,17.0,17.0,17.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Arizona Cardinals,1,6.0,6.0,6.0,6.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Atlanta Falcons,1,33.0,33.0,33.0,33.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Baltimore Ravens,1,19.0,19.0,19.0,19.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Buffalo Bills,1,19.8,19.8,19.8,19.8,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Carolina Panthers,1,41.65,41.65,41.65,41.65,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Chicago Bears,1,6.0,6.0,6.0,6.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Cincinnati Bengals,1,18.0,18.0,18.0,18.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Cleveland Browns,1,3.4,3.4,3.4,3.4,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Dallas Cowboys,1,10.4,10.4,10.4,10.4,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Detroit Lions,1,35.0,35.0,35.0,35.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Green Bay Packers,1,20.0,20.0,20.0,20.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Houston Texans,1,40.0,40.0,40.0,40.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Indianapolis Colts,1,15.4,15.4,15.4,15.4,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Jacksonville Jaguars,1,15.5,15.5,15.5,15.5,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Kansas City Chiefs,1,36.0,36.0,36.0,36.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Las Vegas Raiders,1,10.0,10.0,10.0,10.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Los Angeles Chargers,1,10.0,10.0,10.0,10.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Los Angeles Rams,1,35.0,35.0,35.0,35.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Miami Dolphins,1,16.0,16.0,16.0,16.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,New England Patriots,1,15.0,15.0,15.0,15.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,New Orleans Saints,1,5.0,5.0,5.0,5.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,New York Giants,1,13.0,13.0,13.0,13.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,New York Jets,1,6.0,6.0,6.0,6.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Philadelphia Eagles,1,14.0,14.0,14.0,14.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Pittsburgh Steelers,1,9.0,9.0,9.0,9.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,San Francisco 49ers,1,15.2,15.2,15.2,15.2,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Seattle Seahawks,1,35.0,35.0,35.0,35.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Tampa Bay Buccaneers,1,7.2,7.2,7.2,7.2,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Tennessee Titans,1,13.0,13.0,13.0,13.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,hobby,Washington Commanders,1,5.0,5.0,5.0,5.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Arizona Cardinals,1,14.0,14.0,14.0,14.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Atlanta Falcons,1,12.0,12.0,12.0,12.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Baltimore Ravens,1,11.05,11.05,11.05,11.05,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Buffalo Bills,2,0.9,7.95,11.47,15.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Prizm,mixed,Carolina Panthers,1,9.0,9.0,9.0,9.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Chicago Bears,1,21.6,21.6,21.6,21.6,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Cincinnati Bengals,1,12.0,12.0,12.0,12.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Cleveland Browns,1,9.0,9.0,9.0,9.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Dallas Cowboys,1,12.0,12.0,12.0,12.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Denver Broncos,1,19.55,19.55,19.55,19.55,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Detroit Lions,2,2.8,7.25,9.47,11.7,2,thin,"only 2 boards total - median shown, treat as a range"
+Prizm,mixed,Green Bay Packers,1,15.0,15.0,15.0,15.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Houston Texans,1,12.2,12.2,12.2,12.2,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Indianapolis Colts,1,8.0,8.0,8.0,8.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Jacksonville Jaguars,1,19.0,19.0,19.0,19.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Kansas City Chiefs,2,0.5,8.75,12.88,17.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Prizm,mixed,Las Vegas Raiders,1,19.0,19.0,19.0,19.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Los Angeles Chargers,2,6.0,9.5,11.25,13.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Prizm,mixed,Los Angeles Rams,1,12.0,12.0,12.0,12.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Miami Dolphins,1,13.0,13.0,13.0,13.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Minnesota Vikings,1,13.0,13.0,13.0,13.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,New England Patriots,1,25.0,25.0,25.0,25.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,New Orleans Saints,2,5.2,7.6,8.8,10.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Prizm,mixed,New York Giants,2,2.5,9.0,12.25,15.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Prizm,mixed,New York Jets,2,0.1,4.55,6.78,9.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Prizm,mixed,Philadelphia Eagles,1,13.0,13.0,13.0,13.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Pittsburgh Steelers,2,0.1,5.05,7.53,10.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Prizm,mixed,San Francisco 49ers,1,15.0,15.0,15.0,15.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Seattle Seahawks,1,11.0,11.0,11.0,11.0,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Tampa Bay Buccaneers,1,4.3,4.3,4.3,4.3,1,no,"1 board(s) - observations only, no fair price"
+Prizm,mixed,Tennessee Titans,2,2.0,5.0,6.5,8.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Prizm,mixed,Washington Commanders,1,20.0,20.0,20.0,20.0,1,no,"1 board(s) - observations only, no fair price"
+Resurgence,hobby,Arizona Cardinals,2,6.25,7.88,8.69,9.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Atlanta Falcons,2,8.0,8.5,8.75,9.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Baltimore Ravens,2,14.5,14.75,14.88,15.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Buffalo Bills,2,15.3,15.4,15.45,15.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Carolina Panthers,2,11.0,13.3,14.45,15.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Chicago Bears,2,19.75,21.68,22.64,23.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Cincinnati Bengals,1,17.0,17.0,17.0,17.0,1,no,"1 board(s) - observations only, no fair price"
+Resurgence,hobby,Cleveland Browns,2,15.6,18.3,19.65,21.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Dallas Cowboys,2,11.6,11.68,11.71,11.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Denver Broncos,1,17.5,17.5,17.5,17.5,1,no,"1 board(s) - observations only, no fair price"
+Resurgence,hobby,Detroit Lions,2,12.5,13.0,13.25,13.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Green Bay Packers,2,9.4,14.45,16.98,19.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Houston Texans,2,8.8,10.4,11.2,12.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Indianapolis Colts,2,11.8,14.4,15.7,17.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Jacksonville Jaguars,2,9.5,12.55,14.07,15.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Kansas City Chiefs,2,17.25,18.43,19.01,19.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Las Vegas Raiders,2,17.23,18.62,19.31,20.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Los Angeles Chargers,2,12.0,13.25,13.88,14.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Los Angeles Rams,2,13.25,13.88,14.19,14.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Miami Dolphins,2,7.25,7.42,7.51,7.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Minnesota Vikings,2,8.5,9.0,9.25,9.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,New England Patriots,2,30.0,32.38,33.56,34.75,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,New Orleans Saints,2,20.0,21.8,22.7,23.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,New York Giants,2,37.5,38.75,39.38,40.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,New York Jets,2,5.8,7.65,8.57,9.5,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Philadelphia Eagles,2,10.5,13.05,14.32,15.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Pittsburgh Steelers,2,10.75,11.18,11.39,11.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,San Francisco 49ers,2,15.0,17.3,18.45,19.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Seattle Seahawks,2,9.99,10.79,11.2,11.6,2,thin,"only 2 boards total - median shown, treat as a range"
+Resurgence,hobby,Tampa Bay Buccaneers,1,26.55,26.55,26.55,26.55,1,no,"1 board(s) - observations only, no fair price"
+Resurgence,hobby,Tennessee Titans,1,32.5,32.5,32.5,32.5,1,no,"1 board(s) - observations only, no fair price"
+Resurgence,hobby,Washington Commanders,2,10.0,10.5,10.75,11.0,2,thin,"only 2 boards total - median shown, treat as a range"
+Select,mixed,Arizona Cardinals,1,27.0,27.0,27.0,27.0,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Atlanta Falcons,1,10.4,10.4,10.4,10.4,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Baltimore Ravens,1,14.5,14.5,14.5,14.5,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Buffalo Bills,1,24.5,24.5,24.5,24.5,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Carolina Panthers,1,13.0,13.0,13.0,13.0,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Chicago Bears,1,25.6,25.6,25.6,25.6,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Cincinnati Bengals,1,9.45,9.45,9.45,9.45,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Cleveland Browns,1,24.5,24.5,24.5,24.5,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Dallas Cowboys,1,21.5,21.5,21.5,21.5,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Denver Broncos,1,17.2,17.2,17.2,17.2,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Detroit Lions,1,8.0,8.0,8.0,8.0,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Green Bay Packers,1,9.5,9.5,9.5,9.5,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Houston Texans,1,6.0,6.0,6.0,6.0,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Indianapolis Colts,1,10.4,10.4,10.4,10.4,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Jacksonville Jaguars,1,7.0,7.0,7.0,7.0,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Kansas City Chiefs,1,32.0,32.0,32.0,32.0,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Las Vegas Raiders,1,51.6,51.6,51.6,51.6,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Los Angeles Chargers,1,10.0,10.0,10.0,10.0,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Los Angeles Rams,1,28.0,28.0,28.0,28.0,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Miami Dolphins,1,16.65,16.65,16.65,16.65,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Minnesota Vikings,1,9.5,9.5,9.5,9.5,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,New England Patriots,1,32.0,32.0,32.0,32.0,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,New Orleans Saints,1,8.5,8.5,8.5,8.5,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,New York Giants,1,17.5,17.5,17.5,17.5,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,New York Jets,1,19.2,19.2,19.2,19.2,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Philadelphia Eagles,1,17.5,17.5,17.5,17.5,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Pittsburgh Steelers,1,20.0,20.0,20.0,20.0,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,San Francisco 49ers,1,21.0,21.0,21.0,21.0,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Seattle Seahawks,1,14.8,14.8,14.8,14.8,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Tampa Bay Buccaneers,1,14.4,14.4,14.4,14.4,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Tennessee Titans,1,20.4,20.4,20.4,20.4,1,no,"1 board(s) - observations only, no fair price"
+Select,mixed,Washington Commanders,1,17.2,17.2,17.2,17.2,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Arizona Cardinals,1,0.5,0.5,0.5,0.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Atlanta Falcons,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Baltimore Ravens,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Buffalo Bills,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Carolina Panthers,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Chicago Bears,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Cincinnati Bengals,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Cleveland Browns,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Dallas Cowboys,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Denver Broncos,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Detroit Lions,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Green Bay Packers,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Houston Texans,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Indianapolis Colts,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Jacksonville Jaguars,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Kansas City Chiefs,1,4.0,4.0,4.0,4.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Las Vegas Raiders,1,4.0,4.0,4.0,4.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Los Angeles Chargers,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Los Angeles Rams,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Miami Dolphins,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Minnesota Vikings,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,New England Patriots,1,2.5,2.5,2.5,2.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,New Orleans Saints,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,New York Giants,1,6.5,6.5,6.5,6.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,New York Jets,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Philadelphia Eagles,1,1.5,1.5,1.5,1.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Pittsburgh Steelers,1,2.0,2.0,2.0,2.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,San Francisco 49ers,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Seattle Seahawks,1,3.5,3.5,3.5,3.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Tampa Bay Buccaneers,1,0.5,0.5,0.5,0.5,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Tennessee Titans,1,3.0,3.0,3.0,3.0,1,no,"1 board(s) - observations only, no fair price"
+Select,retail mega,Washington Commanders,1,1.0,1.0,1.0,1.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Arizona Cardinals,1,8.0,8.0,8.0,8.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Atlanta Falcons,1,8.5,8.5,8.5,8.5,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Baltimore Ravens,1,12.75,12.75,12.75,12.75,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Buffalo Bills,1,23.0,23.0,23.0,23.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Carolina Panthers,1,19.0,19.0,19.0,19.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Chicago Bears,1,19.2,19.2,19.2,19.2,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Cincinnati Bengals,1,34.0,34.0,34.0,34.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Cleveland Browns,1,28.9,28.9,28.9,28.9,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Dallas Cowboys,1,15.2,15.2,15.2,15.2,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Denver Broncos,1,34.0,34.0,34.0,34.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Detroit Lions,1,12.75,12.75,12.75,12.75,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Green Bay Packers,1,18.7,18.7,18.7,18.7,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Houston Texans,1,10.5,10.5,10.5,10.5,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Indianapolis Colts,1,11.0,11.0,11.0,11.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Jacksonville Jaguars,1,15.2,15.2,15.2,15.2,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Kansas City Chiefs,1,28.0,28.0,28.0,28.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Las Vegas Raiders,1,25.0,25.0,25.0,25.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Los Angeles Chargers,1,11.0,11.0,11.0,11.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Los Angeles Rams,1,10.5,10.5,10.5,10.5,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Miami Dolphins,1,10.0,10.0,10.0,10.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Minnesota Vikings,1,15.2,15.2,15.2,15.2,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,New England Patriots,1,34.3,34.3,34.3,34.3,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,New Orleans Saints,1,15.3,15.3,15.3,15.3,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,New York Giants,1,58.65,58.65,58.65,58.65,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,New York Jets,1,8.0,8.0,8.0,8.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Philadelphia Eagles,1,20.4,20.4,20.4,20.4,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Pittsburgh Steelers,1,12.0,12.0,12.0,12.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,San Francisco 49ers,1,19.2,19.2,19.2,19.2,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Seattle Seahawks,1,15.0,15.0,15.0,15.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Tampa Bay Buccaneers,1,45.0,45.0,45.0,45.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Tennessee Titans,1,41.65,41.65,41.65,41.65,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,hobby,Washington Commanders,1,28.9,28.9,28.9,28.9,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Arizona Cardinals,1,7.25,7.25,7.25,7.25,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Atlanta Falcons,1,6.5,6.5,6.5,6.5,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Baltimore Ravens,1,12.25,12.25,12.25,12.25,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Buffalo Bills,1,13.8,13.8,13.8,13.8,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Carolina Panthers,1,12.25,12.25,12.25,12.25,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Chicago Bears,1,17.75,17.75,17.75,17.75,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Cincinnati Bengals,1,17.25,17.25,17.25,17.25,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Cleveland Browns,1,17.25,17.25,17.25,17.25,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Detroit Lions,1,7.8,7.8,7.8,7.8,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Green Bay Packers,1,11.8,11.8,11.8,11.8,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Houston Texans,1,7.5,7.5,7.5,7.5,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Indianapolis Colts,1,8.75,8.75,8.75,8.75,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Jacksonville Jaguars,1,11.0,11.0,11.0,11.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Kansas City Chiefs,1,22.25,22.25,22.25,22.25,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Las Vegas Raiders,1,18.75,18.75,18.75,18.75,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Los Angeles Chargers,1,8.29,8.29,8.29,8.29,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Los Angeles Rams,1,9.75,9.75,9.75,9.75,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Miami Dolphins,1,6.25,6.25,6.25,6.25,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Minnesota Vikings,1,10.5,10.5,10.5,10.5,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,New England Patriots,1,20.5,20.5,20.5,20.5,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,New Orleans Saints,1,8.75,8.75,8.75,8.75,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,New York Giants,1,37.25,37.25,37.25,37.25,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,New York Jets,1,6.5,6.5,6.5,6.5,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Pittsburgh Steelers,1,9.75,9.75,9.75,9.75,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,San Francisco 49ers,1,14.75,14.75,14.75,14.75,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Seattle Seahawks,1,10.0,10.0,10.0,10.0,1,no,"1 board(s) - observations only, no fair price"
+Signature Class,mixed,Tennessee Titans,1,22.25,22.25,22.25,22.25,1,no,"1 board(s) - observations only, no fair price"
