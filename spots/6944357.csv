@@ -1,38 +1,35 @@
 spot,price,state,buyer
-Bears,,OPEN,
-Bengals,,OPEN,
-Bills,,OPEN,
-Broncos,,OPEN,
-Browns,,OPEN,
-Buccaneers,,OPEN,
-Cardinals,,OPEN,
-Chargers,,OPEN,
-Chiefs,,OPEN,
-Colts,,OPEN,
-Commanders,,OPEN,
-Cowboys,,OPEN,
-Dolphins,,OPEN,
-Eagles,,OPEN,
-Falcons,,OPEN,
-Giants,,OPEN,
-Jaguars,,OPEN,
-Jets,,OPEN,
-Lions,,OPEN,
-Packers,,OPEN,
-Panthers,,OPEN,
-Patriots,,OPEN,
-Raiders ,,OPEN,
-Rams,,OPEN,
-Ravens,,OPEN,
-Saints,,OPEN,
-Seahawks,,OPEN,
-Steelers,,OPEN,
-Texans,,OPEN,
-Titans,,OPEN,
-Vikings,,OPEN,
-49ers,,OPEN,
-SEC,,OPEN,
-BIG TEN,,OPEN,
-ACC,,OPEN,
-BIG 12,,OPEN,
-OTHERS,,OPEN,
+Bears,14,SOLD,elprimotx
+Bengals,15,SOLD,cardbusting
+Bills,17,SOLD,slushiecollects
+Broncos,5,SOLD,elprimotx
+Browns,14,SOLD,cardbusting
+Buccaneers,10,SOLD,munky40oz
+Cardinals,11,SOLD,cardbusting
+Chiefs,19,SOLD,laurennicole5140
+Colts,1,SOLD,cardbusting
+Commanders,15,SOLD,cardbusting
+Cowboys,1,SOLD,elprimotx
+Dolphins,10,SOLD,cardbusting
+Eagles,13,SOLD,cardbusting
+Falcons,12,SOLD,munky40oz
+Giants,22,SOLD,cardbusting
+Jaguars,20,SOLD,cardbusting
+Jets,17,SOLD,elprimotx
+Lions,11,SOLD,elprimotx
+Patriots,11,SOLD,chrisa080808
+Raiders ,14,SOLD,munky40oz
+Rams,12,SOLD,elprimotx
+Ravens,13,SOLD,elprimotx
+Saints,8,SOLD,chrisa080808
+Seahawks,18,SOLD,slushiecollects
+Steelers,6,SOLD,cardbusting
+Titans,11,SOLD,elprimotx
+Vikings,13,SOLD,elprimotx
+49ers,19,SOLD,cardbusting
+SEC,15,SOLD,elprimotx
+BIG TEN,16,SOLD,cardbusting
+ACC,17,SOLD,cardbusting
+BIG 12,19,SOLD,elprimotx
+OTHERS,12,SOLD,elprimotx
+Panthers + Packers + Chargers + Texans ,50,SOLD,cardbusting
