@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,190,SOLD,mattm2442
+Atlanta Falcons,370,SOLD,bagley13
+Baltimore Ravens,293,SOLD,masoncya
+Buffalo Bills,420,SOLD,jkirish1
+Carolina Panthers,53,SOLD,milyishere11
+Chicago Bears,0,SOLD,localcarddealer
+Cincinnati Bengals,410,SOLD,rh7529j8w7
+Cleveland Browns,310,SOLD,rh7529j8w7
+Dallas Cowboys,420,SOLD,luckyerock
+Denver Broncos,280,SOLD,masoncya
+Detroit Lions,223,SOLD,bruce_leroy_
+Green Bay Packers,225,SOLD,joshkelly55rc
+Houston Texans,185,SOLD,texasfeelion
+Indianapolis Colts,165,SOLD,jsellzcards
+Jacksonville Jaguars,42,SOLD,parsportscards
+Kansas City Chiefs,350,SOLD,jkirish1
+Los Angeles Chargers,210,SOLD,509mytime
+Los Angeles Rams,435,SOLD,rh7529j8w7
+Miami Dolphins,141,SOLD,bigrips420
+Minnesota Vikings,440,SOLD,mahomesfan1
+New England Patriots,500,SOLD,jkirish1
+New Orleans Saints,60,SOLD,codykylo
+New York Giants,293,SOLD,rh7529j8w7
+Philadelphia Eagles,180,SOLD,texasfeelion
+Pittsburgh Steelers,420,SOLD,mahomesfan1
+San Francisco 49ers,480,SOLD,texasfeelion
+Seattle Seahawks,68,SOLD,jsellzcards
+Tampa Bay Buccaneers,250,SOLD,bigrips420
+Tennessee Titans,255,SOLD,luckyerock
+Washington Commanders,210,SOLD,joshkelly55rc
+MISC,308,SOLD,luckyerock
+#1,350,SOLD,ahondrop
+#6,360,SOLD,bruce_leroy_
+#9,465,SOLD,rh7529j8w7
+#10,495,SOLD,rh7529j8w7
+#16,283,SOLD,rh7529j8w7
+#27,190,SOLD,texasfeelion
+#28,185,SOLD,texasfeelion
+#34,161,SOLD,509mytime
+"Las Vegas Raiders, New York Jets",121,SOLD,texasfeelion

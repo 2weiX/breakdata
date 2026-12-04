@@ -1,34 +1,10 @@
 spot,price,state,buyer
-Cleveland Browns,,OPEN,
-CHASER 1,,OPEN,
-Arizona Cardinals,,OPEN,
-CHASER 3,,OPEN,
-Dallas Cowboys,,OPEN,
-Atlanta Falcons,,OPEN,
-Cincinnati Bengals,,OPEN,
-CHASER 2,,OPEN,
-Carolina Panthers,,OPEN,
-Detroit Lions,,OPEN,
-CHASER 4,,OPEN,
-Indianapolis Colts,,OPEN,
-Houston Texans,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 5,,OPEN,
-Los Angeles Chargers,,OPEN,
-CHASER 6,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-CHASER 7,,OPEN,
-Minnesota Vikings,,OPEN,
-New Orleans Saints,,OPEN,
-New York Jets,,OPEN,
-Tennessee Titans,,OPEN,
-CHASER 9,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Philadelphia Eagles,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-CHASER 10,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks ,,OPEN,
-CHASER 8,,OPEN,
+Dallas Cowboys,6,SOLD,jrobbindabank
+Detroit Lions,10,SOLD,paulgra6363
+CHASER 4,10,SOLD,jrobbindabank
+Los Angeles Chargers,1,SOLD,jrobbindabank
+Miami Dolphins,5,SOLD,jrobbindabank
+CHASER 7,13,SOLD,paulgra6363
+CHASER 9,5,SOLD,jrobbindabank
+Pittsburgh Steelers,8,SOLD,jrobbindabank
+Philadelphia Eagles,9,SOLD,jrobbindabank

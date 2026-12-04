@@ -10,7 +10,6 @@ Baltimore Ravens,38,SOLD,notriouswrx
 Jacksonville Jaguars,36,SOLD,rcool21
 Tennessee Titans,32,SOLD,bizzle330
 New Orleans Saints,42,SOLD,jdoginheat
-Kansas City Chiefs,43,SOLD,evenrycards
 Indianapolis Colts,46,SOLD,evenrycards
 Cincinnati Bengals,48,SOLD,evenrycards
 Dallas Cowboys,46,SOLD,evenrycards
@@ -24,4 +23,7 @@ Buffalo Bills,86,SOLD,evenrycards
 Carolina Panthers,86,SOLD,evenrycards
 Chicago Bears,121,SOLD,mackness
 Las Vegas Raiders,68,SOLD,evenrycards
-#26,1,OPEN,
+"Kansas City Chiefs, Los Angeles Rams, New England Patriots",43,SOLD,evenrycards
+"Los Angeles Chargers, Seattle Seahawks",86,SOLD,evenrycards
+"Pittsburgh Steelers, San Francisco 49ers",69,SOLD,evenrycards
+Green Bay Packers,99,SOLD,evenrycards

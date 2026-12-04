@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Arizona Cardinals | Kansas State Wildcats,18,OPEN,
 Atlanta Falcons | Ohio State Buckeyes | Montana State Bobcats,12,OPEN,
-Baltimore Ravens | Kentucky Wildcats,100,OPEN,
+Baltimore Ravens | Kentucky Wildcats,1,SOLD,flipperrr
 Buffalo Bills | Nebraska Cornhuskers,18,OPEN,
 Carolina Panthers | Alabama Crimson Tide |,14,OPEN,
 Chicago Bears | Arkansas Razorbacks | Texas A&M Aggies,18,OPEN,
@@ -24,8 +24,8 @@ New England Patriots | Oklahoma State Cowboys,18,SOLD,melindajamessch
 New Orleans Saints | South Carolina Gamecocks,18,OPEN,
 New York Giants | Tennessee Volunteers,16,OPEN,
 New York Jets | Rutgers Scarlet Knights | SMU Mustangs | Old Dominion Monarchs,12,OPEN,
-Philadelphia Eagles | Texas Tech Red Raiders,100,OPEN,
-Pittsburgh Steelers | Florida State Seminoles,100,OPEN,
+Philadelphia Eagles | Texas Tech Red Raiders,18,OPEN,
+Pittsburgh Steelers | Florida State Seminoles,1,SOLD,flipperrr
 San Francisco 49ers | Texas Longhorns,18,OPEN,
 Seattle Seahawks | Missouri Tigers,16,OPEN,
 Tampa Bay Buccaneers | Oregon Ducks,14,OPEN,

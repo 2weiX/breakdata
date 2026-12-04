@@ -1,0 +1,38 @@
+spot,price,state,buyer
+New York Giants,54,SOLD,ellbeau
+Los Angeles Rams,57,SOLD,ellbeau
+Denver Broncos,67,SOLD,megscos
+Green Bay Packers,62,SOLD,ellbeau
+MISC,61,SOLD,megscos
+#6,61,SOLD,ellbeau
+#7,60,SOLD,slantbreaks
+#8,69,SOLD,hefdee
+Pittsburgh Steelers,68,SOLD,hefdee
+Chicago Bears,68,SOLD,hefdee
+#11,67,SOLD,megscos
+Kansas City Chiefs,66,SOLD,slantbreaks
+Houston Texans,65,SOLD,megscos
+San Francisco 49ers,63,SOLD,ellbeau
+#15,65,SOLD,megscos
+Atlanta Falcons,67,SOLD,megscos
+#17,53,SOLD,gopackgo2025
+Los Angeles Chargers,60,SOLD,gopackgo2025
+Cincinnati Bengals,47,SOLD,megscos
+Washington Commanders,37,SOLD,megscos
+#21,47,SOLD,dior_and_downtowns
+Dallas Cowboys,50,SOLD,dior_and_downtowns
+Cleveland Browns,56,SOLD,adamwarda
+Detroit Lions,56,SOLD,adamwarda
+Baltimore Ravens,48,SOLD,patoc15119
+#26,51,SOLD,patoc15119
+New England Patriots,53,SOLD,patoc15119
+Buffalo Bills,58,SOLD,patoc15119
+Minnesota Vikings,50,SOLD,adamwarda
+Tampa Bay Buccaneers,15,SOLD,adamwarda
+"Indianapolis Colts, Las Vegas Raiders",34,SOLD,adamwarda
+#32,35,SOLD,adamwarda
+"Arizona Cardinals, Jacksonville Jaguars, Seattle Seahawks",24,SOLD,lawthe
+"New York Jets, Tennessee Titans",16,SOLD,lawthe
+Philadelphia Eagles,34,SOLD,megscos
+Carolina Panthers,17,SOLD,lawthe
+"Miami Dolphins, New Orleans Saints",1,SOLD,dior_and_downtowns

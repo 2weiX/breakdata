@@ -1,34 +1,35 @@
 spot,price,state,buyer
-Cleveland Browns,,OPEN,
-CHASER 1,,OPEN,
-Arizona Cardinals,,OPEN,
-CHASER 3,,OPEN,
-Dallas Cowboys,,OPEN,
-Atlanta Falcons,,OPEN,
-Cincinnati Bengals,,OPEN,
-CHASER 2,,OPEN,
-Carolina Panthers,,OPEN,
-Detroit Lions,,OPEN,
-CHASER 4,,OPEN,
-Indianapolis Colts,,OPEN,
-Houston Texans,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 5,,OPEN,
-Los Angeles Chargers,,OPEN,
-CHASER 6,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-CHASER 7,,OPEN,
-Minnesota Vikings,,OPEN,
-New Orleans Saints,,OPEN,
-New York Jets,,OPEN,
-Tennessee Titans,,OPEN,
-CHASER 9,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Philadelphia Eagles,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-CHASER 10,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks ,,OPEN,
-CHASER 8,,OPEN,
+Cleveland Browns,23,SOLD,jlheiden
+CHASER 1,25,SOLD,whens_the_giveaway
+Arizona Cardinals,22,SOLD,fts072969
+CHASER 3,26,SOLD,goatmj23
+Dallas Cowboys,24,SOLD,barbraylon
+Atlanta Falcons,24,SOLD,barbraylon
+Cincinnati Bengals,17,SOLD,raider_nation99
+CHASER 2,19,SOLD,raider_nation99
+Carolina Panthers,18,SOLD,raider_nation99
+Detroit Lions,23,SOLD,lynnben28185
+CHASER 4,31,SOLD,chase2448
+Indianapolis Colts,17,SOLD,goatmj23
+Houston Texans,25.65,SOLD,barbraylon
+Jacksonville Jaguars,18,SOLD,jrobbindabank
+Kansas City Chiefs,18,SOLD,barbraylon
+CHASER 5,31,SOLD,raider_nation99
+Los Angeles Chargers,21,SOLD,jrobbindabank
+CHASER 6,22,SOLD,barbraylon
+Los Angeles Rams,32,SOLD,chase2448
+Miami Dolphins,21,SOLD,raider_nation99
+CHASER 7,25,SOLD,barbraylon
+Minnesota Vikings,22,SOLD,jrobbindabank
+New Orleans Saints,25,SOLD,chase2448
+New York Jets,22,SOLD,jrobbindabank
+Tennessee Titans,25,SOLD,raider_nation99
+CHASER 9,46,SOLD,goatmj23
+Pittsburgh Steelers,22,SOLD,raider_nation99
+Philadelphia Eagles,20,SOLD,lynnben28185
+Tampa Bay Buccaneers,24,SOLD,lynnben28185
+CHASER 10,32,SOLD,raider_nation99
+San Francisco 49ers,33,SOLD,goatmj23
+Seattle Seahawks ,25,SOLD,raider_nation99
+CHASER 8,23,SOLD,goatmj23
+#19,24,SOLD,fts072969

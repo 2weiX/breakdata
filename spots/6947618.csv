@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,164,SOLD,dstezzi44
+Atlanta Falcons,94,SOLD,ryanhan41096
+Baltimore Ravens,140,SOLD,dstezzi44
+Buffalo Bills,90,SOLD,johnkho23
+Carolina Panthers,230,SOLD,johnkho23
+Chicago Bears,185,SOLD,tylerwing33346
+Cincinnati Bengals,120,SOLD,primepullsyakima
+Cleveland Browns,165,SOLD,xmac15x
+Dallas Cowboys,311,SOLD,austheboss22
+Denver Broncos,98,SOLD,ryanhan41096
+Detroit Lions,161,SOLD,primepullsyakima
+Green Bay Packers,340,SOLD,austheboss22
+Houston Texans,77,SOLD,downtown00
+Indianapolis Colts,145,SOLD,jdhome88
+Jacksonville Jaguars,280,SOLD,delidad3
+Kansas City Chiefs,189,SOLD,austheboss22
+Las Vegas Raiders,55,SOLD,whycantweallgetalonginhere
+Los Angeles Chargers,70,SOLD,whycantweallgetalonginhere
+Los Angeles Rams,225,SOLD,undisclosedinformation
+Miami Dolphins,140,SOLD,austheboss22
+Minnesota Vikings,301,SOLD,ryanhan41096
+New England Patriots,170,SOLD,undisclosedinformation
+New Orleans Saints,170,SOLD,downtown00
+New York Giants,187,SOLD,delidad3
+New York Jets,83,SOLD,johnkho23
+Philadelphia Eagles,160,SOLD,downtown00
+Pittsburgh Steelers,195,SOLD,undisclosedinformation
+San Francisco 49ers,265,SOLD,willriv43766
+Seattle Seahawks,93,SOLD,jdhome88
+Tampa Bay Buccaneers,154,SOLD,undisclosedinformation
+Tennessee Titans,95,SOLD,jdhome88
+Washington Commanders,93,SOLD,undisclosedinformation
+MISC,270,SOLD,johnkho23
+T,235,SOLD,delidad3
+T,290,SOLD,austheboss22
+T,195,SOLD,undisclosedinformation
+T,125,SOLD,whycantweallgetalonginhere
+T,180,SOLD,primepullsyakima
+T,194,SOLD,primepullsyakima
+T,169,SOLD,primepullsyakima

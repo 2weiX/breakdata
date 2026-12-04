@@ -1,51 +1,51 @@
 spot,price,state,buyer
-Arizona Cardinals,17,OPEN,
-Atlanta Falcons,5,OPEN,
-Baltimore Ravens,8,OPEN,
-Buffalo Bills,19,OPEN,
-Carolina Panthers,8,OPEN,
+Arizona Cardinals,12,SOLD,kaffeemannlive
+Atlanta Falcons,5,SOLD,kaffeemannlive
+Baltimore Ravens,7,SOLD,kaffeemannlive
+Buffalo Bills,16.15,SOLD,jan2407
+Carolina Panthers,6,SOLD,kaffeemannlive
 Chicago Bears,10.8,SOLD,chaoskoelner
-Cincinnati Bengals,12,OPEN,
-Cleveland Browns,8,OPEN,
-Dallas Cowboys,11,OPEN,
+Cincinnati Bengals,12,SOLD,noragemode
+Cleveland Browns,5,SOLD,sontrax82
+Dallas Cowboys,11,SOLD,damx93
 Denver Broncos,8,SOLD,hagepa
-Detroit Lions,8,OPEN,
-Green Bay Packers,7,OPEN,
+Detroit Lions,8,SOLD,anne22787
+Green Bay Packers,4,SOLD,anne22787
 Houston Texans,4.5,SOLD,phca
-Indianapolis Colts,5,OPEN,
-Jacksonville Jaguars,5,OPEN,
+Indianapolis Colts,4,SOLD,tonikorn1953
+Jacksonville Jaguars,3,SOLD,sontrax82
 Kansas City Chiefs,25,SOLD,hagepa
-Las Vegas Raiders,35,OPEN,
-Los Angeles Chargers,5,OPEN,
-Los Angeles Rams,17,OPEN,
-Miami Dolphins,7,OPEN,
+Las Vegas Raiders,30,SOLD,dannyt27
+Los Angeles Chargers,3,SOLD,anne2912
+Los Angeles Rams,17,SOLD,noragemode
+Miami Dolphins,4,SOLD,kaffeemannlive
 Minnesota Vikings,8,SOLD,karlos11
-New England Patriots,22,OPEN,
-New Orleans Saints,11,OPEN,
-NY Giants,13,OPEN,
+New England Patriots,17.6,SOLD,buzzufo
+New Orleans Saints,8.1,SOLD,oldmanoli
+NY Giants,9.96,SOLD,passi97
 NY Jets,7.75,SOLD,bobbytail
 Philadelphia Eagles,13,SOLD,sippi1905
 Pittsburgh Steelers,11.7,SOLD,glockenchili
 San Francisco 49ers,13,SOLD,failermoon91x
-Seattle Seahawks,11,OPEN,
+Seattle Seahawks,8,SOLD,lfi97
 Tampa Bay Buccaneers,12,SOLD,cassiorene
-Tennessee Titans,13,OPEN,
-Washington Commanders,7,OPEN,
-BYU,8,OPEN,
+Tennessee Titans,13,SOLD,thenotorious123
+Washington Commanders,6,SOLD,kaffeemannlive
+BYU,8,SOLD,sippi1905
 California,5,SOLD,boxbreakcorner
-Cincinnati,5,OPEN,
-Indiana,7,OPEN,
-Kentucky,5,OPEN,
+Cincinnati,5,SOLD,kaffeemannlive
+Indiana,6.3,SOLD,kowelenzer11
+Kentucky,3,SOLD,sontrax82
 Miami,8,SOLD,boxbreakcorner
 Michigan,11,SOLD,sippi1905
-Mississippi,7,OPEN,
+Mississippi,3,SOLD,sontrax82
 Notre Dame,11,SOLD,sippi1905
 Oklahoma State,7,SOLD,boxbreakcorner
-Ole Miss,9,OPEN,
-South Carolina,8,OPEN,
-Texas,22,OPEN,
-Texas A&M,7,OPEN,
-USC,11,OPEN,
-Vanderbilt,5,OPEN,
-Washington,5,OPEN,
+Ole Miss,5,SOLD,sontrax82
+South Carolina,8,SOLD,sippi1905
+Texas,19.8,SOLD,damx93
+Texas A&M,5,SOLD,mariusqb9
+USC,6,SOLD,boxbreakcorner
+Vanderbilt,1,SOLD,kaffeemannlive
+Washington,5,SOLD,kaffeemannlive
 NIL REST,25,SOLD,glockenchili

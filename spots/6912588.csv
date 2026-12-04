@@ -1,12 +1,12 @@
 spot,price,state,buyer
-Arizona Cardinals,35,OPEN,
-Atlanta Falcons,15,OPEN,
+Arizona Cardinals,25.6,SOLD,raymondesquibel1970
+Atlanta Falcons,12,SOLD,james_at_high_noon
 Baltimore Ravens,26,OPEN,
-Buffalo Bills,50,OPEN,
+Buffalo Bills,35.2,SOLD,raymondesquibel1970
 Carolina Panthers,18,OPEN,
 Chicago Bears,45,OPEN,
 Cincinnati Bengals,55,OPEN,
-Cleveland Browns,29,OPEN,
+Cleveland Browns,23.2,SOLD,raymondesquibel1970
 Dallas Cowboys,29,OPEN,
 Denver Broncos,35,OPEN,
 Detroit Lions,25,OPEN,
@@ -15,19 +15,19 @@ Houston Texans,15,OPEN,
 Indianapolis Colts,16,OPEN,
 Jacksonville Jaguars,35,OPEN,
 Kansas City Chiefs,55,OPEN,
-Las Vegas Raiders,86,OPEN,
+Las Vegas Raiders,60.2,SOLD,james_at_high_noon
 Los Angeles Chargers,25,OPEN,
-Los Angeles Rams,60,OPEN,
+Los Angeles Rams,54,OPEN,
 Miami Dolphins,18,OPEN,
-Minnesota Vikings,35,OPEN,
-New England Patriots,60,OPEN,
-New Orleans Saints,37,OPEN,
+Minnesota Vikings,28,OPEN,
+New England Patriots,56,OPEN,
+New Orleans Saints,36,OPEN,
 New York Giants,48,OPEN,
 New York Jets,19,OPEN,
 Philadelphia Eagles,35,OPEN,
-Pittsburgh Steelers,30,OPEN,
-San Francisco 49ers,50,OPEN,
+Pittsburgh Steelers,27,OPEN,
+San Francisco 49ers,40,SOLD,james_at_high_noon
 Seattle Seahawks,35,OPEN,
 Tampa Bay Buccaneers,55,OPEN,
-Tennessee Titans,28,OPEN,
+Tennessee Titans,22.4,SOLD,raymondesquibel1970
 Washington Commanders,24,OPEN,

@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,135,SOLD,barndog_67
+Atlanta Falcons,72,SOLD,cyrussmi90481
+Baltimore Ravens,123,SOLD,lickhitty
+Buffalo Bills,99,SOLD,mrsnyder
+Carolina Panthers,53,SOLD,lthutch
+Chicago Bears,145,SOLD,barndog_67
+Cincinnati Bengals,82,SOLD,barndog_67
+Cleveland Browns,104,SOLD,mattcoo03061992
+Dallas Cowboys,98,SOLD,mrsnyder
+Denver Broncos,105,SOLD,cyrussmi90481
+Detroit Lions,87,SOLD,mrsnyder
+Green Bay Packers,112,SOLD,mattcoo03061992
+Houston Texans,107,SOLD,mattcoo03061992
+Indianapolis Colts,69,SOLD,bucketsmcelroy
+Jacksonville Jaguars,105,SOLD,tantan86904
+Kansas City Chiefs,135,SOLD,nathanand74448
+Las Vegas Raiders,143,SOLD,barndog_67
+Los Angeles Chargers,136,SOLD,mattcoo03061992
+Los Angeles Rams,99,SOLD,mrsnyder
+Miami Dolphins,60,SOLD,cyrussmi90481
+Minnesota Vikings,64,SOLD,zacheryhes02
+New England Patriots,99,SOLD,mrsnyder
+New Orleans Saints,77,SOLD,cash112011
+New York Giants,128,SOLD,nathanand74448
+New York Jets,78,SOLD,cyrussmi90481
+Philadelphia Eagles,115,SOLD,tshroll
+Pittsburgh Steelers,175,SOLD,barndog_67
+San Francisco 49ers,76,SOLD,barndog_67
+Seattle Seahawks,100,SOLD,cyrussmi90481
+Tampa Bay Buccaneers,81,SOLD,mattcoo03061992
+Tennessee Titans,45,SOLD,mjskradski
+Washington Commanders,49,SOLD,nathanand74448
+Miscellaneous,130,SOLD,lickhitty
+#2,131,SOLD,barndog_67
+#6,124,SOLD,lickhitty
+#14,110,SOLD,tantan86904
+#17,91,SOLD,mattcoo03061992
+#19,92,SOLD,mrsnyder
+#27,4,SOLD,cyrussmi90481

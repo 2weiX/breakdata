@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,28,SOLD,ryanhan41096
+Atlanta Falcons,41,SOLD,mooseluce
+Baltimore Ravens,0,SOLD,claytonmoe85367
+Buffalo Bills,125,SOLD,endzonechasers
+Carolina Panthers,34,SOLD,allen2626
+Chicago Bears,130,SOLD,endzonechasers
+Cincinnati Bengals,124,SOLD,endzonechasers
+Cleveland Browns,77,SOLD,endzonechasers
+Dallas Cowboys,130,SOLD,primepullsyakima
+Denver Broncos,109,SOLD,endzonechasers
+Detroit Lions,42,SOLD,allen2626
+Green Bay Packers,123,SOLD,endzonechasers
+Houston Texans,69,SOLD,ryanhan41096
+Indianapolis Colts,33,SOLD,initiativewon
+Jacksonville Jaguars,3,SOLD,bertskid67
+Kansas City Chiefs,102,SOLD,endzonechasers
+Las Vegas Raiders,0,SOLD,bertskid67
+Los Angeles Chargers,68,SOLD,xmac15x
+Los Angeles Rams,56,SOLD,delidad3
+Miami Dolphins,28,SOLD,initiativewon
+Minnesota Vikings,136,SOLD,primepullsyakima
+New England Patriots,147,SOLD,primepullsyakima
+New Orleans Saints,16,SOLD,allen2626
+New York Giants,90,SOLD,ryanhan41096
+New York Jets,25,SOLD,initiativewon
+Philadelphia Eagles,70,SOLD,spyy134
+Pittsburgh Steelers,127,SOLD,ryanhan41096
+San Francisco 49ers,138,SOLD,brocklam
+Seattle Seahawks,97,SOLD,ryanhan41096
+Tampa Bay Buccaneers,9,SOLD,allen2626
+Tennessee Titans,38,SOLD,allen2626
+Washington Commanders,36,SOLD,ryanhan41096
+MISC,72,SOLD,initiativewon
+T,126,SOLD,endzonechasers
+T,134,SOLD,ryanhan41096
+T,141,SOLD,primepullsyakima
+T,140,SOLD,primepullsyakima
+T,132,SOLD,endzonechasers
+T,126,SOLD,endzonechasers
+T,132,SOLD,primepullsyakima
+T,47,SOLD,ryanhan41096
+T,75,SOLD,ryanhan41096
+T,42,SOLD,initiativewon
+T,74,SOLD,xmac15x
