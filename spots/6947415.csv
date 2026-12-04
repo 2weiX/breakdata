@@ -1,12 +1,12 @@
 spot,price,state,buyer
-AFC North,,OPEN,
-AFC East,,OPEN,
-AFC West,,OPEN,
-AFC South,,OPEN,
-NFC North,,OPEN,
-NFC East,,OPEN,
-NFC West,,OPEN,
-NFC South,,OPEN,
-MLB,,OPEN,
-NBA,,OPEN,
-MISC,,OPEN,
+NFC North,6,SOLD,blessedthrills
+MISC,5,SOLD,finalbridgefinds
+NBA,6,SOLD,blessedthrills
+AFC South,5,SOLD,dougd123
+NFC East,5,SOLD,finalbridgefinds
+NFC West,5,SOLD,dougd123
+AFC West,5,SOLD,dougd123
+AFC East,1,SOLD,finalbridgefinds
+MLB,3,SOLD,dougd123
+AFC North,4,SOLD,dougd123
+NFC South,3,SOLD,blessedthrills

@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Cincinnati Bengals,152,SOLD,troymarcyes
+New York Giants,133,SOLD,jdharris23
+T,146,SOLD,buzzy_sports
+New England Patriots,170,SOLD,buzzy_sports
+Seattle Seahawks,171,SOLD,buzzy_sports
+MISC,170,SOLD,buzzy_sports
+Denver Broncos,136,SOLD,sweensween6
+Kansas City Chiefs,125,SOLD,troymarcyes
+T,119,SOLD,ryanhan41096
+Las Vegas Raiders,111,SOLD,ryanhan41096
+Chicago Bears,159,SOLD,undisclosedinformation
+Cleveland Browns,117,SOLD,ryanhan41096
+Atlanta Falcons,115,SOLD,undisclosedinformation
+Minnesota Vikings,120,SOLD,undisclosedinformation
+Houston Texans,120,SOLD,undisclosedinformation
+Los Angeles Rams,106,SOLD,ryanhan41096
+T,84,SOLD,ryanhan41096
+San Francisco 49ers,96,SOLD,undisclosedinformation
+Philadelphia Eagles,82,SOLD,ryanhan41096
+Detroit Lions,0,SOLD,buzzy_sports
+Pittsburgh Steelers,50,SOLD,ruenolan
+Jacksonville Jaguars,17,SOLD,willriv43766
+Buffalo Bills,32,SOLD,delidad3
+Tampa Bay Buccaneers,49,SOLD,willriv43766
+T,25,SOLD,endzonechasers
+T,76,SOLD,undisclosedinformation
+Carolina Panthers,64,SOLD,endzonechasers
+Washington Commanders,56,SOLD,johnkho23
+T,72,SOLD,johnkho23
+T,78,SOLD,undisclosedinformation
+T,96,SOLD,undisclosedinformation
+Green Bay Packers,54,SOLD,johnkho23
+T,76,SOLD,undisclosedinformation
+Indianapolis Colts,76,SOLD,delidad3
+Baltimore Ravens,46,SOLD,slantbreaks
+New Orleans Saints,96,SOLD,undisclosedinformation
+Los Angeles Chargers,117,SOLD,undisclosedinformation
+Miami Dolphins,69,SOLD,undisclosedinformation
+Arizona Cardinals,86,SOLD,undisclosedinformation
+New York Jets,93,SOLD,undisclosedinformation
+Dallas Cowboys,127,SOLD,undisclosedinformation
+Tennessee Titans,20,SOLD,spyc21

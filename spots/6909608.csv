@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,65,OPEN,
+Arizona Cardinals,50,OPEN,
 Atlanta Falcons,25,OPEN,
 Baltimore Ravens,35,OPEN,
 Carolina Panthers,27,SOLD,big_zs_cards
@@ -15,12 +15,12 @@ Jacksonville Jaguars,30,OPEN,
 Kansas City Chiefs,42,SOLD,bobcat2106
 Las Vegas Raiders & Buffalo Bills,105,SOLD,johnnythebarber77
 Los Angeles Chargers,20,SOLD,zucco0120
-Los Angeles Rams,65,OPEN,
+Los Angeles Rams,50,OPEN,
 Miami Dolphins,25,OPEN,
 Minnesota Vikings,15,SOLD,ryebread7801
 New England Patriots,35,SOLD,ryebread7801
 New Orleans Saints,30,OPEN,
-New York Giants,40,OPEN,
+New York Giants,35,OPEN,
 New York Jets,25,OPEN,
 Philadelphia Eagles,25,OPEN,
 Pittsburgh Steelers,30,OPEN,
@@ -30,12 +30,12 @@ Tampa Bay Buccaneers,35,OPEN,
 Tennessee Titans,30,OPEN,
 Washington Commanders,25,OPEN,
 BYU,20,OPEN,
-Big Ten - All Other Schools,30,OPEN,
-California,20,OPEN,
+Big Ten - All Other Schools,25,OPEN,
+California,15,OPEN,
 "Cincinatti, Kentucky, Vanderbilt, Kansas",20,OPEN,
-"Clemson, TCU",20,OPEN,
+"Clemson, TCU",15,OPEN,
 Indiana,20,OPEN,
-Miami,25,OPEN,
+Miami,18,SOLD,postman_515
 Michigan,18,SOLD,big_zs_cards
 Mississippi State,20,OPEN,
 "Notre Dame, Oklahoma & Georgia",50,SOLD,johnnythebarber77
@@ -45,6 +45,6 @@ SEC & ACC All Remaining Colleges,35,OPEN,
 "All Remaining Colleges (No SEC, ACC, Big 10)",30,OPEN,
 South Carolina,20,OPEN,
 Texas A&M,20,OPEN,
-USC,25,OPEN,
+USC,20,OPEN,
 Washington,15,OPEN,
-Florida / FSU,20,OPEN,
+Florida / FSU,15,OPEN,

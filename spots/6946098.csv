@@ -1,9 +1,9 @@
 spot,price,state,buyer
 T1,13,SOLD,xitvp55
 Cardinals,15,SOLD,xitvp55
-#3,18,SOLD,xitvp55
+T3,18,SOLD,xitvp55
 ACC,16,SOLD,mustachedpistol
-Ravens,17,SOLD,xitvp55
+T5,17,SOLD,xitvp55
 Big Ten,31,SOLD,andzaw
 Falcons,21,SOLD,andzaw
 Seahawks,27,SOLD,andzaw
@@ -15,5 +15,29 @@ Buccaneers,26,SOLD,birdie2727
 Titans,26,SOLD,mustachedpistol
 49ers,31,SOLD,vonskis_card_vault
 Patriots,38,SOLD,vonskis_card_vault
-Dolphins,36,SOLD,vonskis_card_vault
-#18,1,OPEN,
+T4,36,SOLD,vonskis_card_vault
+Big 12,42,SOLD,vonskis_card_vault
+Chiefs,26,SOLD,birdie2727
+Broncos,36,SOLD,vonskis_card_vault
+Jets,32,SOLD,birdie2727
+Raiders,38,SOLD,birdie2727
+Lions,44,SOLD,vonskis_card_vault
+Bills,30,SOLD,vonskis_card_vault
+Cowboys,26,SOLD,mustachedpistol
+Giants,40,SOLD,vonskis_card_vault
+Independents / Other Programs,26,SOLD,xitvp55
+Eagles,23,SOLD,mustachedpistol
+SEC,18,SOLD,xitvp55
+Saints,17,SOLD,mustachedpistol
+Packers,8,SOLD,h2oboy99
+Browns,11,SOLD,h2oboy99
+Commanders,8,SOLD,redman27
+Rams,6,SOLD,h2oboy99
+Panthers,2,SOLD,redman27
+Dolphins,2,SOLD,redman27
+Steelers,5,SOLD,vonskis_card_vault
+Chargers,9,SOLD,vonskis_card_vault
+Jaguars,5,SOLD,vonskis_card_vault
+Texans,6,SOLD,vonskis_card_vault
+Ravens,5,SOLD,vonskis_card_vault
+Vikings,11,SOLD,herbwil72508

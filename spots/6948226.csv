@@ -2,7 +2,7 @@ spot,price,state,buyer
 Arizona Cardinals,9,OPEN,
 Atlanta Falcons,5,OPEN,
 Baltimore Ravens,5,OPEN,
-Buffalo Bills,5,OPEN,
+Buffalo Bills,5,SOLD,czajka77
 Carolina Panthers,6,OPEN,
 Chicago Bears,7,OPEN,
 Cincinnati Bengals,5,OPEN,
@@ -24,14 +24,12 @@ New England Patriots,7,OPEN,
 New Orleans Saints,5,SOLD,christianburke16
 New York Giants,6,OPEN,
 New York Jets,7,OPEN,
-Philadelphia Eagles,6,OPEN,
-Pittsburgh Steelers,10,OPEN,
-San Francisco 49ers,8,OPEN,
+San Francisco 49ers,8,SOLD,timgar1987
 Seattle Seahawks,5,OPEN,
 Tampa Bay Buccaneers,6,OPEN,
 Tennessee Titans,6,OPEN,
 Washington Commanders,6,OPEN,
-"NIL A, Oregon, Ohio St, Georgia, Texas",15,OPEN,
-"NIL B, Alabama, Notre Dame, USC, LSU, Ole Miss",12,OPEN,
+"NIL A, Oregon, Ohio St, Georgia, Texas",15,SOLD,timgar1987
+"NIL B, Alabama, Notre Dame, USC, LSU, Ole Miss, STEELERS, EAGLES",18,SOLD,czajka77
 "NIL C, Oklahoma, Texas A&M, Indiana, Clemson, Penn St, Florida ST, Miami",10,OPEN,
 "NIL D, All others, Texas Tech, high school and no team NIL",10,OPEN,

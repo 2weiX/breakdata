@@ -1,28 +1,42 @@
 spot,price,state,buyer
-#1,165,SOLD,johnkho23
+T,165,SOLD,johnkho23
 Los Angeles Chargers,165,SOLD,johnkho23
 Cincinnati Bengals,140,SOLD,undisclosedinformation
 Denver Broncos,171,SOLD,fredhoov0808
 San Francisco 49ers,164,SOLD,johnkho23
-#6,166,SOLD,fredhoov0808
+T,166,SOLD,fredhoov0808
 Chicago Bears,162,SOLD,buzzy_sports
 Baltimore Ravens,151,SOLD,fredhoov0808
 Detroit Lions,156,SOLD,fredhoov0808
 Seattle Seahawks,154,SOLD,undisclosedinformation
 Kansas City Chiefs,160,SOLD,undisclosedinformation
 Dallas Cowboys,129,SOLD,spyy134
-#13,144,SOLD,ryanhan41096
+T,144,SOLD,ryanhan41096
 New England Patriots,149,SOLD,ryanhan41096
 New York Giants,115,SOLD,fredhoov0808
 MISC,121,SOLD,ryanhan41096
 Tennessee Titans,97,SOLD,jaxpav
 Arizona Cardinals,91,SOLD,spyy134
 Washington Commanders,115,SOLD,ryanhan41096
-#20,120,SOLD,undisclosedinformation
-#21,125,SOLD,ryanhan41096
+T,120,SOLD,undisclosedinformation
+T,125,SOLD,ryanhan41096
 Buffalo Bills,107,SOLD,fredhoov0808
 Minnesota Vikings,106,SOLD,jaxpav
-#24,106,SOLD,undisclosedinformation
-#25,107,SOLD,undisclosedinformation
+T,106,SOLD,undisclosedinformation
+T,107,SOLD,undisclosedinformation
 Los Angeles Rams,110,SOLD,undisclosedinformation
-#27,1,OPEN,
+Carolina Panthers,81,SOLD,johnkho23
+Pittsburgh Steelers,85,SOLD,johnkho23
+Cleveland Browns,28,SOLD,bglenn1522
+T,42,SOLD,johnkho23
+Las Vegas Raiders,17,SOLD,jaxpav
+Philadelphia Eagles,42,SOLD,johnkho23
+New Orleans Saints,42,SOLD,docholidaydoc
+Miami Dolphins,42,SOLD,docholidaydoc
+Tampa Bay Buccaneers,39,SOLD,fredhoov0808
+Houston Texans,34,SOLD,buzzy_sports
+Indianapolis Colts,38,SOLD,poppijs
+Atlanta Falcons,38,SOLD,bglenn1522
+Jacksonville Jaguars,40,SOLD,jolson2
+Green Bay Packers,39,SOLD,jolson2
+New York Jets,14,SOLD,buzzy_sports

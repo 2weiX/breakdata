@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+MISC,161,SOLD,buzzy_sports
+New England Patriots,225,SOLD,delidad3
+San Francisco 49ers,189,SOLD,buzzy_sports
+Los Angeles Rams,179,SOLD,slantbreaks
+New York Giants,190,SOLD,buzzy_sports
+Dallas Cowboys,165,SOLD,slantbreaks
+Cincinnati Bengals,156,SOLD,troymarcyes
+Minnesota Vikings,85,SOLD,buzzy_sports
+Philadelphia Eagles,94,SOLD,jameshung
+Seattle Seahawks,77,SOLD,spyy134
+Cleveland Browns,98,SOLD,ryanhan41096
+Kansas City Chiefs,107,SOLD,ryanhan41096
+Los Angeles Chargers,98,SOLD,ryanhan41096
+E,97,SOLD,ryanhan41096
+Chicago Bears,47,SOLD,whycantweallgetalonginhere
+Las Vegas Raiders,108,SOLD,whycantweallgetalonginhere
+Houston Texans,85,SOLD,jameshung
+T,34,SOLD,whycantweallgetalonginhere
+Detroit Lions,33,SOLD,whycantweallgetalonginhere
+Pittsburgh Steelers,81,SOLD,xmac15x
+Jacksonville Jaguars,53,SOLD,buzzy_sports
+T,37,SOLD,buzzy_sports
+Tampa Bay Buccaneers,42,SOLD,initiativewon
+Baltimore Ravens,46,SOLD,johnkho23
+Washington Commanders,50,SOLD,undisclosedinformation
+T,50,SOLD,xmac15x
+T,51,SOLD,xmac15x
+New Orleans Saints,51,SOLD,stevefre24931
+Buffalo Bills,43,SOLD,xmac15x
+Carolina Panthers,25,SOLD,johnkho23
+Miami Dolphins,33,SOLD,stevefre24931
+Tennessee Titans,16,SOLD,slantbreaks
+Indianapolis Colts,47,SOLD,spyc21
+Atlanta Falcons,39,SOLD,spyc21
+Denver Broncos,39,SOLD,spyc21
+Arizona Cardinals,28,SOLD,johnkho23
+Green Bay Packers,42,SOLD,troymarcyes
+New York Jets,23,SOLD,spyc21

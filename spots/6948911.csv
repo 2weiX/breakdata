@@ -5,7 +5,7 @@ Baltimore Ravens,5,OPEN,
 Buffalo Bills,9,OPEN,
 Carolina Panthers,3,OPEN,
 Chicago Bears,9,OPEN,
-Cincinnati Bengals,5,OPEN,
+Cincinnati Bengals,5,SOLD,rxdoc001
 Cleveland Browns,3,OPEN,
 Dallas Cowboys,16,OPEN,
 Denver Broncos,5,OPEN,
@@ -15,12 +15,12 @@ Houston Texans,3,OPEN,
 Indianapolis Colts,3,OPEN,
 Jacksonville Jaguars,3,OPEN,
 Kansas City Chiefs,13,OPEN,
-Las Vegas Raiders,3,OPEN,
+Las Vegas Raiders,3,SOLD,twolves2027
 Los Angeles Chargers,5,OPEN,
 Los Angeles Rams,5,OPEN,
 Miami Dolphins,5,OPEN,
-Minnesota Vikings,16,OPEN,
-New England Patriots,5,OPEN,
+Minnesota Vikings,16,SOLD,bauser91
+New England Patriots,5,SOLD,bauser91
 New Orleans Saints,5,OPEN,
 New York Giants,6,OPEN,
 New York Jets,3,OPEN,
@@ -33,7 +33,7 @@ Tennessee Titans,3,OPEN,
 Washington Commanders,3,SOLD,mertmania
 Big Ten,16,OPEN,
 SEC,16,OPEN,
-ACC,8,OPEN,
+ACC,8,SOLD,bauser91
 Big 12,5,SOLD,bigjohn320
 Notre Dame / Independent,5,OPEN,
 Other / FCS / High School,2,SOLD,bogjoe

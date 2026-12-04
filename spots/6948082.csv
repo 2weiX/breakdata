@@ -1,76 +1,66 @@
 spot,price,state,buyer
-Arch Manning / DJ Vonnahme / J'Koby Williams,,OPEN,
-Aaron Philo / Griffin Wilde / Samuel Harris / Sire Gaines,,OPEN,
-Bear Bachmeier / CharMar Brown / Keyjuan Brown,,OPEN,
-Bo Jackson / Alonza Barnett III / Jaden Craig,,OPEN,
-Bryce Underwood / Antwann Hill Jr. / Jamari Johnson,,OPEN,
-Dante Moore / Braden Pegan / Jayden Scott,,OPEN,
-CJ Carr / Caden Knighten / Joseph Williams,,OPEN,
-Cam Coleman / Brandon Tullis / Jaylen Raynor,,OPEN,
-LaNorris Sellers / Bryce Fitzgerald / JJ Buchanan,,OPEN,
-Darian Mensah / Carlos Del Rio-Wilson / Kendrick Raphael,,OPEN,
-Kewan Lacy / Daniel Kaelin / Lunch Winfield,,OPEN,
-Marcel Reed / Chase Hendricks / Khobie Martin,,OPEN,
-Jayden Maiava / Chase Jenkins / King Miller,,OPEN,
-Demond Williams Jr. / Carlos Hernandez / Kenny Minchey,,OPEN,
-Jaron-Keawe Sagapolutele / Cyncir Bowers / Lucky Sutton,,OPEN,
-Leonard Moore / Cataurus Hicks / Kevin Riley,,OPEN,
-Jared Curtis / Caleb Goodie / Joshua Moore,,OPEN,
-Drew Mestemaker / Daniel Hill Jr. / Marvis Parrish,,OPEN,
-Josh Hoover / DeJuan Williams / Makhi Hughes / Zahir Mathis,,OPEN,
-Nick Marsh / Emmett Mosley V / Nick Minicucci / Tre Brown III,,OPEN,
-TJ Moore / Duane Thomas Jr. / Mason Heintschel / Wayne Knight,,OPEN,
-Caleb Hawkins / Ethan Davis / Omarion Miller / Tim Mcgraw,,OPEN,
-Hollywood Smothers / Erin Andrews / Nolan James Jr. / TJ Abrams,,OPEN,
-Sammy Brown / Eric Winters / Nik McMillan / Matt Fuller,,OPEN,
-Caden Durham / Elijah Brown / Na'eem Abdul-Rahim Gladding / Tre Richardson,,OPEN,
-Waymond Jordan / Fluff Bothwell / Raiden Vines-Bright / Terrance Carter Jr.,,OPEN,
-Luke Combs / Dylan Lee / Micah Ford / Tyrique Tucker,,OPEN,
-Tom Brady / Aaron Flowers / Isiah Canion,,OPEN,
-Steve Young / Bill Davis / Jayden Limar,,OPEN,
-Barry Sanders / Amare Thomas / Jai'Den Thomas,,OPEN,
-Johnny Manziel / Byrd Ficklin / Jordan Napier,,OPEN,
-Doug Flutie / Chris Marshall / Kyri Shoels,,OPEN,
-Tim Tebow / Baylor Hayes / Jaron Tibbs,,OPEN,
-Jayden Daniels / Aidan Laughery / Jackson Harris,,OPEN,
-Bryce Young / Braylon Staley / Jayshon Platt,,OPEN,
-Ray Lewis / Benjamin Brahmer / Javin Gordon,,OPEN,
-Peyton Manning / Adam Mohammed / Ja'Kyrian Turner,,OPEN,
-Joe Burrow / Adam Schobel / Jack Layne,,OPEN,
-Lamar Jackson / Alessio Milivojevic / Jaden Barnes,,OPEN,
-Joe Montana / Amari Odom / Jake Merklinger,,OPEN,
-Caleb Williams / Aneyas Williams / Jalen Dupree,,OPEN,
-Emmitt Smith / Anthonie Knapp / Jalen Smith,,OPEN,
-Eli Manning / Antwan Raymond / Jamal Roberts,,OPEN,
-Charles Woodson / Ashton Bethel-Roman / Jamarion Morrow,,OPEN,
-Ed Reed / Brad Jackson,,OPEN,
-Roger Staubach / Brett Eskildsen / JC French IV,,OPEN,
-Marshall Faulk / Brett Norfleet / Jekail Middlebrook,,OPEN,
-Earl Campbell / Broc Lowry / Jeremiah Cobb,,OPEN,
-Marcus Allen / Bryson Donelson / Joe Jackson,,OPEN,
-Tony Dorsett / Bryson Kuzdzal / Jordan Gant,,OPEN,
-Michael Irvin / Ca'Lil Valentine / Jordan Shipp,,OPEN,
-Eddie George / Caden High / Joseph Himon II,,OPEN,
-Vince Young / Caleb Komolafe / Juelz Goff,,OPEN,
-Tim Brown / Cam Pickett / Kaelan Chudzinski,,OPEN,
-Ricky Williams / Cam Vaughn / Kamario Taylor,,OPEN,
-Robert Griffin III / Cameron Dickey / Katin Houser,,OPEN,
-Sterling Sharpe / Chauncey Bowens / KJ Jackson,,OPEN,
-Desmond Howard / Chris Barnes / Kwazi Gilmer,,OPEN,
-Billy Sims / Collin Dixon / Lawson Luckie,,OPEN,
-Matt Leinart / Cooper Barkate / London Humphreys,,OPEN,
-Sam Bradford / Cutter Boley / London Montgomery,,OPEN,
-Brady Quinn / Dezmen Roebuck / Malachi Hosley / Yannick Smith,,OPEN,
-Mike Rozier / John Henry Daley / Mandrell Desir / Yamir Knight,,OPEN,
-Danny Wuerffel / Donte Lee Jr. / Peter Warrick / Will Hammond,,OPEN,
-Tavon Austin / Dwight Phillips Jr. / Troy Smith / Vicari Swain,,OPEN,
-Zion Elee / Dylan Lonergan / Micahi Danzy / Ty Clark III,,OPEN,
-Cederian Morgan / Dylan Riley / Mike Greenberg / Turbo Richard,,OPEN,
-Ezavier Crowell / Dylan Wade / Mikey Matthews / Tre Spivey,,OPEN,
-Danny Scudero / Ethan Hampton / Parker Livingstone / Tiger Bachmeier,,OPEN,
-Cam Cook / Fame Ijeboi / Que'Sean Brown / Terrell Anderson,,OPEN,
-KJ Duff / Garrett Oakley / Re'Shaun Sanford II / Teitum Tuioti,,OPEN,
-Colton Joseph / Gavin Freeman / Rodney Fields Jr. / Taylor Wein,,OPEN,
-Anthony Colandrea / Gio Lopez / Ryan Browne / Tae Meadows,,OPEN,
-Bryson Washington / Graceson Littleton / Ryan Niblett / Sutton Smith,,OPEN,
-Tory Blaylock / Isaiah West / Scotty Fox Jr. / Sidney Stewart,,OPEN,
+Mike Rozier / John Henry Daley / Mandrell Desir / Yamir Knight,17,SOLD,grittyripz
+Bryce Young / Braylon Staley / Jayshon Platt,32,SOLD,james00731
+Vince Young / Caleb Komolafe / Juelz Goff,32,SOLD,tigertoothcards
+Desmond Howard / Chris Barnes / Kwazi Gilmer,32,SOLD,tigertoothcards
+Tim Brown / Cam Pickett / Kaelan Chudzinski,33,SOLD,rcraider
+TJ Moore / Duane Thomas Jr. / Mason Heintschel / Wayne Knight,32,SOLD,rcraider
+Jayden Daniels / Aidan Laughery / Jackson Harris,34,SOLD,rcraider
+Ed Reed / Brad Jackson,46,SOLD,rcraider
+Eddie George / Caden High / Joseph Himon II,24,SOLD,dylanhar64539
+Charles Woodson / Ashton Bethel-Roman / Jamarion Morrow,36,SOLD,dylanhar64539
+Brady Quinn / Dezmen Roebuck / Malachi Hosley / Yannick Smith,37,SOLD,dylanhar64539
+Joe Burrow / Adam Schobel / Jack Layne,32,SOLD,rbawab01
+Billy Sims / Collin Dixon / Lawson Luckie,37,SOLD,james00731
+Robert Griffin III / Cameron Dickey / Katin Houser,43,SOLD,rcraider
+Colton Joseph / Gavin Freeman / Rodney Fields Jr. / Taylor Wein,42,SOLD,rcraider
+Barry Sanders / Amare Thomas / Jai'Den Thomas,40,SOLD,rcraider
+Caleb Williams / Aneyas Williams / Jalen Dupree,40,SOLD,dylanhar64539
+Marshall Faulk / Brett Norfleet / Jekail Middlebrook,38,SOLD,laxandlinks
+Cam Coleman / Brandon Tullis / Jaylen Raynor,34,SOLD,dylanhar64539
+Caden Durham / Elijah Brown / Na'eem Abdul-Rahim Gladding / Tre Richardson,36,SOLD,rbawab01
+Danny Wuerffel / Donte Lee Jr. / Peter Warrick / Will Hammond,31,SOLD,chevybubba
+Aaron Philo / Griffin Wilde / Samuel Harris / Sire Gaines,32,SOLD,chevybubba
+Tony Dorsett / Bryson Kuzdzal / Jordan Gant,33,SOLD,chevybubba
+Nick Marsh / Emmett Mosley V / Nick Minicucci / Tre Brown III,32,SOLD,snosberriez
+Emmitt Smith / Anthonie Knapp / Jalen Smith,32,SOLD,snosberriez
+Marcus Allen / Bryson Donelson / Joe Jackson,32,SOLD,tigertoothcards
+Kewan Lacy / Daniel Kaelin / Lunch Winfield,33,SOLD,chevybubba
+Marcel Reed / Chase Hendricks / Khobie Martin,35,SOLD,nachito23
+Hollywood Smothers / Erin Andrews / Nolan James Jr. / TJ Abrams,34,SOLD,hard_cards
+Earl Campbell / Broc Lowry / Jeremiah Cobb,36,SOLD,hard_cards
+Steve Young / Bill Davis / Jayden Limar,37,SOLD,hard_cards
+Bear Bachmeier / CharMar Brown / Keyjuan Brown,37,SOLD,hard_cards
+Sam Bradford / Cutter Boley / London Montgomery,39,SOLD,hard_cards
+Jared Curtis / Caleb Goodie / Joshua Moore,35,SOLD,jdhome88
+Luke Combs / Dylan Lee / Micah Ford / Tyrique Tucker,36,SOLD,jdhome88
+Roger Staubach / Brett Eskildsen / JC French IV,34,SOLD,rbawab01
+Ray Lewis / Benjamin Brahmer / Javin Gordon,34,SOLD,tigertoothcards
+Cam Cook / Fame Ijeboi / Que'Sean Brown / Terrell Anderson,49,SOLD,qccardcollective
+Tavon Austin / Dwight Phillips Jr. / Troy Smith / Vicari Swain,38,SOLD,bmillsx4
+Jaron-Keawe Sagapolutele / Cyncir Bowers / Lucky Sutton,38,SOLD,bmillsx4
+Peyton Manning / Adam Mohammed / Ja'Kyrian Turner,37,SOLD,bmillsx4
+Johnny Manziel / Byrd Ficklin / Jordan Napier,39,SOLD,bmillsx4
+Arch Manning / DJ Vonnahme / J'Koby Williams,41,SOLD,aarman18293
+Waymond Jordan / Fluff Bothwell / Raiden Vines-Bright / Terrance Carter Jr.,45,SOLD,bmillsx4
+Sterling Sharpe / Chauncey Bowens / KJ Jackson,44,SOLD,chevybubba
+Zion Elee / Dylan Lonergan / Micahi Danzy / Ty Clark III,43,SOLD,bmillsx4
+CJ Carr / Caden Knighten / Joseph Williams,43,SOLD,dylanhar64539
+Bo Jackson / Alonza Barnett III / Jaden Craig,43,SOLD,bmillsx4
+Bryce Underwood / Antwann Hill Jr. / Jamari Johnson,37,SOLD,bmillsx4
+Tom Brady / Aaron Flowers / Isiah Canion,39,SOLD,rittdogjr
+Drew Mestemaker / Daniel Hill Jr. / Marvis Parrish,41,SOLD,rittdogjr
+Lamar Jackson / Alessio Milivojevic / Jaden Barnes,0,SOLD,mvt99
+KJ Duff / Garrett Oakley / Re'Shaun Sanford II / Teitum Tuioti,32,SOLD,snosberriez
+Ezavier Crowell / Dylan Wade / Mikey Matthews / Tre Spivey,9,SOLD,tigertoothcards
+Dante Moore / Braden Pegan / Jayden Scott,32,SOLD,rcraider
+Demond Williams Jr. / Carlos Hernandez / Kenny Minchey,30,SOLD,laxandlinks
+Tory Blaylock / Isaiah West / Scotty Fox Jr. / Sidney Stewart,27,SOLD,tigertoothcards
+Leonard Moore / Cataurus Hicks / Kevin Riley,27,SOLD,snosberriez
+Jayden Maiava / Chase Jenkins / King Miller,34,SOLD,bmillsx4
+Caleb Hawkins / Ethan Davis / Omarion Miller / Tim Mcgraw,0,SOLD,mvt99
+Doug Flutie / Chris Marshall / Kyri Shoels,33,SOLD,bmillsx4
+Joe Montana / Amari Odom / Jake Merklinger,34,SOLD,bmillsx4
+Matt Leinart / Cooper Barkate / London Humphreys,37,SOLD,bmillsx4
+Cederian Morgan / Dylan Riley / Mike Greenberg / Turbo Richard,40,SOLD,kingrme1
+#65,1,OPEN,
