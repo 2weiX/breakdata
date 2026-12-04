@@ -1,6 +1,4 @@
 spot,price,state,buyer
-Denver Broncos,45,SOLD,robkain
-Cleveland Browns,51,SOLD,robkain
 Carolina Panthers,53,SOLD,chriscon426
 Jacksonville Jaguars,42.4,SOLD,chriscon426
 Baltimore Ravens,45,SOLD,bennybor21
@@ -26,4 +24,11 @@ Los Angeles Rams,45,SOLD,doncicglazer77
 Buffalo Bills,53,SOLD,chriscon426
 #26,53,SOLD,reice886
 Detroit Lions,45,SOLD,bignate666
-#28,1,OPEN,
+Chicago Bears,45,SOLD,robkain
+#2,51,SOLD,robkain
+Los Angeles Chargers,45,SOLD,trent2787
+Philadelphia Eagles,45,SOLD,trent2787
+Kansas City Chiefs,56,SOLD,trent2787
+Green Bay Packers,40.8,SOLD,robkain
+"Cleveland Browns, Denver Broncos",42.75,SOLD,trent2787
+Indianapolis Colts,19,SOLD,pupdio
