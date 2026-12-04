@@ -1,6 +1,6 @@
 # Pricing rules — when a fair price is calculable
 
-Generated 2026-12-04T14:10:52+00:00Z by `tools/fair_price.py`. The unit is
+Generated 2026-12-04T14:11:12+00:00Z by `tools/fair_price.py`. The unit is
 **EUR per team per BOX** (a team spot's price divided by the boxes behind its board).
 Source boards: completed, sold-out, PICK_YOUR, TEAM, product named. RANDOM never
 contributes. EUR throughout.
