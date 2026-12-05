@@ -1,38 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-ALL SEC,,OPEN,
-ALL BIG 10,,OPEN,
-ALL BIG 12,,OPEN,
-ALL ACC ,,OPEN,
-ALL NON POWER 5 NIL ,,OPEN,
+Arizona Cardinals,11,SOLD,maxwynnnnn
+Atlanta Falcons,11,SOLD,mikeyscardsco
+Baltimore Ravens,13,SOLD,maxwynnnnn
+Buffalo Bills,7,SOLD,spacecrush
+Carolina Panthers,5,SOLD,gillvill
+Chicago Bears,12,SOLD,clarknice85
+Cincinnati Bengals,13,SOLD,rioeduardo91063
+Cleveland Browns,7,SOLD,spacecrush
+Dallas Cowboys,7,SOLD,brownsindians
+Denver Broncos,4,SOLD,samboyd
+Detroit Lions,9,SOLD,rioeduardo91063
+Green Bay Packers,17,SOLD,derekdav07191
+Houston Texans,7,SOLD,timothy37220
+Indianapolis Colts,5,SOLD,millwoodssportcards
+Jacksonville Jaguars,4,SOLD,samboyd
+Kansas City Chiefs,1,SOLD,brownsindians
+Las Vegas Raiders,5,SOLD,maxwynnnnn
+Los Angeles Chargers,8,SOLD,mikeyscardsco
+Los Angeles Rams,11,SOLD,spacecrush
+Miami Dolphins,7,SOLD,finalbridgefinds
+Minnesota Vikings,4,SOLD,gillvill
+New England Patriots,5,SOLD,timothy37220
+New Orleans Saints,11,SOLD,rioeduardo91063
+New York Giants,1,SOLD,samboyd
+New York Jets,7,SOLD,spacecrush
+Philadelphia Eagles,17,SOLD,614reds
+Pittsburgh Steelers,5,SOLD,gillvill
+San Francisco 49ers,2,SOLD,samboyd
+Seattle Seahawks,5,SOLD,gillvill
+Tampa Bay Buccaneers,4,SOLD,maxwynnnnn
+Tennessee Titans,8,SOLD,614reds
+Washington Commanders,5,SOLD,brownsindians
+ALL SEC,25,SOLD,spacecrush
+ALL BIG 10,10,SOLD,rioeduardo91063
+ALL BIG 12,6,SOLD,timothy37220
+ALL ACC ,24,SOLD,derekdav07191
+ALL NON POWER 5 NIL ,7,SOLD,carsonlejeune
+#2,5,SOLD,jrmtac
+#6,3,SOLD,samboyd
+#10,5,SOLD,brownsindians
+#26,8,SOLD,maxwynnnnn

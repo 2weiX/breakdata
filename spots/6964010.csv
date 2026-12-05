@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,4,SOLD,dg_1265
+Atlanta Falcons,5,SOLD,christopherlis27376
+Baltimore Ravens,1,SOLD,johnfalador
+Buffalo Bills,5,SOLD,jaredrem
+Carolina Panthers,5,SOLD,christopherlis27376
+Chicago Bears,5,SOLD,johnfalador
+Cincinnati Bengals,5,SOLD,jaredrem
+Cleveland Browns,5,SOLD,dg_1265
+Dallas Cowboys,6,SOLD,gavinhom
+Denver Broncos,3,SOLD,jaredrem
+Detroit Lions,6,SOLD,donnievegas1968
+Green Bay Packers,4,SOLD,dg_1265
+Houston Texans,7,SOLD,jaredrem
+Indianapolis Colts,4,SOLD,gavinhom
+Jacksonville Jaguars,3,SOLD,gavinhom
+Kansas City Chiefs,6,SOLD,donnievegas1968
+Las Vegas Raiders,6,SOLD,jvotero
+Los Angeles Chargers,4,SOLD,jvotero
+Los Angeles Rams,4,SOLD,jaredrem
+Miami Dolphins,4,SOLD,johnfalador
+Minnesota Vikings,4,SOLD,gavinhom
+New England Patriots,5,SOLD,johnfalador
+New Orleans Saints,3,SOLD,gavinhom
+New York Giants,3,SOLD,gavinhom
+New York Jets,7,SOLD,gavinhom
+Philadelphia Eagles,5,SOLD,spunarious
+Pittsburgh Steelers,5,SOLD,jgraf8005
+San Francisco 49ers,5,SOLD,mikedenton
+Seattle Seahawks,6,SOLD,gregleo111
+Tampa Bay Buccaneers,5,SOLD,resinfusion
+Tennessee Titans,5,SOLD,christopherlis27376
+Washington Commanders,4,SOLD,johnfalador
+TRADE,7,SOLD,jaredrem

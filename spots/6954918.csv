@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals / Suns / Diamondbacks,,OPEN,
-Atlanta Falcons / Hawks / Braves,,OPEN,
-Baltimore Ravens / Kings / Orioles,,OPEN,
-Buffalo Bills / Raptors / Blue Jays,,OPEN,
-Carolina Panthers / Hornets,,OPEN,
-Chicago Bears / Bulls / Cubs,,OPEN,
-Cincinnati Bengals / Reds,,OPEN,
-Cleveland Browns / Cavaliers / Guardians,,OPEN,
-Dallas Cowboys / Mavericks / Rangers,,OPEN,
-Denver Broncos / Nuggets / Rockies,,OPEN,
-Detroit Lions / Pistons / Tigers,,OPEN,
-Green Bay Packers / Bucks / Brewers,,OPEN,
-Houston Texans / Rockets / Astros,,OPEN,
-Indianapolis Colts / Pacers / White Sox,,OPEN,
-Jacksonville Jaguars / Padres,,OPEN,
-Kansas City Chiefs / Thunder / Royals,,OPEN,
-Las Vegas Raiders / Jazz / Athletics,,OPEN,
-Los Angeles Chargers / Clippers / Dodgers,,OPEN,
-Los Angeles Rams / Lakers / Angels,,OPEN,
-Miami Dolphins / Heat / Marlins,,OPEN,
-Minnesota Vikings / Timberwolves / Twins,,OPEN,
-MISC. - NIL / UFC / NHL / WNBA / F1 / etc...,,OPEN,
-New England Patriots / Celtics / Red Sox,,OPEN,
-New Orleans Saints / Pelicans,,OPEN,
-New York Giants / Knicks / Yankees,,OPEN,
-New York Jets / Nets / Mets,,OPEN,
-Philadelphia Eagles / Sixers / Phillies,,OPEN,
-Pittsburgh Steelers / Spurs / Pirates,,OPEN,
-San Francisco 49ers / Warriors / Giants,,OPEN,
-Seattle Seahawks / Blazers / Mariners,,OPEN,
-Tampa Bay Buccaneers / Magic / Rays,,OPEN,
-Tennessee Titans / Grizzlies / Cardinals,,OPEN,
-Washington Commanders / Wizards / Nationals,,OPEN,
+Atlanta Falcons / Hawks / Braves,120,SOLD,lagunabeach209
+Baltimore Ravens / Kings / Orioles,78,SOLD,6capper
+Buffalo Bills / Raptors / Blue Jays,119,SOLD,primepullsyakima
+Carolina Panthers / Hornets,9,SOLD,kupstar008
+Chicago Bears / Bulls / Cubs,119,SOLD,primepullsyakima
+Cincinnati Bengals / Reds,68,SOLD,6capper
+Cleveland Browns / Cavaliers / Guardians,74,SOLD,6capper
+Dallas Cowboys / Mavericks / Rangers,119,SOLD,trlonestarst
+Denver Broncos / Nuggets / Rockies,36,SOLD,kupstar008
+Detroit Lions / Pistons / Tigers,1,SOLD,schett_bag
+Green Bay Packers / Bucks / Brewers,23,SOLD,6capper
+Houston Texans / Rockets / Astros,26,SOLD,kupstar008
+Indianapolis Colts / Pacers / White Sox,10,SOLD,kupstar008
+Jacksonville Jaguars / Padres,78,SOLD,kupstar008
+Kansas City Chiefs / Thunder / Royals,93,SOLD,trlonestarst
+Las Vegas Raiders / Jazz / Athletics,37,SOLD,lagunabeach209
+Los Angeles Chargers / Clippers / Dodgers,53,SOLD,nickz77
+Los Angeles Rams / Lakers / Angels,116,SOLD,lagunabeach209
+Miami Dolphins / Heat / Marlins,32,SOLD,kupstar008
+Minnesota Vikings / Timberwolves / Twins,1,SOLD,janicemsmom
+MISC. - NIL / UFC / NHL / WNBA / F1 / etc...,101,SOLD,primepullsyakima
+New England Patriots / Celtics / Red Sox,90,SOLD,trlonestarst
+New Orleans Saints / Pelicans,88,SOLD,trlonestarst
+New York Giants / Knicks / Yankees,103,SOLD,trlonestarst
+New York Jets / Nets / Mets,80,SOLD,lagunabeach209
+Philadelphia Eagles / Sixers / Phillies,78,SOLD,trlonestarst
+Pittsburgh Steelers / Spurs / Pirates,79,SOLD,trlonestarst
+San Francisco 49ers / Warriors / Giants,112,SOLD,primepullsyakima
+Seattle Seahawks / Blazers / Mariners,39,SOLD,6capper
+Tampa Bay Buccaneers / Magic / Rays,97,SOLD,trlonestarst
+Washington Commanders / Wizards / Nationals,88,SOLD,kupstar008
+#1,77,SOLD,trlonestarst
+#4,78,SOLD,schett_bag
+#11,99,SOLD,trlonestarst
+#17,70,SOLD,trlonestarst
+#21,76,SOLD,trlonestarst
+#22,86,SOLD,trlonestarst
+"Arizona Cardinals / Suns / Diamondbacks, Tennessee Titans / Grizzlies / Cardinals",74,SOLD,kupstar008
+#24,84,SOLD,6capper

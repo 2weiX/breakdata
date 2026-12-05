@@ -1,15 +1,11 @@
 spot,price,state,buyer
 #1,14,OPEN,
 #2,14,OPEN,
-#3,14,OPEN,
 Cleveland Browns,14,SOLD,bighoffes80
-#5,14,OPEN,
-#6,14,OPEN,
 Cincinnati Bengals,14,SOLD,mightytim84
 #8,14,OPEN,
 Seattle Seahawks,14,SOLD,rayleigh_j_b
 Indianapolis Colts,14,SOLD,bokeeh
-#11,14,OPEN,
 #12,14,OPEN,
 #13,14,OPEN,
 #14,14,OPEN,
@@ -25,9 +21,13 @@ Dallas Cowboys,14,SOLD,mightytim84
 Philadelphia Eagles,13,SOLD,bokeeh
 Los Angeles Rams,14,SOLD,bighoffes80
 Baltimore Ravens,14,SOLD,bokeeh
-#27,14,OPEN,
 #28,14,OPEN,
 Miami Dolphins,14,SOLD,bighoffes80
 #30,14,OPEN,
-#31,14,OPEN,
-#32,14,OPEN,
+Las Vegas Raiders,14,SOLD,fieman007
+Pittsburgh Steelers,14,SOLD,marcmontana77
+San Francisco 49ers,14,SOLD,bokeeh
+Buffalo Bills,14,SOLD,carbau79
+New Orleans Saints,14,SOLD,bighoffes80
+Carolina Panthers,14,SOLD,murmel74
+Chicago Bears,14,SOLD,bighoffes80

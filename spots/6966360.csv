@@ -1,51 +1,61 @@
 spot,price,state,buyer
-Alabama(CHASER),,OPEN,
-Arkansas,,OPEN,
-BYU (CHASER),,OPEN,
-Baylor (CHASER),,OPEN,
-California (CHASER),,OPEN,
-Florida (CHASER),,OPEN,
-Georgia,,OPEN,
-Illinois,,OPEN,
-Indiana,,OPEN,
-LSU (CHASER),,OPEN,
-Miami (CHASER),,OPEN,
-Michigan(CHASER),,OPEN,
-Nebraska,,OPEN,
-Notre Dame (CHASER),,OPEN,
-Oklahoma (CHASER),,OPEN,
-Oklahoma State (CHASER),,OPEN,
-Oregon (CHASER),,OPEN,
-Pittsburgh (CHASER),,OPEN,
-South Carolina (CHASER),,OPEN,
-Tennessee (CHASER),,OPEN,
-Texas (CHASER),,OPEN,
-Texas A&M (CHASER),,OPEN,
-Texas Tech,,OPEN,
-USC (CHASER),,OPEN,
-Washington,,OPEN,
-West Virginia (CHASER),,OPEN,
-Navy + Akron + Charlotte (CHASER),,OPEN,
-Vanderbilt + Marshall + Fresno State,,OPEN,
-Kentucky + Minnesota + New Mexico (CHASER),,OPEN,
-Iowa State + NC State + Southern Mississippi,,OPEN,
-Arizona + North Carolina + Wyoming,,OPEN,
-Wisconsin + Cincinnati + UNLV,,OPEN,
-Western Michigan + Delaware + Virginia,,OPEN,
-Iowa + Louisiana + Syracuse,,OPEN,
-Georgia Tech + Texas State + Tulsa + Appalachian State,,OPEN,
-Clemson + Colorado,,OPEN,
-Penn State + Purdue,,OPEN,
-Stanford + TCU,,OPEN,
-Kansas + Kansas State,,OPEN,
-Arizona State + Auburn,,OPEN,
-Boise State + Florida State,,OPEN,
-Houston + Maryland,,OPEN,
-Michigan State + Missouri,,OPEN,
-Ohio State + Northwestern,,OPEN,
-Rutgers + UCLA,,OPEN,
-San Diego State + SMU (CHASER),,OPEN,
-Utah + UConn + UCF,,OPEN,
-Wake Forest + Virginia Tech,,OPEN,
-Mississippi State + Boston College (CHASER),,OPEN,
-Ole Miss + Louisville (CHASER),,OPEN,
+Alabama(CHASER),34,SOLD,gbaby316
+Arkansas,39,SOLD,hope_breaks_jeremy
+BYU (CHASER),49,SOLD,john2123
+Baylor (CHASER),50,SOLD,whowhatwhenwhy47
+California (CHASER),48,SOLD,mikeell87513
+Florida (CHASER),72,SOLD,rippinrocklin
+Georgia,40,SOLD,jefflov89198
+Illinois,35,SOLD,hope_breaks_jeremy
+Indiana,36,SOLD,mikeell87513
+LSU (CHASER),53,SOLD,rippinrocklin
+Miami (CHASER),41,SOLD,peopleintheback
+Michigan(CHASER),50,SOLD,biggtopxl
+Nebraska,36,SOLD,mikeell87513
+Notre Dame (CHASER),36,SOLD,mikeell87513
+Oklahoma (CHASER),38,SOLD,john2123
+Oklahoma State (CHASER),48,SOLD,biggtopxl
+Oregon (CHASER),37,SOLD,dreyfi
+Pittsburgh (CHASER),28,SOLD,jefflov89198
+South Carolina (CHASER),52,SOLD,jmc2012mia
+Tennessee (CHASER),37,SOLD,mikeell87513
+Texas (CHASER),54,SOLD,rippinrocklin
+Texas A&M (CHASER),22,SOLD,peopleintheback
+Texas Tech,28,SOLD,peopleintheback
+USC (CHASER),36,SOLD,bobbybighits69420
+Washington,1,SOLD,peopleintheback
+West Virginia (CHASER),32,SOLD,mikeell87513
+Navy + Akron + Charlotte (CHASER),27,SOLD,jdiana2676
+Vanderbilt + Marshall + Fresno State,35,SOLD,rippinrocklin
+Kentucky + Minnesota + New Mexico (CHASER),42,SOLD,peopleintheback
+Iowa State + NC State + Southern Mississippi,52,SOLD,john2123
+Arizona + North Carolina + Wyoming,13,SOLD,peopleintheback
+Wisconsin + Cincinnati + UNLV,35,SOLD,dreyfi
+Western Michigan + Delaware + Virginia,28,SOLD,peopleintheback
+Iowa + Louisiana + Syracuse,35,SOLD,boltupchargers
+Georgia Tech + Texas State + Tulsa + Appalachian State,36,SOLD,rippinrocklin
+Clemson + Colorado,57,SOLD,hope_breaks_jeremy
+Penn State + Purdue,34,SOLD,notriouswrx
+Stanford + TCU,38,SOLD,tc17824
+Kansas + Kansas State,35,SOLD,boltupchargers
+Arizona State + Auburn,30,SOLD,mikeell87513
+Boise State + Florida State,30,SOLD,boltupchargers
+Houston + Maryland,27,SOLD,jefflov89198
+Michigan State + Missouri,32,SOLD,mikeell87513
+Ohio State + Northwestern,59,SOLD,john2123
+Rutgers + UCLA,37,SOLD,biggtopxl
+San Diego State + SMU (CHASER),43,SOLD,rippinrocklin
+Utah + UConn + UCF,33,SOLD,jefflov89198
+Wake Forest + Virginia Tech,39,SOLD,rippinrocklin
+Mississippi State + Boston College (CHASER),53,SOLD,notriouswrx
+Ole Miss + Louisville (CHASER),55,SOLD,hope_breaks_jeremy
+#2,46,SOLD,biggtopxl
+#3,57,SOLD,biggtopxl
+#16,45,SOLD,biggtopxl
+#19,26,SOLD,rippinrocklin
+#21,48,SOLD,rippinrocklin
+#27,44,SOLD,mikeell87513
+#30,36,SOLD,bobbybighits69420
+#33,35,SOLD,boltupchargers
+#38,34,SOLD,notriouswrx
+#42,32,SOLD,hope_breaks_jeremy

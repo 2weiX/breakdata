@@ -1,33 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,4,SOLD,chaveyj
+Baltimore Ravens,2,SOLD,shoodoggy
+Buffalo Bills,11,SOLD,sunnytbz
+Cincinnati Bengals,3,SOLD,meansilverback
+Cleveland Browns,5,SOLD,shoodoggy
+Dallas Cowboys,4,SOLD,blakehaw10
+Detroit Lions,1,SOLD,shoodoggy
+Green Bay Packers,10,SOLD,dishelper0777
+Houston Texans,4,SOLD,_scotty
+Indianapolis Colts,4,SOLD,bumblebeegod
+Jacksonville Jaguars,4,SOLD,bumblebeegod
+Los Angeles Chargers,7,SOLD,smiley2189
+Los Angeles Rams,4,SOLD,mitchell24g
+Miami Dolphins,3,SOLD,_scotty
+Minnesota Vikings,9,SOLD,landonpyl70742
+New England Patriots,4,SOLD,chaveyj
+New Orleans Saints,5,SOLD,mitchell24g
+New York Giants,11,SOLD,wscott20
+New York Jets,4,SOLD,meansilverback
+Pittsburgh Steelers,9,SOLD,chaveyj
+San Francisco 49ers,3,SOLD,_scotty
+Seattle Seahawks,6,SOLD,bumblebeegod
+Tampa Bay Buccaneers,5,SOLD,joshuapee86969
+Tennessee Titans,4,SOLD,chaveyj
+Washington Commanders,11,SOLD,hbpb4life
+"Chicago Bears, Kansas City Chiefs",9,SOLD,smiley2189
+"Carolina Panthers, Denver Broncos",12,SOLD,hbpb4life
+#28,13,SOLD,wscott20

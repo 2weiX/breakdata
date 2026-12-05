@@ -1,38 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-ALL SEC,,OPEN,
-ALL BIG 10,,OPEN,
-ALL BIG 12,,OPEN,
-ALL ACC ,,OPEN,
-ALL NON POWER 5 NIL ,,OPEN,
+Arizona Cardinals,2,SOLD,maxwynnnnn
+Atlanta Falcons,17,SOLD,derekdav07191
+Baltimore Ravens,7,SOLD,bizisbiz
+Buffalo Bills,7,SOLD,bizisbiz
+Carolina Panthers,7,SOLD,derekdav07191
+Chicago Bears,13,SOLD,614reds
+Cincinnati Bengals,8,SOLD,derekdav07191
+Cleveland Browns,8,SOLD,614reds
+Dallas Cowboys,8,SOLD,614reds
+Denver Broncos,7,SOLD,maxwynnnnn
+Detroit Lions,9,SOLD,614reds
+Green Bay Packers,7,SOLD,brandonpait9
+Houston Texans,8,SOLD,brucebonger
+Indianapolis Colts,3,SOLD,timothy37220
+Jacksonville Jaguars,3,SOLD,614reds
+Kansas City Chiefs,7,SOLD,brandonpait9
+Las Vegas Raiders,7,SOLD,maxwynnnnn
+Los Angeles Chargers,10,SOLD,614reds
+Los Angeles Rams,8,SOLD,bizisbiz
+Miami Dolphins,8,SOLD,brucebonger
+Minnesota Vikings,7,SOLD,timothy37220
+New England Patriots,7,SOLD,brucebonger
+New Orleans Saints,7,SOLD,614reds
+New York Giants,9,SOLD,rioeduardo91063
+New York Jets,10,SOLD,derekdav07191
+Philadelphia Eagles,5,SOLD,brandonpait9
+Pittsburgh Steelers,8,SOLD,rioeduardo91063
+San Francisco 49ers,8,SOLD,614reds
+Seattle Seahawks,8,SOLD,bizisbiz
+Tampa Bay Buccaneers,11,SOLD,rioeduardo91063
+Tennessee Titans,11,SOLD,bizisbiz
+Washington Commanders,9,SOLD,rioeduardo91063
+ALL SEC,10,SOLD,derekdav07191
+ALL BIG 10,1,SOLD,timothy37220
+ALL BIG 12,6,SOLD,timothy37220
+ALL ACC ,7,SOLD,derekdav07191
+ALL NON POWER 5 NIL ,7,SOLD,rioeduardo91063
+#9,10,SOLD,maxwynnnnn
+#12,9,SOLD,rioeduardo91063

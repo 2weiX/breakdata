@@ -1,10 +1,10 @@
 spot,price,state,buyer
-Arizona Cardinals,40,OPEN,
-Atlanta Falcons,22,OPEN,
-Baltimore Ravens,24,OPEN,
+Arizona Cardinals,25,SOLD,raf_bmk
+Atlanta Falcons,10,SOLD,sergethi
+Baltimore Ravens,10,SOLD,ben789
 Buffalo Bills,30,SOLD,jagsels
 Carolina Panthers,24,SOLD,midkards
-Chicago Bears,38,OPEN,
+Chicago Bears,25,SOLD,k4nto88
 Cincinnati Bengals,18,SOLD,battlerod
 Cleveland Browns,23,SOLD,nicopelo06
 Dallas Cowboys,24,SOLD,midkards
@@ -12,18 +12,17 @@ Denver Broncos,20,SOLD,gauzef
 Detroit Lions,20,SOLD,basangoku
 Green Bay Packers,12,SOLD,sergethi
 Houston Texans,8,SOLD,sergethi
-Indianapolis Colts,22,OPEN,
-Jacksonville Jaguars,18,OPEN,
-Kansas City Chiefs,31,OPEN,
-Las Vegas Raiders,67,OPEN,
+Indianapolis Colts,8,SOLD,diangho
+Jacksonville Jaguars,8,SOLD,choco94
+Kansas City Chiefs,21.7,SOLD,le_templier_76
+Las Vegas Raiders,50,SOLD,t_kuroko69
 Los Angeles Chargers + Calendar,28,SOLD,denelsanssou
-Miami Dolphins,22,OPEN,
-New England Patriots,50,OPEN,
+Miami Dolphins,17,SOLD,t_kuroko69
+New England Patriots,45,SOLD,t_kuroko69
 New Orleans Saints,22,SOLD,basangoku
-New York Giants,34,OPEN,
-New York Jets,40,OPEN,
-Pittsburgh Steelers,25,OPEN,
+New York Giants,22,SOLD,sergethi
+Pittsburgh Steelers,20,SOLD,stefanhaldo
 San Francisco 49ers,21.6,SOLD,basangoku
-Tampa Bay Buccaneers,30,OPEN,
+Tampa Bay Buccaneers,20,SOLD,_drewcollectibles_
 Tennessee Titans,24,SOLD,nicopelo06
 Washington Commanders,24,SOLD,shaqitox

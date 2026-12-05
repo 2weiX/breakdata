@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,9,SOLD,markt2
+Atlanta Falcons,13,SOLD,airplanesroc
+Carolina Panthers,7,SOLD,marscomatorium
+Chicago Bears,8,SOLD,marscomatorium
+Cincinnati Bengals,1,SOLD,shoodoggy
+Cleveland Browns,10,SOLD,marscomatorium
+Dallas Cowboys,5,SOLD,markt2
+Denver Broncos,11,SOLD,donnievegas1968
+Detroit Lions,6,SOLD,marscomatorium
+Houston Texans,7,SOLD,markt2
+Indianapolis Colts,6,SOLD,markt2
+Jacksonville Jaguars,8,SOLD,airplanesroc
+Kansas City Chiefs,5,SOLD,jarrodspe58770
+Las Vegas Raiders,3,SOLD,markt2
+Los Angeles Chargers,7,SOLD,pflan07
+Los Angeles Rams,6,SOLD,markt2
+Miami Dolphins,5,SOLD,airplanesroc
+Minnesota Vikings,7,SOLD,markt2
+New England Patriots,9,SOLD,markt2
+New Orleans Saints,13,SOLD,markt2
+New York Giants,6,SOLD,markt2
+Pittsburgh Steelers,1,SOLD,shoodoggy
+San Francisco 49ers,5,SOLD,airplanesroc
+Seattle Seahawks,3,SOLD,markt2
+Tampa Bay Buccaneers,5,SOLD,markt2
+Tennessee Titans,7,SOLD,airplanesroc
+"Baltimore Ravens, Buffalo Bills",13,SOLD,markt2
+"New York Jets, Washington Commanders",4,SOLD,airplanesroc
+"Green Bay Packers, Philadelphia Eagles",11,SOLD,airplanesroc

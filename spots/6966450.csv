@@ -1,38 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-ALL SEC,,OPEN,
-ALL BIG 10,,OPEN,
-ALL BIG 12,,OPEN,
-ALL ACC ,,OPEN,
-ALL NON POWER 5 NIL ,,OPEN,
+Arizona Cardinals,7,SOLD,ethanstubbs
+Atlanta Falcons,7,SOLD,ethanstubbs
+Baltimore Ravens,6,SOLD,lehspencer
+Buffalo Bills,6,SOLD,gillvill
+Carolina Panthers,7,SOLD,chowbrandco
+Chicago Bears,7,SOLD,614reds
+Cincinnati Bengals,9,SOLD,614reds
+Cleveland Browns,11,SOLD,jsmoov5
+Dallas Cowboys,18,SOLD,307fubar82
+Denver Broncos,7,SOLD,maxwynnnnn
+Detroit Lions,10,SOLD,ethanstubbs
+Green Bay Packers,7,SOLD,gillvill
+Houston Texans,8,SOLD,chowbrandco
+Indianapolis Colts,7,SOLD,ryandre38958
+Jacksonville Jaguars,9,SOLD,ethanstubbs
+Kansas City Chiefs,8,SOLD,maxwynnnnn
+Las Vegas Raiders,7,SOLD,614reds
+Los Angeles Chargers,7,SOLD,lehspencer
+Los Angeles Rams,8,SOLD,jsmoov5
+Miami Dolphins,7,SOLD,chowbrandco
+Minnesota Vikings,7,SOLD,ryandre38958
+New England Patriots,8,SOLD,mobetts
+New Orleans Saints,8,SOLD,maxwynnnnn
+New York Giants,6,SOLD,ryandre38958
+New York Jets,11,SOLD,ethanstubbs
+Philadelphia Eagles,11,SOLD,chowbrandco
+Pittsburgh Steelers,7,SOLD,ryandre38958
+San Francisco 49ers,8,SOLD,614reds
+Seattle Seahawks,7,SOLD,gillvill
+Tampa Bay Buccaneers,7,SOLD,ryanhic18650
+Tennessee Titans,7,SOLD,gillvill
+Washington Commanders,7,SOLD,gillvill
+ALL SEC,9,SOLD,ethanstubbs
+ALL BIG 10,9,SOLD,ethanstubbs
+ALL BIG 12,23,SOLD,307fubar82
+ALL ACC ,11,SOLD,jsmoov5
+ALL NON POWER 5 NIL ,8,SOLD,jsmoov5
+#2,6,SOLD,maxwynnnnn
+#16,10,SOLD,jsmoov5
+#17,7,SOLD,ethanstubbs
+#19,8,SOLD,jsmoov5
+#27,7,SOLD,ryandre38958
+#33,7,SOLD,ethanstubbs
+#38,7,SOLD,ethanstubbs

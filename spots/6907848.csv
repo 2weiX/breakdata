@@ -1,31 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,600,OPEN,
+Arizona Cardinals,475,SOLD,breakbrotherss
 Atlanta Falcons,165,SOLD,cam22222
-Baltimore Ravens,340,OPEN,
-Carolina Panthers,330,OPEN,
-Chicago Bears,620,OPEN,
 Cincinnati Bengals,325,SOLD,whiplash919
-Cleveland Browns,480,OPEN,
-Dallas Cowboys,600,OPEN,
-Denver Broncos,370,OPEN,
-Detroit Lions,390,OPEN,
-Green Bay Packers,330,OPEN,
-Houston Texans,260,OPEN,
-Indianapolis Colts,200,OPEN,
+Detroit Lions,300,SOLD,lahey10
+Green Bay Packers,250,SOLD,ryandav00113
+Houston Texans,260,SOLD,breakbrotherss
+Indianapolis Colts,160,SOLD,ryanwel55618
 Jacksonville Jaguars,240,SOLD,ryanwel55618
-Las Vegas Raiders,1300,OPEN,
-Los Angeles Chargers,240,OPEN,
-Los Angeles Rams,750,OPEN,
 Miami Dolphins,190,SOLD,ryandav00113
 Minnesota Vikings,192,SOLD,ryandav00113
-New England Patriots,670,OPEN,
-New Orleans Saints,320,OPEN,
 New York Giants,300,SOLD,anthonyfus1026
 New York Jets,190,SOLD,ryandav00113
 Philadelphia Eagles,255,SOLD,ryandav00113
-Pittsburgh Steelers,280,OPEN,
+Pittsburgh Steelers,224,SOLD,ryandav00113
 San Francisco 49ers,480,SOLD,chippycheesedip
-Seattle Seahawks,640,OPEN,
 Tampa Bay Buccaneers & Buffalo Bills,850,SOLD,sonsofnone
 Tennessee Titans,285,SOLD,ryandav00113
-Washington Commanders,280,OPEN,
+Carolina Panthers & Denver Broncos,550,SOLD,breakbrotherss
+Dallas Cowboys & New Orleans Saints & Cleveland Browns,1050,SOLD,breakbrotherss
+Las Vegas Raiders & Seattle Seahawks & New England Patriots,2000,SOLD,breakbrotherss
+Los Angeles Chargers & Baltimore Ravens & Washington Commanders,600,SOLD,breakbrotherss
+Los Angeles Rams & Chicago Bears,1150,SOLD,breakbrotherss

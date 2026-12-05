@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,10,SOLD,markt2
+Baltimore Ravens,10,SOLD,markt2
+Buffalo Bills,14,SOLD,markt2
+Carolina Panthers,11,SOLD,markt2
+Chicago Bears,15,SOLD,opa713523
+Cincinnati Bengals,10,SOLD,opa713523
+Cleveland Browns,9,SOLD,markt2
+Dallas Cowboys,10,SOLD,markt2
+Denver Broncos,11,SOLD,markt2
+Green Bay Packers,5,SOLD,opa713523
+Houston Texans,1,SOLD,opa713523
+Indianapolis Colts,11,SOLD,opa713523
+Jacksonville Jaguars,9,SOLD,opa713523
+Kansas City Chiefs,13,SOLD,markt2
+Las Vegas Raiders,11,SOLD,marscomatorium
+Los Angeles Chargers,9,SOLD,trevorpillette
+Miami Dolphins,10,SOLD,opa713523
+Minnesota Vikings,8,SOLD,opa713523
+New England Patriots,10,SOLD,opa713523
+New Orleans Saints,9,SOLD,opa713523
+New York Giants,10,SOLD,opa713523
+New York Jets,8,SOLD,markt2
+Philadelphia Eagles,9,SOLD,opa713523
+Pittsburgh Steelers,6,SOLD,opa713523
+San Francisco 49ers,9,SOLD,opa713523
+Tampa Bay Buccaneers,8,SOLD,markt2
+Tennessee Titans,11,SOLD,markt2
+Washington Commanders,20,SOLD,skiplooche
+#8,11,SOLD,markt2
+"Atlanta Falcons, Los Angeles Rams",8,SOLD,opa713523
+"Detroit Lions, Seattle Seahawks",18,SOLD,opa713523
+#28,18,SOLD,opa713523
