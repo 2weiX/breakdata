@@ -1,33 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,16,SOLD,emi_pullz
+Baltimore Ravens,7,SOLD,westleyj
+Buffalo Bills,1,SOLD,westleyj
+Carolina Panthers,9,SOLD,christopherlis27376
+Chicago Bears,15,SOLD,westleyj
+Cincinnati Bengals,12,SOLD,westleyj
+Cleveland Browns,16,SOLD,westleyj
+Dallas Cowboys,1,SOLD,westleyj
+Denver Broncos,18,SOLD,westleyj
+Detroit Lions,6,SOLD,westleyj
+Green Bay Packers,1,SOLD,westleyj
+Indianapolis Colts,7,SOLD,westleyj
+Jacksonville Jaguars,15,SOLD,westleyj
+Kansas City Chiefs,8,SOLD,westleyj
+Las Vegas Raiders,14,SOLD,westleyj
+Los Angeles Chargers,6,SOLD,westleyj
+Los Angeles Rams,14,SOLD,westleyj
+Minnesota Vikings,15,SOLD,westleyj
+New England Patriots,15,SOLD,westleyj
+New Orleans Saints,15,SOLD,emi_pullz
+New York Giants,14,SOLD,westleyj
+Philadelphia Eagles,7,SOLD,westleyj
+Pittsburgh Steelers,17,SOLD,emi_pullz
+Seattle Seahawks,18,SOLD,emi_pullz
+Tampa Bay Buccaneers,15,SOLD,westleyj
+Tennessee Titans,17,SOLD,westleyj
+Washington Commanders,10,SOLD,westleyj

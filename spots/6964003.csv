@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,10,SOLD,bcreek84
+Atlanta Falcons,16,SOLD,stevieguy
+Baltimore Ravens,10,SOLD,beancityrips
+Buffalo Bills,12,SOLD,bcreek84
+Carolina Panthers,5,SOLD,speakerbox3
+Chicago Bears,10,SOLD,chiefjackson
+Cincinnati Bengals,12,SOLD,speakerbox3
+Cleveland Browns,9,SOLD,thebudsmoker
+Dallas Cowboys,15,SOLD,clipezt
+Detroit Lions,4,SOLD,fxbgvault
+Green Bay Packers,15,SOLD,shecov
+Houston Texans,13,SOLD,speakerbox3
+Indianapolis Colts,9,SOLD,kevinrzo67853
+Jacksonville Jaguars,8,SOLD,setclo26133
+Kansas City Chiefs,14,SOLD,bcreek84
+Las Vegas Raiders,18,SOLD,stevieguy
+Los Angeles Chargers,5,SOLD,speakerbox3
+Los Angeles Rams,17,SOLD,setclo26133
+Miami Dolphins,11,SOLD,b_carlson_29
+Minnesota Vikings,10,SOLD,kevinrzo67853
+New England Patriots,18,SOLD,stevieguy
+New Orleans Saints,10,SOLD,speakerbox3
+New York Giants,16,SOLD,alex_rodriguez048
+Philadelphia Eagles,10,SOLD,westleyj
+Pittsburgh Steelers,8,SOLD,beancityrips
+San Francisco 49ers,10,SOLD,bcreek84
+Seattle Seahawks,12,SOLD,chiefjackson
+Tampa Bay Buccaneers,11,SOLD,bcreek84
+Tennessee Titans,9,SOLD,fxbgvault
+Washington Commanders,11,SOLD,chiefjackson
+"Denver Broncos, New York Jets",20,SOLD,fxbgvault
+#24,13,SOLD,clipezt
