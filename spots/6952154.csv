@@ -1,31 +1,20 @@
 spot,price,state,buyer
-Arizona Cardinals,40,OPEN,
-Atlanta Falcons,18,OPEN,
-Baltimore Ravens,25,OPEN,
-Buffalo Bills,50,OPEN,
-Carolina Panthers,20,OPEN,
-Chicago Bears,50,OPEN,
 Cincinnati Bengals,54,SOLD,robertbee91472
-Cleveland Browns,30,OPEN,
-Dallas Cowboys,35,OPEN,
-Denver Broncos,30,OPEN,
-Detroit Lions,30,OPEN,
-Green Bay Packers,30,OPEN,
-Indianapolis Colts,20,OPEN,
 Jacksonville Jaguars,24,SOLD,fatbass817
-Las Vegas Raiders,75,OPEN,
-Los Angeles Chargers,18,OPEN,
-Los Angeles Rams,50,OPEN,
-Miami Dolphins,30,OPEN,
-Minnesota Vikings,25,OPEN,
-New England Patriots,45,OPEN,
-New Orleans Saints,40,OPEN,
-New York Giants,35,OPEN,
-New York Jets,35,OPEN,
-Philadelphia Eagles,30,OPEN,
 San Francisco 49ers,45,SOLD,roostercogburn69
-Tampa Bay Buccaneers,40,OPEN,
-Tennessee Titans,40,OPEN,
-Washington Commanders,30,OPEN,
 Chiefs and Texans,55,SOLD,foremanslappy
 Steelers and Seahawks,65,SOLD,cjones1617
+Arizona Cardinals,20,SOLD,bills_fan_from_boston_01801
+Atlanta Falcons,10,SOLD,gobnicholas
+Baltimore Ravens,15,SOLD,elonbusk
+Chicago Bears,50,SOLD,azbears
+Detroit Lions,20,SOLD,roostercogburn69
+Miami Dolphins,20,SOLD,foremanslappy
+New York Giants,28,SOLD,robertbee91472
+Washington Commanders,15,SOLD,fatbass817
+bills and jets,70,SOLD,bills_fan_from_boston_01801
+bucs and patriots,65,SOLD,robertbee91472
+cowboys and raiders,75,SOLD,robertbee91472
+broncos and browns,45,SOLD,powe27rhouse
+"vikings, Panthers and chargers",45,SOLD,fatbass817
+"Packers, colts, rams, saints, eagles, titans",125,SOLD,lexi515lulu

@@ -1,0 +1,36 @@
+spot,price,state,buyer
+Atlanta Falcons,5,SOLD,adubyah
+San Francisco 49ers,8,SOLD,adubyah
+#3,8,SOLD,luckyjames124
+Seattle Seahawks,11,SOLD,allenstanley
+Buffalo Bills,15,SOLD,luckyjames124
+Kansas City Chiefs,12,SOLD,adubyah
+New York Giants,11,SOLD,luckyjames124
+New York Jets,11,SOLD,allenstanley
+Baltimore Ravens,17,SOLD,adubyah
+Chicago Bears,10,SOLD,adubyah
+#11,10,SOLD,espi110
+Los Angeles Chargers,11,SOLD,adubyah
+Cincinnati Bengals,11,SOLD,espi110
+Las Vegas Raiders,13,SOLD,luckyjames124
+New Orleans Saints,13,SOLD,allenstanley
+Arizona Cardinals,18,SOLD,espi110
+New England Patriots,16,SOLD,luckyjames124
+Cleveland Browns,16,SOLD,mayor_mccheese
+Detroit Lions,16,SOLD,jimmydubs1927
+Miami Dolphins,15,SOLD,adubyah
+Denver Broncos,18,SOLD,mayor_mccheese
+#22,17,SOLD,luckyjames124
+Minnesota Vikings,16,SOLD,jimmydubs1927
+Jacksonville Jaguars,9,SOLD,adubyah
+Tennessee Titans,16,SOLD,adubyah
+Green Bay Packers,14,SOLD,mayor_mccheese
+Pittsburgh Steelers,14,SOLD,adubyah
+Indianapolis Colts,12,SOLD,adubyah
+Carolina Panthers,13,SOLD,jimmydubs1927
+Washington Commanders,14,SOLD,adubyah
+Dallas Cowboys,16,SOLD,luckyjames124
+Tampa Bay Buccaneers,18,SOLD,mayor_mccheese
+Philadelphia Eagles,14,SOLD,adubyah
+Los Angeles Rams,17,SOLD,luckyjames124
+#35,1,OPEN,

@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Pittsburgh Steelers,110,SOLD,kingnothing_84
+Baltimore Ravens,112,SOLD,kevcox
+Las Vegas Raiders,107,SOLD,rico1003
+New York Giants,107,SOLD,tyb1659
+#5,105,SOLD,awkward_tony
+Tampa Bay Buccaneers,110,SOLD,awkward_tony
+Los Angeles Rams,115,SOLD,awkward_tony
+Carolina Panthers,110,SOLD,iluvoutdoors75
+Chicago Bears,100,SOLD,stovejobs
+Minnesota Vikings,115,SOLD,stovejobs
+San Francisco 49ers,110,SOLD,stovejobs
+#12,102,SOLD,jdharris23
+Denver Broncos,123,SOLD,jdharris23
+Philadelphia Eagles,115,SOLD,jdharris23
+#15,110,SOLD,taters45
+Cleveland Browns,107,SOLD,stovejobs
+Cincinnati Bengals,110,SOLD,stovejobs
+Houston Texans,98,SOLD,taters45
+#19,98,SOLD,jfrancis44
+#20,115,SOLD,stovejobs
+#21,100,SOLD,jeremyfun53937
+Indianapolis Colts,101,SOLD,jfrancis44
+Kansas City Chiefs,110,SOLD,taters45
+#24,96,SOLD,jeremyfun53937
+Miscellaneous,122,SOLD,kevcox
+Green Bay Packers,83,SOLD,jeremyfun53937
+New England Patriots,70,SOLD,jeremyfun53937
+Los Angeles Chargers,83,SOLD,jeremyfun53937
+Miami Dolphins,67,SOLD,jeremyfun53937
+Buffalo Bills,76,SOLD,lickhitty
+Tennessee Titans,66,SOLD,jeremyfun53937
+Detroit Lions,68,SOLD,rcrooks7676
+Atlanta Falcons,68,SOLD,steele6464
+Washington Commanders,53,SOLD,sharonhead
+Seattle Seahawks,56,SOLD,iluvoutdoors75
+Jacksonville Jaguars,59,SOLD,steele6464
+Dallas Cowboys,48,SOLD,jeremyfun53937
+Arizona Cardinals,4,SOLD,jeremyfun53937
+New Orleans Saints,14,SOLD,jeremyfun53937
+New York Jets,18,SOLD,kevcox

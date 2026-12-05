@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+Kansas City Chiefs,50,SOLD,chewmas
+#2,50,SOLD,chewmas
+#3,145,SOLD,chewmas
+Denver Broncos,155,SOLD,chewmas
+Los Angeles Chargers,145,SOLD,chewmas
+#6,145,SOLD,chewmas
+Minnesota Vikings,185,SOLD,chewmas
+#8,190,SOLD,tysonfuj
+#9,175,SOLD,chewmas
+San Francisco 49ers,230,SOLD,brigade_sportscards
+NIL,265,SOLD,y_top
+#12,235,SOLD,brigade_sportscards
+#13,470,SOLD,suttonper
+Green Bay Packers,195,SOLD,tysonfuj
+Las Vegas Raiders,185,SOLD,tysonfuj
+#16,190,SOLD,tysonfuj
+Indianapolis Colts,190,SOLD,pantayoyo13
+Baltimore Ravens,215,SOLD,tysonfuj
+Cincinnati Bengals,180,SOLD,pantayoyo13
+Philadelphia Eagles,160,SOLD,calmer_than_you_are
+#21,176,SOLD,calmer_than_you_are
+Cleveland Browns,175,SOLD,chewmas
+Pittsburgh Steelers,177,SOLD,calmer_than_you_are
+Tampa Bay Buccaneers,161,SOLD,chewmas
+#25,160,SOLD,chewmas
+New York Giants,156,SOLD,chewmas
+#27,136,SOLD,calmer_than_you_are
+Detroit Lions,142,SOLD,chewmas
+#29,136,SOLD,calmer_than_you_are
+#30,146,SOLD,bronchus
+Los Angeles Rams,170,SOLD,calmer_than_you_are
+Chicago Bears,136,SOLD,bronchus
+New Orleans Saints,97,SOLD,chewmas
+New England Patriots,107,SOLD,bronchus
+Dallas Cowboys,100,SOLD,chewmas
+Jacksonville Jaguars,47,SOLD,bronchus
+"Carolina Panthers, Seattle Seahawks",59,SOLD,trueloveabq10
+"Houston Texans, New York Jets",73,SOLD,trueloveabq10
+"Atlanta Falcons, Buffalo Bills",93,SOLD,trueloveabq10
+"Arizona Cardinals, Miami Dolphins, Tennessee Titans, Washington Commanders",79,SOLD,y_top

@@ -1,36 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens*,,OPEN,
-Buffalo Bills*,,OPEN,
-Carolina Panthers*,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos*,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans*,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars*,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders*,,OPEN,
-Los Angeles Chargers*,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings*,,OPEN,
-New England Patriots*,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers*,,OPEN,
-Tennessee Titans*,,OPEN,
-Washington Commanders*,,OPEN,
-GOLD HIT!,,OPEN,
-CASE HIT!,,OPEN,
-GOLD HIT!,,OPEN,
+Tennessee Titans*,22,SOLD,tristanstone_cards
+Jacksonville Jaguars,22,SOLD,anthonyram13103
+Tampa Bay Buccaneers*,22,SOLD,smwdna
+Dallas Cowboys,22,SOLD,travis_pontes
+GOLD HIT!,24,SOLD,travis_pontes
+Kansas City Chiefs,22,SOLD,smwdna
+Pittsburgh Steelers,24,SOLD,anthonyram13103
+Green Bay Packers,24,SOLD,smwdna
+Cincinnati Bengals,23,SOLD,travis_pontes
+#10,26,SOLD,anthonyram13103
+Las Vegas Raiders,25,SOLD,travis_pontes
+Buffalo Bills,23.76,SOLD,nubz_cards
+Carolina Panthers*,33.44,SOLD,nubz_cards
+#14,23.4,SOLD,lawthe
+New England Patriots*,27,SOLD,lawthe
+CASE HIT!,26,SOLD,anthonyram13103
+Minnesota Vikings*,26,SOLD,anthonyram13103
+Cleveland Browns,26,SOLD,smwdna
+New York Giants,25,SOLD,travis_pontes
+Washington Commanders*,20,SOLD,travis_pontes
+Chicago Bears,23,SOLD,smwdna
+Indianapolis Colts,21,SOLD,sublimevilc
+Houston Texans*,20,SOLD,travis_pontes
+Detroit Lions,20,SOLD,sublimevilc
+Philadelphia Eagles,21,SOLD,smwdna
+GOLD HIT!,21,SOLD,anthonyram13103
+Denver Broncos*,23,SOLD,nubz_cards
+Atlanta Falcons,22,SOLD,tdominguez8
+Miami Dolphins,21,SOLD,tristanstone_cards
+Los Angeles Chargers,20,SOLD,travis_pontes
+Los Angeles Rams,19,SOLD,travis_pontes
+Baltimore Ravens*,19,SOLD,madtyler1
+San Francisco 49ers,15,SOLD,madtyler1
+New Orleans Saints,13,SOLD,tristanstone_cards
+New York Jets,12,SOLD,tristanstone_cards
+Arizona Cardinals,13,SOLD,anthonyram13103
+Seattle Seahawks,14,SOLD,letsgetthis23
+MISC,27,SOLD,anthonyram13103

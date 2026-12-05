@@ -1,15 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,7,OPEN,
 Atlanta Falcons,5,OPEN,
-Baltimore Ravens,5,OPEN,
-Carolina Panthers,6,OPEN,
-Houston Texans,5,OPEN,
-Indianapolis Colts,5,OPEN,
-Los Angeles Chargers,5,OPEN,
-Miami Dolphins,5,OPEN,
-New York Giants,6,OPEN,
-New York Jets,5,OPEN,
-Tennessee Titans,6,OPEN,
 49ers Bills Bears,18,SOLD,luuzer10
 Cincinnati Bengals,7,SOLD,velocity_performance
 Cleveland Browns,5,SOLD,velocity_performance
@@ -27,3 +17,9 @@ Pittsburgh Steelers,5,SOLD,velocity_performance
 Seattle Seahawks,6,SOLD,velocity_performance
 Washington Commanders,5,SOLD,velocity_performance
 Patriots Bucs,9,SOLD,luuzer10
+Arizona Cardinals,5,OPEN,
+Baltimore Ravens,3,OPEN,
+Carolina Panthers,4,OPEN,
+Houston Texans,3,OPEN,
+New York Giants,4,SOLD,luuzer10
+"Cardinals, Falcons, panthers, fins, ravens, colts, texans, titans, chargers, jets ",35,SOLD,velocity_performance

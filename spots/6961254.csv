@@ -1,11 +1,6 @@
 spot,price,state,buyer
-Philadelphia Eagles,1,SOLD,chudmaster619
 Pittsburgh Steelers,1,SOLD,sleepycook21
-Green Bay Packers,3,SOLD,chudmaster619
-#4,2,SOLD,sleepycook21
 New York Jets,2,SOLD,sleepycook21
-New Orleans Saints,1,SOLD,sleepycook21
-Los Angeles Rams,3,SOLD,chudmaster619
 New York Giants,1,SOLD,sleepycook21
 Cincinnati Bengals,1,SOLD,sleepycook21
 Baltimore Ravens,1,SOLD,sleepycook21
@@ -13,5 +8,30 @@ Buffalo Bills,3,SOLD,sleepycook21
 Dallas Cowboys,4,SOLD,sleepycook21
 San Francisco 49ers,1,SOLD,sleepycook21
 Minnesota Vikings,1,SOLD,sleepycook21
-Tennessee Titans,2,SOLD,chudmaster619
-#16,1,OPEN,
+#1,1,SOLD,chudmaster619
+#3,3,SOLD,chudmaster619
+Chicago Bears,2,SOLD,sleepycook21
+Arizona Cardinals,1,SOLD,sleepycook21
+#7,3,SOLD,chudmaster619
+#15,2,SOLD,chudmaster619
+New Orleans Saints,1,SOLD,chudmaster619
+Los Angeles Chargers,1,SOLD,sleepycook21
+Indianapolis Colts,2,SOLD,sleepycook21
+Atlanta Falcons,2,SOLD,sleepycook21
+Tampa Bay Buccaneers,1,SOLD,sleepycook21
+Kansas City Chiefs,4,SOLD,tdtrap
+Miami Dolphins,3,SOLD,sleepycook21
+Seattle Seahawks,1,SOLD,tdtrap
+Denver Broncos,4,SOLD,sleepycook21
+Detroit Lions,1,SOLD,tdtrap
+#26,10,SOLD,sleepycook21
+Washington Commanders,3,SOLD,sleepycook21
+Houston Texans,3,SOLD,tdtrap
+Carolina Panthers,1,SOLD,sleepycook21
+Tennessee Titans,3,SOLD,sleepycook21
+Jacksonville Jaguars,3,SOLD,tdtrap
+Green Bay Packers,1,SOLD,sleepycook21
+New England Patriots,1,SOLD,sleepycook21
+Los Angeles Rams,1,SOLD,sleepycook21
+Philadelphia Eagles,1,SOLD,sleepycook21
+Cleveland Browns,2,SOLD,sleepycook21

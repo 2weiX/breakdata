@@ -1,43 +1,15 @@
 spot,price,state,buyer
-Alabama,100,OPEN,
 Appalachian State,25,SOLD,grahamcards1995
 Arizona State,25,SOLD,giantsfan280935
-Arkansas,40,OPEN,
-Baylor,60,OPEN,
-Boston College,40,OPEN,
-BYU,200,OPEN,
-California,100,OPEN,
-Cincinnati,30,OPEN,
-Colorado,40,OPEN,
 Florida,120,SOLD,grahamcards1995
-Houston,35,OPEN,
-Indiana,125,OPEN,
-Kansas,45,OPEN,
-Kentucky,65,OPEN,
-LSU,150,OPEN,
-Maryland,45,OPEN,
 Michigan,225,SOLD,kaptainkirk38
 Mississippi State,80,SOLD,handcuffs
-Navy,50,OPEN,
 NC State,25,SOLD,grahamcards1995
 Nebraska,35,SOLD,mike13jones
 Notre Dame,160,SOLD,handcuffs
-Oklahoma,100,OPEN,
 Oklahoma State,200,SOLD,handcuffs
-Ole Miss,125,OPEN,
-Pittsburgh,60,OPEN,
-Rutgers,50,OPEN,
-San Diego State,45,OPEN,
 South Carolina,60,SOLD,samueland52025
-Stanford,40,OPEN,
-Texas,225,OPEN,
-Texas A&M,125,OPEN,
 Texas State,20,SOLD,jeff_hump
-UCF,35,OPEN,
-UCLA,65,OPEN,
-USC,175,OPEN,
-Wake Forest,65,OPEN,
-Washington,60,OPEN,
 Akron,4,SOLD,louisvillerob
 Arizona,6,SOLD,kaptainkirk38
 Auburn,12,SOLD,bowenbrothers_archive
@@ -84,3 +56,29 @@ West Virginia,17,SOLD,themidmaniac
 Western Michigan,2,SOLD,bowenbrothers_archive
 Wisconsin,6,SOLD,masonbowen
 Wyoming,5,SOLD,pksauce
+Alabama,65,SOLD,lylree
+Arkansas,11,SOLD,semmanuele
+Baylor,19.8,SOLD,idtapthat00
+Boston College,10,SOLD,tyrob1982
+BYU,73,SOLD,somaduck
+California,47,SOLD,sweezzy
+Cincinnati,10,SOLD,tyrob1982
+Colorado,10,SOLD,mark_hoots22
+Houston,3,SOLD,bowenbrothers_archive
+Kansas,12.6,SOLD,hams482
+Kentucky,30,SOLD,brutusthebuckeye
+LSU,100,SOLD,idtapthat00
+Maryland,11,SOLD,bigquent
+Navy,19,SOLD,somaduck
+Ole Miss,65,SOLD,hottytoddy26
+Pittsburgh,21,SOLD,idtapthat00
+Rutgers,30,SOLD,hams482
+San Diego State,8,SOLD,slayysii
+Stanford,14,SOLD,mark_hoots22
+Texas,160,SOLD,nickydubz513
+Texas A&M,45,SOLD,brutusthebuckeye
+UCF,5,SOLD,handcuffs
+UCLA,32,SOLD,somaduck
+USC,260,SOLD,snomiescardhouse
+Wake Forest,27,SOLD,brianmar96979
+Washington,30,SOLD,hams482

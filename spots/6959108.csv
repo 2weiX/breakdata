@@ -1,33 +1,18 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Denver Broncos,38,SOLD,sanfranslappy
+Cleveland Browns,43,SOLD,sanfranslappy
+Miami Dolphins,45,SOLD,sanfranslappy
+Tennessee Titans,55,SOLD,sanfranslappy
+Indianapolis Colts,63,SOLD,robg199
+Baltimore Ravens,15,SOLD,miketbb3
+Cincinnati Bengals,18,SOLD,rrr757
+Dallas Cowboys,16,SOLD,rrr757
+Las Vegas Raiders,21,SOLD,fast_break_chaos
+Houston Texans,24,SOLD,fast_break_chaos
+Detroit Lions,7,SOLD,jm__cards
+Seattle Seahawks,16,SOLD,fast_break_chaos
+New York Giants,23,SOLD,jwbm_rocketcity_breaks
+Green Bay Packers,19,SOLD,fast_break_chaos
+Philadelphia Eagles,26,SOLD,jwbm_rocketcity_breaks
+Los Angeles Chargers,19,SOLD,fast_break_chaos
+"Arizona Cardinals, Atlanta Falcons, Buffalo Bills, Carolina Panthers, Chicago Bears, Jacksonville Jaguars, Kansas City Chiefs, Los Angeles Rams, Minnesota Vikings, New England Patriots, New Orleans Saints, New York Jets, Pittsburgh Steelers, San Francisco 49ers, Tampa Bay Buccaneers, Washington Commanders",7,SOLD,miketbb3
