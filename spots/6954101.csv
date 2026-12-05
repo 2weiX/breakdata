@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Buffalo Bills,125,SOLD,vegasmann
+#2,130,SOLD,vegasmann
+Pittsburgh Steelers,126,SOLD,vegasmann
+Cleveland Browns,115,SOLD,vegasmann
+#5,136,SOLD,aj_northof7
+New England Patriots,136,SOLD,aj_northof7
+Detroit Lions,138,SOLD,aj_northof7
+San Francisco 49ers,141,SOLD,patoc15119
+Philadelphia Eagles,146,SOLD,aj_northof7
+Los Angeles Rams,130,SOLD,vegasmann
+#11,131,SOLD,vegasmann
+#12,120,SOLD,jleo071986
+New York Giants,135,SOLD,jleo071986
+#14,128,SOLD,jleo071986
+#15,139,SOLD,jleo071986
+Denver Broncos,140,SOLD,jleo071986
+#17,130,SOLD,ellbeau
+Jacksonville Jaguars,120,SOLD,aswupr
+Baltimore Ravens,138,SOLD,jleo071986
+#20,153,SOLD,jleo071986
+#21,153,SOLD,jleo071986
+#22,145,SOLD,thecoinvaultofrichmond
+Dallas Cowboys,175,SOLD,jleo071986
+Los Angeles Chargers,170,SOLD,thecoinvaultofrichmond
+#26,135,SOLD,aswupr
+New Orleans Saints,130,SOLD,thecoinvaultofrichmond
+Cincinnati Bengals,130,SOLD,jleo071986
+Minnesota Vikings,130,SOLD,ellbeau
+Green Bay Packers,168,SOLD,jleo071986
+Miami Dolphins,123,SOLD,thecoinvaultofrichmond
+MISC,145,SOLD,jp22777
+Kansas City Chiefs,78.85,SOLD,xaviernyc
+Tampa Bay Buccaneers,62,SOLD,xaviernyc
+#35,73,SOLD,captainchunkss
+Seattle Seahawks,90,SOLD,captainchunkss
+#37,97,SOLD,willzcardzz
+#38,85,SOLD,willzcardzz
+Washington Commanders,74,SOLD,willzcardzz
+#40,1,OPEN,

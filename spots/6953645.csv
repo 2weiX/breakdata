@@ -2,7 +2,6 @@ spot,price,state,buyer
 Arizona Cardinals,19,OPEN,
 Atlanta Falcons,7,OPEN,
 Baltimore Ravens,8,OPEN,
-Buffalo Bills,11,OPEN,
 Carolina Panthers,7,OPEN,
 Chicago Bears,22,SOLD,itsmrpurp
 Cincinnati Bengals,9,OPEN,
@@ -20,14 +19,15 @@ Los Angeles Chargers,6,OPEN,
 Los Angeles Rams,10,OPEN,
 Miami Dolphins,6,OPEN,
 Minnesota Vikings,8,OPEN,
-New England Patriots,12,OPEN,
 New Orleans Saints,9,OPEN,
 New York Giants,10,OPEN,
 New York Jets,11,OPEN,
 Philadelphia Eagles,9,OPEN,
 Pittsburgh Steelers,10,OPEN,
-San Francisco 49ers,11,OPEN,
 Seattle Seahawks,6,SOLD,funkyfresh206
-Tampa Bay Buccaneers,8,OPEN,
 Tennessee Titans,16,OPEN,
 Washington Commanders,9,OPEN,
+Buffalo Bills,11,SOLD,joshcor41212
+New England Patriots,12,SOLD,joshcor41212
+San Francisco 49ers,11,SOLD,joshcor41212
+Tampa Bay Buccaneers,8,SOLD,joshcor41212

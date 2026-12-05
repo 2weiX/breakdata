@@ -7,17 +7,12 @@ Carolina Panthers,6,OPEN,
 Chicago Bears,7,OPEN,
 Cincinnati Bengals,5,OPEN,
 Cleveland Browns,5,OPEN,
-Dallas Cowboys,10,OPEN,
-Denver Broncos,10,OPEN,
 Detroit Lions,7,OPEN,
 Green Bay Packers,9,OPEN,
 Houston Texans,4,SOLD,christianburke16
-Indianapolis Colts,8,OPEN,
 Jacksonville Jaguars,4,SOLD,christianburke16
 Kansas City Chiefs,7,SOLD,christianburke16
-Las Vegas Raiders,5,OPEN,
 Los Angeles Chargers,7,OPEN,
-Los Angeles Rams,10,OPEN,
 Miami Dolphins,5,OPEN,
 Minnesota Vikings,9,OPEN,
 New England Patriots,7,OPEN,
@@ -32,4 +27,9 @@ Washington Commanders,6,OPEN,
 "NIL A, Oregon, Ohio St, Georgia, Texas",15,SOLD,timgar1987
 "NIL B, Alabama, Notre Dame, USC, LSU, Ole Miss, STEELERS, EAGLES",18,SOLD,czajka77
 "NIL C, Oklahoma, Texas A&M, Indiana, Clemson, Penn St, Florida ST, Miami",8,SOLD,eloe1975
-"NIL D, All others, Texas Tech, high school and no team NIL",10,OPEN,
+Dallas Cowboys,9,OPEN,
+Denver Broncos,9,OPEN,
+Indianapolis Colts,6.4,SOLD,eloe1975
+Las Vegas Raiders,3,SOLD,christianburke16
+Los Angeles Rams,9,OPEN,
+"NIL D, All others, Texas Tech, high school and no team NIL",10,SOLD,joemad

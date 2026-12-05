@@ -1,6 +1,5 @@
 spot,price,state,buyer
 Arizona Cardinals,600,OPEN,
-Atlanta Falcons,220,OPEN,
 Baltimore Ravens,340,OPEN,
 Buffalo Bills,560,OPEN,
 Carolina Panthers,330,OPEN,
@@ -17,12 +16,9 @@ Jacksonville Jaguars,240,OPEN,
 Las Vegas Raiders,1300,OPEN,
 Los Angeles Chargers,240,OPEN,
 Los Angeles Rams,750,OPEN,
-Miami Dolphins,230,OPEN,
 Minnesota Vikings,240,OPEN,
 New England Patriots,670,OPEN,
 New Orleans Saints,320,OPEN,
-New York Giants,420,OPEN,
-New York Jets,230,OPEN,
 Philadelphia Eagles,255,SOLD,ryandav00113
 Pittsburgh Steelers,280,OPEN,
 San Francisco 49ers,480,SOLD,chippycheesedip
@@ -30,3 +26,7 @@ Seattle Seahawks,640,OPEN,
 Tampa Bay Buccaneers,540,OPEN,
 Tennessee Titans,380,OPEN,
 Washington Commanders,280,OPEN,
+Atlanta Falcons,165,SOLD,cam22222
+Miami Dolphins,190,SOLD,ryandav00113
+New York Giants,300,SOLD,anthonyfus1026
+New York Jets,190,SOLD,ryandav00113

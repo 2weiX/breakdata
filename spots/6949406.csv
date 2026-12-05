@@ -1,24 +1,15 @@
 spot,price,state,buyer
-Arizona Cardinals,3,OPEN,
-Atlanta Falcons,1,OPEN,
-Baltimore Ravens,2,OPEN,
 Buffalo Bills,3,SOLD,streetfighterii
-Carolina Panthers,1,OPEN,
 Chicago Bears,4,SOLD,collextus_cards
 Cincinnati Bengals,4,SOLD,collextus_cards
-Cleveland Browns,2,OPEN,
 Dallas Cowboys,2.1,SOLD,joshmor55811
 Denver Broncos,1,SOLD,streetfighterii
 Detroit Lions,2,SOLD,insomniatcg
-Green Bay Packers,2,OPEN,
-Houston Texans,1,OPEN,
 Indianapolis Colts,0.7,SOLD,joshmor55811
 Jacksonville Jaguars,1,SOLD,caltul1127
 Kansas City Chiefs,3,SOLD,aglaf
 Las Vegas Raiders,4.2,SOLD,joshmor55811
 Los Angeles Chargers,1,SOLD,caltul1127
-Los Angeles Rams,3,OPEN,
-Miami Dolphins,1,OPEN,
 Minnesota Vikings,2,SOLD,jb074
 New England Patriots,2,SOLD,caltul1127
 New Orleans Saints,1,SOLD,craigsto48797
@@ -29,5 +20,14 @@ Pittsburgh Steelers,2,SOLD,rootsmanean46
 San Francisco 49ers,2,SOLD,jamesw75
 Seattle Seahawks,2,SOLD,kiranhol
 Tampa Bay Buccaneers,3,SOLD,rootsmanean46
-Tennessee Titans,1,OPEN,
 Washington Commanders,1,SOLD,kiranhol
+Arizona Cardinals,2,SOLD,nyburnley123
+Atlanta Falcons,1,SOLD,insomniatcg
+Baltimore Ravens,2,SOLD,jb074
+Carolina Panthers,1,SOLD,rootsmanean46
+Cleveland Browns,1.4,SOLD,craigsto48797
+Green Bay Packers,1.4,SOLD,rootsmanean46
+Houston Texans,1,SOLD,nyburnley123
+Los Angeles Rams,2,SOLD,craigsto48797
+Miami Dolphins,1,SOLD,insomniatcg
+Tennessee Titans,1,SOLD,craigsto48797
