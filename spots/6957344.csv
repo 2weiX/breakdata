@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,17,OPEN,
 Atlanta Falcons,5,OPEN,
-Baltimore Ravens,8,OPEN,
 Buffalo Bills,19,OPEN,
 Carolina Panthers,8,OPEN,
 Chicago Bears,12,OPEN,
@@ -49,3 +48,4 @@ USC,11,OPEN,
 Vanderbilt,5,OPEN,
 Washington,5,OPEN,
 NIL REST,29,OPEN,
+Baltimore Ravens,8,SOLD,kawara
