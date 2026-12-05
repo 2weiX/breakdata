@@ -1,11 +1,10 @@
 spot,price,state,buyer
-SPOT 1,,OPEN,
-SPOT 2,,OPEN,
-SPOT 3,,OPEN,
-SPOT 4,,OPEN,
-SPOT 5,,OPEN,
-SPOT 6,,OPEN,
-SPOT 7,,OPEN,
-SPOT 8,,OPEN,
-SPOT 9,,OPEN,
-SPOT 11,,OPEN,
+SPOT 11,16,SOLD,jwbm_rocketcity_breaks
+SPOT 6,17,SOLD,miceps
+SPOT 2,17,SOLD,fast_break_chaos
+SPOT 1,16,SOLD,robertrod03911
+SPOT 4,17,SOLD,domcot87
+SPOT 7,16,SOLD,skolhits
+SPOT 8,18,SOLD,skolhits
+SPOT 5,20,SOLD,jwbm_rocketcity_breaks
+SPOT 3,21,SOLD,jwbm_rocketcity_breaks

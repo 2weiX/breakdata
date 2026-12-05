@@ -1,33 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,105,OPEN,
-Atlanta Falcons,38,OPEN,
-Baltimore Ravens,72,OPEN,
-Buffalo Bills,124,OPEN,
-Carolina Panthers,54,OPEN,
-Chicago Bears,145,OPEN,
+Arizona Cardinals,85,SOLD,nelclinton
+Atlanta Falcons,38,SOLD,christophermoo84312
+Baltimore Ravens,46,SOLD,tbone2345
+Buffalo Bills,105.4,SOLD,nelclinton
+Carolina Panthers,30,SOLD,lebronfor3
+Chicago Bears,116,SOLD,nelclinton
 Cincinnati Bengals,75,SOLD,smiley2189
-Cleveland Browns,79,OPEN,
-Dallas Cowboys,95,OPEN,
-Denver Broncos,89,OPEN,
-Detroit Lions,65,OPEN,
-Green Bay Packers,48,OPEN,
-Houston Texans,38,OPEN,
-Indianapolis Colts,46,OPEN,
+Dallas Cowboys,95,SOLD,christophermoo84312
+Denver Broncos,65,SOLD,curtissmo
+Detroit Lions,50,SOLD,smiley2189
+Green Bay Packers,35,SOLD,curtissmo
+Houston Texans,29,SOLD,christophermoo84312
+Indianapolis Colts,39,SOLD,christophermoo84312
 Jacksonville Jaguars,85,SOLD,erronbloodworth
 Kansas City Chiefs,124,OPEN,
-Las Vegas Raiders,250,OPEN,
-Los Angeles Chargers,36,OPEN,
+Las Vegas Raiders,185,SOLD,chef408
+Los Angeles Chargers,15,SOLD,smiley2189
 Los Angeles Rams,95,OPEN,
-Miami Dolphins,30,OPEN,
+Miami Dolphins,30,SOLD,christophermoo84312
 Minnesota Vikings,80,OPEN,
-New England Patriots,126,OPEN,
 New Orleans Saints,59,SOLD,erronbloodworth
 New York Giants,95,OPEN,
 New York Jets,75,OPEN,
 Philadelphia Eagles,69,OPEN,
 Pittsburgh Steelers,68,OPEN,
 San Francisco 49ers,60,SOLD,smiley2189
-Seattle Seahawks,79,OPEN,
-Tampa Bay Buccaneers,110,OPEN,
-Tennessee Titans,115,OPEN,
-Washington Commanders,64,OPEN,
+Seattle Seahawks,55,SOLD,tbone2345
+Tennessee Titans,115,SOLD,christophermoo84312
+Washington Commanders,51.2,SOLD,curtissmo
+"PATRIOTS, BUCS",185,SOLD,nelclinton

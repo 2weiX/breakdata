@@ -1,0 +1,33 @@
+spot,price,state,buyer
+Arizona Cardinals,200,OPEN,
+Atlanta Falcons,60,OPEN,
+Baltimore Ravens,85,OPEN,
+Buffalo Bills,160,SOLD,jbtradcards
+Carolina Panthers,45,OPEN,
+Chicago Bears,76.5,SOLD,jbtradcards
+Cincinnati Bengals,88,SOLD,jbtradcards
+Cleveland Browns,105,OPEN,
+Dallas Cowboys,115,OPEN,
+Denver Broncos,105,OPEN,
+Detroit Lions,100,OPEN,
+Green Bay Packers,75,OPEN,
+Houston Texans,55,SOLD,mrsandokan
+Indianapolis Colts,55,OPEN,
+Jacksonville Jaguars,45,OPEN,
+Kansas City Chiefs,160,SOLD,jbtradcards
+Las Vegas Raiders,225,OPEN,
+Los Angeles Chargers,65,OPEN,
+Los Angeles Rams,135,SOLD,jbtradcards
+Miami Dolphins,50,OPEN,
+Minnesota Vikings,90,OPEN,
+New England Patriots,195,OPEN,
+New Orleans Saints,155,OPEN,
+New York Giants,60,OPEN,
+New York Jets,95,OPEN,
+Philadelphia Eagles,150,OPEN,
+Pittsburgh Steelers,65,OPEN,
+San Francisco 49ers,125,OPEN,
+Seattle Seahawks,75,OPEN,
+Tampa Bay Buccaneers,50,OPEN,
+Tennessee Titans,160,OPEN,
+Washington Commanders,150,OPEN,

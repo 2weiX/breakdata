@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Denver Broncos,165,SOLD,buzzy_sports
+T1,155,SOLD,buzzy_sports
+Los Angeles Rams,160,SOLD,thomashea21420
+Dallas Cowboys,161,SOLD,buzzy_sports
+New England Patriots,162,SOLD,tyb1659
+Buffalo Bills,165,SOLD,buzzy_sports
+T4,160,SOLD,ejchap
+Green Bay Packers,166,SOLD,ejchap
+Pittsburgh Steelers,150,SOLD,ejchap
+T2,150,SOLD,tyb1659
+T3,165,SOLD,tyb1659
+Chicago Bears,160,SOLD,tyb1659
+T5,146,SOLD,ejchap
+New York Giants,125,SOLD,ejchap
+MISC,124,SOLD,buzzy_sports
+Los Angeles Chargers,125,SOLD,buzzy_sports
+Kansas City Chiefs,131,SOLD,thomashea21420
+T6,120,SOLD,hit_hunter_21
+Cleveland Browns,120,SOLD,haywoodjablomie
+T7,120,SOLD,haywoodjablomie
+Philadelphia Eagles,125,SOLD,haywoodjablomie
+Las Vegas Raiders,120,SOLD,hit_hunter_21
+Tampa Bay Buccaneers,126,SOLD,jonbeasley
+Miami Dolphins,125,SOLD,haywoodjablomie
+Jacksonville Jaguars,86,SOLD,saltymikecards
+Indianapolis Colts,116,SOLD,saltymikecards
+T8,116,SOLD,buzzy_sports
+Cincinnati Bengals,112,SOLD,buzzy_sports
+Carolina Panthers,120,SOLD,saltymikecards
+T11,120,SOLD,buzzy_sports
+T9,125,SOLD,buzzy_sports
+Baltimore Ravens,125,SOLD,thomashea21420
+T10,145,SOLD,thomashea21420
+Washington Commanders,120,SOLD,buzzy_sports
+San Francisco 49ers,135,SOLD,buzzy_sports
+Houston Texans,111,SOLD,saltymikecards
+New York Jets,99,SOLD,haywoodjablomie
+Seattle Seahawks,93,SOLD,saltymikecards
+New Orleans Saints,78,SOLD,saltymikecards
+Atlanta Falcons,80,SOLD,saltymikecards
+Detroit Lions,117,SOLD,saltymikecards
+Arizona Cardinals,116,SOLD,jonbeasley
+Minnesota Vikings,115,SOLD,buzzy_sports
+Tennessee Titans,33,SOLD,nathsteecards

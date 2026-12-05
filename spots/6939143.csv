@@ -1,11 +1,11 @@
 spot,price,state,buyer
-SPOT 1,,OPEN,
-SPOT 2,,OPEN,
-SPOT 3,,OPEN,
-SPOT 4,,OPEN,
-SPOT 5,,OPEN,
-SPOT 6,,OPEN,
-SPOT 7,,OPEN,
-SPOT 8,,OPEN,
-SPOT 9,,OPEN,
-SPOT 11,,OPEN,
+#1,21,SOLD,1bostonpatriots
+SPOT 8,20,SOLD,miceps
+SPOT 2,20,SOLD,robertrod03911
+SPOT 4,18,SOLD,ryanfra49600
+SPOT 5,20,SOLD,cmveteranbreaks
+SPOT 3,19,SOLD,jwbm_rocketcity_breaks
+SPOT 1,20,SOLD,ryanfra49600
+SPOT 11,21,SOLD,robertrod03911
+SPOT 6,22,SOLD,fast_break_chaos
+SPOT 7,22,SOLD,cmveteranbreaks

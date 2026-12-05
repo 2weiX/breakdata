@@ -1,0 +1,17 @@
+spot,price,state,buyer
+Los Angeles Chargers,15,SOLD,beardensports
+Baltimore Ravens,11,SOLD,zaneymofo
+Detroit Lions,15,SOLD,beardensports
+SEC,12,SOLD,zaneymofo
+New York Giants,16,SOLD,beardensports
+Denver Broncos,16,SOLD,gingeraries
+Carolina Panthers,20,SOLD,outlawcnc
+Chicago Bears,20,SOLD,outlawcnc
+Buffalo Bills,16,SOLD,beardensports
+ACC,17,SOLD,johnfur23545
+Las Vegas Raiders,17,SOLD,gingeraries
+Tampa Bay Buccaneers,15,SOLD,beardensports
+"Pittsburgh Steelers, Atlanta Falcons",30,SOLD,zaneymofo
+"Minnesota Vikings, New York Jets",34,SOLD,beardensports
+"Kansas City Chiefs, Philadelphia Eagles",30,SOLD,beardensports
+#16,1,OPEN,
