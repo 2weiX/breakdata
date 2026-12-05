@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,380,SOLD,barrrc
+Baltimore Ravens,335,SOLD,eyelaser
+Buffalo Bills,410,SOLD,mahomesfan1
+Carolina Panthers,226,SOLD,barrrc
+Chicago Bears,585,SOLD,eyelaser
+Cincinnati Bengals,365,SOLD,rorsam
+Cleveland Browns,335,SOLD,jettswag
+Dallas Cowboys,660,SOLD,jpulst13
+Denver Broncos,325,SOLD,barrrc
+Detroit Lions,365,SOLD,romacpa10
+Green Bay Packers,380,SOLD,jbethree_805
+Houston Texans,305,SOLD,rorsam
+Indianapolis Colts,190,SOLD,heatsexual
+Jacksonville Jaguars,260,SOLD,rorsam
+Kansas City Chiefs,575,SOLD,romacpa10
+Las Vegas Raiders,245,SOLD,rorsam
+Los Angeles Chargers,370,SOLD,romacpa10
+Los Angeles Rams,565,SOLD,rorsam
+Miami Dolphins,325,SOLD,joshuamar75016
+Minnesota Vikings,647,SOLD,mikeser09357
+New England Patriots,517,SOLD,jbethree_805
+New York Giants,600,SOLD,eyelaser
+Philadelphia Eagles,285,SOLD,rorsam
+Pittsburgh Steelers,595,SOLD,jpulst13
+San Francisco 49ers,595,SOLD,jpulst13
+Seattle Seahawks,572,SOLD,jbethree_805
+Tennessee Titans,424,SOLD,mahomesfan1
+Washington Commanders,295,SOLD,jpulst13
+#6,560,SOLD,eyelaser
+#7,560,SOLD,eyelaser
+#10,525,SOLD,jpulst13
+#11,509,SOLD,romacpa10
+#13,487,SOLD,romacpa10
+#20,370,SOLD,jbethree_805
+#25,275,SOLD,eyelaser
+#26,235,SOLD,eyelaser
+#29,402,SOLD,jpulst13
+#33,300,SOLD,mahomesfan1
+#36,400,SOLD,mahomesfan1
+#39,258,SOLD,goobergator
+#41,1,OPEN,

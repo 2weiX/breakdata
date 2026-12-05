@@ -2,9 +2,9 @@ spot,price,state,buyer
 Atlanta Falcons,5,SOLD,adubyah
 San Francisco 49ers,8,SOLD,adubyah
 #3,8,SOLD,luckyjames124
-Seattle Seahawks,11,SOLD,allenstanley
+Seattle Seahawks,12,SOLD,adubyah
 Buffalo Bills,15,SOLD,luckyjames124
-Kansas City Chiefs,12,SOLD,adubyah
+Kansas City Chiefs,11,SOLD,allenstanley
 New York Giants,11,SOLD,luckyjames124
 New York Jets,11,SOLD,allenstanley
 Baltimore Ravens,17,SOLD,adubyah
@@ -33,4 +33,4 @@ Dallas Cowboys,16,SOLD,luckyjames124
 Tampa Bay Buccaneers,18,SOLD,mayor_mccheese
 Philadelphia Eagles,14,SOLD,adubyah
 Los Angeles Rams,17,SOLD,luckyjames124
-#35,1,OPEN,
+Houston Texans,7,SOLD,adubyah
