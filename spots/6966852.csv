@@ -1,0 +1,7 @@
+spot,price,state,buyer
+"Chicago Bears, Dallas Cowboys, New York Jets, Pittsburgh Steelers, Tampa Bay Buccaneers, Tennessee Titans, Washington Commanders",54,SOLD,direcards
+"Arizona Cardinals, Buffalo Bills, Cincinnati Bengals, Denver Broncos, New York Giants, Philadelphia Eagles, Seattle Seahawks",72,SOLD,direcards
+"Atlanta Falcons, Carolina Panthers, Green Bay Packers, Indianapolis Colts, Kansas City Chiefs, Las Vegas Raiders, New Orleans Saints",58,SOLD,direcards
+"Cleveland Browns, Detroit Lions, Jacksonville Jaguars, Los Angeles Rams, Miami Dolphins, Minnesota Vikings, New England Patriots",56.26,SOLD,direcards
+"Baltimore Ravens, Los Angeles Chargers, San Francisco 49ers",28,SOLD,direcards
+Houston Texans,1,SOLD,direcards

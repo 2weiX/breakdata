@@ -1,21 +1,15 @@
 spot,price,state,buyer
+San Francisco 49ers,48,SOLD,goku3011
+Las Vegas Raiders,135,OPEN,
+Dallas Cowboys,19,SOLD,dirty_dog_cards
 Cincinnati Bengals,30,SOLD,hauss77
-Washington Commanders,20,OPEN,
+Washington Commanders,15,SOLD,dandanthebreakingman
 Tennessee Titans,30.6,SOLD,olsjonathan
 Tampa Bay Buccaneers,35,SOLD,jasonlaw35265
 Seattle Seahawks,39.1,SOLD,mikeg924
 Pittsburgh Steelers,18.2,SOLD,woodandsteelcardworks
 Philadelphia Eagles,26,SOLD,chilldoh
 New York Jets,16.8,SOLD,wilhelmbillybow
-Jacksonville Jaguars,20,SOLD,mikeg924
-Indianapolis Colts,14.4,SOLD,j_sole
-Green Bay Packers,15,SOLD,hauss77
-Detroit Lions,22.4,SOLD,wilhelmbillybow
-Denver Broncos,34,SOLD,sdmfberzerker
-Cleveland Browns,29,SOLD,shlaw
-San Francisco 49ers,48,SOLD,goku3011
-Las Vegas Raiders,135,OPEN,
-Dallas Cowboys,19,SOLD,dirty_dog_cards
 New York Giants,42,OPEN,
 New Orleans Saints,33,OPEN,
 New England Patriots,84,OPEN,
@@ -24,7 +18,13 @@ Miami Dolphins,17,OPEN,
 Los Angeles Rams,66,SOLD,goku3011
 Los Angeles Chargers,16,OPEN,
 Kansas City Chiefs,81.6,SOLD,seohyunyu
+Jacksonville Jaguars,20,SOLD,mikeg924
+Indianapolis Colts,14.4,SOLD,j_sole
 Houston Texans,18,OPEN,
+Green Bay Packers,15,SOLD,hauss77
+Detroit Lions,22.4,SOLD,wilhelmbillybow
+Denver Broncos,34,SOLD,sdmfberzerker
+Cleveland Browns,29,SOLD,shlaw
 Chicago Bears,60,OPEN,
 Carolina Panthers,18,SOLD,mattg596
 Buffalo Bills,60,OPEN,

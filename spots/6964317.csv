@@ -1,34 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Dallas Cowboys,460,SOLD,cherrybombbreaks
+Minnesota Vikings,425,SOLD,cherrybombbreaks
+MISC,429,SOLD,taaang
+#4,441,SOLD,olekennym
+San Francisco 49ers,480,SOLD,olekennym
+#6,450,SOLD,olekennym
+Green Bay Packers,480,SOLD,cherrybombbreaks
+Buffalo Bills,480,SOLD,olekennym
+#9,491,SOLD,cherrybombbreaks
+New York Giants,490,SOLD,taaang
+New England Patriots,490,SOLD,cherrybombbreaks
+#12,470,SOLD,taaang
+#13,420,SOLD,taaang
+#14,410,SOLD,cherrybombbreaks
+#15,471,SOLD,cherrybombbreaks
+Denver Broncos,450,SOLD,dkass75
+#17,450,SOLD,dkass75
+#18,480,SOLD,dkass75
+Cincinnati Bengals,470,SOLD,dkass75
+#20,431,SOLD,jeffleezy
+Los Angeles Chargers,480,SOLD,jeffleezy
+Chicago Bears,348,SOLD,adam_808breaks
+#23,459,SOLD,mbark22
+Philadelphia Eagles,465,SOLD,mbark22
+Tennessee Titans,320,SOLD,cherrybombbreaks
+#26,360,SOLD,mbark22
+Cleveland Browns,410,SOLD,mbark22
+Baltimore Ravens,380,SOLD,jeffleezy
+#29,400,SOLD,jeffleezy
+#30,130,SOLD,dluk13
+Kansas City Chiefs,315,SOLD,dluk13
+#32,215,SOLD,olekennym
+Los Angeles Rams,1500,SOLD,packheights
+Pittsburgh Steelers,1370,SOLD,dluk13
+Detroit Lions,190,SOLD,cstonebreaks
+Houston Texans,53,SOLD,barbraylon
+Tampa Bay Buccaneers,53,SOLD,dluk13
+Seattle Seahawks,42,SOLD,dryfrye
+Jacksonville Jaguars,46,SOLD,dryfrye
+Washington Commanders,37,SOLD,dryfrye
+Carolina Panthers,41,SOLD,rabrown
+Las Vegas Raiders,48,SOLD,rabrown
+Indianapolis Colts,49,SOLD,rabrown
+Atlanta Falcons,45,SOLD,dryfrye
+#45,1,OPEN,
+Miami Dolphins,40,SOLD,collectionvault_151
+"Arizona Cardinals, New Orleans Saints, New York Jets",39,SOLD,openpine

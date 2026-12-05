@@ -1,35 +1,35 @@
 spot,price,state,buyer
-#1,9,OPEN,
-#2,9,OPEN,
-#3,9,OPEN,
-#4,9,OPEN,
-#5,9,OPEN,
-#6,9,OPEN,
-#7,9,OPEN,
-#8,9,OPEN,
-#9,9,OPEN,
-#10,9,OPEN,
-#11,9,OPEN,
-#12,9,OPEN,
-#13,9,OPEN,
-#14,9,OPEN,
-#15,9,OPEN,
-#16,9,OPEN,
-#17,9,OPEN,
-#18,9,OPEN,
-#19,9,OPEN,
-#20,9,OPEN,
-#21,9,OPEN,
-#22,9,OPEN,
-#23,9,OPEN,
-#24,9,OPEN,
-#25,9,OPEN,
-#26,9,OPEN,
-#27,9,OPEN,
-#28,9,OPEN,
-#29,9,OPEN,
-#30,9,OPEN,
-#31,9,OPEN,
-#32,9,OPEN,
-#33,9,OPEN,
-#34,9,OPEN,
+Detroit Lions,7,SOLD,bokeeh
+Cleveland Browns,9,SOLD,bokeeh
+Washington Commanders,9,SOLD,robbe49
+Seattle Seahawks,8,SOLD,zonedfence
+San Francisco 49ers,7,SOLD,niklaspro
+Buffalo Bills,8,SOLD,bokeeh
+Pittsburgh Steelers,4,SOLD,zonedfence
+New York Jets,9,SOLD,niklaspro
+Tampa Bay Buccaneers,9,SOLD,bokeeh
+Philadelphia Eagles,7,SOLD,vinylmazzias
+New England Patriots,7,SOLD,bighoffes80
+Baltimore Ravens,9,SOLD,jz_1984
+Big Ten,9,SOLD,bighoffes80
+Arizona Cardinals,9,SOLD,bokeeh
+Houston Texans,9,SOLD,bokeeh
+SEC,7,SOLD,zonedfence
+Tennessee Titans,9,SOLD,bighoffes80
+Kansas City Chiefs,7,SOLD,mellow94
+Dallas Cowboys,5,SOLD,mellow94
+Green Bay Packers,7,SOLD,mellow94
+Los Angeles Rams,6,SOLD,michaelkramer29
+New York Giants,9,SOLD,faboom90
+ACC/ BIG 12,9,SOLD,bighoffes80
+New Orleans Saints,9,SOLD,jz_1984
+Jacksonville Jaguars,7,SOLD,niklaspro
+Chicago Bears,7,SOLD,jz_1984
+Cincinnati Bengals,9,SOLD,michaelkramer29
+Other/Rest,8,SOLD,zonedfence
+Denver Broncos,5,SOLD,niklaspro
+Indianapolis Colts,9,SOLD,jf21000
+Minnesota Vikings,7,SOLD,baffetti_tcg
+Atlanta Falcons,7,SOLD,baffetti_tcg
+Carolina Panthers,7,SOLD,robbe49
+Miami Dolphins,6,SOLD,der_schrotthammel

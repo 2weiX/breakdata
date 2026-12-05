@@ -1,33 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Buffalo Bills,1,SOLD,suaveallday
+Cincinnati Bengals,1,SOLD,suaveallday
+TRADE,7,SOLD,bvav
+Pittsburgh Steelers,4,SOLD,bvav
+Baltimore Ravens,9,SOLD,bvav
+New England Patriots,1,SOLD,bvav
+Washington Commanders,8,SOLD,bvav
+San Francisco 49ers,13,SOLD,thebigzzcardz
+TRADE,5,SOLD,bbraun542
+Las Vegas Raiders,5,SOLD,bryp74288
+Cleveland Browns,2,SOLD,zanesut25763
+Detroit Lions,7,SOLD,zanesut25763
+Carolina Panthers,10,SOLD,zanesut25763
+Tennessee Titans,12,SOLD,zanesut25763
+Chicago Bears,13,SOLD,bbraun542
+New York Giants,8,SOLD,bbraun542
+Minnesota Vikings,8,SOLD,bryp74288
+Houston Texans,3,SOLD,bbraun542
+Seattle Seahawks,3,SOLD,powbentley
+Kansas City Chiefs,4,SOLD,powbentley
+Philadelphia Eagles,2,SOLD,bryp74288
+Los Angeles Chargers,1,SOLD,bbraun542
+Indianapolis Colts,5,SOLD,robbrand
+Miami Dolphins,7,SOLD,robbrand
+Tampa Bay Buccaneers,10,SOLD,dailyripzzz
+Denver Broncos,12,SOLD,dailyripzzz
+New Orleans Saints,10,SOLD,dailyripzzz
+Jacksonville Jaguars,6,SOLD,robbrand
+Green Bay Packers,5,SOLD,robbrand
+Arizona Cardinals,11,SOLD,bbraun542
+Atlanta Falcons,11,SOLD,bbraun542
+Los Angeles Rams,11,SOLD,bbraun542
+Dallas Cowboys,7,SOLD,robbrand
+New York Jets,6,SOLD,bbraun542

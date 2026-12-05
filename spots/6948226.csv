@@ -1,34 +1,32 @@
 spot,price,state,buyer
 Arizona Cardinals,7.2,SOLD,eloe1975
-Atlanta Falcons,5,OPEN,
-Baltimore Ravens,5,OPEN,
+Baltimore Ravens,5,SOLD,tonemullaa
 Buffalo Bills,5,SOLD,czajka77
 Carolina Panthers,4.2,SOLD,tyronemf
-Chicago Bears,7,OPEN,
+Chicago Bears,7,SOLD,state_48
 Cincinnati Bengals,4,SOLD,czajka77
 Cleveland Browns,5,OPEN,
 "Dallas Cowboys, Lions",10,SOLD,tyronemf
 Denver Broncos,7.2,SOLD,kobieone1
-Green Bay Packers,9,OPEN,
 Houston Texans,4,SOLD,christianburke16
 Indianapolis Colts,6.4,SOLD,eloe1975
 Jacksonville Jaguars,4,SOLD,christianburke16
 Kansas City Chiefs,7,SOLD,christianburke16
 Las Vegas Raiders,3,SOLD,christianburke16
 Los Angeles Chargers,7,OPEN,
-Los Angeles Rams,9,OPEN,
+Los Angeles Rams,3,SOLD,elcoqui72
 Miami Dolphins,3.5,SOLD,timgar1987
 Minnesota Vikings,9,OPEN,
 New England Patriots,5,SOLD,czajka77
 New Orleans Saints,5,SOLD,christianburke16
-New York Giants,6,OPEN,
+"New York Giants, Packers, Falcons",9,SOLD,tyronemf
 New York Jets,7,OPEN,
 San Francisco 49ers,8,SOLD,timgar1987
 Seattle Seahawks,5,OPEN,
-Tampa Bay Buccaneers,6,OPEN,
+Tampa Bay Buccaneers,6,SOLD,elcoqui72
 Tennessee Titans,6,OPEN,
+Washington Commanders,6,SOLD,howardmcg
 "NIL A, Oregon, Ohio St, Georgia, Texas",15,SOLD,timgar1987
 "NIL B, Alabama, Notre Dame, USC, LSU, Ole Miss, STEELERS, EAGLES",18,SOLD,czajka77
 "NIL C, Oklahoma, Texas A&M, Indiana, Clemson, Penn St, Florida ST, Miami",8,SOLD,eloe1975
 "NIL D, All others, Texas Tech, high school and no team NIL",10,SOLD,joemad
-Washington Commanders,6,SOLD,howardmcg

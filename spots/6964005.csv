@@ -1,33 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Houston Texans,5,SOLD,pulldaheat
+Seattle Seahawks,6,SOLD,pulldaheat
+Buffalo Bills,7,SOLD,pulldaheat
+Las Vegas Raiders,8,SOLD,suaveallday
+TRADE,7,SOLD,suaveallday
+TRADE,7,SOLD,suaveallday
+Kansas City Chiefs,1,SOLD,suaveallday
+Tennessee Titans,8,SOLD,suaveallday
+Chicago Bears,1,SOLD,suaveallday
+Jacksonville Jaguars,3,SOLD,davidspa93822
+New Orleans Saints,4,SOLD,davidspa93822
+Cleveland Browns,8,SOLD,beancityrips
+Cincinnati Bengals,7,SOLD,dopecardsinc
+Minnesota Vikings,2,SOLD,dopecardsinc
+San Francisco 49ers,4,SOLD,beancityrips
+Indianapolis Colts,4,SOLD,ravenfan87
+Baltimore Ravens,8,SOLD,beancityrips
+Arizona Cardinals,8,SOLD,jun2unoe
+Carolina Panthers,8,SOLD,ravenfan87
+New England Patriots,5,SOLD,jun2unoe
+Los Angeles Rams,5,SOLD,ravenfan87
+Philadelphia Eagles,4,SOLD,beancityrips
+Tampa Bay Buccaneers,4,SOLD,beancityrips
+Dallas Cowboys,7,SOLD,davidspa93822
+Green Bay Packers,5,SOLD,ravenfan87
+Detroit Lions,4,SOLD,suaveallday
+Washington Commanders,4,SOLD,jun2unoe
+Atlanta Falcons,1,SOLD,unpaidintern_
+New York Giants,4,SOLD,davidspa93822
+New York Jets,4,SOLD,bvav
+Pittsburgh Steelers,7,SOLD,michaelkee68149
+Denver Broncos,3,SOLD,beancityrips
+Los Angeles Chargers,3,SOLD,michaelkee68149
+Miami Dolphins,3,SOLD,michaelkee68149

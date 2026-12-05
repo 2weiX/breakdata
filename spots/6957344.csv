@@ -1,6 +1,7 @@
 spot,price,state,buyer
 Arizona Cardinals,17,OPEN,
 Atlanta Falcons,5,OPEN,
+Baltimore Ravens,8,SOLD,kawara
 Buffalo Bills,19,OPEN,
 Carolina Panthers,8,OPEN,
 Chicago Bears,12,OPEN,
@@ -12,7 +13,7 @@ Detroit Lions,8,OPEN,
 Green Bay Packers,7,OPEN,
 Houston Texans,5,OPEN,
 Indianapolis Colts,5,OPEN,
-Jacksonville Jaguars,5,OPEN,
+Jacksonville Jaguars,5,SOLD,oldmanoli
 Kansas City Chiefs,25,OPEN,
 Las Vegas Raiders,35,OPEN,
 Los Angeles Chargers,5,OPEN,
@@ -22,7 +23,7 @@ Minnesota Vikings,8,SOLD,karlos11
 New England Patriots,22,OPEN,
 New Orleans Saints,11,OPEN,
 NY Giants,13,OPEN,
-NY Jets,9,OPEN,
+NY Jets,7.75,SOLD,bobbytail
 Philadelphia Eagles,13,OPEN,
 Pittsburgh Steelers,13,OPEN,
 San Francisco 49ers,13,OPEN,
@@ -48,4 +49,3 @@ USC,11,OPEN,
 Vanderbilt,5,OPEN,
 Washington,5,OPEN,
 NIL REST,29,OPEN,
-Baltimore Ravens,8,SOLD,kawara
