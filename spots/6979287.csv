@@ -1,33 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Atlanta Falcons,11,SOLD,801_singles
+Buffalo Bills,4,SOLD,rosssrips
+Chicago Bears,11,SOLD,801_singles
+Cincinnati Bengals,8,SOLD,bcraft71203
+Cleveland Browns,9,SOLD,801_singles
+Dallas Cowboys,18,SOLD,mjhill99
+Detroit Lions,10,SOLD,bcraft71203
+Indianapolis Colts,7,SOLD,ajsd35ss
+Kansas City Chiefs,11,SOLD,mjhill99
+Los Angeles Chargers,9,SOLD,ligmaass
+Los Angeles Rams,21,SOLD,mjhill99
+New England Patriots,19,SOLD,mjhill99
+New Orleans Saints,15,SOLD,mjhill99
+New York Jets,17,SOLD,brushgoblin
+Philadelphia Eagles,4,SOLD,rosssrips
+Washington Commanders,1,SOLD,hitbigplz
+"Jacksonville Jaguars, Tennessee Titans",17,SOLD,rosssrips
+"Carolina Panthers, Denver Broncos",14,SOLD,brushgoblin
+"Houston Texans, San Francisco 49ers",15,SOLD,jestr78
+"Baltimore Ravens, Tampa Bay Buccaneers",16,SOLD,jonfred0828
+"Green Bay Packers, Miami Dolphins",15,SOLD,jonfred0828
+"Las Vegas Raiders, Pittsburgh Steelers",25,SOLD,mjhill99
+"Minnesota Vikings, New York Giants",17,SOLD,bcraft71203
+"Arizona Cardinals, Seattle Seahawks",8,SOLD,rarvilo

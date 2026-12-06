@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Arizona Cardinals,5,SOLD,hitbigplz
 Chicago Bears,6,SOLD,devansch23690
 Indianapolis Colts,5,SOLD,sheywae
 #4,8,SOLD,devansch23690
@@ -19,4 +18,7 @@ Seattle Seahawks,7,SOLD,llamadeals
 "Dallas Cowboys, Minnesota Vikings",21,SOLD,llamadeals
 "Carolina Panthers, Cincinnati Bengals",22,SOLD,chitown2334
 "Los Angeles Chargers, New York Giants",15,SOLD,hitbigplz
-#21,1,OPEN,
+"Arizona Cardinals, Baltimore Ravens",5,SOLD,hitbigplz
+"New England Patriots, Tampa Bay Buccaneers",19,SOLD,bkak6939
+"Miami Dolphins, New York Jets",16,SOLD,chitown2334
+Philadelphia Eagles,17,SOLD,hitbigplz

@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,38,OPEN,
+Arizona Cardinals,36,OPEN,
 Atlanta Falcons,8,OPEN,
 Buffalo Bills,30,OPEN,
 Chicago Bears,32,OPEN,
@@ -19,7 +19,7 @@ Miami Dolphins,8,OPEN,
 Minnesota Vikings,12,OPEN,
 New England Patriots,48,OPEN,
 New Orleans Saints,14,OPEN,
-New York Giants,18,OPEN,
+New York Giants,18,SOLD,kd2592
 New York Jets,10,SOLD,wilhelmbillybow
 Philadelphia Eagles,16,SOLD,graysonrips
 Pittsburgh Steelers,10,OPEN,

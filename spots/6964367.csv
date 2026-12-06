@@ -1,20 +1,17 @@
 spot,price,state,buyer
-Arizona Cardinals,16,OPEN,
-Atlanta Falcons,10,OPEN,
+Atlanta Falcons,8,SOLD,causewaycollects
 Baltimore Ravens,15,SOLD,olihextall
 Buffalo Bills,12.8,SOLD,upandunder
-Carolina Panthers,16,OPEN,
-Chicago Bears,17,OPEN,
+Carolina Panthers,14,SOLD,upandunder
+Chicago Bears,13,SOLD,janajan68496
 Cincinnati Bengals,11.2,SOLD,upandunder
-Cleveland Browns,17,OPEN,
-Dallas Cowboys,17,OPEN,
-Denver Broncos,16,OPEN,
-Detroit Lions,15,OPEN,
-Green Bay Packers,16,OPEN,
-Houston Texans,14,OPEN,
-Indianapolis Colts,13,OPEN,
+Dallas Cowboys,17,SOLD,chrmax73334
+Denver Broncos,13,SOLD,notsospecialk
+Detroit Lions,12,SOLD,liamhawth
+Green Bay Packers,12.8,SOLD,jordannutt300
+Indianapolis Colts,10,SOLD,chrmax73334
 Jacksonville Jaguars,9,SOLD,olihextall
-Kansas City Chiefs,26,OPEN,
+Kansas City Chiefs,21,SOLD,mattyjones87
 Las Vegas Raiders,27,SOLD,janajan68496
 Los Angeles Chargers,4.2,SOLD,pdprimecollectables
 Los Angeles Rams,16,SOLD,mddj24
@@ -22,11 +19,13 @@ Miami Dolphins,6,SOLD,jamesnev14725
 Minnesota Vikings,8,SOLD,olihextall
 New England Patriots,15,SOLD,janajan68496
 New Orleans Saints,14,SOLD,olihextall
-New York Giants,15,OPEN,
-New York Jets,9,OPEN,
+New York Giants,12,SOLD,liamgreig97
+New York Jets,7,SOLD,wirrel
 Philadelphia Eagles,13,SOLD,dave31103
-Pittsburgh Steelers,13,OPEN,
-Seattle Seahawks,17,OPEN,
-Tampa Bay Buccaneers,13,OPEN,
-Tennessee Titans,16,OPEN,
-Washington Commanders,9,OPEN,
+Pittsburgh Steelers,7,SOLD,chrmax73334
+Seattle Seahawks,13.6,SOLD,liamhawth
+Tampa Bay Buccaneers,9.1,SOLD,janajan68496
+Washington Commanders,6.3,SOLD,liamgreig97
+Cardinals & Titans,24,SOLD,mattyjones87
+49ers,15,SOLD,oli_gnr
+Browns & Texans,24,SOLD,mattyjones87

@@ -4,10 +4,8 @@ spot,price,state,buyer
 #3,8,OPEN,
 #4,8,OPEN,
 #5,8,OPEN,
-#6,8,OPEN,
 #7,8,OPEN,
 #8,8,OPEN,
-#10,8,OPEN,
 #12,8,OPEN,
 #13,8,OPEN,
 #14,8,OPEN,
@@ -24,3 +22,5 @@ Isaiah Bond / Steve Smith Sr. ,8,SOLD,bokeeh
 Cam Ward / Earl Campbell,8,SOLD,rayleigh_j_b
 Jayden Higgins / Terell Davis,8,SOLD,jaekelinho
 Jalen Milroe / Aaron Rodgers,8,SOLD,jaekelinho
+Shedeur Sanders / Steve Young,8,SOLD,fussballmann
+Dillon Gabriel / Drew Brees,8,SOLD,rayleigh_j_b

@@ -1,61 +1,62 @@
 spot,price,state,buyer
-Alabama Crimson Tide,,OPEN,
-Arizona State Sun Devils,,OPEN,
-Arkansas Razorbacks,,OPEN,
-Auburn Tigers,,OPEN,
-Baylor Bears,,OPEN,
-Boise State Broncos,,OPEN,
-Boston College Eagles,,OPEN,
-BYU Cougars,,OPEN,
-California Golden Bears,,OPEN,
-Clemson Tigers,,OPEN,
-Florida Gators,,OPEN,
-Florida State Seminoles,,OPEN,
-Georgia Bulldogs,,OPEN,
-Houston Cougars,,OPEN,
-Illinois Fighting Illini,,OPEN,
-Indiana Hoosiers,,OPEN,
-Kansas Jayhawks,,OPEN,
-Kansas State Wildcats,,OPEN,
-Kentucky Wildcats,,OPEN,
-Louisville Cardinals,,OPEN,
-LSU Tigers,,OPEN,
-Maryland Terrapins,,OPEN,
-Miami Hurricanes,,OPEN,
-Michigan Wolverines,,OPEN,
-Michigan State Spartans,,OPEN,
-Mississippi State Bulldogs,,OPEN,
-Missouri Tigers,,OPEN,
-Navy Midshipmen,,OPEN,
-Nebraska Cornhuskers,,OPEN,
-Northwestern Wildcats,,OPEN,
-Notre Dame Fighting Irish,,OPEN,
-Ohio State Buckeyes,,OPEN,
-Oklahoma Sooners,,OPEN,
-Oklahoma State Cowboys,,OPEN,
-Ole Miss Rebels,,OPEN,
-Oregon Ducks,,OPEN,
-Pittsburgh Panthers,,OPEN,
-Purdue Boilermakers,,OPEN,
-Rutgers Scarlet Knights,,OPEN,
-San Diego State Aztecs,,OPEN,
-SMU Mustangs,,OPEN,
-South Carolina Gamecocks,,OPEN,
-Stanford Cardinal,,OPEN,
-TCU Horned Frogs,,OPEN,
-Tennessee Volunteers,,OPEN,
-Texas Longhorns,,OPEN,
-Texas A&M Aggies,,OPEN,
-Texas Tech Red Raiders,,OPEN,
-UCLA Bruins,,OPEN,
-USC Trojans,,OPEN,
-Utah Utes,,OPEN,
-Vanderbilt Commodores,,OPEN,
-Wake Forest Demon Deacons,,OPEN,
-Washington Huskies,,OPEN,
-West Virginia Mountaineers,,OPEN,
-Wisconsin Badgers,,OPEN,
-All Other ACC,,OPEN,
-All Other Big Ten,,OPEN,
-All Other Big 12,,OPEN,
-All Other Group of Six,,OPEN,
+Alabama Crimson Tide,10,SOLD,treetant
+Arkansas Razorbacks,7,SOLD,amartin1212
+Auburn Tigers,8,SOLD,cardiac_kimbo
+Baylor Bears,5,SOLD,jessejames0918
+Boise State Broncos,12,SOLD,jetcollects
+Boston College Eagles,10,SOLD,amartin1212
+BYU Cougars,5,SOLD,jimi_f
+California Golden Bears,6,SOLD,pgarza0910
+Clemson Tigers,10,SOLD,jetcollects
+Florida Gators,8,SOLD,jessejames0918
+Florida State Seminoles,3,SOLD,jessejames0918
+Georgia Bulldogs,10,SOLD,the_men_in_tights
+Houston Cougars,6,SOLD,treezy103
+Illinois Fighting Illini,6,SOLD,treezy103
+Indiana Hoosiers,10,SOLD,jessejames0918
+Kansas Jayhawks,7,SOLD,the_men_in_tights
+Kansas State Wildcats,7,SOLD,heyplayer
+Kentucky Wildcats,6,SOLD,pgarza0910
+Louisville Cardinals,7,SOLD,mrb313
+LSU Tigers,6,SOLD,theamishbreaker
+Maryland Terrapins,7,SOLD,the_men_in_tights
+Miami Hurricanes,6,SOLD,pgarza0910
+Michigan Wolverines,9,SOLD,jimbur23286
+Mississippi State Bulldogs,8,SOLD,cardiac_kimbo
+Missouri Tigers,7,SOLD,heyplayer
+Navy Midshipmen,1,SOLD,jessejames0918
+Nebraska Cornhuskers,5,SOLD,jessejames0918
+Northwestern Wildcats,14,SOLD,artified
+Notre Dame Fighting Irish,7,SOLD,doggoat510
+Ohio State Buckeyes,10,SOLD,jimbur23286
+Oklahoma Sooners,14,SOLD,treetant
+Oklahoma State Cowboys,12,SOLD,amartin1212
+Ole Miss Rebels,7,SOLD,amartin1212
+Oregon Ducks,6,SOLD,mike_bl
+Pittsburgh Panthers,7,SOLD,huertamusic
+Purdue Boilermakers,8,SOLD,aubryrp
+Rutgers Scarlet Knights,12,SOLD,cardiac_kimbo
+SMU Mustangs,9,SOLD,cardiac_kimbo
+South Carolina Gamecocks,1,SOLD,jessejames0918
+TCU Horned Frogs,7,SOLD,cardiac_kimbo
+Tennessee Volunteers,6,SOLD,cardiac_kimbo
+Texas Longhorns,13,SOLD,amartin1212
+Texas A&M Aggies,9,SOLD,noblerips
+Texas Tech Red Raiders,7,SOLD,theamishbreaker
+UCLA Bruins,9,SOLD,treetant
+USC Trojans,8,SOLD,noblerips
+Utah Utes,13,SOLD,treetant
+Vanderbilt Commodores,5,SOLD,the_men_in_tights
+Wake Forest Demon Deacons,6,SOLD,cardiac_kimbo
+Washington Huskies,6,SOLD,cardiac_kimbo
+West Virginia Mountaineers,6,SOLD,the_men_in_tights
+All Other ACC,6,SOLD,cardiac_kimbo
+All Other Big Ten,12,SOLD,krittercakes
+All Other Big 12,8,SOLD,jetcollects
+All Other Group of Six,6,SOLD,aubryrp
+#1,5,SOLD,theamishbreaker
+#5,7,SOLD,jessejames0918
+#12,6,SOLD,cardiac_kimbo
+#16,10,SOLD,jessejames0918
+#30,10,SOLD,artified
+#31,13,SOLD,artified
