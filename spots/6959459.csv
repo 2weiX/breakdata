@@ -1,32 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,35,OPEN,
+Arizona Cardinals,28,SOLD,hp0244
 Atlanta Falcons,35,OPEN,
 Baltimore Ravens,20,OPEN,
 Carolina Panthers,20,OPEN,
-Chicago Bears,35,OPEN,
 Cincinnati Bengals,25,SOLD,steph1918
-Cleveland Browns,25,OPEN,
-Dallas Cowboys,30,OPEN,
-Denver Broncos,40,OPEN,
-Detroit Lions,35,OPEN,
+Dallas Cowboys,21,SOLD,robbro38191
+Denver Broncos,32,SOLD,hp0244
 Green Bay Packers,25,OPEN,
 Houston Texans,20,OPEN,
 Indianapolis Colts,20,OPEN,
-Jacksonville Jaguars,20,OPEN,
-Kansas City Chiefs,30,OPEN,
+Kansas City Chiefs,24,SOLD,hp0244
 Los Angeles Chargers,20,OPEN,
 Los Angeles Rams,30,OPEN,
 Miami Dolphins,20,OPEN,
 Minnesota Vikings,20,OPEN,
 New England Patriots,50,OPEN,
-New Orleans Saints,30,OPEN,
-New York Giants,25,OPEN,
+New Orleans Saints,24,SOLD,coleuswizard
+New York Giants,20,SOLD,louis1128
 New York Jets,20,OPEN,
 Philadelphia Eagles,20,OPEN,
-Pittsburgh Steelers,25,OPEN,
-San Francisco 49ers,30,OPEN,
+Pittsburgh Steelers,20,SOLD,javonc420
+San Francisco 49ers,21,SOLD,robbro38191
 Seattle Seahawks,20,OPEN,
 Tampa Bay Buccaneers,25,OPEN,
 Tennessee Titans,20,OPEN,
-Washington Commanders,25,OPEN,
-NIL ,100,OPEN,
+Washington Commanders,20,SOLD,mikew1
+"JAGS, BEARS, BROWNS",60,SOLD,louis1128
+"NIL, LIONS",98,SOLD,dietzelscardstop

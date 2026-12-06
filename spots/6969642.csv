@@ -10,16 +10,13 @@ Cleveland Browns,25,OPEN,
 Dallas Cowboys,20,SOLD,bigun54
 Denver Broncos,24.65,SOLD,rileymil27376
 Green Bay Packers,20,SOLD,vegasrob23
-Houston Texans,18,OPEN,
-Indianapolis Colts,18,OPEN,
-Jacksonville Jaguars,24,OPEN,
+Indianapolis Colts,12,SOLD,rileymil27376
+Jacksonville Jaguars,5,SOLD,ladyfawquad
 Kansas City Chiefs,27,SOLD,shaunc2
 Las Vegas Raiders,65,OPEN,
 Los Angeles Chargers,25,OPEN,
-Los Angeles Rams,45,OPEN,
-Miami Dolphins,18,OPEN,
-Minnesota Vikings,25,OPEN,
-New England Patriots,39,OPEN,
+Miami Dolphins,8,SOLD,stickyfingerscollects
+Minnesota Vikings,20,SOLD,lordfawquad
 New Orleans Saints,21,SOLD,all4onemoney
 New York Giants,30,OPEN,
 New York Jets,25,OPEN,
@@ -30,3 +27,4 @@ Seattle Seahawks,20,SOLD,all4onemoney
 Tampa Bay Buccaneers,30,OPEN,
 Tennessee Titans,39,OPEN,
 Washington Commanders,17.5,SOLD,shaunc2
+"HOU, NE, LAR",67,SOLD,ladyfawquad

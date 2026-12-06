@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,1,OPEN,
-Atlanta Falcons,1,OPEN,
-Baltimore Ravens,1,OPEN,
-Buffalo Bills,1,OPEN,
-Carolina Panthers,1,OPEN,
-Chicago Bears,1,OPEN,
-Cincinnati Bengals,1,OPEN,
-Cleveland Browns,1,OPEN,
-Dallas Cowboys,1,OPEN,
-Denver Broncos,1,OPEN,
-Detroit Lions,1,OPEN,
-Green Bay Packers,1,OPEN,
-Houston Texans,1,OPEN,
-Indianapolis Colts,1,OPEN,
-Jacksonville Jaguars,1,OPEN,
-Kansas City Chiefs,1,OPEN,
-Las Vegas Raiders,1,OPEN,
-Los Angeles Chargers,1,OPEN,
-Los Angeles Rams,1,OPEN,
-Miami Dolphins,1,OPEN,
-Minnesota Vikings,1,OPEN,
-New England Patriots,1,OPEN,
-New Orleans Saints,1,OPEN,
-New York Giants,1,OPEN,
-New York Jets,1,OPEN,
-Philadelphia Eagles,1,OPEN,
-Pittsburgh Steelers,1,OPEN,
-San Francisco 49ers,1,OPEN,
-Seattle Seahawks,1,OPEN,
-Tampa Bay Buccaneers,1,OPEN,
-Tennessee Titans,1,OPEN,
-Washington Commanders,1,OPEN,
+Arizona Cardinals,2,SOLD,enragefrandi
+Atlanta Falcons,1,SOLD,jensrh
+Baltimore Ravens,1,SOLD,jensrh
+Buffalo Bills,4,SOLD,bighoffes80
+Carolina Panthers,3,SOLD,enragefrandi
+Chicago Bears,2,SOLD,bighoffes80
+Cincinnati Bengals,1,SOLD,jensrh
+Cleveland Browns,2,SOLD,bighoffes80
+Dallas Cowboys,1,SOLD,spielmachermab
+Denver Broncos,1,SOLD,spielmachermab
+Detroit Lions,2,SOLD,jensrh
+Green Bay Packers,3,SOLD,matthiasradakovits83
+Houston Texans,2,SOLD,thenormalone78
+Indianapolis Colts,2,SOLD,enragefrandi
+Jacksonville Jaguars,3,SOLD,enragefrandi
+Kansas City Chiefs,1,SOLD,spielmachermab
+Las Vegas Raiders,1,SOLD,jensrh
+Los Angeles Chargers,1,SOLD,spielmachermab
+Los Angeles Rams,1,SOLD,jensrh
+Miami Dolphins,2,SOLD,enragefrandi
+Minnesota Vikings,2,SOLD,nicklassch1898
+New England Patriots,2,SOLD,konradkarsch
+New Orleans Saints,5,SOLD,matthiasradakovits83
+New York Giants,4,SOLD,pudding17
+New York Jets,1,SOLD,spielmachermab
+Philadelphia Eagles,2,SOLD,wblackzero_de
+Pittsburgh Steelers,5,SOLD,konradkarsch
+San Francisco 49ers,2,SOLD,rayleigh_j_b
+Seattle Seahawks,4,SOLD,konradkarsch
+Tampa Bay Buccaneers,5,SOLD,marcogn
+Tennessee Titans,3,SOLD,matthiasradakovits83
+Washington Commanders,2,SOLD,marcogn

@@ -1,0 +1,33 @@
+spot,price,state,buyer
+#1,16,OPEN,
+#2,16,OPEN,
+#3,16,OPEN,
+#4,16,OPEN,
+#5,16,OPEN,
+Indianapolis Colts,16,SOLD,fussballmann
+#7,16,OPEN,
+#8,16,OPEN,
+#9,16,OPEN,
+#10,16,OPEN,
+Tennessee Titans,16,SOLD,cardnox
+#12,16,OPEN,
+Buffalo Bills,16,SOLD,cardnox
+Denver Broncos,16,SOLD,cardnox
+New Orleans Saints,16,SOLD,cardnox
+Dallas Cowboys,16,SOLD,fussballmann
+#17,16,OPEN,
+#18,16,OPEN,
+#19,16,OPEN,
+#20,16,OPEN,
+#21,16,OPEN,
+#22,16,OPEN,
+#23,16,OPEN,
+#24,16,OPEN,
+#25,16,OPEN,
+#26,16,OPEN,
+#27,16,OPEN,
+#28,16,OPEN,
+#29,16,OPEN,
+New York Jets,16,SOLD,fussballmann
+#31,16,OPEN,
+Detroit Lions,16,SOLD,cardnox

@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,66,SOLD,dereknagel33
+Baltimore Ravens,591,SOLD,packheights
+Buffalo Bills,740,SOLD,mahomesfan1
+Carolina Panthers,160,SOLD,chasingmonsters
+Chicago Bears,630,SOLD,mbark22
+Cincinnati Bengals,600,SOLD,mbark22
+Cleveland Browns,380,SOLD,napaye
+Dallas Cowboys,440,SOLD,mbark22
+Denver Broncos,324,SOLD,napaye
+Detroit Lions,474,SOLD,orangecat313
+Green Bay Packers,513,SOLD,dmcclanahan32
+Houston Texans,580,SOLD,mbark22
+Jacksonville Jaguars,510,SOLD,dmcclanahan32
+Kansas City Chiefs,600,SOLD,mbark22
+Las Vegas Raiders,48,SOLD,dereknagel33
+Los Angeles Chargers,515,SOLD,mbark22
+Los Angeles Rams,591,SOLD,mbark22
+Miami Dolphins,13,SOLD,dereknagel33
+Minnesota Vikings,610,SOLD,mbark22
+New England Patriots,590,SOLD,dkass75
+New York Giants,610,SOLD,orangecat313
+Philadelphia Eagles,580,SOLD,packheights
+Pittsburgh Steelers,490,SOLD,packheights
+San Francisco 49ers,601,SOLD,packheights
+Seattle Seahawks,165,SOLD,napaye
+Tampa Bay Buccaneers,76,SOLD,napaye
+Tennessee Titans,15,SOLD,dereknagel33
+Washington Commanders,62,SOLD,dereknagel33
+MISC,591,SOLD,mbark22
+#12,530,SOLD,packheights
+#14,570,SOLD,dkass75
+#16,481,SOLD,orangecat313
+#17,401,SOLD,packheights
+#22,561,SOLD,mbark22
+#23,1,OPEN,
+#24,445,SOLD,mbark22
+#28,300,SOLD,chasingmonsters
+"Arizona Cardinals, Indianapolis Colts, New Orleans Saints, New York Jets",38,SOLD,napaye

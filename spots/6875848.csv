@@ -1,12 +1,10 @@
 spot,price,state,buyer
-Arizona Cardinals,100,OPEN,
 Atlanta Falcons,44,OPEN,
 Baltimore Ravens,40,OPEN,
 Carolina Panthers,44,OPEN,
 Chicago Bears,100,SOLD,state_48
 Dallas Cowboys,35.2,SOLD,av1122
 Denver Broncos,37,SOLD,sdmfberzerker
-Detroit Lions,40,OPEN,
 Green Bay Packers,35,SOLD,timmatthews97
 Houston Texans,46,OPEN,
 Indianapolis Colts,40,OPEN,
@@ -29,3 +27,4 @@ Tennessee Titans,90,OPEN,
 Washington Commanders,72,OPEN,
 Cincinnati Bengals,36,SOLD,gunnin4u9
 New York Giants + Bills,98,SOLD,jonesmccoy
+Arizona Cardinals + Lions,100,SOLD,gunnin4u9

@@ -1,8 +1,7 @@
 spot,price,state,buyer
-New Orleans Saints,9,SOLD,basketballcardripper
 New England Patriots,9,SOLD,bullstodie
 Indianapolis Colts,8,SOLD,bullstodie
-Minnesota Vikings,8,SOLD,basketballcardripper
+Minnesota Vikings,7,SOLD,basketballcardripper
 Kansas City Chiefs,1,SOLD,bullstodie
 Carolina Panthers,8,SOLD,looneybincnc
 New York Giants,8,SOLD,basketballcardripper
@@ -14,4 +13,20 @@ Washington Commanders,7,SOLD,cactusvault
 San Francisco 49ers,9,SOLD,cactusvault
 "Baltimore Ravens, Pittsburgh Steelers",24,SOLD,chuckiecau
 Seattle Seahawks,9,SOLD,rodneywild
-#16,1,OPEN,
+"Detroit Lions, New Orleans Saints",9,SOLD,basketballcardripper
+Tradeback,8,SOLD,basketballcardripper
+Philadelphia Eagles,9,SOLD,davidtal72300
+Arizona Cardinals,9,SOLD,basketballcardripper
+Houston Texans,23,SOLD,basketballcardripper
+Los Angeles Rams,10,SOLD,cgoodbar
+Cleveland Browns,10,SOLD,cgoodbar
+Tradeback,13,SOLD,cgoodbar
+Las Vegas Raiders,16,SOLD,cgoodbar
+Atlanta Falcons,4,SOLD,bullstodie
+Denver Broncos,6,SOLD,davidtal72300
+Green Bay Packers,8,SOLD,macguy24
+Chicago Bears,6,SOLD,basketballcardripper
+Dallas Cowboys,5,SOLD,painterblake
+Miami Dolphins,5,SOLD,meansilverback
+Los Angeles Chargers,4,SOLD,smiththeboom
+"Jacksonville Jaguars, Tennessee Titans",21,SOLD,chadwil67919

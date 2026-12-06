@@ -1,20 +1,20 @@
 spot,price,state,buyer
-Arizona Cardinals,27,SOLD,ieatbeaver
+Arizona Cardinals,34,OPEN,
 Atlanta Falcons,39,OPEN,
 Baltimore Ravens,49,OPEN,
-Buffalo Bills,29,SOLD,mash2022
+Buffalo Bills,29,OPEN,
 Carolina Panthers,39,OPEN,
 Chicago Bears,59,OPEN,
-Cincinnati Bengals,45,SOLD,mitchcman
-Cleveland Browns,34,SOLD,ieatbeaver
+Cincinnati Bengals,49,OPEN,
+Cleveland Browns,39,OPEN,
 Dallas Cowboys,59,OPEN,
-Denver Broncos,44,SOLD,ieatbeaver
+Denver Broncos,44,OPEN,
 Detroit Lions,44,OPEN,
 Green Bay Packers,39,OPEN,
 Houston Texans,34,OPEN,
 Indianapolis Colts,39,OPEN,
 Jacksonville Jaguars,44,OPEN,
-Kansas City Chiefs,49,SOLD,navig8er
+Kansas City Chiefs,49,OPEN,
 Las Vegas Raiders,59,OPEN,
 Los Angeles Chargers,39,OPEN,
 Los Angeles Rams,44,OPEN,
@@ -28,10 +28,10 @@ Philadelphia Eagles,49,OPEN,
 Pittsburgh Steelers,49,OPEN,
 San Francisco 49ers,49,OPEN,
 Seattle Seahawks,39,OPEN,
-Tampa Bay Buccaneers,24,SOLD,mash2022
+Tampa Bay Buccaneers,24,OPEN,
 Tennessee Titans,44,OPEN,
 Washington Commanders,59,OPEN,
-SEC,55,SOLD,mitchcman
+SEC,59,OPEN,
 BIG TEN,59,OPEN,
 ACC,39,OPEN,
 BIG 12 + OTHER COLLEGES + HIGH SCHOOL,59,OPEN,

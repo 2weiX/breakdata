@@ -1,20 +1,20 @@
 spot,price,state,buyer
-Atlanta Falcons,100,OPEN,
+Atlanta Falcons,40,SOLD,apex_collective
 Baltimore Ravens,100,OPEN,
 Buffalo Bills,110,SOLD,apex_collective
 Cleveland Browns,150,OPEN,
 Green Bay Packers,120,OPEN,
 Houston Texans,63,SOLD,sreagan
 Indianapolis Colts,70,OPEN,
-Los Angeles Chargers,80,OPEN,
+Los Angeles Chargers,55,SOLD,zucco0120
 Miami Dolphins,30,SOLD,sreagan
 Minnesota Vikings,90,OPEN,
 New England Patriots,40,SOLD,necardco
-New Orleans Saints,150,OPEN,
-New York Giants,180,OPEN,
+New Orleans Saints,80,SOLD,lionsmafia76
+New York Giants,126,SOLD,stevecai14169
 New York Jets,65,SOLD,stevecai14169
-Philadelphia Eagles,125,OPEN,
-Pittsburgh Steelers,130,OPEN,
+Philadelphia Eagles,62,SOLD,robstace2014
+Pittsburgh Steelers,91,SOLD,stevecai14169
 Seattle Seahawks,110,SOLD,sreagan
 Tampa Bay Buccaneers,110,SOLD,cpdogg99
 Washington Commanders,150,OPEN,

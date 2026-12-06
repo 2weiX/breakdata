@@ -1,9 +1,9 @@
 spot,price,state,buyer
-New York Giants,,OPEN,
-Cleveland Browns,,OPEN,
-Las Vegas Raiders,,OPEN,
-Tennessee Titans,,OPEN,
-Jacksonville Jaguars,,OPEN,
-New England Patriots,,OPEN,
-Denver Broncos,,OPEN,
-Chicago Bears,,OPEN,
+New York Giants,4,SOLD,diamond_breaks
+Cleveland Browns,4,SOLD,titalan
+Las Vegas Raiders,5,SOLD,titalan
+Tennessee Titans,4,SOLD,diamond_breaks
+Jacksonville Jaguars,2,SOLD,david56933
+New England Patriots,5,SOLD,titalan
+Denver Broncos,3,SOLD,diamond_breaks
+Chicago Bears,5,SOLD,diamond_breaks

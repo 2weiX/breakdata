@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Arizona Cardinals,3,SOLD,tpsbmp93821
 Atlanta Falcons,3,OPEN,
-Baltimore Ravens,3,OPEN,
+Baltimore Ravens,3,SOLD,baffetti_tcg
 Carolina Panthers,3,SOLD,rayleigh_j_b
 Chicago Bears,3,SOLD,fussballmann
 Cincinnati Bengals,3,OPEN,
@@ -22,8 +22,8 @@ Minnesota Vikings,3,SOLD,matthiasradakovits83
 New England Patriots,3,SOLD,brayce90
 New Orleans Saints,3,SOLD,schuetzim79
 New York Giants,3,SOLD,ter_stenz1
-New York Jets,3,OPEN,
-Philadelphia Eagles,3,OPEN,
+New York Jets,3,SOLD,miguellissabon
+Philadelphia Eagles,3,SOLD,miguellissabon
 Pittsburgh Steelers,3,SOLD,bokeeh
 San Francisco 49ers,3,SOLD,rayleigh_j_b
 Seattle Seahawks,3,SOLD,bokeeh

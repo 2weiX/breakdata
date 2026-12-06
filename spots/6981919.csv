@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,90,SOLD,christopherleb
+Atlanta Falcons,48,SOLD,kdogistwisted1
+Baltimore Ravens,102,SOLD,jensonand28675
+Buffalo Bills,115,SOLD,stevebed07909
+Carolina Panthers,91,SOLD,thecoinvaultofrichmond
+Chicago Bears,94,SOLD,jensonand28675
+Cincinnati Bengals,115,SOLD,stevebed07909
+Cleveland Browns,59,SOLD,brianval52563
+Dallas Cowboys,104,SOLD,newjon32442
+Denver Broncos,88,SOLD,masch
+Detroit Lions,86,SOLD,jensonand28675
+Green Bay Packers,100,SOLD,taters45
+Houston Texans,47,SOLD,just4fun211
+Indianapolis Colts,99,SOLD,chrissch61027
+Jacksonville Jaguars,58,SOLD,larrysims13
+Kansas City Chiefs,109,SOLD,masch
+Las Vegas Raiders,95,SOLD,tshroll
+Los Angeles Chargers,95,SOLD,just4fun211
+Los Angeles Rams,97,SOLD,joeyq22
+Miami Dolphins,111,SOLD,newjon32442
+Minnesota Vikings,98,SOLD,tyb1659
+New England Patriots,90,SOLD,christopherleb
+New Orleans Saints,58,SOLD,brianval52563
+New York Giants,110,SOLD,masch
+New York Jets,60,SOLD,marcos9000
+Philadelphia Eagles,87,SOLD,tyb1659
+Pittsburgh Steelers,91,SOLD,brock24
+San Francisco 49ers,99,SOLD,tyb1659
+Seattle Seahawks,102,SOLD,taters45
+Tampa Bay Buccaneers,31,SOLD,marcos9000
+Tennessee Titans,85,SOLD,marcos9000
+Washington Commanders,44,SOLD,kdogistwisted1
+Miscellaneous,101,SOLD,chrissch61027
+#5,105,SOLD,masch
+#13,98,SOLD,tyb1659
+#28,57,SOLD,jensonand28675

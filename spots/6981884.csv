@@ -1,151 +1,118 @@
 spot,price,state,buyer
-Tom Brady,,OPEN,
-Fernando Mendoza,,OPEN,
-Joe Burrow,,OPEN,
-Josh Allen,,OPEN,
-Drew Mestemaker,,OPEN,
-Caleb Williams,,OPEN,
-Bear Bachmeier,,OPEN,
-Cam Ward,,OPEN,
-Lamar Jackson,,OPEN,
-Carson Beck,,OPEN,
-Bo Nix,,OPEN,
-CJ Stroud,,OPEN,
-Jared Goff,,OPEN,
-Jaxson Dart,,OPEN,
-Jayden Maiava,,OPEN,
-Josh Hoover,,OPEN,
-Kenny Minchey,,OPEN,
-Matthew Stafford,,OPEN,
-Peyton Manning,,OPEN,
-Cade Klubnik,,OPEN,
-Caleb Downs,,OPEN,
-Carnell Tate,,OPEN,
-Christian McCaffrey,,OPEN,
-Jadarian Price,,OPEN,
-Jaxon Smith-Njigba,,OPEN,
-Jordyn Tyson,,OPEN,
-KC Concepcion,,OPEN,
-Makai Lemon,,OPEN,
-Puka Nacua,,OPEN,
-Tetairoa McMillan,,OPEN,
-Jordan Shipp / Joshua Moore,,OPEN,
-Josh Cameron,,OPEN,
-Josh Downs,,OPEN,
-Josh Hines-Allen / Joshua Karty,,OPEN,
-Josh Jacobs,,OPEN,
-Josiah Trotter / Julian Neal,,OPEN,
-Juelz Goff / Kaden Shields-Dutton,,OPEN,
-Junior Colson / Juwan Johnson,,OPEN,
-Justin Joly,,OPEN,
-K'Lavon Chaisson / Kam Chancellor,,OPEN,
-Kaden Wetjen / Kaelan Chudzinski,,OPEN,
-Kaelon Black,,OPEN,
-Kaleb Johnson,,OPEN,
-Kamari Lassiter / Kamren Kinchens,,OPEN,
-Kamario Taylor / Katin Houser,,OPEN,
-Kayden McDonald,,OPEN,
-Kayshon Boutte / Kendrick Law,,OPEN,
-Kaytron Allen,,OPEN,
-Keenan Allen,,OPEN,
-Keith Abney II,,OPEN,
-Keldric Faulk,,OPEN,
-Kenneth Gainwell / Kenneth Grant,,OPEN,
-Kenneth Walker III,,OPEN,
-Kenny Clark / Kevin Winston Jr.,,OPEN,
-Kenyon Sadiq,,OPEN,
-Keon Coleman,,OPEN,
-Kevin Durant,,OPEN,
-Kevin Riley / Keyjuan Brown,,OPEN,
-Keylan Rutledge / Kobie Turner,,OPEN,
-Khalil Mack,,OPEN,
-Khalil Shakir,,OPEN,
-Khobie Martin / King Miller,,OPEN,
-Kirby Vorhees / KJ Duff,,OPEN,
-Kirk Cousins,,OPEN,
-KJ Jackson / KK Smith,,OPEN,
-Kool-Aid McKinstry / Kris Jenkins,,OPEN,
-Kurt Warner,,OPEN,
-Kwazi Gilmer / Kyri Shoels,,OPEN,
-Kyle Hamilton,,OPEN,
-Kyle Juszczyk / Kyle Monangai,,OPEN,
-Kyle Pitts Sr.,,OPEN,
-Kyle Williams / Laremy Tunsil,,OPEN,
-Kyler Murray,,OPEN,
-Kyren Williams,,OPEN,
-Ladd McConkey,,OPEN,
-Laiatu Latu,,OPEN,
-Larry Fitzgerald,,OPEN,
-Lawrence Taylor,,OPEN,
-Lawson Luckie / Leonard Moore,,OPEN,
-Lee Hunter,,OPEN,
-LeRoy Butler / Lukas Van Ness,,OPEN,
-LeSean McCoy,,OPEN,
-London Humphreys / Lotzeir Brooks,,OPEN,
-LT Overton / Lucky Sutton,,OPEN,
-Luke Kuechly,,OPEN,
-Luke McCaffrey / Luke Musgrave,,OPEN,
-Luke Schoonmaker / Mack Hollins,,OPEN,
-Lunch Winfield / Makhi Hughes,,OPEN,
-Luther Burden III,,OPEN,
-Malachi Fields,,OPEN,
-Malachi Hosley / Mandrell Desir,,OPEN,
-Malachi Lawrence,,OPEN,
-Malcolm Smith / Malik Washington,,OPEN,
-Malik Nabers,,OPEN,
-Malik Willis,,OPEN,
-Mansoor Delane,,OPEN,
-Marcel Reed,,OPEN,
-Marco Jones / Marvis Parrish,,OPEN,
-Marist Liufau / Mike Sainristil,,OPEN,
-Mark Andrews,,OPEN,
-Marlin Klein,,OPEN,
-MarShawn Lloyd,,OPEN,
-Marvin Harrison Jr.,,OPEN,
-Marvin Mims Jr.,,OPEN,
-Mason Graham,,OPEN,
-Mason Heintschel / Mason Mini,,OPEN,
-Mason Taylor,,OPEN,
-Matthew Golden,,OPEN,
-Maurice Jones-Drew,,OPEN,
-Max Iheanachor,,OPEN,
-Max Klare,,OPEN,
-Maxx Crosby,,OPEN,
-Micah Ford / Micahi Danzy,,OPEN,
-Micah Parsons,,OPEN,
-Michael Irvin,,OPEN,
-Michael Mayer,,OPEN,
-Michael Penix Jr.,,OPEN,
-Michael Pittman Jr.,,OPEN,
-Michael Turner / Mikey Matthews,,OPEN,
-Michael Vick,,OPEN,
-Michael Wilson,,OPEN,
-Mike Alstott,,OPEN,
-Mike Evans,,OPEN,
-Mike Singletary,,OPEN,
-Mike Washington Jr.,,OPEN,
-Minkah Fitzpatrick / Montez Sweat,,OPEN,
-Monroe Freeling,,OPEN,
-Na'eem Abdul-Rahim Gladding / Nick Marsh,,OPEN,
-Nakobe Dean / Nate Wiggins,,OPEN,
-Nate Boerkircher,,OPEN,
-Nick Bolton / Olamide Zaccheaus,,OPEN,
-Nick Bosa,,OPEN,
-Nick Emmanwori,,OPEN,
-Nick Minicucci / Nik McMillan,,OPEN,
-Nick Singleton,,OPEN,
-Nico Collins,,OPEN,
-Nik Bonitto,,OPEN,
-Nolan James Jr. / Olaivavega Ioane,,OPEN,
-Ollie Gordon II / Oronde Gadsden,,OPEN,
-Omar Cooper Jr.,,OPEN,
-Omarion Hampton,,OPEN,
-Omarion Miller / Parker Livingstone,,OPEN,
-Ozzie Newsome,,OPEN,
-Parker Washington / Pat Freiermuth,,OPEN,
-Pat Surtain II,,OPEN,
-Pat Tillman,,OPEN,
-Paul Skenes,,OPEN,
-Payton Wilson / Quay Walker,,OPEN,
-Peter Woods,,OPEN,
-Que'Sean Brown / Re'Shaun Sanford,,OPEN,
+Tom Brady,10,SOLD,chuckiecau
+Caleb Williams,11,SOLD,shwblove85
+Lamar Jackson,10,SOLD,gregorynol
+Jared Goff,9,SOLD,soccergrl8
+Jayden Maiava,4,SOLD,turbocardz
+Kenny Minchey,8,SOLD,krypt0nite89
+Matthew Stafford,8,SOLD,turbocardz
+Caleb Downs,11,SOLD,wedrob68139
+Carnell Tate,6,SOLD,gloria_guduks_bush
+Jadarian Price,8,SOLD,samfou
+Makai Lemon,8,SOLD,saucyhitz
+Puka Nacua,8,SOLD,saucyhitz
+Tetairoa McMillan,8,SOLD,shwblove85
+Jordan Shipp / Joshua Moore,9,SOLD,zlarraza93zla
+Josh Cameron,8,SOLD,samfou
+Josh Jacobs,7,SOLD,samfou
+Junior Colson / Juwan Johnson,7,SOLD,samfou
+Justin Joly,8,SOLD,fisherman559
+Kaden Wetjen / Kaelan Chudzinski,10,SOLD,samfou
+Kaelon Black,9,SOLD,saucyhitz
+Kayshon Boutte / Kendrick Law,10,SOLD,jackiejoh90831
+Keenan Allen,8,SOLD,soccergrl8
+Keith Abney II,9,SOLD,samfou
+Keldric Faulk,8,SOLD,saucyhitz
+Kenneth Gainwell / Kenneth Grant,10,SOLD,samfou
+Kenny Clark / Kevin Winston Jr.,8,SOLD,zlarraza93zla
+Kenyon Sadiq,9,SOLD,saucyhitz
+Kevin Riley / Keyjuan Brown,9,SOLD,samfou
+Khalil Shakir,8,SOLD,soccergrl8
+Khobie Martin / King Miller,9,SOLD,soccergrl8
+Kirby Vorhees / KJ Duff,9,SOLD,207cardz
+Kool-Aid McKinstry / Kris Jenkins,10,SOLD,gregorynol75224
+Kwazi Gilmer / Kyri Shoels,8,SOLD,soccergrl8
+Larry Fitzgerald,8,SOLD,zlarraza93zla
+LeRoy Butler / Lukas Van Ness,6,SOLD,turbocardz
+LeSean McCoy,9,SOLD,samfou
+Luke Schoonmaker / Mack Hollins,9,SOLD,samfou
+Lunch Winfield / Makhi Hughes,6,SOLD,zlarraza93zla
+Malik Nabers,4,SOLD,207cardz
+Malik Willis,8,SOLD,samfou
+Marco Jones / Marvis Parrish,10,SOLD,gregorynol
+Marlin Klein,8,SOLD,samfou
+Marvin Mims Jr.,7,SOLD,samfou
+Max Iheanachor,6,SOLD,shaneeilts
+Michael Mayer,9,SOLD,soccergrl8
+Michael Penix Jr.,8,SOLD,soccergrl8
+Michael Vick,8,SOLD,turbocardz
+Michael Wilson,8,SOLD,soccergrl8
+Mike Alstott,13,SOLD,mcmoose574
+Na'eem Abdul-Rahim Gladding / Nick Marsh,8,SOLD,zlarraza93zla
+Nakobe Dean / Nate Wiggins,9,SOLD,chuckiecau
+Omarion Hampton,9,SOLD,soccergrl8
+Pat Surtain II,9,SOLD,t_moon
+Paul Skenes,9,SOLD,zlarraza93zla
+Payton Wilson / Quay Walker,10,SOLD,thecardguy138
+Quenton Nelson,9,SOLD,onlyhits
+T.J. Parker,10,SOLD,207cardz
+Tucker Kraft,8,SOLD,onlyhits
+Zahir Mathis,8,SOLD,207cardz
+Tyrone Tracy Jr.,10,SOLD,onlyhits
+Tony Romo,8,SOLD,saucyhitz
+Rodney Fields Jr. / Rodney Tisdale Jr.,9,SOLD,saucyhitz
+Ty Law,9,SOLD,207cardz
+#11,10,SOLD,waugcards
+Tacario Davis,9,SOLD,samfou
+Zay Flowers,10,SOLD,onlyhits
+Sam LaPorta,9,SOLD,saucyhitz
+Randy Moss,9,SOLD,207cardz
+Tre Harris III,11,SOLD,saucyhitz
+Vince Young,3,SOLD,saucyhitz
+Troy Polamalu,8,SOLD,saucyhitz
+Tyler Guyton,8,SOLD,207cardz
+Sean Taylor,8,SOLD,saucyhitz
+Xavier Watts,1,SOLD,zlarraza93zla
+Xavier Legette,9,SOLD,207cardz
+Riley Leonard,8,SOLD,zlarraza93zla
+Steve Atwater,5,SOLD,samfou
+Turbo Richard,9,SOLD,chuckiecau
+Skyler Bell,9,SOLD,chuckiecau
+Ray Lewis,8,SOLD,zlarraza93zla
+Travis Hunter,8,SOLD,207cardz
+Trent Williams,8,SOLD,zlarraza93zla
+Quinshon Judkins,9,SOLD,mcmoose574
+Rob Gronkowski,7,SOLD,krypt0nite89
+Tony Boselli,8,SOLD,saucyhitz
+Rod Woodson,8,SOLD,saucyhitz
+Ted Hurst,8,SOLD,krypt0nite89
+Tory Blaylock,8,SOLD,saucyhitz
+Travis Kelce,9,SOLD,jmmay
+Sammy Brown / Scotty Fox Jr.,8,SOLD,jmmay
+Warren Sapp,8,SOLD,soccergrl8
+Von Miller,9,SOLD,samfou
+#76,9,SOLD,jacksondoycards
+Terrance Carter Jr.,10,SOLD,gregorynol75224
+Rashid Shaheed,1,SOLD,soccergrl8
+Sutton Smith,9,SOLD,gregorynol75224
+Trevor Etienne,6,SOLD,jakefis
+Tre Brown III,8,SOLD,jakefis
+Sterling Sharpe,11,SOLD,samfou
+Roschon Johnson / Savion Williams,8,SOLD,turbocardz
+Tre Tucker,11,SOLD,cardking2016
+Travon Walker,11,SOLD,cardking2016
+Theo Johnson,11,SOLD,gregorynol
+Tony Pollard,9,SOLD,t_moon
+Will Levis,4,SOLD,turbocardz
+Tae Meadows,11,SOLD,mcmoose574
+Spencer Rattler,11,SOLD,mcmoose574
+Terrell Suggs,11,SOLD,mcmoose574
+Yannick Smith,13,SOLD,shaneeilts
+Shedeur Sanders,9,SOLD,chuckiecau
+Yamir Knight,9,SOLD,chuckiecau
+Waymond Jordan,9,SOLD,chuckiecau
+Tiger Bachmeier,13,SOLD,shaneeilts
+Will Anderson Jr.,9,SOLD,chuckiecau
+Will Hammond,8,SOLD,chuckiecau
+#116,9,SOLD,chuckiecau
+#117,1,OPEN,

@@ -2,7 +2,7 @@ spot,price,state,buyer
 Washington,37,SOLD,ram8766
 #2,46,SOLD,ram8766
 #3,43,SOLD,waugcards
-Tulsa,46,SOLD,ram8766
+Tulsa,20,SOLD,ram8766
 Oklahoma State,5,SOLD,md1784
 #6,17,SOLD,md1784
 #7,19,SOLD,md1784
@@ -14,5 +14,79 @@ LSU,20,SOLD,hawk2424
 Ohio State,27,SOLD,md1784
 Texas A&M,32,SOLD,arparker7150
 Clemson,26,SOLD,jacecra10121
-#16,23,SOLD,arparker7150
-#17,1,OPEN,
+#4,46,SOLD,ram8766
+Missouri,23,SOLD,arparker7150
+Indiana,26,SOLD,nicholaslou88696
+Florida,20,SOLD,_upnvrth_
+Alabama,19,SOLD,juliusmiz
+#20,20,SOLD,arparker7150
+Delaware,23,SOLD,hobbycollects_gordo
+#22,28,SOLD,chuckiecau
+Georgia,29,SOLD,t_nape
+Arkansas,28,SOLD,chuckiecau
+Michigan,29,SOLD,arparker7150
+TCU,28,SOLD,chuckiecau
+Kansas,32,SOLD,juliusmiz
+Mississippi State,33,SOLD,cperdue3
+USC,32,SOLD,chuckiecau
+Utah,38,SOLD,ram8766
+#31,38,SOLD,hobbycollects_gordo
+Penn State,32,SOLD,nicholaslou88696
+Ole Miss,22,SOLD,becrodney
+Akron + Charlotte,24,SOLD,cperdue3
+Georgia Tech,22,SOLD,becrodney
+Wisconsin,22,SOLD,kylemes89496
+Oklahoma,23,SOLD,arparker7150
+Arizona State,11,SOLD,kylemes89496
+Baylor,23,SOLD,jevoneno34
+Purdue,21,SOLD,becrodney
+Southern Miss,30,SOLD,nicholaslou88696
+Tennessee,32,SOLD,ram8766
+Iowa State,33,SOLD,jevoneno34
+Maryland,34,SOLD,ram8766
+Louisville,28,SOLD,loriw8
+UCF,34,SOLD,ram8766
+Pittsburgh,22,SOLD,ram8766
+SMU,21,SOLD,cperdue3
+Notre Dame,26,SOLD,loriw8
+UConn,19,SOLD,arparker7150
+Nebraska,19,SOLD,nicholaslou88696
+Colorado,12,SOLD,arparker7150
+Wake Forest,23,SOLD,chuckiecau
+Wyoming,25,SOLD,chuckiecau
+Texas Tech,22,SOLD,loriw8
+Syracuse,23,SOLD,chuckiecau
+New Mexico,23,SOLD,chuckiecau
+Stanford,31,SOLD,cperdue3
+California,32,SOLD,loriw8
+Florida State + Marshall,19,SOLD,arparker7150
+Minnesota + NC State,26,SOLD,chuckiecau
+Navy,22,SOLD,nicholaslou88696
+North Carolina + Virginia,23,SOLD,cbpcardz
+Rutgers,24,SOLD,atydavis03
+Vanderbilt,26,SOLD,ram8766
+Northwestern,30,SOLD,jevoneno34
+Louisiana,24,SOLD,hobbycollects_gordo
+Virginia Tech,23,SOLD,murphyjr_
+Boise State,25,SOLD,arparker7150
+Fresno State,27,SOLD,cperdue3
+Texas,30,SOLD,jevoneno34
+Auburn,26,SOLD,murphyjr_
+Kentucky,27,SOLD,nicholaslou88696
+Michigan State,25,SOLD,arparker7150
+Arizona,27,SOLD,garyben4444
+Oregon,30,SOLD,akees110
+Appalachian State + Iowa,25,SOLD,arparker7150
+West Virginia,27,SOLD,joseperk
+BYU,34,SOLD,joseperk
+Western Michigan,19,SOLD,hobbycollects_gordo
+UCLA,25,SOLD,hobbycollects_gordo
+Kansas State,25,SOLD,bazcards44
+Cincinnati,27,SOLD,murphyjr_
+Miami,30,SOLD,cperdue3
+UNLV,15,SOLD,bazcards44
+Boston College,18,SOLD,bazcards44
+South Carolina,13,SOLD,atydavis03
+Houston,9,SOLD,nicholaslou88696
+Illinois,8,SOLD,murphyjr_
+Texas State,1,SOLD,kylemes89496

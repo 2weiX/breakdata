@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,128,SOLD,cliffdana
+Atlanta Falcons,95,SOLD,tshroll
+Baltimore Ravens,145,SOLD,barndog_67
+Buffalo Bills,111,SOLD,joeyq22
+Carolina Panthers,70,SOLD,sharonhead
+Chicago Bears,130,SOLD,southern_slabs
+Cincinnati Bengals,130,SOLD,southern_slabs
+Cleveland Browns,130,SOLD,masch
+Dallas Cowboys,110,SOLD,brianval52563
+Denver Broncos,128,SOLD,southern_slabs
+Detroit Lions,106,SOLD,newjon32442
+Green Bay Packers,108,SOLD,sharonhead
+Houston Texans,99,SOLD,cliffdana
+Indianapolis Colts,110,SOLD,jensonand28675
+Jacksonville Jaguars,120,SOLD,taters45
+Kansas City Chiefs,145,SOLD,barndog_67
+Las Vegas Raiders,101,SOLD,tyb1659
+Los Angeles Chargers,50,SOLD,just4fun211
+Los Angeles Rams,128,SOLD,jensonand28675
+Miami Dolphins,109,SOLD,masch
+Minnesota Vikings,139,SOLD,southern_slabs
+New England Patriots,121,SOLD,southern_slabs
+New Orleans Saints,67,SOLD,masch
+New York Giants,99,SOLD,heep359
+New York Jets,73,SOLD,sharonhead
+Philadelphia Eagles,116,SOLD,brianval52563
+Pittsburgh Steelers,86,SOLD,samspro1
+San Francisco 49ers,108,SOLD,tyb1659
+Seattle Seahawks,100,SOLD,newjon32442
+Tampa Bay Buccaneers,77,SOLD,sharonhead
+Tennessee Titans,118,SOLD,brianval52563
+Washington Commanders,120,SOLD,barndog_67
+Miscellaneous,135,SOLD,heep359
+#6,98,SOLD,tyb1659
+#11,102,SOLD,heep359
+#17,106,SOLD,barndog_67
+#21,125,SOLD,southern_slabs
+#27,116,SOLD,masch
+#29,116,SOLD,southern_slabs
+#30,130,SOLD,southern_slabs
