@@ -1,33 +1,16 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Chicago Bears,36,SOLD,michael_hynson
+Baltimore Ravens,34,SOLD,michael_hynson
+Buffalo Bills,40,SOLD,michael_hynson
+New Orleans Saints,40,SOLD,michael_hynson
+Kansas City Chiefs,42,SOLD,michael_hynson
+Dallas Cowboys,34,SOLD,michael_hynson
+"Detroit Lions, Los Angeles Chargers",7,SOLD,jwbm_rocketcity_breaks
+"Las Vegas Raiders, Seattle Seahawks",11,SOLD,jwbm_rocketcity_breaks
+"Houston Texans, Pittsburgh Steelers",22,SOLD,cmcd0821
+"Arizona Cardinals, New York Jets",24,SOLD,cmcd0821
+"New York Giants, Tampa Bay Buccaneers",17,SOLD,jwbm_rocketcity_breaks
+"Denver Broncos, Tennessee Titans",17,SOLD,cmcd0821
+"Cincinnati Bengals, New England Patriots",15,SOLD,skybar8
+"Green Bay Packers, Jacksonville Jaguars",17,SOLD,jwbm_rocketcity_breaks
+"Atlanta Falcons, Carolina Panthers, Cleveland Browns, Indianapolis Colts, Los Angeles Rams, Miami Dolphins, Minnesota Vikings, Philadelphia Eagles, San Francisco 49ers, Washington Commanders, NIL",13,SOLD,cmcd0821
