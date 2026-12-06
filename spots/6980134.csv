@@ -1,44 +1,68 @@
 spot,price,state,buyer
-SHOVEL 1,,OPEN,
-SHOVEL 2,,OPEN,
-SHOVEL 3,,OPEN,
-SHOVEL 4,,OPEN,
-SHOVEL 5,,OPEN,
-SHOVEL 6,,OPEN,
-SHOVEL 7,,OPEN,
-SHOVEL 8,,OPEN,
-SHOVEL 9,,OPEN,
-SHOVEL 10,,OPEN,
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+T,78,SOLD,branddy2point0
+SHOVEL 5,77,SOLD,daynemah
+T,83,SOLD,sugare4
+T,88,SOLD,sugare4
+SHOVEL 1,87,SOLD,sugare4
+Dallas Cowboys,80,SOLD,texasfeelion
+T,84,SOLD,texasfeelion
+Detroit Lions,87,SOLD,texasfeelion
+SHOVEL 4,90,SOLD,texasfeelion
+SHOVEL 8,80,SOLD,branddy2point0
+San Francisco 49ers,74,SOLD,zrb847
+T,85,SOLD,branddy2point0
+T,78,SOLD,zrb847
+T,78,SOLD,zrb847
+T,90,SOLD,zrb847
+T,85,SOLD,branddy2point0
+T,85,SOLD,zrb847
+New Orleans Saints,90,SOLD,zrb847
+SHOVEL 7,93,SOLD,shawnegan1975
+Los Angeles Rams,79,SOLD,zrb847
+T,76,SOLD,italian83i
+T,84,SOLD,italian83i
+New England Patriots,78,SOLD,branddy2point0
+Las Vegas Raiders,78,SOLD,italian83i
+Philadelphia Eagles,69,SOLD,daynemah
+Tampa Bay Buccaneers,79,SOLD,emj1989
+T,89,SOLD,emj1989
+T,81,SOLD,pocket_protector
+New York Giants,86,SOLD,pocket_protector
+Kansas City Chiefs,93,SOLD,raspywombat
+T,80,SOLD,pocket_protector
+SHOVEL 6,97,SOLD,italian83i
+NIL,86,SOLD,branddy2point0
+SHOVEL 2,84,SOLD,daynemah
+SHOVEL 10,68,SOLD,pocket_protector
+T,43,SOLD,zrb847
+T,42,SOLD,zrb847
+T,40,SOLD,zrb847
+Pittsburgh Steelers,47,SOLD,bigdaddy71423
+T,56,SOLD,shawnegan1975
+T,66,SOLD,bigdaddy71423
+Chicago Bears,77,SOLD,shawnegan1975
+Arizona Cardinals,58,SOLD,branddy2point0
+Cleveland Browns,47,SOLD,gamblecards13
+T,63,SOLD,gamblecards13
+T,66,SOLD,gamblecards13
+T,68,SOLD,gamblecards13
+T,66,SOLD,daynemah
+T,76,SOLD,raycliffy83
+T,77,SOLD,raycliffy83
+Houston Texans,77,SOLD,bigdaddy71423
+T,77,SOLD,bigdaddy71423
+T,80,SOLD,gamblecards13
+Buffalo Bills,87,SOLD,gamblecards13
+Los Angeles Chargers,94,SOLD,sugare4
+Green Bay Packers,85,SOLD,raycliffy83
+SHOVEL 3,81,SOLD,gamblecards13
+Minnesota Vikings,75,SOLD,raycliffy83
+T,87,SOLD,raycliffy83
+T,91,SOLD,sugare4
+SHOVEL 9,98,SOLD,sugare4
+"Denver Broncos, Indianapolis Colts",42,SOLD,martyeva86962
+"Seattle Seahawks, Tennessee Titans",42,SOLD,martyeva86962
+"Baltimore Ravens, New York Jets",32,SOLD,daynemah
+"Atlanta Falcons, Washington Commanders",33,SOLD,noboundreez
+"Carolina Panthers, Jacksonville Jaguars",21,SOLD,kaylab4207
+"Cincinnati Bengals, Miami Dolphins",27,SOLD,4thandgoal_singles

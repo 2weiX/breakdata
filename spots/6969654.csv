@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Alabama Crimson Tide,13,SOLD,bradrik40080
 Auburn Tigers,9,SOLD,bradrik40080
-Baylor Bears,10,SOLD,bigun54
+TRADE,4,SOLD,richardfox41722
 Boise State Broncos,4,SOLD,richardfox41722
 California Golden Bears,12,SOLD,cardiac_kimbo
 Clemson Tigers,3,SOLD,new_ma68
@@ -40,5 +40,22 @@ West Virginia Mountaineers,8,SOLD,richardfox41722
 All Other ACC,4,SOLD,richardfox41722
 All Other Big Ten,4,SOLD,jimbur23286
 All Other Group of Six,5,SOLD,new_ma68
-#9,4,SOLD,richardfox41722
-#43,1,OPEN,
+TRADE,10,SOLD,bigun54
+"Michigan State Spartans, Nebraska Cornhuskers",26,SOLD,bradrik40080
+"Stanford Cardinal, Utah Utes",18,SOLD,bradrik40080
+Oklahoma State Cowboys,17,SOLD,henrymil47232
+"BYU Cougars, Ole Miss Rebels",16,SOLD,bradrik40080
+South Carolina Gamecocks,13,SOLD,bradrik40080
+TRADE,6,SOLD,bigun54
+Arkansas Razorbacks,5,SOLD,bigun54
+San Diego State Aztecs,6,SOLD,richardfox41722
+All Other Big 12,3,SOLD,moneymakermilly
+Wisconsin Badgers,5,SOLD,bigun54
+Boston College Eagles,3,SOLD,unpaidintern_
+Louisville Cardinals,2,SOLD,moneymakermilly
+Arizona State Sun Devils,4,SOLD,mike_bl
+Missouri Tigers,4,SOLD,jessejames0918
+Kansas State Wildcats,1,SOLD,jessejames0918
+Illinois Fighting Illini,3,SOLD,mickedge
+Houston Cougars,1,SOLD,jessejames0918
+Baylor Bears,3,SOLD,mickedge

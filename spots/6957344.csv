@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,17,OPEN,
-Atlanta Falcons,5,OPEN,
+Atlanta Falcons,4,SOLD,roland42004
 Baltimore Ravens,8,SOLD,kawara
 Buffalo Bills,19,OPEN,
 Carolina Panthers,8,OPEN,
@@ -25,8 +25,8 @@ New Orleans Saints,11,OPEN,
 NY Giants,13,OPEN,
 NY Jets,7.75,SOLD,bobbytail
 Philadelphia Eagles,13,OPEN,
-Pittsburgh Steelers,13,OPEN,
-San Francisco 49ers,13,OPEN,
+Pittsburgh Steelers,11,SOLD,alex889cards
+San Francisco 49ers,11,SOLD,kowelenzer11
 Seattle Seahawks,11,OPEN,
 Tampa Bay Buccaneers,15,OPEN,
 Tennessee Titans,13,OPEN,
@@ -42,7 +42,7 @@ Mississippi,7,OPEN,
 Notre Dame,11,SOLD,oldmanoli
 Oklahoma State,9,SOLD,oldmanoli
 Ole Miss,9,OPEN,
-South Carolina,8,OPEN,
+South Carolina,6.4,SOLD,roland42004
 Texas,22,OPEN,
 Texas A&M,7,OPEN,
 USC,11,OPEN,

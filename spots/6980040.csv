@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Pittsburgh Steelers,205,SOLD,johnkho23
+Las Vegas Raiders,180,SOLD,cisners_onlysams
+T,200,SOLD,buzzy_sports
+Minnesota Vikings,173,SOLD,buzzy_sports
+T,170,SOLD,buzzy_sports
+Detroit Lions,170,SOLD,weijulia09976
+Green Bay Packers,160,SOLD,buzzy_sports
+Chicago Bears,180,SOLD,davebrown56
+Seattle Seahawks,140,SOLD,wildcats2686
+T,161,SOLD,wildcats2686
+Philadelphia Eagles,151,SOLD,johnkho23
+T,165,SOLD,weijulia09976
+Cincinnati Bengals,175,SOLD,weijulia09976
+Kansas City Chiefs,170,SOLD,wildcats2686
+Los Angeles Rams,140,SOLD,danaticats
+T,162,SOLD,danaticats
+San Francisco 49ers,131,SOLD,garybarnacle
+Dallas Cowboys,146,SOLD,danaticats
+#19,126,SOLD,willy9678
+T,204,SOLD,danaticats
+Baltimore Ravens,116,SOLD,buzzy_sports
+Cleveland Browns,126,SOLD,buzzy_sports
+Los Angeles Chargers,106,SOLD,buzzy_sports
+T,88,SOLD,johnkho23
+Buffalo Bills,93,SOLD,johnkho23
+MISC,83,SOLD,johnkho23
+Washington Commanders,80,SOLD,johnkho23
+Jacksonville Jaguars,79,SOLD,_marshall1
+T,84,SOLD,_marshall1
+T,70,SOLD,_marshall1
+T,63,SOLD,johnkho23
+Denver Broncos,74,SOLD,johnkho23
+T,68,SOLD,krup_cardz
+New England Patriots,74,SOLD,johnkho23
+Tampa Bay Buccaneers,56,SOLD,krup_cardz
+Indianapolis Colts,73,SOLD,generalfive1
+New Orleans Saints,59,SOLD,kkrause1535
+Atlanta Falcons,78,SOLD,danaticats
+Carolina Panthers,86,SOLD,vernelundfister
+Arizona Cardinals,104,SOLD,weijulia09976
+New York Giants,117,SOLD,davebrown56
+Miami Dolphins,21,SOLD,buzzy_sports
+New York Jets,25,SOLD,weijulia09976
+Houston Texans,32,SOLD,rixmix66
+Tennessee Titans,26,SOLD,weijulia09976
