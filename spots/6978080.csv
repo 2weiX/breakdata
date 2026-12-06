@@ -1,151 +1,223 @@
 spot,price,state,buyer
-Tom Brady,,OPEN,
-Fernando Mendoza,,OPEN,
-Joe Burrow,,OPEN,
-Josh Allen,,OPEN,
-Drew Mestemaker,,OPEN,
-Caleb Williams,,OPEN,
-Bear Bachmeier,,OPEN,
-Cam Ward,,OPEN,
-Lamar Jackson,,OPEN,
-Carson Beck,,OPEN,
-Bo Nix,,OPEN,
-CJ Stroud,,OPEN,
-Jared Goff,,OPEN,
-Jaxson Dart,,OPEN,
-Jayden Maiava,,OPEN,
-Josh Hoover,,OPEN,
-Kenny Minchey,,OPEN,
-Matthew Stafford,,OPEN,
-Peyton Manning,,OPEN,
-Cade Klubnik,,OPEN,
-Caleb Downs,,OPEN,
-Carnell Tate,,OPEN,
-Christian McCaffrey,,OPEN,
-Jadarian Price,,OPEN,
-Jaxon Smith-Njigba,,OPEN,
-Jordyn Tyson,,OPEN,
-KC Concepcion,,OPEN,
-Makai Lemon,,OPEN,
-Puka Nacua,,OPEN,
-Tetairoa McMillan,,OPEN,
-A.J. Haulcy,,OPEN,
-Aaron Flowers,,OPEN,
-Aaron Jones Sr.,,OPEN,
-Aaron Philo / Adam Mohammed,,OPEN,
-Aaron Rodgers,,OPEN,
-Abdul Carter,,OPEN,
-Adam Randall / Adam Schobel,,OPEN,
-Adam Vinatieri,,OPEN,
-Adonai Mitchell / Aidan Laughery,,OPEN,
-Adrian Peterson,,OPEN,
-Aidan Hutchinson,,OPEN,
-Aidan O'Connell / AJ Barner,,OPEN,
-AJ Surace / Albert Regis,,OPEN,
-Akheem Mesidor,,OPEN,
-Alec Pierce,,OPEN,
-Alessio Milivojevic / Alex Perry,,OPEN,
-Alonza Barnett III / Amare Thomas,,OPEN,
-Alvin Kamara,,OPEN,
-Amarius Mims / Andrei Iosivas,,OPEN,
-Amon-Ra St. Brown,,OPEN,
-Andre Johnson,,OPEN,
-Andre Reed,,OPEN,
-Aneyas Williams,,OPEN,
-Anquan Boldin,,OPEN,
-Anthonie Knapp / Anthony Colandrea,,OPEN,
-Anthony Gould / Anthony Hill Jr.,,OPEN,
-Anthony Muñoz,,OPEN,
-Anthony Richardson,,OPEN,
-Anthony Smith / Antoine Winfield Jr.,,OPEN,
-Antonio Gates,,OPEN,
-Antonio Williams,,OPEN,
-Antwann Hill Jr. / Antwan Raymond,,OPEN,
-Archie Manning,,OPEN,
-Art Monk / Ashton Bethel-Roman,,OPEN,
-Arvell Reese,,OPEN,
-Ashton Jeanty,,OPEN,
-Athan Kaliakmanis,,OPEN,
-Audric Estime / Baylor Hayes,,OPEN,
-Avieon Terrell,,OPEN,
-Baker Mayfield,,OPEN,
-Behren Morton,,OPEN,
-Benjamin Brahmer / Bernie Kosar,,OPEN,
-Bhayshul Tuten / Bill Davis,,OPEN,
-Bijan Robinson,,OPEN,
-Blake Corum / Blake Miller,,OPEN,
-Bo Jackson,,OPEN,
-Bob Griese / Boomer Esiason,,OPEN,
-Braden Pegan / Brad Jackson,,OPEN,
-Braelon Allen / Brandon Aubrey,,OPEN,
-Brandon Cisse,,OPEN,
-Braylon Staley / Brenton Strange,,OPEN,
-Breece Hall,,OPEN,
-Brenen Thompson,,OPEN,
-Brett Eskildsen / Brett Norfleet,,OPEN,
-Brett Favre,,OPEN,
-Brevyn Spann-Ford / Brian Burns,,OPEN,
-Brian Branch,,OPEN,
-Brian Dawkins,,OPEN,
-Brian Robinson Jr. / Brian Westbrook,,OPEN,
-Brian Thomas Jr.,,OPEN,
-Broc Lowry / Bruce Matthews,,OPEN,
-Bryan Bresee / Bryce Fitzgerald,,OPEN,
-Bryce Lance,,OPEN,
-Bryson Donelson / Bryson Kuzdzal,,OPEN,
-Bryson Washington / Bud Clark,,OPEN,
-Bucky Irving,,OPEN,
-Budda Baker,,OPEN,
-Byrd Ficklin / Byron Murphy II,,OPEN,
-Byron Murphy Jr. / Byron Young,,OPEN,
-Ca'Lil Valentine / Cam Cook,,OPEN,
-Cade Otton / Cade Stover,,OPEN,
-Caden Durham / Caden Knighten,,OPEN,
-Caleb Banks,,OPEN,
-Caleb Douglas,,OPEN,
-Caleb Goodie / Caleb Hawkins,,OPEN,
-Caleb Komolafe / Calen Bullock,,OPEN,
-Caleb Lomu,,OPEN,
-Calvin Ridley,,OPEN,
-Cam Little,,OPEN,
-Cam Skattebo,,OPEN,
-Cam Vaughn / Carlos Del Rio-Wilson,,OPEN,
-Cameron Dicker / Cameron Dickey,,OPEN,
-Cameron Heyward / Cam Pickett,,OPEN,
-Carson Schwesinger,,OPEN,
-Cashius Howell,,OPEN,
-Cataurus Hicks / Cederian Morgan,,OPEN,
-Cedric Tillman / CharMar Brown,,OPEN,
-Chad Johnson,,OPEN,
-Chase Bisontis / Chase Hendricks,,OPEN,
-Chase Brown,,OPEN,
-Chase Jenkins / Chauncey Bowens,,OPEN,
-Chig Okonkwo / Chimere Dike,,OPEN,
-Chop Robinson,,OPEN,
-Chris Bell,,OPEN,
-Chris Braswell / Chris Johnson,,OPEN,
-Chris Brazzell II,,OPEN,
-Chris Godwin,,OPEN,
-Chris Jones,,OPEN,
-Chris Lindstrom / Chris McClellan,,OPEN,
-Chris Olave,,OPEN,
-Christen Miller / Christian Benford,,OPEN,
-Christian Gonzalez,,OPEN,
-Christian Kirk,,OPEN,
-Christian Okoye / CJ Brown,,OPEN,
-Christian Watson,,OPEN,
-Chuba Hubbard,,OPEN,
-CJ Allen / Cole Bishop,,OPEN,
-CJ Daniels,,OPEN,
-Colbie Young,,OPEN,
-Cole Payton,,OPEN,
-Cole Tabb / Collin Dixon,,OPEN,
-Colston Loveland,,OPEN,
-Colton Hood,,OPEN,
-Colton Joseph / Cooper Barkate,,OPEN,
-Cooper Beebe / Cornelius Bennett,,OPEN,
-Cooper DeJean,,OPEN,
-Cooper Kupp,,OPEN,
-Courtland Sutton,,OPEN,
-Creed Humphrey / Cutter Boley,,OPEN,
-Cris Carter,,OPEN,
+Danny Amendola,11,SOLD,cjkeller712
+Jadarian Price,11,SOLD,jordyjordi
+Brian Dawkins,11,SOLD,tygris234
+David Montgomery,13,SOLD,gengargang
+Eddie George,14,SOLD,waugcards
+Breece Hall,14,SOLD,brockpurdyglazer13
+Dylan Lee / Dylan Lonergan,15,SOLD,gengargang
+Jalen Carter,17,SOLD,gengargang
+Brevyn Spann-Ford / Brian Burns,15,SOLD,escrom
+Davante Adams,15,SOLD,escrom
+Caleb Komolafe / Calen Bullock,18,SOLD,gri_1216
+Derrick Moore / Devontez Walker,15,SOLD,tygris234
+Derwin James,15,SOLD,gri_1216
+Denzel Boston,15,SOLD,gengargang
+DeVonta Smith,18,SOLD,gengargang
+Christian Watson,15,SOLD,escrom
+Fred Warner,17,SOLD,gengargang
+Dante Moore,16,SOLD,escrom
+Isiah Pacheco,15,SOLD,escrom
+Drake London,15,SOLD,tygris234
+Akheem Mesidor,10,SOLD,kd0t11
+Lamar Jackson,8,SOLD,beikurt
+Graceson Littleton / Graham Barton,17,SOLD,cesalgsr
+Evan Dickens / Evan McPherson,15,SOLD,cesalgsr
+Cam Vaughn / Carlos Del Rio-Wilson,13,SOLD,cesalgsr
+Jeremiah Hasley / Jeremiah McClellan,14,SOLD,cjkeller712
+#27,14,SOLD,cesalgsr
+#28,17,SOLD,cesalgsr
+Geno Smith / George Holani,19,SOLD,ramzilla34
+Darrelle Revis,18,SOLD,joshann
+Alessio Milivojevic / Alex Perry,15,SOLD,c17garcia17g
+Anthony Richardson,14,SOLD,joshann
+Darnell Wright / DaRon Bland,18,SOLD,gengargang
+Avieon Terrell,14,SOLD,joshann
+Aneyas Williams,9,SOLD,beikurt
+Chase Jenkins / Chauncey Bowens,11,SOLD,gengargang
+Amon-Ra St. Brown,11,SOLD,beikurt
+Dani Dennis-Sutton,11,SOLD,gengargang
+Jaron Tibbs / Ja'Tavion Sanders,11,SOLD,kd0t11
+Eric Dickerson,13,SOLD,gengargang
+Christian Kirk,11,SOLD,c17garcia17g
+KC Concepcion,11,SOLD,gengargang
+Cade Klubnik,13,SOLD,beikurt
+Caleb Lomu,11,SOLD,beikurt
+Chris Bell,10,SOLD,matty_rippz
+Braden Pegan / Brad Jackson,11,SOLD,gengargang
+Brett Eskildsen / Brett Norfleet,15,SOLD,waugcards
+Chris Olave,13,SOLD,reaper0305sportscards
+Jalen Dupree / Jalen Smith,15,SOLD,gengargang
+Chris Jones,10,SOLD,jwball
+Jordyn Tyson,10,SOLD,reaper0305sportscards
+Fernando Mendoza,11,SOLD,beikurt
+Eli Heidenreich,9,SOLD,matty_rippz
+Drew Mestemaker,10,SOLD,c17garcia17g
+Caleb Goodie / Caleb Hawkins,11,SOLD,beikurt
+Jaylen Warren,10,SOLD,beikurt
+De'Von Achane,11,SOLD,gypsycardguy
+Audric Estime / Baylor Hayes,11,SOLD,gypsycardguy
+DK Metcalf,11,SOLD,joshann
+Tom Brady,13,SOLD,beikurt
+Jackson Harris / Jacob Cowing,9,SOLD,joshann
+Ja'Lynn Polk / Jamal Roberts,10,SOLD,joshann
+Anthony Muñoz,11,SOLD,gypsycardguy
+Peyton Manning,13,SOLD,tommy2lips81
+Jauan Jennings / Javon Bullard,12,SOLD,epic3slabz91
+Cameron Heyward / Cam Pickett,15,SOLD,tommy2lips81
+Ja'Kobi Lane,10,SOLD,jacobz2736
+Jalen Coker,11,SOLD,washingtonian
+Archie Manning,11,SOLD,beikurt
+Jayden Maiava,11,SOLD,stedo4z
+Derrick Henry,11,SOLD,stedo4z
+Cole Payton,13,SOLD,stedo4z
+A.J. Haulcy,12,SOLD,joshann
+Aidan O'Connell / AJ Barner,12,SOLD,joshann
+Carson Schwesinger,13,SOLD,gypsycardguy
+Byrd Ficklin / Byron Murphy II,13,SOLD,aarhea48439
+Francis Mauigoa,13,SOLD,beikurt
+Caleb Banks,17,SOLD,tommy2lips81
+Dallen Bentley,11,SOLD,jwball
+#80,13,SOLD,gypsycardguy
+Gavin Freeman / Genesis Smith,13,SOLD,tommy2lips81
+Cooper Beebe / Cornelius Bennett,11,SOLD,washingtonian
+Howie Long,11,SOLD,birksmithbreaks
+Jaxon Smith-Njigba,11,SOLD,jwball
+Alec Pierce,5,SOLD,birksmithbreaks
+Chase Bisontis / Chase Hendricks,9,SOLD,tommy2lips81
+Aaron Jones Sr.,6,SOLD,birksmithbreaks
+Emmett Mosley V / Eric Allen,8,SOLD,joshann
+Cashius Howell,9,SOLD,tommy2lips81
+James Cook,8,SOLD,c17garcia17g
+Daylen Everette / DeAngelo Hall,9,SOLD,joshann
+Colton Joseph / Cooper Barkate,2,SOLD,joshann
+Baker Mayfield,8,SOLD,joshann
+AJ Surace / Albert Regis,10,SOLD,tommy2lips81
+Jake Ferguson / Jake Merklinger,8,SOLD,joshann
+Byron Murphy Jr. / Byron Young,9,SOLD,jakefis
+Bo Jackson,9,SOLD,tommy2lips81
+Hollywood Smothers,9,SOLD,joshann
+Jaylen Waddle,7,SOLD,jakefis
+CJ Allen / Cole Bishop,8,SOLD,gypsycardguy
+#101,7,SOLD,vaultcardz1
+Jake Golday,1,SOLD,tommy2lips81
+Dan Marino,5,SOLD,beikurt
+Aaron Philo / Adam Mohammed,8,SOLD,gypsycardguy
+Javonte Williams,4,SOLD,jakefis
+Jai'Den Thomas / Jaishawn Barham,7,SOLD,gypsycardguy
+Anthony Smith / Antoine Winfield Jr.,9,SOLD,beikurt
+Emmitt Smith,11,SOLD,beikurt
+Darius Slayton / Darnell Washington,9,SOLD,nathaniel94725
+Gunnar Helm,10,SOLD,nathaniel94725
+Makai Lemon,13,SOLD,jeremiahjoh15142
+James Conner,12,SOLD,nathaniel94725
+CJ Stroud,13,SOLD,jeremiahjoh15142
+Eli Manning,11,SOLD,kmerchut34
+Davison Igbinosun / Dawson Knox,8,SOLD,tommy2lips81
+Carson Beck,9,SOLD,gypsycardguy
+DeMarco Murray / Demario Davis,10,SOLD,eugenemoy91412
+Demond Claiborne,11,SOLD,jeremiahjoh15142
+Henry To'oTo'o / Hunter Henry,11,SOLD,tommy2lips81
+Josh Hoover,15,SOLD,jokrjax
+Jaylon Johnson / Jayshon Platt,11,SOLD,jeremiahjoh15142
+Dylan Riley / Edgerrin Cooper,11,SOLD,jeremiahjoh15142
+Jared Curtis,13,SOLD,eugenemoy91412
+Chris Brazzell II,10,SOLD,eugenemoy91412
+De'Zhaun Stribling,13,SOLD,jeremiahjoh15142
+Demon June / Denzel Burke,18,SOLD,tommy2lips81
+Aidan Hutchinson,8,SOLD,tommy2lips81
+Alonza Barnett III / Amare Thomas,14,SOLD,c17garcia17g
+Emmanuel McNeil-Warren,8,SOLD,kobeykim89
+Jakobi Meyers,11,SOLD,nxtgentradingcards
+Jaden Barnes / Jaden Craig,11,SOLD,waugcards
+Bryson Washington / Bud Clark,10,SOLD,jeremiahjoh15142
+Chase Brown,9,SOLD,kobeykim89
+Dexter Lawrence II,13,SOLD,kobeykim89
+Dillon Thieneman,9,SOLD,stedo4z
+Jake Moody / Ja'Kyrian Turner,10,SOLD,kobeykim89
+Behren Morton,11,SOLD,kobeykim89
+Jermod McCoy,7,SOLD,kobeykim89
+Jeremiah Trotter / Jeremy Chinn,13,SOLD,mzd2020
+Anthony Gould / Anthony Hill Jr.,13,SOLD,nxtgentradingcards
+Duane Thomas Jr. / Dwight Phillips Jr.,15,SOLD,kobeykim89
+Antonio Williams,11,SOLD,stedo4z
+Jamari Johnson / Jamarion Morrow,21,SOLD,mzd2020
+Adam Randall / Adam Schobel,11,SOLD,stedo4z
+Deion Sanders,11,SOLD,mzd2020
+Amarius Mims / Andrei Iosivas,18,SOLD,mzd2020
+Adam Vinatieri,10,SOLD,kobeykim89
+Aaron Flowers,10,SOLD,kobeykim89
+Brian Robinson Jr. / Brian Westbrook,15,SOLD,kobeykim89
+Jerome Myles / Jim McMahon,17,SOLD,shaneelf
+Garrett Nussmeier,14,SOLD,4t78zrhyhn
+Jalen McMillan,11,SOLD,onebuyer321
+Carnell Tate,18,SOLD,mzd2020
+Benjamin Brahmer / Bernie Kosar,18,SOLD,shaneelf
+Bob Griese / Boomer Esiason,16,SOLD,mzd2020
+J.J. McCarthy,12,SOLD,onebuyer321
+Cedric Tillman / CharMar Brown,17,SOLD,mzd2020
+Jerry Jeudy,14,SOLD,4t78zrhyhn
+Cooper Kupp,14,SOLD,4t78zrhyhn
+Jayden Reed,16,SOLD,tommy2lips81
+Chris Godwin,13,SOLD,stedo4z
+Harold Fannin Jr.,13,SOLD,4t78zrhyhn
+Bijan Robinson,12,SOLD,birksmithbreaks
+Andre Johnson,14,SOLD,4t78zrhyhn
+Bo Nix,11,SOLD,camps15
+Cameron Dicker / Cameron Dickey,12,SOLD,camps15
+Jihaad Campbell,15,SOLD,camps15
+Jaxson Dart,22,SOLD,mzd2020
+Christian Okoye / CJ Brown,10,SOLD,tommy2lips81
+Isaac TeSlaa,15,SOLD,mzd2020
+Isaiah Likely,11,SOLD,camps15
+Frank Gore,15,SOLD,mzd2020
+Elijah Sarratt,15,SOLD,mzd2020
+DJ Vonnahme / Dontayvion Wicks,12,SOLD,4t78zrhyhn
+Bryson Donelson / Bryson Kuzdzal,13,SOLD,mzd2020
+George Pickens,12,SOLD,4t78zrhyhn
+#177,16,SOLD,onebuyer321
+Dylan Sampson,13,SOLD,mzd2020
+DeMarvion Overshown / Demond Williams Jr.,21,SOLD,mzd2020
+Broc Lowry / Bruce Matthews,17,SOLD,trippiecollectables
+Hines Ward,13,SOLD,mzd2020
+Cooper DeJean,13,SOLD,mzd2020
+Denzel Ward / Derrick Brown,15,SOLD,tommy2lips81
+Tetairoa McMillan,11,SOLD,mzd2020
+Andre Reed,14,SOLD,mzd2020
+#186,12,SOLD,waugcards
+Arvell Reese,15,SOLD,mzd2020
+Puka Nacua,10,SOLD,tommy2lips81
+Emmett Johnson,17,SOLD,mzd2020
+Fame Ijeboi / Fluff Bothwell,17,SOLD,mzd2020
+Herman Moore,21,SOLD,mzd2020
+Edgerrin James / Elijah Brown,16,SOLD,marcus1308
+Jared Goff,12,SOLD,berto61
+Emeka Egbuka,17,SOLD,mzd2020
+Eli Raridon,13,SOLD,tommy2lips81
+Ca'Lil Valentine / Cam Cook,17,SOLD,mzd2020
+CJ Daniels,20,SOLD,mzd2020
+DeForest Buckner / DeJuan Williams,21,SOLD,mzd2020
+Danny Scudero / Dante Hall,19,SOLD,mzd2020
+Chad Johnson,18,SOLD,mzd2020
+Antwann Hill Jr. / Antwan Raymond,23,SOLD,mzd2020
+Bucky Irving,19,SOLD,realsovereign
+Deebo Samuel,17,SOLD,c17garcia17g
+Brian Branch,20,SOLD,mzd2020
+Jerome Bettis,16,SOLD,realsovereign
+Anquan Boldin,13,SOLD,nxtgentradingcards
+Christian Gonzalez,17,SOLD,berto61
+Dalton Schultz / D'Andre Swift,16,SOLD,tommy2lips81
+JC French IV / Jeffery Simmons,11,SOLD,realsovereign
+Donte Lee Jr. / Dont'e Thornton Jr.,16,SOLD,bemdon
+Jack Campbell / Jack Endries,14,SOLD,realsovereign
+Chop Robinson,13,SOLD,bemdon
+Brett Favre,17,SOLD,bemdon
+Deion Burks,15,SOLD,realsovereign
+Drew Brees,17,SOLD,bemdon
+Art Monk / Ashton Bethel-Roman,11,SOLD,realsovereign
+DJ Moore,15,SOLD,realsovereign
+Bhayshul Tuten / Bill Davis,15,SOLD,realsovereign
+Cole Tabb / Collin Dixon,16,SOLD,bemdon
+Bear Bachmeier,26,SOLD,berto61
+#221,18,SOLD,henjames88173
+#222,18,SOLD,mzd2020

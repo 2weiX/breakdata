@@ -1,33 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+"Cincinnati Bengals, New Orleans Saints",31,SOLD,chasethis1082
+Jacksonville Jaguars,29,SOLD,chasethis1082
+Carolina Panthers,42,SOLD,chasethis1082
+Arizona Cardinals,39,SOLD,chasethis1082
+Atlanta Falcons,30,SOLD,jfairman18
+"Los Angeles Rams, Tennessee Titans",77,SOLD,chasethis1082
+"Denver Broncos, Los Angeles Chargers",75,SOLD,justinmc1397
+"Kansas City Chiefs, San Francisco 49ers",81,SOLD,jlow0918
+New England Patriots,40,SOLD,seohyunyu
+Chicago Bears,37,SOLD,jlow0918
+Baltimore Ravens,38,SOLD,jfairman18
+#12,34,SOLD,jlow0918
+"Buffalo Bills, Seattle Seahawks",74,SOLD,sactownsnkrs
+Tampa Bay Buccaneers,76,SOLD,hofl
+Detroit Lions,37,SOLD,jlow0918
+Indianapolis Colts,75,SOLD,justinmc1397
+Dallas Cowboys,32,SOLD,jfairman18
+Minnesota Vikings,33,SOLD,hofl
+Las Vegas Raiders,33,SOLD,jfairman18
+New York Giants,2,SOLD,camtreees
+#21,30,SOLD,camtreees
+Washington Commanders,20,SOLD,hofl
+"Cleveland Browns, Pittsburgh Steelers",34,SOLD,hofl
+"Miami Dolphins, New York Jets",37,SOLD,hofl
+"Houston Texans, Philadelphia Eagles",42,SOLD,hofl
+Green Bay Packers,46,SOLD,chasethis1082

@@ -1,33 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Miami Dolphins,5,SOLD,billydice
+New Orleans Saints,5,SOLD,jvotero
+Cleveland Browns,9,SOLD,chasethis1082
+Buffalo Bills,7,SOLD,redteam812
+Dallas Cowboys,9,SOLD,badmanandrubenbreaks
+Atlanta Falcons,10,SOLD,redteam812
+Jacksonville Jaguars,10,SOLD,redteam812
+New York Giants,11,SOLD,badmanandrubenbreaks
+Chicago Bears,9,SOLD,badmanandrubenbreaks
+Detroit Lions,8,SOLD,badmanandrubenbreaks
+New York Jets,8,SOLD,passthefranks
+Washington Commanders,9,SOLD,badmanandrubenbreaks
+Carolina Panthers,7,SOLD,passthefranks
+Denver Broncos,13,SOLD,chasethis1082
+Seattle Seahawks,11,SOLD,chasethis1082
+Houston Texans,11,SOLD,passthefranks
+Tampa Bay Buccaneers,11,SOLD,passthefranks
+Kansas City Chiefs,10,SOLD,badmanandrubenbreaks
+Green Bay Packers,10,SOLD,passthefranks
+Philadelphia Eagles,10,SOLD,86pumadavis
+Los Angeles Chargers,10,SOLD,86pumadavis
+Cincinnati Bengals,10,SOLD,86pumadavis
+Indianapolis Colts,8,SOLD,86pumadavis
+Minnesota Vikings,10,SOLD,86pumadavis
+Tennessee Titans,10,SOLD,passthefranks
+Pittsburgh Steelers,10,SOLD,86pumadavis
+San Francisco 49ers,10,SOLD,86pumadavis
+"Arizona Cardinals, Baltimore Ravens, Las Vegas Raiders, Los Angeles Rams, New England Patriots",40,SOLD,carlosgue88611
