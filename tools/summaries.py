@@ -99,7 +99,8 @@ def main(repo):
     # a board contributes a team observation when that team's spot(s) SOLD on it
     cutoff30 = (now - timedelta(days=30)).date().isoformat()
     cutoff90 = (now - timedelta(days=90)).date().isoformat()
-    team_obs = defaultdict(list)  # (product, team) -> [(eur, date, break_id)]
+    team_obs = defaultdict(list)      # (product, team) -> [(eur, date, break_id)]
+    team_obs_fmt = defaultdict(list)  # (product, format, team) -> [eur per box]
     recent = []
     priceable = [r for r in rows if r["_soldout"] and r["wn_status"] == "completed"
                  and r["wn_format"] == "PICK_YOUR" and r["wn_spot_type"] == "TEAM"
@@ -118,10 +119,16 @@ def main(repo):
                     per_team[team].append(float(s["price"]))
                 except ValueError:
                     pass
+        try:
+            n_boxes = float(r["boxes"] or 0) or 1.0
+        except ValueError:
+            n_boxes = 1.0
         date = r["first_seen"] or ""
         for team, prices in per_team.items():
             team_obs[(r["product"], team)].append(
                 (statistics.mean(prices), date, r["break_id"], len(prices)))
+            for p in prices:
+                team_obs_fmt[(r["product"], r["wn_format"], team)].append(p / n_boxes)
             if date:
                 recent.append({"break_id": r["break_id"], "product": r["product"],
                                "first_seen": date, "seller": r["seller"],
@@ -138,6 +145,21 @@ def main(repo):
             eurs = [o[0] for o in obs]
             dates = [o[1] for o in obs if o[1]]
             w.writerow([prod, team, len(obs), sum(o[3] for o in obs),
+                        round(min(eurs), 1), pct(eurs, 25), pct(eurs, 50), pct(eurs, 75),
+                        round(max(eurs), 1), round(statistics.mean(eurs), 1),
+                        sum(1 for d in dates if d >= cutoff30),
+                        sum(1 for d in dates if d >= cutoff90),
+                        max(dates) if dates else ""])
+
+    # ---- team_stats per format: per-box sold prices (the room's price per box) ----
+    with open(os.path.join(out_dir, "team_stats_by_format.csv"), "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["product", "format", "team", "n_breaks", "n_sold_spots",
+                    "eur_box_min", "eur_box_p25", "eur_box_median", "eur_box_p75",
+                    "eur_box_max", "eur_box_avg", "last30_n", "last90_n", "last_seen"])
+        for (prod, fmt, team), eurs in sorted(team_obs_fmt.items()):
+            dates = [o[1] for o in team_obs[(prod, team)] if o[1]]
+            w.writerow([prod, fmt, team, len(eurs), len(eurs),
                         round(min(eurs), 1), pct(eurs, 25), pct(eurs, 50), pct(eurs, 75),
                         round(max(eurs), 1), round(statistics.mean(eurs), 1),
                         sum(1 for d in dates if d >= cutoff30),
