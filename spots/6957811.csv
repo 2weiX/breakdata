@@ -2,7 +2,6 @@ spot,price,state,buyer
 Arizona Cardinals,3,SOLD,tpsbmp93821
 Atlanta Falcons,3,OPEN,
 Baltimore Ravens,3,OPEN,
-Buffalo Bills,3,OPEN,
 Carolina Panthers,3,SOLD,rayleigh_j_b
 Chicago Bears,3,OPEN,
 Cincinnati Bengals,3,OPEN,
@@ -31,3 +30,4 @@ Seattle Seahawks,3,SOLD,bokeeh
 Tampa Bay Buccaneers,3,SOLD,rayleigh_j_b
 Tennessee Titans,3,OPEN,
 Washington Commanders,3,OPEN,
+Buffalo Bills,3,SOLD,koeter88
