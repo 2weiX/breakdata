@@ -1,0 +1,8 @@
+spot,price,state,buyer
+Cincinnati Bengals,6.44,SOLD,billielalag
+"Carolina Panthers, Chicago Bears, Cleveland Browns, Denver Broncos, Indianapolis Colts, New Orleans Saints, San Francisco 49ers",50,SOLD,billielalag
+"Atlanta Falcons, Buffalo Bills, New York Giants, Philadelphia Eagles, Pittsburgh Steelers, Tampa Bay Buccaneers, Washington Commanders",50,SOLD,direcards
+"Arizona Cardinals, Dallas Cowboys, Detroit Lions, Kansas City Chiefs, Las Vegas Raiders, Los Angeles Rams, Tennessee Titans",56,SOLD,direcards
+"Baltimore Ravens, Green Bay Packers, Jacksonville Jaguars, Miami Dolphins, Minnesota Vikings, New England Patriots, New York Jets",68,SOLD,direcards
+"Los Angeles Chargers, Seattle Seahawks",18,SOLD,direcards
+Houston Texans,2,SOLD,direcards

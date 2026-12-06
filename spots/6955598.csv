@@ -1,56 +1,47 @@
 spot,price,state,buyer
 Alabama/Akron,12,SOLD,wlkfool
-Arizona/ASU/App State,10,OPEN,
-Arkansas,12,OPEN,
+Arizona/ASU/App State,7,SOLD,lukekoe44019
+Arkansas,5,SOLD,shecov
 Auburn ,10,SOLD,shecov
 Baylor,9,SOLD,bfranklin78
-Boise St,7,OPEN,
-Boston College,7,OPEN,
 BYU,12.8,SOLD,db0932
 California,8.4,SOLD,kylbod
-Cincinnati/Charlotte,5,OPEN,
+Cincinnati/Charlotte,2,SOLD,kylbod
 Clemson/Colorado,10,SOLD,cmass22
 Florida,15.3,SOLD,adamp44
-Florida State,9,OPEN,
-Delaware/FresnoSt,5,OPEN,
+Delaware/FresnoSt,2,SOLD,shecov
 Georgia/Gtech,11.05,SOLD,wlkfool
-Houston,8,OPEN,
-Illinois,7,OPEN,
+Houston,3,SOLD,lukekoe44019
+Illinois,3,SOLD,kylbod
 Indiana,16,SOLD,shecov
-Iowa/Iowa St,7,OPEN,
-Kansas/KSU,11,OPEN,
+Kansas/KSU,5,SOLD,kylbod
 Kentucky/Louisiana,9.6,SOLD,doublemsportscards
 LSU,15,SOLD,downtown_jb
-Louisville/Marshall,6,OPEN,
-Maryland,5,OPEN,
+Louisville/Marshall,4,SOLD,cmass22
+Maryland,5,SOLD,bfranklin78
 Miami,20,SOLD,drovilla
 Michigan,25,SOLD,mike_bl
 MichiganSt/Minnesota,6,SOLD,mikegrove7
 Mississippi State,16,SOLD,tsweitzer
 Missouri/Navy,8,SOLD,adamp44
-NC State/UNC/NewMexico,7,OPEN,
-PennSt/Northwestern,8,OPEN,
+NC State/UNC/NewMexico,3,SOLD,cmass22
+PennSt/Northwestern,4,SOLD,cmass22
 Notre Dame,27,SOLD,bfranklin78
 Ohio State,15,SOLD,blainepete
 Oklahoma,13,SOLD,cmass22
 Oklahoma State,25,SOLD,adamp44
-Ole Miss,12,OPEN,
+Ole Miss/Boise St/Iowa/IowaState,20,SOLD,kylbod
 Oregon,11,SOLD,kylbod
-Pittsburgh/Purdue,11,OPEN,
-SDSU/Rutgers,10,OPEN,
+SDSU/Rutgers/FSU/BC,18,SOLD,lukekoe44019
 South Carolina/SMU/Nebraska,18,SOLD,wlkfool
-Stanford/Syracuse/Smiss,7,OPEN,
+Stanford/Syracuse/Smiss,4,SOLD,db0932
 Tennessee/TCU,10.5,SOLD,mikegrove7
 Texas,35,SOLD,adamp44
 Texas A&M,12,SOLD,bfranklin78
-TexasTech/TexasST,8,OPEN,
-UCF/Tulsa,5,OPEN,
-UCLA/Uconn/UNLV,6,OPEN,
+TexasTech/TexasST/UCLA/Uconn/UNLV,15,SOLD,alexfriday12
+UCF/Tulsa,3,SOLD,shecov
 USC,15,SOLD,wlkfool
-Virginia/Vtech,6,OPEN,
+Virginia/Vtech,3,SOLD,shecov
 Vandy/Wake Forest,14,SOLD,yakob92
-Washington,8,OPEN,
-West Virginia,8,OPEN,
-UTAH,6,OPEN,
-Wisconsin/WMU/Wyoming,6,OPEN,
+Washington/WVU/Utah,15,SOLD,lukekoe44019
 Indiana,16,SOLD,shecov

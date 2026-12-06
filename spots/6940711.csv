@@ -1,32 +1,31 @@
 spot,price,state,buyer
 Arizona Cardinals,79,SOLD,bigge093
-Atlanta Falcons,39,OPEN,
-Baltimore Ravens,39,OPEN,
-Carolina Panthers,39,OPEN,
-Chicago Bears,89,OPEN,
+Atlanta Falcons,32,SOLD,woolley1
+Baltimore Ravens,39,SOLD,bigge093
+Carolina Panthers,32,SOLD,woolley1
+Chicago Bears,75.65,SOLD,bigge093
 Cincinnati Bengals,44.1,SOLD,mowerman1_2000
 Cleveland Browns,79,SOLD,slowride804
 Dallas Cowboys,94.05,SOLD,davmess87
 Denver Broncos,79,OPEN,
 Detroit Lions,39,SOLD,slowride804
-Green Bay Packers,49,OPEN,
-Houston Texans,39,OPEN,
+Green Bay Packers,49,SOLD,woolley1
+Houston Texans,28,SOLD,shawnfitz74
 Indianapolis Colts,44,SOLD,davidcha09424
 Jacksonville Jaguars,39,SOLD,shawnfitz74
 Kansas City Chiefs,79,OPEN,
 Las Vegas Raiders,119,SOLD,davmess87
 Los Angeles Chargers,49,OPEN,
-Los Angeles Rams,59,OPEN,
+Los Angeles Rams,59,SOLD,slowride804
 Miami Dolphins,39,OPEN,
-Minnesota Vikings,59,OPEN,
+Minnesota Vikings,59,SOLD,woolley1
 New England Patriots,62.1,SOLD,davmess87
-New Orleans Saints,69,OPEN,
+New Orleans Saints,60,SOLD,woolley1
 New York Giants,74,OPEN,
 Philadelphia Eagles,79,OPEN,
 Pittsburgh Steelers,59,OPEN,
-San Francisco 49ers,89,OPEN,
-Seattle Seahawks,49,OPEN,
+Seattle Seahawks,30,SOLD,woolley1
 Tampa Bay Buccaneers,69,OPEN,
 Tennessee Titans,80,SOLD,slowride804
-Washington Commanders,59,OPEN,
-New York Jets,39,OPEN,
+Washington Commanders,50,SOLD,mowerman1_2000
+New York Jets,39,SOLD,woolley1

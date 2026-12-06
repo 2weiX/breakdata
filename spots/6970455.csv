@@ -1,33 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+#1,26,SOLD,nazynate
+Philadelphia Eagles,26,SOLD,nazynate
+New England Patriots,31,SOLD,nazynate
+Los Angeles Rams,27,SOLD,stormgotme
+Minnesota Vikings,27,SOLD,steffey1313
+Kansas City Chiefs,34,SOLD,jamsaw23049
+Baltimore Ravens,32,SOLD,rippinslc
+Los Angeles Chargers,34,SOLD,jamsaw23049
+Tampa Bay Buccaneers,32,SOLD,rippinslc
+New York Giants,29,SOLD,steffey1313
+#11,31,SOLD,nazynate
+Cleveland Browns,34,SOLD,nazynate
+Las Vegas Raiders,36,SOLD,nazynate
+#14,26,SOLD,stormgotme
+Tennessee Titans,29,SOLD,steffey1313
+Buffalo Bills,30,SOLD,steffey1313
+Chicago Bears,32,SOLD,jamsaw23049
+Detroit Lions,32,SOLD,tancol1984
+Carolina Panthers,28,SOLD,stormgotme
+Atlanta Falcons,41,SOLD,nazynate
+Jacksonville Jaguars,38,SOLD,tancol1984
+Houston Texans,30,SOLD,shawnw33859
+#23,27,SOLD,stormgotme
+#24,31,SOLD,ice_n_veins
+#25,34,SOLD,tancol1984
+Cincinnati Bengals,36,SOLD,tancol1984
+#27,25,SOLD,humfleet
+Dallas Cowboys,27,SOLD,humfleet
+Denver Broncos,29,SOLD,tancol1984
+San Francisco 49ers,26,SOLD,tancol1984
+Seattle Seahawks,27,SOLD,tancol1984
+Miami Dolphins,30,SOLD,steffey1313
+Arizona Cardinals,26,SOLD,shawnw33859
+New Orleans Saints,28,SOLD,rotan350
+Indianapolis Colts,30,SOLD,rotan350
+Pittsburgh Steelers,32,SOLD,rotan350
+Green Bay Packers,21,SOLD,rotan350
+"New York Jets, Washington Commanders",30,SOLD,rotan350

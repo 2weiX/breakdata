@@ -1,30 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,55,OPEN,
-Baltimore Ravens,40,OPEN,
-Buffalo Bills,100,OPEN,
-Carolina Panthers,35,OPEN,
+Arizona Cardinals,55,SOLD,philjac_cards
+Baltimore Ravens,5,SOLD,hallow_cards
+Buffalo Bills,80,SOLD,ddivar
+Carolina Panthers,10,SOLD,marinesteve909
 Chicago Bears,100,SOLD,kilswtch25
-Cincinnati Bengals,100,OPEN,
-Cleveland Browns,60,OPEN,
-Dallas Cowboys,50,OPEN,
 Denver Broncos,44,SOLD,brady_heninger83
-Detroit Lions,60,OPEN,
-Green Bay Packers,30,OPEN,
+Detroit Lions,30,SOLD,morbidripz
+Green Bay Packers,1,SOLD,brady_heninger83
 Indianapolis Colts,4,SOLD,brady_heninger83
-Kansas City Chiefs,145,OPEN,
-Las Vegas Raiders,175,OPEN,
+Las Vegas Raiders,140,SOLD,marinesteve909
 Los Angeles Chargers,5,SOLD,kilswtch25
-Los Angeles Rams,100,OPEN,
-Miami Dolphins,25,OPEN,
+Los Angeles Rams,55,SOLD,marinesteve909
+Miami Dolphins,2,SOLD,brady_heninger83
 Minnesota Vikings,30,SOLD,psa_papi
-New England Patriots,95,OPEN,
-New Orleans Saints,55,OPEN,
 New York Giants,75,SOLD,scarface1811
-New York Jets,50,OPEN,
+New York Jets,2,SOLD,ddivar
 Philadelphia Eagles,55,SOLD,morbidripz
-Pittsburgh Steelers,45,OPEN,
-San Francisco 49ers,110,OPEN,
-Seattle Seahawks,75,OPEN,
-Tampa Bay Buccaneers,60,OPEN,
+Pittsburgh Steelers,10,SOLD,morbidripz
+Seattle Seahawks,75,SOLD,tmiles_3
+Tampa Bay Buccaneers,20,SOLD,hallow_cards
 Tennessee Titans,50,SOLD,scarface1811
-Washington Commanders,50,OPEN,
+Washington Commanders,25,SOLD,hallow_cards

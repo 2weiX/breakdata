@@ -1,0 +1,9 @@
+spot,price,state,buyer
+AFC North,50,OPEN,
+AFC East,50,OPEN,
+AFC West,51,SOLD,warrol
+AFC South,70,OPEN,
+NFC North,45,SOLD,geezythegreat
+NFC East,50,OPEN,
+NFC West,55,OPEN,
+NFC South,50,OPEN,

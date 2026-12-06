@@ -1,151 +1,99 @@
 spot,price,state,buyer
-Aaron Flowers - Oregon,,OPEN,
-Aaron Philo - Florida,,OPEN,
-Adam Mohammed - California,,OPEN,
-Adam Schobel - TCU,,OPEN,
-Aidan Laughery - Illinois,,OPEN,
-Alessio Milivojevic - Michigan State,,OPEN,
-Alonza Barnett III - UCF,,OPEN,
-Amare Thomas - Houston,,OPEN,
-Amari Odom - Syracuse,,OPEN,
-Aneyas Williams - Notre Dame,,OPEN,
-Anthonie Knapp - Notre Dame,,OPEN,
-Anthony Colandrea - Nebraska,,OPEN,
-Antwan Raymond - Rutgers,,OPEN,
-Antwann Hill Jr. - Arkansas,,OPEN,
-Arch Manning - Texas,,OPEN,
-Ashton Bethel-Roman - Texas A&M,,OPEN,
-Barry Sanders - Oklahoma State,,OPEN,
-Baylor Hayes - Tulsa,,OPEN,
-Bear Bachmeier - BYU,,OPEN,
-Benjamin Brahmer - Penn State,,OPEN,
-Bill Davis - Virginia Tech,,OPEN,
-Billy Sims - Oklahoma,,OPEN,
-Bo Jackson - Ohio State,,OPEN,
-Brad Jackson - Texas State,,OPEN,
-Braden Pegan - Utah,,OPEN,
-Brady Quinn - Notre Dame,,OPEN,
-Brandon Tullis - Michigan State,,OPEN,
-Braylon Staley - Tennessee,,OPEN,
-Brett Eskildsen - Penn State,,OPEN,
-Brett Norfleet - Missouri,,OPEN,
-Broc Lowry - Western Michigan,,OPEN,
-Bryce Fitzgerald - Miami,,OPEN,
-Bryce Underwood - Michigan,,OPEN,
-Bryce Young - Alabama,,OPEN,
-Bryson Donelson - Fresno State,,OPEN,
-Bryson Kuzdzal - Michigan,,OPEN,
-Bryson Washington - Auburn,,OPEN,
-Byrd Ficklin - Utah,,OPEN,
-Ca'Lil Valentine - Illinois,,OPEN,
-Caden Durham - LSU,,OPEN,
-Caden High - Stanford,,OPEN,
-Caden Knighten - Baylor,,OPEN,
-Caleb Goodie - Missouri,,OPEN,
-Caleb Hawkins - Oklahoma State,,OPEN,
-Caleb Komolafe - Northwestern,,OPEN,
-Caleb Williams - USC,,OPEN,
-Cam Coleman - Texas,,OPEN,
-Cam Cook - West Virginia,,OPEN,
-Cam Pickett - Kansas,,OPEN,
-Cam Vaughn - Miami,,OPEN,
-Cameron Dickey - Texas Tech,,OPEN,
-Carlos Del Rio-Wilson - Marshall,,OPEN,
-Carlos Hernandez - Wake Forest,,OPEN,
-Cataurus Hicks - Pittsburgh,,OPEN,
-Cederian Morgan - Alabama,,OPEN,
-Charles Woodson - Michigan,,OPEN,
-CharMar Brown - Miami,,OPEN,
-Chase Hendricks - California,,OPEN,
-Chase Jenkins - Kansas,,OPEN,
-Chauncey Bowens - Georgia,,OPEN,
-Chris Barnes - Oklahoma State,,OPEN,
-Chris Marshall - Arkansas,,OPEN,
-CJ Carr - Notre Dame,,OPEN,
-Collin Dixon - Illinois,,OPEN,
-Colton Joseph - Wisconsin,,OPEN,
-Cooper Barkate - Miami,,OPEN,
-Cutter Boley - Arizona State,,OPEN,
-Cyncir Bowers - UConn,,OPEN,
-Daniel Hill Jr. - Alabama,,OPEN,
-Daniel Kaelin - Nebraska,,OPEN,
-Danny Scudero - Colorado,,OPEN,
-Danny Wuerffel - Florida,,OPEN,
-Dante Moore - Oregon,,OPEN,
-Darian Mensah - Miami,,OPEN,
-DeJuan Williams - Maryland,,OPEN,
-Demond Williams Jr. - Washington,,OPEN,
-Desmond Howard - Michigan,,OPEN,
-Dezmen Roebuck - Washington,,OPEN,
-DJ Vonnahme - Iowa,,OPEN,
-Donte Lee Jr. - Texas Tech,,OPEN,
-Doug Flutie - Boston College,,OPEN,
-Drew Mestemaker - Oklahoma State,,OPEN,
-Duane Thomas Jr. - UCF,,OPEN,
-Dwight Phillips Jr. - Georgia,,OPEN,
-Dylan Lee - UCLA,,OPEN,
-Dylan Lonergan - Rutgers,,OPEN,
-Dylan Riley - Boise State,,OPEN,
-Dylan Wade - UCF,,OPEN,
-Earl Campbell - Texas,,OPEN,
-Ed Reed - Miami,,OPEN,
-Eddie George - Ohio State,,OPEN,
-Eli Manning - Ole Miss,,OPEN,
-Elijah Brown - Washington,,OPEN,
-Emmett Mosley V - Texas,,OPEN,
-Emmitt Smith - Florida,,OPEN,
-Eric Winters - Auburn,,OPEN,
-Erin Andrews - Florida,,OPEN,
-Ethan Davis - Tennessee,,OPEN,
-Ethan Hampton - Southern Mississippi,,OPEN,
-Ezavier Crowell - Alabama,,OPEN,
-Fame Ijeboi - Purdue,,OPEN,
-Fluff Bothwell - Mississippi State,,OPEN,
-Garrett Oakley - Kansas State,,OPEN,
-Gavin Freeman - Baylor,,OPEN,
-Gio Lopez - Wake Forest,,OPEN,
-Graceson Littleton - Texas,,OPEN,
-Griffin Wilde - Northwestern,,OPEN,
-Hollywood Smothers - Texas,,OPEN,
-Isaiah West - Ohio State,,OPEN,
-Isiah Canion - Georgia,,OPEN,
-J'Koby Williams - Texas Tech,,OPEN,
-Ja'Kyrian Turner - Pittsburgh,,OPEN,
-Jack Layne - New Mexico,,OPEN,
-Jackson Harris - LSU,,OPEN,
-Jaden Barnes - Charlotte,,OPEN,
-Jaden Craig - TCU,,OPEN,
-Jai'Den Thomas - UNLV,,OPEN,
-Jake Merklinger - UConn,,OPEN,
-Jalen Dupree - Kansas,,OPEN,
-Jalen Smith - Minnesota,,OPEN,
-Jamal Roberts - Missouri,,OPEN,
-Jamari Johnson - Oregon,,OPEN,
-Jamarion Morrow - Texas A&M,,OPEN,
-Jared Curtis - Vanderbilt,,OPEN,
-Jaron Tibbs - Kansas State,,OPEN,
-Jaron-Keawe Sagapolutele - California,,OPEN,
-Javin Gordon - Tennessee,,OPEN,
-Jayden Daniels - LSU,,OPEN,
-Jayden Jackson - Oklahoma,,OPEN,
-Jayden Limar - Washington,,OPEN,
-Jayden Maiava - USC,,OPEN,
-Jayden Scott - NC State,,OPEN,
-Jaylen Raynor - Iowa State,,OPEN,
-Jayshon Platt - Illinois,,OPEN,
-JC French IV - Cincinnati,,OPEN,
-Jekail Middlebrook - Virginia,,OPEN,
-Jeremiah Cobb - Auburn,,OPEN,
-JJ Buchanan - Michigan,,OPEN,
-Joe Burrow - LSU,,OPEN,
-Joe Jackson - Kansas State,,OPEN,
-Joe Montana - Notre Dame,,OPEN,
-John Henry Daley - Michigan,,OPEN,
-Johnny Manziel - Texas A&M,,OPEN,
-Jordan Gant - Akron,,OPEN,
-Jordan Napier - San Diego State,,OPEN,
-Jordan Shipp - North Carolina,,OPEN,
-Joseph Himon II - Northwestern,,OPEN,
-Joseph Williams - Colorado,,OPEN,
-Josh Hoover - Indiana,,OPEN,
-Joshua Moore - Miami,,OPEN,
+Dylan Wade - UCF,3,SOLD,user_79020
+Marcel Reed - Texas A&M,9,SOLD,zootradingcards
+Isaiah West - Ohio State,9,SOLD,user_79020
+Emmitt Smith - Florida,9,SOLD,treayvease
+JC French IV - Cincinnati,5,SOLD,coreyb119
+Dylan Riley - Boise State,8,SOLD,zootradingcards
+Tory Blaylock - Oklahoma,4,SOLD,coreyb119
+Tre Brown III - LSU,9,SOLD,zootradingcards
+Jaden Barnes - Charlotte,11,SOLD,user_79020
+Nolan James Jr. - Notre Dame,13,SOLD,user_79020
+Eric Winters - Auburn,11,SOLD,user_79020
+Zion Elee - Maryland,13,SOLD,user_79020
+Byrd Ficklin - Utah,14,SOLD,user_79020
+Anthony Colandrea - Nebraska,11,SOLD,user_79020
+Jake Merklinger - UConn,15,SOLD,user_79020
+Jaylen Raynor - Iowa State,15,SOLD,zootradingcards
+Luke Combs - Appalachian State,18,SOLD,jwill104
+CharMar Brown - Miami,27,SOLD,user_79020
+Caden Knighten - Baylor,19,SOLD,zootradingcards
+Jordan Napier - San Diego State,21,SOLD,user_79020
+Raiden Vines-Bright - Arizona State,19,SOLD,zootradingcards
+Eli Manning - Ole Miss,24,SOLD,jwill104
+Na'eem Abdul-Rahim Gladding - Maryland,26,SOLD,user_79020
+Aaron Flowers - Oregon,11,SOLD,jwill104
+Jordan Gant - Akron,14,SOLD,jwill104
+Colton Joseph - Wisconsin,17,SOLD,jwill104
+Erin Andrews - Florida,4,SOLD,ryanboy75868
+Jared Curtis - Vanderbilt,10,SOLD,ryanboy75868
+Duane Thomas Jr. - UCF,10,SOLD,danhou19234
+Joe Jackson - Kansas State,10,SOLD,ryanboy75868
+Zahir Mathis - Maryland,13,SOLD,djcollectables2024
+Cam Coleman - Texas,16,SOLD,md1784
+Fluff Bothwell - Mississippi State,12,SOLD,rayder_83_reset
+Caden Durham - LSU,12,SOLD,collinscardmadness
+Caleb Williams - USC,21,SOLD,rayder_83_reset
+Kamario Taylor - Mississippi State,11,SOLD,collinscardmadness
+Cyncir Bowers - UConn,15,SOLD,tannermoore1213
+J'Koby Williams - Texas Tech,14,SOLD,rayder_83_reset
+Jamarion Morrow - Texas A&M,14,SOLD,rayder_83_reset
+Caleb Komolafe - Northwestern,14,SOLD,soccergrl8
+Jayden Scott - NC State,14,SOLD,collinscardmadness
+Emmett Mosley V - Texas,15,SOLD,collinscardmadness
+Sterling Sharpe - South Carolina,21,SOLD,collinscardmadness
+Jamari Johnson - Oregon,14,SOLD,htxcollectables
+Leonard Moore - Notre Dame,14,SOLD,htxcollectables
+Nick Marsh - Indiana,14,SOLD,soccergrl8
+Benjamin Brahmer - Penn State,17,SOLD,jwill104
+Jordan Shipp - North Carolina,14,SOLD,jwill104
+Jamal Roberts - Missouri,14,SOLD,jwill104
+Brady Quinn - Notre Dame,15,SOLD,jwill104
+Terrell Anderson - USC,18,SOLD,jwill104
+DJ Vonnahme - Iowa,21,SOLD,jwill104
+Ja'Kyrian Turner - Pittsburgh,23,SOLD,jwill104
+Tim Tebow - Florida,16,SOLD,jwill104
+Cataurus Hicks - Pittsburgh,16,SOLD,jwill104
+Gavin Freeman - Baylor,16,SOLD,collinscardmadness
+Eddie George - Ohio State,14,SOLD,collinscardmadness
+Chase Jenkins - Kansas,16,SOLD,jwill104
+Tom Brady - Michigan,15,SOLD,collinscardmadness
+Brett Eskildsen - Penn State,17,SOLD,htxcollectables
+Aidan Laughery - Illinois,18,SOLD,mateidagoat
+Jayden Maiava - USC,18,SOLD,collinscardmadness
+Caden High - Stanford,20,SOLD,collinscardmadness
+Joseph Williams - Colorado,14,SOLD,htxcollectables
+Matt Leinart - USC,15,SOLD,md1784
+Barry Sanders - Oklahoma State,14,SOLD,danhou19234
+Elijah Brown - Washington,12,SOLD,md1784
+Jeremiah Cobb - Auburn,12,SOLD,md1784
+Tony Dorsett - Pittsburgh,11,SOLD,nodnard51
+Broc Lowry - Western Michigan,1,SOLD,collinscardmadness
+Alonza Barnett III - UCF,9,SOLD,collinscardmadness
+Baylor Hayes - Tulsa,16,SOLD,stormguy
+Ed Reed - Miami,17,SOLD,stormguy
+Cameron Dickey - Texas Tech,13,SOLD,collinscardmadness
+KJ Jackson - Arkansas,19,SOLD,stormguy
+Ethan Davis - Tennessee,19,SOLD,rip_room
+Tim Brown - Notre Dame,24,SOLD,dtruitt
+Will Hammond - Texas Tech,24,SOLD,rayder_83_reset
+Brad Jackson - Texas State,14,SOLD,industrybreakers
+Cam Cook - West Virginia,12,SOLD,industrybreakers
+Micahi Danzy - Florida State,16,SOLD,rayder_83_reset
+Marshall Faulk - San Diego State,16,SOLD,industrybreakers
+TJ Abrams - Florida,23,SOLD,reeseandremi
+Amari Odom - Syracuse,25,SOLD,industrybreakers
+Jayden Daniels - LSU,15,SOLD,rayder_83_reset
+Ryan Browne - Purdue,8,SOLD,industrybreakers
+Lamar Jackson - Louisville,16,SOLD,zootradingcards
+Dezmen Roebuck - Washington,8,SOLD,industrybreakers
+Mike Rozier - Nebraska,12,SOLD,industrybreakers
+Taylor Wein - Oklahoma,19,SOLD,mattw12345
+Josh Hoover - Indiana,24,SOLD,mattw12345
+Adam Schobel - TCU,15,SOLD,anthonyris71644
+Lunch Winfield - Louisiana,7,SOLD,collinscardmadness
+Khobie Martin - Indiana,14,SOLD,reeseandremi
+Sire Gaines - Boise State,13,SOLD,collinscardmadness
+KJ Duff - Rutgers,15,SOLD,reeseandremi
+#97,15,SOLD,reeseandremi
+#98,1,OPEN,

@@ -1,11 +1,11 @@
 spot,price,state,buyer
 "ACC (SMU, Wake Forrest, Duke, UNC, Virginia Tech, Louisville, Boston College, Virginia, Pittsburg, NC State, Syracuse)",16,SOLD,grimsby_rips
-Alabama,30,OPEN,
+Alabama,22,OPEN,
 All Others,50,OPEN,
 Arizona State,25,OPEN,
 Auburn,8,SOLD,seshipp11
 "BIG10 (Northwestern, Minnesota, Wisconsin, Purdue, Illinois, Iowa, Penn State, Maryland)",16,SOLD,yinzergolfer864
-BYU,40,OPEN,
+BYU,32,SOLD,hosiercards
 California,34,OPEN,
 Clemson,27,OPEN,
 Colorado,15,OPEN,
@@ -16,20 +16,20 @@ Indiana,40,OPEN,
 LSU,20,OPEN,
 Miami,28,SOLD,cola_bombsquad
 Michigan,45,OPEN,
-Michigan State,12,OPEN,
+Michigan State,12,SOLD,jessejames0918
 Mississippi State,28.8,SOLD,grimsby_rips
 Nebraska,14,OPEN,
-Notre Dame,55,OPEN,
+Notre Dame,44,SOLD,frankie_bones_sports_cards
 Ohio State,32,OPEN,
 Oklahoma,32,OPEN,
 Oklahoma State,28,SOLD,cola_bombsquad
 Ole Miss,16,SOLD,jessejames0918
-Oregon,18,OPEN,
-Rutgers,16,OPEN,
+Oregon,18,SOLD,jessejames0918
+Rutgers,10,SOLD,jessejames0918
 "SEC (Missouri, Arkansas, Vanderbuilt)",20,OPEN,
 South Carolina,24,SOLD,hosiercards
 Stanford,20,OPEN,
-Tennessee,20,OPEN,
+Tennessee,16,OPEN,
 Texas,55,OPEN,
 Texas A&M,24,OPEN,
 USC,40,OPEN,

@@ -1,34 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,32,SOLD,ellbeau
+#2,112,SOLD,ellbeau
+Los Angeles Rams,108,SOLD,nholland164
+New England Patriots,105,SOLD,nholland164
+#5,110,SOLD,nholland164
+#6,110,SOLD,nholland164
+#7,105,SOLD,wisdomrips
+Kansas City Chiefs,105,SOLD,nholland164
+Chicago Bears,105,SOLD,ellbeau
+#10,100,SOLD,nholland164
+Denver Broncos,100,SOLD,wisdomrips
+Pittsburgh Steelers,100,SOLD,wisdomrips
+Dallas Cowboys,90,SOLD,pol787
+#14,94,SOLD,nholland164
+#15,94,SOLD,nholland164
+Minnesota Vikings,96,SOLD,nholland164
+#17,93,SOLD,wisdomrips
+Atlanta Falcons,75,SOLD,ellbeau
+San Francisco 49ers,86,SOLD,nholland164
+#20,78,SOLD,ellbeau
+MISC,69,SOLD,wisdomrips
+#22,69,SOLD,ellbeau
+Baltimore Ravens,71,SOLD,jordanwong_20
+New York Giants,81,SOLD,patoc15119
+Cincinnati Bengals,60,SOLD,kevinpetersen4
+Tampa Bay Buccaneers,47,SOLD,kevinpetersen4
+#27,44,SOLD,kevinpetersen4
+#28,1,OPEN,

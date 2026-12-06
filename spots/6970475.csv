@@ -2,12 +2,39 @@ spot,price,state,buyer
 Patriots,42,SOLD,valtarbob
 49ers,21,SOLD,brandonbor13631
 SEC,26,SOLD,brandonbor13631
-#4,34,SOLD,brandonbor13631
+TRADE 2,34,SOLD,brandonbor13631
 Saints,32,SOLD,valtarbob
-#6,25,SOLD,brandonbor13631
+TRADE 3,25,SOLD,brandonbor13631
 Broncos,24,SOLD,boostedwezzie
 Bears,34,SOLD,brandonbor13631
 Commanders,24,SOLD,boostedwezzie
 Lions,38,SOLD,valtarbob
 Cardinals,31,SOLD,brandonbor13631
-#12,1,OPEN,
+Texans,27,SOLD,valtarbob
+Independents,27,SOLD,brandonbor13631
+Rams,33,SOLD,bigbubbabreakz
+TRADE 1,39,SOLD,brandonbor13631
+Steelers,35,SOLD,santi_cardz
+Falcons,35,SOLD,santi_cardz
+Big 12,43,SOLD,valtarbob
+Big Ten,29,SOLD,santi_cardz
+Cowboys,28,SOLD,santi_cardz
+Buccaneers,7,SOLD,valtarbob
+Raiders,26,SOLD,santi_cardz
+Chiefs,35,SOLD,santi_cardz
+Vikings,26,SOLD,valtarbob
+Bills,26,SOLD,santi_cardz
+Colts,27,SOLD,bigbubbabreakz
+ACC,29,SOLD,boostedwezzie
+Panthers,13,SOLD,boostedwezzie
+Eagles,9,SOLD,valtarbob
+Bengals,10,SOLD,flopper28
+Seahawks,11,SOLD,boostedwezzie
+Chargers,11,SOLD,boostedwezzie
+Jets,15,SOLD,boostedwezzie
+Jaguars,15,SOLD,flopper28
+Browns,13,SOLD,boostedwezzie
+Packers,14,SOLD,valtarbob
+Titans,15,SOLD,boostedwezzie
+Dolphins,16,SOLD,hoselrocket28
+"Giants, Ravens",37,SOLD,boostedwezzie
