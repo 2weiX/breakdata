@@ -1,29 +1,47 @@
 spot,price,state,buyer
-Atlanta Falcons,114,SOLD,buzzy_sports
-Baltimore Ravens,116,SOLD,fieldofdreams47
-Chicago Bears,190,SOLD,caseyask
-Cincinnati Bengals,115,SOLD,buzzy_sports
 Dallas Cowboys,230,SOLD,skunkycardemporium315
-Denver Broncos,100,SOLD,buzzy_sports
-Detroit Lions,120,SOLD,missouririvercardco
-Green Bay Packers,187,SOLD,docholidaydoc
-Las Vegas Raiders,139,SOLD,caseyask
-Los Angeles Chargers,114,SOLD,tylerwing33346
-Minnesota Vikings,197,SOLD,caseyask
-New England Patriots,150,SOLD,flandersnj32
-New York Giants,160,SOLD,buzzy_sports
 Philadelphia Eagles,206,SOLD,docholidaydoc
-Pittsburgh Steelers,190,SOLD,flandersnj32
+T,172,SOLD,tylerwing33346
 San Francisco 49ers,185,SOLD,tylerwing33346
-Tampa Bay Buccaneers,105,SOLD,buzzy_sports
+T,192,SOLD,caseyask
+Chicago Bears,190,SOLD,caseyask
+T,192,SOLD,tylerwing33346
+Minnesota Vikings,197,SOLD,caseyask
+Green Bay Packers,187,SOLD,docholidaydoc
+T,190,SOLD,flandersnj32
+Pittsburgh Steelers,190,SOLD,flandersnj32
+Los Angeles Chargers,114,SOLD,tylerwing33346
+Baltimore Ravens,116,SOLD,fieldofdreams47
+New England Patriots,150,SOLD,flandersnj32
+T,110,SOLD,fieldofdreams47
+Denver Broncos,100,SOLD,buzzy_sports
+T,105,SOLD,buzzy_sports
+Cincinnati Bengals,115,SOLD,buzzy_sports
+T,135,SOLD,cisners_onlysams
+T,145,SOLD,buzzy_sports
+New York Giants,160,SOLD,buzzy_sports
+T,134,SOLD,cisners_onlysams
 MISC,120,SOLD,cisners_onlysams
-#3,172,SOLD,tylerwing33346
-#5,192,SOLD,caseyask
-#7,192,SOLD,tylerwing33346
-#10,190,SOLD,flandersnj32
-#15,110,SOLD,fieldofdreams47
-#17,105,SOLD,buzzy_sports
-#19,135,SOLD,cisners_onlysams
-#20,145,SOLD,buzzy_sports
-#22,134,SOLD,cisners_onlysams
-#28,1,OPEN,
+Atlanta Falcons,114,SOLD,buzzy_sports
+Tampa Bay Buccaneers,105,SOLD,buzzy_sports
+Detroit Lions,120,SOLD,missouririvercardco
+Washington Commanders,139,SOLD,caseyask
+Carolina Panthers,135,SOLD,missouririvercardco
+Los Angeles Rams,146,SOLD,jessegerulis13
+T,120,SOLD,jessegerulis13
+Buffalo Bills,170,SOLD,jessegerulis13
+T,126,SOLD,caseyask
+Seattle Seahawks,122,SOLD,jessegerulis13
+T,132,SOLD,missouririvercardco
+Jacksonville Jaguars,120,SOLD,buzzy_sports
+T,150,SOLD,buzzy_sports
+Las Vegas Raiders,187,SOLD,buzzy_sports
+Houston Texans,130,SOLD,buzzy_sports
+Tennessee Titans,162,SOLD,buzzy_sports
+Miami Dolphins,175,SOLD,buzzy_sports
+New York Jets,206,SOLD,buzzy_sports
+Indianapolis Colts,275,SOLD,cisners_onlysams
+Kansas City Chiefs,293,SOLD,buzzy_sports
+Cleveland Browns,115,SOLD,buzzy_sports
+Arizona Cardinals,26,SOLD,buzzy_sports
+New Orleans Saints,15,SOLD,buzzy_sports

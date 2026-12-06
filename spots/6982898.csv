@@ -1,28 +1,15 @@
 spot,price,state,buyer
 Arizona Cardinals + Bills,13,SOLD,harper7138
-Atlanta Falcons,4,OPEN,
-Baltimore Ravens,5,OPEN,
-Carolina Panthers,4,OPEN,
+"Atlanta Falcons, Broncos, Texans, Colts, Chargers, Dolphins, Jets, Commanders",20,SOLD,harper7138
+Baltimore Ravens + Giants + Panthers + Seahawks,16,SOLD,harper7138
 Chicago Bears,6,SOLD,breakndadstv
 Cincinnati Bengals + Titans,9,SOLD,harper7138
 Cleveland Browns,4,SOLD,squirtle34
-Dallas Cowboys,5,OPEN,
-Denver Broncos,4,OPEN,
-Detroit Lions,4,OPEN,
+Dallas Cowboys,5,SOLD,lakehillmanager
+Detroit Lions + Jaguars,6,SOLD,harper7138
 Green Bay Packers + 49ers + Bucs,12,SOLD,harper7138
-Houston Texans,4,OPEN,
-Indianapolis Colts,4,OPEN,
-Jacksonville Jaguars,4,OPEN,
 Kansas City Chiefs + Raiders,15,SOLD,bobcat2106
-Los Angeles Chargers,4,OPEN,
-Los Angeles Rams,8,OPEN,
-Miami Dolphins,4,OPEN,
-Minnesota Vikings,4,OPEN,
-New England Patriots,6,OPEN,
-New Orleans Saints,5,OPEN,
-New York Giants,7,OPEN,
-New York Jets,6,OPEN,
+Los Angeles Rams,7,SOLD,lakehillmanager
+Minnesota Vikings + Pats + Steelers,12,SOLD,paullucas23
+New Orleans Saints,5,SOLD,lakehillmanager
 Philadelphia Eagles,5,SOLD,mattymattress
-Pittsburgh Steelers,6,OPEN,
-Seattle Seahawks,4,OPEN,
-Washington Commanders,4,OPEN,

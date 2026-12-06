@@ -1,33 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Baltimore Ravens,1,SOLD,itopacks
+Indianapolis Colts,1,SOLD,itopacks
+Green Bay Packers,6,SOLD,bobbymar58867
+Atlanta Falcons,8,SOLD,bobbymar58867
+Denver Broncos,10,SOLD,bobbymar58867
+Los Angeles Chargers,13,SOLD,hobbylckr
+Jacksonville Jaguars,14,SOLD,hobbylckr
+Pittsburgh Steelers,11,SOLD,hobbylckr
+Houston Texans,14,SOLD,corvo123
+Washington Commanders,14,SOLD,interestedparty
+Las Vegas Raiders,17,SOLD,interestedparty
+Kansas City Chiefs,24,SOLD,hobbylckr
+Tennessee Titans,15,SOLD,hobbylckr
+New York Giants,17,SOLD,hobbylckr
+Tradeback,10,SOLD,mjanes24
+Minnesota Vikings,15,SOLD,grailcardhunter
+Chicago Bears,15,SOLD,grailcardhunter
+Cincinnati Bengals,17,SOLD,mjanes24
+Buffalo Bills,17,SOLD,mjanes24
+Tradeback,17,SOLD,mjanes24
+Detroit Lions,19,SOLD,mjanes24
+Arizona Cardinals,19,SOLD,bobbymar58867
+New York Jets,17,SOLD,mjanes24
+Cleveland Browns,13,SOLD,sodakrips
+New Orleans Saints,15,SOLD,interestedparty
+Los Angeles Rams,19,SOLD,gregdam0606
+Dallas Cowboys,19,SOLD,darciswe
+Carolina Panthers,17,SOLD,darciswe
+Philadelphia Eagles,19,SOLD,sodakrips
+Miami Dolphins,19,SOLD,gregdam0606
+New England Patriots,24,SOLD,307fubar82
+San Francisco 49ers,22,SOLD,307fubar82
+Tampa Bay Buccaneers,32,SOLD,chunk12
+Seattle Seahawks,19,SOLD,chunk12

@@ -1,11 +1,11 @@
 spot,price,state,buyer
-#1,15,SOLD,smellysausagecards
-#2,15,SOLD,bluecheesecards
-#3,15,SOLD,kiereneld
-#4,15,SOLD,jamiebfc
-#5,15,SOLD,bluecheesecards
-#6,15,OPEN,
-#7,15,SOLD,robjos91
-#8,15,OPEN,
-#9,15,SOLD,smellysausagecards
-#10,15,SOLD,charlo72
+Spot 9,15,SOLD,smellysausagecards
+Spot 0,15,SOLD,bluecheesecards
+Spot 6,15,SOLD,kiereneld
+Spot 7,15,SOLD,jamiebfc
+Spot 1,15,SOLD,bluecheesecards
+Spot 2,15,SOLD,nathannat58697
+Spot 5,15,SOLD,robjos91
+Spot 4,13,SOLD,prawnbreakers_sean
+Spot 8,15,SOLD,smellysausagecards
+Spot 3,15,SOLD,charlo72
