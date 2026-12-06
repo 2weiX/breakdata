@@ -1,0 +1,38 @@
+spot,price,state,buyer
+Arizona Cardinals,20,OPEN,
+Atlanta Falcons,15,OPEN,
+Baltimore Ravens,15,OPEN,
+Buffalo Bills,35,OPEN,
+Carolina Panthers,15,OPEN,
+Chicago Bears,35,OPEN,
+Cincinnati Bengals,20,SOLD,nicholasber34651
+Cleveland Browns,10,SOLD,jojo_bears
+Dallas Cowboys,25,OPEN,
+Denver Broncos,25,OPEN,
+Detroit Lions,20,OPEN,
+Green Bay Packers,20,OPEN,
+Houston Texans,15,OPEN,
+Indianapolis Colts,15,OPEN,
+Jacksonville Jaguars,25,OPEN,
+Kansas City Chiefs,45,OPEN,
+Las Vegas Raiders,20,SOLD,cadocards
+Los Angeles Chargers,15,OPEN,
+Los Angeles Rams,20,OPEN,
+Miami Dolphins,15,OPEN,
+Minnesota Vikings,15,OPEN,
+New England Patriots,20,SOLD,smalldaddy24
+New Orleans Saints,20,OPEN,
+New York Giants,25,OPEN,
+New York Jets,15,SOLD,jojo_bears
+Philadelphia Eagles,30,OPEN,
+Pittsburgh Steelers,20,OPEN,
+San Francisco 49ers,25,OPEN,
+Seattle Seahawks,20,OPEN,
+Tampa Bay Buccaneers,15,OPEN,
+Tennessee Titans,20,OPEN,
+Washington Commanders,10,OPEN,
+ACC,15,SOLD,jojo_bears
+Big 10,30,OPEN,
+SEC,30,OPEN,
+Big 12,25,SOLD,nicholasber34651
+All Other Colleges,20,SOLD,nicholasber34651

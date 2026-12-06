@@ -1,14 +1,14 @@
 spot,price,state,buyer
-AFC North,,OPEN,
-AFC East,,OPEN,
-AFC West,,OPEN,
-AFC South,,OPEN,
-NFC East,,OPEN,
-NFC West,,OPEN,
-NFC South,,OPEN,
-NFC North,,OPEN,
-KABOOM,,OPEN,
-Black Pandora,,OPEN,
-NFL Autos,,OPEN,
-MISC,,OPEN,
-NBA,,OPEN,
+AFC North,3,SOLD,gschwervo
+AFC East,28,SOLD,cash112011
+AFC West,29,SOLD,jrube2
+AFC South,19,SOLD,cash112011
+NFC East,25,SOLD,jrube2
+NFC West,19,SOLD,gschwervo
+NFC South,25,SOLD,masch
+NFC North,21,SOLD,cash112011
+KABOOM,19,SOLD,masch
+Black Pandora,26,SOLD,cash112011
+NFL Autos,26,SOLD,jamiejam1001
+MISC,22,SOLD,cash112011
+NBA,25,SOLD,jamiejam1001

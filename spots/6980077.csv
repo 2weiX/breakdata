@@ -1,9 +1,9 @@
 spot,price,state,buyer
 Arizona Cardinals,4,SOLD,kd2592
-Atlanta Falcons,5,OPEN,
-Baltimore Ravens,5,OPEN,
+Atlanta Falcons,5,SOLD,faded22falco
+Baltimore Ravens,1,SOLD,chasecardinc
 Buffalo Bills,4,SOLD,kd2592
-Carolina Panthers,5,OPEN,
+Carolina Panthers,3,SOLD,doktajs
 Chicago Bears,4,SOLD,kd2592
 Cincinnati Bengals,4,SOLD,doktajs
 Cleveland Browns,4,SOLD,doktajs
@@ -12,22 +12,21 @@ Denver Broncos,6,SOLD,justslapz
 Detroit Lions,4,SOLD,bradyjac15766
 Green Bay Packers,4,SOLD,chasecardinc
 Houston Texans,4,SOLD,chasecardinc
-Indianapolis Colts,5,OPEN,
-Jacksonville Jaguars,5,OPEN,
+Indianapolis Colts,1,SOLD,chasecardinc
+Jacksonville Jaguars,1,SOLD,chasecardinc
 Kansas City Chiefs,5,SOLD,kd2592
 Las Vegas Raiders,4,SOLD,kd2592
-Los Angeles Chargers,5,OPEN,
+Los Angeles Chargers,1,SOLD,chasecardinc
 Los Angeles Rams,4,SOLD,kd2592
-Miami Dolphins,5,OPEN,
-Minnesota Vikings,5,OPEN,
+Miami Dolphins,1,SOLD,chasecardinc
+Minnesota Vikings,1,SOLD,chasecardinc
 New England Patriots,4,SOLD,kd2592
-New Orleans Saints,5,OPEN,
+New Orleans Saints,1,SOLD,doktajs
 New York Giants,4,SOLD,kd2592
-New York Jets,5,OPEN,
-Philadelphia Eagles,5,OPEN,
-Pittsburgh Steelers,5,OPEN,
+New York Jets,5,SOLD,chasecardinc
+Pittsburgh Steelers,1,SOLD,chasecardinc
 San Francisco 49ers,4,SOLD,kd2592
-Seattle Seahawks,5,OPEN,
+Seattle Seahawks,5,SOLD,faded22falco
 Tampa Bay Buccaneers,5,SOLD,kd2592
 Tennessee Titans,4,SOLD,doktajs
-Washington Commanders,5,OPEN,
+Washington Commanders,2,SOLD,kd2592

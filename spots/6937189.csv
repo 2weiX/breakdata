@@ -2,13 +2,10 @@ spot,price,state,buyer
 Atlanta Falcons,100,OPEN,
 Baltimore Ravens,100,OPEN,
 Buffalo Bills,110,SOLD,apex_collective
-Cincinnati Bengals,200,OPEN,
 Cleveland Browns,150,OPEN,
 Green Bay Packers,120,OPEN,
 Houston Texans,90,OPEN,
 Indianapolis Colts,70,OPEN,
-Jacksonville Jaguars,125,OPEN,
-Kansas City Chiefs,200,OPEN,
 Los Angeles Chargers,80,OPEN,
 Miami Dolphins,50,OPEN,
 Minnesota Vikings,90,OPEN,
@@ -18,13 +15,12 @@ New York Giants,180,OPEN,
 New York Jets,65,SOLD,stevecai14169
 Philadelphia Eagles,125,OPEN,
 Pittsburgh Steelers,130,OPEN,
-San Francisco 49ers,160,OPEN,
-Seattle Seahawks,110,OPEN,
+Seattle Seahawks,110,SOLD,sreagan
 Tampa Bay Buccaneers,110,SOLD,cpdogg99
-Tennessee Titans,170,OPEN,
 Washington Commanders,150,OPEN,
-Arizona Cardinals 2x Jumbo Only,150,OPEN,
 Carolina Panthers,80,SOLD,jollygreenaverageheight
 Detroit Lions,90,SOLD,lionsmafia76
 Las Vegas Raiders Jumbo Only,100,SOLD,lionsmafia76
-Denver Broncos 2x Jumbo Only,110,OPEN,
+Arizona Cardinals and Denver 2x Jumbo Only,100,SOLD,robstace2014
+Cincinnati Bengals San Fran 49ers,275,SOLD,krow75
+"Jacksonville Jaguars, Tennessee Titans, KC Chiefs",400,SOLD,staceymickey22

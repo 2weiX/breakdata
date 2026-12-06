@@ -1,33 +1,33 @@
 spot,price,state,buyer
-#1,19,OPEN,
-#2,15.2,SOLD,bobbytail
-#3,19,OPEN,
-#4,19,OPEN,
-#5,19,OPEN,
-#6,19,OPEN,
-#7,19,OPEN,
-#8,19,OPEN,
-#9,19,SOLD,harryo975
-#10,19,OPEN,
-#11,19,OPEN,
-#12,19,OPEN,
-#13,19,OPEN,
-#14,19,SOLD,krizzcards
-#15,19,OPEN,
-#16,19,SOLD,nacas1990
-#17,19,OPEN,
-#18,19,OPEN,
-#19,18.05,SOLD,krhab
-#20,19,OPEN,
-#22,19,OPEN,
-#23,19,OPEN,
-#24,19,OPEN,
-#25,19,OPEN,
-#26,19,OPEN,
-#27,19,OPEN,
-#29,19,OPEN,
-#30,19,OPEN,
-#31,19,OPEN,
-#32,19,OPEN,
-#21,19,SOLD,tomkol84857
-#28,19,SOLD,stephan48553
+Chicago Bears,15,SOLD,ulvas
+Green Bay Packers,15.2,SOLD,bobbytail
+Las Vegas Raiders,15,SOLD,ulvas
+Denver Broncos,13.95,SOLD,ldocards
+Los Angeles Rams,15,SOLD,lorenzlee
+Baltimore Ravens,15,SOLD,ulvas
+Tampa Bay Buccaneers,13.95,SOLD,ulvas
+Washington Commanders,19,SOLD,maria11402
+Kansas City Chiefs,19,SOLD,harryo975
+Arizona Cardinals,15,SOLD,ulvas
+New England Patriots,10,SOLD,davidsobes44
+Detroit Lions,11,SOLD,maria11402
+Pittsburgh Steelers,11,SOLD,mrgonda
+Jacksonville Jaguars,19,SOLD,krizzcards
+Seattle Seahawks,10,SOLD,nicklassch1898
+Miami Dolphins,19,SOLD,nacas1990
+New York Giants,11,SOLD,rayleigh_j_b
+Minnesota Vikings,11,SOLD,lorenzlee
+San Francisco 49ers,18.05,SOLD,krhab
+Houston Texans,11,SOLD,toploadertv
+Carolina Panthers,19,SOLD,tomkol84857
+Cincinnati Bengals,19,SOLD,valentino2104
+Dallas Cowboys,11,SOLD,jensrh
+Cleveland Browns,11,SOLD,rayleigh_j_b
+Tennessee Titans,10.45,SOLD,bobbytail
+Buffalo Bills,10,SOLD,mellow94
+Los Angeles Chargers,19,SOLD,maria11402
+New Orleans Saints,19,SOLD,stephan48553
+Indianapolis Colts,9.5,SOLD,ldocards
+New York Jets,10,SOLD,mellow94
+Atlanta Falcons,9,SOLD,jensrh
+Philadelphia Eagles,10,SOLD,ulvas

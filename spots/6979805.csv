@@ -1,34 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Baltimore Ravens,220,SOLD,hp66503
+Buffalo Bills,350,SOLD,rugluigi
+Cincinnati Bengals,250,SOLD,tbrewer2
+Cleveland Browns,230,SOLD,hoooorob
+Dallas Cowboys,290,SOLD,tbrewer2
+Detroit Lions,235,SOLD,tbrewer2
+Green Bay Packers,250,SOLD,tbrewer2
+Houston Texans,200,SOLD,hoooorob
+Los Angeles Chargers,232,SOLD,rugluigi
+Los Angeles Rams,225,SOLD,rugluigi
+Minnesota Vikings,240,SOLD,jsellzcards
+New England Patriots,210,SOLD,tbrewer2
+New Orleans Saints,220,SOLD,nikolasdec
+San Francisco 49ers,240,SOLD,jsellzcards
+Tampa Bay Buccaneers,230,SOLD,rugluigi
+Washington Commanders,330,SOLD,rugluigi
+MISC,205,SOLD,hoooorob
+#1,227,SOLD,jsellzcards
+#4,245,SOLD,jsellzcards
+#9,235,SOLD,rugluigi
+#13,221,SOLD,tbrewer2
+#14,225,SOLD,hp66503
+#16,240,SOLD,tbrewer2
+#20,235,SOLD,hp66503
+#21,227,SOLD,hp66503
+#23,210,SOLD,rugluigi
+#25,220,SOLD,rugluigi
+#28,1,OPEN,

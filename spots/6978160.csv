@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,8,OPEN,
-Atlanta Falcons,5,OPEN,
-Baltimore Ravens,6,OPEN,
+Arizona Cardinals,7,SOLD,chrislara1130
+Atlanta Falcons,4,OPEN,
+Baltimore Ravens,5,OPEN,
 Buffalo Bills,7,SOLD,jupiter_joe
 Carolina Panthers,6,SOLD,jupiter_joe
 Chicago Bears,7,SOLD,tonyl73
 Cincinnati Bengals,8,SOLD,cpdogg99
-Cleveland Browns,7,OPEN,
-Dallas Cowboys,7,OPEN,
+Cleveland Browns,6,OPEN,
+Dallas Cowboys,6,SOLD,chrislara1130
 Denver Broncos,6,SOLD,andrews0lis949
-Detroit Lions,6,OPEN,
-Green Bay Packers,6,OPEN,
-Houston Texans,5,OPEN,
-Indianapolis Colts,5,OPEN,
-Jacksonville Jaguars,6,OPEN,
+Detroit Lions,5,OPEN,
+Green Bay Packers,5,OPEN,
+Houston Texans,4,OPEN,
+Indianapolis Colts,4,OPEN,
+Jacksonville Jaguars,5,OPEN,
 Kansas City Chiefs,6.4,SOLD,thedudeman85
 Las Vegas Raiders,15,SOLD,andrews0lis949
-Los Angeles Chargers,6,OPEN,
+Los Angeles Chargers,5,OPEN,
 Los Angeles Rams,10,SOLD,andrews0lis949
 Miami Dolphins,5,OPEN,
-Minnesota Vikings,6,OPEN,
+Minnesota Vikings,5,OPEN,
 New Orleans Saints,6,OPEN,
-New York Giants,7,OPEN,
-New York Jets,6,OPEN,
+New York Giants,6,OPEN,
+New York Jets,5,OPEN,
 Philadelphia Eagles,8,SOLD,01josh10
-Pittsburgh Steelers,7,OPEN,
-San Francisco 49ers,9,OPEN,
-Seattle Seahawks,6,OPEN,
+Pittsburgh Steelers,6,OPEN,
+San Francisco 49ers,7,OPEN,
+Seattle Seahawks,5,OPEN,
 Tampa Bay Buccaneers,4.8,SOLD,cpdogg99
-Tennessee Titans,8,OPEN,
-Washington Commanders,6,OPEN,
+Tennessee Titans,7,OPEN,
+Washington Commanders,5,OPEN,
 New England Patriots,5.5,SOLD,daflo84
