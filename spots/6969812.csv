@@ -1,32 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,17,OPEN,
-Atlanta Falcons,5,OPEN,
-Baltimore Ravens,7,OPEN,
-Buffalo Bills,10,OPEN,
-Carolina Panthers,6,OPEN,
-Chicago Bears,21,OPEN,
-Cincinnati Bengals,8,OPEN,
+Arizona Cardinals,10,SOLD,pak30
+Atlanta Falcons,3,SOLD,itsmrpurp
+Baltimore Ravens,4,SOLD,funkyfresh206
+Buffalo Bills,8,SOLD,pak30
+Carolina Panthers,4,SOLD,andrewjsmith98
+Chicago Bears,21,SOLD,pak30
+Cincinnati Bengals,7,SOLD,pak30
 Cleveland Browns,11,SOLD,wilbur06648
 Dallas Cowboys,7.2,SOLD,timlam44111
-Denver Broncos,8,OPEN,
-Detroit Lions,7,OPEN,
-Green Bay Packers,5,OPEN,
-Houston Texans,5,OPEN,
+Denver Broncos,6,SOLD,cedarscardboard
+Detroit Lions,4,SOLD,itsmrpurp
+Green Bay Packers,3,SOLD,itsmrpurp
+Houston Texans,3,SOLD,funkyfresh206
 Indianapolis Colts,4,SOLD,itsmrpurp
-Jacksonville Jaguars,7,OPEN,
-Kansas City Chiefs,11,OPEN,
-Los Angeles Chargers,5,OPEN,
-Los Angeles Rams,9,OPEN,
-Miami Dolphins,5,OPEN,
-Minnesota Vikings,7,OPEN,
-New England Patriots,11,OPEN,
-New Orleans Saints,8,OPEN,
-New York Giants,9,OPEN,
-New York Jets,10,OPEN,
-Philadelphia Eagles,8,OPEN,
-Pittsburgh Steelers,9,OPEN,
+Jacksonville Jaguars,4,SOLD,andrewjsmith98
+Kansas City Chiefs,7.7,SOLD,itsmrpurp
+Los Angeles Chargers,3,SOLD,andrewjsmith98
+Los Angeles Rams,4,SOLD,itsmrpurp
+Miami Dolphins,4,SOLD,pak30
+Minnesota Vikings,4,SOLD,itsmrpurp
+New England Patriots,9,SOLD,pak30
+New Orleans Saints,3,SOLD,andrewjsmith98
+New York Giants,6.3,SOLD,itsmrpurp
+New York Jets,6,SOLD,funkyfresh206
+Philadelphia Eagles,4,SOLD,andrewjsmith98
+Pittsburgh Steelers,7.5,SOLD,pak30
 San Francisco 49ers,10,SOLD,itsmrpurp
-Seattle Seahawks,6,OPEN,
-Tampa Bay Buccaneers,7,OPEN,
-Tennessee Titans,15,OPEN,
-Washington Commanders,8,OPEN,
+Seattle Seahawks,6,SOLD,funkyfresh206
+Tampa Bay Buccaneers,5.6,SOLD,pak30
+Tennessee Titans,12,SOLD,pak30
+Washington Commanders,4,SOLD,funkyfresh206

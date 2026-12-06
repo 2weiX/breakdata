@@ -1,29 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,100,OPEN,
-Atlanta Falcons,25,OPEN,
+Arizona Cardinals,67,SOLD,pc_nashville
+Atlanta Falcons,19,SOLD,joeyper45673
 Baltimore Ravens,38.5,SOLD,walterdun67817
 Carolina Panthers/Vikings,57,SOLD,chrismatt33
-Chicago Bears,85,OPEN,
 Cincinnati Bengals,70,SOLD,jimmyfenner
-Cleveland Browns,55,OPEN,
+Cleveland Browns,30,SOLD,yourboycle
 Dallas Cowboys,55,SOLD,rawcardaction
 Denver Broncos,40,SOLD,datboijon2
 Detroit Lions,55,SOLD,joeyper45673
 Green Bay Packers,50,SOLD,chrismatt33
 Houston Texans,25,SOLD,spt20091980
 Indianapolis Colts,40,SOLD,spt20091980
-Jacksonville Jaguars,40,OPEN,
-Kansas City Chiefs,85,OPEN,
+Jacksonville Jaguars,20,SOLD,chrismatt33
 Las Vegas Raiders,87.5,SOLD,walterdun67817
-Los Angeles Chargers,35,OPEN,
-Los Angeles Rams,85,OPEN,
-Miami Dolphins,30,OPEN,
+Los Angeles Chargers,20,SOLD,flyeaglesflybleedgreen
+Los Angeles Rams,60,SOLD,jimmyfenner
+Miami Dolphins,15,SOLD,stevensau35258
 New England Patriots,68,SOLD,wickedgood_11
-New Orleans Saints,55,OPEN,
+New Orleans Saints,45,SOLD,jeremytho60175
 New York Giants,40,SOLD,damionandrade619
-New York Jets,40,OPEN,
-Philadelphia Eagles,60,OPEN,
-Pittsburgh Steelers,40,OPEN,
+New York Jets,15,SOLD,flyeaglesflybleedgreen
+Philadelphia Eagles,48,SOLD,flyeaglesflybleedgreen
+Pittsburgh Steelers,19,SOLD,coachjfine
 San Francisco 49ers,85,SOLD,damionandrade619
 Seattle Seahawks,42.5,SOLD,digger316
 PC- Washington/Tennessee/Bills/Bucs,300,SOLD,pc_nashville
+Kansas City Chiefs/Bears,150,SOLD,joeyper45673

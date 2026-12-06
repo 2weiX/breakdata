@@ -1,0 +1,42 @@
+spot,price,state,buyer
+#1,60,SOLD,lickhitty
+Philadelphia Eagles,65,SOLD,lickhitty
+Cincinnati Bengals,70,SOLD,lickhitty
+Los Angeles Chargers,67,SOLD,terrifier1992
+Kansas City Chiefs,68,SOLD,lickhitty
+New England Patriots,68,SOLD,hodge_podge_
+#7,71,SOLD,lickhitty
+#8,68,SOLD,hodge_podge_
+Denver Broncos,69,SOLD,terrifier1992
+#10,73,SOLD,terrifier1992
+#11,74,SOLD,terrifier1992
+Detroit Lions,76,SOLD,taters45
+Jacksonville Jaguars,68,SOLD,taters45
+New York Giants,71,SOLD,taters45
+Pittsburgh Steelers,71,SOLD,slabcenter_
+San Francisco 49ers,68,SOLD,terrifier1992
+#17,71,SOLD,taters45
+#18,92,SOLD,terrifier1992
+Minnesota Vikings,84,SOLD,akeen1
+#20,67,SOLD,akeen1
+Dallas Cowboys,71,SOLD,jfrancis44
+#22,68,SOLD,slantbreaks
+Atlanta Falcons,76,SOLD,akeen1
+Cleveland Browns,84,SOLD,jfrancis44
+Seattle Seahawks,101,SOLD,slantbreaks
+#26,91,SOLD,jfrancis44
+Houston Texans,76,SOLD,akeen1
+Arizona Cardinals,62,SOLD,micruz
+Las Vegas Raiders,54,SOLD,micruz
+Baltimore Ravens,64,SOLD,micruz
+Chicago Bears,69,SOLD,micruz
+Buffalo Bills,56,SOLD,micruz
+Indianapolis Colts,63,SOLD,micruz
+Washington Commanders,63,SOLD,micruz
+Carolina Panthers,61,SOLD,micruz
+Miami Dolphins,68,SOLD,micruz
+"New Orleans Saints, Tampa Bay Buccaneers",78,SOLD,micruz
+"New York Jets, Tennessee Titans",78,SOLD,micruz
+Los Angeles Rams,108,SOLD,micruz
+Green Bay Packers,81,SOLD,micruz
+MISC,160,SOLD,micruz

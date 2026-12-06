@@ -1,36 +1,16 @@
 spot,price,state,buyer
-Arizona Cardinals,22,OPEN,
-Atlanta Falcons,13,OPEN,
-Baltimore Ravens,14,OPEN,
-Carolina Panthers,12,OPEN,
 Chicago Bears,15,SOLD,chieftain79
 Cincinnati Bengals,9.6,SOLD,chibears797
-Cleveland Browns,10,OPEN,
 Dallas Cowboys,21.6,SOLD,ericmcg121165
-Denver Broncos,18,OPEN,
 Detroit Lions,15,SOLD,ericmcg121165
-Houston Texans,9,OPEN,
-Indianapolis Colts,12,OPEN,
-Jacksonville Jaguars,11,OPEN,
-Kansas City Chiefs,12,OPEN,
+Jacksonville Jaguars,11,SOLD,tywana1971
 Las Vegas Raiders,19,SOLD,chieftain79
-Los Angeles Chargers,12,OPEN,
-Los Angeles Rams,17,OPEN,
-Miami Dolphins,12,OPEN,
-Minnesota Vikings,16,OPEN,
-New England Patriots,20,OPEN,
-New Orleans Saints,15,OPEN,
+New England Patriots,16,SOLD,ericmcg121165
 New York Giants,13,SOLD,eter15
-New York Jets,9,OPEN,
-Philadelphia Eagles,12,OPEN,
-Pittsburgh Steelers,18,OPEN,
 San Francisco 49ers,12.8,SOLD,cardcamp
-Seattle Seahawks,9,OPEN,
-Tampa Bay Buccaneers,9,OPEN,
-Tennessee Titans,12,OPEN,
 Washington Commanders,10.4,SOLD,chibears797
 SEC,22,SOLD,ericmcg121165
-ACC,13,OPEN,
+ACC,11,SOLD,ericmcg121165
 BIG 12,11,SOLD,ericmcg121165
 INDEPENDENT & ALL OTHERS,8.8,SOLD,cardcamp
 BIG 10 + PACKERS + BILLS,50,SOLD,eter15

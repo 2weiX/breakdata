@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,48,SOLD,kingnothing_84
+Atlanta Falcons,32,SOLD,henry73
+Baltimore Ravens,150,SOLD,antanavich67
+Buffalo Bills,89,SOLD,ezmonkee012
+Carolina Panthers,29,SOLD,antanavich67
+Chicago Bears,100,SOLD,kingnothing_84
+Cincinnati Bengals,106,SOLD,antanavich67
+Cleveland Browns,93,SOLD,ct2083
+Dallas Cowboys,126,SOLD,ct2083
+Denver Broncos,94,SOLD,rpadron15
+Detroit Lions,101,SOLD,ezmonkee012
+Green Bay Packers,77,SOLD,mattman07783
+Houston Texans,63,SOLD,prosciutto_
+Indianapolis Colts,17,SOLD,mattman07783
+Jacksonville Jaguars,36,SOLD,kingnothing_84
+Kansas City Chiefs,78,SOLD,rpadron15
+Las Vegas Raiders,38,SOLD,henry73
+Los Angeles Chargers,115,SOLD,rpadron15
+Los Angeles Rams,91,SOLD,ezmonkee012
+Miami Dolphins,16,SOLD,buzzman3222
+Minnesota Vikings,98,SOLD,jdlevy2
+New England Patriots,84,SOLD,calmer_than_you_are
+New Orleans Saints,47,SOLD,prosciutto_
+New York Giants,175,SOLD,coupmedaddy
+New York Jets,18,SOLD,buzzman3222
+Philadelphia Eagles,97,SOLD,slantbreaks
+Pittsburgh Steelers,105,SOLD,antanavich67
+San Francisco 49ers,90,SOLD,mattman07783
+Seattle Seahawks,40,SOLD,mattman07783
+Tampa Bay Buccaneers,96,SOLD,antanavich67
+Tennessee Titans,30,SOLD,henry73
+Washington Commanders,102,SOLD,rpadron15
+MISC,64,SOLD,ezmonkee012
+#1,104,SOLD,ct2083
+#3,110,SOLD,antanavich67
+#7,108,SOLD,antanavich67
+#12,117,SOLD,ct2083
+#17,96,SOLD,mattman07783
+#19,92,SOLD,calmer_than_you_are
+#20,96,SOLD,mattman07783

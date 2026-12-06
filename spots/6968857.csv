@@ -3,7 +3,6 @@ spot,price,state,buyer
 #2,112,SOLD,ellbeau
 Los Angeles Rams,108,SOLD,nholland164
 New England Patriots,105,SOLD,nholland164
-#5,110,SOLD,nholland164
 #6,110,SOLD,nholland164
 #7,105,SOLD,wisdomrips
 Kansas City Chiefs,105,SOLD,nholland164
@@ -25,5 +24,23 @@ Baltimore Ravens,71,SOLD,jordanwong_20
 New York Giants,81,SOLD,patoc15119
 Cincinnati Bengals,60,SOLD,kevinpetersen4
 Tampa Bay Buccaneers,47,SOLD,kevinpetersen4
-#27,44,SOLD,kevinpetersen4
-#28,1,OPEN,
+New Orleans Saints,110,SOLD,nholland164
+Detroit Lions,44,SOLD,kevinpetersen4
+Las Vegas Raiders,81,SOLD,laitha63762
+Green Bay Packers,53.2,SOLD,alamo3310
+Tennessee Titans,42,SOLD,gopackgo2025
+Washington Commanders,44,SOLD,gopackgo2025
+#32,42,SOLD,patoc15119
+Los Angeles Chargers,48,SOLD,patoc15119
+#34,44,SOLD,kevinpetersen4
+Seattle Seahawks,36,SOLD,troyt167
+Philadelphia Eagles,33,SOLD,troyt167
+Arizona Cardinals,36,SOLD,andrewrot21112
+Carolina Panthers,50,SOLD,ericrad19027
+#39,51,SOLD,nholland164
+Miami Dolphins,57,SOLD,nholland164
+New York Jets,61,SOLD,patoc15119
+Houston Texans,60,SOLD,ericrad19027
+Cleveland Browns,67,SOLD,patoc15119
+Buffalo Bills,101,SOLD,sushipackss
+"Indianapolis Colts, Jacksonville Jaguars",28,SOLD,andrewrot21112

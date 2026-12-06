@@ -2,48 +2,55 @@ spot,price,state,buyer
 San Francisco 49ers,170,SOLD,scootdodoubleg
 GOAT,140,SOLD,scootdodoubleg
 GOAT,165,SOLD,scootdodoubleg
-#4,160,SOLD,scootdodoubleg
 GOAT,165,SOLD,scootdodoubleg
 Buffalo Bills,123.25,SOLD,01chief
 Denver Broncos,80,SOLD,tylerwing33346
 Los Angeles Rams,116,SOLD,scootdodoubleg
 Chicago Bears,145,SOLD,therealjoshlew
 New England Patriots,15,SOLD,calmer_than_you_are
-#11,125,SOLD,ccline301
-#12,130,SOLD,ccline301
 Minnesota Vikings,130,SOLD,ccline301
-#14,127,SOLD,scootdodoubleg
 New York Giants,110,SOLD,tylerwing33346
 Los Angeles Chargers,131,SOLD,tylerwing33346
 Pittsburgh Steelers,120,SOLD,ccline301
-#18,115,SOLD,tylerwing33346
 Detroit Lions,121,SOLD,scootdodoubleg
 Green Bay Packers,121,SOLD,scootdodoubleg
 Kansas City Chiefs,125,SOLD,scootdodoubleg
 Jacksonville Jaguars,71,SOLD,jasonwhi48753
 Las Vegas Raiders,65,SOLD,jasonwhi48753
-#24,86,SOLD,jasonwhi48753
-#25,115,SOLD,ccline301
 Houston Texans,137,SOLD,ccline301
-#27,135,SOLD,jasonwhi48753
-#28,100,SOLD,scootdodoubleg
-#29,120,SOLD,jasonwhi48753
 #30,103,SOLD,ccline301
 Baltimore Ravens,123,SOLD,scootdodoubleg
-#32,115,SOLD,jasonwhi48753
-#33,0,SOLD,calmer_than_you_are
 Cincinnati Bengals,21,SOLD,calmer_than_you_are
-#35,112,SOLD,jasonwhi48753
 Tampa Bay Buccaneers,90,SOLD,01chief
 MISC,99,SOLD,scootdodoubleg
-#38,87,SOLD,taters45
 Cleveland Browns,102,SOLD,taters45
 Philadelphia Eagles,103,SOLD,therealjoshlew
 Seattle Seahawks,111,SOLD,weijulia09976
-#42,131,SOLD,weijulia09976
-#43,106,SOLD,therealjoshlew
 Carolina Panthers,119,SOLD,therealjoshlew
 Indianapolis Colts,116,SOLD,therealjoshlew
-#46,120,SOLD,therealjoshlew
 GOAT,140,SOLD,weijulia09976
-#48,1,OPEN,
+T,160,SOLD,scootdodoubleg
+T,125,SOLD,ccline301
+T,130,SOLD,ccline301
+T,127,SOLD,scootdodoubleg
+T,115,SOLD,tylerwing33346
+T,86,SOLD,jasonwhi48753
+T,115,SOLD,ccline301
+T,135,SOLD,jasonwhi48753
+T,100,SOLD,scootdodoubleg
+T,120,SOLD,jasonwhi48753
+T,115,SOLD,jasonwhi48753
+T,0,SOLD,calmer_than_you_are
+T,112,SOLD,jasonwhi48753
+T,87,SOLD,taters45
+T,131,SOLD,weijulia09976
+T,106,SOLD,therealjoshlew
+T,120,SOLD,therealjoshlew
+New Orleans Saints,38,SOLD,therealjoshlew
+Arizona Cardinals,50,SOLD,therealjoshlew
+New York Jets,54,SOLD,therealjoshlew
+Atlanta Falcons,60,SOLD,therealjoshlew
+Tennessee Titans,83,SOLD,therealjoshlew
+Washington Commanders,107,SOLD,breakinbacon
+Miami Dolphins,131,SOLD,breakinbacon
+Dallas Cowboys,259,SOLD,breakinbacon

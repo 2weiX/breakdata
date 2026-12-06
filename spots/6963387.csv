@@ -1,19 +1,11 @@
 spot,price,state,buyer
-Arizona Cardinals,60,OPEN,
-Baltimore Ravens,40,OPEN,
-Carolina Panthers,30,OPEN,
-Cleveland Browns,55,OPEN,
+Baltimore Ravens,18,SOLD,kyje9993
+Carolina Panthers,18,SOLD,brianhobbylocker
 Detroit Lions,39,SOLD,chefspartacus
 Houston Texans,12,SOLD,chefspartacus
-Indianapolis Colts,45,OPEN,
 Las Vegas Raiders,100,SOLD,kyje9993
-Los Angeles Chargers,30,OPEN,
 Los Angeles Rams,36,SOLD,kyje9993
 Miami Dolphins,24,SOLD,jeremy26323
-New England Patriots,60,OPEN,
-New Orleans Saints,40,OPEN,
-Tampa Bay Buccaneers,60,OPEN,
+Tampa Bay Buccaneers,38,SOLD,kyje9993
 Washington Commanders,32,SOLD,kyje9993
-SEC Teams M-Z,100,OPEN,
-BIG 10 Teams M-Z,50,OPEN,
-ALL Other Conference Teams M-Z,70,OPEN,
+SEC Teams M-Z,75,SOLD,froncey7

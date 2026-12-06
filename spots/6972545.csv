@@ -1,33 +1,8 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Carolina Panthers,1,SOLD,billielalag
+Kansas City Chiefs,7,SOLD,billielalag
+Los Angeles Chargers,1,SOLD,billielalag
+"Arizona Cardinals, Chicago Bears, Cincinnati Bengals, Detroit Lions, Minnesota Vikings, New England Patriots, Pittsburgh Steelers",68,SOLD,direcards
+"Cleveland Browns, Dallas Cowboys, Houston Texans, Miami Dolphins, Seattle Seahawks, Tampa Bay Buccaneers, Tennessee Titans, Washington Commanders",51,SOLD,direcards
+"Buffalo Bills, Denver Broncos, Green Bay Packers, Indianapolis Colts, Jacksonville Jaguars, Los Angeles Rams, New Orleans Saints",50,SOLD,billielalag
+"Atlanta Falcons, Baltimore Ravens, Las Vegas Raiders, New York Giants, New York Jets, Philadelphia Eagles, San Francisco 49ers",65,SOLD,direcards

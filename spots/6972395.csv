@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Misc,,OPEN,
+Arizona Cardinals,7,SOLD,kvkasser
+Atlanta Falcons,6,SOLD,oaklee10843
+Baltimore Ravens,98,SOLD,oaklee10843
+Buffalo Bills,132,SOLD,pruffolo
+Carolina Panthers,63,SOLD,ezmonkee012
+Chicago Bears,136,SOLD,ezmonkee012
+Cincinnati Bengals,140,SOLD,6capper
+Cleveland Browns,136,SOLD,oaklee10843
+Dallas Cowboys,132,SOLD,ezmonkee012
+Denver Broncos,120,SOLD,chranch1437
+Detroit Lions,121,SOLD,bigrips420
+Green Bay Packers,125,SOLD,chranch1437
+Houston Texans,15,SOLD,hprenti6
+Indianapolis Colts,55,SOLD,centralhitstation
+Jacksonville Jaguars,1,SOLD,oaklee10843
+Kansas City Chiefs,106,SOLD,masonriver
+Las Vegas Raiders,3,SOLD,hprenti6
+Los Angeles Chargers,121,SOLD,ezmonkee012
+Los Angeles Rams,115,SOLD,chranch1437
+Miami Dolphins,120,SOLD,oaklee10843
+Minnesota Vikings,135,SOLD,chranch1437
+New England Patriots,160,SOLD,6capper
+New Orleans Saints,4,SOLD,kvkasser
+New York Giants,88,SOLD,qm17
+New York Jets,13,SOLD,kvkasser
+Philadelphia Eagles,91,SOLD,masonriver
+Pittsburgh Steelers,101,SOLD,oaklee10843
+San Francisco 49ers,130,SOLD,chranch1437
+Seattle Seahawks,21,SOLD,bagelscards2
+Tampa Bay Buccaneers,86,SOLD,rebecca_bienski
+Tennessee Titans,140,SOLD,6capper
+Washington Commanders,130,SOLD,ezmonkee012
+Misc,125,SOLD,oaklee10843
+#5,120,SOLD,masonriver
+#10,125,SOLD,oaklee10843
+#11,139,SOLD,chranch1437
+#14,140,SOLD,6capper
+#21,136,SOLD,chranch1437
+#22,131,SOLD,ezmonkee012
+#25,135,SOLD,ezmonkee012
+#27,136,SOLD,ezmonkee012
+#28,97,SOLD,oaklee10843
