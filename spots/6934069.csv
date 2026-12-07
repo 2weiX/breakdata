@@ -4,17 +4,14 @@ Atlanta Falcons,4,OPEN,
 Baltimore Ravens,4,OPEN,
 Buffalo Bills,4,SOLD,bjenkins3891
 Carolina Panthers,4,OPEN,
-Chicago Bears,4,OPEN,
 Cincinnati Bengals,4,SOLD,howardmcg
 Cleveland Browns,4,OPEN,
-Dallas Cowboys,4,OPEN,
 Denver Broncos,4,OPEN,
 Detroit Lions,4,OPEN,
 Green Bay Packers,4,OPEN,
 Houston Texans,4,OPEN,
 Indianapolis Colts,4,OPEN,
 Jacksonville Jaguars,4,OPEN,
-Kansas City Chiefs,4,OPEN,
 Las Vegas Raiders,5,SOLD,bmoreandbeyond
 Los Angeles Chargers,4,OPEN,
 Los Angeles Rams,4,OPEN,
@@ -31,3 +28,6 @@ Seattle Seahawks,4,OPEN,
 Tampa Bay Buccaneers,4,OPEN,
 Tennessee Titans,4,OPEN,
 Washington Commanders,4,SOLD,howardmcg
+Chicago Bears,4,SOLD,howardmcg
+Dallas Cowboys,4,SOLD,howardmcg
+Kansas City Chiefs,4,SOLD,howardmcg

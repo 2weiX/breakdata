@@ -1,0 +1,13 @@
+spot,price,state,buyer
+Cincinnati Bengals,23,SOLD,meatpristera
+Dallas Cowboys,24,SOLD,napaye
+New York Jets,32,SOLD,napaye
+Cleveland Browns,10,SOLD,meatpristera
+Green Bay Packers,37,SOLD,napaye
+Arizona Cardinals,34,SOLD,vitamindave
+Tampa Bay Buccaneers,31,SOLD,napaye
+"New York Giants, Tennessee Titans",43,SOLD,napaye
+Jacksonville Jaguars,6,SOLD,vitamindave
+New England Patriots,57,SOLD,vitamindave
+San Francisco 49ers,44,SOLD,meatpristera
+#12,1,OPEN,
