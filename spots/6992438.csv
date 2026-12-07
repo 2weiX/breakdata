@@ -1,33 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Las Vegas Raiders,14,SOLD,jovadeals
+San Francisco 49ers,22,SOLD,jovadeals
+New York Jets,20,SOLD,akbigben81
+Cleveland Browns,20,SOLD,akbigben81
+Green Bay Packers,26,SOLD,jovadeals
+Buffalo Bills,18,SOLD,akbigben81
+Carolina Panthers,30,SOLD,svaycollection
+Miami Dolphins,17,SOLD,akbigben81
+Los Angeles Chargers,20,SOLD,jovadeals
+Los Angeles Rams,23,SOLD,akbigben81
+New York Giants,20,SOLD,shmolby47
+Baltimore Ravens,19,SOLD,akbigben81
+Denver Broncos,16,SOLD,shmolby47
+Tampa Bay Buccaneers,20,SOLD,ars07e
+New England Patriots,25,SOLD,akbigben81
+Dallas Cowboys,16,SOLD,jovadeals
+Minnesota Vikings,19,SOLD,ars07e
+Washington Commanders,17,SOLD,jovadeals
+Cincinnati Bengals,18,SOLD,svaycollection
+Chicago Bears,31,SOLD,svaycollection
+New Orleans Saints,16,SOLD,ars07e
+"Detroit Lions, Indianapolis Colts",16,SOLD,jmfw1
+Tennessee Titans,17,SOLD,jmfw1
+Arizona Cardinals,23,SOLD,jmfw1
+"Kansas City Chiefs, Philadelphia Eagles",32,SOLD,jmfw1
+Seattle Seahawks,20,SOLD,retroj17
+Pittsburgh Steelers,18,SOLD,jmfw1
+#28,17,SOLD,tntboys27
+Atlanta Falcons,17,SOLD,jovadeals
+Jacksonville Jaguars,16,SOLD,ars07e
+Houston Texans,27,SOLD,jmfw1

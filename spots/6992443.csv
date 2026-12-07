@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+"Chicago Bears, Pittsburgh Steelers",23,SOLD,justinmcc96393
+Washington Commanders,26,SOLD,justinmcc96393
+Los Angeles Chargers,5,SOLD,justinmcc96393
+Carolina Panthers,26,SOLD,justinmcc96393
+New York Jets,40,SOLD,justinmcc96393
+Denver Broncos,37,SOLD,justinmcc96393
+Jacksonville Jaguars,38,SOLD,justinmcc96393
+"Baltimore Ravens, Miami Dolphins",65,SOLD,justinmcc96393
+Houston Texans,31,SOLD,justinmcc96393
+"Dallas Cowboys, New England Patriots",50,SOLD,plumberfranky1
+Kansas City Chiefs,31,SOLD,justinmcc96393
+Los Angeles Rams,22,SOLD,justinmcc96393
+Philadelphia Eagles,1,SOLD,justinmcc96393
+Green Bay Packers,27,SOLD,justinmcc96393
+Seattle Seahawks,27,SOLD,justinmcc96393
+Minnesota Vikings,25,SOLD,jacksal44806
+Tennessee Titans,8,SOLD,jbayless23
+San Francisco 49ers,26,SOLD,bradysgear
+Atlanta Falcons,14,SOLD,jbayless23
+Cincinnati Bengals,24,SOLD,justinmcc96393
+Tampa Bay Buccaneers,18,SOLD,jbayless23
+Las Vegas Raiders,20,SOLD,jbayless23
+Detroit Lions,21,SOLD,tx22
+New York Giants,23,SOLD,justinmcc96393
+Buffalo Bills,31,SOLD,justinmcc96393
+Indianapolis Colts,23,SOLD,justinmcc96393
+New Orleans Saints,34,SOLD,justinmcc96393
+"Arizona Cardinals, Cleveland Browns",61,SOLD,justinmcc96393
+#29,1,OPEN,
