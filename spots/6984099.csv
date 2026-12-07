@@ -1,9 +1,10 @@
 spot,price,state,buyer
-AFC North,10,OPEN,
 AFC East,10,OPEN,
 AFC West,7.5,SOLD,brianlin51276
-AFC South,10,OPEN,
-NFC North,10,OPEN,
 NFC East,14,SOLD,brianlin51276
 NFC West,10,OPEN,
-NFC South,10,OPEN,
+AFC North- No Browns,7,OPEN,
+AFC South-No Titans,7,OPEN,
+NFC North-No Lions,7,OPEN,
+NFC South-No Panthers,7,OPEN,
+Brianlin51276,8,SOLD,brianlin51276
