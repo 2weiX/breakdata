@@ -1,6 +1,7 @@
 spot,price,state,buyer
 Arizona Cardinals,70,OPEN,
 Baltimore Ravens,20,OPEN,
+Chicago Bears,24,SOLD,gronk_bradyconnect
 Denver Broncos,30,OPEN,
 Detroit Lions,15,OPEN,
 Green Bay Packers,11,SOLD,joesanchez55
@@ -17,4 +18,3 @@ New York Jets,25,OPEN,
 Seattle Seahawks,25,OPEN,
 Tampa Bay Buccaneers,25,OPEN,
 Washington Commanders,25,OPEN,
-Chicago Bears,24,SOLD,gronk_bradyconnect
