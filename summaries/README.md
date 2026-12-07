@@ -1,6 +1,6 @@
 # summaries/ — generated aggregates over breaks.csv + spots/
 
-Generated 2026-12-07T22:00:04+00:00Z by `tools/summaries.py` (deterministic, no LLM).
+Generated 2026-12-07T22:30:03+00:00Z by `tools/summaries.py` (deterministic, no LLM).
 Regenerate after every watch run; do not hand-edit.
 
 **Why this exists:** an agent pricing a break cannot read 21k rows, and sampling the raw
