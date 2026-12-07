@@ -276,38 +276,38 @@ Holiday,Seattle Seahawks,4,4,8.4,18.6,23.0,26.0,32.0,21.6,2,4,2026-11-13
 Holiday,Tampa Bay Buccaneers,3,3,6.4,10.2,14.0,15.0,16.0,12.1,1,3,2026-11-13
 Holiday,Tennessee Titans,4,4,8.0,11.0,14.0,16.2,17.0,13.2,2,4,2026-11-13
 Holiday,Washington Commanders,4,4,6.5,9.1,11.0,13.2,17.0,11.4,2,4,2026-11-13
-Inception,Arizona Cardinals,52,52,16.0,21.8,25.5,40.5,499.0,46.0,50,51,2026-12-02
-Inception,Atlanta Falcons,52,52,4.0,6.0,7.0,11.0,92.0,12.2,50,51,2026-12-02
-Inception,Baltimore Ravens,53,53,6.0,10.0,12.8,20.0,179.0,23.7,51,52,2026-12-02
-Inception,Buffalo Bills,51,51,14.0,18.0,23.0,30.5,349.0,38.6,49,50,2026-12-02
-Inception,Carolina Panthers,53,53,3.0,7.0,9.0,20.0,129.0,18.5,51,52,2026-12-02
-Inception,Chicago Bears,52,52,5.0,19.0,21.5,31.9,419.0,41.0,50,51,2026-12-02
-Inception,Cincinnati Bengals,53,53,3.0,6.0,7.0,11.0,89.1,12.8,51,52,2026-12-02
-Inception,Cleveland Browns,52,52,11.0,14.0,18.0,27.3,359.0,33.4,50,51,2026-12-02
-Inception,Dallas Cowboys,51,51,6.0,11.0,14.0,20.0,149.0,23.5,49,50,2026-11-27
-Inception,Denver Broncos,52,52,6.0,12.0,14.0,27.4,229.0,29.0,50,51,2026-12-02
-Inception,Detroit Lions,51,51,4.0,7.0,9.0,15.5,129.0,16.5,50,50,2026-12-02
-Inception,Green Bay Packers,51,51,5.0,7.0,9.0,12.8,119.0,15.0,49,50,2026-11-27
-Inception,Houston Texans,52,52,3.0,5.0,6.0,10.8,99.0,11.8,50,51,2026-12-02
-Inception,Indianapolis Colts,51,51,5.0,7.0,9.0,18.4,129.0,17.6,49,50,2026-12-02
-Inception,Jacksonville Jaguars,52,52,1.0,4.8,6.0,8.2,89.1,11.0,50,51,2026-12-02
-Inception,Kansas City Chiefs,51,51,15.0,18.5,23.0,43.5,202.5,37.2,49,50,2026-11-27
-Inception,Las Vegas Raiders,53,53,30.0,45.0,54.0,92.0,999.0,90.1,51,52,2026-12-02
-Inception,Los Angeles Chargers,50,50,4.0,6.0,7.5,11.5,109.0,13.5,48,49,2026-11-27
-Inception,Los Angeles Rams,51,51,17.0,21.0,24.0,37.5,475.0,47.5,49,50,2026-12-02
-Inception,Miami Dolphins,51,51,4.0,8.0,10.0,17.4,169.0,21.1,49,50,2026-12-02
-Inception,Minnesota Vikings,52,52,4.0,7.0,9.0,18.0,99.0,16.9,50,51,2026-12-02
-Inception,New England Patriots,50,50,13.0,23.2,27.0,36.1,139.0,37.9,48,49,2026-11-27
-Inception,New Orleans Saints,52,52,10.0,14.0,16.5,32.1,319.0,31.4,50,51,2026-12-02
-Inception,New York Giants,50,50,13.0,20.0,23.5,34.1,100.0,33.1,48,49,2026-11-27
-Inception,New York Jets,52,52,10.0,17.8,19.5,27.4,299.0,34.1,50,51,2026-12-02
-Inception,Philadelphia Eagles,50,50,9.0,16.2,19.0,34.8,379.0,36.2,48,49,2026-12-02
-Inception,Pittsburgh Steelers,51,51,9.0,14.0,17.0,27.5,333.3,32.6,49,50,2026-12-02
-Inception,San Francisco 49ers,53,53,9.0,14.0,17.0,35.0,299.0,31.6,51,52,2026-12-02
-Inception,Seattle Seahawks,51,51,9.0,12.0,15.0,22.0,229.0,27.2,49,50,2026-12-02
-Inception,Tampa Bay Buccaneers,52,52,6.0,9.0,11.0,20.4,113.0,17.9,50,51,2026-11-27
-Inception,Tennessee Titans,51,51,9.0,16.0,20.0,34.4,409.0,37.3,49,50,2026-12-02
-Inception,Washington Commanders,51,51,8.0,10.5,13.5,25.0,275.0,28.3,49,50,2026-12-02
+Inception,Arizona Cardinals,52,52,16.0,21.8,25.5,40.5,499.0,46.0,46,51,2026-12-02
+Inception,Atlanta Falcons,52,52,4.0,6.0,7.0,11.0,92.0,12.2,46,51,2026-12-02
+Inception,Baltimore Ravens,53,53,6.0,10.0,12.8,20.0,179.0,23.7,47,52,2026-12-02
+Inception,Buffalo Bills,51,51,14.0,18.0,23.0,30.5,349.0,38.6,45,50,2026-12-02
+Inception,Carolina Panthers,53,53,3.0,7.0,9.0,20.0,129.0,18.5,47,52,2026-12-02
+Inception,Chicago Bears,52,52,5.0,19.0,21.5,31.9,419.0,41.0,46,51,2026-12-02
+Inception,Cincinnati Bengals,53,53,3.0,6.0,7.0,11.0,89.1,12.8,47,52,2026-12-02
+Inception,Cleveland Browns,52,52,11.0,14.0,18.0,27.3,359.0,33.4,46,51,2026-12-02
+Inception,Dallas Cowboys,51,51,6.0,11.0,14.0,20.0,149.0,23.5,45,50,2026-11-27
+Inception,Denver Broncos,52,52,6.0,12.0,14.0,27.4,229.0,29.0,46,51,2026-12-02
+Inception,Detroit Lions,51,51,4.0,7.0,9.0,15.5,129.0,16.5,46,50,2026-12-02
+Inception,Green Bay Packers,51,51,5.0,7.0,9.0,12.8,119.0,15.0,45,50,2026-11-27
+Inception,Houston Texans,52,52,3.0,5.0,6.0,10.8,99.0,11.8,46,51,2026-12-02
+Inception,Indianapolis Colts,51,51,5.0,7.0,9.0,18.4,129.0,17.6,46,50,2026-12-02
+Inception,Jacksonville Jaguars,52,52,1.0,4.8,6.0,8.2,89.1,11.0,46,51,2026-12-02
+Inception,Kansas City Chiefs,51,51,15.0,18.5,23.0,43.5,202.5,37.2,45,50,2026-11-27
+Inception,Las Vegas Raiders,53,53,30.0,45.0,54.0,92.0,999.0,90.1,47,52,2026-12-02
+Inception,Los Angeles Chargers,50,50,4.0,6.0,7.5,11.5,109.0,13.5,44,49,2026-11-27
+Inception,Los Angeles Rams,51,51,17.0,21.0,24.0,37.5,475.0,47.5,45,50,2026-12-02
+Inception,Miami Dolphins,51,51,4.0,8.0,10.0,17.4,169.0,21.1,45,50,2026-12-02
+Inception,Minnesota Vikings,52,52,4.0,7.0,9.0,18.0,99.0,16.9,46,51,2026-12-02
+Inception,New England Patriots,50,50,13.0,23.2,27.0,36.1,139.0,37.9,44,49,2026-11-27
+Inception,New Orleans Saints,52,52,10.0,14.0,16.5,32.1,319.0,31.4,46,51,2026-12-02
+Inception,New York Giants,50,50,13.0,20.0,23.5,34.1,100.0,33.1,44,49,2026-11-27
+Inception,New York Jets,52,52,10.0,17.8,19.5,27.4,299.0,34.1,46,51,2026-12-02
+Inception,Philadelphia Eagles,50,50,9.0,16.2,19.0,34.8,379.0,36.2,44,49,2026-12-02
+Inception,Pittsburgh Steelers,51,51,9.0,14.0,17.0,27.5,333.3,32.6,45,50,2026-12-02
+Inception,San Francisco 49ers,53,53,9.0,14.0,17.0,35.0,299.0,31.6,47,52,2026-12-02
+Inception,Seattle Seahawks,51,51,9.0,12.0,15.0,22.0,229.0,27.2,45,50,2026-12-02
+Inception,Tampa Bay Buccaneers,52,52,6.0,9.0,11.0,20.4,113.0,17.9,46,51,2026-11-27
+Inception,Tennessee Titans,51,51,9.0,16.0,20.0,34.4,409.0,37.3,45,50,2026-12-02
+Inception,Washington Commanders,51,51,8.0,10.5,13.5,25.0,275.0,28.3,45,50,2026-12-02
 Midnight,Arizona Cardinals,30,30,13.0,28.5,45.0,110.2,299.0,84.6,30,30,2026-12-04
 Midnight,Atlanta Falcons,29,29,5.0,8.0,12.0,27.0,160.0,28.3,29,29,2026-12-04
 Midnight,Baltimore Ravens,29,30,4.0,11.0,17.1,38.2,99.0,30.4,29,29,2026-12-04
