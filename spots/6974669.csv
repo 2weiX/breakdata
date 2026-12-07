@@ -1,32 +1,32 @@
 spot,price,state,buyer
 Arizona Cardinals,104,OPEN,
-Atlanta Falcons,36,OPEN,
-Baltimore Ravens,54,OPEN,
+Atlanta Falcons,20,SOLD,crabdad
+Baltimore Ravens,28,SOLD,crabdad
 Buffalo Bills,99,OPEN,
-Carolina Panthers,45,OPEN,
-Chicago Bears,99,OPEN,
-Cleveland Browns,68,OPEN,
-Dallas Cowboys,59,OPEN,
-Denver Broncos,79,OPEN,
-Detroit Lions,59,OPEN,
+Carolina Panthers,25,SOLD,crabdad
+Chicago Bears,36,SOLD,crabdad
+Cleveland Browns,40,SOLD,crabdad
+Dallas Cowboys,39,SOLD,crabdad
+Denver Broncos,45,SOLD,jarrenbar
+Detroit Lions,40,SOLD,crabdad
 Green Bay Packers,29,SOLD,crabdad
 Houston Texans,18,SOLD,crabdad
 Indianapolis Colts,25,SOLD,crabdad
-Jacksonville Jaguars,41,OPEN,
+Jacksonville Jaguars,27,SOLD,crabdad
 Kansas City Chiefs,135,OPEN,
 Las Vegas Raiders,209,OPEN,
-Los Angeles Chargers,39,OPEN,
+Los Angeles Chargers,22,SOLD,crabdad
 Los Angeles Rams,115,OPEN,
 Miami Dolphins,21,SOLD,crabdad
-Minnesota Vikings,39,OPEN,
+Minnesota Vikings,25,SOLD,crabdad
 New England Patriots,135,OPEN,
 New Orleans Saints,84,OPEN,
-New York Giants,84,OPEN,
+New York Giants,45,SOLD,crabdad
 New York Jets,69,SOLD,jfetts5
-Philadelphia Eagles,57,OPEN,
-Pittsburgh Steelers,44,OPEN,
-San Francisco 49ers,69,OPEN,
+Philadelphia Eagles,32,SOLD,crabdad
+Pittsburgh Steelers,23,SOLD,crabdad
+San Francisco 49ers,45,SOLD,smiley2189
 Seattle Seahawks,89,OPEN,
-Tampa Bay Buccaneers,75,OPEN,
-Tennessee Titans,75,OPEN,
+Tampa Bay Buccaneers,50,SOLD,jarrenbar
+Tennessee Titans,40,SOLD,jarrenbar
 Washington Commanders And Bengals ,75,SOLD,crabdad

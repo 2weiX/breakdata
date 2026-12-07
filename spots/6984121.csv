@@ -1,34 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-CHASER 8,,OPEN,
-Atlanta Falcons,,OPEN,
-CHASER 4,,OPEN,
-Carolina Panthers,,OPEN,
-CHASER 6,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-CHASER 2,,OPEN,
-Detroit Lions,,OPEN,
-Houston Texans,,OPEN,
-CHASER 9,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 3,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-CHASER 5,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 1,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-CHASER 7,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Tennessee Titans,,OPEN,
-CHASER 10,,OPEN,
+Detroit Lions,14,SOLD,jnguyen216
+CHASER 9,17,SOLD,stevecoe
+Tennessee Titans,15,SOLD,stevecoe
+Tampa Bay Buccaneers,12,SOLD,jnguyen216
+Philadelphia Eagles,17,SOLD,pricelesscardboard
+Carolina Panthers,17,SOLD,stevecoe
+#7,35,SOLD,heylookdad
+Los Angeles Rams,19,SOLD,raider_nation99
+Houston Texans,23,SOLD,warrewj
+Pittsburgh Steelers,21,SOLD,stevecoe
+San Francisco 49ers,23,SOLD,raider_nation99
+CHASER 7,23,SOLD,warrewj
+Indianapolis Colts,23,SOLD,jmjohnson15
+Kansas City Chiefs,21,SOLD,jmjohnson15
+CHASER 8,23,SOLD,jmjohnson15
+Miami Dolphins,18,SOLD,jmjohnson15
+CHASER 2,23,SOLD,jjprit0094
+Cincinnati Bengals,2,SOLD,dantheman1224
+Atlanta Falcons,26,SOLD,jjprit0094
+CHASER 10,28,SOLD,jmjohnson15
+New Orleans Saints,15,SOLD,jmjohnson15
+CHASER 3,22,SOLD,jmjohnson15
+CHASER 4,17,SOLD,chuckhern361
+#24,1,OPEN,

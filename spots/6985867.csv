@@ -1,53 +1,56 @@
 spot,price,state,buyer
-Arizona Cardinals (+ St. Louis Cardinals),,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts (+ Baltimore Colts),,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders (Oakland + LA Raiders),,OPEN,
-Los Angeles Chargers (San Diego Chargers),,OPEN,
-Los Angeles Rams (+ St. Louis Rams),,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans (+ Houston Oilers),,OPEN,
-Washington Commanders (Redskins),,OPEN,
-Oregon Ducks,,OPEN,
-Ohio State Buckeyes,,OPEN,
-Georgia + High School,,OPEN,
-Texas Longhorns,,OPEN,
-Notre Dame Fighting Irish,,OPEN,
-Michigan + Michigan State,,OPEN,
-LSU Tigers,,OPEN,
-Alabama + Arkansas,,OPEN,
-Indiana + Illinois,,OPEN,
-Ole Miss Rebels,,OPEN,
-Texas A&M + Texas Tech,,OPEN,
-USC + Washington,,OPEN,
-Clemson + Kentucky,,OPEN,
-Oklahoma + Kansas State,,OPEN,
-Penn State + Rutgers,,OPEN,
-Miami Hurricanes,,OPEN,
-Florida State + Missouri,,OPEN,
-South Carolina + Tennessee,,OPEN,
-Oklahoma State + SMU,,OPEN,
-Nebraska + Montana State,,OPEN,
-Houston Cougars + BYU,,OPEN,
-Stanford + Cal,,OPEN,
+Oklahoma State + SMU,5,SOLD,lovfreddie
+Indiana + Illinois,6,SOLD,lovfreddie
+New York Jets,8,SOLD,lovfreddie
+Florida State + Missouri,7,SOLD,lovfreddie
+Seattle Seahawks,7,SOLD,lovfreddie
+Indianapolis Colts (+ Baltimore Colts),8,SOLD,lovfreddie
+LSU Tigers,8,SOLD,lovfreddie
+Pittsburgh Steelers,8,SOLD,fairhair
+Green Bay Packers,8,SOLD,lovfreddie
+USC + Washington,7,SOLD,calikal310
+Tampa Bay Buccaneers,6,SOLD,fairhair
+Baltimore Ravens,8,SOLD,calikal310
+Oklahoma + Kansas State,9,SOLD,lovfreddie
+Alabama + Arkansas,8,SOLD,jaybee196
+Carolina Panthers,7,SOLD,fairhair
+Ole Miss Rebels,6,SOLD,jaybee196
+Las Vegas Raiders (Oakland + LA Raiders),6,SOLD,devincarp216
+Cleveland Browns,6,SOLD,jaybee196
+New Orleans Saints,6,SOLD,joshua20breaks
+New York Giants,7,SOLD,devincarp216
+Jacksonville Jaguars,6,SOLD,jaybee196
+Tennessee Titans (+ Houston Oilers),6,SOLD,devincarp216
+Miami Hurricanes,8,SOLD,lovfreddie
+Notre Dame Fighting Irish,6,SOLD,devincarp216
+Los Angeles Rams (+ St. Louis Rams),6,SOLD,calikal310
+Tradeback,3,SOLD,devincarp216
+New England Patriots,5,SOLD,devincarp216
+Michigan + Michigan State,6,SOLD,devincarp216
+Arizona Cardinals (+ St. Louis Cardinals),9,SOLD,lovfreddie
+San Francisco 49ers,6,SOLD,fairhair
+Detroit Lions,5,SOLD,devincarp216
+Philadelphia Eagles,6,SOLD,fairhair
+Minnesota Vikings,8,SOLD,lovfreddie
+Buffalo Bills,6,SOLD,calikal310
+Miami Dolphins,5,SOLD,calikal310
+Ohio State Buckeyes,10,SOLD,ganjibare
+Stanford + Cal,7,SOLD,connoreke
+Tradeback,5,SOLD,connoreke
+Texas Longhorns,7,SOLD,connoreke
+Atlanta Falcons,5,SOLD,fairhair
+Tradeback,7,SOLD,connoreke
+Oregon Ducks,6,SOLD,chrislee2026
+Houston Cougars + BYU,5,SOLD,chrislee2026
+Cincinnati Bengals,5,SOLD,fairhair
+Chicago Bears,5,SOLD,ganjibare
+Los Angeles Chargers (San Diego Chargers),7,SOLD,lovfreddie
+Houston Texans,7,SOLD,flogrownboss80
+Clemson + Kentucky,7,SOLD,chrislee2026
+Kansas City Chiefs,15,SOLD,flogrownboss80
+Penn State + Rutgers,4,SOLD,chrislee2026
+Georgia + High School,5,SOLD,flogrownboss80
+Washington Commanders (Redskins),4,SOLD,flogrownboss80
+Nebraska + Montana State,1,SOLD,mikesea71600
+Texas A&M + Texas Tech,9,SOLD,connoreke
+South Carolina + Tennessee,38,SOLD,flogrownboss80

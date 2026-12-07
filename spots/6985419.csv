@@ -1,13 +1,13 @@
 spot,price,state,buyer
 Patriots,1,SOLD,cbp360
 TRADE 6,1,SOLD,cbp360
-#3,1,SOLD,cbp360
+TRADE 11,1,SOLD,cbp360
 Big 12,5,SOLD,cbp360
-#5,11,SOLD,cbp360
-Steelers,11,SOLD,cbp360
+TRADE 26,11,SOLD,cbp360
+TRADE 31,11,SOLD,cbp360
 ACC,14,SOLD,cbp360
-Colts,15,SOLD,cbp360
-#9,16,SOLD,cbp360
+TRADE 28,15,SOLD,cbp360
+TRADE 27,16,SOLD,cbp360
 Bears,16,SOLD,cbp360
 Falcons,17,SOLD,cbp360
 Raiders,17,SOLD,cbp360
@@ -26,23 +26,50 @@ Cowboys,22,SOLD,cbp360
 TRADE 9,22,SOLD,cbp360
 Broncos,23,SOLD,cbp360
 Giants,22,SOLD,joejoe78703
-Ravens,26,SOLD,brandonbor13631
-#29,32,SOLD,cbp360
-#30,29,SOLD,brandonbor13631
-#31,22,SOLD,brandonbor13631
-#32,29,SOLD,brandonbor13631
-#33,23,SOLD,cbp360
-#34,23,SOLD,josegarza1911
-#35,22,SOLD,josegarza1911
-#36,23,SOLD,cbp360
-#37,24,SOLD,linman0181
+TRADE 29,26,SOLD,brandonbor13631
+TRADE 10,32,SOLD,cbp360
+TRADE 13,29,SOLD,brandonbor13631
+TRADE 14,22,SOLD,brandonbor13631
+TRADE 15,29,SOLD,brandonbor13631
+TRADE 16,23,SOLD,cbp360
+TRADE 17,23,SOLD,josegarza1911
+TRADE 18,22,SOLD,josegarza1911
+TRADE 19,23,SOLD,cbp360
+TRADE 20,24,SOLD,linman0181
 #38,24,SOLD,mikeper24435
 SEC,22,SOLD,josegarza1911
-#40,20,SOLD,linman0181
-#41,22,SOLD,cbp360
+TRADE 21,20,SOLD,linman0181
+TRADE 22,22,SOLD,cbp360
 Independents,21,SOLD,brandonbor13631
-#43,21,SOLD,brandonbor13631
+TRADE 23,21,SOLD,brandonbor13631
 Seahawks,20,SOLD,linman0181
 Cardinals,6,SOLD,brandonbor13631
-#46,19,SOLD,brandonbor13631
-#47,1,OPEN,
+TRADE 24,19,SOLD,brandonbor13631
+Eagles,17,SOLD,jt1313
+TRADE 12,15,SOLD,brandonbor13631
+TRADE 25,16,SOLD,brandonbor13631
+#50,18,SOLD,linman0181
+Lions,16,SOLD,cbp360
+TRADE 30,15,SOLD,crazyone34
+Ravens,16,SOLD,crazyone34
+Vikings,19,SOLD,brandonbor13631
+Big Ten,19,SOLD,cbp360
+TRADE 32,10,SOLD,jt1313
+Dolphins,10,SOLD,jt1313
+TRADE 33,1,SOLD,crazyone34
+Colts,7,SOLD,crazyone34
+Bengals,16,SOLD,warrewj
+Jets,13,SOLD,crazyone34
+Panthers,17,SOLD,rece_t6
+TRADE 34,3,SOLD,crazyone34
+Steelers,12,SOLD,crazyone34
+TRADE 35,13,SOLD,crazyone34
+Packers,11,SOLD,crazyone34
+Texans,8,SOLD,mr_stubz
+Bills,6,SOLD,mr_stubz
+Titans,1,SOLD,warrewj
+Browns,9,SOLD,rece_t6
+Chiefs,13,SOLD,rece_t6
+Buccaneers,6,SOLD,vaudonald
+Jaguars,7,SOLD,cbp360
+Chargers,6,SOLD,vaudonald

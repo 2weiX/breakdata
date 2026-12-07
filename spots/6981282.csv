@@ -2,7 +2,7 @@ spot,price,state,buyer
 Arizona Cardinals,70,OPEN,
 Atlanta Falcons,22,OPEN,
 Baltimore Ravens,32,OPEN,
-Buffalo Bills,75,OPEN,
+Buffalo Bills,60,SOLD,bulldogsports56
 Carolina Panthers,26,OPEN,
 Chicago Bears,80,OPEN,
 Cincinnati Bengals,35,SOLD,sreilly99
@@ -29,4 +29,4 @@ Pittsburgh Steelers,30,OPEN,
 San Francisco 49ers,55,SOLD,sreilly99
 Seattle Seahawks,48,OPEN,
 Tennessee Titans,30,SOLD,cardheadzjean
-Washington Commanders,28,OPEN,
+Washington Commanders,22.4,SOLD,bulldogsports56
