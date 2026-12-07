@@ -153,6 +153,38 @@ break_id,product,first_seen,seller,team,spots_sold,avg_sold_eur,title
 6987959,Midnight,2026-12-07,bargainhuntersbreaks3,Tampa Bay Buccaneers,1,261.0,BREAK #3041 PYT NFL Full Case - 2026 Topps Midnight Football NFL 8xHobby (12/06)
 6987959,Midnight,2026-12-07,bargainhuntersbreaks3,Tennessee Titans,1,179.0,BREAK #3041 PYT NFL Full Case - 2026 Topps Midnight Football NFL 8xHobby (12/06)
 6987959,Midnight,2026-12-07,bargainhuntersbreaks3,Washington Commanders,1,149.0,BREAK #3041 PYT NFL Full Case - 2026 Topps Midnight Football NFL 8xHobby (12/06)
+6990063,Heritage,2026-12-07,onkelmike,Arizona Cardinals,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Atlanta Falcons,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Baltimore Ravens,1,3.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Buffalo Bills,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Carolina Panthers,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Chicago Bears,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Cincinnati Bengals,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Cleveland Browns,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Dallas Cowboys,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Denver Broncos,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Detroit Lions,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Green Bay Packers,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Houston Texans,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Indianapolis Colts,1,1.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Jacksonville Jaguars,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Kansas City Chiefs,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Las Vegas Raiders,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Los Angeles Chargers,1,2.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Los Angeles Rams,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Miami Dolphins,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Minnesota Vikings,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,New England Patriots,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,New Orleans Saints,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,New York Giants,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,New York Jets,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Philadelphia Eagles,1,2.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Pittsburgh Steelers,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,San Francisco 49ers,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Seattle Seahawks,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Tampa Bay Buccaneers,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Tennessee Titans,1,4.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
+6990063,Heritage,2026-12-07,onkelmike,Washington Commanders,1,2.0,PYT - 3x 2026 TOPPS HERITAGE VALUE BOXEN
 6974942,Chrome,2026-12-06,bigmoneyhits,Arizona Cardinals,1,25.0,15 Box 2026 Topps Chrome PYT!
 6974942,Chrome,2026-12-06,bigmoneyhits,Atlanta Falcons,1,18.0,15 Box 2026 Topps Chrome PYT!
 6974942,Chrome,2026-12-06,bigmoneyhits,Baltimore Ravens,1,24.0,15 Box 2026 Topps Chrome PYT!
@@ -1967,35 +1999,3 @@ break_id,product,first_seen,seller,team,spots_sold,avg_sold_eur,title
 6883501,Chrome,2026-12-01,ozziebcollects,Detroit Lions,1,9.0,Break 2 - Topps Chrome Football
 6883501,Chrome,2026-12-01,ozziebcollects,Green Bay Packers,1,8.0,Break 2 - Topps Chrome Football
 6883501,Chrome,2026-12-01,ozziebcollects,Houston Texans,1,7.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Indianapolis Colts,1,7.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Jacksonville Jaguars,1,9.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Kansas City Chiefs,1,13.6,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Las Vegas Raiders,1,31.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Los Angeles Chargers,1,6.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Los Angeles Rams,1,11.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Miami Dolphins,1,6.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Minnesota Vikings,1,8.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,New England Patriots,1,12.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,New Orleans Saints,1,9.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,New York Giants,1,8.8,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,New York Jets,1,8.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Philadelphia Eagles,1,17.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Pittsburgh Steelers,1,7.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,San Francisco 49ers,1,19.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Seattle Seahawks,1,8.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Tampa Bay Buccaneers,1,6.0,Break 2 - Topps Chrome Football
-6883501,Chrome,2026-12-01,ozziebcollects,Tennessee Titans,1,9.0,Break 2 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Arizona Cardinals,1,14.4,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Atlanta Falcons,1,7.0,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Buffalo Bills,1,14.4,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Carolina Panthers,1,7.0,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Chicago Bears,1,27.0,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Dallas Cowboys,1,11.0,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Denver Broncos,1,7.0,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Detroit Lions,1,9.0,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Green Bay Packers,1,7.5,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Houston Texans,1,7.0,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Indianapolis Colts,1,7.0,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Jacksonville Jaguars,1,12.0,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Kansas City Chiefs,1,13.6,Break 1 - Topps Chrome Football
-6883499,Chrome,2026-12-01,ozziebcollects,Las Vegas Raiders,1,18.0,Break 1 - Topps Chrome Football
