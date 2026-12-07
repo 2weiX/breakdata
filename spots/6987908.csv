@@ -1,14 +1,50 @@
 spot,price,state,buyer
 Philadelphia Eagles,55,SOLD,bglenn1522
-#2,131,SOLD,wildcats2686
+T,131,SOLD,wildcats2686
 Kansas City Chiefs,135,SOLD,bglenn1522
-Baltimore Ravens,134,SOLD,wildcats2686
-New York Jets,115,SOLD,calmer_than_you_are
+T,134,SOLD,wildcats2686
+T,115,SOLD,calmer_than_you_are
 Minnesota Vikings,136,SOLD,calmer_than_you_are
-#7,132,SOLD,bglenn1522
+T,132,SOLD,bglenn1522
 Pittsburgh Steelers,126,SOLD,calmer_than_you_are
-#9,127,SOLD,caseyask
+T,127,SOLD,caseyask
 New England Patriots,130,SOLD,caseyask
 Cleveland Browns,136,SOLD,caseyask
 GOAT,131,SOLD,calmer_than_you_are
-#13,1,OPEN,
+Los Angeles Chargers,90,SOLD,bglenn1522
+Chicago Bears,89,SOLD,skunkycardemporium315
+GOAT,115,SOLD,wildcats2686
+Seattle Seahawks,88,SOLD,wildcats2686
+T,95,SOLD,wildcats2686
+Denver Broncos,86,SOLD,ccanan2323
+New York Giants,95,SOLD,ccanan2323
+T,95,SOLD,wildcats2686
+Los Angeles Rams,105,SOLD,joseperk
+Buffalo Bills,126,SOLD,joseperk
+T,128,SOLD,joseperk
+Washington Commanders,116,SOLD,wildcats2686
+Detroit Lions,91,SOLD,calmer_than_you_are
+Carolina Panthers,136,SOLD,caseyask
+GOAT,136,SOLD,caseyask
+T,53,SOLD,delidad3
+San Francisco 49ers,54.4,SOLD,jchizaaaaa
+GOAT,46,SOLD,delidad3
+MISC,36,SOLD,skunkycardemporium315
+T,37,SOLD,bglenn1522
+Jacksonville Jaguars,39,SOLD,bglenn1522
+Cincinnati Bengals,40,SOLD,tformation
+Tampa Bay Buccaneers,37,SOLD,calmer_than_you_are
+Green Bay Packers,41,SOLD,calmer_than_you_are
+T,38,SOLD,calmer_than_you_are
+New Orleans Saints,40,SOLD,calmer_than_you_are
+T,46,SOLD,calmer_than_you_are
+Baltimore Ravens,40,SOLD,2dcardz
+Houston Texans,38,SOLD,tformation
+Las Vegas Raiders,41,SOLD,calmer_than_you_are
+Atlanta Falcons,40,SOLD,calmer_than_you_are
+Indianapolis Colts,41,SOLD,jchizaaaaa
+Miami Dolphins,0,SOLD,tylerwing33346
+New York Jets,56,SOLD,tylerwing33346
+Arizona Cardinals,73,SOLD,tylerwing33346
+Tennessee Titans,91,SOLD,masonriver
+Dallas Cowboys,226,SOLD,mdubbbb

@@ -1,0 +1,23 @@
+spot,price,state,buyer
+"Chargers, Clippers, Dodgers",35,SOLD,dmgeist
+"Bears, Bulls, Cubs, Sky",30,SOLD,wooluk44255
+"49ers, Warriors, SFGiants, Valkaries",30,SOLD,devdawg86
+"Patriots, Celtics, Red Sox",30,SOLD,gumbo_no_okra
+"Bengals, Reds, Conn SUN",30,SOLD,devdawg86
+"Broncos, Nuggets, Rockies",30,SOLD,code_man
+"Vikings, Wolves, Twins, Lynx",30,SOLD,code_man
+"Cowboys, Mavericks, Rangers, Wings        
+        ",30,SOLD,code_man
+"Steelers, Spurs, Pirates",30,SOLD,code_man
+"Jaguars, Padres",30,SOLD,code_man
+"Packers, Bucks, Brewers",30,SOLD,code_man
+"Giants, Knicks, Yankees",30,SOLD,code_man
+"Buccaneers, Magic, Rays",30,SOLD,code_man
+"Browns, Cavs, Guardians",30,SOLD,conday24322
+"Rams, Lakers, Angels, Sparks",30,SOLD,code_man
+"Chiefs. Thunder, Royals",30,SOLD,conday24322
+"Lions, Pistons, Tigers",30,SOLD,code_man
+"Cardinals, Diamondbacks,Suns, Mercury",30,SOLD,code_man
+"Raiders, Jazz, Athletics, Aces",30,SOLD,conday24322
+"Seahawks, Trail Blazers, Mariners, Storm",15,SOLD,gumbo_no_okra
+#21,1,OPEN,

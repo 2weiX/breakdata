@@ -1,33 +1,33 @@
 spot,price,state,buyer
-"Arizona Cardinals, Arizona, Arizona State",65,OPEN,
-"Atlanta Falcons, Georgia, Georgia Tech",35,OPEN,
-"Baltimore Ravens, Maryland",35,OPEN,
-"Buffalo Bills, Rutgers, Syracuse",40,OPEN,
-"Carolina Panthers, South Carolina, North Carolina, Clemson, NC State, Wake Forest, Charlotte",40,OPEN,
-"Chicago Bears, Illinois, Purdue, Northwestern, Iowa",45,OPEN,
-"Cincinnati Bengals, Cincinnati, Kentucky, Louisville",40,OPEN,
-"Cleveland Browns, Ohio State",50,OPEN,
-"Dallas Cowboys, Texas A&M, TCU, Texas Tech",40,OPEN,
-"Denver Broncos, Colorado, BYU, Utah",40,OPEN,
-"Detroit Lions, Michigan State, Western Michigan, Boise State",35,OPEN,
-"Green Bay Packers, Wisconsin, Iowa State",35,OPEN,
-"Houston Texans, Texas, Texas State, Houston",45,OPEN,
-"Indianapolis Colts, Notre Dame, Indiana",40,OPEN,
-"Jacksonville Jaguars, Florida, Florida State",35,OPEN,
-"Kansas City Chiefs, Kansas, Missouri, Kansas State",40,OPEN,
-"Las Vegas Raiders, UNLV, Fresno State, Stanford",80,OPEN,
-"Los Angeles Chargers, USC, San Diego State",35,OPEN,
-"Los Angeles Rams, UCLA, California",65,OPEN,
-"Miami Dolphins, Miami, UCF",40,OPEN,
-"Minnesota Vikings, Minnesota, Wyoming ",30,OPEN,
-"New England Patriots, Michigan, UConn, Delaware, Boston College",50,OPEN,
-"New Orleans Saints, LSU, Louisiana, Ole Miss, Mississippi State",45,OPEN,
-"New York Giants, Alabama, Mississippi State",35,OPEN,
-"New York Jets, Oklahoma, Oklahoma State, Southern Miss, Tulsa",35,OPEN,
-"Philadelphia Eagles, Navy, Boston College, Marshall",40,OPEN,
-"Pittsburgh Steelers, Pittsburgh, Penn State, Nebraska",35,OPEN,
-"San Francisco 49ers, SMU, New Mexico, Oregon",40,OPEN,
-"Seattle Seahawks, Washington, Boise State, Arkansas",35,OPEN,
-"Tampa Bay Buccaneers, Auburn, Baylor",35,OPEN,
-"Tennessee Titans, Tennessee, Vanderbilt, Wake Forest, Appalachian State",65,OPEN,
-"Washington Commanders, Virginia, Virginia Tech, West Virginia",35,OPEN,
+"Arizona Cardinals, Arizona, Arizona State",45,SOLD,calcifer143
+"Atlanta Falcons, Georgia, Georgia Tech",9,SOLD,william53873
+"Baltimore Ravens, Maryland",21,SOLD,gregcardz65
+"Buffalo Bills, Rutgers, Syracuse",30,SOLD,calcifer143
+"Carolina Panthers, South Carolina, North Carolina, Clemson, NC State, Wake Forest, Charlotte",27,SOLD,william53873
+"Chicago Bears, Illinois, Purdue, Northwestern, Iowa",30,SOLD,dabear65
+"Cincinnati Bengals, Cincinnati, Kentucky, Louisville",30,SOLD,lorautt
+"Cleveland Browns, Ohio State",39,SOLD,calcifer143
+"Dallas Cowboys, Texas A&M, TCU, Texas Tech",30,SOLD,william53873
+"Denver Broncos, Colorado, BYU, Utah",30,SOLD,calcifer143
+"Detroit Lions, Michigan State, Western Michigan, Boise State",20,SOLD,william53873
+"Green Bay Packers, Wisconsin, Iowa State",18,SOLD,calcifer143
+"Houston Texans, Texas, Texas State, Houston",40,SOLD,william53873
+"Indianapolis Colts, Notre Dame, Indiana",40,SOLD,calcifer143
+"Jacksonville Jaguars, Florida, Florida State",25,SOLD,delmat1372
+"Kansas City Chiefs, Kansas, Missouri, Kansas State",30,SOLD,cindycline1958
+"Las Vegas Raiders, UNLV, Fresno State, Stanford",70,SOLD,gregcardz65
+"Los Angeles Chargers, USC, San Diego State",19,SOLD,william53873
+"Los Angeles Rams, UCLA, California",50,SOLD,william53873
+"Miami Dolphins, Miami, UCF",35,SOLD,delmat1372
+"Minnesota Vikings, Minnesota, Wyoming ",4,SOLD,ashtonmckz
+"New England Patriots, Michigan, UConn, Delaware, Boston College",40,SOLD,toddybear52
+"New Orleans Saints, LSU, Louisiana, Ole Miss, Mississippi State",36,SOLD,calcifer143
+"New York Giants, Alabama, Mississippi State",30,SOLD,william53873
+"New York Jets, Oklahoma, Oklahoma State, Southern Miss, Tulsa",31,SOLD,william53873
+"Philadelphia Eagles, Navy, Boston College, Marshall",25,SOLD,austinm2002
+"Pittsburgh Steelers, Pittsburgh, Penn State, Nebraska",30,SOLD,william53873
+"San Francisco 49ers, SMU, New Mexico, Oregon",40,SOLD,boersmontana
+"Seattle Seahawks, Washington, Arkansas",20,SOLD,william53873
+"Tampa Bay Buccaneers, Auburn, Baylor",25.2,SOLD,delmat1372
+"Tennessee Titans, Tennessee, Vanderbilt, Appalachian State",45.5,SOLD,lorautt
+"Washington Commanders, Virginia, Virginia Tech, West Virginia",20,SOLD,calcifer143

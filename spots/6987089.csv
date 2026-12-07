@@ -1,36 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons*,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos*,,OPEN,
-Detroit Lions*,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans*,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars*,,OPEN,
-Kansas City Chiefs*,,OPEN,
-Las Vegas Raiders*,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins*,,OPEN,
-Minnesota Vikings*,,OPEN,
-New England Patriots*,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers*,,OPEN,
-Tennessee Titans*,,OPEN,
-Washington Commanders*,,OPEN,
-GOLD HIT!,,OPEN,
-GOLD HIT!,,OPEN,
-GOLD HIT!,,OPEN,
+#1,16,SOLD,travis_pontes
+New England Patriots*,19,SOLD,travis_pontes
+Detroit Lions*,17,SOLD,smwdna
+Denver Broncos*,11,SOLD,unitedismysecondcheck
+#5,15,SOLD,smwdna
+Tampa Bay Buccaneers*,14,SOLD,smwdna
+Pittsburgh Steelers,12,SOLD,letsgetthis23
+GOLD HIT!,19,SOLD,letsgetthis23
+Tennessee Titans*,16,SOLD,letsgetthis23
+Indianapolis Colts,20,SOLD,camcav
+GOLD HIT!,19,SOLD,smwdna
+GOLD HIT!,19,SOLD,letsgetthis23
+Seattle Seahawks,15,SOLD,letsgetthis23
+#14,22,SOLD,markhes28942
+Houston Texans*,23,SOLD,letsgetthis23
+#16,16,SOLD,smwdna
+#17,14,SOLD,unitedismysecondcheck
+Cincinnati Bengals,12,SOLD,wabs99
+#19,15,SOLD,smwdna
+Las Vegas Raiders*,16,SOLD,smwdna
+Carolina Panthers,17,SOLD,kenyon1977
+Miami Dolphins*,18,SOLD,markhes28942
+Green Bay Packers,17,SOLD,kenyon1977
+Los Angeles Chargers,21,SOLD,kenyon1977
+#25,20,SOLD,smwdna
+New York Giants,17,SOLD,wabs99
+Los Angeles Rams,17,SOLD,markhes28942
+Dallas Cowboys,19,SOLD,jrowell3
+New York Jets,17,SOLD,warrewj
+Philadelphia Eagles,18,SOLD,connorcon43638
+Kansas City Chiefs*,18,SOLD,markhes28942
+Atlanta Falcons*,17,SOLD,jrowell3
+Minnesota Vikings*,14,SOLD,warrewj
+Cleveland Browns,14,SOLD,wabs99
+Arizona Cardinals,16,SOLD,woodhe
+Washington Commanders*,14,SOLD,unitedismysecondcheck
+Chicago Bears,12,SOLD,warrewj
+Baltimore Ravens,12,SOLD,woodhe
+Buffalo Bills,11,SOLD,unitedismysecondcheck
+Jacksonville Jaguars*,11,SOLD,smwdna
+New Orleans Saints,3,SOLD,woodhe
+San Francisco 49ers,8,SOLD,wsucoug55
+MISC,16,SOLD,keelanjon
+NIL,8,SOLD,wabs99

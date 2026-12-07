@@ -1,33 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Indianapolis Colts,4,SOLD,jbmakesmestiff
+Carolina Panthers,4,SOLD,pprgadgets
+Green Bay Packers,4,SOLD,jbmakesmestiff
+Houston Texans,6,SOLD,jbmakesmestiff
+New Orleans Saints,5,SOLD,jbmakesmestiff
+Tennessee Titans,5,SOLD,jbmakesmestiff
+Tampa Bay Buccaneers,4,SOLD,amatti15
+New York Giants,5,SOLD,jbmakesmestiff
+New York Jets,5,SOLD,jbmakesmestiff
+Minnesota Vikings,3,SOLD,pprgadgets
+Arizona Cardinals,3,SOLD,amatti15
+Los Angeles Chargers,4,SOLD,jbmakesmestiff
+Los Angeles Rams,4,SOLD,jbmakesmestiff
+Detroit Lions,3,SOLD,pprgadgets
+Baltimore Ravens,3,SOLD,amatti15
+Kansas City Chiefs,5,SOLD,jbmakesmestiff
+New England Patriots,4,SOLD,jbmakesmestiff
+Miami Dolphins,2,SOLD,amatti15
+San Francisco 49ers,5,SOLD,kasey9k
+Cincinnati Bengals,6,SOLD,jocelynprohol
+Atlanta Falcons,7,SOLD,jbmakesmestiff
+"Dallas Cowboys, Seattle Seahawks",22,SOLD,miracles_cards
+"Cleveland Browns, Denver Broncos",22,SOLD,jocelynprohol
+"Chicago Bears, Philadelphia Eagles",22,SOLD,jbmakesmestiff
+"Buffalo Bills, Jacksonville Jaguars",25,SOLD,kasey9k
+"Las Vegas Raiders, Washington Commanders",27,SOLD,kasey9k
+Pittsburgh Steelers,6,SOLD,80w

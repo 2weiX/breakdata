@@ -1,34 +1,52 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+New England Patriots,1154,SOLD,cromags
+Buffalo Bills,1454,SOLD,jkirish1
+Los Angeles Rams,1193,SOLD,jkirish1
+Cleveland Browns,1770,SOLD,jkirish1
+Green Bay Packers,1635,SOLD,abcjesse123
+Minnesota Vikings,1675,SOLD,abcjesse123
+Dallas Cowboys,1650,SOLD,abcjesse123
+Pittsburgh Steelers,1730,SOLD,abcjesse123
+New York Giants,1840,SOLD,abcjesse123
+#10,1840,SOLD,jkirish1
+#11,1949,SOLD,jkirish1
+#12,1680,SOLD,abcjesse123
+#13,1769,SOLD,abcjesse123
+#14,1690,SOLD,santista187
+MISC,1670,SOLD,santista187
+#16,1770,SOLD,abcjesse123
+#17,1520,SOLD,abcjesse123
+Chicago Bears,1220,SOLD,abcjesse123
+Kansas City Chiefs,1275,SOLD,abcjesse123
+#20,873,SOLD,aljcollectz
+Denver Broncos,1500,SOLD,aljcollectz
+#22,1048,SOLD,miketigs54
+Baltimore Ravens,1595,SOLD,miketigs54
+#24,1570,SOLD,abcjesse123
+#25,0,SOLD,hamracollects
+#26,1105,SOLD,abcjesse123
+Cincinnati Bengals,825,SOLD,hamracollects
+#28,629,SOLD,hamracollects
+#29,580,SOLD,hamracollects
+San Francisco 49ers,430,SOLD,hamracollects
+#31,367,SOLD,hamracollects
+Tampa Bay Buccaneers,290,SOLD,hamracollects
+#33,300,SOLD,aljcollectz
+Seattle Seahawks,325,SOLD,aljcollectz
+#35,375,SOLD,aljcollectz
+#36,415,SOLD,donnelly845
+Los Angeles Chargers,405,SOLD,donnelly845
+Detroit Lions,140,SOLD,cjlew71996
+#39,151,SOLD,hamracollects
+Houston Texans,146,SOLD,hamracollects
+#41,221,SOLD,abcjesse123
+#42,261,SOLD,abcjesse123
+Philadelphia Eagles,200,SOLD,abcjesse123
+Jacksonville Jaguars,58,SOLD,jakewen11979
+Las Vegas Raiders,130,SOLD,rayrod82
+Washington Commanders,58,SOLD,cstoney27
+Carolina Panthers,36,SOLD,jakewen11979
+Atlanta Falcons,46,SOLD,masoncya
+Miami Dolphins,37,SOLD,retro_newbie27
+Tennessee Titans,47,SOLD,hitsonlyplease
+"Arizona Cardinals, Indianapolis Colts, New Orleans Saints, New York Jets",131,SOLD,jakewen11979

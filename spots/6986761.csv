@@ -1,11 +1,11 @@
 spot,price,state,buyer
-"Cal, Ohio State",24,SOLD,tigertoothcards
+"Cal, Indiana",24,SOLD,tigertoothcards
 Nebraska,20,SOLD,kragarrett29257
 West Virginia,24,SOLD,judahrising
 Ole Miss,32,SOLD,judahrising
 Mississippi State,24,SOLD,blondkorean
 Virginia Tech,26,SOLD,judahrising
-UCF,34,SOLD,clevelandisthecity
+Iowa,34,SOLD,clevelandisthecity
 Clemson,27,SOLD,judahrising
 Texas,23,SOLD,tigertoothcards
 Michigan,19,SOLD,judahrising
@@ -13,12 +13,12 @@ Notre Dame,19,SOLD,clevelandisthecity
 BYU,23,SOLD,kragarrett29257
 Kentucky,19,SOLD,blondkorean
 Illinois,27,SOLD,kragarrett29257
-Indiana,26,SOLD,judahrising
+Ohio State,26,SOLD,judahrising
 Syracuse,23,SOLD,tigertoothcards
 Wake Forest,20,SOLD,judahrising
 Auburn,10,SOLD,slowpokerush
 Michigan State,15,SOLD,blondkorean
-Marshall,16,SOLD,slowpokerush
+#20,16,SOLD,slowpokerush
 Oklahoma State,96,SOLD,rittdogjr
 Texas A&M,32,SOLD,rittdogjr
 Northwestern,36,SOLD,rittdogjr
@@ -39,4 +39,51 @@ SDSU,15,SOLD,keepelevated
 Wisconsin,17,SOLD,waugcards
 Oklahoma,23,SOLD,apolt936
 Washington,1,SOLD,waugcards
-#41,1,OPEN,
+Louisiana (ULL),14,SOLD,waugcards
+Tulsa,13,SOLD,lifterlucas
+#43,15,SOLD,greenjacketcards
+Louisville,15,SOLD,greenjacketcards
+Houston,14,SOLD,judahrising
+Alabama,13,SOLD,greenjacketcards
+Cincinnati,23,SOLD,slowpokerush
+NC State,14,SOLD,judahrising
+Penn State,12,SOLD,tigertoothcards
+Arkansas,28,SOLD,judahrising
+Minnesota,22,SOLD,greenjacketcards
+Baylor,18,SOLD,tigertoothcards
+Pitt,21,SOLD,judahrising
+SMU,8,SOLD,greenjacketcards
+Missouri,16,SOLD,yo1104
+Georgia,12,SOLD,judahrising
+Akron,15,SOLD,clevelandisthecity
+Maryland,16,SOLD,high_pursuits
+Iowa State,16,SOLD,trevorgeo
+USC,44,SOLD,tigertoothcards
+UCLA,24,SOLD,judahrising
+LSU Tigers,21,SOLD,jdmelli18
+FSU,14,SOLD,high_pursuits
+New Mexico,15,SOLD,jdmelli18
+#65,15,SOLD,jdmelli18
+#66,15,SOLD,lucky101723
+UCF,16,SOLD,lucky101723
+Arizona,16,SOLD,lucky101723
+TCU,16,SOLD,jdmelli18
+Stanford,20,SOLD,morrison08
+Florida,18,SOLD,jdmelli18
+Charlotte,9,SOLD,cameronp24
+UConn,13,SOLD,high_pursuits
+Texas Tech,12,SOLD,judahrising
+Arizona State,12,SOLD,tigertoothcards
+UNC,8,SOLD,high_pursuits
+UVA,6,SOLD,jdmelli18
+Rutgers,5,SOLD,high_pursuits
+Southern Miss,9,SOLD,judahrising
+App State,17,SOLD,judahrising
+Navy,13,SOLD,judahrising
+Georgia Tech,7,SOLD,high_pursuits
+Purdue,7,SOLD,rmlinn
+Kansas,6,SOLD,high_pursuits
+Delaware,5,SOLD,tigertoothcards
+Colorado,7,SOLD,tjbec77785
+Texas State,5,SOLD,jdmelli18
+"Fresno State, Marshall, UNLV, Western Michigan",8,SOLD,high_pursuits
