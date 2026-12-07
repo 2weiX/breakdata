@@ -1,34 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,110,SOLD,thatstupido99
+Atlanta Falcons,120,SOLD,andy5222
+Baltimore Ravens,120,SOLD,lickhitty
+Buffalo Bills,115,SOLD,zacheryhes02
+Carolina Panthers,110,SOLD,tracy2020
+Chicago Bears,115,SOLD,andersongagee
+Cincinnati Bengals,123,SOLD,tracy2020
+Cleveland Browns,110,SOLD,jason97732
+Dallas Cowboys,125,SOLD,andersongagee
+Denver Broncos,66,SOLD,jason97732
+Detroit Lions,120,SOLD,andy5222
+Green Bay Packers,120,SOLD,lickhitty
+Houston Texans,120,SOLD,tshroll
+Indianapolis Colts,62,SOLD,jason97732
+Jacksonville Jaguars,56,SOLD,tracy2020
+Kansas City Chiefs,116,SOLD,andersongagee
+Las Vegas Raiders,120,SOLD,andy5222
+Los Angeles Chargers,67,SOLD,thatstupido99
+Los Angeles Rams,120,SOLD,andersongagee
+Miami Dolphins,65,SOLD,dwood7714
+Minnesota Vikings,104,SOLD,thatguy5154
+New England Patriots,115,SOLD,andy5222
+New Orleans Saints,51,SOLD,dwood7714
+New York Giants,170,SOLD,paulnew03664
+New York Jets,59,SOLD,mjskradski
+Philadelphia Eagles,95,SOLD,dwood7714
+Pittsburgh Steelers,115,SOLD,thatguy5154
+San Francisco 49ers,155,SOLD,paulnew03664
+Seattle Seahawks,60,SOLD,sean_dom723
+Tampa Bay Buccaneers,71,SOLD,tracy2020
+Tennessee Titans,90,SOLD,thatstupido99
+Washington Commanders,102,SOLD,thatstupido99
+Miscellaneous,125,SOLD,zacheryhes02
+#1,115,SOLD,lickhitty
+#7,105,SOLD,tracy2020
+#14,125,SOLD,jason97732
+#21,115,SOLD,andersongagee

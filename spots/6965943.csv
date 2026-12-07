@@ -3,10 +3,10 @@ spot,price,state,buyer
 #2,35,SOLD,lipster22
 #3,35,SOLD,shawnshiddentreasures
 #4,35,SOLD,cbocbo83
-#5,35,OPEN,
+#5,35,SOLD,noahmc7550
 #6,35,OPEN,
 #7,35,SOLD,shawnshiddentreasures
-#8,35,OPEN,
+#8,25,SOLD,noahmc7550
 #9,35,OPEN,
 #10,35,OPEN,
 #11,35,SOLD,dinmitchell
@@ -17,9 +17,9 @@ spot,price,state,buyer
 #16,35,OPEN,
 #17,35,OPEN,
 #18,35,OPEN,
-#19,35,OPEN,
+#19,35,SOLD,alby1313
 #20,35,SOLD,dinmitchell
-#21,35,OPEN,
+#21,35,SOLD,noahmc7550
 #22,35,SOLD,lipster22
 #23,35,SOLD,deesh_schnutz
 #24,35,SOLD,mattmo24
@@ -27,7 +27,7 @@ spot,price,state,buyer
 #26,35,OPEN,
 #27,35,OPEN,
 #28,35,OPEN,
-#29,35,OPEN,
-#30,35,OPEN,
-#31,35,OPEN,
+#29,35,SOLD,alby1313
+#30,35,SOLD,noahmc7550
+#31,25,SOLD,noahmc7550
 #32,35,SOLD,mattmo24

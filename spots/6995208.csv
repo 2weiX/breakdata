@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+Baltimore Ravens,297,SOLD,mbark22
+Buffalo Bills,235,SOLD,sugare4
+Carolina Panthers,225,SOLD,briesh81437
+Chicago Bears,180,SOLD,girardcards
+Cincinnati Bengals,285,SOLD,sugare4
+Cleveland Browns,743,SOLD,mbark22
+Dallas Cowboys,625,SOLD,mbark22
+Denver Broncos,141,SOLD,muleyfreak
+Detroit Lions,234,SOLD,sugare4
+Green Bay Packers,712,SOLD,muleyfreak
+Jacksonville Jaguars,608,SOLD,briesh81437
+Kansas City Chiefs,565,SOLD,drewgon14534
+Las Vegas Raiders,78,SOLD,drewgon14534
+Los Angeles Chargers,540,SOLD,muleyfreak
+Los Angeles Rams,651,SOLD,muleyfreak
+Miami Dolphins,46,SOLD,drewgon14534
+Minnesota Vikings,375,SOLD,mbark22
+New England Patriots,255,SOLD,briesh81437
+New York Giants,730,SOLD,muleyfreak
+Philadelphia Eagles,620,SOLD,muleyfreak
+Pittsburgh Steelers,545,SOLD,mbark22
+San Francisco 49ers,425,SOLD,mbark22
+Seattle Seahawks,48,SOLD,drewgon14534
+Tampa Bay Buccaneers,735,SOLD,briesh81437
+Tennessee Titans,297,SOLD,mbark22
+NIL,625,SOLD,mbark22
+T,628,SOLD,mbark22
+T,640,SOLD,mbark22
+T,625,SOLD,mbark22
+T,610,SOLD,muleyfreak
+T,655,SOLD,muleyfreak
+T,735,SOLD,briesh81437
+#20,700,SOLD,seamusmcn19157
+T,685,SOLD,mbark22
+T,21,SOLD,girardcards
+T,70,SOLD,girardcards
+T,250,SOLD,sugare4
+T,257,SOLD,briesh81437
+"Atlanta Falcons, New York Jets",73,SOLD,howdybo1
+"New Orleans Saints, Washington Commanders",76,SOLD,sugare4
+"Arizona Cardinals, Houston Texans, Indianapolis Colts",82,SOLD,girardcards
