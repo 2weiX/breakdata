@@ -2,9 +2,7 @@ spot,price,state,buyer
 Arizona Cardinals,45,OPEN,
 Atlanta Falcons,10,SOLD,dunross19400
 Baltimore Ravens,16,SOLD,thedude052
-Chicago Bears,35,OPEN,
 Cleveland Browns,24,SOLD,ohiohiahoosier
-Dallas Cowboys,30,OPEN,
 Denver Broncos,28,OPEN,
 Houston Texans,12,SOLD,hottaterz6969
 Indianapolis Colts,12,OPEN,
@@ -23,3 +21,4 @@ San Francisco 49ers,22.4,SOLD,cgoodbar
 "Seattle Seahawks, Carolina Panthers ",20,SOLD,hottaterz6969
 "Tennessee Titans, Kansas City Chiefs",45,SOLD,tommy_2spins
 Washington Commanders,20,OPEN,
+"Chicago Bears, Dallas Cowboys ",40,SOLD,smalls74

@@ -10,7 +10,6 @@ spot,price,state,buyer
 #9,28,OPEN,
 #10,28,OPEN,
 #11,28,OPEN,
-#12,28,OPEN,
 #13,28,OPEN,
 #14,28,OPEN,
 #15,28,OPEN,
@@ -31,3 +30,4 @@ spot,price,state,buyer
 #30,28,OPEN,
 #31,28,OPEN,
 #32,28,OPEN,
+#12,28,SOLD,funkypat
