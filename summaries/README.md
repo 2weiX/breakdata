@@ -1,6 +1,6 @@
 # summaries/ — generated aggregates over breaks.csv + spots/
 
-Generated 2026-12-07T06:30:03+00:00Z by `tools/summaries.py` (deterministic, no LLM).
+Generated 2026-12-07T19:56:50+00:00Z by `tools/summaries.py` (deterministic, no LLM).
 Regenerate after every watch run; do not hand-edit.
 
 **Why this exists:** an agent pricing a break cannot read 21k rows, and sampling the raw
@@ -32,7 +32,7 @@ team average, title. Use for "what did the last few Chiefs Chrome rests go for".
 
 ## Coverage as of this build
 
-Priceable completed sold-out PICK_YOUR+TEAM boards: **411** across 20
+Priceable completed sold-out PICK_YOUR+TEAM boards: **433** across 20
 products: Bowman, Chrome, Cosmic Chrome, Donruss, Donruss Optic, Finest, Flagship, Heritage, Holiday, Inception, Midnight, Mixed, Mixed (Topps), Mosaic, Phoenix, Prizm, Resurgence, Score, Select, Signature Class
 
 Staleness: regenerate whenever breaks.csv moves (`python3 tools/summaries.py <repo>`).
