@@ -1,5 +1,6 @@
 spot,price,state,buyer
 Chaser 9🔥,11,SOLD,georgeman31286
+#2,9,SOLD,georgeman31286
 #3,8,SOLD,fartbro_21
 HIGH SCHOOL,1,SOLD,robluk61978
 Chaser 13🔥,18,SOLD,joseph52059
@@ -10,12 +11,9 @@ Chaser 10🔥,7,SOLD,joseph52059
 Chaser 5🔥,10,SOLD,joseph52059
 #11,8,SOLD,joseph52059
 #12,6,SOLD,joseph52059
-BIG 12,9,SOLD,georgeman31286
-TEXANS,14,SOLD,timbobbarni
-Chaser 12🔥,6,SOLD,joseph52059
-#2,9,SOLD,georgeman31286
 #13,9,SOLD,joseph52059
 #14,10,SOLD,joseph52059
+Chaser 12🔥,6,SOLD,joseph52059
 Chaser 1🔥,8,SOLD,joseph52059
 CHIEFS,6,SOLD,joseph52059
 COMMANDERS,5,SOLD,baeseb
@@ -27,6 +25,7 @@ Chaser 11🔥,3,SOLD,timbobbarni
 #24,7,SOLD,timbobbarni
 Chaser 6🔥,26,SOLD,timbobbarni
 #26,15,SOLD,j_winder
+TEXANS,14,SOLD,timbobbarni
 #28,11,SOLD,j_winder
 #29,13,SOLD,j_winder
 #30,12,SOLD,j_winder
@@ -46,6 +45,7 @@ SEC,14,SOLD,paydaymike
 #44,10,SOLD,corvinm
 CARDINALS,10,SOLD,corvinm
 #46,11,SOLD,j_winder
+#47,9,SOLD,georgeman31286
 PACKERS,3,SOLD,managing12s
 #49,11,SOLD,j_winder
 #50,7,SOLD,j_winder
@@ -54,7 +54,20 @@ TITANS,7,SOLD,jpsstaff1971
 Chaser 7🔥,5,SOLD,j_winder
 #54,3,SOLD,kaylaa0629
 #55,5,SOLD,kaylaa0629
-COLTS,6,SOLD,kaylaa0629
+#56,6,SOLD,kaylaa0629
 JETS,4,SOLD,j_winder
 SAINTS,4,SOLD,j_winder
-VIKINGS,4,SOLD,georgeman31286
+#59,4,SOLD,georgeman31286
+INDEPENDENT,7,SOLD,robertcan54
+#61,7,SOLD,kaylaa0629
+LIONS,10,SOLD,kaylaa0629
+RAVENS,5,SOLD,thezogdog
+BIG 10,9,SOLD,thezogdog
+RAMS,9,SOLD,georgeman31286
+VIKINGS,9,SOLD,robertcan54
+BEARS,6,SOLD,georgeman31286
+COLTS,7,SOLD,georgeman31286
+ACC,8,SOLD,j_winder
+BRONCOS,3,SOLD,baeseb
+BIG 12,3,SOLD,jboyd1978
+STEELERS,37.8,SOLD,tfret2

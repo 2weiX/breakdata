@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Cleveland Browns,204,SOLD,mooseluce
+Pittsburgh Steelers,216,SOLD,mooseluce
+#3,216,SOLD,mooseluce
+Cincinnati Bengals,216,SOLD,skunkycardemporium315
+Green Bay Packers,221,SOLD,skunkycardemporium315
+New York Giants,216,SOLD,thunder_boomer
+Denver Broncos,207,SOLD,skunkycardemporium315
+Seattle Seahawks,204,SOLD,troymarcyes
+Kansas City Chiefs,205,SOLD,scootdodoubleg
+T,201,SOLD,troymarcyes
+New Orleans Saints,176,SOLD,skunkycardemporium315
+Jacksonville Jaguars,190,SOLD,scootdodoubleg
+T,195,SOLD,undisclosedinformation
+New England Patriots,195,SOLD,undisclosedinformation
+Minnesota Vikings,195,SOLD,undisclosedinformation
+Chicago Bears,171,SOLD,troymarcyes
+T,85,SOLD,tylerwing33346
+Los Angeles Rams,151,SOLD,tylerwing33346
+Philadelphia Eagles,16,SOLD,1of1sports
+T,110,SOLD,dstezzi44
+Carolina Panthers,16,SOLD,1of1sports
+Tampa Bay Buccaneers,107,SOLD,dstezzi44
+Los Angeles Chargers,116,SOLD,skunkycardemporium315
+Houston Texans,87,SOLD,jdharris23
+T,90,SOLD,jdharris23
+San Francisco 49ers,102,SOLD,jdharris23
+T,72,SOLD,skunkycardemporium315
+MISC,75,SOLD,kkrause1535
+T,85,SOLD,kkrause1535
+Dallas Cowboys,56,SOLD,endzonechasers
+Detroit Lions,77,SOLD,endzonechasers
+T,64,SOLD,endzonechasers
+Baltimore Ravens,71,SOLD,endzonechasers
+Miami Dolphins,66,SOLD,endzonechasers
+Washington Commanders,31,SOLD,skunkycardemporium315
+Atlanta Falcons,51,SOLD,kkrause1535
+Buffalo Bills,50,SOLD,whiteboyearl
+Las Vegas Raiders,36,SOLD,skunkycardemporium315
+Arizona Cardinals,13,SOLD,1of1sports
+Indianapolis Colts,26,SOLD,wildcats2686
+Tennessee Titans,34,SOLD,whiteboyearl
+New York Jets,27,SOLD,mcallan9999

@@ -1,43 +1,43 @@
 spot,price,state,buyer
-#1,20,SOLD,torontobreaks
-#2,20,SOLD,birdbrand
-#3,20,SOLD,the6ix
-#4,20,SOLD,bellobreaks
-#5,20,SOLD,birdbrand
-#6,20,SOLD,rmarty6
-#7,20,SOLD,shawnshiddentreasures
-#8,20,SOLD,torontobreaks
-#9,20,SOLD,big_matz
-#10,20,SOLD,purdyspicy
-#11,20,SOLD,big_matz
-#12,20,SOLD,torontobreaks
-#13,20,SOLD,adben58
-#14,20,SOLD,makspaks
-#15,20,SOLD,brooksy1592
-#16,20,SOLD,ziingerrr
-#17,20,SOLD,purdy7363
-#18,20,OPEN,
-#19,20,OPEN,
-#20,20,SOLD,jaws5150
+Chicago Bears,20,SOLD,torontobreaks
+Los Angeles Chargers,20,SOLD,birdbrand
+New York Giants,20,SOLD,the6ix
+Seattle Seahawks,20,SOLD,bellobreaks
+Atlanta Falcons,20,SOLD,birdbrand
+Texas,20,SOLD,rmarty6
+Dallas Cowboys,20,SOLD,shawnshiddentreasures
+Los Angeles Rams,20,SOLD,torontobreaks
+Philadelphia Eagles,20,SOLD,big_matz
+"Oklahoma State, Oklahoma, Texas Tech, TCU, Baylor, SMU",20,SOLD,purdyspicy
+Tampa Bay Buccaneers,20,SOLD,big_matz
+"Miami, South Carolina, Clemson, Florida State, Florida ",20,SOLD,torontobreaks
+Denver Broncos,20,SOLD,adben58
+ALL OTHER NIL/COLLEGE M to Z,20,SOLD,makspaks
+Pittsburgh Steelers,20,SOLD,brooksy1592
+Houston Texans,20,SOLD,ziingerrr
+Arizona Cardinals,20,SOLD,purdy7363
+Miami Dolphins,20,SOLD,rmarty6
+ALL OTHER NIL/COLLEGE A to L ,20,SOLD,danr93312
+Las Vegas Raiders,20,SOLD,jaws5150
 #21,20,SOLD,shawnshiddentreasures
-#22,20,SOLD,krread
-#23,20,SOLD,krread
-#24,20,SOLD,bellobreaks
-#25,20,SOLD,big27dog
-#26,20,SOLD,birdbrand
-#27,20,SOLD,big27dog
-#28,20,OPEN,
-#29,20,SOLD,ensabbathnur
-#30,20,SOLD,eagleripz
-#31,20,OPEN,
-#32,20,OPEN,
-#33,20,SOLD,ziingerrr
-#34,20,OPEN,
-#35,20,SOLD,jaws5150
-#36,20,OPEN,
-#37,20,OPEN,
-#38,20,OPEN,
-#39,20,OPEN,
-#40,20,SOLD,shawnshiddentreasures
-#41,20,OPEN,
-#42,20,OPEN,
+"California, BYU, Utah, UCLA, Stanford ",20,SOLD,krread
+Cincinnati Bengals,20,SOLD,krread
+Jacksonville Jaguars,20,SOLD,bellobreaks
+Indianapolis Colts,20,SOLD,big27dog
+New England Patriots,20,SOLD,birdbrand
+Washington Commanders,20,SOLD,big27dog
+"Notre Dame, Michigan, Penn State ",20,SOLD,irishndfan
+Baltimore Ravens,20,SOLD,ensabbathnur
+New York Jets,20,SOLD,eagleripz
+Tennessee Titans,20,SOLD,shawnshiddentreasures
+" Alabama, Georgia, Tennessee, Arizona State, Arkansas, Auburn, Kentucky, Kansas & All Other College Teams ",20,SOLD,birdbrand
+Minnesota Vikings,20,SOLD,ziingerrr
+Green Bay Packers,19,SOLD,birdbrand
+Kansas City Chiefs,20,SOLD,jaws5150
+Detroit Lions,16,SOLD,birdbrand
+Cleveland Browns,18,SOLD,birdbrand
+"USC, Washington, Oregon, Ohio State, Indiana, Nebraska ",19,SOLD,birdbrand
+Carolina Panthers,19,SOLD,birdbrand
+New Orleans Saints,20,SOLD,shawnshiddentreasures
+Buffalo Bills,18,SOLD,birdbrand
+San Francisco 49ers,20,SOLD,krread

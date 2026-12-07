@@ -1,56 +1,41 @@
 spot,price,state,buyer
-Georgia,,OPEN,
-Utah,,OPEN,
-Notre Dame,,OPEN,
-Wake Forest,,OPEN,
-Texas,,OPEN,
-Miami,,OPEN,
-Tennessee,,OPEN,
-Indiana,,OPEN,
-Texas Tech,,OPEN,
-BYU,,OPEN,
-Iowa,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Arizona,,OPEN,
-UCLA,,OPEN,
-Houston,,OPEN,
-Oklahoma,,OPEN,
-Florida,,OPEN,
-Washington,,OPEN,
-Oregon,,OPEN,
-Boise State,,OPEN,
-Ohio State,,OPEN,
-Auburn,,OPEN,
-Ole Miss,,OPEN,
-New Mexico,,OPEN,
-Michigan + Michigan State,,OPEN,
-LSU + South Carolina,,OPEN,
-Penn State + Navy,,OPEN,
-Mississippi State + Texas A&M,,OPEN,
-Boston College + Syracuse,,OPEN,
-San Diego State + Wyoming,,OPEN,
-Clemson + Florida State,,OPEN,
-Kansas + Kansas State,,OPEN,
-Nebraska + Purdue,,OPEN,
-California + Stanford,,OPEN,
-Georgia Tech + North Carolina,,OPEN,
-Louisville + Pittsburgh,,OPEN,
-NC State + Virginia Tech,,OPEN,
-Arizona State + Colorado,,OPEN,
-Baylor + TCU,,OPEN,
-Illinois + Northwestern,,OPEN,
-Maryland + Rutgers,,OPEN,
-Kentucky + Vanderbilt,,OPEN,
-Arkansas + Missouri,,OPEN,
-Minnesota + Wisconsin,,OPEN,
-Cincinnati + West Virginia,,OPEN,
-Iowa State + UCF,,OPEN,
-SMU + Virginia,,OPEN,
-Oklahoma State + Tulsa,,OPEN,
-Appalachian State + Marshall,,OPEN,
-Akron + Western Michigan,,OPEN,
-Charlotte + Delaware,,OPEN,
-Louisiana + Southern Miss,,OPEN,
-Texas State + UConn,,OPEN,
-Fresno State + UNLV,,OPEN,
+Baylor + TCU,4,SOLD,enallsj25
+Illinois + Northwestern,3,SOLD,enallsj25
+Georgia Tech + North Carolina,6,SOLD,enallsj25
+Fresno State + UNLV,1.8,SOLD,enallsj25
+Texas,4,SOLD,digglesby
+Texas State + UConn,7,SOLD,enallsj25
+Texas Tech,5,SOLD,bigcat54
+LSU + South Carolina,1,SOLD,bigcat54
+Ole Miss,1,SOLD,bigcat54
+Washington,1,SOLD,digglesby
+Florida,1,SOLD,bigcat54
+Kansas + Kansas State,1,SOLD,digglesby
+NC State + Virginia Tech,1,SOLD,digglesby
+California + Stanford,2,SOLD,mwcardboardcartel
+UCLA,2,SOLD,mwcardboardcartel
+Kentucky + Vanderbilt,2,SOLD,bigcat54
+Akron + Western Michigan,1,SOLD,digglesby
+SMU + Virginia,1,SOLD,mwcardboardcartel
+Arkansas + Missouri,1,SOLD,trajar93577
+Cincinnati + West Virginia,4,SOLD,firechicken81
+Oklahoma State + Tulsa,4,SOLD,firechicken81
+USC,4,SOLD,firechicken81
+Michigan + Michigan State,3,SOLD,trajar93577
+Alabama,4,SOLD,firechicken81
+Nebraska + Purdue,2,SOLD,mwcardboardcartel
+Clemson + Florida State,3,SOLD,firechicken81
+Mississippi State + Texas A&M,2,SOLD,trajar93577
+Louisiana + Southern Miss,1,SOLD,firechicken81
+Miami,1,SOLD,firechicken81
+Arizona State + Colorado,4,SOLD,nchristncoach2020
+Minnesota + Wisconsin,1,SOLD,firechicken81
+Oklahoma,1,SOLD,firechicken81
+Penn State + Navy,1,SOLD,mwcardboardcartel
+Louisville + Pittsburgh,1,SOLD,firechicken81
+Appalachian State + Marshall,2,SOLD,firechicken81
+Boise State,3,SOLD,xrpmullethead
+Charlotte + Delaware,3,SOLD,xrpmullethead
+San Diego State + Wyoming,4,SOLD,xrpmullethead
+Iowa,4,SOLD,xrpmullethead
+#40,1,OPEN,

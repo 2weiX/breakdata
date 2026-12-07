@@ -1,51 +1,51 @@
 spot,price,state,buyer
-Arizona Cardinals,17,OPEN,
+Arizona Cardinals,17,SOLD,naiklaes
 Atlanta Falcons,4,SOLD,roland42004
 Baltimore Ravens,8,SOLD,kawara
-Buffalo Bills,19,OPEN,
+Buffalo Bills,15,SOLD,ernie474
 Carolina Panthers,8,OPEN,
-Chicago Bears,12,OPEN,
-Cincinnati Bengals,12,OPEN,
-Cleveland Browns,8,OPEN,
+Chicago Bears,10.2,SOLD,chaoskoelner
+Cincinnati Bengals,10,SOLD,nfl_houseofcards
+Cleveland Browns,6.4,SOLD,8a8ymonster
 Dallas Cowboys,11,OPEN,
 Denver Broncos,8,SOLD,hagepa
-Detroit Lions,8,OPEN,
+Detroit Lions,6.4,SOLD,8a8ymonster
 Green Bay Packers,7,SOLD,matthiasradakovits83
-Houston Texans,5,OPEN,
+Houston Texans,5,SOLD,ernie474
 Indianapolis Colts,5,OPEN,
 Jacksonville Jaguars,5,SOLD,oldmanoli
 Kansas City Chiefs,25,SOLD,hagepa
-Las Vegas Raiders,35,OPEN,
-Los Angeles Chargers,5,OPEN,
-Los Angeles Rams,17,OPEN,
+Las Vegas Raiders,29.75,SOLD,dannyt27
+Los Angeles Chargers,4,SOLD,torius82
+Los Angeles Rams,14.45,SOLD,naiklaes
 Miami Dolphins,7,OPEN,
 Minnesota Vikings,8,SOLD,karlos11
-New England Patriots,22,OPEN,
-New Orleans Saints,11,OPEN,
-NY Giants,13,OPEN,
+New England Patriots,17.6,SOLD,nfl_houseofcards
+New Orleans Saints,10,SOLD,nfl_houseofcards
+NY Giants,11.05,SOLD,kaywal9180
 NY Jets,7.75,SOLD,bobbytail
 Philadelphia Eagles,13,SOLD,sippi1905
 Pittsburgh Steelers,11,SOLD,alex889cards
 San Francisco 49ers,11,SOLD,kowelenzer11
 Seattle Seahawks,9.35,SOLD,popstephan1
-Tampa Bay Buccaneers,15,OPEN,
-Tennessee Titans,13,OPEN,
+Tampa Bay Buccaneers,12,SOLD,hellnano
+Tennessee Titans,11,SOLD,nfl_houseofcards
 Washington Commanders,7,OPEN,
-BYU,8,OPEN,
-California,5,OPEN,
+BYU,8,SOLD,torius82
+California,4,SOLD,zonedfence
 Cincinnati,5,OPEN,
 Indiana,5.95,SOLD,popstephan1
 Kentucky,5,OPEN,
 Miami,11,SOLD,sippi1905
 Michigan,11,SOLD,sippi1905
-Mississippi,7,OPEN,
+Mississippi,7,SOLD,citywok1234
 Notre Dame,11,SOLD,oldmanoli
 Oklahoma State,9,SOLD,oldmanoli
-Ole Miss,9,OPEN,
+Ole Miss,9,SOLD,roland42004
 South Carolina,6.4,SOLD,roland42004
-Texas,22,OPEN,
+Texas,17.6,SOLD,sippi1905
 Texas A&M,7,OPEN,
-USC,11,OPEN,
+USC,11,SOLD,chillifritt
 Vanderbilt,5,OPEN,
 Washington,5,OPEN,
-NIL REST,29,OPEN,
+NIL REST,29,SOLD,chillifritt
