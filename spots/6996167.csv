@@ -1,0 +1,49 @@
+spot,price,state,buyer
+Los Angeles Chargers,32,SOLD,tugboat_bizz
+Green Bay Packers,27,SOLD,philly4for4
+#3,20,SOLD,philly4for4
+#4,28,SOLD,tugboat_bizz
+#5,27,SOLD,philly4for4
+Cleveland Browns,31,SOLD,philly4for4
+Minnesota Vikings,25,SOLD,tugboat_bizz
+#8,27,SOLD,shawnw33859
+San Francisco 49ers,30,SOLD,philly4for4
+Kansas City Chiefs,29,SOLD,tugboat_bizz
+#11,25,SOLD,weavyfam
+New England Patriots,32,SOLD,weavyfam
+Los Angeles Rams,29,SOLD,stevewins84
+Buffalo Bills,25,SOLD,stevewins84
+Houston Texans,27,SOLD,weavyfam
+#16,44,SOLD,tugboat_bizz
+Pittsburgh Steelers,44,SOLD,weavyfam
+#18,26,SOLD,stevewins84
+Baltimore Ravens,26,SOLD,smcbreaks
+Cincinnati Bengals,22,SOLD,tugboat_bizz
+#21,32,SOLD,804farmer
+#22,23,SOLD,804farmer
+Detroit Lions,21,SOLD,804farmer
+Denver Broncos,34,SOLD,804farmer
+Dallas Cowboys,28,SOLD,lookingforcards1
+Jacksonville Jaguars,32,SOLD,lookingforcards1
+NIL,25,SOLD,stevewins84
+Tampa Bay Buccaneers,24,SOLD,shawnw33859
+Chicago Bears,21,SOLD,stevewins84
+#30,19,SOLD,smcbreaks
+New Orleans Saints,19,SOLD,lookingforcards1
+Las Vegas Raiders,19,SOLD,lookingforcards1
+#33,19,SOLD,smcbreaks
+#34,36,SOLD,lookingforcards1
+#35,26,SOLD,lookingforcards1
+Carolina Panthers,32,SOLD,astolz21
+Atlanta Falcons,21,SOLD,branttiiee
+Washington Commanders,22,SOLD,stevewins84
+New York Giants,42,SOLD,lookingforcards1
+Philadelphia Eagles,21,SOLD,jonathanhon25002
+New York Jets,19,SOLD,john_golf
+Miami Dolphins,20,SOLD,branttiiee
+Arizona Cardinals,11,SOLD,john_golf
+Seattle Seahawks,15,SOLD,john_golf
+Tennessee Titans,12,SOLD,jonathanhon25002
+#46,14,SOLD,lookingforcards1
+#47,6,SOLD,lookingforcards1
+Indianapolis Colts,7,SOLD,smcbreaks

@@ -1,0 +1,37 @@
+spot,price,state,buyer
+#1,7,SOLD,jondoe22
+San Francisco 49ers,7,SOLD,jondoe22
+New York Jets,9,SOLD,tds404
+Tampa Bay Buccaneers,6,SOLD,jondoe22
+Tennessee Titans,1,SOLD,tds404
+Jacksonville Jaguars,7,SOLD,beleiber
+#7,10,SOLD,markpoff37
+Chicago Bears,4,SOLD,markpoff37
+#9,6,SOLD,markpoff37
+Detroit Lions,6,SOLD,jondoe22
+Kansas City Chiefs,8,SOLD,markpoff37
+ALL SEC,7,SOLD,jondoe22
+Minnesota Vikings,8,SOLD,tds404
+New York Giants,8,SOLD,markpoff37
+ALL NON POWER 5 NIL ,7,SOLD,jondoe22
+Denver Broncos,6,SOLD,markpoff37
+Cleveland Browns,8,SOLD,boxboy1010
+Cincinnati Bengals,13,SOLD,boxboy1010
+Buffalo Bills,8,SOLD,boxboy1010
+#20,11,SOLD,boxboy1010
+ALL BIG 12,13,SOLD,boxboy1010
+New England Patriots,13,SOLD,boxboy1010
+Arizona Cardinals,17,SOLD,boxboy1010
+#24,18,SOLD,boxboy1010
+Los Angeles Rams,11,SOLD,boxboy1010
+#26,13,SOLD,boxboy1010
+Dallas Cowboys,15,SOLD,boxboy1010
+Baltimore Ravens,14,SOLD,boxboy1010
+Philadelphia Eagles,11,SOLD,masonbowen
+Pittsburgh Steelers,11,SOLD,masonbowen
+Las Vegas Raiders,15,SOLD,boxboy1010
+Atlanta Falcons,11,SOLD,tds404
+Seattle Seahawks,9,SOLD,masonbowen
+Houston Texans,13,SOLD,boxboy1010
+Carolina Panthers,11,SOLD,masonbowen
+#36,1,OPEN,

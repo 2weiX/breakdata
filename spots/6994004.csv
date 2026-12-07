@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,50,SOLD,dstezzi44
+Baltimore Ravens,60,SOLD,dstezzi44
+Buffalo Bills,62,SOLD,mooseluce
+Carolina Panthers,58,SOLD,dstezzi44
+Chicago Bears,170,SOLD,wildcats2686
+Cincinnati Bengals,146,SOLD,xgatekeeperx
+Cleveland Browns,141,SOLD,thunder_boomer
+Denver Broncos,125,SOLD,mooseluce
+Detroit Lions,146,SOLD,scootdodoubleg
+Green Bay Packers,159,SOLD,wildcats2686
+Houston Texans,40,SOLD,dstezzi44
+Jacksonville Jaguars,40,SOLD,steamymotorboat
+Kansas City Chiefs,161,SOLD,troymarcyes
+Los Angeles Chargers,141,SOLD,scootdodoubleg
+Los Angeles Rams,86,SOLD,wildcats2686
+Minnesota Vikings,166,SOLD,undisclosedinformation
+New England Patriots,125,SOLD,thunder_boomer
+New York Giants,121,SOLD,xgatekeeperx
+Philadelphia Eagles,53,SOLD,ryancro33395
+Pittsburgh Steelers,161,SOLD,undisclosedinformation
+San Francisco 49ers,170,SOLD,weijulia09976
+Seattle Seahawks,140,SOLD,scootdodoubleg
+Tampa Bay Buccaneers,59,SOLD,xgatekeeperx
+Tennessee Titans,44,SOLD,kkrause1535
+Washington Commanders,38,SOLD,xgatekeeperx
+MISC,55,SOLD,mooseluce
+T,135,SOLD,scootdodoubleg
+T,128.35,SOLD,xgatekeeperx
+T,156,SOLD,mooseluce
+T,167,SOLD,wildcats2686
+T,161,SOLD,troymarcyes
+T,166,SOLD,troymarcyes
+T,131,SOLD,thunder_boomer
+T,126,SOLD,thunder_boomer
+T,115,SOLD,mooseluce
+T,98,SOLD,dstezzi44
+T,96,SOLD,dstezzi44
+T,30,SOLD,mooseluce
+#39,46,SOLD,endzonechasers

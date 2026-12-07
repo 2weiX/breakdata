@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,200,OPEN,
-Atlanta Falcons,60,OPEN,
-Baltimore Ravens,85,OPEN,
+Arizona Cardinals,79,SOLD,bjwormuth
+Atlanta Falcons,36,SOLD,matteospi87231
+Baltimore Ravens,42,SOLD,krulj
 Buffalo Bills,160,SOLD,jbtradcards
-Carolina Panthers,45,OPEN,
+Carolina Panthers,36,SOLD,jannik815
 Chicago Bears,76.5,SOLD,jbtradcards
 Cincinnati Bengals,88,SOLD,jbtradcards
 Cleveland Browns,94.5,SOLD,bjwormuth
-Dallas Cowboys,115,OPEN,
-Denver Broncos,105,OPEN,
-Detroit Lions,100,OPEN,
-Green Bay Packers,75,OPEN,
+Dallas Cowboys,57.5,SOLD,dallasunick44
+Denver Broncos,59,SOLD,matthias_d
+Detroit Lions,44,SOLD,ildepla
+Green Bay Packers,37,SOLD,mrsandokan
 Houston Texans,55,SOLD,mrsandokan
-Indianapolis Colts,55,OPEN,
-Jacksonville Jaguars,45,OPEN,
+Indianapolis Colts,34,SOLD,jbtradcards
+Jacksonville Jaguars,31,SOLD,matthias_d
 Kansas City Chiefs,160,SOLD,jbtradcards
 Las Vegas Raiders,180,SOLD,1pepe
-Los Angeles Chargers,65,OPEN,
+Los Angeles Chargers,20,SOLD,matteospi87231
 Los Angeles Rams,135,SOLD,jbtradcards
-Miami Dolphins,50,OPEN,
-Minnesota Vikings,90,OPEN,
-New Orleans Saints,155,OPEN,
+Miami Dolphins,30,SOLD,krulj
+Minnesota Vikings,61,SOLD,jbtradcards
+New Orleans Saints,48,SOLD,andy_rip_it
 New York Giants,50,SOLD,andy_rip_it
-New York Jets,95,OPEN,
-Philadelphia Eagles,150,OPEN,
+New York Jets,48,SOLD,ildepla
+Philadelphia Eagles,55,SOLD,krulj
 Pittsburgh Steelers,55,SOLD,andy_rip_it
-San Francisco 49ers,125,OPEN,
-Seattle Seahawks,75,OPEN,
-Tennessee Titans,160,OPEN,
-Washington Commanders,150,OPEN,
+San Francisco 49ers,100,SOLD,jbtradcards
+Seattle Seahawks,60,SOLD,matthias_d
+Tennessee Titans,58,SOLD,demaeder
+Washington Commanders,53,SOLD,bjwormuth
 New England Patriots,170,SOLD,nicomarla21
 Tampa Bay Buccaneers,40,SOLD,latradingcards82

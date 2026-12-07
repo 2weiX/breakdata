@@ -1,34 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals/Phoenix Suns/Diamondbacks - HEAT,,OPEN,
-Atlanta Falcons/Hawks/Braves - HEAT,,OPEN,
-Baltimore Ravens/Sacramento Kings/Orioles - HEAT,,OPEN,
-Buffalo Bills/Toronto Raptors/Blue Jays - HEAT,,OPEN,
-Carolina Panthers/Charlotte Hornets - HEAT,,OPEN,
-Chicago Bears/Bulls/Cubs - HEAT,,OPEN,
-Cincinnati Bengals/Reds - HEAT,,OPEN,
-Cleveland Browns/Cavaliers/Guardians - HEAT,,OPEN,
-Dallas Cowboys/Mavericks/Texas Rangers - HEAT,,OPEN,
-Denver Broncos/Nuggets/Colorado Rockies - HEAT,,OPEN,
-Detroit Lions/Pistons/Tigers - HEAT,,OPEN,
-Green Bay Packers/Milwaukee Bucks/Brewers - HEAT,,OPEN,
-Houston Texans/Rockets/Astros - HEAT,,OPEN,
-Indianapolis Colts/Indiana Packers/Chicago White Sox - HEAT,,OPEN,
-Jacksonville Jaguars/San Diego Padres - HEAT,,OPEN,
-Kansas City Chiefs/Oklahoma City Thunder/Royals - HEAT,,OPEN,
-Las Vegas Raiders/Utah Jazz/Oakland A's  -HEAT,,OPEN,
-Los Angeles Chargers/Clippers/Dodgers - HEAT,,OPEN,
-Los Angeles Rams/Lakers/Angels - HEAT,,OPEN,
-Miami Dolphins/Heat/Marlins - HEAT,,OPEN,
-Minnesota Vikings/Timberwolves/Twins - HEAT,,OPEN,
-New England Patriots/Boston Celtics/Red Sox - HEAT,,OPEN,
-New Orleans Saints/Pelicans - HEAT,,OPEN,
-New York Giants/Knicks/Yankees - HEAT,,OPEN,
-New York Jets/Nets/Mets - HEAT,,OPEN,
-Philadelphia Eagles/76ers/Phillies - HEAT,,OPEN,
-Pittsburgh Steelers/San Antonio Spurs/Pirates - HEAT,,OPEN,
-San Francisco 49ers/Golden State Warriors/Giants - HEAT,,OPEN,
-Seattle Seahawks/Portland Trailblazers/Mariners - HEAT,,OPEN,
-Tampa Bay Buccaneers/Orlando Magic/Rays - HEAT,,OPEN,
-Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals - HEAT,,OPEN,
-Washington Commanders/Wizards/Nationals - HEAT,,OPEN,
-MISC - HEAT,,OPEN,
+Atlanta Falcons/Hawks/Braves - HEAT,115,SOLD,rushersbeam
+Baltimore Ravens/Sacramento Kings/Orioles - HEAT,175,SOLD,rcustodio13
+Buffalo Bills/Toronto Raptors/Blue Jays - HEAT,180,SOLD,miracleseats
+Chicago Bears/Bulls/Cubs - HEAT,190,SOLD,jkirish1
+Cincinnati Bengals/Reds - HEAT,140,SOLD,isotearz
+Cleveland Browns/Cavaliers/Guardians - HEAT,170,SOLD,jkirish1
+Dallas Cowboys/Mavericks/Texas Rangers - HEAT,175,SOLD,jkirish1
+Denver Broncos/Nuggets/Colorado Rockies - HEAT,120,SOLD,isotearz
+Houston Texans/Rockets/Astros - HEAT,145,SOLD,mattshe19554
+Kansas City Chiefs/Oklahoma City Thunder/Royals - HEAT,180,SOLD,rushersbeam
+Los Angeles Chargers/Clippers/Dodgers - HEAT,180,SOLD,miracleseats
+Los Angeles Rams/Lakers/Angels - HEAT,175,SOLD,dj_jay_keez
+Minnesota Vikings/Timberwolves/Twins - HEAT,180,SOLD,rcustodio13
+New England Patriots/Boston Celtics/Red Sox - HEAT,180,SOLD,rcustodio13
+New York Giants/Knicks/Yankees - HEAT,0.9,SOLD,rcustodio13
+Philadelphia Eagles/76ers/Phillies - HEAT,180,SOLD,rcustodio13
+San Francisco 49ers/Golden State Warriors/Giants - HEAT,180,SOLD,dennispas1997
+#2,180,SOLD,dennispas1997
+#3,170,SOLD,miracleseats
+#6,185,SOLD,jkirish1
+#16,185,SOLD,dj_jay_keez
+#18,195,SOLD,dj_jay_keez
+#20,155,SOLD,rcustodio13
+PRESENT,145,SOLD,rcustodio13
+#22,140,SOLD,mattshe19554
+#24,118,SOLD,isotearz
+#27,125,SOLD,isotearz
