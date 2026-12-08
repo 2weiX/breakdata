@@ -1,12 +1,10 @@
 spot,price,state,buyer
-Arizona Cardinals,45,OPEN,
+Arizona Cardinals,45,SOLD,brockmat05864
 Atlanta Falcons,8,SOLD,coachquickhands
-Baltimore Ravens,18,OPEN,
-Buffalo Bills,38,OPEN,
+Baltimore Ravens,14,SOLD,geonosupreme
 Carolina Panthers,9,SOLD,humtaeter
 Chicago Bears,36,SOLD,queen_cards
 Cincinnati Bengals,18,SOLD,chargedcards
-Cleveland Browns,36,OPEN,
 Dallas Cowboys,24,SOLD,calebdownscardsplz
 Denver Broncos,19,SOLD,geonosupreme
 Detroit Lions,10,SOLD,will0106
@@ -15,16 +13,16 @@ Indianapolis Colts,10,SOLD,coachquickhands
 Jacksonville Jaguars,11,SOLD,humtaeter
 Kansas City Chiefs,22,SOLD,coachquickhands
 Las Vegas Raiders,75,SOLD,grey_area_sports_15
-Los Angeles Rams,38,OPEN,
-Miami Dolphins,16,OPEN,
-New England Patriots,40,OPEN,
-New Orleans Saints,25,OPEN,
-New York Giants,25,OPEN,
-New York Jets,25,OPEN,
-Philadelphia Eagles,30,OPEN,
-Pittsburgh Steelers,30,OPEN,
+Los Angeles Rams,38,SOLD,grey_area_sports_15
+Miami Dolphins,10,SOLD,calebdownscardsplz
+New Orleans Saints,18,SOLD,tristantri74907
+New York Giants,22.5,SOLD,dudewheresmycards2025
+New York Jets,21.25,SOLD,industry_kenny
+Philadelphia Eagles,25,SOLD,justinmor32467
+Pittsburgh Steelers,25,SOLD,thielet
 San Francisco 49ers,27,SOLD,maxxeffort
 Seattle Seahawks,10.5,SOLD,coachquickhands
-Tampa Bay Buccaneers,35,OPEN,
 Tennessee Titans,35,SOLD,coachquickhands
-Washington Commanders,18,OPEN,
+Washington Commanders,14,SOLD,coachquickhands
+Buffalo Bills / Pats / Bucs,100,SOLD,thepokeokie
+Arizona Cardinals ,36,SOLD,grey_area_sports_15

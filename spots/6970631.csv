@@ -1,31 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,4,OPEN,
-Atlanta Falcons,4,OPEN,
-Baltimore Ravens,4,OPEN,
-Carolina Panthers,4,OPEN,
+Arizona Cardinals,1,SOLD,docholidayzz
+Atlanta Falcons,1,SOLD,docholidayzz
+Baltimore Ravens,1,SOLD,docholidayzz
+Carolina Panthers,1,SOLD,docholidayzz
 Chicago Bears,5.6,SOLD,state_48
-Cleveland Browns,4,OPEN,
-Dallas Cowboys,4,OPEN,
+Cleveland Browns,2,SOLD,docholidayzz
+Dallas Cowboys,1,SOLD,docholidayzz
 Detroit Lions,6,SOLD,docholidayzz
-Green Bay Packers,4,OPEN,
-Houston Texans,4,OPEN,
-Indianapolis Colts,4,OPEN,
-Jacksonville Jaguars,4,OPEN,
+Green Bay Packers,1,SOLD,docholidayzz
+Houston Texans,1,SOLD,docholidayzz
+Indianapolis Colts,1,SOLD,docholidayzz
+Jacksonville Jaguars,1,SOLD,docholidayzz
 Kansas City Chiefs,7,SOLD,squeals
-Los Angeles Chargers,4,OPEN,
-Los Angeles Rams,4,OPEN,
-Miami Dolphins,4,OPEN,
-Minnesota Vikings,4,OPEN,
+Los Angeles Chargers,1,SOLD,docholidayzz
+Los Angeles Rams,1,SOLD,docholidayzz
+Miami Dolphins,1,SOLD,docholidayzz
+Minnesota Vikings,1,SOLD,docholidayzz
 New England Patriots,6,SOLD,showershitttter
-New Orleans Saints,4,OPEN,
-New York Jets,4,OPEN,
-Philadelphia Eagles,4,OPEN,
+New Orleans Saints,1,SOLD,docholidayzz
+New York Jets,1,SOLD,docholidayzz
+Philadelphia Eagles,1,SOLD,docholidayzz
 Pittsburgh Steelers,6,SOLD,docholidayzz
 San Francisco 49ers,6,SOLD,showershitttter
-Seattle Seahawks,4,OPEN,
-Tampa Bay Buccaneers,4,OPEN,
-Tennessee Titans,4,OPEN,
-Washington Commanders,4,OPEN,
+Seattle Seahawks,4,SOLD,zaygotone
+Tampa Bay Buccaneers,1,SOLD,docholidayzz
+Tennessee Titans,1,SOLD,docholidayzz
+Washington Commanders,1,SOLD,docholidayzz
 "NIL A, Oregon, Ohio St, Georgia, Texas, NIL C, oklahoma, Texas A&m,Indiana,Clemson,Penn St,Florida St, miami",20,SOLD,eloe1975
 "NIL B, Alabama, Notre Dame, USC, LSU, Ole Miss, Broncos, Raiders",15,SOLD,ehhhhdee720
 "NIL D, All others, Texas Tech, high school and no team NIL",8,SOLD,joemad

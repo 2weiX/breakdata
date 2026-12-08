@@ -1,23 +1,23 @@
 spot,price,state,buyer
 Arizona Cardinals,3,OPEN,
-Atlanta Falcons,3,OPEN,
+Atlanta Falcons,3,SOLD,howardmcg
 Baltimore Ravens,3,OPEN,
 Buffalo Bills,4,SOLD,bjenkins3891
 Carolina Panthers,3,OPEN,
 Chicago Bears,4,SOLD,howardmcg
 Cincinnati Bengals,4,SOLD,howardmcg
-Cleveland Browns,3,OPEN,
+Cleveland Browns,3,SOLD,howardmcg
 Dallas Cowboys,4,SOLD,howardmcg
-Denver Broncos,3,OPEN,
+Denver Broncos,3,SOLD,howardmcg
 Detroit Lions,3,SOLD,howardmcg
-Green Bay Packers,3,OPEN,
+Green Bay Packers,3,SOLD,howardmcg
 Houston Texans,3,OPEN,
 Indianapolis Colts,3,OPEN,
-Jacksonville Jaguars,3,OPEN,
+Jacksonville Jaguars,3,SOLD,howardmcg
 Kansas City Chiefs,4,SOLD,howardmcg
 Las Vegas Raiders,5,SOLD,bmoreandbeyond
 Los Angeles Chargers,3,OPEN,
-Los Angeles Rams,3,OPEN,
+Los Angeles Rams,3,SOLD,howardmcg
 Miami Dolphins,3,OPEN,
 Minnesota Vikings,3,OPEN,
 New England Patriots,3,OPEN,
@@ -25,9 +25,9 @@ New Orleans Saints,3,OPEN,
 New York Giants,5,SOLD,alika52
 New York Jets,3,OPEN,
 Philadelphia Eagles,3,OPEN,
-Pittsburgh Steelers,3,OPEN,
+Pittsburgh Steelers,3,SOLD,howardmcg
 San Francisco 49ers,4,SOLD,howardmcg
 Seattle Seahawks,3,SOLD,howardmcg
-Tampa Bay Buccaneers,3,OPEN,
+Tampa Bay Buccaneers,3,SOLD,howardmcg
 Tennessee Titans,3,OPEN,
 Washington Commanders,4,SOLD,howardmcg

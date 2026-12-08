@@ -1,6 +1,6 @@
 spot,price,state,buyer
-Arizona Cardinals,12,OPEN,
-Atlanta Falcons,12,OPEN,
+Arizona Cardinals,10,OPEN,
+Atlanta Falcons,10,OPEN,
 Baltimore Ravens,16,OPEN,
 Buffalo Bills,18,SOLD,raymondii15022
 Carolina Panthers,18,OPEN,
@@ -10,24 +10,24 @@ Cleveland Browns,20,OPEN,
 Dallas Cowboys,14.4,SOLD,damjaco
 Denver Broncos,12.6,SOLD,datboijon2
 Detroit Lions,16,OPEN,
-Green Bay Packers,18,OPEN,
-Indianapolis Colts,12,OPEN,
+Green Bay Packers,14,SOLD,houjimmy
+Indianapolis Colts,10,OPEN,
 Jacksonville Jaguars,20,OPEN,
 Kansas City Chiefs,19,SOLD,joeu59
 Las Vegas Raiders,25.6,SOLD,leftymcgee83
-Los Angeles Chargers,14,OPEN,
+Los Angeles Chargers,12,SOLD,trashpanda909
 Los Angeles Rams,16,SOLD,2sonscards
 Miami Dolphins,12,OPEN,
 Minnesota Vikings,16,OPEN,
 New England Patriots,18,SOLD,wickedgood_11
 New Orleans Saints,18,OPEN,
-New York Jets,14,OPEN,
+New York Jets,10,OPEN,
 Philadelphia Eagles,15,SOLD,phurlo
-Pittsburgh Steelers,18,OPEN,
+Pittsburgh Steelers,16,SOLD,haydinh0
 San Francisco 49ers,16,SOLD,bigtcrush
 Seattle Seahawks,16,OPEN,
 Tampa Bay Buccaneers,12.8,SOLD,damjaco
-Tennessee Titans,22,OPEN,
+Tennessee Titans,18,SOLD,michaelt21
 Washington Commanders,12,SOLD,ding_rips
-Houston Texans ,12,OPEN,
-"Dolphins, Jets, Texans, Colts, Falcons, Cardinals",45,OPEN,
+Houston Texans ,10,OPEN,
+"Dolphins, Jets, Texans, Colts, Falcons, Cardinals",39,OPEN,

@@ -1,0 +1,39 @@
+spot,price,state,buyer
+Arizona Cardinals,3,OPEN,
+Atlanta Falcons,3,OPEN,
+Baltimore Ravens,3,OPEN,
+Buffalo Bills,3,OPEN,
+Carolina Panthers,3,OPEN,
+Chicago Bears,3,SOLD,chaoskoelner
+Cincinnati Bengals,3,OPEN,
+Cleveland Browns,3,SOLD,matthiasradakovits83
+Dallas Cowboys,3,SOLD,murmel74
+Denver Broncos,3,OPEN,
+Detroit Lions,3,OPEN,
+Green Bay Packers,3,SOLD,matthiasradakovits83
+Houston Texans,3,OPEN,
+Indianapolis Colts,3,OPEN,
+Jacksonville Jaguars,3,OPEN,
+Kansas City Chiefs,3,SOLD,toppscards2025
+Las Vegas Raiders,3,SOLD,murmel74
+Los Angeles Chargers,3,OPEN,
+Los Angeles Rams,3,OPEN,
+Miami Dolphins,3,OPEN,
+Minnesota Vikings,3,OPEN,
+New England Patriots,3,SOLD,murmel74
+New Orleans Saints,3,SOLD,matthiasradakovits83
+New York Giants,3,OPEN,
+New York Jets,3,OPEN,
+Philadelphia Eagles,3,OPEN,
+Pittsburgh Steelers,3,OPEN,
+San Francisco 49ers,3,SOLD,rayleigh_j_b
+Seattle Seahawks,3,OPEN,
+Tampa Bay Buccaneers,3,SOLD,murmel74
+Tennessee Titans,3,OPEN,
+Washington Commanders,3,OPEN,
+ACC (COLLEGE),8,OPEN,
+BIG 12 (COLLEGE),10,OPEN,
+SEC (COLLEGE),8,SOLD,carstencollectz
+G6 (COLLEGE),4,SOLD,carstencollectz
+BIG 10 (COLLEGE),10,OPEN,
+PAC-12 (COLLEGE),8,OPEN,

@@ -1,33 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,90,OPEN,
+Arizona Cardinals,40,SOLD,rawcards1986
 Atlanta Falcons,30,SOLD,pip9854
-Baltimore Ravens,70,OPEN,
-Buffalo Bills,70,OPEN,
-Carolina Panthers,40,OPEN,
+Baltimore Ravens,30,SOLD,craigsdisc
+Buffalo Bills,35,SOLD,craigsdisc
+Carolina Panthers,13,SOLD,wed33
 Chicago Bears,63,SOLD,keninem2
 Cincinnati Bengals,58,SOLD,rawcards1986
-Cleveland Browns,55,OPEN,
-Dallas Cowboys,70,OPEN,
+Cleveland Browns,35,SOLD,njycards
 Denver Broncos,50,SOLD,craigsdisc
-Detroit Lions,50,OPEN,
-Green Bay Packers,40,OPEN,
-Houston Texans,40,OPEN,
-Indianapolis Colts,40,OPEN,
-Jacksonville Jaguars,50,OPEN,
-Kansas City Chiefs,90,OPEN,
-Las Vegas Raiders,90,OPEN,
-Los Angeles Chargers,40,OPEN,
-Los Angeles Rams,70,OPEN,
-Miami Dolphins,35,OPEN,
+Detroit Lions,40,SOLD,rawcards1986
+Green Bay Packers,20,SOLD,rawcards1986
+Houston Texans,40,SOLD,girlsthatpull
+Indianapolis Colts,20,SOLD,wed33
+Jacksonville Jaguars,13,SOLD,girlsthatpull
+Kansas City Chiefs,38,SOLD,smiley2189
+Las Vegas Raiders,72,SOLD,cle_breaks
+Los Angeles Chargers,20,SOLD,girlsthatpull
+Los Angeles Rams,35,SOLD,jefflov89198
+Miami Dolphins,5,SOLD,njycards
 Minnesota Vikings,45,SOLD,craigsdisc
-New England Patriots,65,OPEN,
-New Orleans Saints,50,OPEN,
-New York Giants,60,OPEN,
-New York Jets,55,OPEN,
-Philadelphia Eagles,50,OPEN,
-Pittsburgh Steelers,50,OPEN,
-San Francisco 49ers,70,OPEN,
-Seattle Seahawks,60,OPEN,
-Tampa Bay Buccaneers,80,OPEN,
-Tennessee Titans,70,OPEN,
-Washington Commanders,50,OPEN,
+New England Patriots,40,SOLD,snowstorm33
+New Orleans Saints,29,SOLD,wed33
+New York Giants,40,SOLD,wed33
+New York Jets,21,SOLD,girlsthatpull
+Philadelphia Eagles,17,SOLD,girlsthatpull
+Pittsburgh Steelers,27,SOLD,bk_cards08
+San Francisco 49ers,33,SOLD,pip9854
+Seattle Seahawks,23,SOLD,pip9854
+Tennessee Titans,60,SOLD,snowstorm33
+Washington Commanders,30,SOLD,craigsdisc
+Tampa Bay Buccaneers & Dallas Cowboys,100,SOLD,njycards

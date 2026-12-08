@@ -1,7 +1,6 @@
 spot,price,state,buyer
-AFC North,50,OPEN,
 AFC East,50,SOLD,scottcarp
-AFC South,70,OPEN,
 NFC East,50,SOLD,scottcarp
-NFC West,55,OPEN,
-NFC South,50,OPEN,
+NFC West,55,SOLD,scottcarp
+NFC South,40,SOLD,scottcarp
+AFC South AFC NORTH,75,SOLD,scottcarp

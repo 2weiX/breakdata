@@ -1,31 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,50,OPEN,
-Baltimore Ravens,21,OPEN,
+Arizona Cardinals,35,SOLD,scottcarp
+Baltimore Ravens,17,SOLD,scottcarp
 Buffalo Bills,27,SOLD,scottcarp
-Carolina Panthers,23,OPEN,
-Cleveland Browns,25,OPEN,
+Carolina Panthers,8,SOLD,diseasewheeze
+Cleveland Browns,20,SOLD,scottcarp
 Detroit Lions,17.6,SOLD,lifecouldsuckthevetdoesnt
 Green Bay Packers,20,SOLD,mzduncan_backups_backup
-Houston Texans,16,OPEN,
-Indianapolis Colts,17,OPEN,
-Jacksonville Jaguars,25,OPEN,
+Houston Texans,8,SOLD,bankrupt17
+Indianapolis Colts,13,SOLD,scottcarp
+Jacksonville Jaguars,20,SOLD,scottcarp
 Las Vegas Raiders,65,SOLD,scottcarp
-Los Angeles Chargers,19,OPEN,
-Los Angeles Rams,45,OPEN,
-Miami Dolphins,17,OPEN,
-Minnesota Vikings,20,OPEN,
-New England Patriots,30,OPEN,
-New Orleans Saints,35,OPEN,
-New York Giants,27,OPEN,
+Los Angeles Chargers,15,SOLD,diseasewheeze
+Los Angeles Rams,35,SOLD,diseasewheeze
+Miami Dolphins,7,SOLD,scottcarp
+Minnesota Vikings,6,SOLD,diseasewheeze
+New England Patriots,25.5,SOLD,diseasewheeze
+New Orleans Saints,25,SOLD,diseasewheeze
+New York Giants,22,SOLD,scottcarp
 New York Jets,22,SOLD,scottcarp
-Pittsburgh Steelers,22,OPEN,
-San Francisco 49ers,25,OPEN,
-Seattle Seahawks,20,OPEN,
-Tampa Bay Buccaneers,35,OPEN,
+Pittsburgh Steelers,7,SOLD,diseasewheeze
+San Francisco 49ers,25,SOLD,scottcarp
+Seattle Seahawks,16,SOLD,scottcarp
+Tampa Bay Buccaneers,28,SOLD,scottcarp
 Tennessee Titans,40,SOLD,scottcarp
-Washington Commanders,19,OPEN,
+Washington Commanders,15,SOLD,treal14
 SEC,50,SOLD,scottcarp
-BIG 10,45,OPEN,
-BIG 12,45,OPEN,
-ACC,40,OPEN,
+BIG 10,35,SOLD,scottcarp
+BIG 12,35,SOLD,diseasewheeze
+ACC,30,SOLD,scottcarp
 NOTRE DAME & ALL NON POWER 4 TEAMS,45,SOLD,scottcarp
