@@ -180,38 +180,38 @@ Finest,PICK_YOUR,Pittsburgh Steelers,1,1,6.7,6.7,6.7,6.7,6.7,6.7,0,1,2026-10-23
 Finest,PICK_YOUR,San Francisco 49ers,1,1,35.7,35.7,35.7,35.7,35.7,35.7,0,1,2026-10-23
 Finest,PICK_YOUR,Seattle Seahawks,1,1,16.7,16.7,16.7,16.7,16.7,16.7,0,1,2026-10-23
 Finest,PICK_YOUR,Tennessee Titans,1,1,34.4,34.4,34.4,34.4,34.4,34.4,0,1,2026-10-23
-Flagship,PICK_YOUR,Arizona Cardinals,38,38,1.0,5.0,10.6,19.8,199.0,17.9,2,27,2026-12-02
-Flagship,PICK_YOUR,Atlanta Falcons,40,40,0.0,1.3,3.8,8.2,75.0,7.1,3,29,2026-12-02
-Flagship,PICK_YOUR,Baltimore Ravens,40,40,0.8,2.7,5.8,11.2,78.0,8.9,3,29,2026-12-02
-Flagship,PICK_YOUR,Buffalo Bills,40,40,1.0,3.0,7.6,14.0,109.0,12.3,3,29,2026-12-02
-Flagship,PICK_YOUR,Carolina Panthers,40,40,0.0,1.5,4.9,9.9,75.7,8.1,3,29,2026-12-02
-Flagship,PICK_YOUR,Chicago Bears,40,40,1.0,3.7,8.0,12.6,99.0,11.6,3,29,2026-12-02
-Flagship,PICK_YOUR,Cincinnati Bengals,39,39,1.0,2.2,5.8,11.9,89.0,10.3,3,29,2026-12-02
-Flagship,PICK_YOUR,Cleveland Browns,38,38,1.0,2.2,6.8,13.2,89.0,10.4,3,28,2026-12-02
-Flagship,PICK_YOUR,Dallas Cowboys,40,40,0.9,3.0,7.5,18.1,100.0,12.7,3,29,2026-12-02
-Flagship,PICK_YOUR,Denver Broncos,39,39,1.0,2.0,7.6,13.1,105.0,10.5,3,29,2026-12-02
-Flagship,PICK_YOUR,Detroit Lions,40,40,0.9,2.1,6.7,10.8,74.0,8.8,3,29,2026-12-02
-Flagship,PICK_YOUR,Green Bay Packers,40,40,0.0,1.7,4.9,11.2,79.0,8.5,3,29,2026-12-02
-Flagship,PICK_YOUR,Houston Texans,39,39,0.5,1.0,2.8,8.0,59.0,5.7,3,28,2026-12-02
-Flagship,PICK_YOUR,Indianapolis Colts,39,39,0.5,1.3,4.0,8.7,55.0,6.4,3,28,2026-12-02
-Flagship,PICK_YOUR,Jacksonville Jaguars,40,40,0.5,1.4,3.1,7.4,69.0,6.6,3,29,2026-12-02
-Flagship,PICK_YOUR,Kansas City Chiefs,40,40,1.5,5.8,8.4,18.2,139.0,15.7,3,29,2026-12-02
-Flagship,PICK_YOUR,Las Vegas Raiders,40,40,2.0,8.1,19.3,35.6,305.1,30.4,3,29,2026-12-02
-Flagship,PICK_YOUR,Los Angeles Chargers,39,39,0.8,1.8,5.0,9.6,79.0,7.8,2,28,2026-12-02
-Flagship,PICK_YOUR,Los Angeles Rams,39,39,1.0,4.0,9.8,22.5,215.0,18.8,3,28,2026-12-02
-Flagship,PICK_YOUR,Miami Dolphins,40,40,0.8,1.4,5.0,9.0,79.0,8.0,3,29,2026-12-02
-Flagship,PICK_YOUR,Minnesota Vikings,40,40,0.0,2.0,4.2,9.7,75.0,7.8,3,29,2026-12-02
-Flagship,PICK_YOUR,New England Patriots,40,40,1.0,5.7,13.8,22.1,199.0,19.7,3,29,2026-12-02
-Flagship,PICK_YOUR,New Orleans Saints,40,40,0.0,2.0,6.7,13.6,115.0,11.1,3,29,2026-12-02
-Flagship,PICK_YOUR,New York Giants,40,40,1.0,5.4,11.2,17.6,175.0,17.1,3,29,2026-12-02
-Flagship,PICK_YOUR,New York Jets,40,40,1.0,2.9,7.3,16.2,135.0,12.9,3,29,2026-12-02
-Flagship,PICK_YOUR,Philadelphia Eagles,38,38,1.0,2.6,8.4,17.8,149.0,13.9,3,28,2026-12-02
-Flagship,PICK_YOUR,Pittsburgh Steelers,39,39,0.8,2.5,6.5,11.8,135.0,11.6,3,28,2026-12-02
-Flagship,PICK_YOUR,San Francisco 49ers,40,40,0.9,3.0,5.9,12.5,89.0,10.5,3,29,2026-12-02
-Flagship,PICK_YOUR,Seattle Seahawks,40,40,0.9,2.9,7.9,17.0,139.0,13.1,3,29,2026-12-02
-Flagship,PICK_YOUR,Tampa Bay Buccaneers,40,40,1.0,3.0,7.5,16.0,95.0,11.8,3,29,2026-12-02
-Flagship,PICK_YOUR,Tennessee Titans,37,37,1.0,4.0,9.0,17.0,142.0,14.8,2,27,2026-12-02
-Flagship,PICK_YOUR,Washington Commanders,38,38,0.9,1.9,6.2,12.4,115.0,10.4,2,28,2026-12-02
+Flagship,PICK_YOUR,Arizona Cardinals,38,38,1.0,5.0,10.6,19.8,199.0,17.9,2,26,2026-12-02
+Flagship,PICK_YOUR,Atlanta Falcons,40,40,0.0,1.3,3.8,8.2,75.0,7.1,3,28,2026-12-02
+Flagship,PICK_YOUR,Baltimore Ravens,40,40,0.8,2.7,5.8,11.2,78.0,8.9,3,28,2026-12-02
+Flagship,PICK_YOUR,Buffalo Bills,40,40,1.0,3.0,7.6,14.0,109.0,12.3,3,28,2026-12-02
+Flagship,PICK_YOUR,Carolina Panthers,40,40,0.0,1.5,4.9,9.9,75.7,8.1,3,28,2026-12-02
+Flagship,PICK_YOUR,Chicago Bears,40,40,1.0,3.7,8.0,12.6,99.0,11.6,3,28,2026-12-02
+Flagship,PICK_YOUR,Cincinnati Bengals,39,39,1.0,2.2,5.8,11.9,89.0,10.3,3,28,2026-12-02
+Flagship,PICK_YOUR,Cleveland Browns,38,38,1.0,2.2,6.8,13.2,89.0,10.4,3,27,2026-12-02
+Flagship,PICK_YOUR,Dallas Cowboys,40,40,0.9,3.0,7.5,18.1,100.0,12.7,3,28,2026-12-02
+Flagship,PICK_YOUR,Denver Broncos,39,39,1.0,2.0,7.6,13.1,105.0,10.5,3,28,2026-12-02
+Flagship,PICK_YOUR,Detroit Lions,40,40,0.9,2.1,6.7,10.8,74.0,8.8,3,28,2026-12-02
+Flagship,PICK_YOUR,Green Bay Packers,40,40,0.0,1.7,4.9,11.2,79.0,8.5,3,28,2026-12-02
+Flagship,PICK_YOUR,Houston Texans,39,39,0.5,1.0,2.8,8.0,59.0,5.7,3,27,2026-12-02
+Flagship,PICK_YOUR,Indianapolis Colts,39,39,0.5,1.3,4.0,8.7,55.0,6.4,3,27,2026-12-02
+Flagship,PICK_YOUR,Jacksonville Jaguars,40,40,0.5,1.4,3.1,7.4,69.0,6.6,3,28,2026-12-02
+Flagship,PICK_YOUR,Kansas City Chiefs,40,40,1.5,5.8,8.4,18.2,139.0,15.7,3,28,2026-12-02
+Flagship,PICK_YOUR,Las Vegas Raiders,40,40,2.0,8.1,19.3,35.6,305.1,30.4,3,28,2026-12-02
+Flagship,PICK_YOUR,Los Angeles Chargers,39,39,0.8,1.8,5.0,9.6,79.0,7.8,2,27,2026-12-02
+Flagship,PICK_YOUR,Los Angeles Rams,39,39,1.0,4.0,9.8,22.5,215.0,18.8,3,27,2026-12-02
+Flagship,PICK_YOUR,Miami Dolphins,40,40,0.8,1.4,5.0,9.0,79.0,8.0,3,28,2026-12-02
+Flagship,PICK_YOUR,Minnesota Vikings,40,40,0.0,2.0,4.2,9.7,75.0,7.8,3,28,2026-12-02
+Flagship,PICK_YOUR,New England Patriots,40,40,1.0,5.7,13.8,22.1,199.0,19.7,3,28,2026-12-02
+Flagship,PICK_YOUR,New Orleans Saints,40,40,0.0,2.0,6.7,13.6,115.0,11.1,3,28,2026-12-02
+Flagship,PICK_YOUR,New York Giants,40,40,1.0,5.4,11.2,17.6,175.0,17.1,3,28,2026-12-02
+Flagship,PICK_YOUR,New York Jets,40,40,1.0,2.9,7.3,16.2,135.0,12.9,3,28,2026-12-02
+Flagship,PICK_YOUR,Philadelphia Eagles,38,38,1.0,2.6,8.4,17.8,149.0,13.9,3,27,2026-12-02
+Flagship,PICK_YOUR,Pittsburgh Steelers,39,39,0.8,2.5,6.5,11.8,135.0,11.6,3,27,2026-12-02
+Flagship,PICK_YOUR,San Francisco 49ers,40,40,0.9,3.0,5.9,12.5,89.0,10.5,3,28,2026-12-02
+Flagship,PICK_YOUR,Seattle Seahawks,40,40,0.9,2.9,7.9,17.0,139.0,13.1,3,28,2026-12-02
+Flagship,PICK_YOUR,Tampa Bay Buccaneers,40,40,1.0,3.0,7.5,16.0,95.0,11.8,3,28,2026-12-02
+Flagship,PICK_YOUR,Tennessee Titans,37,37,1.0,4.0,9.0,17.0,142.0,14.8,2,26,2026-12-02
+Flagship,PICK_YOUR,Washington Commanders,38,38,0.9,1.9,6.2,12.4,115.0,10.4,2,27,2026-12-02
 Heritage,PICK_YOUR,Arizona Cardinals,15,15,1.0,2.7,7.0,9.2,15.3,6.6,6,15,2026-12-07
 Heritage,PICK_YOUR,Atlanta Falcons,16,16,0.4,0.9,2.9,4.2,12.5,3.3,6,16,2026-12-07
 Heritage,PICK_YOUR,Baltimore Ravens,17,17,0.4,1.4,3.0,4.2,8.0,3.5,7,17,2026-12-07
@@ -276,70 +276,70 @@ Holiday,PICK_YOUR,Seattle Seahawks,9,9,1.0,2.0,2.7,6.0,22.0,6.0,7,9,2026-12-03
 Holiday,PICK_YOUR,Tampa Bay Buccaneers,8,8,1.0,1.1,1.5,6.5,13.0,4.1,6,8,2026-12-03
 Holiday,PICK_YOUR,Tennessee Titans,9,9,1.0,1.0,1.4,7.0,16.0,4.8,7,9,2026-12-03
 Holiday,PICK_YOUR,Washington Commanders,9,9,0.8,1.0,1.6,7.0,12.0,4.3,7,9,2026-12-03
-Inception,PICK_YOUR,Arizona Cardinals,52,52,14.9,21.0,24.0,27.5,62.4,25.2,46,51,2026-12-02
-Inception,PICK_YOUR,Atlanta Falcons,52,52,0.6,6.0,7.0,9.0,14.0,7.3,46,51,2026-12-02
-Inception,PICK_YOUR,Baltimore Ravens,53,53,6.0,10.0,12.0,14.2,22.4,12.4,47,52,2026-12-02
-Inception,PICK_YOUR,Buffalo Bills,51,51,14.0,18.0,20.0,24.0,43.6,21.0,45,50,2026-12-02
-Inception,PICK_YOUR,Carolina Panthers,53,53,3.0,7.0,9.0,10.6,35.0,9.5,47,52,2026-12-02
-Inception,PICK_YOUR,Chicago Bears,52,52,5.0,19.0,21.0,24.8,52.4,21.7,46,51,2026-12-02
-Inception,PICK_YOUR,Cincinnati Bengals,53,53,3.0,6.0,7.0,8.0,11.1,7.0,47,52,2026-12-02
-Inception,PICK_YOUR,Cleveland Browns,52,52,11.0,13.9,16.5,20.0,44.9,17.6,46,51,2026-12-02
-Inception,PICK_YOUR,Dallas Cowboys,51,51,6.0,11.0,14.0,17.1,21.5,14.2,45,50,2026-11-27
-Inception,PICK_YOUR,Denver Broncos,52,52,6.0,12.0,14.0,18.0,28.6,15.2,46,51,2026-12-02
-Inception,PICK_YOUR,Detroit Lions,51,51,4.0,7.0,8.0,12.4,19.8,9.6,46,50,2026-12-02
-Inception,PICK_YOUR,Green Bay Packers,51,51,2.5,7.0,8.0,10.0,18.0,9.0,45,50,2026-11-27
-Inception,PICK_YOUR,Houston Texans,52,52,3.0,5.0,6.0,8.0,13.5,6.5,46,51,2026-12-02
-Inception,PICK_YOUR,Indianapolis Colts,51,51,5.0,6.9,9.0,11.6,17.9,9.1,46,50,2026-12-02
-Inception,PICK_YOUR,Jacksonville Jaguars,52,52,1.0,4.0,6.0,7.5,12.0,6.0,46,51,2026-12-02
-Inception,PICK_YOUR,Kansas City Chiefs,51,51,15.0,18.5,22.0,25.2,41.0,23.2,45,50,2026-11-27
-Inception,PICK_YOUR,Las Vegas Raiders,53,53,22.4,43.0,50.0,57.5,124.9,51.0,47,52,2026-12-02
-Inception,PICK_YOUR,Los Angeles Chargers,50,50,4.0,6.0,7.0,9.0,14.0,7.9,44,49,2026-11-27
-Inception,PICK_YOUR,Los Angeles Rams,51,51,17.0,20.5,24.0,29.5,59.4,25.9,45,50,2026-12-02
-Inception,PICK_YOUR,Miami Dolphins,51,51,4.0,8.0,10.0,12.5,21.1,10.7,45,50,2026-12-02
-Inception,PICK_YOUR,Minnesota Vikings,52,52,4.0,7.0,9.0,12.0,18.0,9.5,46,51,2026-12-02
-Inception,PICK_YOUR,New England Patriots,50,50,8.1,22.0,27.0,30.3,39.5,25.9,44,49,2026-11-27
-Inception,PICK_YOUR,New Orleans Saints,52,52,10.0,14.0,16.0,18.2,39.9,16.7,46,51,2026-12-02
-Inception,PICK_YOUR,New York Giants,50,50,10.6,19.9,21.5,25.0,35.0,22.4,44,49,2026-11-27
-Inception,PICK_YOUR,New York Jets,52,52,10.0,17.0,18.8,21.0,37.4,19.4,46,51,2026-12-02
-Inception,PICK_YOUR,Philadelphia Eagles,50,50,9.0,16.1,18.6,20.6,47.4,19.2,44,49,2026-12-02
-Inception,PICK_YOUR,Pittsburgh Steelers,51,51,9.0,14.0,16.0,20.0,41.7,17.0,45,50,2026-12-02
-Inception,PICK_YOUR,San Francisco 49ers,53,53,9.0,14.0,16.0,19.2,37.4,16.8,47,52,2026-12-02
-Inception,PICK_YOUR,Seattle Seahawks,51,51,9.0,12.0,15.0,17.0,28.6,15.0,45,50,2026-12-02
-Inception,PICK_YOUR,Tampa Bay Buccaneers,52,52,6.0,9.0,11.0,13.0,19.0,11.0,46,51,2026-11-27
-Inception,PICK_YOUR,Tennessee Titans,51,51,9.0,16.0,20.0,22.0,51.1,19.6,45,50,2026-12-02
-Inception,PICK_YOUR,Washington Commanders,51,51,8.0,10.5,13.0,16.1,34.4,13.9,45,50,2026-12-02
-Midnight,PICK_YOUR,Arizona Cardinals,32,32,13.0,29.5,45.0,132.8,299.0,92.3,32,32,2026-12-07
-Midnight,PICK_YOUR,Atlanta Falcons,31,31,5.0,8.0,12.0,33.0,160.0,28.2,31,31,2026-12-07
-Midnight,PICK_YOUR,Baltimore Ravens,32,32,4.0,11.8,17.6,38.4,99.0,33.5,31,31,2026-12-07
-Midnight,PICK_YOUR,Buffalo Bills,30,30,15.0,21.6,28.0,54.5,249.0,68.7,30,30,2026-12-07
-Midnight,PICK_YOUR,Carolina Panthers,30,30,8.0,11.0,15.0,36.5,99.0,32.0,30,30,2026-12-07
-Midnight,PICK_YOUR,Chicago Bears,32,32,14.0,28.0,35.5,64.8,249.0,72.6,32,32,2026-12-07
-Midnight,PICK_YOUR,Cincinnati Bengals,32,32,10.0,16.1,20.7,55.2,169.0,50.4,32,32,2026-12-07
-Midnight,PICK_YOUR,Cleveland Browns,31,31,14.0,20.2,28.0,61.8,179.0,56.3,31,31,2026-12-07
-Midnight,PICK_YOUR,Dallas Cowboys,31,31,7.0,16.6,25.0,48.0,199.0,53.5,31,31,2026-12-07
-Midnight,PICK_YOUR,Denver Broncos,33,33,12.0,17.6,24.0,48.0,199.0,53.1,33,33,2026-12-07
-Midnight,PICK_YOUR,Detroit Lions,32,32,9.0,13.1,18.1,30.4,129.0,37.3,32,32,2026-12-07
-Midnight,PICK_YOUR,Green Bay Packers,33,33,5.0,8.8,10.0,25.0,60.0,18.7,33,33,2026-12-07
-Midnight,PICK_YOUR,Houston Texans,28,28,4.0,7.8,9.3,19.3,49.0,17.5,28,28,2026-12-07
-Midnight,PICK_YOUR,Indianapolis Colts,32,32,6.0,9.0,13.0,33.5,79.0,24.8,32,32,2026-12-07
-Midnight,PICK_YOUR,Jacksonville Jaguars,31,31,6.0,11.7,16.0,27.0,89.0,27.6,31,31,2026-12-07
-Midnight,PICK_YOUR,Kansas City Chiefs,31,31,16.0,26.1,35.0,79.0,249.0,75.8,31,31,2026-12-07
-Midnight,PICK_YOUR,Las Vegas Raiders,30,30,38.0,61.2,71.0,147.2,499.0,153.3,30,30,2026-12-07
-Midnight,PICK_YOUR,Los Angeles Chargers,29,29,2.0,7.0,11.9,29.0,79.0,24.8,29,29,2026-12-07
-Midnight,PICK_YOUR,Los Angeles Rams,29,29,15.0,21.0,35.1,90.0,259.0,80.4,29,29,2026-12-07
-Midnight,PICK_YOUR,Miami Dolphins,29,29,5.0,9.0,11.2,25.0,79.0,24.5,29,29,2026-12-07
-Midnight,PICK_YOUR,Minnesota Vikings,31,31,7.0,12.0,16.0,31.5,79.0,28.1,31,31,2026-12-07
-Midnight,PICK_YOUR,New England Patriots,30,30,21.0,28.0,41.5,98.8,329.0,97.0,30,30,2026-12-07
-Midnight,PICK_YOUR,New Orleans Saints,31,31,10.0,19.0,24.0,47.0,179.0,50.6,31,31,2026-12-07
-Midnight,PICK_YOUR,New York Giants,32,32,13.0,22.8,29.8,60.4,199.0,61.1,32,32,2026-12-07
-Midnight,PICK_YOUR,New York Jets,30,30,9.0,17.8,21.0,57.5,179.0,51.5,30,30,2026-12-07
-Midnight,PICK_YOUR,Philadelphia Eagles,30,30,8.0,18.0,25.5,64.8,179.0,55.7,30,30,2026-12-07
-Midnight,PICK_YOUR,Pittsburgh Steelers,30,30,13.0,20.2,26.0,51.7,179.0,51.1,30,30,2026-12-07
-Midnight,PICK_YOUR,San Francisco 49ers,32,32,13.0,21.9,27.5,58.0,199.0,59.8,32,32,2026-12-07
-Midnight,PICK_YOUR,Seattle Seahawks,33,33,12.0,20.0,30.0,48.0,149.0,47.6,33,33,2026-12-07
-Midnight,PICK_YOUR,Tampa Bay Buccaneers,28,28,15.0,21.8,27.0,69.5,279.0,73.7,28,28,2026-12-07
-Midnight,PICK_YOUR,Tennessee Titans,30,30,11.0,20.2,33.5,67.9,179.0,60.3,30,30,2026-12-07
-Midnight,PICK_YOUR,Washington Commanders,30,30,8.0,15.4,23.2,51.8,149.0,47.4,30,30,2026-12-07
+Inception,PICK_YOUR,Arizona Cardinals,52,52,14.9,21.0,24.0,27.5,62.4,25.2,35,51,2026-12-02
+Inception,PICK_YOUR,Atlanta Falcons,52,52,0.6,6.0,7.0,9.0,14.0,7.3,35,51,2026-12-02
+Inception,PICK_YOUR,Baltimore Ravens,53,53,6.0,10.0,12.0,14.2,22.4,12.4,36,52,2026-12-02
+Inception,PICK_YOUR,Buffalo Bills,51,51,14.0,18.0,20.0,24.0,43.6,21.0,34,50,2026-12-02
+Inception,PICK_YOUR,Carolina Panthers,53,53,3.0,7.0,9.0,10.6,35.0,9.5,36,52,2026-12-02
+Inception,PICK_YOUR,Chicago Bears,52,52,5.0,19.0,21.0,24.8,52.4,21.7,35,51,2026-12-02
+Inception,PICK_YOUR,Cincinnati Bengals,53,53,3.0,6.0,7.0,8.0,11.1,7.0,36,52,2026-12-02
+Inception,PICK_YOUR,Cleveland Browns,52,52,11.0,13.9,16.5,20.0,44.9,17.6,35,51,2026-12-02
+Inception,PICK_YOUR,Dallas Cowboys,51,51,6.0,11.0,14.0,17.1,21.5,14.2,34,50,2026-11-27
+Inception,PICK_YOUR,Denver Broncos,52,52,6.0,12.0,14.0,18.0,28.6,15.2,35,51,2026-12-02
+Inception,PICK_YOUR,Detroit Lions,51,51,4.0,7.0,8.0,12.4,19.8,9.6,35,50,2026-12-02
+Inception,PICK_YOUR,Green Bay Packers,51,51,2.5,7.0,8.0,10.0,18.0,9.0,34,50,2026-11-27
+Inception,PICK_YOUR,Houston Texans,52,52,3.0,5.0,6.0,8.0,13.5,6.5,35,51,2026-12-02
+Inception,PICK_YOUR,Indianapolis Colts,51,51,5.0,6.9,9.0,11.6,17.9,9.1,35,50,2026-12-02
+Inception,PICK_YOUR,Jacksonville Jaguars,52,52,1.0,4.0,6.0,7.5,12.0,6.0,35,51,2026-12-02
+Inception,PICK_YOUR,Kansas City Chiefs,51,51,15.0,18.5,22.0,25.2,41.0,23.2,34,50,2026-11-27
+Inception,PICK_YOUR,Las Vegas Raiders,53,53,22.4,43.0,50.0,57.5,124.9,51.0,36,52,2026-12-02
+Inception,PICK_YOUR,Los Angeles Chargers,50,50,4.0,6.0,7.0,9.0,14.0,7.9,33,49,2026-11-27
+Inception,PICK_YOUR,Los Angeles Rams,51,51,17.0,20.5,24.0,29.5,59.4,25.9,34,50,2026-12-02
+Inception,PICK_YOUR,Miami Dolphins,51,51,4.0,8.0,10.0,12.5,21.1,10.7,34,50,2026-12-02
+Inception,PICK_YOUR,Minnesota Vikings,52,52,4.0,7.0,9.0,12.0,18.0,9.5,35,51,2026-12-02
+Inception,PICK_YOUR,New England Patriots,50,50,8.1,22.0,27.0,30.3,39.5,25.9,33,49,2026-11-27
+Inception,PICK_YOUR,New Orleans Saints,52,52,10.0,14.0,16.0,18.2,39.9,16.7,35,51,2026-12-02
+Inception,PICK_YOUR,New York Giants,50,50,10.6,19.9,21.5,25.0,35.0,22.4,33,49,2026-11-27
+Inception,PICK_YOUR,New York Jets,52,52,10.0,17.0,18.8,21.0,37.4,19.4,35,51,2026-12-02
+Inception,PICK_YOUR,Philadelphia Eagles,50,50,9.0,16.1,18.6,20.6,47.4,19.2,33,49,2026-12-02
+Inception,PICK_YOUR,Pittsburgh Steelers,51,51,9.0,14.0,16.0,20.0,41.7,17.0,34,50,2026-12-02
+Inception,PICK_YOUR,San Francisco 49ers,53,53,9.0,14.0,16.0,19.2,37.4,16.8,36,52,2026-12-02
+Inception,PICK_YOUR,Seattle Seahawks,51,51,9.0,12.0,15.0,17.0,28.6,15.0,34,50,2026-12-02
+Inception,PICK_YOUR,Tampa Bay Buccaneers,52,52,6.0,9.0,11.0,13.0,19.0,11.0,35,51,2026-11-27
+Inception,PICK_YOUR,Tennessee Titans,51,51,9.0,16.0,20.0,22.0,51.1,19.6,34,50,2026-12-02
+Inception,PICK_YOUR,Washington Commanders,51,51,8.0,10.5,13.0,16.1,34.4,13.9,34,50,2026-12-02
+Midnight,PICK_YOUR,Arizona Cardinals,34,34,13.0,30.0,48.0,113.6,299.0,91.2,34,34,2026-12-07
+Midnight,PICK_YOUR,Atlanta Falcons,32,32,5.0,8.0,12.0,30.8,160.0,28.2,32,32,2026-12-07
+Midnight,PICK_YOUR,Baltimore Ravens,34,34,4.0,12.2,17.6,37.4,99.0,32.9,33,33,2026-12-07
+Midnight,PICK_YOUR,Buffalo Bills,32,32,15.0,22.6,28.0,61.8,249.0,69.3,32,32,2026-12-07
+Midnight,PICK_YOUR,Carolina Panthers,32,32,8.0,11.0,15.0,35.5,99.0,31.4,32,32,2026-12-07
+Midnight,PICK_YOUR,Chicago Bears,34,34,14.0,28.0,35.5,63.1,249.0,70.7,34,34,2026-12-07
+Midnight,PICK_YOUR,Cincinnati Bengals,34,34,10.0,16.4,23.0,55.8,169.0,50.3,34,34,2026-12-07
+Midnight,PICK_YOUR,Cleveland Browns,33,33,14.0,20.4,28.0,65.0,179.0,56.3,33,33,2026-12-07
+Midnight,PICK_YOUR,Dallas Cowboys,33,33,7.0,17.0,25.0,46.8,199.0,52.4,33,33,2026-12-07
+Midnight,PICK_YOUR,Denver Broncos,35,35,12.0,17.6,24.0,46.5,199.0,51.9,35,35,2026-12-07
+Midnight,PICK_YOUR,Detroit Lions,34,34,9.0,13.3,18.1,31.1,129.0,36.5,34,34,2026-12-07
+Midnight,PICK_YOUR,Green Bay Packers,35,35,5.0,8.8,10.0,25.0,60.0,18.9,35,35,2026-12-07
+Midnight,PICK_YOUR,Houston Texans,30,30,4.0,7.2,9.3,21.1,49.0,17.9,30,30,2026-12-07
+Midnight,PICK_YOUR,Indianapolis Colts,33,33,6.0,9.0,14.0,33.0,79.0,25.0,33,33,2026-12-07
+Midnight,PICK_YOUR,Jacksonville Jaguars,33,33,6.0,10.6,16.0,27.0,89.0,26.9,33,33,2026-12-07
+Midnight,PICK_YOUR,Kansas City Chiefs,33,33,16.0,26.0,35.0,85.0,249.0,75.3,33,33,2026-12-07
+Midnight,PICK_YOUR,Las Vegas Raiders,32,32,38.0,59.8,71.0,146.2,499.0,149.6,32,32,2026-12-07
+Midnight,PICK_YOUR,Los Angeles Chargers,31,31,2.0,7.5,12.0,27.5,79.0,24.1,31,31,2026-12-07
+Midnight,PICK_YOUR,Los Angeles Rams,31,31,15.0,21.0,35.1,97.5,259.0,79.2,31,31,2026-12-07
+Midnight,PICK_YOUR,Miami Dolphins,31,31,5.0,9.5,14.0,25.0,79.0,24.2,31,31,2026-12-07
+Midnight,PICK_YOUR,Minnesota Vikings,33,33,7.0,12.0,16.0,31.5,79.0,28.4,33,33,2026-12-07
+Midnight,PICK_YOUR,New England Patriots,32,32,21.0,28.0,44.0,98.3,329.0,95.1,32,32,2026-12-07
+Midnight,PICK_YOUR,New Orleans Saints,33,33,10.0,19.0,25.0,45.0,179.0,49.3,33,33,2026-12-07
+Midnight,PICK_YOUR,New York Giants,34,34,13.0,22.6,29.8,60.0,199.0,59.4,34,34,2026-12-07
+Midnight,PICK_YOUR,New York Jets,31,31,9.0,18.5,21.0,55.0,179.0,51.3,31,31,2026-12-07
+Midnight,PICK_YOUR,Philadelphia Eagles,32,32,8.0,18.0,25.5,56.2,179.0,54.3,32,32,2026-12-07
+Midnight,PICK_YOUR,Pittsburgh Steelers,32,32,13.0,19.8,26.0,50.5,179.0,49.8,32,32,2026-12-07
+Midnight,PICK_YOUR,San Francisco 49ers,34,34,13.0,22.0,28.0,72.0,199.0,59.5,34,34,2026-12-07
+Midnight,PICK_YOUR,Seattle Seahawks,35,35,12.0,19.5,30.0,47.4,149.0,46.7,35,35,2026-12-07
+Midnight,PICK_YOUR,Tampa Bay Buccaneers,30,30,15.0,22.1,27.0,66.7,279.0,70.7,30,30,2026-12-07
+Midnight,PICK_YOUR,Tennessee Titans,32,32,11.0,20.8,33.5,63.7,179.0,58.8,32,32,2026-12-07
+Midnight,PICK_YOUR,Washington Commanders,32,32,8.0,15.8,23.4,47.2,149.0,46.6,32,32,2026-12-07
 Mixed,PICK_YOUR,Arizona Cardinals,18,18,0.0,11.0,37.5,53.8,400.0,59.5,18,18,2026-12-06
 Mixed,PICK_YOUR,Atlanta Falcons,21,21,1.0,9.0,15.0,20.0,149.0,21.7,21,21,2026-12-06
 Mixed,PICK_YOUR,Baltimore Ravens,17,17,2.0,7.0,13.6,35.0,230.0,40.7,17,17,2026-12-05
@@ -562,38 +562,38 @@ Score,PICK_YOUR,Seattle Seahawks,3,3,1.0,1.0,1.0,6.0,11.0,4.3,0,3,2026-10-23
 Score,PICK_YOUR,Tampa Bay Buccaneers,1,1,1.0,1.0,1.0,1.0,1.0,1.0,0,1,2026-10-23
 Score,PICK_YOUR,Tennessee Titans,3,3,1.0,1.0,1.0,3.5,6.0,2.7,0,3,2026-10-23
 Score,PICK_YOUR,Washington Commanders,3,3,0.0,0.5,1.0,7.2,13.5,4.8,0,3,2026-10-23
-Select,PICK_YOUR,Arizona Cardinals,4,4,0.5,1.6,13.5,25.5,27.0,13.6,3,4,2026-12-05
-Select,PICK_YOUR,Atlanta Falcons,4,4,1.0,2.5,6.7,12.8,20.0,8.6,3,4,2026-12-05
-Select,PICK_YOUR,Baltimore Ravens,3,3,1.0,1.5,2.0,8.2,14.5,5.8,2,3,2026-11-12
-Select,PICK_YOUR,Buffalo Bills,4,4,1.0,1.8,13.2,25.1,27.0,13.6,3,4,2026-12-05
-Select,PICK_YOUR,Carolina Panthers,4,4,2.0,3.5,8.5,17.8,32.0,12.8,3,4,2026-12-05
-Select,PICK_YOUR,Chicago Bears,3,3,1.5,2.2,3.0,14.3,25.6,10.0,2,3,2026-11-12
-Select,PICK_YOUR,Cincinnati Bengals,3,3,1.5,2.2,3.0,6.2,9.4,4.6,2,3,2026-11-12
-Select,PICK_YOUR,Cleveland Browns,4,4,1.0,1.4,3.2,9.9,24.5,8.0,3,4,2026-12-05
-Select,PICK_YOUR,Dallas Cowboys,4,4,1.0,1.8,11.8,23.6,30.0,13.6,3,4,2026-12-05
-Select,PICK_YOUR,Denver Broncos,4,4,1.5,4.1,11.1,27.9,60.0,20.9,3,4,2026-12-05
-Select,PICK_YOUR,Detroit Lions,4,4,1.5,2.6,5.5,10.2,17.0,7.4,3,4,2026-12-05
-Select,PICK_YOUR,Green Bay Packers,4,4,1.0,3.2,6.8,10.9,15.0,7.4,3,4,2026-12-05
-Select,PICK_YOUR,Houston Texans,3,3,1.5,2.8,4.0,5.0,6.0,3.8,2,3,2026-11-12
-Select,PICK_YOUR,Indianapolis Colts,3,3,2.0,2.5,3.0,6.7,10.4,5.1,2,3,2026-11-12
-Select,PICK_YOUR,Jacksonville Jaguars,4,4,2.0,4.2,6.0,7.8,10.0,6.0,3,4,2026-12-05
-Select,PICK_YOUR,Kansas City Chiefs,3,3,4.0,4.0,4.0,18.0,32.0,13.3,2,3,2026-11-12
-Select,PICK_YOUR,Las Vegas Raiders,3,3,4.0,5.0,6.0,28.8,51.6,20.5,2,3,2026-11-12
-Select,PICK_YOUR,Los Angeles Chargers,3,3,1.5,2.8,4.0,7.0,10.0,5.2,2,3,2026-11-12
-Select,PICK_YOUR,Los Angeles Rams,4,4,1.5,4.1,10.0,18.2,28.0,12.4,3,4,2026-12-05
-Select,PICK_YOUR,Miami Dolphins,3,3,1.0,1.2,1.5,9.1,16.6,6.4,2,3,2026-11-12
-Select,PICK_YOUR,Minnesota Vikings,3,3,1.5,3.2,5.0,7.2,9.5,5.3,2,3,2026-11-12
-Select,PICK_YOUR,New England Patriots,3,3,2.5,3.8,5.0,18.5,32.0,13.2,2,3,2026-11-12
-Select,PICK_YOUR,New Orleans Saints,4,4,2.0,2.8,5.8,11.4,20.0,8.4,3,4,2026-12-05
-Select,PICK_YOUR,New York Giants,4,4,6.5,7.6,12.8,24.4,45.0,19.2,3,4,2026-12-05
-Select,PICK_YOUR,New York Jets,4,4,1.5,1.9,7.0,13.8,19.2,8.7,3,4,2026-12-05
-Select,PICK_YOUR,Philadelphia Eagles,4,4,1.5,2.6,10.2,18.1,20.0,10.5,3,4,2026-12-05
-Select,PICK_YOUR,Pittsburgh Steelers,4,4,2.0,2.8,10.0,17.8,20.0,10.5,3,4,2026-12-05
-Select,PICK_YOUR,San Francisco 49ers,3,3,1.0,2.0,3.0,12.0,21.0,8.3,2,3,2026-11-12
-Select,PICK_YOUR,Seattle Seahawks,4,4,2.0,3.1,9.2,15.6,18.0,9.6,3,4,2026-12-05
-Select,PICK_YOUR,Tampa Bay Buccaneers,4,4,0.5,1.6,6.5,11.8,14.4,7.0,3,4,2026-12-05
-Select,PICK_YOUR,Tennessee Titans,3,3,3.0,3.0,3.0,11.7,20.4,8.8,2,3,2026-11-12
-Select,PICK_YOUR,Washington Commanders,4,4,1.0,4.8,11.6,22.9,40.0,16.1,3,4,2026-12-05
+Select,PICK_YOUR,Arizona Cardinals,4,4,0.5,1.6,13.5,25.5,27.0,13.6,2,4,2026-12-05
+Select,PICK_YOUR,Atlanta Falcons,4,4,1.0,2.5,6.7,12.8,20.0,8.6,2,4,2026-12-05
+Select,PICK_YOUR,Baltimore Ravens,3,3,1.0,1.5,2.0,8.2,14.5,5.8,1,3,2026-11-12
+Select,PICK_YOUR,Buffalo Bills,4,4,1.0,1.8,13.2,25.1,27.0,13.6,2,4,2026-12-05
+Select,PICK_YOUR,Carolina Panthers,4,4,2.0,3.5,8.5,17.8,32.0,12.8,2,4,2026-12-05
+Select,PICK_YOUR,Chicago Bears,3,3,1.5,2.2,3.0,14.3,25.6,10.0,1,3,2026-11-12
+Select,PICK_YOUR,Cincinnati Bengals,3,3,1.5,2.2,3.0,6.2,9.4,4.6,1,3,2026-11-12
+Select,PICK_YOUR,Cleveland Browns,4,4,1.0,1.4,3.2,9.9,24.5,8.0,2,4,2026-12-05
+Select,PICK_YOUR,Dallas Cowboys,4,4,1.0,1.8,11.8,23.6,30.0,13.6,2,4,2026-12-05
+Select,PICK_YOUR,Denver Broncos,4,4,1.5,4.1,11.1,27.9,60.0,20.9,2,4,2026-12-05
+Select,PICK_YOUR,Detroit Lions,4,4,1.5,2.6,5.5,10.2,17.0,7.4,2,4,2026-12-05
+Select,PICK_YOUR,Green Bay Packers,4,4,1.0,3.2,6.8,10.9,15.0,7.4,2,4,2026-12-05
+Select,PICK_YOUR,Houston Texans,3,3,1.5,2.8,4.0,5.0,6.0,3.8,1,3,2026-11-12
+Select,PICK_YOUR,Indianapolis Colts,3,3,2.0,2.5,3.0,6.7,10.4,5.1,1,3,2026-11-12
+Select,PICK_YOUR,Jacksonville Jaguars,4,4,2.0,4.2,6.0,7.8,10.0,6.0,2,4,2026-12-05
+Select,PICK_YOUR,Kansas City Chiefs,3,3,4.0,4.0,4.0,18.0,32.0,13.3,1,3,2026-11-12
+Select,PICK_YOUR,Las Vegas Raiders,3,3,4.0,5.0,6.0,28.8,51.6,20.5,1,3,2026-11-12
+Select,PICK_YOUR,Los Angeles Chargers,3,3,1.5,2.8,4.0,7.0,10.0,5.2,1,3,2026-11-12
+Select,PICK_YOUR,Los Angeles Rams,4,4,1.5,4.1,10.0,18.2,28.0,12.4,2,4,2026-12-05
+Select,PICK_YOUR,Miami Dolphins,3,3,1.0,1.2,1.5,9.1,16.6,6.4,1,3,2026-11-12
+Select,PICK_YOUR,Minnesota Vikings,3,3,1.5,3.2,5.0,7.2,9.5,5.3,1,3,2026-11-12
+Select,PICK_YOUR,New England Patriots,3,3,2.5,3.8,5.0,18.5,32.0,13.2,1,3,2026-11-12
+Select,PICK_YOUR,New Orleans Saints,4,4,2.0,2.8,5.8,11.4,20.0,8.4,2,4,2026-12-05
+Select,PICK_YOUR,New York Giants,4,4,6.5,7.6,12.8,24.4,45.0,19.2,2,4,2026-12-05
+Select,PICK_YOUR,New York Jets,4,4,1.5,1.9,7.0,13.8,19.2,8.7,2,4,2026-12-05
+Select,PICK_YOUR,Philadelphia Eagles,4,4,1.5,2.6,10.2,18.1,20.0,10.5,2,4,2026-12-05
+Select,PICK_YOUR,Pittsburgh Steelers,4,4,2.0,2.8,10.0,17.8,20.0,10.5,2,4,2026-12-05
+Select,PICK_YOUR,San Francisco 49ers,3,3,1.0,2.0,3.0,12.0,21.0,8.3,1,3,2026-11-12
+Select,PICK_YOUR,Seattle Seahawks,4,4,2.0,3.1,9.2,15.6,18.0,9.6,2,4,2026-12-05
+Select,PICK_YOUR,Tampa Bay Buccaneers,4,4,0.5,1.6,6.5,11.8,14.4,7.0,2,4,2026-12-05
+Select,PICK_YOUR,Tennessee Titans,3,3,3.0,3.0,3.0,11.7,20.4,8.8,1,3,2026-11-12
+Select,PICK_YOUR,Washington Commanders,4,4,1.0,4.8,11.6,22.9,40.0,16.1,2,4,2026-12-05
 Signature Class,PICK_YOUR,Arizona Cardinals,4,4,2.0,4.2,6.1,7.4,8.0,5.6,0,4,2026-10-02
 Signature Class,PICK_YOUR,Atlanta Falcons,4,4,2.0,5.4,7.5,9.1,11.0,7.0,0,4,2026-10-02
 Signature Class,PICK_YOUR,Baltimore Ravens,4,4,4.0,10.2,12.5,13.8,17.0,11.5,0,4,2026-10-02
