@@ -1,7 +1,7 @@
 spot,price,state,buyer
-#1,15,OPEN,
-#2,15,OPEN,
-#3,15,OPEN,
-#4,15,OPEN,
-#5,15,OPEN,
-#6,15,OPEN,
+Spot 1,15,SOLD,zero9_sports
+Spot 6,15,SOLD,gavinogutierrez
+Spot 2,15,SOLD,sneakers_4_dayz
+Spot 4,15,SOLD,rumdaddy
+Spot 3,15,SOLD,sneakers_4_dayz
+Spot 5,15,SOLD,pghpuzz

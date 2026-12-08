@@ -1,8 +1,7 @@
 spot,price,state,buyer
-Akron,2,OPEN,
 Alabama Crimson Tide (Stadium / Crest) **,115,OPEN,
 Arizona State Sun Devils (Mascot / Kahuna),25,OPEN,
-Arizona Wildcats (Crest),3,OPEN,
+Arizona Wildcats (Crest),4,SOLD,kcwalters
 Arkansas Razorbacks (Crest),25,OPEN,
 Auburn (Stadium),15,OPEN,
 Baylor (Mascot),15,OPEN,
@@ -16,32 +15,30 @@ Colorado Buffaloes,15,OPEN,
 Delaware Blue Hens (Kahuna),10,SOLD,ju1ior
 Florida Gators (Stadium / Crest / Kahuna),37,OPEN,
 Florida State Seminoles,20,OPEN,
-Fresno State Bulldogs,2,OPEN,
 Georgia Bulldogs (Crest)**,90,OPEN,
 Houston Cougars,27,OPEN,
 Illinois Fighting Illini,27,OPEN,
-Indiana Hoosiers (Mascot / Kahuna / Crest) ++,135,OPEN,
-Iowa Hawkeyes,2,OPEN,
-Iowa State Cyclones (Mascot / Kahuna),11,OPEN,
+Indiana Hoosiers (Mascot / Kahuna / Crest) ++,125,SOLD,bornyankeefan
+Iowa State Cyclones (Mascot / Kahuna),9.35,SOLD,frankdank15
 Kansas Jayhawks (Kahuna / Mascot x2 / Crest),25,OPEN,
 Kansas State Wildcats,25,OPEN,
 Kentucky Wildcats (Kahuna / Crest),65,OPEN,
-Louisiana Ragin' Cajuns (Kahuna),6,OPEN,
-Louisville Cardinals,5,OPEN,
+Louisiana Ragin' Cajuns (Kahuna),4,SOLD,bombsquad_sportscards
+Louisville Cardinals,1,SOLD,bceagle515
 LSU Tigers (Stadium / Crest) ++,62,OPEN,
-Maryland Terrapins,5,OPEN,
+Maryland Terrapins,2,SOLD,mootzie
 Miami Hurricanes (Kahuna x2 / Crest)+ Duke Blue Devils ,230,OPEN,
 Michigan State Spartans (Kahuna / Crest),30,OPEN,
 Michigan Wolverines (Stadium / Crest)**++,115,OPEN,
 Minnesota Golden Gophers,2,SOLD,bceagle515
 Mississippi State Bulldogs (Kahuna / Crest),85,OPEN,
 Missouri Tigers (Mascot),50,OPEN,
-NC State Wolfpack,4,OPEN,
+NC State Wolfpack,1,SOLD,bceagle515
 Nebraska Cornhuskers (Mascot / Kahuna / Crest),32,OPEN,
-New Mexico Lobos,2,OPEN,
+New Mexico Lobos,1,SOLD,bceagle515
 North Carolina Tar Heels (Mascot),9,SOLD,beej_15
-Northwestern Wildcats,7,OPEN,
-Notre Dame Fighting Irish (Kahuna / Stadium / Crest) - **x2,230,OPEN,
+Northwestern Wildcats,2,SOLD,bceagle515
+Notre Dame Fighting Irish (Kahuna / Stadium / Crest) - **x2,195.5,SOLD,beej_15
 Ohio State Buckeyes (Mascot / Crest) **++,160,OPEN,
 Oklahoma Sooners (Kahuna / Crest) ++,42,OPEN,
 Oklahoma State Cowboys (Kahuna / Crest),215,OPEN,
@@ -49,42 +46,42 @@ Ole Miss Rebels (Crest) **X2,100,OPEN,
 Oregon Ducks (Crest) **X2 ++X2,82,OPEN,
 Penn State Nittany Lions (Stadium),20,OPEN,
 Pittsburgh Panthers (Kahuna / Crest),23,OPEN,
-Purdue Boilermakers,11,OPEN,
+Purdue Boilermakers,4,SOLD,baboons24
 Rutgers Scarlet Knights (Kahuna / Crest),32,OPEN,
-San Diego State Aztecs,5,OPEN,
+San Diego State Aztecs,2,SOLD,bceagle515
 SMU Mustangs (Mascot),20,OPEN,
 South Carolina Gamecocks,50,OPEN,
-Stanford Cardinal (Mascot),25,OPEN,
+Stanford Cardinal (Mascot),21.25,SOLD,itsjt123
 Syracuse Orange (Mascot),7,SOLD,bceagle515
-TCU Horned Frogs (Mascot / Crest / Kahuna),15,OPEN,
-Tennessee Volunteers (Stadium / Crest / Peyton Manning),35,OPEN,
+TCU Horned Frogs (Mascot / Crest / Kahuna),4,SOLD,mattyrd9
+Tennessee Volunteers (Stadium / Crest / Peyton Manning),24.5,SOLD,ryangil64462
 Texas A&M Aggies (Stadium / Crest),50,OPEN,
 Texas Longhorns (Kahuna / Crest),145,OPEN,
 Texas State Bobcats (Kahuna),9,SOLD,brewercardauctions
 Texas Tech Red Raiders (Mascot),42,OPEN,
-Tulsa Golden Hurricane,2,OPEN,
-UCF Knights,10,OPEN,
-UCLA Bruins (Mascot),10,OPEN,
-UConn Huskies,7,OPEN,
-UNLV Rebels,2,OPEN,
+Tulsa Golden Hurricane,2,SOLD,gearupcards
+UCF Knights,3,SOLD,frankie_bones_sports_cards
+UCLA Bruins (Mascot),6,SOLD,slkwilly23
+UConn Huskies,2,SOLD,kcwalters
+UNLV Rebels,3,SOLD,frankdank15
 USC Trojans (Kahuna / Crest) **,115,OPEN,
 Utah Utes (Mascot / Kahuna),25,OPEN,
 Vanderbilt Commodores (Kahuna / Crest),25,OPEN,
-Virginia Cavaliers (Mascot),5,OPEN,
-Wake Forest Demon Deacons (Mascot),30,OPEN,
+Virginia Cavaliers (Mascot),1,SOLD,bceagle515
+Wake Forest Demon Deacons (Mascot),24,SOLD,frankie_bones_sports_cards
 Washington Huskies (Kahuna x2 / Crest),30,OPEN,
-Washington State Cougars (Mascot),2,OPEN,
-West Virginia Mountaineers,9,OPEN,
-Western Kentucky Hilltoppers (Mascot),7,OPEN,
-Western Michigan Broncos,2,OPEN,
+Washington State Cougars (Mascot),2,SOLD,bceagle515
+West Virginia Mountaineers,3,SOLD,bceagle515
+Western Kentucky Hilltoppers (Mascot),5,SOLD,beej_15
+Western Michigan Broncos,1,SOLD,bceagle515
 Wisconsin Badgers (Kahuna),17,OPEN,
-Wyoming Cowboys (Josh Allen),21,OPEN,
-"Other Obsidian: Hawaii, High School, Mont. State",9,OPEN,
-AFC EAST (Obsidian),62,OPEN,
+Wyoming Cowboys (Josh Allen),21,SOLD,kruegs
+"Other Obsidian: Hawaii, High School, Mont. State",4,SOLD,mattyrd9
+AFC EAST (Obsidian),60,SOLD,wscott20
 AFC NORTH (Obsidian),62,OPEN,
 AFC SOUTH (Obsidian),52,OPEN,
-AFC WEST (Obsidian),62,OPEN,
-NFC EAST (Obsidian),72,OPEN,
+AFC WEST (Obsidian),62,SOLD,wscott20
+NFC EAST (Obsidian),54,SOLD,baboons24
 NFC NORTH (Obsidian),72,OPEN,
 NFC SOUTH (Obsidian),52,OPEN,
 NFC WEST(Obsidian),62,OPEN,

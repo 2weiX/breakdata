@@ -1,11 +1,12 @@
 spot,price,state,buyer
 Arizona Cardinals,10,OPEN,
+Atlanta Falcons,10,SOLD,wolfpack4323
 Baltimore Ravens,16,OPEN,
 Buffalo Bills,18,SOLD,raymondii15022
 Carolina Panthers,18,OPEN,
 Giants Bears,55,SOLD,jagomacleod
 Cincinnati Bengals,16,SOLD,sssmokincards
-Cleveland Browns,20,OPEN,
+Cleveland Browns,17,SOLD,tac3954
 Dallas Cowboys,14.4,SOLD,damjaco
 Denver Broncos,12.6,SOLD,datboijon2
 Detroit Lions,16,OPEN,
@@ -29,4 +30,3 @@ Tampa Bay Buccaneers,12.8,SOLD,damjaco
 Tennessee Titans,18,SOLD,michaelt21
 Washington Commanders,12,SOLD,ding_rips
 Houston Texans ,10,OPEN,
-Atlanta Falcons,10,SOLD,wolfpack4323
