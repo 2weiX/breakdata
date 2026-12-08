@@ -1,14 +1,11 @@
 spot,price,state,buyer
-NFC EAST,,OPEN,
-NFC NORTH,,OPEN,
-NFC SOUTH,,OPEN,
-NFC WEST,,OPEN,
-AFC NORTH,,OPEN,
-AFC SOUTH,,OPEN,
-AFC EAST,,OPEN,
-AFC WEST,,OPEN,
-NBA,,OPEN,
-Miscelaneous,,OPEN,
-Black Pandora,,OPEN,
-NFL Autos,,OPEN,
-MLB,,OPEN,
+NFC NORTH,25,SOLD,jasonscottmcfarland
+NFC SOUTH,35,SOLD,rippacks406
+AFC NORTH,25,SOLD,rippacks406
+AFC SOUTH,21,SOLD,elaeric
+AFC EAST,31,SOLD,rippacks406
+AFC WEST,25,SOLD,migueljim29954
+Black Pandora,27,SOLD,migueljim29954
+NFL Autos,34,SOLD,elaeric
+MLB,32,SOLD,jasonscottmcfarland
+#10,1,OPEN,

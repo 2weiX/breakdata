@@ -1,33 +1,33 @@
 spot,price,state,buyer
 Arizona Cardinals,55,OPEN,
-Atlanta Falcons,15,OPEN,
+Atlanta Falcons,10,SOLD,mdubs_tradingcards
 Baltimore Ravens,35,OPEN,
-Buffalo Bills,65,OPEN,
-Carolina Panthers,15,OPEN,
-Chicago Bears,40,OPEN,
-Cincinnati Bengals,30,OPEN,
-Cleveland Browns,30,OPEN,
+Buffalo Bills,40,SOLD,franticsearch
+Carolina Panthers,10,SOLD,mdubs_tradingcards
+Chicago Bears,30,SOLD,thespudfathercards
+Cincinnati Bengals,22,SOLD,franticsearch
+Cleveland Browns,21,SOLD,adamjoh66220
 Dallas Cowboys,40,OPEN,
 Denver Broncos,35,OPEN,
-Detroit Lions,30,OPEN,
-Green Bay Packers,30,OPEN,
-Houston Texans,20,OPEN,
-Indianapolis Colts,15,OPEN,
+Detroit Lions,22,SOLD,franticsearch
+Green Bay Packers,24,SOLD,thespudfathercards
+Houston Texans,15,SOLD,franticsearch
+Indianapolis Colts,11,SOLD,mdubs_tradingcards
 Jacksonville Jaguars,16,SOLD,walawalabambam
-Kansas City Chiefs,60,OPEN,
-Las Vegas Raiders,80,OPEN,
-Los Angeles Chargers,25,OPEN,
-Los Angeles Rams,50,OPEN,
-Miami Dolphins,25,OPEN,
-Minnesota Vikings,20,OPEN,
+Kansas City Chiefs,30,SOLD,thespudfathercards
+Las Vegas Raiders,60,SOLD,kimberleon
+Los Angeles Chargers,15,SOLD,franticsearch
+Los Angeles Rams,35,SOLD,onikz
+Miami Dolphins,10,SOLD,franticsearch
+Minnesota Vikings,16,SOLD,franticsearch
 New England Patriots,58,SOLD,benjaminkee53690
-New Orleans Saints,30,OPEN,
-New York Giants,75,OPEN,
-New York Jets,35,OPEN,
+New Orleans Saints,11,SOLD,franticsearch
+New York Giants,38,SOLD,franticsearch
+New York Jets,28,SOLD,mjantman2
 Philadelphia Eagles,45,OPEN,
-Pittsburgh Steelers,35,OPEN,
-San Francisco 49ers,40,OPEN,
+Pittsburgh Steelers,20,SOLD,mdubs_tradingcards
+San Francisco 49ers,30,SOLD,thespudfathercards
 Seattle Seahawks,30,SOLD,franticsearch
 Tampa Bay Buccaneers,20,SOLD,walawalabambam
 Tennessee Titans,32,SOLD,mdubs_tradingcards
-Washington Commanders,30,OPEN,
+Washington Commanders,21,SOLD,adamjoh66220

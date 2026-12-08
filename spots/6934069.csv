@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,3,OPEN,
+Arizona Cardinals,3,SOLD,pnwjavier86
 Atlanta Falcons,3,SOLD,howardmcg
 Baltimore Ravens,3,OPEN,
 Buffalo Bills,4,SOLD,bjenkins3891
@@ -24,10 +24,10 @@ New England Patriots,3,OPEN,
 New Orleans Saints,3,OPEN,
 New York Giants,5,SOLD,alika52
 New York Jets,3,OPEN,
-Philadelphia Eagles,3,OPEN,
+Philadelphia Eagles,3,SOLD,pnwjavier86
 Pittsburgh Steelers,3,SOLD,howardmcg
 San Francisco 49ers,4,SOLD,howardmcg
 Seattle Seahawks,3,SOLD,howardmcg
 Tampa Bay Buccaneers,3,SOLD,howardmcg
-Tennessee Titans,3,OPEN,
+Tennessee Titans,3,SOLD,pnwjavier86
 Washington Commanders,4,SOLD,howardmcg

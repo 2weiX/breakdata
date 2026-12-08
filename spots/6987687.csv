@@ -1,14 +1,15 @@
 spot,price,state,buyer
-NFC EAST,,OPEN,
-NFC NORTH,,OPEN,
-NFC SOUTH,,OPEN,
-NFC WEST,,OPEN,
-AFC NORTH,,OPEN,
-AFC SOUTH,,OPEN,
-AFC EAST,,OPEN,
-AFC WEST,,OPEN,
-NBA,,OPEN,
-Miscelaneous,,OPEN,
-Black Pandora,,OPEN,
-NFL Autos,,OPEN,
-MLB,,OPEN,
+NFC EAST,16,SOLD,gunrizo1of1
+NFC NORTH,19,SOLD,gunrizo1of1
+NFC SOUTH,16,SOLD,blackopsbaseball21
+NFC WEST,9,SOLD,jmjohnson15
+AFC NORTH,19,SOLD,gunrizo1of1
+AFC SOUTH,18,SOLD,gunrizo1of1
+AFC EAST,18,SOLD,gunrizo1of1
+AFC WEST,19,SOLD,gunrizo1of1
+NBA,21,SOLD,gunrizo1of1
+Miscelaneous,26,SOLD,gunrizo1of1
+Black Pandora,20,SOLD,gunrizo1of1
+NFL Autos,26,SOLD,blackopsbaseball21
+MLB,18,SOLD,jmjohnson15
+#1,30,SOLD,capozay
