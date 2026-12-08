@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+New England Patriots,150,SOLD,buzzy_sports
+Philadelphia Eagles,119,SOLD,bglenn1522
+Buffalo Bills,123,SOLD,masonriver
+Kansas City Chiefs,115,SOLD,delidad3
+T,140,SOLD,delidad3
+T,116,SOLD,thunder_boomer
+Los Angeles Chargers,141,SOLD,thunder_boomer
+Pittsburgh Steelers,141,SOLD,thunder_boomer
+Cleveland Browns,141,SOLD,thunder_boomer
+Arizona Cardinals,135,SOLD,spyy134
+Minnesota Vikings,76,SOLD,hartbreaksnsingles
+Los Angeles Rams,141,SOLD,thunder_boomer
+New York Giants,135,SOLD,spyy134
+T,140,SOLD,thunder_boomer
+Indianapolis Colts,107,SOLD,buzzy_sports
+Dallas Cowboys,141,SOLD,buzzy_sports
+Cincinnati Bengals,175,SOLD,buzzy_sports
+T,93.5,SOLD,hartbreaksnsingles
+T,87,SOLD,buzzy_sports
+Baltimore Ravens,92,SOLD,buzzy_sports
+Detroit Lions,89,SOLD,buzzy_sports
+T,101,SOLD,buzzy_sports
+Jacksonville Jaguars,99,SOLD,endzonechasers
+T,98,SOLD,endzonechasers
+Chicago Bears,63,SOLD,antalian77
+San Francisco 49ers,99,SOLD,endzonechasers
+T,73,SOLD,antalian77
+Seattle Seahawks,58,SOLD,endzonechasers
+Houston Texans,26,SOLD,buzzy_sports
+Tennessee Titans,52,SOLD,yooperslabs
+Green Bay Packers,38,SOLD,yooperslabs
+Tampa Bay Buccaneers,40,SOLD,ahall17
+Washington Commanders,52,SOLD,yooperslabs
+Carolina Panthers,41,SOLD,endzonechasers
+New York Jets,34.85,SOLD,jrowell3
+Las Vegas Raiders,40,SOLD,ahall17
+Denver Broncos,40,SOLD,ahall17
+Miami Dolphins,38,SOLD,skunkycardemporium315
+Atlanta Falcons,48,SOLD,skunkycardemporium315
+MISC,63,SOLD,bglenn1522
+New Orleans Saints,19,SOLD,ahall17

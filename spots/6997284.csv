@@ -4,7 +4,7 @@ spot,price,state,buyer
 "Arizona State: Cutter Boley, Omarion Miller, Raiden Vines-Bright, Mascot Card",20,SOLD,keepelevated
 "Arkansas: KJ Jackson, Sutton Smith, Antwann Hill Jr., Chris Marshall",11,SOLD,keepelevated
 "B Others: Baylor Hayes, Benjamin Brahmer, Bill Davis, Brad Jackson, Brandon Tullis, Brett Eskildsen, Broc Lowry, Bryson Donelson, Bryson Washington",20,OPEN,
-"Baylor: Gavin Freeman, Robert Griffin III, Caden Knighten, Mascot Card",15,OPEN,
+"Baylor: Gavin Freeman, Robert Griffin III, Caden Knighten, Mascot Card",12,SOLD,4boyscards
 "Boise State: Sire Gaines, Juelz Goff, Dylan Riley",15,OPEN,
 "BYU: Bear Bachmeier, Tiger Bachmeier, Steve Young",65,OPEN,
 "C Others: Caden High, Carlos Del Rio-Wilson, Cataurus Hicks, Colton Joseph, Cyncir Bowers",15,OPEN,
@@ -13,7 +13,7 @@ spot,price,state,buyer
 "E+F+G Others: Eric Winters, Ethan Hapmpton, Fame Ijeboi, Garrett Oakley",10,OPEN,
 "Florida: Aaron Philo, Emmitt Smith, Tim Tebow, Danny Wuerffel, London Montgomery, TJ Abrams, Erin Andrews, Ben Hill Griffin Stadium The Swamp",90,OPEN,
 "Florida State: Lawayne McCoy, Micahi Danzy",40,OPEN,
-"Georgia: Landon Humphreys, Lawson Luckie, Chauncey Bowens, Dwight Phillips Jr., Isiah Canlon",25,OPEN,
+"Georgia: Landon Humphreys, Lawson Luckie, Chauncey Bowens, Dwight Phillips Jr., Isiah Canlon",25,SOLD,evanbav
 "Illinois: Katin Houser, Aidan Laughery, Ca'Lil Valentine, Collin Dixon, Jayshon Platt",15,OPEN,
 "Indiana: Turbo Richard, Josh Hoover, Nick Marsh, Khobie Martin, Tyrique Tucker, Mascot Card",20,SOLD,tsweitzer
 "J Others: J Turner, J Layne, J Barnes, J Craig, J Thomas, J Merklinger, J Smith, J Tibbs, J Scott, J Raynor, JC French IV, J Middlebrook, J Cobb, Joe Jackson, Jordan Gant, Jordan Napier, Jordan Shipp, Joseph Williams",45,OPEN,
@@ -39,10 +39,10 @@ Kentucky: Kenny Minchey,10,SOLD,esouthatx
 "Oklahoma: Tory Blaylock, Parker Livingstone, Sam Bradford, Billy Sims, Jayden Jackson, Taylor Wein",30,SOLD,esouthatx
 "Ole Miss: Kewan Lacy, Eli Manning",35,OPEN,
 "Oregon: Dante Moore, Jamari Johnson, Aaron Flowers, Teitum Tuioti, Jeremiah McClellan",35,SOLD,esouthatx
-"R Others: Re'Shaun Sanford II, Rodney Fields Jr., Ryan Browne, Rodney Tisdale Jr. ",40,OPEN,
+"R Others: Re'Shaun Sanford II, Rodney Fields Jr., Ryan Browne, Rodney Tisdale Jr. ",17,OPEN,
 "Rutgers: Dylan Lonergan, KJ Duff, Antwan Raymond, AJ Surace",25,OPEN,
 "S Others: Sammy Brown, Samuel Harris, Scotty Fox Jr.",15,OPEN,
-"South Carolina: LaNorris Sellers, Sterling Sharpe, Matt Fuller, Vicari Swain",40,OPEN,
+"South Carolina: LaNorris Sellers, Sterling Sharpe, Matt Fuller, Vicari Swain",40,SOLD,ddavis41
 "T+V Others: T.J. Moore, Tae Meadows, Tre Spivey, Victor Snow",15,OPEN,
 "Tennessee: Braylon Staley, Peyton Manning, Ethan Davis, Javin Gordon, Neyland Stadium ",35,OPEN,
 "Texas A&M: Johnny Manziel, Marcel Reed, Ashton Bethe-Roman, Jamarion Morrow, Jerome Myles, Kyle Field (Stadium)",25,OPEN,
@@ -54,6 +54,6 @@ Kentucky: Kenny Minchey,10,SOLD,esouthatx
 Vanderbilt Jared Curtis,25,OPEN,
 "Wake Forest: Gio Lopez, Carlos Hernandez, Ty Clark III, Mascot Card",45,OPEN,
 "Washington: Dezmen Roebuck, Demond Williams Jr., Elijah Brown, Jayden Limar",85,OPEN,
-"West Virginia (Tavon Austin Auto, Cam Cook Auto)",35,OPEN,
+"West Virginia (Tavon Austin Auto, Scotty Fox Jr Auto, Cam Cook Auto)",42,OPEN,
 Firebaugh High School (Josh Allen),20,OPEN,
 "Stadium All Others: Jordan-Hare Stadium (Auburn), Beaver Stadium (Penn State)",40,OPEN,

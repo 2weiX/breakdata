@@ -1,34 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,110,OPEN,
-Baltimore Ravens,45,OPEN,
+Arizona Cardinals,100,OPEN,
+Baltimore Ravens,40,OPEN,
 Buffalo Bills/Seattle Seahawks/Las Vagas Raiders / New England Patriots ,248,SOLD,g_johnson19
 Carolina Panthers,15,SOLD,sodano33
 Chicago Bears/SEC/ Independent/Mountsin West,140,SOLD,dw2835
 Cincinnati Bengals,50,SOLD,cookinupcollectibles
 Cleveland Browns,30.4,SOLD,squirtle34
-Dallas Cowboys,50,OPEN,
+Dallas Cowboys,40,OPEN,
 Denver Broncos,32.4,SOLD,daktr_robbs
-Detroit Lions,45,OPEN,
-Green Bay Packers,38,OPEN,
+Detroit Lions,40,OPEN,
+Green Bay Packers,35,OPEN,
 Houston Texans,20,OPEN,
-Indianapolis Colts,35,OPEN,
-Jacksonville Jaguars,45,OPEN,
+Indianapolis Colts,30,OPEN,
+Jacksonville Jaguars,40,OPEN,
 Kansas City Chiefs,85,SOLD,flexxdaripper
-Los Angeles Chargers,45,OPEN,
-Los Angeles Rams,65,OPEN,
+Los Angeles Chargers,40,OPEN,
+Los Angeles Rams,60,OPEN,
 Miami Dolphins,28.8,SOLD,tankerman57
-Minnesota Vikings,40,OPEN,
-New Orleans Saints,55,OPEN,
-New York Giants,45,OPEN,
+Minnesota Vikings,35,OPEN,
+New Orleans Saints,50,OPEN,
+New York Giants,40,OPEN,
 New York Jets,20,OPEN,
 Philadelphia Eagles,40,SOLD,daktr_robbs
-San Francisco 49ers,55,OPEN,
-Tennessee Titans,75,OPEN,
-Washington Commanders/PittsBurgh  Steelers,70,SOLD,sodano33
-BIG 10 ,50,SOLD,dw2835
-ACC,56,OPEN,
-Mid-American/American,36,OPEN,
-Pac 12,35,OPEN,
-Conference USA,32,OPEN,
+San Francisco 49ers,50,OPEN,
 Tampa Bay Buccaneers/Atlanta Falcons,90,SOLD,g_johnson19
+Tennessee Titans,65,OPEN,
+Washington Commanders/PittsBurgh  Steelers,70,SOLD,sodano33
 BIG 12,42,SOLD,dw2835
+BIG 10 ,50,SOLD,dw2835
+ACC,55,OPEN,
+Mid-American/American,32,OPEN,
+Pac 12,32,OPEN,
+Conference USA,25,OPEN,

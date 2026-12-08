@@ -1,32 +1,33 @@
 spot,price,state,buyer
-#1,45,SOLD,sc00tertrash
-#2,30,SOLD,sc00tertrash
-#3,21,SOLD,sc00tertrash
-#4,48,SOLD,wifletch1971
-#5,20,SOLD,sc00tertrash
-#6,27,SOLD,sc00tertrash
-#7,20,SOLD,crizbbacon
-#8,20,SOLD,grassisgreencards
-#9,20,SOLD,sc00tertrash
-#10,25,SOLD,crizbbacon
-#11,10,SOLD,sc00tertrash
-#12,13,SOLD,dta_mob
-#13,26,SOLD,grassisgreencards
-#14,20,SOLD,sc00tertrash
-#15,20,SOLD,dta_mob
-#16,2,SOLD,sc00tertrash
-#17,40,SOLD,nypatriot
-#18,50,SOLD,sc00tertrash
-#19,6,SOLD,donscardboardchaos
-#20,11,SOLD,sc00tertrash
-#21,15,SOLD,dta_mob
-#22,8,SOLD,sc00tertrash
-#23,21,SOLD,dta_mob
-#24,20,SOLD,sc00tertrash
-#25,25,SOLD,sc00tertrash
-#26,11,SOLD,grassisgreencards
-#27,5,SOLD,donscardboardchaos
-#28,27,SOLD,nypatriot
-#29,16,SOLD,tjmt38
-#30,21,SOLD,sc00tertrash
-#31,1,OPEN,
+Detroit Lions,45,SOLD,sc00tertrash
+Seattle Seahawks,30,SOLD,sc00tertrash
+New England Patriots,21,SOLD,sc00tertrash
+Cincinnati Bengals,48,SOLD,wifletch1971
+Minnesota Vikings,20,SOLD,sc00tertrash
+Tennessee Titans,27,SOLD,sc00tertrash
+Denver Broncos,20,SOLD,crizbbacon
+Cleveland Browns,20,SOLD,grassisgreencards
+Pittsburgh Steelers,20,SOLD,sc00tertrash
+Philadelphia Eagles,25,SOLD,crizbbacon
+Houston Texans,10,SOLD,sc00tertrash
+Los Angeles Rams,13,SOLD,dta_mob
+New Orleans Saints,26,SOLD,grassisgreencards
+Green Bay Packers,20,SOLD,sc00tertrash
+Indianapolis Colts,20,SOLD,dta_mob
+Kansas City Chiefs,2,SOLD,sc00tertrash
+New York Jets,40,SOLD,nypatriot
+Washington Commanders,50,SOLD,sc00tertrash
+Arizona Cardinals,6,SOLD,donscardboardchaos
+Baltimore Ravens,11,SOLD,sc00tertrash
+Dallas Cowboys,15,SOLD,dta_mob
+Tampa Bay Buccaneers,8,SOLD,sc00tertrash
+Carolina Panthers,21,SOLD,dta_mob
+New York Giants,20,SOLD,sc00tertrash
+Buffalo Bills,25,SOLD,sc00tertrash
+Jacksonville Jaguars,11,SOLD,grassisgreencards
+Las Vegas Raiders,5,SOLD,donscardboardchaos
+Chicago Bears,27,SOLD,nypatriot
+Atlanta Falcons,16,SOLD,tjmt38
+San Francisco 49ers,21,SOLD,sc00tertrash
+Miami Dolphins,34,SOLD,nypatriot
+Los Angeles Chargers,49,SOLD,sc00tertrash

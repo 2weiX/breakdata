@@ -1,48 +1,14 @@
 spot,price,state,buyer
-A + B Others,,OPEN,
-C/D/F Others,,OPEN,
-G/H/I/M Others,,OPEN,
-N + P Others,,OPEN,
-S + T Others,,OPEN,
-U Others,,OPEN,
-V + W Others,,OPEN,
-Kansas + Kansas State,,OPEN,
-Kentucky + Louisiana + Louisville,,OPEN,
-Maryland + Michigan State,,OPEN,
-Nebraska + Northwestern + Vanderbilt,,OPEN,
-Alabama,,OPEN,
-Arizona State,,OPEN,
-Arkansas,,OPEN,
-Auburn,,OPEN,
-Baylor,,OPEN,
-BYU,,OPEN,
-California,,OPEN,
-Clemson,,OPEN,
-Florida,,OPEN,
-Florida State,,OPEN,
-Georgia,,OPEN,
-Indiana,,OPEN,
-Illinois,,OPEN,
-LSU,,OPEN,
-Miami,,OPEN,
-Michigan,,OPEN,
-Mississippi State,,OPEN,
-Notre Dame,,OPEN,
-Ohio State,,OPEN,
-Oklahoma,,OPEN,
-Oklahoma State,,OPEN,
-Ole Miss,,OPEN,
-Oregon,,OPEN,
-Pittsburgh,,OPEN,
-Rutgers,,OPEN,
-San Diego State,,OPEN,
-South Carolina,,OPEN,
-TCU,,OPEN,
-Tennessee,,OPEN,
-Texas A&M,,OPEN,
-Texas,,OPEN,
-Texas Tech,,OPEN,
-USC,,OPEN,
-Wake Forest,,OPEN,
-Washington,,OPEN,
-West Virginia,,OPEN,
+Rutgers,13,SOLD,new_ma68
+Ole Miss,11,SOLD,momo77744
+Nebraska + Northwestern + Vanderbilt,9,SOLD,new_ma68
+Oregon,9,SOLD,new_ma68
+Tennessee,10,SOLD,new_ma68
+Clemson,9,SOLD,momo77744
+USC,9,SOLD,new_ma68
+Auburn,13,SOLD,new_ma68
+Oklahoma State,9,SOLD,momo77744
+Notre Dame,9,SOLD,tillycardz
+Indiana,7,SOLD,momo77744
+San Diego State,7,SOLD,momo77744
+#13,1,OPEN,

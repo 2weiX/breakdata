@@ -1,11 +1,11 @@
 spot,price,state,buyer
-"Dallas Cowboys, Minnesota Vikings, Tampa Bay Buccaneers",28,SOLD,kd8arz
+"Detroit Lions, Minnesota Vikings, Tampa Bay Buccaneers",28,SOLD,kd8arz
 "Chicago Bears, San Francisco 49ers",16.2,SOLD,kd8arz
 Kansas City Chiefs,10,SOLD,lizzysbreaks
 TRADE TO STORMS,10,SOLD,young_ghost
 "Atlanta Falcons, Green Bay Packers, Los Angeles Rams",18,SOLD,storms23
 New York Jets,15,SOLD,young_ghost
-"Buffalo Bills, New York Giants, Tennessee Titans",18,SOLD,storms23
+"Buffalo Bills, Jacksonville Jaguars, New York Giants, Tennessee Titans",18,SOLD,storms23
 Denver Broncos,7.2,SOLD,eduardosal41588
 TRADE TO STORMS,8,SOLD,eduardosal41588
 Indianapolis Colts,8,SOLD,bbqguru
@@ -14,7 +14,10 @@ Cleveland Browns,8,SOLD,brushgoblin
 "Houston Texans, New England Patriots",18,SOLD,jupiter_joe
 Seattle Seahawks,8,SOLD,richardpar81357
 Carolina Panthers,8,SOLD,bbqguru
-"Cincinnati Bengals, Detroit Lions, Las Vegas Raiders",25.2,SOLD,bizzie616
+"Cincinnati Bengals, Las Vegas Raiders",25.2,SOLD,bizzie616
 Arizona Cardinals,8,SOLD,kd8arz
-Baltimore Ravens,8,SOLD,richardpar81357
-#19,1,OPEN,
+"Baltimore Ravens, Los Angeles Chargers",8,SOLD,richardpar81357
+Washington Commanders,6,SOLD,treal14
+GAVE TO RICHARD,5,SOLD,bizzie616
+GAVE TO STORMS,4,SOLD,bizzie616
+"Miami Dolphins, New Orleans Saints, Philadelphia Eagles",6,SOLD,kd8arz

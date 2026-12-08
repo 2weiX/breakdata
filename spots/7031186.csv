@@ -1,48 +1,48 @@
 spot,price,state,buyer
-A + B Others,,OPEN,
-C/D/F Others,,OPEN,
-G/H/I/M Others,,OPEN,
-N + P Others,,OPEN,
-S + T Others,,OPEN,
-U Others,,OPEN,
-V + W Others,,OPEN,
-Kansas + Kansas State,,OPEN,
-Kentucky + Louisiana + Louisville,,OPEN,
-Maryland + Michigan State,,OPEN,
-Nebraska + Northwestern + Vanderbilt,,OPEN,
-Alabama,,OPEN,
-Arizona State,,OPEN,
-Arkansas,,OPEN,
-Auburn,,OPEN,
-Baylor,,OPEN,
-BYU,,OPEN,
-California,,OPEN,
-Clemson,,OPEN,
-Florida,,OPEN,
-Florida State,,OPEN,
-Georgia,,OPEN,
-Indiana,,OPEN,
-Illinois,,OPEN,
-LSU,,OPEN,
-Miami,,OPEN,
-Michigan,,OPEN,
-Mississippi State,,OPEN,
-Notre Dame,,OPEN,
-Ohio State,,OPEN,
-Oklahoma,,OPEN,
-Oklahoma State,,OPEN,
-Ole Miss,,OPEN,
-Oregon,,OPEN,
-Pittsburgh,,OPEN,
-Rutgers,,OPEN,
-San Diego State,,OPEN,
-South Carolina,,OPEN,
-TCU,,OPEN,
-Tennessee,,OPEN,
-Texas A&M,,OPEN,
-Texas,,OPEN,
-Texas Tech,,OPEN,
-USC,,OPEN,
-Wake Forest,,OPEN,
-Washington,,OPEN,
-West Virginia,,OPEN,
+Florida,13,SOLD,new_ma68
+BYU,19,SOLD,brandonbor13631
+V + W Others,19,SOLD,brandonbor13631
+California,13,SOLD,new_ma68
+Miami,14,SOLD,new_ma68
+Washington,11,SOLD,chiefc29
+USC,9,SOLD,new_ma68
+Wake Forest,1,SOLD,chiefc29
+Nebraska + Northwestern + Vanderbilt,9,SOLD,brandonbor13631
+LSU,10,SOLD,brandonbor13631
+Clemson,16,SOLD,brandonbor13631
+Notre Dame,16,SOLD,brandonbor13631
+South Carolina,16,SOLD,brandonbor13631
+Oregon,17,SOLD,brandonbor13631
+Kentucky + Louisiana + Louisville,16,SOLD,brandonbor13631
+Oklahoma State,17,SOLD,brandonbor13631
+Mississippi State,12,SOLD,eazye55
+S + T Others,11,SOLD,brandonbor13631
+Texas A&M,4,SOLD,brandonbor13631
+C/D/F Others,16,SOLD,brandonbor13631
+Michigan,14,SOLD,jefem34
+Arkansas,14,SOLD,jefem34
+Tennessee,11,SOLD,btvt
+A + B Others,10,SOLD,eazye55
+West Virginia,13,SOLD,chiefc29
+Illinois,14,SOLD,jefem34
+Oklahoma,14,SOLD,jefem34
+Auburn,15,SOLD,howwid
+Ole Miss,15,SOLD,btvt
+Baylor,11,SOLD,chiefc29
+U Others,17,SOLD,brandonbor13631
+Rutgers,16,SOLD,brandonbor13631
+Texas Tech,10,SOLD,momo77744
+Florida State,13,SOLD,jefem34
+Ohio State,12,SOLD,brandonbor13631
+Tradeback,13,SOLD,brandonbor13631
+Texas,14,SOLD,brandonbor13631
+G/H/I/M Others,14,SOLD,jefem34
+Pittsburgh,11,SOLD,btvt
+Indiana,9,SOLD,momo77744
+Arizona State,9,SOLD,tillycardz
+Alabama,10,SOLD,jefem34
+Georgia,8,SOLD,momo77744
+San Diego State,8,SOLD,howwid
+N + P Others,10,SOLD,tillycardz
+Maryland + Michigan State,5,SOLD,momo77744
+"Kansas + Kansas State, TCU",13,SOLD,chiefc29

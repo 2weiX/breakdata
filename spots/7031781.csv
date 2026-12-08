@@ -1,0 +1,37 @@
+spot,price,state,buyer
+#1,8,SOLD,bar_nonej
+#2,9,SOLD,bar_nonej
+"Vanderbilt + Marshall + Fresno State (Jared Curtis, Carlos Del Rio-Wilson, Bryson Donelson Autos)",10,SOLD,bar_nonej
+"Miami (CHASER) (Ray Lewis, Ed Reed, Michael Irvin, Darian Mensah, Cooper Barkate, Bryce Fitzgerald, CharMar Brown, Joshua Moore Autos)",9,SOLD,bar_nonej
+"Indiana (Josh Hoover, Nick Marsh, Turbo Richard, Khobie Martin, Tyrique Tucker Autos)",9,SOLD,therealgavo
+"Florida State (Peter Warrick, Micahi Danzy Autos)",13,SOLD,bar_nonej
+"Mississippi State + Boston College (CHASER) (Kamario Taylor, Fluff Bothwell, Doug Flutie Autos)",21,SOLD,rsop11
+"Wake Forest + Virginia Tech (Gio Lopez, Carlos Hernandez, Ty Clark III, Bill Davis, Que'Sean Brown Autos)",9,SOLD,sfoister
+"South Carolina (CHASER) (LaNorris Sellers, Sterling Sharpe, Matt Fuller, Vicari Swain Autos)",11,SOLD,rsop11
+"Michigan (CHASER) (Tom Brady, Bryce Underwood, Charles Woodson, Bryson Kuzdzal, JJ Buchanan, John Henry Daley Autos)",10,SOLD,sfoister
+"Oklahoma State (CHASER) (Barry Sanders, Drew Mestemaker, Caleb Hawkins, Chris Barnes Autos)",11,SOLD,rsop11
+Iowa State (Jaylen Raynor Auto),9,SOLD,imarealninjah
+#13,9,SOLD,imarealninjah
+"Tennessee (CHASER) (Peyton Manning, Ethan Davis, Javin Gordon Autos)",9,SOLD,imarealninjah
+Wyoming (Samuel Harris Auto),11,SOLD,bar_nonej
+"USC (CHASER) (Marcus Allen, Jayden Maiava, Matt Leinart, Waymond Jordan, King Miller, Terrell Anderson Autos)",6,SOLD,johnnyjim95802
+"Pittsburgh (CHASER) (Tony Dorsett, Mason Heintschel, Cataurus Hicks, Ja’Kyrian Turner Autos)",11,SOLD,tgunzo
+"Georgia Tech + Texas State + Tulsa + Appalachian State (Malachi Hosley, Brad Jackson, Baylor Hayes, Luke Combs Autos)",1,SOLD,tgunzo
+"Ohio State + Northwestern (Bo Jackson, Troy Smith, Isaiah West, Mike Greenberg, Caleb Komolafe, Griffin Wilde, Joseph Himon II Autos)",11,SOLD,tgunzo
+"LSU (CHASER) (Jayden Daniels, Tim McGraw, Caden Durham, Jackson Harris, Tre Brown III Autos)",11,SOLD,imarealninjah
+"San Diego State + SMU (CHASER) (Marshall Faulk, Lucky Sutton, Jordan Napier, Kendrick Raphael, Yamir Knight, Yannick Smith Autos)",14,SOLD,jlszes73
+"Houston + Maryland (Makhi Hughes, Re'Shaun Sanford II, Amare Thomas, Zion Elee, Zahir Mathis, DeJuan Williams, Na’eem Abdul-Rahim Gladding, Sidney Stewart Autos)",12,SOLD,tgunzo
+"Penn State + Purdue (Benjamin Brahmer, Brett Eskildsen, Ryan Browne, Fame Ijeboi Autos)",12,SOLD,mickar20018
+Southern Miss (Ethan Hampton Auto),12,SOLD,tgunzo
+"Rutgers + UCLA (Dylan Lonergan, KJ Duff, Antwan Raymond, Wayne Knight, Mikey Matthews, Dylan Lee Autos)",11,SOLD,hmaumau6753
+"Stanford + TCU (Micah Ford, Caden High, Jaden Craig, Adam Schobel Autos)",17,SOLD,jlszes73
+"Washington (Demond Williams Jr., Elijah Brown, Dezmen Roebuck, Jayden Limar Autos)",12,SOLD,cricket37
+"West Virginia (CHASER) (Tavon Austin, Scotty Fox Jr., Cam Cook Autos)",11,SOLD,cricket37
+"Arkansas (Antwann Hill Jr., KJ Jackson, Chris Marshall, Sutton Smith Autos)",19,SOLD,tgunzo
+"Baylor (CHASER) (Robert Griffin III, Caden Knighten, Gavin Freeman Autos)",18,SOLD,cricket37
+"Ole Miss + Louisville (CHASER) (Eli Manning, Kewan Lacy, Keyjuan Brown Autos)",24,SOLD,jlszes73
+"Texas (CHASER) (Arch Manning, Vince Young, Ricky Williams, Earl Campbell, Cam Coleman, Emmett Mosley V, Graceson Littleton, Hollywood Smothers, Ryan Niblett Autos)",13,SOLD,jlszes73
+"Navy + Akron + Charlotte (CHASER) (Roger Staubach, Jordan Gant, Jaden Barnes Autos)",11,SOLD,hmaumau6753
+"BYU (CHASER) (Steve Young, Bear Bachmeier, Tiger Bachmeier Autos)",14,SOLD,cricket37
+"Utah + UConn + UCF (Byrd Ficklin, Braden Pegan, Kyri Shoels, Jake Merklinger, Cyncir Bowers, Alonza Barnett III, Duane Thomas Jr., Dylan Wade Autos)",11,SOLD,jlszes73
+#36,1,OPEN,

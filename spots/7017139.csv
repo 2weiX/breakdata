@@ -1,34 +1,36 @@
 spot,price,state,buyer
-Cardinals/Suns/Diamondbacks,,OPEN,
-Falcons/Hawks/Braves,,OPEN,
-Ravens/Kings/Orioles,,OPEN,
-Bills/Raptors/Blue Jays,,OPEN,
-Panthers/Hornets,,OPEN,
-Bears/Bulls/Cubs,,OPEN,
-Bengals/Reds,,OPEN,
-Browns/Cavaliers/Guardians,,OPEN,
-Cowboys/Mavericks/Rangers,,OPEN,
-Broncos/Nuggets/Rockies,,OPEN,
-Lions/Pistons/Tigers,,OPEN,
-Packers/Bucks/Brewers,,OPEN,
-Texans/Rockets/Astros,,OPEN,
-Colts/Pacers/White Sox,,OPEN,
-Jaguars/Padres,,OPEN,
-Chiefs/Thunder/Royals,,OPEN,
-Raiders/Jazz/Athletics,,OPEN,
-Chargers/Clippers/Dodgers,,OPEN,
-Rams/Lakers/Angels,,OPEN,
-Dolphins/Heat/Marlins,,OPEN,
-Vikings/Timberwolves/Twins,,OPEN,
-Patriots/Celtics/Red Sox,,OPEN,
-Saints/Pelicans,,OPEN,
-Giants/Knicks/Yankees,,OPEN,
-Jets/Nets/Mets,,OPEN,
-Eagles/76ers/Phillies,,OPEN,
-Steelers/Spurs/Pirates,,OPEN,
-49ers/Warriors/Giants,,OPEN,
-Seahawks/Trail Blazers/Mariners,,OPEN,
-Buccaneers/Magic/Rays,,OPEN,
-Titans/Grizzlies/Cardinals,,OPEN,
-Commanders/Wizards/Nationals,,OPEN,
-MISC,,OPEN,
+#1,5,SOLD,elew202
+Giants/Knicks/Yankees,4,SOLD,dougd123
+Dolphins/Heat/Marlins,4,SOLD,christine81366
+Chiefs/Thunder/Royals,7,SOLD,elew202
+Bills/Raptors/Blue Jays,6,SOLD,christine81366
+Bears/Bulls/Cubs,4,SOLD,christine81366
+Commanders/Wizards/Nationals,5,SOLD,mattfrankus
+Packers/Bucks/Brewers,5,SOLD,alyshabaldwin926
+Falcons/Hawks/Braves,4,SOLD,mattfrankus
+Lions/Pistons/Tigers,3,SOLD,alyshabaldwin926
+Broncos/Nuggets/Rockies,4,SOLD,fireman1427
+Saints/Pelicans,4,SOLD,fireman1427
+Seahawks/Trail Blazers/Mariners,4,SOLD,fireman1427
+Chargers/Clippers/Dodgers,4,SOLD,fireman1427
+#15,4,SOLD,dougd123
+49ers/Warriors/Giants,5,SOLD,dougd123
+Rams/Lakers/Angels,3,SOLD,christine81366
+Panthers/Hornets,1,SOLD,fireman1427
+Bengals/Reds,5,SOLD,joshcol67major
+Vikings/Timberwolves/Twins,5,SOLD,fireman1427
+MISC,4,SOLD,jimmysny
+Cowboys/Mavericks/Rangers,5,SOLD,airdogma
+Steelers/Spurs/Pirates,4,SOLD,jimmyking32
+Eagles/76ers/Phillies,3,SOLD,fireman1427
+Raiders/Jazz/Athletics,3,SOLD,jimmysny
+Colts/Pacers/White Sox,3,SOLD,christine81366
+Cardinals/Suns/Diamondbacks,2,SOLD,clintonhaun
+Buccaneers/Magic/Rays,4,SOLD,fireman1427
+Jaguars/Padres,2,SOLD,adamscheffter
+Jets/Nets/Mets,3,SOLD,christine81366
+Browns/Cavaliers/Guardians,3,SOLD,dougd123
+Patriots/Celtics/Red Sox,3,SOLD,dougd123
+Titans/Grizzlies/Cardinals,2,SOLD,clintonhaun
+Texans/Rockets/Astros,4,SOLD,jimmysny
+Ravens/Kings/Orioles,5,SOLD,jimmysny
