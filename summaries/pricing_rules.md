@@ -1,6 +1,6 @@
 # Pricing rules — when a fair price is calculable
 
-Generated 2026-12-08T02:30:02+00:00Z by `tools/fair_price.py`. The unit is
+Generated 2026-12-08T06:30:03+00:00Z by `tools/fair_price.py`. The unit is
 **EUR per team per BOX** (a team spot's price divided by the boxes behind its board).
 Source boards: completed, sold-out, PICK_YOUR, TEAM, product named. RANDOM never
 contributes. EUR throughout.
@@ -34,9 +34,9 @@ observations exist the measured discount belongs here; v1 does not apply one - m
 
 ## Coverage of this build
 
-Boards with a parsed box count: 250 of 437 priceable
-(57%). Observations: 7289 over
-1560 product+kind+team rows; CALCULABLE (`yes`): 397. Products covered:
+Boards with a parsed box count: 252 of 440 priceable
+(57%). Observations: 7347 over
+1560 product+kind+team rows; CALCULABLE (`yes`): 398. Products covered:
 Chrome, Cosmic Chrome, Donruss, Finest, Flagship, Heritage, Holiday, Inception, Midnight, Mixed, Prizm, Resurgence, Select, Signature Class
 
 ## Honesty rules
