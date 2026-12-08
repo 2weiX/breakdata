@@ -1,6 +1,5 @@
 spot,price,state,buyer
 Arizona Cardinals,10,OPEN,
-Atlanta Falcons,10,OPEN,
 Baltimore Ravens,16,OPEN,
 Buffalo Bills,18,SOLD,raymondii15022
 Carolina Panthers,18,OPEN,
@@ -31,3 +30,4 @@ Tennessee Titans,18,SOLD,michaelt21
 Washington Commanders,12,SOLD,ding_rips
 Houston Texans ,10,OPEN,
 "Dolphins, Jets, Texans, Colts, Falcons, Cardinals",39,OPEN,
+Atlanta Falcons,10,SOLD,wolfpack4323

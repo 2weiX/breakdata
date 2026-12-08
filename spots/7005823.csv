@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+#1,135,SOLD,chewmas
+Los Angeles Rams,160,SOLD,chewmas
+Minnesota Vikings,200,SOLD,chewmas
+Philadelphia Eagles,185,SOLD,chewmas
+Green Bay Packers,200,SOLD,chewmas
+Carolina Panthers,195,SOLD,chewmas
+#7,195,SOLD,colinper91286
+San Francisco 49ers,210,SOLD,colinper91286
+Kansas City Chiefs,165,SOLD,tysonfuj
+#10,175,SOLD,tysonfuj
+#11,25,SOLD,chewmas
+New England Patriots,120,SOLD,chewmas
+Dallas Cowboys,102,SOLD,colinper91286
+Cleveland Browns,149,SOLD,colinper91286
+Las Vegas Raiders,118,SOLD,chewmas
+#16,120,SOLD,chewmas
+NIL,139,SOLD,tysonfuj
+Buffalo Bills,137,SOLD,tysonfuj
+#19,150,SOLD,tysonfuj
+#20,138,SOLD,tysonfuj
+Detroit Lions,116,SOLD,colinper91286
+Chicago Bears,125,SOLD,colinper91286
+#23,105,SOLD,colinper91286
+Baltimore Ravens,145,SOLD,tysonfuj
+Los Angeles Chargers,150,SOLD,colinper91286
+Tennessee Titans,150,SOLD,tysonfuj
+#27,105,SOLD,vegaslivinlee87
+#28,170,SOLD,tysonfuj
+#29,11,SOLD,vegaslivinlee87
+Cincinnati Bengals,10,SOLD,vegaslivinlee87
+#31,106,SOLD,vegaslivinlee87
+Washington Commanders,105,SOLD,vegaslivinlee87
+New York Giants,136,SOLD,vegaslivinlee87
+Pittsburgh Steelers,105,SOLD,vegaslivinlee87
+Tampa Bay Buccaneers,22,SOLD,chonjavez
+"Arizona Cardinals, Miami Dolphins",39,SOLD,grillinator86
+"Houston Texans, New Orleans Saints",50,SOLD,grillinator86
+"Atlanta Falcons, New York Jets",62,SOLD,grillinator86
+"Jacksonville Jaguars, Seattle Seahawks",66,SOLD,chewmas
+"Denver Broncos, Indianapolis Colts",120,SOLD,chewmas

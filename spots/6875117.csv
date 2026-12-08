@@ -1,9 +1,4 @@
 spot,price,state,buyer
-Arizona Cardinals,35,OPEN,
-Atlanta Falcons,20,OPEN,
-Baltimore Ravens,23,OPEN,
-Buffalo Bills,60,OPEN,
-Carolina Panthers,20,OPEN,
 Chicago Bears,28,SOLD,makten
 Cincinnati Bengals,45,SOLD,archie2425
 Cleveland Browns,25,SOLD,911cardz
@@ -11,22 +6,23 @@ Dallas Cowboys,22,SOLD,makten
 Denver Broncos,25,SOLD,gmo5984
 Detroit Lions,25,SOLD,ram8766
 Green Bay Packers,25,SOLD,grigzcollects
-Houston Texans,20,OPEN,
-Indianapolis Colts,20,OPEN,
-Jacksonville Jaguars,25,OPEN,
 Kansas City Chiefs,25,SOLD,gmo5984
-Las Vegas Raiders,60,OPEN,
-Los Angeles Chargers,17,OPEN,
-Los Angeles Rams,27,OPEN,
-Miami Dolphins,20,OPEN,
-Minnesota Vikings,24,OPEN,
-New England Patriots,28,OPEN,
-New Orleans Saints,23,OPEN,
 New York Giants,22,SOLD,louis1128
-New York Jets,23,OPEN,
-Philadelphia Eagles,25,OPEN,
-Pittsburgh Steelers,25,OPEN,
-San Francisco 49ers,50,OPEN,
 Seattle Seahawks,22,SOLD,makten
-Tampa Bay Buccaneers,28,OPEN,
 Washington Commanders,20,SOLD,gmo5984
+Arizona Cardinals,35,SOLD,badgerdanno
+Buffalo Bills,45,SOLD,marykate_notashley
+Carolina Panthers,20,SOLD,badgerdanno
+Houston Texans,14.25,SOLD,gmo5984
+Indianapolis Colts,12,SOLD,gmo5984
+Jacksonville Jaguars,25,SOLD,grigzcollects
+Las Vegas Raiders-Ravens-Chargers-Eagles-Falcons-Dolphins,140,SOLD,makten
+Los Angeles Rams,27,SOLD,badgerdanno
+Minnesota Vikings,20,SOLD,stratosberg
+New England Patriots,24,SOLD,dudewheresmycards2025
+New Orleans Saints,20,SOLD,raidersdowntown
+New York Jets,20,SOLD,makten
+Pittsburgh Steelers,15,SOLD,grigzcollects
+San Francisco 49ers,43,SOLD,makten
+Tampa Bay Buccaneers,23,SOLD,dudewheresmycards2025
+Denver Broncos ,18,SOLD,gmo5984

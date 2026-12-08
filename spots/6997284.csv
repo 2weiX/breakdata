@@ -1,7 +1,6 @@
 spot,price,state,buyer
 "A Others: Adam Schobel, Alessio Milivojevic, Alonza Barnett III, Amare Thomas, Amari Odom",15,OPEN,
 "Alabama: Cederian Morgan, Bryce Young, Daniel Hill Jr., Ezavier Crowell, Kevin Riley, Lotzeir Brooks, Yhonzae Pierre, Saban Field at Bryant-Denny Stadium",25,OPEN,
-"Arizona State: Cutter Boley, Omarion Miller, Raiden Vines-Bright, Mascot Card",20,OPEN,
 "Arkansas: KJ Jackson, Sutton Smith, Antwann Hill Jr., Chris Marshall",15,OPEN,
 "B Others: Baylor Hayes, Benjamin Brahmer, Bill Davis, Brad Jackson, Brandon Tullis, Brett Eskildsen, Broc Lowry, Bryson Donelson, Bryson Washington",20,OPEN,
 "Baylor: Gavin Freeman, Robert Griffin III, Caden Knighten, Mascot Card",15,OPEN,
@@ -19,7 +18,6 @@ spot,price,state,buyer
 "J Others: J Turner, J Layne, J Barnes, J Craig, J Thomas, J Merklinger, J Smith, J Tibbs, J Scott, J Raynor, JC French IV, J Middlebrook, J Cobb, Joe Jackson, Jordan Gant, Jordan Napier, Jordan Shipp, Joseph Williams",45,OPEN,
 "K+L+Y Others: Kaelan Chudzinski, Kendrick Raphael, Lucky Sutton, Lunch Winfield, Yamir Knight, Yannick Smith, KK Smith",20,OPEN,
 "Kansas: Nik McMillan, Chase Jenkins, Cam Pickett, Jalen Dupree, Mascot Card",20,OPEN,
-Kentucky: Kenny Minchey,20,OPEN,
 "Legends+Fan Others: Doug Flutie, Roger Staubach, Tony Dorsett, Marshall Faulk, Tavon Austin, Luke Combs",25,OPEN,
 "Louisville: Tre Richardson, Lamar Jackson, Keyjuan Brown",20,OPEN,
 "LSU: Jackson Harris, Caden Durham, Joe Burrow, Jayden Daniels, Tre Brown III, Tim McGraw, Tiger Stadium",80,OPEN,
@@ -31,14 +29,11 @@ Kentucky: Kenny Minchey,20,OPEN,
 "Mississippi State: Fluff Bothwell, Kamario Taylor",90,OPEN,
 "Missouri: Jamal Roberts, Brett Norfleet, Caleb Goodie",20,OPEN,
 "N+P+Q: Nick Minicucci, Peter Warrick, Que'Sean Brown",10,OPEN,
-"Nebraska: Anthony Colandrea, Mike Rozier, Daniel Kaelin, Kwazi Gilmer, Mascot Card",40,OPEN,
 "Northwestern: Caleb Komolafe, Griffin Wilde, Joseph Himon II, Mike Greenberg",15,OPEN,
 "Notre Dame: CJ Carr, Brady Quinn, Joe Montana, Tim Brown, Aneyas Williams, Anthonie Knapp, Leonard Moore, Nolan James Jr., Notre Dame Stadium",195,OPEN,
 "Ohio State: Bo Jackson, Eddie George, Troy Smith, Isaiah West, Mascot Card",45,OPEN,
 "Oklahoma State: Drew Mestemaker, Barry Sanders, Caleb Hawkins, Chris Barnes, Wyatt Young",205,OPEN,
-"Oklahoma: Tory Blaylock, Parker Livingstone, Sam Bradford, Billy Sims, Jayden Jackson, Taylor Wein",30,OPEN,
 "Ole Miss: Kewan Lacy, Eli Manning",35,OPEN,
-"Oregon: Dante Moore, Jamari Johnson, Aaron Flowers, Teitum Tuioti, Jeremiah McClellan",45,OPEN,
 "R Others: Re'Shaun Sanford II, Rodney Fields Jr., Ryan Browne, Rodney Tisdale Jr. ",40,OPEN,
 "Rutgers: Dylan Lonergan, KJ Duff, Antwan Raymond, AJ Surace",25,OPEN,
 "S Others: Sammy Brown, Samuel Harris, Scotty Fox Jr.",15,OPEN,
@@ -47,13 +42,18 @@ Kentucky: Kenny Minchey,20,OPEN,
 "Tennessee: Braylon Staley, Peyton Manning, Ethan Davis, Javin Gordon, Neyland Stadium ",35,OPEN,
 "Texas A&M: Johnny Manziel, Marcel Reed, Ashton Bethe-Roman, Jamarion Morrow, Jerome Myles, Kyle Field (Stadium)",25,OPEN,
 "Texas: Arch Manning, Cam Coleman, Ricky Williams, Vince Young, Earl Campbell, Emmett Mosley V, Graceson Littleton, Hollywood Smothers, Ryan Niblett, James Simon",265,OPEN,
-"Texas Tech: Will Hammond, Donte Lee Jr., Cameron Dickey, J'Koby Williams, Terrance Carter Jr, Mascot Card",25,OPEN,
 "UCLA: Mikey Matthews, Dylan Lee, Wayne Knight, Mascot Card",25,OPEN,
 "USC: Terrell Anderson, Jayden Maiava, Caleb Williams, Waymond Jordan, Marcus Allen, King Miller, Matt Leinart",155,OPEN,
-"Utah: Kyri Shoels, Braden Pegan, Byrd Ficklin, Mascot Card",95,OPEN,
 Vanderbilt Jared Curtis,25,OPEN,
 "Wake Forest: Gio Lopez, Carlos Hernandez, Ty Clark III, Mascot Card",45,OPEN,
 "Washington: Dezmen Roebuck, Demond Williams Jr., Elijah Brown, Jayden Limar",85,OPEN,
 "West Virginia (Tavon Austin Auto, Cam Cook Auto)",35,OPEN,
 Firebaugh High School (Josh Allen),20,OPEN,
 "Stadium All Others: Jordan-Hare Stadium (Auburn), Beaver Stadium (Penn State)",40,OPEN,
+"Arizona State: Cutter Boley, Omarion Miller, Raiden Vines-Bright, Mascot Card",20,SOLD,keepelevated
+Kentucky: Kenny Minchey,10,SOLD,esouthatx
+"Nebraska: Anthony Colandrea, Mike Rozier, Daniel Kaelin, Kwazi Gilmer, Mascot Card",25,SOLD,keepelevated
+"Oklahoma: Tory Blaylock, Parker Livingstone, Sam Bradford, Billy Sims, Jayden Jackson, Taylor Wein",30,SOLD,esouthatx
+"Oregon: Dante Moore, Jamari Johnson, Aaron Flowers, Teitum Tuioti, Jeremiah McClellan",35,SOLD,esouthatx
+"Texas Tech: Will Hammond, Donte Lee Jr., Cameron Dickey, J'Koby Williams, Terrance Carter Jr, Mascot Card",20,SOLD,keepelevated
+"Utah: Kyri Shoels, Braden Pegan, Byrd Ficklin, Mascot Card",20,SOLD,keepelevated

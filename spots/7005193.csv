@@ -1,20 +1,46 @@
 spot,price,state,buyer
-#1,93,SOLD,sundevilcards
 Philadelphia Eagles,115,SOLD,sundevilcards
 New England Patriots,107,SOLD,sundevilcards
 Pittsburgh Steelers,113,SOLD,sundevilcards
 Green Bay Packers,117,SOLD,jksportkc
 Baltimore Ravens,114,SOLD,sundevilcards
-#7,115,SOLD,zainshe40714
 San Francisco 49ers,126,SOLD,sundevilcards
 Buffalo Bills,135,SOLD,zainshe40714
-Kansas City Chiefs,136,SOLD,culturaunited
 Cincinnati Bengals,137,SOLD,culturaunited
 Minnesota Vikings,145,SOLD,zainshe40714
 #13,136,SOLD,sundevilcards
-#14,138,SOLD,sundevilcards
 Los Angeles Rams,138,SOLD,sundevilcards
 #16,125,SOLD,zainshe40714
 Cleveland Browns,140,SOLD,culturaunited
 #18,135,SOLD,zainshe40714
 #19,125,SOLD,zainshe40714
+Dallas Cowboys,93,SOLD,sundevilcards
+Tampa Bay Buccaneers,115,SOLD,zainshe40714
+Tennessee Titans,136,SOLD,culturaunited
+Los Angeles Chargers,138,SOLD,sundevilcards
+#20,130,SOLD,sundevilcards
+Kansas City Chiefs,130,SOLD,zainshe40714
+New York Giants,120,SOLD,zainshe40714
+#23,130,SOLD,sundevilcards
+MISC,120,SOLD,sundevilcards
+Atlanta Falcons,99,SOLD,sundevilcards
+#26,91,SOLD,culturaunited
+Jacksonville Jaguars,93,SOLD,leolaz
+Chicago Bears,112,SOLD,culturaunited
+#29,63,SOLD,sundevilcards
+#30,57,SOLD,sundevilcards
+#31,65,SOLD,sundevilcards
+Las Vegas Raiders,64,SOLD,sundevilcards
+Detroit Lions,71,SOLD,reesgar58221
+#34,69,SOLD,reesgar58221
+Houston Texans,37,SOLD,hiaustin
+#36,24,SOLD,culturaunited
+Washington Commanders,22,SOLD,culturaunited
+Denver Broncos,51,SOLD,hiaustin
+Carolina Panthers,13,SOLD,culturaunited
+Seattle Seahawks,5,SOLD,hiaustin
+Miami Dolphins,3,SOLD,hiaustin
+New Orleans Saints,6,SOLD,culturaunited
+Indianapolis Colts,5,SOLD,hiaustin
+Arizona Cardinals,5,SOLD,trentcarroll
+New York Jets,3,SOLD,mofrolee

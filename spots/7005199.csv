@@ -1,34 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,107,SOLD,ellbeau
+Philadelphia Eagles,1,SOLD,skunkycardemporium315
+Green Bay Packers,109,SOLD,sundevilcards
+Cleveland Browns,122,SOLD,sundevilcards
+#5,106,SOLD,sundevilcards
+#6,115,SOLD,sundevilcards
+New England Patriots,122,SOLD,sundevilcards
+#8,125,SOLD,sundevilcards
+Denver Broncos,116,SOLD,prosciutto_
+Kansas City Chiefs,105,SOLD,skunkycardemporium315
+Baltimore Ravens,126,SOLD,vegasmann
+#12,142,SOLD,skunkycardemporium315
+San Francisco 49ers,130,SOLD,vegasmann
+#14,141,SOLD,vegasmann
+Cincinnati Bengals,143,SOLD,vegasmann
+Los Angeles Chargers,141,SOLD,vegasmann
+Buffalo Bills,132,SOLD,vegasmann
+Houston Texans,132,SOLD,urban56
+Los Angeles Rams,132,SOLD,urban56
+Minnesota Vikings,126,SOLD,sundevilcards
+New York Giants,121,SOLD,vegasmann
+Detroit Lions,126,SOLD,skunkycardemporium315
+#23,128,SOLD,vegasmann
+Tampa Bay Buccaneers,115.6,SOLD,astory306
+#25,136,SOLD,vegasmann
+Dallas Cowboys,141,SOLD,urban56
+#27,143,SOLD,urban56
+#28,143,SOLD,vegasmann
+#29,102,SOLD,urban56
+#30,101,SOLD,urban56
+#31,62.05,SOLD,astory306
+#32,76,SOLD,urban56
+#33,74,SOLD,jtvnyc
+Chicago Bears,85,SOLD,jtvnyc
+Pittsburgh Steelers,77,SOLD,culturaunited
+Atlanta Falcons,1,SOLD,jtvnyc
+#37,21,SOLD,astory306
+Carolina Panthers,27,SOLD,astory306
+Seattle Seahawks,40,SOLD,ajgulbis
+Washington Commanders,44,SOLD,gonzoyabishh
+MISC,102,SOLD,astory306
+New York Jets,12,SOLD,chankee24
+Tennessee Titans,12,SOLD,chankee24
+Las Vegas Raiders,14,SOLD,gonzoyabishh
+Jacksonville Jaguars,10,SOLD,sladerade
+#46,1,OPEN,
