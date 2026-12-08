@@ -1,18 +1,12 @@
 spot,price,state,buyer
 Arizona Cardinals,174,SOLD,boisekris
+Atlanta Falcons,28,SOLD,bwiz84
+Baltimore Ravens,79,SOLD,twofonez
 Buffalo Bills,169,SOLD,peanut_waterloo
 Carolina Panthers,69,SOLD,boisekris
 Chicago Bears,164,SOLD,boisekris
 Cincinnati Bengals,94,SOLD,jayvazzo
 Cleveland Browns,104,SOLD,boisekris
-Kansas City Chiefs,279,OPEN,
-Los Angeles Rams,189,OPEN,
-New England Patriots,239,OPEN,
-Tampa Bay Buccaneers,104,SOLD,collectiballers
-Tennessee Titans,94,SOLD,boisekris
-Washington Commanders,79,SOLD,steveng76277
-Atlanta Falcons,28,SOLD,bwiz84
-Baltimore Ravens,79,SOLD,twofonez
 Dallas Cowboys,89,SOLD,twofonez
 Denver Broncos,69,SOLD,fitadamfitter22
 Detroit Lions,79,SOLD,christophersmi81390
@@ -20,10 +14,13 @@ Green Bay Packers,59,SOLD,twofonez
 Houston Texans,49,SOLD,dwnwrdsprl11
 Indianapolis Colts,26,SOLD,stevenic52131
 Jacksonville Jaguars,59,SOLD,guysguysguys
+Kansas City Chiefs,190,SOLD,geneoscollectibles
 Las Vegas Raiders,314,SOLD,ggfittingsfatboy
 Los Angeles Chargers,49,SOLD,guysguysguys
+Los Angeles Rams,125,SOLD,launchpad
 Miami Dolphins,59,SOLD,jonnycjfingers
 Minnesota Vikings,44,SOLD,guysguysguys
+New England Patriots,145,SOLD,geneoscollectibles
 New Orleans Saints,78,SOLD,robrobertf
 New York Giants,139,SOLD,dropzonebreaks3509
 New York Jets,50,SOLD,bwiz84
@@ -31,3 +28,6 @@ Philadelphia Eagles,67,SOLD,twofonez
 Pittsburgh Steelers,41,SOLD,guysguysguys
 San Francisco 49ers,129,SOLD,jonnycjfingers
 Seattle Seahawks,139,SOLD,christophersmi81390
+Tampa Bay Buccaneers,104,SOLD,collectiballers
+Tennessee Titans,94,SOLD,boisekris
+Washington Commanders,79,SOLD,steveng76277

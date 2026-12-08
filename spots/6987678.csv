@@ -1,14 +1,11 @@
 spot,price,state,buyer
-NFC EAST,,OPEN,
-NFC NORTH,,OPEN,
-NFC SOUTH,,OPEN,
-NFC WEST,,OPEN,
-AFC NORTH,,OPEN,
-AFC SOUTH,,OPEN,
-AFC EAST,,OPEN,
-AFC WEST,,OPEN,
-NBA,,OPEN,
-Miscelaneous,,OPEN,
-Black Pandora,,OPEN,
-NFL Autos,,OPEN,
-MLB,,OPEN,
+AFC EAST,1,SOLD,the420experience
+NFC NORTH,12,SOLD,crazymonkeycards1
+NFC WEST,15,SOLD,mattlee77869
+Miscelaneous,18,SOLD,jimdur67110
+NFL Autos,17,SOLD,discodash
+AFC SOUTH,20,SOLD,mattlee77869
+NFC SOUTH,26,SOLD,boston7288
+AFC NORTH,20,SOLD,boston7288
+MLB,15,SOLD,boston7288
+#10,1,OPEN,
