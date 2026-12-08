@@ -4,13 +4,13 @@ Atlanta Falcons,119,OPEN,
 Baltimore Ravens,169,OPEN,
 Carolina Panthers,149,OPEN,
 Chicago Bears,359,OPEN,
-Cincinnati Bengals,215.2,SOLD,williamfox93125
+Cincinnati Bengals,269,OPEN,
 Cleveland Browns,329,OPEN,
 Dallas Cowboys,199,OPEN,
 Denver Broncos,200,SOLD,dirtycurt77
 Detroit Lions,179,OPEN,
 Green Bay Packers,149,OPEN,
-Houston Texans,75,SOLD,bradleysaw
+Houston Texans,99,OPEN,
 Indianapolis Colts,119,OPEN,
 Jacksonville Jaguars,99,OPEN,
 Kansas City Chiefs,579,OPEN,
@@ -27,6 +27,9 @@ Philadelphia Eagles,219,OPEN,
 Pittsburgh Steelers,189,OPEN,
 San Francisco 49ers,325,OPEN,
 Seattle Seahawks,299,OPEN,
-Tampa Bay Buccaneers,220,SOLD,margage78726
+Tampa Bay Buccaneers,249,OPEN,
 Tennessee Titans,269,OPEN,
 Washington Commanders,169,OPEN,
+#6,269,SOLD,williamfox93125
+#12,99,SOLD,bradleysaw
+#29,249,SOLD,margage78726

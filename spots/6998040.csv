@@ -1,32 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,21,OPEN,
-Atlanta Falcons,13,OPEN,
-Baltimore Ravens,14,OPEN,
-Buffalo Bills,21,OPEN,
-Carolina Panthers,14,OPEN,
+Atlanta Falcons,10,SOLD,916card_daddy
+Baltimore Ravens,11.2,SOLD,916card_daddy
+Buffalo Bills,16.8,SOLD,916card_daddy
+Carolina Panthers,11,SOLD,916card_daddy
 Chicago Bears,16,SOLD,voodoocorpses
-Cincinnati Bengals,31,OPEN,
-Cleveland Browns,21,OPEN,
-Dallas Cowboys,15,OPEN,
-Denver Broncos,16,OPEN,
-Detroit Lions,16,OPEN,
-Green Bay Packers,15,OPEN,
-Houston Texans,14,OPEN,
-Indianapolis Colts,14,OPEN,
-Jacksonville Jaguars,16,OPEN,
-Kansas City Chiefs,33,OPEN,
-Las Vegas Raiders,41,OPEN,
-Los Angeles Chargers,15,OPEN,
-Los Angeles Rams,19,OPEN,
-Miami Dolphins,14,OPEN,
-Minnesota Vikings,14,OPEN,
-New England Patriots,27,OPEN,
-New Orleans Saints,16,OPEN,
-New York Jets,15,OPEN,
-Philadelphia Eagles,15,OPEN,
-Pittsburgh Steelers,17,OPEN,
-San Francisco 49ers,31,OPEN,
-Seattle Seahawks,16,OPEN,
+Cleveland Browns,15,SOLD,igotthatfireshun
+Dallas Cowboys,12,SOLD,igotthatfireshun
+Denver Broncos,12,SOLD,queensgambitsfripz
+Detroit Lions,11,SOLD,brittbug
+Green Bay Packers,10,SOLD,rockythomas8
+Houston Texans,9,SOLD,916card_daddy
+Indianapolis Colts,10,SOLD,916card_daddy
+Jacksonville Jaguars,16,SOLD,916card_daddy
+Kansas City Chiefs,25,SOLD,shaneeilts
+Las Vegas Raiders,32.8,SOLD,916card_daddy
+Los Angeles Rams,15,SOLD,916card_daddy
+Miami Dolphins,10,SOLD,rosstheboss112
+New England Patriots,22,SOLD,dirtywaterlounge
+New Orleans Saints,10,SOLD,rockythomas8
+New York Jets,13,SOLD,dirty_dog_cards
+Philadelphia Eagles,9,SOLD,dirtywaterlounge
+San Francisco 49ers,24.8,SOLD,916card_daddy
 Tampa Bay Buccaneers,12,SOLD,oldmandrake77
-Tennessee Titans,18,OPEN,
-Washington Commanders,14,OPEN,
+Tennessee Titans,15,SOLD,916card_daddy
+Washington Commanders,11.2,SOLD,rosstheboss112
+Arizona Cardinals + Bengals,40,SOLD,igotthatfireshun
+Los Angeles Chargers  + Seahawks,18,SOLD,rockythomas8
+Minnesota Vikings + Steelers,25,SOLD,916card_daddy

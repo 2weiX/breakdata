@@ -1,9 +1,9 @@
 spot,price,state,buyer
 Arizona Cardinals,3,SOLD,pnwjavier86
 Atlanta Falcons,3,SOLD,howardmcg
-Baltimore Ravens,5,OPEN,
+Baltimore Ravens,3,OPEN,
 Buffalo Bills,4,SOLD,bjenkins3891
-Carolina Panthers,5,OPEN,
+Carolina Panthers,3,OPEN,
 Chicago Bears,4,SOLD,howardmcg
 Cincinnati Bengals,4,SOLD,howardmcg
 Cleveland Browns,3,SOLD,howardmcg
@@ -11,19 +11,19 @@ Dallas Cowboys,4,SOLD,howardmcg
 Denver Broncos,3,SOLD,howardmcg
 Detroit Lions,3,SOLD,howardmcg
 Green Bay Packers,3,SOLD,howardmcg
-Houston Texans,5,OPEN,
-Indianapolis Colts,5,OPEN,
+Houston Texans,3,OPEN,
+Indianapolis Colts,3,OPEN,
 Jacksonville Jaguars,3,SOLD,howardmcg
 Kansas City Chiefs,4,SOLD,howardmcg
 Las Vegas Raiders,5,SOLD,bmoreandbeyond
-Los Angeles Chargers,5,OPEN,
+Los Angeles Chargers,3,OPEN,
 Los Angeles Rams,3,SOLD,howardmcg
-Miami Dolphins,5,OPEN,
-Minnesota Vikings,5,OPEN,
+Miami Dolphins,3,OPEN,
+Minnesota Vikings,3,OPEN,
 New England Patriots,3,SOLD,blakeingram
 New Orleans Saints,3,SOLD,blakeingram
 New York Giants,5,SOLD,alika52
-New York Jets,5,OPEN,
+New York Jets,3,OPEN,
 Philadelphia Eagles,3,SOLD,pnwjavier86
 Pittsburgh Steelers,3,SOLD,howardmcg
 San Francisco 49ers,4,SOLD,howardmcg

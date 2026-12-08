@@ -1,24 +1,21 @@
 spot,price,state,buyer
-Arizona Cardinals,8,OPEN,
+Arizona Cardinals,10,OPEN,
 Atlanta Falcons,8,OPEN,
 Baltimore Ravens,8,OPEN,
 Buffalo Bills,12,SOLD,aussyjames
 Carolina Panthers,8,OPEN,
 Cincinnati Bengals,10,SOLD,randrsportscards
-Dallas Cowboys,8,OPEN,
+Dallas Cowboys,10,OPEN,
 Detroit Lions,10,SOLD,cinkio
-Green Bay Packers,10,OPEN,
+Green Bay Packers,8,OPEN,
 Houston Texans,8,OPEN,
 Indianapolis Colts,8,OPEN,
-Jacksonville Jaguars,6,OPEN,
 Kansas City Chiefs,5,SOLD,nohuddlerips
 Las Vegas Raiders,12,SOLD,missa2006
 Los Angeles Chargers,8,OPEN,
 Los Angeles Rams,10,SOLD,cinkio
-Miami Dolphins,5,OPEN,
-Minnesota Vikings,8,OPEN,
-New England Patriots,8,OPEN,
-New Orleans Saints,8,OPEN,
+Miami Dolphins,8,OPEN,
+New England Patriots,10,OPEN,
 New York Jets,8,OPEN,
 Philadelphia Eagles,8,OPEN,
 Pittsburgh Steelers,8,OPEN,
@@ -29,3 +26,4 @@ Tennessee Titans,12,SOLD,aussyjames
 Washington Commanders,8,OPEN,
 Chicago Bears / Broncos,15,SOLD,cinkio
 Cleveland Browns/Giants,15,SOLD,jdrudd2
+New Orleans Saints / Jagsuars,10,SOLD,randrsportscards

@@ -1,42 +1,60 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-WHOEY #1,,OPEN,
-WHOEY #2,,OPEN,
-WHOEY #3,,OPEN,
-WHOEY #4,,OPEN,
-WHOEY #5,,OPEN,
-WHOEY #6,,OPEN,
-WHOEY #7,,OPEN,
-WHOEY #8,,OPEN,
+Arizona Cardinals,26,SOLD,lo_lex
+Atlanta Falcons,27,SOLD,hartbreaksnsingles
+Baltimore Ravens,98,SOLD,hartbreaksnsingles
+Buffalo Bills,65,SOLD,antalian77
+Carolina Panthers,28,SOLD,antalian77
+Chicago Bears,155,SOLD,delidad3
+Cincinnati Bengals,0,SOLD,sweensween6
+Cleveland Browns,155,SOLD,delidad3
+Dallas Cowboys,86,SOLD,garybarnacle
+Denver Broncos,127,SOLD,327cards
+Detroit Lions,27,SOLD,327cards
+Green Bay Packers,96,SOLD,endzonechasers
+Houston Texans,0,SOLD,mkr2316
+Indianapolis Colts,78,SOLD,spyy134
+Jacksonville Jaguars,33,SOLD,327cards
+Kansas City Chiefs,36,SOLD,endzonechasers
+Las Vegas Raiders,26,SOLD,lo_lex
+Los Angeles Chargers,0,SOLD,sweensween6
+Los Angeles Rams,133,SOLD,skunkycardemporium315
+Miami Dolphins,17,SOLD,antalian77
+Minnesota Vikings,0,SOLD,sweensween6
+New England Patriots,91,SOLD,garybarnacle
+New Orleans Saints,18,SOLD,lo_lex
+New York Giants,105,SOLD,spyy134
+New York Jets,24,SOLD,327cards
+Philadelphia Eagles,116,SOLD,thunder_boomer
+Pittsburgh Steelers,195,SOLD,delidad3
+San Francisco 49ers,100,SOLD,undisclosedinformation
+Seattle Seahawks,157,SOLD,delidad3
+Tampa Bay Buccaneers,82,SOLD,skunkycardemporium315
+Tennessee Titans,22,SOLD,lo_lex
+Washington Commanders,28,SOLD,endzonechasers
+MISC,26,SOLD,stevefre24931
+WHOEY #1,30,SOLD,sweensween6
+WHOEY #2,223,SOLD,hartbreaksnsingles
+WHOEY #3,100,SOLD,undisclosedinformation
+WHOEY #4,126,SOLD,skunkycardemporium315
+WHOEY #5,68,SOLD,endzonechasers
+WHOEY #6,150,SOLD,thunder_boomer
+WHOEY #7,85,SOLD,skunkycardemporium315
+WHOEY #8,60,SOLD,sweensween6
+Y,0,SOLD,sweensween6
+T,220,SOLD,hartbreaksnsingles
+T,106,SOLD,skunkycardemporium315
+T,145,SOLD,skunkycardemporium315
+t,160,SOLD,delidad3
+T,165,SOLD,thunder_boomer
+T,145,SOLD,delidad3
+T,130,SOLD,327cards
+T,140,SOLD,327cards
+T,106,SOLD,delidad3
+T,82,SOLD,delidad3
+T,89,SOLD,delidad3
+T,88,SOLD,delidad3
+T,89,SOLD,delidad3
+T,81,SOLD,undisclosedinformation
+T,90,SOLD,undisclosedinformation
+T,81,SOLD,spyy134
+T,27,SOLD,antalian77

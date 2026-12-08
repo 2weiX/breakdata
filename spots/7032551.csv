@@ -1,4 +1,7 @@
 spot,price,state,buyer
 Seattle Seahawks,4,SOLD,sx1
 Las Vegas Raiders,3,SOLD,astock11
-#3,1,OPEN,
+Los Angeles Chargers,4,SOLD,astock11
+Denver Broncos,4,SOLD,astock11
+Minnesota Vikings,6,SOLD,astock11
+#6,1,OPEN,

@@ -1,34 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,31,SOLD,jagreenjr
+Atlanta Falcons,60,SOLD,jsbrown7
+Baltimore Ravens,165,SOLD,caseyask
+Buffalo Bills,163,SOLD,skunkycardemporium315
+Carolina Panthers,87,SOLD,steamymotorboat
+Chicago Bears,175,SOLD,skunkycardemporium315
+Cincinnati Bengals,77,SOLD,rumblinbumblincards
+Cleveland Browns,2,SOLD,delidad3
+Dallas Cowboys,96,SOLD,jdharris23
+Denver Broncos,85,SOLD,steamymotorboat
+Detroit Lions,63,SOLD,steamymotorboat
+Green Bay Packers,82,SOLD,jdharris23
+Houston Texans,78,SOLD,jsbrown7
+Indianapolis Colts,47,SOLD,bglenn1522
+Jacksonville Jaguars,20,SOLD,jsbrown7
+Kansas City Chiefs,165,SOLD,skunkycardemporium315
+Las Vegas Raiders,68,SOLD,steamymotorboat
+Los Angeles Chargers,105,SOLD,ripz_tc
+Los Angeles Rams,160,SOLD,delidad3
+Miami Dolphins,23,SOLD,adampen54240
+Minnesota Vikings,120,SOLD,delidad3
+New England Patriots,196,SOLD,caseyask
+New Orleans Saints,12,SOLD,rumblinbumblincards
+New York Giants,170,SOLD,caseyask
+New York Jets,14,SOLD,pansam2
+Philadelphia Eagles,75,SOLD,rumblinbumblincards
+Pittsburgh Steelers,165,SOLD,undisclosedinformation
+San Francisco 49ers,65,SOLD,wildcats2686
+Seattle Seahawks,88,SOLD,spyy134
+Tampa Bay Buccaneers,30,SOLD,jsbrown7
+Tennessee Titans,0,SOLD,dinodan12
+Washington Commanders,145,SOLD,undisclosedinformation
+MISC,160,SOLD,steamymotorboat
+T,105,SOLD,skunkycardemporium315
+T,136,SOLD,delidad3
+T,156,SOLD,delidad3
+T,160,SOLD,undisclosedinformation
+T,160,SOLD,undisclosedinformation
+T,164,SOLD,undisclosedinformation
+T,142,SOLD,steamymotorboat
+T,66,SOLD,steamymotorboat
+T,86,SOLD,spyy134
+T,74,SOLD,steamymotorboat
+T,70,SOLD,skunkycardemporium315
+T,69,SOLD,jsbrown7
+T,81,SOLD,jsbrown7
+T,84,SOLD,jsbrown7

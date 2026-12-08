@@ -1,7 +1,7 @@
 spot,price,state,buyer
-#1,15,SOLD,braunsy
-#2,14.25,SOLD,adams1924
-#3,15,OPEN,
-#4,15,OPEN,
-#5,15,OPEN,
-#6,15,SOLD,curse210breaks
+Spot 2,15,SOLD,braunsy
+Spot 5,14.25,SOLD,adams1924
+Spot 1,15,SOLD,pulplogan
+Spot 3,15,SOLD,gavinogutierrez
+Spot 6,15,SOLD,braunsy
+Spot 4,15,SOLD,curse210breaks

@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,116,SOLD,tshroll
+Atlanta Falcons,140,SOLD,barndog_67
+Baltimore Ravens,119,SOLD,rountree_cards
+Buffalo Bills,120,SOLD,barndog_67
+Carolina Panthers,60,SOLD,bradhau52393
+Chicago Bears,90,SOLD,barndog_67
+Cincinnati Bengals,105,SOLD,davdun29360
+Cleveland Browns,60,SOLD,mjskradski
+Dallas Cowboys,84,SOLD,scottrob99
+Denver Broncos,120,SOLD,barndog_67
+Detroit Lions,93,SOLD,tyb1659
+Green Bay Packers,114,SOLD,barndog_67
+Houston Texans,126,SOLD,kuest
+Indianapolis Colts,37,SOLD,davdun29360
+Jacksonville Jaguars,96,SOLD,kuest
+Kansas City Chiefs,125,SOLD,barndog_67
+Las Vegas Raiders,47,SOLD,tracy2020
+Los Angeles Chargers,97,SOLD,scottrob99
+Los Angeles Rams,124,SOLD,kuest
+Miami Dolphins,48,SOLD,tracy2020
+Minnesota Vikings,94,SOLD,tracy2020
+New England Patriots,103,SOLD,davdun29360
+New Orleans Saints,30,SOLD,pansam2
+New York Giants,130,SOLD,lickhitty
+New York Jets,27,SOLD,davdun29360
+Philadelphia Eagles,56,SOLD,pansam2
+Pittsburgh Steelers,83,SOLD,kuest
+San Francisco 49ers,88,SOLD,kuest
+Seattle Seahawks,97,SOLD,kuest
+Tampa Bay Buccaneers,94,SOLD,scottrob99
+Tennessee Titans,102,SOLD,davdun29360
+Washington Commanders,91,SOLD,tyb1659
+Miscellaneous,70,SOLD,josheva50547
+#5,120,SOLD,barndog_67
+#15,98,SOLD,scottrob99
+#29,50,SOLD,tracy2020
