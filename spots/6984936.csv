@@ -7,7 +7,6 @@ Buffalo Bills,6,SOLD,mightytim84
 Dallas Cowboys,3,SOLD,bighoffes80
 San Francisco 49ers,6,SOLD,alex889cards
 Houston Texans,6,SOLD,derwirth
-#9,6,OPEN,
 Atlanta Falcons,6,SOLD,mightytim84
 Arizona Cardinals,6,SOLD,jensrh
 Los Angeles Chargers,6,SOLD,bokeeh
@@ -16,13 +15,10 @@ Indianapolis Colts,6,SOLD,alex889cards
 Cleveland Browns,5,SOLD,bighoffes80
 New Orleans Saints,6,SOLD,derwirth
 Seattle Seahawks,6,SOLD,bokeeh
-#18,6,OPEN,
 Philadelphia Eagles,5,SOLD,mightytim84
 Detroit Lions,6,SOLD,mightytim84
 Kansas City Chiefs,6,SOLD,bighoffes80
 Denver Broncos,6,SOLD,murmel74
-#23,6,OPEN,
-#24,6,OPEN,
 Washington Commanders,6,SOLD,bighoffes80
 Tampa Bay Buccaneers,6,SOLD,bighoffes80
 New England Patriots,6,SOLD,alex889cards
@@ -30,4 +26,8 @@ Chicago Bears,6,SOLD,bighoffes80
 Los Angeles Rams,6,SOLD,bighoffes80
 Jacksonville Jaguars,6,SOLD,jensrh
 Tennessee Titans,6,SOLD,bighoffes80
-#32,6,OPEN,
+New York Giants,6,SOLD,alex889cards
+Miami Dolphins,6,SOLD,bokeeh
+Green Bay Packers,6,SOLD,alex889cards
+Carolina Panthers,6,SOLD,alex889cards
+Pittsburgh Steelers,5,SOLD,alex889cards

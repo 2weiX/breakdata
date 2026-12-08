@@ -1,11 +1,11 @@
 spot,price,state,buyer
-#1,100,OPEN,
-#2,100,OPEN,
-#3,100,OPEN,
-#4,100,OPEN,
-#5,100,OPEN,
-#6,100,OPEN,
-#7,100,OPEN,
-#8,100,OPEN,
-#9,100,OPEN,
-#10,100,OPEN,
+Spot 4,100,SOLD,pattycak90214
+Spot 6,100,SOLD,legendsautograph
+Spot 9,100,SOLD,benfrazier1980
+Spot 1,100,SOLD,legendsautograph
+Spot 10,100,SOLD,benfrazier1980
+Spot 2,100,SOLD,michaeltho19509
+Spot 5,100,SOLD,htwheelz01
+Spot 7,100,SOLD,benfrazier1980
+Spot 8,100,SOLD,benfrazier1980
+Spot 3,100,SOLD,benfrazier1980

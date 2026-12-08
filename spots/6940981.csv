@@ -1,11 +1,10 @@
 spot,price,state,buyer
 Arizona Cardinals,110,OPEN,
-Atlanta Falcons,30,OPEN,
 Baltimore Ravens,45,OPEN,
 Buffalo Bills/Seattle Seahawks/Las Vagas Raiders / New England Patriots ,248,SOLD,g_johnson19
-Carolina Panthers,15,OPEN,
+Carolina Panthers,15,SOLD,sodano33
 Chicago Bears/SEC/ Independent/Mountsin West,140,SOLD,dw2835
-Cincinnati Bengals,50,OPEN,
+Cincinnati Bengals,50,SOLD,cookinupcollectibles
 Cleveland Browns,30.4,SOLD,squirtle34
 Dallas Cowboys,50,OPEN,
 Denver Broncos,32.4,SOLD,daktr_robbs
@@ -24,7 +23,6 @@ New York Giants,45,OPEN,
 New York Jets,20,OPEN,
 Philadelphia Eagles,40,SOLD,daktr_robbs
 San Francisco 49ers,55,OPEN,
-Tampa Bay Buccaneers,75,OPEN,
 Tennessee Titans,75,OPEN,
 Washington Commanders/PittsBurgh  Steelers,70,SOLD,sodano33
 BIG 12,60,OPEN,
@@ -33,3 +31,4 @@ ACC,56,OPEN,
 Mid-American/American,36,OPEN,
 Pac 12,35,OPEN,
 Conference USA,32,OPEN,
+Tampa Bay Buccaneers/Atlanta Falcons,90,SOLD,g_johnson19

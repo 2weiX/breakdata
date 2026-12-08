@@ -1,0 +1,31 @@
+spot,price,state,buyer
+Arizona Cardinals/Arizona/ASU/New Mexico,45,OPEN,
+Atlanta Falcons/Georgia/Georgia Tech,40,OPEN,
+Baltimore Ravens/Maryland/Delaware/Virginia,35,OPEN,
+Buffalo Bills/Syracuse/Akron,45,OPEN,
+Carolina Panthers/North Carolina/NC State/Charlotte/WF,40,OPEN,
+Cincinnati Bengals/Cincy/Kentucky/Louisville,45,OPEN,
+Cleveland Browns/Ohio State/Western Michigan,45,OPEN,
+Dallas Cowboys/Texas/SMU/TCU,45,OPEN,
+Denver Broncos/Colorado/Colorado State/Wyoming/Utah,45,SOLD,jeffwes
+Detroit Lions/MIchigan/Michigan State/Auburn,40,OPEN,
+Green Bay Packers/Wisconsin/Nebraska/Sanford,40,OPEN,
+Houston Texans/Houston/Texas A&M/Texas State/High School,40,OPEN,
+Indianapolis Colts/Indiana/Purdue/Arkansas,45,OPEN,
+Jacksonville Jaguars/Florida/Florida State/UCF,45,OPEN,
+Las Vegas Raiders/UNLV/Boise State/BYU,45,SOLD,supa808
+Los Angeles Chargers/UCLA/San Diego State/Fresno State,40,OPEN,
+Los Angeles Rams/USC/Tulsa/Western Kentucky,45,OPEN,
+Miami Dolphins/Miami/FAU/Snowman,45,OPEN,
+Minnesota Vikings/Iowa/Iowa State/Minnesota,35,OPEN,
+New England Patriots/UConn/Boston College,35,OPEN,
+New Orleans Saints/LSU/Louisiana/Southern Miss,40,OPEN,
+New York Giants/Rutgers/Duke/Oklahoma State,45,OPEN,
+New York Jets/WVU/Marshall/Santa Claus,35,OPEN,
+Philadelphia Eagles/Penn State/VA Tech,35,OPEN,
+Pittsburgh Steelers/Pitt/Alabama/MIss State,45,OPEN,
+San Francisco 49ers/Cal/Stanford/Oklahoma,45,SOLD,yooperslabs
+Seattle Seahawks/Washington/Washington State/Oregon/Montana State,40,OPEN,
+Tampa Bay Buccaneers/Clemson/South Carolina,45,OPEN,
+Tennessee Titans/Tennessee/Vandy/Ole Miss,45,SOLD,jeffwes
+Washington Commanders/Baylor/Texas Tech,35,SOLD,sodano33

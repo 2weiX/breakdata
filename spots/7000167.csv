@@ -2,24 +2,19 @@ spot,price,state,buyer
 T,256,SOLD,thunder_boomer
 Green Bay Packers,265,SOLD,thunder_boomer
 Dallas Cowboys,266,SOLD,jsbrown7
-#4,265,SOLD,thunder_boomer
 Cleveland Browns,335,SOLD,thunder_boomer
 Los Angeles Chargers,254,SOLD,troymarcyes
-#7,240,SOLD,undisclosedinformation
-#8,230,SOLD,troymarcyes
-#9,230,SOLD,jsbrown7
 Pittsburgh Steelers,258,SOLD,jsbrown7
 New England Patriots,259,SOLD,thunder_boomer
-T,199.75,SOLD,garybarnacle
+T,265,SOLD,thunder_boomer
 Tampa Bay Buccaneers,240,SOLD,skunkycardemporium315
 MISC,240,SOLD,garybarnacle
 Kansas City Chiefs,215,SOLD,troymarcyes
 Jacksonville Jaguars,210,SOLD,dstezzi44
 Cincinnati Bengals,210,SOLD,jsbrown7
-T,205,SOLD,jaxpav
+T,240,SOLD,undisclosedinformation
 New York Giants,210,SOLD,skunkycardemporium315
 Los Angeles Rams,185,SOLD,spyy134
-#21,139,SOLD,buzzy_sports
 Seattle Seahawks,150,SOLD,buzzy_sports
 Chicago Bears,141,SOLD,tylerwing33346
 Baltimore Ravens,102,SOLD,spyy134
@@ -27,10 +22,22 @@ Carolina Panthers,105,SOLD,delidad3
 Minnesota Vikings,120,SOLD,delidad3
 Philadelphia Eagles,105,SOLD,spyy134
 San Francisco 49ers,105,SOLD,skunkycardemporium315
-#29,68,SOLD,dstezzi44
 Arizona Cardinals,63,SOLD,dstezzi44
 Houston Texans,72,SOLD,zz4768
 Detroit Lions,71,SOLD,kkrause1535
 Denver Broncos,72,SOLD,lw8_39
 Las Vegas Raiders,54,SOLD,kkrause1535
-#35,1,OPEN,
+T,230,SOLD,troymarcyes
+T,230,SOLD,jsbrown7
+T,199.75,SOLD,garybarnacle
+T,205,SOLD,jaxpav
+T,139,SOLD,buzzy_sports
+T,68,SOLD,dstezzi44
+New Orleans Saints,63,SOLD,weijulia09976
+Indianapolis Colts,65,SOLD,rumblinbumblincards
+Miami Dolphins,61,SOLD,skunkycardemporium315
+Washington Commanders,68,SOLD,weijulia09976
+Buffalo Bills,58,SOLD,lw8_39
+Atlanta Falcons,38,SOLD,rumblinbumblincards
+Tennessee Titans,26,SOLD,zz4768
+New York Jets,22,SOLD,zz4768

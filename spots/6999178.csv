@@ -1,34 +1,53 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,50,SOLD,jrosay23
+Baltimore Ravens,63,SOLD,dior_and_downtowns
+Buffalo Bills,76,SOLD,dior_and_downtowns
+Carolina Panthers,69,SOLD,dior_and_downtowns
+Chicago Bears,85,SOLD,dior_and_downtowns
+Cincinnati Bengals,76,SOLD,vectorbreaks
+Cleveland Browns,78,SOLD,vectorbreaks
+Dallas Cowboys,69,SOLD,vectorbreaks
+Denver Broncos,54,SOLD,rbawab01
+Detroit Lions,81,SOLD,kennykim06425
+Green Bay Packers,92,SOLD,drewgon14534
+Houston Texans,68,SOLD,dior_and_downtowns
+Indianapolis Colts,1,SOLD,pansam2
+Jacksonville Jaguars,57,SOLD,drewgon14534
+Kansas City Chiefs,85,SOLD,vectorbreaks
+Las Vegas Raiders,78,SOLD,reefjoey
+Los Angeles Chargers,85,SOLD,vectorbreaks
+Los Angeles Rams,230,SOLD,vectorbreaks
+Minnesota Vikings,47,SOLD,southernbets
+New England Patriots,57,SOLD,willzcardzz
+New Orleans Saints,1,SOLD,lightemupcards
+New York Giants,84,SOLD,vectorbreaks
+New York Jets,48,SOLD,southernbets
+Philadelphia Eagles,70,SOLD,reefjoey
+Pittsburgh Steelers,63,SOLD,hefdee
+San Francisco 49ers,81,SOLD,vectorbreaks
+Seattle Seahawks,78,SOLD,vectorbreaks
+Tampa Bay Buccaneers,81,SOLD,kennykim06425
+Tennessee Titans,2,SOLD,dior_and_downtowns
+Washington Commanders,53,SOLD,southernbets
+MISC,65,SOLD,hefdee
+#3,79,SOLD,dior_and_downtowns
+#7,74,SOLD,reefjoey
+#9,82,SOLD,vectorbreaks
+#15,79,SOLD,dior_and_downtowns
+#16,73,SOLD,kennykim06425
+#20,70,SOLD,vectorbreaks
+#21,67,SOLD,vectorbreaks
+#22,69,SOLD,willzcardzz
+#23,71,SOLD,vectorbreaks
+#27,66,SOLD,rbawab01
+#30,65,SOLD,rbawab01
+#31,46,SOLD,hefdee
+#33,71,SOLD,hefdee
+#34,84,SOLD,drewgon14534
+#37,51,SOLD,drewgon14534
+#38,53,SOLD,drewgon14534
+#40,62,SOLD,drewgon14534
+#41,65,SOLD,reefjoey
+#49,1,SOLD,southernbets
+#51,2,SOLD,djaycully1987420
+"Arizona Cardinals, Miami Dolphins",2,SOLD,pansam2
