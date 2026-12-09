@@ -1,0 +1,44 @@
+spot,price,state,buyer
+Jacksonville Jaguars,220,SOLD,tugboat_bizz
+Buffalo Bills,226,SOLD,paver24
+Denver Broncos,265,SOLD,ronb05262
+Cincinnati Bengals,365,SOLD,ronb05262
+#5,249,SOLD,colinper91286
+Green Bay Packers,250,SOLD,callmesaul2
+Washington Commanders,305,SOLD,paver24
+Minnesota Vikings,250,SOLD,callmesaul2
+Kansas City Chiefs,369,SOLD,paver24
+New York Giants,269,SOLD,vegaslivinlee87
+Chicago Bears,279,SOLD,vegaslivinlee87
+#12,319,SOLD,vegaslivinlee87
+NIL,250,SOLD,vegaslivinlee87
+#14,255,SOLD,vegaslivinlee87
+New England Patriots,310,SOLD,colinper91286
+#16,174,SOLD,vegaslivinlee87
+Las Vegas Raiders,251,SOLD,colinper91286
+Los Angeles Chargers,245,SOLD,vegaslivinlee87
+#19,206,SOLD,colinper91286
+#20,206,SOLD,vegaslivinlee87
+#21,256,SOLD,ronb05262
+#22,240,SOLD,vegaslivinlee87
+Philadelphia Eagles,190,SOLD,colinper91286
+San Francisco 49ers,215,SOLD,jkirish1
+#25,180,SOLD,colinper91286
+#26,190,SOLD,colinper91286
+#27,200,SOLD,paver24
+Detroit Lions,185,SOLD,colinper91286
+#29,221,SOLD,colinper91286
+Los Angeles Rams,205,SOLD,vegaslivinlee87
+Cleveland Browns,192,SOLD,colinper91286
+#32,127,SOLD,cbreed715
+#33,150,SOLD,jkirish1
+#34,1,SOLD,rushersbeam
+Baltimore Ravens,195,SOLD,jkirish1
+Dallas Cowboys,200,SOLD,cbreed715
+Seattle Seahawks,124,SOLD,cbreed715
+Houston Texans,130,SOLD,cbreed715
+"New York Jets, Tennessee Titans",180,SOLD,cbreed715
+"Arizona Cardinals, Carolina Panthers",180,SOLD,cbreed715
+"Indianapolis Colts, New Orleans Saints",205,SOLD,cbreed715
+"Miami Dolphins, Pittsburgh Steelers",249,SOLD,cbreed715
+"Atlanta Falcons, Tampa Bay Buccaneers",93,SOLD,rushersbeam

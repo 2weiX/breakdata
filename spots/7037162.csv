@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+New York Giants,290,SOLD,dkass75
+Los Angeles Rams,300,SOLD,dkass75
+#3,325,SOLD,dkass75
+San Francisco 49ers,285,SOLD,casualcollect_
+Baltimore Ravens,241,SOLD,astory306
+Green Bay Packers,47,SOLD,nholland164
+Cleveland Browns,260,SOLD,nholland164
+Denver Broncos,311,SOLD,casualcollect_
+New England Patriots,330,SOLD,casualcollect_
+#10,300,SOLD,nholland164
+#11,295,SOLD,nholland164
+#12,325,SOLD,nholland164
+#13,320,SOLD,casualcollect_
+#14,260,SOLD,nholland164
+Kansas City Chiefs,288,SOLD,vegasvinny
+"Detroit Lions, Los Angeles Chargers, Tennessee Titans",255,SOLD,tdb0822blue
+Cincinnati Bengals,286,SOLD,vegasvinny
+Minnesota Vikings,270,SOLD,vegasvinny
+Buffalo Bills,277,SOLD,vegasvinny
+#20,220,SOLD,tdb0822blue
+Pittsburgh Steelers,250,SOLD,vegasvinny
+Dallas Cowboys,251,SOLD,vegasvinny
+#23,274,SOLD,vegasvinny
+#24,205,SOLD,vegasvinny
+Misc.,56,SOLD,tdb0822blue
+#26,58,SOLD,astory306
+#27,111,SOLD,vegasvinny
+Washington Commanders,42,SOLD,tdb0822blue
+"Philadelphia Eagles, Las Vegas Raiders",17,SOLD,syracuse315
+"Chicago Bears, Houston Texans, Seattle Seahawks, Tampa Bay Buccaneers",85,SOLD,hard_cards
+Atlanta Falcons,68,SOLD,hard_cards
+Carolina Panthers,1,SOLD,tdb0822blue
+Indianapolis Colts,40,SOLD,tdb0822blue
+Jacksonville Jaguars,9,SOLD,syracuse315
+"Arizona Cardinals, Miami Dolphins, New Orleans Saints, New York Jets",16,SOLD,rockybae420
+#36,17,SOLD,rockybae420

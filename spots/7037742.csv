@@ -1,36 +1,41 @@
 spot,price,state,buyer
-Chase 9,,OPEN,
-Chase 3,,OPEN,
-Chase 4,,OPEN,
-Chase 2,,OPEN,
-Broncos,,OPEN,
-Browns,,OPEN,
-Buccaneers,,OPEN,
-Chase 1,,OPEN,
-Chargers,,OPEN,
-Chase 5,,OPEN,
-Colts,,OPEN,
-Commanders,,OPEN,
-Cowboys,,OPEN,
-Dolphins,,OPEN,
-Chase 12,,OPEN,
-Falcons,,OPEN,
-Giants,,OPEN,
-Jaguars,,OPEN,
-Jets,,OPEN,
-Lions,,OPEN,
-Packers,,OPEN,
-Panthers,,OPEN,
-Chase 7,,OPEN,
-Chase 6,,OPEN,
-Ravens,,OPEN,
-Chase 8,,OPEN,
-Chase 10,,OPEN,
-Steelers,,OPEN,
-Texans,,OPEN,
-Chase 11,,OPEN,
-Vikings,,OPEN,
-Topps Heritage Pack #1,,OPEN,
-Topps Heritage Pack #2,,OPEN,
-Topps Heritage Pack #3,,OPEN,
-Topps Heritage Pack #4,,OPEN,
+Chase 2,5,SOLD,msidehappy
+Cowboys,5,SOLD,aefowler90
+Lions,5,SOLD,stevenc07
+#4,6,SOLD,stevenc07
+#5,5,SOLD,aefowler90
+Chase 4,5,SOLD,aefowler90
+Panthers,5,SOLD,aefowler90
+Vikings,5,SOLD,aefowler90
+Chase 9,5,SOLD,aefowler90
+#10,5,SOLD,aefowler90
+Browns,5,SOLD,aefowler90
+Giants,5,SOLD,aefowler90
+#13,5,SOLD,stevenc07
+Chase 3,5,SOLD,stevenc07
+Topps Heritage Pack #1,5,SOLD,aefowler90
+Jaguars,5,SOLD,aefowler90
+Chase 11,5,SOLD,aefowler90
+#18,5,SOLD,msidehappy
+Chase 8,5,SOLD,msidehappy
+Dolphins,5,SOLD,stevenc07
+Commanders,5,SOLD,aefowler90
+Colts,5,SOLD,aefowler90
+Ravens,9,SOLD,adaelmej
+Chase 6,10,SOLD,ezc99
+Chase 5,5,SOLD,adaelmej
+Texans,5,SOLD,ezc99
+Buccaneers,5,SOLD,fcol0219
+Jets,5,SOLD,fcol0219
+#29,5,SOLD,fcol0219
+#30,5,SOLD,fcol0219
+#31,5,SOLD,ezc99
+Chase 12,5,SOLD,fcol0219
+Packers,5,SOLD,willsamson02
+Chase 1,5,SOLD,willsamson02
+Topps Heritage Pack #3,5,SOLD,brianhig05230
+Topps Heritage Pack #2,5,SOLD,brianhig05230
+Chase 10,5,SOLD,willsamson02
+"Chargers, Falcons, Topps Heritage Pack #4",5,SOLD,aefowler90
+"Broncos, Steelers",28,SOLD,aefowler90
+Chase 7,13,SOLD,fcol0219

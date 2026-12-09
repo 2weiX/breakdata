@@ -1,0 +1,42 @@
+spot,price,state,buyer
+#1,84,SOLD,hvacmatt
+PIT Steelers + SA Spurs + PIT Pirates,89,SOLD,hvacmatt
+BAL Ravens + SAC Kings + BAL Orioles,82,SOLD,wilziah
+KC Chiefs + OKC Thunder + KC Royals,87,SOLD,hvacmatt
+TB Buccaneers + ORL Magic + TB Rays,100,SOLD,hvacmatt
+CLE Browns + CLE Cavaliers + CLE Guardians,99,SOLD,hvacmatt
+NY Giants + NY Knicks + NY Yankees,78,SOLD,wilziah
+#8,100,SOLD,hvacmatt
+LA Chargers + LA Clippers + LA Dodgers,101,SOLD,samglo58911
+#10,106,SOLD,wilziah
+MISC,101,SOLD,hvacmatt
+#12,96,SOLD,wilziah
+#13,94,SOLD,wilziah
+SF 49ers + GS Warriors + SF Giants,95,SOLD,teebone908
+#15,78,SOLD,wilziah
+BUF Bills + TOR Raptors + TOR Blue Jays,81,SOLD,wilziah
+#17,74,SOLD,samglo58911
+LA Rams + LA Lakers + LA Angels,63,SOLD,bigglezworth
+#19,72,SOLD,wilziah
+#20,64,SOLD,samglo58911
+#21,69,SOLD,teebone908
+CIN Bengals + CIN Reds,64,SOLD,samglo58911
+CHI Bears + CHI Bulls + CHI Cubs,69,SOLD,hvacmatt
+DEN Broncos + DEN Nuggets + CO Rockies,63,SOLD,fcpikhaichu
+WAS Commanders + WAS Wizards + WAS Nationals,58,SOLD,fcpikhaichu
+#26,58,SOLD,fcpikhaichu
+NE Patriots + BOS Celtics + BOS Red Sox,83,SOLD,wilziah
+#28,75,SOLD,teebone908
+PHI Eagles + PHI 76ers + PHI Phillies,70,SOLD,samglo58911
+DAL Cowboys + DAL Mavericks + TX Rangers,73,SOLD,treverdur
+MIN Vikings + MIN Timberwolves + MIN Twins,49,SOLD,fcpikhaichu
+SEA Seahawks + POR Trail Blazers + SEA Mariners,43,SOLD,treverdur
+ATL Falcons + ATL Hawks + ATL Braves,44,SOLD,samglo58911
+LV Raiders + UTA Jazz + OK Athletics,41,SOLD,msal04926
+DET Lions + DET Pistons + DET Tigers,1,SOLD,teebone908
+#36,200,SOLD,hvacmatt
+GB Packers + MIL Bucks + MIL Brewers,1,SOLD,bigglezworth
+JAX Jaguars + SD Padres,7,SOLD,treverdur
+NO Saints + NO Pelicans,9,SOLD,treverdur
+HOU Texans + HOU Rockets + HOU Astros,9,SOLD,yoyomojo
+"AZ Cardinals + PHX Suns + AZ Diamondbacks, IND Colts + IND Pacers + CHI White Sox, MIA Dolphins + MIA Heat + MIA Marlins, NY Jets + BK Nets + NY Mets, CAR Panthers + CHA Hornets, TEN Titans + MEM Grizzlies + STL Cardinals",42,SOLD,fidelcashflow5

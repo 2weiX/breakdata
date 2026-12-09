@@ -1,34 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,48,OPEN,
-Atlanta Falcons,35,OPEN,
-Baltimore Ravens,42,OPEN,
-Buffalo Bills,42,OPEN,
-Carolina Panthers,38,OPEN,
 Chicago Bears,42,SOLD,jawsh18
-Cincinnati Bengals,38,OPEN,
 Cleveland Browns,32,SOLD,cb_tradingcardz
-Dallas Cowboys,42,OPEN,
-Denver Broncos,42,OPEN,
 Detroit Lions,38,SOLD,wattsup24
-Green Bay Packers,42,OPEN,
-Houston Texans,32,OPEN,
-Indianapolis Colts,38,OPEN,
-Jacksonville Jaguars,42,OPEN,
-Kansas City Chiefs,58,OPEN,
-Las Vegas Raiders,85,OPEN,
-Los Angeles Chargers,38,OPEN,
-Los Angeles Rams,48,OPEN,
-Miami Dolphins,38,OPEN,
-Minnesota Vikings,35,OPEN,
-New England Patriots,45,OPEN,
-New Orleans Saints,38,OPEN,
 New York Giants,30,SOLD,jawsh18
-New York Jets,32,OPEN,
 Philadelphia Eagles,30.4,SOLD,dealdome26
-Pittsburgh Steelers,38,OPEN,
 San Francisco 49ers,30,SOLD,squallie
-Seattle Seahawks,38,OPEN,
-Tampa Bay Buccaneers,45,OPEN,
 Tennessee Titans,38,SOLD,morsot
-Washington Commanders,32,OPEN,
-NIL Spot/ All College Teams,140,OPEN,
+Arizona Cardinals,33.6,SOLD,jawsh18
+Atlanta Falcons,22,SOLD,live_free999
+Baltimore Ravens,28,SOLD,dealdome26
+Buffalo Bills,30,SOLD,ameratraders
+Carolina Panthers,28,SOLD,live_free999
+Cincinnati Bengals,28,SOLD,steph1918
+Denver Broncos,30,SOLD,ameratraders
+Green Bay Packers,30,SOLD,live_free999
+Houston Texans,24,SOLD,ameratraders
+Jacksonville Jaguars,29.4,SOLD,raisingthe_barr
+Kansas City Chiefs,42,SOLD,ameratraders
+"Las Vegas Raiders, Cowboys & Colts",115,SOLD,live_free999
+"Los Angeles Rams, Chargers & Seahawks",80,SOLD,live_free999
+Miami Dolphins,25,SOLD,richrox
+Minnesota Vikings,25,SOLD,steph1918
+New England Patriots,32,SOLD,ameratraders
+New Orleans Saints,25,SOLD,live_free999
+New York Jets,24,SOLD,ameratraders
+Pittsburgh Steelers,25,SOLD,raisingthe_barr
+Tampa Bay Buccaneers,32,SOLD,ameratraders
+Washington Commanders,25.6,SOLD,raisingthe_barr
+NIL Spot/ All College Teams,100,SOLD,ameratraders

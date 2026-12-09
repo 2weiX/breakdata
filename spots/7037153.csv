@@ -1,34 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Chicago Bears,465,SOLD,nholland164
+Pittsburgh Steelers,560,SOLD,hard_cards
+Los Angeles Rams,550,SOLD,hard_cards
+Los Angeles Chargers,460,SOLD,jfo18041
+New York Giants,417,SOLD,nholland164
+San Francisco 49ers,400,SOLD,timelesscollection
+#7,425,SOLD,hard_cards
+#8,395,SOLD,nholland164
+#9,310,SOLD,hard_cards
+Minnesota Vikings,330,SOLD,steven21bu
+Cleveland Browns,340,SOLD,steven21bu
+New England Patriots,400,SOLD,erekfen
+Tampa Bay Buccaneers,360,SOLD,steven21bu
+#14,360,SOLD,erekfen
+Dallas Cowboys,360,SOLD,steven21bu
+Cincinnati Bengals,297,SOLD,dkrantz7
+Misc.,310,SOLD,dkrantz7
+Detroit Lions,300,SOLD,steven21bu
+Buffalo Bills,340,SOLD,trav0119
+#20,320,SOLD,trav0119
+Kansas City Chiefs,380,SOLD,jonand81600
+Baltimore Ravens,403,SOLD,jonand81600
+Denver Broncos,370,SOLD,chipchips95
+Carolina Panthers,395,SOLD,steven21bu
+Green Bay Packers,385,SOLD,not_triple_from_adude
+Houston Texans,360,SOLD,chipchips95
+Philadelphia Eagles,440,SOLD,jonand81600
+#28,330,SOLD,trav0119
+#29,463,SOLD,jonand81600
+#30,460,SOLD,trav0119
+Jacksonville Jaguars,353,SOLD,jfo18041
+#32,425,SOLD,jonand81600
+#33,363,SOLD,trav0119
+#34,423,SOLD,trav0119
+New York Jets,335,SOLD,steven21bu
+#36,195,SOLD,dkrantz7
+"Indianapolis Colts, Seattle Seahawks",1,SOLD,jakewen11979
+Miami Dolphins,325,SOLD,steven21bu
+Washington Commanders,44,SOLD,dudemanernie
+Atlanta Falcons,93,SOLD,jakewen11979
+Arizona Cardinals,35,SOLD,steven21bu
+#42,30,SOLD,steven21bu
+"New Orleans Saints, Tennessee Titans, Las Vegas Raiders",32,SOLD,jb391981

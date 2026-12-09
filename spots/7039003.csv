@@ -1,22 +1,41 @@
 spot,price,state,buyer
 Minnesota Vikings,121,SOLD,bigjohn1204
-#2,76,SOLD,bglenn1522
 New York Giants,100,SOLD,bglenn1522
 MISC,86,SOLD,delidad3
 Las Vegas Raiders,42,SOLD,jdharris23
 "Cleveland Browns, Los Angeles Chargers",305,SOLD,bigjohn1204
 "Los Angeles Rams, New England Patriots",325,SOLD,bigjohn1204
-#8,75,SOLD,delidad3
 San Francisco 49ers,93,SOLD,incognit0
 Chicago Bears,41,SOLD,jdharris23
-#11,81,SOLD,incognit0
 Green Bay Packers,84,SOLD,delidad3
 Kansas City Chiefs,70,SOLD,incognit0
 Atlanta Falcons,105,SOLD,incognit0
 Pittsburgh Steelers,45,SOLD,jagreenjr
-#16,53,SOLD,incognit0
-#17,6,SOLD,spyy134
 Carolina Panthers,53,SOLD,jandhcards
 Tampa Bay Buccaneers,52,SOLD,jagreenjr
 Baltimore Ravens,26,SOLD,spyy134
-#21,1,OPEN,
+T,76,SOLD,bglenn1522
+T,75,SOLD,delidad3
+T,81,SOLD,incognit0
+T,53,SOLD,incognit0
+T,6,SOLD,spyy134
+Buffalo Bills,39,SOLD,delidad3
+Cincinnati Bengals,52,SOLD,jandhcards
+Washington Commanders,51,SOLD,1of1sports
+T,50,SOLD,1of1sports
+T,58,SOLD,zz4768
+Denver Broncos,58,SOLD,zz4768
+Jacksonville Jaguars,54,SOLD,zz4768
+Detroit Lions,54,SOLD,delidad3
+T,65,SOLD,delidad3
+Seattle Seahawks,54,SOLD,bigjohn1204
+T,82,SOLD,incognit0
+Indianapolis Colts,67,SOLD,delidad3
+Dallas Cowboys,72,SOLD,rumblinbumblincards
+Houston Texans,45,SOLD,zz4768
+New Orleans Saints,12,SOLD,1of1sports
+New York Jets,28,SOLD,malu12
+Tennessee Titans,26,SOLD,malu12
+Miami Dolphins,41,SOLD,zz4768
+Philadelphia Eagles,41,SOLD,zz4768
+Arizona Cardinals,24,SOLD,malu12
