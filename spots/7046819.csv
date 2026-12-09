@@ -1,7 +1,6 @@
 spot,price,state,buyer
 #1,42,SOLD,kcbodee
 🧬 Atlanta Falcons 🔬,44,SOLD,kcbodee
-🫁 Jacksonville Jaguars 🫀,44,SOLD,kcbodee
 ☢️ New England Patriots 🦠,21,SOLD,wsucoug55
 #5,32,SOLD,wsucoug55
 💡 San Francisco 49ers 🤖,28,SOLD,wsucoug55
@@ -15,4 +14,17 @@ spot,price,state,buyer
 🔭 New York Giants 🚀,34,SOLD,wsucoug55
 🚀 Cincinnati Bengals 🔭,42,SOLD,chriss54
 🧯 Los Angeles Chargers ☣️,36,SOLD,mattcoo03061992
-🧫 Detroit Lions ☢️,38,SOLD,mattcoo03061992
+🧫 Detroit Lions ☢️,34,SOLD,kcbodee
+#3,44,SOLD,kcbodee
+#17,38,SOLD,mattcoo03061992
+🔬 Denver Broncos ⚛️,38,SOLD,mdegma
+👨‍🔬 Dallas Cowboys 🧠,38,SOLD,mattcoo03061992
+🔩 Carolina Panthers ⚙️,36,SOLD,chriss54
+"🦴 Minnesota Vikings 🦷, 🧪 New Orleans Saints 🧬",64,SOLD,mdegma
+"🫀 New York Jets 🫁, 👩‍🔬 Tampa Bay Buccaneers 👨‍🔬",63,SOLD,mdegma
+"🧫 Chicago Bears 🦠, 🩻 Tennessee Titans 💊",64,SOLD,mdegma
+🛰️ Baltimore Ravens 🧲,37,SOLD,rippinrva
+#26,35,SOLD,rippinrva
+"🧑‍🔬 Philadelphia Eagles 👩‍🔬, 🥼 MISC ⚛️",82,SOLD,rippinrva
+"🧪 Arizona Cardinals ⚗️, 💊 Houston Texans 🌡️",90,SOLD,pinchmedisney
+"🧲 Green Bay Packers 🔋, ☣️ Indianapolis Colts 🧯, 🫁 Jacksonville Jaguars 🫀, ⚗️ Miami Dolphins 🧪, 💉 Pittsburgh Steelers 🩺, 🦠 Washington Commanders 🧫",86,SOLD,patrickher00269

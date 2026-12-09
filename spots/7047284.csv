@@ -1,14 +1,15 @@
 spot,price,state,buyer
-AFC North,,OPEN,
-AFC East,,OPEN,
-AFC West,,OPEN,
-AFC South,,OPEN,
-NFC East,,OPEN,
-NFC West,,OPEN,
-NFC South,,OPEN,
-NFC North,,OPEN,
-KABOOM,,OPEN,
-Black Pandora,,OPEN,
-NFL Autos,,OPEN,
-MISC,,OPEN,
-NBA,,OPEN,
+AFC North,26,SOLD,themonk63
+AFC East,18,SOLD,slaterk5
+AFC West,1,SOLD,themonk63
+AFC South,17,SOLD,dmm510
+NFC East,23,SOLD,themonk63
+NFC West,3,SOLD,slaterk5
+NFC South,21,SOLD,dmm510
+NFC North,26,SOLD,jmjohnson15
+KABOOM,22,SOLD,themonk63
+Black Pandora,25,SOLD,jmjohnson15
+NFL Autos,16,SOLD,dmm510
+MISC,23,SOLD,themonk63
+NBA,23,SOLD,ghostysauce81
+#3,26,SOLD,vegaenglish

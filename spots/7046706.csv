@@ -1,35 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-STOCKING STUFFER,,OPEN,
+Arizona Cardinals,71,SOLD,newbie2121
+Atlanta Falcons,22,SOLD,rumblinbumblincards
+Baltimore Ravens,63,SOLD,endzonechasers
+Buffalo Bills,31,SOLD,jdharris23
+Carolina Panthers,46,SOLD,austheboss22
+Chicago Bears,116,SOLD,troymarcyes
+Cincinnati Bengals,71,SOLD,dupbrent
+Cleveland Browns,89,SOLD,rumblinbumblincards
+Dallas Cowboys,145,SOLD,undisclosedinformation
+Denver Broncos,91,SOLD,dupbrent
+Detroit Lions,56,SOLD,jdharris23
+Green Bay Packers,155,SOLD,delidad3
+Houston Texans,70,SOLD,dupbrent
+Indianapolis Colts,0,SOLD,jsbrown7
+Jacksonville Jaguars,140,SOLD,undisclosedinformation
+Kansas City Chiefs,151,SOLD,undisclosedinformation
+Las Vegas Raiders,85,SOLD,jdharris23
+Los Angeles Chargers,172,SOLD,undisclosedinformation
+Los Angeles Rams,160,SOLD,delidad3
+Miami Dolphins,72,SOLD,327cards
+Minnesota Vikings,120,SOLD,endzonechasers
+New England Patriots,110,SOLD,endzonechasers
+New Orleans Saints,21,SOLD,dupbrent
+New York Giants,100,SOLD,delidad3
+New York Jets,74,SOLD,austheboss22
+Philadelphia Eagles,26,SOLD,dupbrent
+Pittsburgh Steelers,110,SOLD,endzonechasers
+San Francisco 49ers,145,SOLD,undisclosedinformation
+Seattle Seahawks,145,SOLD,spyy134
+Tampa Bay Buccaneers,137,SOLD,travis1742
+Tennessee Titans,23,SOLD,rumblinbumblincards
+Washington Commanders,28,SOLD,tylertra46013
+MISC,99,SOLD,endzonechasers
+STOCKING STUFFER,76,SOLD,newbie2121
+T,85,SOLD,spyy134
+T,73,SOLD,jdharris23
+T,145,SOLD,undisclosedinformation
+T,115,SOLD,endzonechasers
+T,91,SOLD,undisclosedinformation
+T,88,SOLD,endzonechasers
+T,88,SOLD,rumblinbumblincards
+T,78,SOLD,jsbrown7
+T,87,SOLD,endzonechasers
+T,91,SOLD,austheboss22
+t,135,SOLD,austheboss22
+T,122,SOLD,austheboss22
+#37,105,SOLD,327cards

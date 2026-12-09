@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,60,OPEN,
+Arizona Cardinals,48,SOLD,sreagan
 Carolina Panthers,26,OPEN,
 Denver Broncos,34,OPEN,
 Detroit Lions,19,SOLD,j_ry_shug
@@ -11,7 +11,7 @@ Las Vegas Raiders,80,SOLD,loaded_lion
 Los Angeles Chargers,20,OPEN,
 Los Angeles Rams,58,OPEN,
 Miami Dolphins,20,OPEN,
-New England Patriots,39,OPEN,
+New England Patriots,31.2,SOLD,sreagan
 Philadelphia Eagles,30,OPEN,
 Pittsburgh Steelers,25,OPEN,
 Seattle Seahawks,30,OPEN,

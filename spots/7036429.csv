@@ -1,35 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,40,OPEN,
-Atlanta Falcons,40,OPEN,
+Arizona Cardinals,30,SOLD,buckedupcards85
+Atlanta Falcons,27,SOLD,adamsmith23
 Buffalo Bills,24,OPEN,
-Carolina Panthers,20,OPEN,
+Carolina Panthers,17,SOLD,godforgiveizzy
 Chicago Bears,35,OPEN,
-Cincinnati Bengals,22,OPEN,
+Cincinnati Bengals,15,SOLD,adamsmith23
 Cleveland Browns,15,OPEN,
 Dallas Cowboys,50,OPEN,
 Denver Broncos,25,OPEN,
-Detroit Lions,40,OPEN,
+Detroit Lions,27,SOLD,adamsmith23
 Green Bay Packers,40,OPEN,
-Houston Texans,15,OPEN,
+Houston Texans,2,SOLD,nicholashat06111
 Indianapolis Colts,30,OPEN,
 Jacksonville Jaguars,15,OPEN,
-Kansas City Chiefs,15,OPEN,
-Las Vegas Raiders,30,OPEN,
+Kansas City Chiefs,13,SOLD,adamsmith23
+Las Vegas Raiders,20,SOLD,semperrips
 Los Angeles Chargers,15,OPEN,
 Los Angeles Rams,20,OPEN,
 Miami Dolphins,40,OPEN,
 Minnesota Vikings,50,OPEN,
-New England Patriots,30,OPEN,
-New Orleans Saints,15,OPEN,
+New England Patriots,24,SOLD,buckedupcards85
+New Orleans Saints,11,SOLD,robrobertf
 New York Giants,20,OPEN,
 New York Jets,15,OPEN,
-Philadelphia Eagles,15,OPEN,
-Pittsburgh Steelers,25,OPEN,
-San Francisco 49ers,30,OPEN,
-Seattle Seahawks,15,OPEN,
+Philadelphia Eagles,10,SOLD,adamsmith23
+Pittsburgh Steelers,25,SOLD,adamsmith23
+San Francisco 49ers,20,SOLD,scullyhd
+Seattle Seahawks,10,SOLD,angelscards23
 Tampa Bay Buccaneers,15,OPEN,
 Tennessee Titans,22,OPEN,
-Washington Commanders,15,OPEN,
+Washington Commanders,7,SOLD,adamsmith23
 Alabama (#13),40,OPEN,
 California,18,OPEN,
 Florida (#19),40,OPEN,
@@ -39,8 +39,8 @@ LSU,25,OPEN,
 Miami (#7),39,OPEN,
 Michigan,70,OPEN,
 Missouri,26,OPEN,
-Notre Dame (#3),39,OPEN,
-Ohio State (#20),70,OPEN,
+Notre Dame (#3),30,SOLD,rhino_da1_an_only
+Ohio State (#20),50,SOLD,adamsmith23
 Oklahoma (#14),45,OPEN,
 Oklahoma State,25,OPEN,
 Ole Miss (#21),39,OPEN,
@@ -50,5 +50,5 @@ South Carolina,45,OPEN,
 Texas (#5),70,OPEN,
 Texas A&M,39,OPEN,
 USC (#12),35,OPEN,
-25 COLLEGES,70,OPEN,
 Baltimore Ravens,25,SOLD,godforgiveizzy
+23 COLLEGES,45,SOLD,adamsmith23
