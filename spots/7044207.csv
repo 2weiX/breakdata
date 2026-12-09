@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,15,OPEN,
+Arizona Cardinals,10,OPEN,
 Atlanta Falcons,7,OPEN,
 Baltimore Ravens,9,OPEN,
 Buffalo Bills,11,OPEN,
@@ -22,9 +22,9 @@ Minnesota Vikings,7,SOLD,loveslc
 New England Patriots,7,OPEN,
 New Orleans Saints,11,OPEN,
 New York Giants,9,OPEN,
-New York Jets,15,OPEN,
+New York Jets,15,SOLD,the_coach_mike
 Philadelphia Eagles,11,OPEN,
-San Francisco 49ers,9,OPEN,
+San Francisco 49ers,11,OPEN,
 Seattle Seahawks,9,OPEN,
 Tampa Bay Buccaneers,7,OPEN,
 Washington Commanders,9,OPEN,

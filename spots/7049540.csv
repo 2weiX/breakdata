@@ -1,81 +1,82 @@
 spot,price,state,buyer
-Akron + Charlotte,,OPEN,
-Alabama,,OPEN,
-Appalachian State + Iowa,,OPEN,
-Arizona,,OPEN,
-Arizona State,,OPEN,
-Arkansas,,OPEN,
-Auburn,,OPEN,
-Baylor,,OPEN,
-Boise State,,OPEN,
-Boston College,,OPEN,
-BYU,,OPEN,
-California,,OPEN,
-Cincinnati,,OPEN,
-Clemson,,OPEN,
-Colorado,,OPEN,
-Delaware,,OPEN,
-Florida,,OPEN,
-Florida State + Marshall,,OPEN,
-Fresno State,,OPEN,
-Georgia,,OPEN,
-Georgia Tech,,OPEN,
-Houston,,OPEN,
-Illinois,,OPEN,
-Indiana,,OPEN,
-Iowa State,,OPEN,
-Kansas,,OPEN,
-Kansas State,,OPEN,
-Kentucky,,OPEN,
-Louisiana,,OPEN,
-Louisville,,OPEN,
-LSU,,OPEN,
-Maryland,,OPEN,
-Miami,,OPEN,
-Michigan,,OPEN,
-Michigan State,,OPEN,
-Minnesota + NC State,,OPEN,
-Mississippi State,,OPEN,
-Missouri,,OPEN,
-Navy,,OPEN,
-Nebraska,,OPEN,
-New Mexico,,OPEN,
-North Carolina + Virginia,,OPEN,
-Northwestern,,OPEN,
-Notre Dame,,OPEN,
-Ohio State,,OPEN,
-Oklahoma,,OPEN,
-Oklahoma State,,OPEN,
-Ole Miss,,OPEN,
-Oregon,,OPEN,
-Penn State,,OPEN,
-Pittsburgh,,OPEN,
-Purdue,,OPEN,
-Rutgers,,OPEN,
-San Diego State,,OPEN,
-SMU,,OPEN,
-South Carolina,,OPEN,
-Southern Miss,,OPEN,
-Stanford,,OPEN,
-Syracuse,,OPEN,
-TCU,,OPEN,
-Tennessee,,OPEN,
-Texas,,OPEN,
-Texas A&M,,OPEN,
-Texas State,,OPEN,
-Texas Tech,,OPEN,
-Tulsa,,OPEN,
-UCF,,OPEN,
-UCLA,,OPEN,
-UConn,,OPEN,
-UNLV,,OPEN,
-USC,,OPEN,
-Utah,,OPEN,
-Vanderbilt,,OPEN,
-Virginia Tech,,OPEN,
-Wake Forest,,OPEN,
-Washington,,OPEN,
-West Virginia,,OPEN,
-Western Michigan,,OPEN,
-Wisconsin,,OPEN,
-Wyoming,,OPEN,
+Akron + Charlotte,40,SOLD,timmer63028
+Alabama,41,SOLD,nicholaslou88696
+Arizona,43,SOLD,juicepack007
+Arizona State,36,SOLD,aubryrp
+Arkansas,32,SOLD,scotterd
+Auburn,45,SOLD,briangoe48013
+Baylor,30,SOLD,px219
+Boise State,39,SOLD,luv2collect365
+BYU,35,SOLD,harrisonman203
+California,38,SOLD,bassmaster1971
+Cincinnati,35,SOLD,nahalsports80
+Clemson,42,SOLD,randysau77986
+Colorado,32,SOLD,scotterd
+Florida,42,SOLD,bassmaster1971
+Florida State + Marshall,48,SOLD,briangoe48013
+Fresno State,37,SOLD,scotterd
+Georgia,45,SOLD,nahalsports80
+Georgia Tech,49,SOLD,juicepack007
+Houston,36,SOLD,aubryrp
+Illinois,38,SOLD,bassmaster1971
+Indiana,44,SOLD,tommypar03434
+Iowa State,46,SOLD,ddhind
+Kansas State,38,SOLD,luv2collect365
+Kentucky,40,SOLD,nahalsports80
+Louisiana,35,SOLD,luv2collect365
+Louisville,39,SOLD,nicholaslou88696
+LSU,49,SOLD,scotterd
+Maryland,38,SOLD,nicholaslou88696
+Miami,51,SOLD,jevoneno34
+Michigan,34,SOLD,nahalsports80
+Michigan State,53,SOLD,jevoneno34
+Minnesota + NC State,34,SOLD,bdk35
+Mississippi State,42,SOLD,ddhind
+Missouri,45,SOLD,tommypar03434
+Navy,38,SOLD,kwright4479
+Nebraska,40,SOLD,tommypar03434
+New Mexico,37,SOLD,randysau77986
+North Carolina + Virginia,34,SOLD,px219
+Northwestern,40,SOLD,timmer63028
+Notre Dame,41,SOLD,bassmaster1971
+Ohio State,38,SOLD,randysau77986
+Oklahoma,34,SOLD,bassmaster1971
+Oklahoma State,38,SOLD,aubryrp
+Ole Miss,62,SOLD,stgrag
+Oregon,46,SOLD,jevoneno34
+Pittsburgh,38,SOLD,nahalsports80
+Purdue,37,SOLD,randysau77986
+Rutgers,40,SOLD,nahalsports80
+San Diego State,1,SOLD,px219
+SMU,36,SOLD,kwright4479
+South Carolina,39,SOLD,aubryrp
+Southern Miss,39,SOLD,ryangil64462
+Syracuse,38,SOLD,scotterd
+TCU,42,SOLD,randysau77986
+Tennessee,37,SOLD,nahalsports80
+Texas,40,SOLD,nahalsports80
+Texas A&M,45,SOLD,luv2collect365
+Texas State,43,SOLD,randysau77986
+Texas Tech,36,SOLD,briangoe48013
+Tulsa,44,SOLD,tommypar03434
+UCF,38,SOLD,mattie_ice3
+UCLA,41,SOLD,luv2collect365
+UConn,38,SOLD,tommypar03434
+UNLV,33,SOLD,bassmaster1971
+Utah,40,SOLD,nahalsports80
+Vanderbilt,41,SOLD,ddhind
+Virginia Tech,38,SOLD,briangoe48013
+Wake Forest,36,SOLD,mattie_ice3
+Washington,44,SOLD,scotterd
+West Virginia,45,SOLD,ddhind
+Western Michigan,37,SOLD,kwright4479
+Wisconsin,46,SOLD,stgrag
+Wyoming,35,SOLD,kwright4479
+#5,39,SOLD,nahalsports80
+"Appalachian State + Iowa, Boston College",42,SOLD,nicholaslou88696
+#10,37,SOLD,aubryrp
+#19,38,SOLD,ddhind
+#22,37,SOLD,luv2collect365
+#24,36,SOLD,nicholaslou88696
+#27,43,SOLD,jevoneno34
+#81,1,OPEN,

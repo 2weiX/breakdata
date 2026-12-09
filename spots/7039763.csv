@@ -1,10 +1,10 @@
 spot,price,state,buyer
 Arizona Cardinals,30,OPEN,
 Atlanta Falcons,15,OPEN,
-Baltimore Ravens,15,OPEN,
+Baltimore Ravens,12,SOLD,tylerpeh
 Buffalo Bills,40,SOLD,billsmafia93_1
 Carolina Panthers,10,SOLD,ethanpat13
-Chicago Bears,35,OPEN,
+Chicago Bears,25,SOLD,sjpeschke
 Cincinnati Bengals,50,OPEN,
 Cleveland Browns,25,OPEN,
 Dallas Cowboys,30,OPEN,
@@ -30,5 +30,4 @@ Seattle Seahawks,22,SOLD,billsmafia93_1
 Tampa Bay Buccaneers,40,OPEN,
 Tennessee Titans,21,SOLD,chipinitatu
 Washington Commanders,30,OPEN,
-2 Bird Special---- Falcons and Ravens,20,OPEN,
 West Coast Special---Texans and Chargers ,20,OPEN,

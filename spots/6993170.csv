@@ -1,33 +1,33 @@
 spot,price,state,buyer
 Arizona Cardinals,89,OPEN,
-Atlanta Falcons,29,OPEN,
+Atlanta Falcons,27,SOLD,tufan8
 Baltimore Ravens,40.5,SOLD,dahle1977christian
 Buffalo Bills,79,OPEN,
 Carolina Panthers,45,OPEN,
-Chicago Bears,79,OPEN,
-Cincinnati Bengals,59,OPEN,
+Chicago Bears,70,SOLD,fipsman
+Cincinnati Bengals,50.15,SOLD,domeneikos
 Cleveland Browns,54,OPEN,
-Dallas Cowboys,54,OPEN,
+Dallas Cowboys,54,SOLD,tufan8
 Denver Broncos,65,OPEN,
 Detroit Lions,59,OPEN,
 Green Bay Packers,35,SOLD,holz_90
-Houston Texans,29,OPEN,
-Indianapolis Colts,29,OPEN,
-Jacksonville Jaguars,35,OPEN,
+Houston Texans,26,SOLD,tufan8
+Indianapolis Colts,29,SOLD,tufan8
+Jacksonville Jaguars,11,SOLD,fipsman
 Kansas City Chiefs,119,OPEN,
 Las Vegas Raiders,149,OPEN,
-Los Angeles Chargers,29,OPEN,
+Los Angeles Chargers,11,SOLD,tufan8
 Los Angeles Rams,99,OPEN,
-Miami Dolphins,35,OPEN,
-Minnesota Vikings,39,OPEN,
+Miami Dolphins,28,SOLD,someoranny
+Minnesota Vikings,39,SOLD,atakanzd
 New England Patriots,99,OPEN,
-New Orleans Saints,49,OPEN,
+New Orleans Saints,25,SOLD,fipsman
 New York Giants,59,OPEN,
 New York Jets,45,OPEN,
 Philadelphia Eagles,49,SOLD,mattiahr
-Pittsburgh Steelers,45,OPEN,
+Pittsburgh Steelers,36,SOLD,beegee02
 Seattle Seahawks,59,SOLD,mpautradingcards
-Tampa Bay Buccaneers,59,OPEN,
+Tampa Bay Buccaneers,49,SOLD,fipsman
 Tennessee Titans,65,OPEN,
 Washington Commanders,54,OPEN,
 San Francisco 49ers,62,SOLD,fipsman

@@ -1,0 +1,45 @@
+spot,price,state,buyer
+#1,32,SOLD,bigglezworth
+#2,35,SOLD,steelheaddan
+#3,35,SOLD,steelheaddan
+#4,36,SOLD,steelheaddan
+NE Patriots + BOS Celtics + BOS Red Sox,40,SOLD,hvacmatt
+CLE Browns + CLE Cavaliers + CLE Guardians,44,SOLD,steelheaddan
+#7,42,SOLD,hvacmatt
+DEN Broncos + DEN Nuggets + CO Rockies,44,SOLD,hvacmatt
+MIN Vikings + MIN Timberwolves + MIN Twins,42,SOLD,steelheaddan
+NY Giants + NY Knicks + NY Yankees,33,SOLD,bigglezworth
+#11,41,SOLD,bigglezworth
+KC Chiefs + OKC Thunder + KC Royals,47,SOLD,bigglezworth
+DAL Cowboys + DAL Mavericks + TX Rangers,63,SOLD,bigglezworth
+#14,37,SOLD,hvacmatt
+DET Lions + DET Pistons + DET Tigers,37,SOLD,hvacmatt
+CAR Panthers + CHA Hornets,36,SOLD,gonzoman717
+BUF Bills + TOR Raptors + TOR Blue Jays,33,SOLD,bigglezworth
+TB Buccaneers + ORL Magic + TB Rays,38,SOLD,gopackgo2025
+#19,39,SOLD,bigglezworth
+CIN Bengals + CIN Reds,56,SOLD,hvacmatt
+LA Rams + LA Lakers + LA Angels,55,SOLD,steelheaddan
+#22,46,SOLD,hvacmatt
+SF 49ers + GS Warriors + SF Giants,37,SOLD,hvacmatt
+GB Packers + MIL Bucks + MIL Brewers,39,SOLD,hvacmatt
+MISC,32,SOLD,gonzoman717
+#26,34,SOLD,gopackgo2025
+#27,32,SOLD,gopackgo2025
+#28,30,SOLD,njycards
+PHI Eagles + PHI 76ers + PHI Phillies,52,SOLD,gopackgo2025
+JAX Jaguars + SD Padres,38,SOLD,njycards
+LA Chargers + LA Clippers + LA Dodgers,37,SOLD,snakemae2006
+#32,22,SOLD,njycards
+BAL Ravens + SAC Kings + BAL Orioles,32,SOLD,njycards
+PIT Steelers + SA Spurs + PIT Pirates,28,SOLD,njycards
+ATL Falcons + ATL Hawks + ATL Braves,9,SOLD,kylkru41076
+SEA Seahawks + POR Trail Blazers + SEA Mariners,18,SOLD,gonzoman717
+LV Raiders + UTA Jazz + OK Athletics,19,SOLD,bryandev02065
+MIA Dolphins + MIA Heat + MIA Marlins,14,SOLD,njycards
+#39,19,SOLD,bryandev02065
+CHI Bears + CHI Bulls + CHI Cubs,19,SOLD,davefuzz
+TEN Titans + MEM Grizzlies + STL Cardinals,7,SOLD,chriswal00262
+#42,11,SOLD,gonzoman717
+WAS Commanders + WAS Wizards + WAS Nationals,15,SOLD,kylkru41076
+"AZ Cardinals + PHX Suns + AZ Diamondbacks, IND Colts + IND Pacers + CHI White Sox, NY Jets + BK Nets + NY Mets, NO Saints + NO Pelicans, HOU Texans + HOU Rockets + HOU Astros",51,SOLD,lionsmafia76
