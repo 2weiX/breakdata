@@ -1,17 +1,17 @@
 spot,price,state,buyer
 Arizona Cardinals,3,SOLD,mhtradingcards
 Atlanta Falcons,3,OPEN,
-Baltimore Ravens,3,OPEN,
+Baltimore Ravens,3,SOLD,phca
 Buffalo Bills,3,SOLD,radkon2306
 Carolina Panthers,3,OPEN,
 Chicago Bears,3,SOLD,chaoskoelner
-Cincinnati Bengals,3,OPEN,
+Cincinnati Bengals,3,SOLD,phca
 Cleveland Browns,3,SOLD,matthiasradakovits83
 Dallas Cowboys,3,SOLD,murmel74
 Denver Broncos,3,SOLD,mhtradingcards
 Detroit Lions,3,SOLD,radkon2306
 Green Bay Packers,3,SOLD,matthiasradakovits83
-Houston Texans,3,OPEN,
+Houston Texans,3,SOLD,phca
 Indianapolis Colts,3,OPEN,
 Jacksonville Jaguars,3,OPEN,
 Kansas City Chiefs,3,SOLD,toppscards2025
@@ -19,7 +19,7 @@ Las Vegas Raiders,3,SOLD,murmel74
 Los Angeles Chargers,3,OPEN,
 Los Angeles Rams,3,SOLD,mhtradingcards
 Miami Dolphins,3,OPEN,
-Minnesota Vikings,3,OPEN,
+Minnesota Vikings,3,SOLD,phca
 New England Patriots,3,SOLD,murmel74
 New Orleans Saints,3,SOLD,matthiasradakovits83
 New York Giants,3,SOLD,ter_stenz1
@@ -36,4 +36,4 @@ BIG 12 (COLLEGE),10,SOLD,ter_stenz1
 SEC (COLLEGE),8,SOLD,carstencollectz
 G6 (COLLEGE),4,SOLD,carstencollectz
 BIG 10 (COLLEGE),10,SOLD,krizzcards
-PAC-12 (COLLEGE),8,OPEN,
+PAC-12 (COLLEGE),8,SOLD,dennislb
