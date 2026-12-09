@@ -1,17 +1,13 @@
 spot,price,state,buyer
 "Bills | LSU, Auburn, Akron",33,OPEN,
-"Dolphins | Penn State, Baylor, Arizona",28,OPEN,
-"Patriots | Boise State, Boston College",39,OPEN,
 "Jets | Alabama, Utah, Charlotte",28,OPEN,
 "Ravens | Indiana, UCLA, Colorado",33,OPEN,
-"Bengals | USC, TCU, Delaware",32,OPEN,
 "Browns | Oklahoma, Michigan State, Duke",29,OPEN,
 "Steelers | Rutgers, Vanderbilt, Florida Atlantic",32,OPEN,
 "Texans | Ole Miss, Houston, Kansas State, Fresno State",33,OPEN,
 "Jaguars | Miami, West Virginia, Iowa",35,OPEN,
 "Titans | Arkansas, Purdue, Iowa State",29,OPEN,
 "Broncos | BYU, Northwestern, Louisville",37,OPEN,
-"Chiefs | Notre Dame, NC State, Louisiana",41,OPEN,
 "Raiders | Montana State, Virginia Tech, Marshall",31,OPEN,
 "Chargers | Michigan, North Carolina, Minnesota",33,OPEN,
 "Cowboys | Illinois, UConn, New Mexico",41,OPEN,
@@ -26,6 +22,8 @@ spot,price,state,buyer
 "Saints | South Carolina, Western Michigan",31,OPEN,
 "Buccaneers | Nebraska, Jackson State, Oklahoma State",28.8,SOLD,phatdaddyskadooshcards
 Cardinals | Wyoming,36,OPEN,
-Rams | Texas Tech,33,OPEN,
-49ers | Washington,33,OPEN,
 Seahawks | Ohio State,39,SOLD,mikewade4242
+"Patriots | Boise State, Boston College",30,SOLD,fazoole
+"Bengals | USC, TCU, Delaware",25.6,SOLD,chinonyc
+"Chiefs | Notre Dame, NC State, Louisiana",36.9,SOLD,sedge
+Rams | Texas Tech,26.4,SOLD,tgunzo

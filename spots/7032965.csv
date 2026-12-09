@@ -1,6 +1,5 @@
 spot,price,state,buyer
 Buffalo Bills,115,SOLD,kaybeebabbyy
-Carolina Panthers,105,SOLD,jason97732
 Chicago Bears,99,SOLD,pbeezy126
 Cincinnati Bengals,100,SOLD,pbeezy126
 Cleveland Browns,100,SOLD,jason97732
@@ -11,7 +10,6 @@ Kansas City Chiefs,120,SOLD,jason97732
 Las Vegas Raiders,105,SOLD,nicktay46811
 Los Angeles Chargers,100,SOLD,pbeezy126
 Los Angeles Rams,108,SOLD,pbeezy126
-Miami Dolphins,100,SOLD,pbeezy126
 Minnesota Vikings,107,SOLD,jason97732
 New York Jets,115,SOLD,tshroll
 Philadelphia Eagles,136,SOLD,pbeezy126
@@ -22,4 +20,21 @@ Tennessee Titans,120,SOLD,kaybeebabbyy
 Washington Commanders,101,SOLD,scottrob99
 Miscellaneous,100,SOLD,pbeezy126
 #2,118,SOLD,kaybeebabbyy
-#24,1,OPEN,
+#19,105,SOLD,jason97732
+#23,100,SOLD,pbeezy126
+#24,110,SOLD,pbeezy126
+San Francisco 49ers,110,SOLD,jason97732
+#26,110,SOLD,pbeezy126
+Atlanta Falcons,107,SOLD,dudegolferjosh4
+#28,122,SOLD,pbeezy126
+New York Giants,125,SOLD,dudegolferjosh4
+New England Patriots,105,SOLD,pbeezy126
+Baltimore Ravens,103,SOLD,kaybeebabbyy
+New Orleans Saints,79,SOLD,jason97732
+Indianapolis Colts,48,SOLD,mjskradski
+Denver Broncos,33,SOLD,mjskradski
+Houston Texans,62,SOLD,mjskradski
+Carolina Panthers,60,SOLD,pbeezy126
+Arizona Cardinals,67,SOLD,jason97732
+Miami Dolphins,90,SOLD,pbeezy126
+Green Bay Packers,145,SOLD,mjskradski
