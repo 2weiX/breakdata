@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Baltimore Ravens,10,SOLD,lyonscardslive
+Baltimore Ravens,165,SOLD,melon_cards_
 #2,250,SOLD,cadenew22
 #3,65,SOLD,lyonscardslive
 Cleveland Browns,290,SOLD,cadenew22
@@ -7,12 +7,34 @@ New York Giants,0,SOLD,lyonscardslive
 Pittsburgh Steelers,300,SOLD,cadenew22
 Washington Commanders,390,SOLD,paver24
 NIL,410,SOLD,jkirish1
-Detroit Lions,300,SOLD,cadenew22
+Detroit Lions,210,SOLD,paver24
 Chicago Bears,460,SOLD,paver24
 Dallas Cowboys,460,SOLD,jkirish1
 #12,440,SOLD,jkirish1
 #13,320,SOLD,cadenew22
 Kansas City Chiefs,0,SOLD,lyonscardslive
-Houston Texans,238,SOLD,cadenew22
 Las Vegas Raiders,431,SOLD,jkirish1
-#17,410,SOLD,jkirish1
+#1,10,SOLD,lyonscardslive
+#9,300,SOLD,cadenew22
+Los Angeles Rams,238,SOLD,cadenew22
+Minnesota Vikings,410,SOLD,jkirish1
+#18,2,SOLD,cadenew22
+Denver Broncos,126,SOLD,lyonscardslive
+Green Bay Packers,232,SOLD,cadenew22
+#21,224,SOLD,paver24
+#22,260,SOLD,jkirish1
+#23,290,SOLD,paver24
+Los Angeles Chargers,217,SOLD,cadenew22
+#26,160,SOLD,cbreed715
+San Francisco 49ers,205,SOLD,cbreed715
+#29,205,SOLD,melon_cards_
+Cincinnati Bengals,215,SOLD,paver24
+#31,200,SOLD,melon_cards_
+Buffalo Bills,190,SOLD,melon_cards_
+"Miami Dolphins, Tennessee Titans",195,SOLD,cbreed715
+"Indianapolis Colts, Jacksonville Jaguars",200,SOLD,melon_cards_
+"Carolina Panthers, Tampa Bay Buccaneers",210,SOLD,cadenew22
+"Houston Texans, Seattle Seahawks",180,SOLD,cbreed715
+"New Orleans Saints, New York Jets",222,SOLD,cbreed715
+"New England Patriots, Philadelphia Eagles",265,SOLD,cbreed715
+"Arizona Cardinals, Atlanta Falcons",73,SOLD,melon_cards_

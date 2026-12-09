@@ -1,0 +1,12 @@
+spot,price,state,buyer
+Big Ten,2.1,SOLD,mbbros55
+New Orleans Saints,2.4,SOLD,mbbros55
+Chicago Bears,3,SOLD,brianlin51276
+Kansas City Chiefs,2.4,SOLD,mbbros55
+Los Angeles Rams,2.55,SOLD,brianlin51276
+"Atlanta Falcons, Dallas Cowboys, Detroit Lions, Los Angeles Chargers, Miami Dolphins",10,SOLD,brianlin51276
+"Arizona Cardinals, Las Vegas Raiders, New York Giants, New York Jets, San Francisco 49ers",10,SOLD,brianlin51276
+"Baltimore Ravens, Buffalo Bills, Carolina Panthers, Houston Texans, New England Patriots, Pittsburgh Steelers, Tennessee Titans",10,SOLD,brianlin51276
+"Cleveland Browns, Denver Broncos, Green Bay Packers, Tampa Bay Buccaneers, BIG 12, ACC",7,SOLD,realone719
+"Washington Commanders, Group of 6",1,SOLD,realone719
+"Cincinnati Bengals, Indianapolis Colts, Jacksonville Jaguars, Minnesota Vikings, Philadelphia Eagles, Seattle Seahawks",4,SOLD,realone719

@@ -1,33 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,120,SOLD,tannertat
+Atlanta Falcons,73,SOLD,mbmoore44
+Baltimore Ravens,78,SOLD,choppinbreaks
+Buffalo Bills,115,SOLD,hatchburrito
+Carolina Panthers,105,SOLD,hatchburrito
+Chicago Bears,112,SOLD,js19802014
+Cincinnati Bengals,190,SOLD,js19802014
+Cleveland Browns,76,SOLD,traderdough
+Dallas Cowboys,102,SOLD,fade101
+Denver Broncos,116,SOLD,christhecardman
+Detroit Lions,106,SOLD,fade101
+Green Bay Packers,101,SOLD,samlis56487
+Houston Texans,59,SOLD,choppinbreaks
+Indianapolis Colts,76,SOLD,harpua123
+Jacksonville Jaguars,80,SOLD,traderdough
+Kansas City Chiefs,100,SOLD,samlis56487
+Las Vegas Raiders,111,SOLD,tannertat
+Los Angeles Chargers,130,SOLD,fade101
+Los Angeles Rams,107,SOLD,fade101
+Miami Dolphins,113,SOLD,harpua123
+Minnesota Vikings,116,SOLD,tannertat
+New England Patriots,170,SOLD,js19802014
+New Orleans Saints,99,SOLD,fade101
+New York Giants,128,SOLD,christhecardman
+New York Jets,117,SOLD,tannertat
+Philadelphia Eagles,107,SOLD,notoriousbad
+Pittsburgh Steelers,113,SOLD,choppinbreaks
+San Francisco 49ers,125,SOLD,tannertat
+Seattle Seahawks,99,SOLD,compapro
+Tampa Bay Buccaneers,125,SOLD,tannertat
+Tennessee Titans,120,SOLD,harpua123
+Washington Commanders,107,SOLD,tannertat
+#1,115,SOLD,tannertat
+#12,107,SOLD,tannertat
+#13,128,SOLD,tannertat
+#19,135,SOLD,js19802014
+#21,116,SOLD,samlis56487

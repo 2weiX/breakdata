@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,68,SOLD,zainshe40714
+Baltimore Ravens,69,SOLD,zainshe40714
+Buffalo Bills,145,SOLD,patoc15119
+Carolina Panthers,76,SOLD,cdevine
+Cincinnati Bengals,135,SOLD,patoc15119
+Cleveland Browns,135,SOLD,patoc15119
+Dallas Cowboys,116,SOLD,vegasmann
+Denver Broncos,72,SOLD,patoc15119
+Green Bay Packers,130,SOLD,patoc15119
+Houston Texans,140,SOLD,patoc15119
+Kansas City Chiefs,151,SOLD,patoc15119
+Las Vegas Raiders,80,SOLD,patoc15119
+Los Angeles Chargers,130,SOLD,vegasmann
+Los Angeles Rams,160,SOLD,patoc15119
+Minnesota Vikings,115,SOLD,vegasmann
+New England Patriots,130,SOLD,rcustodio13
+New York Giants,140,SOLD,vegasmann
+Philadelphia Eagles,116,SOLD,patoc15119
+Pittsburgh Steelers,80,SOLD,patoc15119
+San Francisco 49ers,155,SOLD,patoc15119
+Tampa Bay Buccaneers,76,SOLD,tristins_cards
+Tennessee Titans,68,SOLD,tristins_cards
+Washington Commanders,62,SOLD,rumblinbumblincards
+MISC,155,SOLD,rcustodio13
+#13,147,SOLD,rcustodio13
+#14,140,SOLD,patoc15119
+#17,125,SOLD,vegasmann
+#18,135,SOLD,vegasmann
+#19,115,SOLD,patoc15119
+#20,121,SOLD,patoc15119
+#22,116,SOLD,patoc15119
+#23,105,SOLD,patoc15119
+#27,69,SOLD,zainshe40714
+#28,62,SOLD,zainshe40714
+#29,68,SOLD,zainshe40714
+#31,73,SOLD,patoc15119
+#36,74,SOLD,cdevine
+#38,1,OPEN,

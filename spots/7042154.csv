@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+Baltimore Ravens,44,SOLD,callmesaul2
+Buffalo Bills,105,SOLD,rushersbeam
+Chicago Bears,93,SOLD,soniclv
+Cincinnati Bengals,150,SOLD,vegaslivinlee87
+Cleveland Browns,150,SOLD,vegaslivinlee87
+Dallas Cowboys,105,SOLD,vegaslivinlee87
+Denver Broncos,155,SOLD,melon_cards_
+Detroit Lions,165,SOLD,melon_cards_
+Green Bay Packers,1,SOLD,rushersbeam
+Indianapolis Colts,61,SOLD,soniclv
+Kansas City Chiefs,155,SOLD,vegaslivinlee87
+Las Vegas Raiders,155,SOLD,rushersbeam
+Los Angeles Chargers,61,SOLD,melon_cards_
+Los Angeles Rams,160,SOLD,vegaslivinlee87
+Minnesota Vikings,110,SOLD,zainshe40714
+New England Patriots,115,SOLD,vegaslivinlee87
+New York Giants,100,SOLD,melon_cards_
+Philadelphia Eagles,155,SOLD,vegaslivinlee87
+Pittsburgh Steelers,145,SOLD,melon_cards_
+San Francisco 49ers,155,SOLD,rushersbeam
+Tennessee Titans,100,SOLD,vegaslivinlee87
+#2,150,SOLD,melon_cards_
+#6,155,SOLD,rcustodio13
+#12,150,SOLD,vegaslivinlee87
+#15,150,SOLD,soniclv
+#16,155,SOLD,melon_cards_
+#17,147,SOLD,soniclv
+#19,115,SOLD,rushersbeam
+#22,90,SOLD,vegaslivinlee87
+#24,66,SOLD,callmesaul2
+#27,115,SOLD,vegaslivinlee87
+#30,80,SOLD,melon_cards_
+"Jacksonville Jaguars, New York Jets",62,SOLD,thebreakingbuds
+"Miami Dolphins, Seattle Seahawks",59,SOLD,thebreakingbuds
+"Atlanta Falcons, Washington Commanders",63,SOLD,thebreakingbuds
+"New Orleans Saints, Tampa Bay Buccaneers",70,SOLD,rushersbeam
+"Arizona Cardinals, Carolina Panthers",85,SOLD,melon_cards_
+"Houston Texans, NIL",115,SOLD,stormy117

@@ -1,38 +1,41 @@
 spot,price,state,buyer
-49ers,,OPEN,
-Bears,,OPEN,
-Bengals,,OPEN,
-Bills,,OPEN,
-Broncos,,OPEN,
-Browns,,OPEN,
-Buccaneers,,OPEN,
-Cardinals,,OPEN,
-Chargers,,OPEN,
-Chiefs,,OPEN,
-Colts,,OPEN,
-Commanders,,OPEN,
-Cowboys,,OPEN,
-Dolphins,,OPEN,
-Eagles,,OPEN,
-Falcons,,OPEN,
-Giants,,OPEN,
-Jaguars,,OPEN,
-Jets,,OPEN,
-Lions,,OPEN,
-Packers,,OPEN,
-Panthers,,OPEN,
-Patriots,,OPEN,
-Raiders,,OPEN,
-Rams,,OPEN,
-Ravens,,OPEN,
-Saints,,OPEN,
-Seahawks,,OPEN,
-Steelers,,OPEN,
-Texans,,OPEN,
-Titans,,OPEN,
-Vikings,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-BIG TEN,,OPEN,
-Independents/Others,,OPEN,
+49ers,49,SOLD,brandonbor13631
+Bengals,34,SOLD,tombro68857
+Bills,1,SOLD,brandonbor13631
+Broncos,62,SOLD,brandonbor13631
+Browns,48,SOLD,belucky919
+Buccaneers,23,SOLD,brandonbor13631
+Chargers,90,SOLD,brandonbor13631
+Chiefs,4,SOLD,justinappleby
+Colts,40,SOLD,tombro68857
+Commanders,42,SOLD,brandonbor13631
+Cowboys,75,SOLD,brandonbor13631
+Dolphins,42,SOLD,tombro68857
+Eagles,44,SOLD,tombro68857
+Falcons,32,SOLD,brandonbor13631
+Giants,0,SOLD,toaster_bath93
+Jaguars,40,SOLD,tombro68857
+Lions,21,SOLD,brandonbor13631
+Packers,2,SOLD,brandonbor13631
+Panthers,48,SOLD,brandonbor13631
+Patriots,78,SOLD,brandonbor13631
+Raiders,34,SOLD,brandonbor13631
+Rams,53,SOLD,brandonbor13631
+Ravens,23,SOLD,brandonbor13631
+Saints,62,SOLD,brandonbor13631
+Seahawks,34,SOLD,tombro68857
+Texans,40,SOLD,tombro68857
+Titans,38,SOLD,brandonbor13631
+Vikings,25,SOLD,brandonbor13631
+ACC,34,SOLD,brandonbor13631
+SEC,54,SOLD,tombro68857
+BIG 12,94,SOLD,brandonbor13631
+BIG TEN,62,SOLD,brandonbor13631
+Independents/Others,26,SOLD,brandonbor13631
+"Bears, Cardinals",10,SOLD,brandonbor13631
+TRADE 2,49,SOLD,brandonbor13631
+TRADE 1,30,SOLD,brandonbor13631
+TRADE 3,23,SOLD,brandonbor13631
+TRADE 4,26,SOLD,brandonbor13631
+TRADE 5,38,SOLD,brandonbor13631
+"Jets, Steelers",85,SOLD,tombro68857

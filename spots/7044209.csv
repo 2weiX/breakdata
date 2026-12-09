@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Atlanta Falcons,38,SOLD,rumblinbumblincards
+Baltimore Ravens,120,SOLD,phill_mianis
+Buffalo Bills,82,SOLD,urban56
+Carolina Panthers,20,SOLD,ilklegend
+Chicago Bears,150,SOLD,wilziah
+Cincinnati Bengals,86,SOLD,ilklegend
+Cleveland Browns,107,SOLD,ilklegend
+Dallas Cowboys,110,SOLD,phill_mianis
+Denver Broncos,42,SOLD,ilovemyself
+Detroit Lions,91,SOLD,fred_v8
+Green Bay Packers,116,SOLD,stiii
+Houston Texans,23,SOLD,edubz43
+Indianapolis Colts,9,SOLD,tristins_cards
+Jacksonville Jaguars,19,SOLD,ilklegend
+Kansas City Chiefs,137,SOLD,stiii
+Las Vegas Raiders,136,SOLD,stiii
+Los Angeles Chargers,91,SOLD,samlis56487
+Los Angeles Rams,105,SOLD,wilziah
+Miami Dolphins,13,SOLD,edubz43
+Minnesota Vikings,64,SOLD,edubz43
+New England Patriots,111,SOLD,ilklegend
+New Orleans Saints,15,SOLD,edubz43
+New York Giants,84,SOLD,edubz43
+Philadelphia Eagles,90,SOLD,rumblinbumblincards
+Pittsburgh Steelers,76,SOLD,urban56
+San Francisco 49ers,49,SOLD,urban56
+Seattle Seahawks,41,SOLD,edubz43
+Tampa Bay Buccaneers,37,SOLD,urban56
+Tennessee Titans,25,SOLD,nickgallengallery
+Washington Commanders,66,SOLD,edubz43
+Miscellaneous,88,SOLD,wilziah
+#3,81,SOLD,poltalian
+4,115,SOLD,ilklegend
+5,102,SOLD,ilklegend
+8,88,SOLD,ilklegend
+13,105,SOLD,wilziah
+15,136,SOLD,phill_mianis
+18,88,SOLD,stiii
+20,96,SOLD,phill_mianis
+23,91,SOLD,samlis56487
+25,95,SOLD,edubz43
+"Arizona Cardinals, New York Jets",41,SOLD,keithlehn

@@ -1,19 +1,16 @@
 spot,price,state,buyer
-Arizona Cardinals,1,OPEN,
-Atlanta Falcons,1,OPEN,
-Baltimore Ravens,1,OPEN,
-Carolina Panthers,1,OPEN,
-Cleveland Browns,1,OPEN,
-Dallas Cowboys,1,OPEN,
-Houston Texans,1,OPEN,
-Indianapolis Colts,1,OPEN,
-Los Angeles Chargers,1,OPEN,
-Los Angeles Rams,1,OPEN,
-Miami Dolphins,1,OPEN,
-Minnesota Vikings,1,OPEN,
-New England Patriots,1,OPEN,
-New York Jets,1,OPEN,
-Philadelphia Eagles,1,OPEN,
-Pittsburgh Steelers,1,OPEN,
-Seattle Seahawks,1,OPEN,
-Washington Commanders,1,OPEN,
+Arizona Cardinals,1,SOLD,bradcol19
+Atlanta Falcons,1,SOLD,young_cheesy
+Baltimore Ravens,1,SOLD,young_cheesy
+Carolina Panthers,1,SOLD,cards_full_pack
+Cleveland Browns,1,SOLD,bradcol19
+Dallas Cowboys,2,SOLD,young_cheesy
+Houston Texans,1,SOLD,cards_full_pack
+Los Angeles Chargers,1,SOLD,cards_full_pack
+Miami Dolphins,1,SOLD,cards_full_pack
+Minnesota Vikings,1,SOLD,young_cheesy
+New England Patriots,2,SOLD,bradcol19
+New York Jets,2,SOLD,born_naked
+Pittsburgh Steelers,1,SOLD,cards_full_pack
+Seattle Seahawks,1,SOLD,cards_full_pack
+Washington Commanders,1,SOLD,born_naked
