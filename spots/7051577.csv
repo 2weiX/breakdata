@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,47,SOLD,1of1sports
+Baltimore Ravens,54,SOLD,pruffolo
+Buffalo Bills,72,SOLD,meg1019
+Carolina Panthers,13,SOLD,bigsino1
+Chicago Bears,79,SOLD,6capper
+Cincinnati Bengals,72,SOLD,tomscuz00
+Cleveland Browns,79,SOLD,6capper
+Dallas Cowboys,85,SOLD,jfo18041
+Denver Broncos,73,SOLD,6capper
+Detroit Lions,44,SOLD,antalian77
+Green Bay Packers,80,SOLD,6capper
+Houston Texans,53,SOLD,tomscuz00
+Jacksonville Jaguars,9,SOLD,quad_jokers
+Kansas City Chiefs,88,SOLD,john424424
+Las Vegas Raiders,15,SOLD,antalian77
+Los Angeles Chargers,82,SOLD,6capper
+Los Angeles Rams,74,SOLD,tomscuz00
+Miami Dolphins,1,SOLD,quad_jokers
+Minnesota Vikings,72,SOLD,antalian77
+New England Patriots,72,SOLD,bglenn1522
+New Orleans Saints,35,SOLD,quad_jokers
+New York Giants,77,SOLD,rpadron15
+New York Jets,7,SOLD,quad_jokers
+Philadelphia Eagles,1,SOLD,meg1019
+Pittsburgh Steelers,65,SOLD,tomscuz00
+San Francisco 49ers,57,SOLD,pruffolo
+Seattle Seahawks,14,SOLD,rpadron15
+Tampa Bay Buccaneers,76,SOLD,jfo18041
+Tennessee Titans,15,SOLD,casey2313
+Washington Commanders,16,SOLD,meg1019
+MISC,106,SOLD,quad_jokers
+#5,70,SOLD,6capper
+#10,73,SOLD,6capper
+#11,80,SOLD,6capper
+#15,74,SOLD,tomscuz00
+#22,56,SOLD,pruffolo
+"Arizona Cardinals, Indianapolis Colts",8,SOLD,quad_jokers
+#38,7,SOLD,quad_jokers

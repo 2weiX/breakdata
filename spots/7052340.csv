@@ -1,6 +1,6 @@
 spot,price,state,buyer
-FOOTBALL (A),24,OPEN,
-FOOTBALL (B),24,OPEN,
+FOOTBALL (A),24,SOLD,a_moussati
+FOOTBALL (B),24,SOLD,a_moussati
 BASEBALL,13,SOLD,paramountcardsvirginia171
-BASKETBALL,22,OPEN,
+BASKETBALL,22,SOLD,mkruchten23
 MISC,17,SOLD,paramountcardsvirginia171

@@ -1,34 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-misc,,OPEN,
+Atlanta Falcons,404,SOLD,unhwildcats00alum
+Baltimore Ravens,47,SOLD,joshanspach
+Buffalo Bills,255,SOLD,mintkard
+Chicago Bears,801,SOLD,girardcards
+Cincinnati Bengals,410,SOLD,girardcards
+Cleveland Browns,375,SOLD,girardcards
+Dallas Cowboys,301,SOLD,unhwildcats00alum
+Denver Broncos,140,SOLD,dkrantz7
+Detroit Lions,375,SOLD,girardcards
+Green Bay Packers,115,SOLD,mahomesfan1
+Indianapolis Colts,260,SOLD,spartyy15
+Jacksonville Jaguars,280,SOLD,texasfeelion
+Kansas City Chiefs,406,SOLD,pinnacle307
+Los Angeles Chargers,621,SOLD,pinnacle307
+Los Angeles Rams,250,SOLD,micmcg42
+Miami Dolphins,170,SOLD,dkrantz7
+Minnesota Vikings,365,SOLD,girardcards
+New England Patriots,270,SOLD,mahomesfan1
+New York Giants,290,SOLD,girardcards
+Philadelphia Eagles,77,SOLD,joshanspach
+Pittsburgh Steelers,490,SOLD,pinnacle307
+San Francisco 49ers,421,SOLD,pinnacle307
+Tampa Bay Buccaneers,245,SOLD,pinnacle307
+misc,270,SOLD,texasfeelion
+#1,420,SOLD,girardcards
+#10,520,SOLD,girardcards
+#11,501,SOLD,girardcards
+#12,391,SOLD,pinnacle307
+#17,260,SOLD,texasfeelion
+#18,260,SOLD,texasfeelion
+#19,260,SOLD,texasfeelion
+"Houston Texans, Las Vegas Raiders, Washington Commanders",50,SOLD,mintkard
+"Carolina Panthers, Seattle Seahawks, Tennessee Titans",26,SOLD,mintkard
+"Arizona Cardinals, New Orleans Saints, New York Jets",12,SOLD,mintkard

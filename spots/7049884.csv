@@ -1,40 +1,29 @@
 spot,price,state,buyer
-Chaser 1🔥,,OPEN,
-Chaser 2🔥,,OPEN,
-Chaser 3🔥,,OPEN,
-Chaser 4🔥,,OPEN,
-Chaser 5🔥,,OPEN,
-Chaser 6🔥,,OPEN,
-Chaser 7🔥,,OPEN,
-Chaser 8🔥,,OPEN,
-Chaser 9🔥,,OPEN,
-Chaser 10🔥,,OPEN,
-Chaser 11🔥,,OPEN,
-Chaser 12🔥,,OPEN,
-Chaser 13🔥,,OPEN,
-CARDINALS,,OPEN,
-RAVENS,,OPEN,
-BILLS,,OPEN,
-PANTHERS,,OPEN,
-BEARS,,OPEN,
-BROWNS,,OPEN,
-COWBOYS,,OPEN,
-LIONS,,OPEN,
-TEXANS,,OPEN,
-COLTS,,OPEN,
-JAGUARS,,OPEN,
-VIKINGS,,OPEN,
-PATRIOTS,,OPEN,
-SAINTS,,OPEN,
-JETS,,OPEN,
-EAGLES,,OPEN,
-STEELERS,,OPEN,
-49ERS,,OPEN,
-BUCCANEERS,,OPEN,
-TITANS,,OPEN,
-COMMANDERS,,OPEN,
-BIG 12,,OPEN,
-INDEPENDENT,,OPEN,
-BIG SKY,,OPEN,
-HIGH SCHOOL,,OPEN,
-SANTA / SNOWMAN,,OPEN,
+Chaser 1🔥,20,SOLD,onegizmo
+Chaser 2🔥,8,SOLD,redspidereye
+Chaser 3🔥,9,SOLD,redspidereye
+Chaser 6🔥,9,SOLD,onegizmo
+Chaser 7🔥,18,SOLD,onegizmo
+Chaser 8🔥,10,SOLD,onegizmo
+Chaser 9🔥,14,SOLD,onegizmo
+Chaser 10🔥,17,SOLD,redspidereye
+Chaser 12🔥,9,SOLD,redspidereye
+Chaser 13🔥,14,SOLD,redspidereye
+PANTHERS,8,SOLD,smartlion
+BEARS,2,SOLD,smartlion
+LIONS,9,SOLD,redspidereye
+TEXANS,9,SOLD,onegizmo
+VIKINGS,6,SOLD,tmpsportsbook
+EAGLES,9,SOLD,onegizmo
+49ERS,8,SOLD,slickbelly
+#1,9,SOLD,redspidereye
+#3,9,SOLD,redspidereye
+#9,11,SOLD,onegizmo
+#10,13,SOLD,onegizmo
+#15,10,SOLD,onegizmo
+#17,8,SOLD,slickbelly
+#19,9,SOLD,slickbelly
+#20,22,SOLD,slickbelly
+#21,11,SOLD,onegizmo
+#25,8,SOLD,slickbelly
+#28,1,OPEN,

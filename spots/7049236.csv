@@ -1,34 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,100,SOLD,sharonhead
+Atlanta Falcons,105,SOLD,lickhitty
+Baltimore Ravens,102,SOLD,tyb1659
+Buffalo Bills,85,SOLD,thebinmaster87
+Carolina Panthers,82,SOLD,thebinmaster87
+Chicago Bears,161,SOLD,sportcard_z
+Cincinnati Bengals,132,SOLD,brianval52563
+Cleveland Browns,148,SOLD,thebinmaster87
+Dallas Cowboys,155,SOLD,efarmer88
+Denver Broncos,115,SOLD,thebinmaster87
+Detroit Lions,125,SOLD,lickhitty
+Green Bay Packers,105,SOLD,sharonhead
+Houston Texans,96,SOLD,willriv43766
+Indianapolis Colts,88,SOLD,brianval52563
+Jacksonville Jaguars,97,SOLD,paulnew03664
+Kansas City Chiefs,100,SOLD,dmcclanahan32
+Las Vegas Raiders,93,SOLD,tyb1659
+Los Angeles Chargers,134,SOLD,thebinmaster87
+Los Angeles Rams,99,SOLD,lookingtobuynow
+Miami Dolphins,42,SOLD,lookingtobuynow
+Minnesota Vikings,129,SOLD,brianval52563
+New England Patriots,96,SOLD,sharonhead
+New Orleans Saints,30,SOLD,timmylandis1992
+New York Giants,63,SOLD,brianval52563
+New York Jets,103,SOLD,sportcard_z
+Philadelphia Eagles,115,SOLD,efarmer88
+Pittsburgh Steelers,132,SOLD,lookingtobuynow
+San Francisco 49ers,94,SOLD,paulnew03664
+Seattle Seahawks,131,SOLD,lookingtobuynow
+Tampa Bay Buccaneers,110,SOLD,tshroll
+Tennessee Titans,25,SOLD,sharonhead
+Washington Commanders,115,SOLD,lickhitty
+Miscellaneous,110,SOLD,lickhitty
+#3,119,SOLD,dmcclanahan32
+#8,102,SOLD,tyb1659
+#11,98,SOLD,lickhitty
+#13,145,SOLD,paulnew03664
+#14,102,SOLD,lickhitty
+#16,115,SOLD,paulnew03664
+#25,125,SOLD,brianval52563
+#31,126,SOLD,thebinmaster87
+#33,146,SOLD,thebinmaster87
+#34,140,SOLD,thebinmaster87

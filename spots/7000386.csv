@@ -1,33 +1,33 @@
 spot,price,state,buyer
-#1,19,SOLD,soenke23
-#2,19,SOLD,tomek2407
-#3,19,SOLD,joekuhl
-#4,19,SOLD,derwirth
 #6,19,SOLD,chrisrlz
-#7,19,SOLD,manfredschulz3502
-#8,19,SOLD,valentino2104
-#9,14,SOLD,soenke23
 #10,19,SOLD,chrisrlz
 #11,19,SOLD,chrisrlz
-#12,16,SOLD,buzzufo
-#13,19,SOLD,ter_stenz1
-#14,16,SOLD,soenke23
-#15,19,SOLD,torius82
-#16,19,SOLD,derwirth
-#17,19,SOLD,phca
 #18,14,SOLD,chrisrlz
-#19,19,SOLD,buzzufo
-#20,19,OPEN,
-#21,19,OPEN,
-#22,16,SOLD,chrisrlz
-#23,19,SOLD,florianper05379
-#24,19,OPEN,
-#25,19,OPEN,
-#26,19,OPEN,
-#27,19,SOLD,tomek2407
-#28,19,SOLD,fieman007
-#29,19,OPEN,
-#30,19,OPEN,
-#31,19,SOLD,goat1905
-#32,19,SOLD,karlos11
-#5,19,SOLD,joekuhl
+Miami Dolphins,19,SOLD,soenke23
+Carolina Panthers,19,SOLD,tomek2407
+Los Angeles Rams,19,SOLD,joekuhl
+San Francisco 49ers,19,SOLD,derwirth
+Seattle Seahawks,19,SOLD,joekuhl
+New Orleans Saints,19,SOLD,manfredschulz3502
+Buffalo Bills,19,SOLD,valentino2104
+Philadelphia Eagles,14,SOLD,soenke23
+Indianapolis Colts,16,SOLD,buzzufo
+Denver Broncos,19,SOLD,ter_stenz1
+Houston Texans,16,SOLD,soenke23
+Las Vegas Raiders,19,SOLD,torius82
+New York Giants,19,SOLD,derwirth
+Cincinnati Bengals,19,SOLD,phca
+Atlanta Falcons,19,SOLD,buzzufo
+"Baltimore Ravens, Chicago Bears, Detroit Lions, Jacksonville Jaguars, Los Angeles Chargers",19,SOLD,jf21000
+Washington Commanders,19,SOLD,marcmontana77
+Kansas City Chiefs,16,SOLD,chrisrlz
+Dallas Cowboys,19,SOLD,florianper05379
+Green Bay Packers,14,SOLD,roughberlin
+Tampa Bay Buccaneers,19,SOLD,jf21000
+New York Jets,19,SOLD,jf21000
+Tennessee Titans,19,SOLD,tomek2407
+New England Patriots,19,SOLD,fieman007
+Minnesota Vikings,19,SOLD,nrw_vikings
+Pittsburgh Steelers,19,SOLD,valentino2104
+Arizona Cardinals,19,SOLD,goat1905
+Cleveland Browns,19,SOLD,karlos11

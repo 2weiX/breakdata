@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Akron,10,OPEN,
+Akron,5,SOLD,famoussheamus
 Alabama Crimson Tide/Miami Hurricanes/Iowa Hawkeyes/Wisconsin Badgers/Delaware Blue Hens,300,SOLD,makebeardsgreatagain
 Appalachian State Mountaineers,35,SOLD,famoussheamus
 Arizona State Sun Devils,45,OPEN,
@@ -18,19 +18,19 @@ Florida State Seminoles,30,OPEN,
 Fresno State Bulldogs,10,SOLD,walkingtall
 Georgia Bulldogs/Tennessee Volunteers/Oklahoma Sooners/Baylor Bears,228,SOLD,sayitaintsmo
 Georgia Tech Yellow Jackets,8,SOLD,semmanuele
-Houston Cougars,25,OPEN,
-Illinois Fighting Illini,30,OPEN,
+Houston Cougars,15,SOLD,famoussheamus
+Illinois Fighting Illini,25,SOLD,spookyfam
 Indiana Hoosiers,100,OPEN,
 Iowa State Cyclones,11,SOLD,boltupchargers
-Kansas Jayhawks,40,OPEN,
+Kansas Jayhawks,25,SOLD,famoussheamus
 Kansas State Wildcats,30,OPEN,
 Kentucky Wildcats,32,SOLD,famoussheamus
 Louisiana Ragin' Cajuns,11,SOLD,brandonbor13631
 Louisville Cardinals,32,SOLD,famoussheamus
 LSU Tigers,200,OPEN,
-Marshall Thundering Herd,10,OPEN,
+Marshall Thundering Herd,5,SOLD,collinscardmadness
 Maryland Terrapins,35,OPEN,
-Michigan State Spartans,30,OPEN,
+Michigan State Spartans,20,SOLD,spookyfam
 Minnesota Golden Gophers,8,SOLD,famoussheamus
 Mississippi State Bulldogs,200,OPEN,
 Missouri Tigers,35,OPEN,
@@ -44,14 +44,14 @@ Notre Dame Fighting Irish,400,OPEN,
 Ohio State Buckeyes,100,OPEN,
 Oklahoma State Cowboys,300,OPEN,
 Ole Miss Rebels,60,SOLD,sayitaintsmo
-Oregon Ducks,100,OPEN,
+Oregon Ducks,62,SOLD,collinscardmadness
 Penn State Nittany Lions,15,OPEN,
 Purdue Boilermakers,25,OPEN,
 Rutgers Scarlet Knights,65,OPEN,
 San Diego State Aztecs,35,OPEN,
 SMU Mustangs,35,OPEN,
 South Carolina Gamecocks,70,SOLD,sayitaintsmo
-Southern Miss Golden Eagles,10,OPEN,
+Southern Miss Golden Eagles,7,SOLD,famoussheamus
 Stanford Cardinal,20,OPEN,
 Syracuse Orange,10,OPEN,
 TCU Horned Frogs,25,OPEN,
@@ -61,13 +61,12 @@ Texas Tech Red Raiders,35,SOLD,famoussheamus
 Tulsa Golden Hurricane,8,SOLD,boltupchargers
 UCF Knights,18,SOLD,famoussheamus
 UCLA Bruins,40,OPEN,
-UConn Huskies,15,OPEN,
 Utah Utes,28,SOLD,famoussheamus
 Vanderbilt Commodores,45,OPEN,
 Virginia Cavaliers,7.77,SOLD,sayitaintsmo
-Virginia Tech Hokies,10,OPEN,
 Wake Forest Demon Deacons,28,SOLD,famoussheamus
 Washington Huskies,90,OPEN,
-West Virginia Mountaineers,60,OPEN,
+West Virginia Mountaineers,40,SOLD,boltupchargers
 Wyoming Cowboys,7.77,SOLD,sayitaintsmo
 USC Trojans/UNLV Rebels/Texas A&M Aggies/Pittsburgh Panthers/Michigan Wolverines/Charlotte 49ers,424,SOLD,ctick566
+UConn Huskies/Virginia Tech Hokies,20,SOLD,famoussheamus

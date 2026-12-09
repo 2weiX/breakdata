@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Baltimore Ravens,360,SOLD,briesh81437
+Baltimore Ravens,76,SOLD,jake_d64450
 Buffalo Bills,370,SOLD,mbark22
 Chicago Bears,595,SOLD,mbark22
 Cleveland Browns,370,SOLD,mbark22
@@ -20,4 +20,29 @@ T,412,SOLD,briesh81437
 T,120,SOLD,briesh81437
 T,325,SOLD,mbark22
 T,215,SOLD,muleyfreak
-#22,1,OPEN,
+Detroit Lions,360,SOLD,briesh81437
+Los Angeles Chargers,202,SOLD,briesh81437
+T,335,SOLD,mbark22
+Jacksonville Jaguars,300,SOLD,mbark22
+T,365,SOLD,briesh81437
+T,185,SOLD,briesh81437
+T,385,SOLD,mbark22
+New England Patriots,89,SOLD,muleyfreak
+T,305,SOLD,mbark22
+Seattle Seahawks,0,SOLD,texasfeelion
+T,235,SOLD,muleyfreak
+New York Giants,209,SOLD,texasfeelion
+T,171,SOLD,briesh81437
+Los Angeles Rams,145,SOLD,briesh81437
+Cincinnati Bengals,91,SOLD,texasfeelion
+Washington Commanders,68,SOLD,kipsrips
+New York Jets,78,SOLD,jlheiden
+Tampa Bay Buccaneers,75,SOLD,kipsrips
+Atlanta Falcons,73,SOLD,jlheiden
+Miami Dolphins,71,SOLD,kipsrips
+Green Bay Packers,110,SOLD,jlheiden
+Carolina Panthers,39,SOLD,kipsrips
+Arizona Cardinals,72,SOLD,colinper91286
+Philadelphia Eagles,78,SOLD,colinper91286
+New Orleans Saints,72,SOLD,colinper91286
+"Houston Texans, Las Vegas Raiders, Tennessee Titans",161,SOLD,mbark22
