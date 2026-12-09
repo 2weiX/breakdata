@@ -1,0 +1,12 @@
+spot,price,state,buyer
+Los Angeles Rams,92,SOLD,pitmum2023
+Miami Dolphins,94,SOLD,din6d15
+New York Jets,107,SOLD,pitmum2023
+Houston Texans,71,SOLD,din6d15
+Las Vegas Raiders,155,SOLD,din6d15
+New York Giants,155,SOLD,din6d15
+Tennessee Titans,135,SOLD,dweezy23
+Cincinnati Bengals,155,SOLD,pitmum2023
+"Atlanta Falcons, Baltimore Ravens, Chicago Bears, Detroit Lions, Jacksonville Jaguars, Kansas City Chiefs, Philadelphia Eagles, San Francisco 49ers, Seattle Seahawks, Washington Commanders",1350,SOLD,therealchase
+"Denver Broncos, New Orleans Saints",270,SOLD,therealchase
+#11,1,OPEN,

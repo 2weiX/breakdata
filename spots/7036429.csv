@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,40,OPEN,
 Atlanta Falcons,40,OPEN,
-Baltimore Ravens,30,OPEN,
 Buffalo Bills,24,OPEN,
 Carolina Panthers,20,OPEN,
 Chicago Bears,35,OPEN,
@@ -52,3 +51,4 @@ Texas (#5),70,OPEN,
 Texas A&M,39,OPEN,
 USC (#12),35,OPEN,
 25 COLLEGES,70,OPEN,
+Baltimore Ravens,25,SOLD,godforgiveizzy

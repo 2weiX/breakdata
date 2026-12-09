@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,8,OPEN,
 Atlanta Falcons,3,OPEN,
-Baltimore Ravens,7,OPEN,
 Carolina Panthers,4,OPEN,
 Chicago Bears,7,OPEN,
 Cincinnati Bengals,10,OPEN,
@@ -29,3 +28,4 @@ Seattle Seahawks,9,OPEN,
 Tampa Bay Buccaneers,8,OPEN,
 Tennessee Titans,7,OPEN,
 Washington Commanders,4,OPEN,
+Baltimore Ravens,6,OPEN,
