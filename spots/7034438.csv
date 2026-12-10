@@ -1,6 +1,5 @@
 spot,price,state,buyer
 #1,20,OPEN,
-#2,20,OPEN,
 #3,20,OPEN,
 #4,20,OPEN,
 #5,20,OPEN,
@@ -15,7 +14,6 @@ spot,price,state,buyer
 #14,20,OPEN,
 #15,20,OPEN,
 #16,20,OPEN,
-#17,20,OPEN,
 #18,20,OPEN,
 #19,20,OPEN,
 #20,20,OPEN,
@@ -31,3 +29,5 @@ spot,price,state,buyer
 #30,20,OPEN,
 #31,20,OPEN,
 #32,20,OPEN,
+Green Bay Packers,20,SOLD,mickyf95
+Houston Texans,20,SOLD,mickyf95

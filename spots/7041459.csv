@@ -1,28 +1,14 @@
 spot,price,state,buyer
-Arizona Cardinals,8,OPEN,
-Atlanta Falcons,3,OPEN,
-Carolina Panthers,4,OPEN,
-Cleveland Browns,6,OPEN,
-Denver Broncos,4,OPEN,
-Detroit Lions,10,OPEN,
-Green Bay Packers,4,OPEN,
-Houston Texans,2,OPEN,
-Indianapolis Colts,3,OPEN,
-Jacksonville Jaguars,6,OPEN,
+Detroit Lions,10,SOLD,judsonrips
 Las Vegas Raiders,13,SOLD,tommy_2spins
-Los Angeles Chargers,4,OPEN,
-Los Angeles Rams,9,OPEN,
-Miami Dolphins,4,OPEN,
-Minnesota Vikings,6,OPEN,
-New England Patriots,8,OPEN,
-New Orleans Saints,5,OPEN,
+Miami Dolphins,2.4,SOLD,hottaterz6969
 New York Giants,8,SOLD,tommy_2spins
-New York Jets,6,OPEN,
-Philadelphia Eagles,6,OPEN,
-Pittsburgh Steelers,4,OPEN,
-Seattle Seahawks,9,OPEN,
-Tampa Bay Buccaneers,8,OPEN,
-Tennessee Titans,7,OPEN,
-Washington Commanders,4,OPEN,
-Baltimore Ravens,6,OPEN,
+Pittsburgh Steelers,2.4,SOLD,hottaterz6969
+Seattle Seahawks,7,SOLD,breadzybones88
 "Chicago Bears, BENGALS, COWBOYS, CHIEFS",24,SOLD,smalls74
+"Arizona Cardinals, SAINTS, TITANS",13,SOLD,dbl1162
+"Los Angeles Rams, JAGS, TEXANS, FALCONS, CHARGERS ",13,SOLD,hottaterz6969
+"New York Jets, PATS, VIKINGS ",15,SOLD,hottaterz6969
+"Philadelphia Eagles, BROWNS, RAVENS",9,SOLD,ohiohiahoosier
+"Tampa Bay Buccaneers, COLTS ",7,SOLD,ohiohiahoosier
+"Washington Commanders, PACKERS, BRONCOS, PANTHERS ",12,SOLD,dbl1162

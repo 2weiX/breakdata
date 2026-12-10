@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,47,SOLD,stevensslabs
+Atlanta Falcons,34,SOLD,rolltidewillie251
+Baltimore Ravens,61,SOLD,skyhighcards420
+Buffalo Bills,60,SOLD,skunkstreet
+Carolina Panthers,29,SOLD,jonahgri36220
+Chicago Bears,88,SOLD,vegasmann
+Cincinnati Bengals,59,SOLD,skunkstreet
+Cleveland Browns,87,SOLD,gbabyy86
+Dallas Cowboys,54,SOLD,luiscadena_23
+Denver Broncos,76,SOLD,skyhighcards420
+Detroit Lions,67,SOLD,patoc15119
+Green Bay Packers,74,SOLD,patoc15119
+Houston Texans,57,SOLD,stateline_p
+Indianapolis Colts,16,SOLD,jonahgri36220
+Jacksonville Jaguars,63,SOLD,ddddddddd13
+Kansas City Chiefs,200,SOLD,patoc15119
+Las Vegas Raiders,67,SOLD,ellbeau
+Los Angeles Chargers,76,SOLD,luiscadena_23
+Los Angeles Rams,82,SOLD,reefjoey
+Miami Dolphins,15,SOLD,jonahgri36220
+Minnesota Vikings,50,SOLD,ellbeau
+New England Patriots,65,SOLD,jonahgri36220
+New Orleans Saints,56,SOLD,bunchfarms
+New York Giants,81,SOLD,reefjoey
+New York Jets,49,SOLD,stevensslabs
+Philadelphia Eagles,89,SOLD,jasondav69150
+Pittsburgh Steelers,89,SOLD,vegasmann
+San Francisco 49ers,66,SOLD,canes469
+Tampa Bay Buccaneers,62,SOLD,stateline_p
+Washington Commanders,59,SOLD,bunchfarms
+MISC,73,SOLD,scw2step
+#3,83,SOLD,vegasmann
+#8,82,SOLD,reefjoey
+#10,74,SOLD,luiscadena_23
+#13,74,SOLD,ellbeau
+#22,59,SOLD,skunkstreet
+#26,58,SOLD,bunchfarms
+#27,61,SOLD,jonahgri36220
+#30,42,SOLD,rolltidewillie251
+#31,47,SOLD,stateline_p
+"Seattle Seahawks, Tennessee Titans",25,SOLD,acards43

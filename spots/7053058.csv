@@ -1,34 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers*,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals*,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys*,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions*,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers*,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings*,,OPEN,
-New England Patriots*,,OPEN,
-New Orleans Saints*,,OPEN,
-New York Giants*,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks*,,OPEN,
-Tampa Bay Buccaneers*,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC*,,OPEN,
+Arizona Cardinals,13,SOLD,zdog0715
+Baltimore Ravens,5,SOLD,jasonbed80295
+Carolina Panthers*,9,SOLD,jwil1979
+Cincinnati Bengals*,12,SOLD,warrewj
+Dallas Cowboys*,6,SOLD,zdog0715
+Denver Broncos,7,SOLD,jwil1979
+Detroit Lions*,9,SOLD,jasonbed80295
+Green Bay Packers,11,SOLD,lawthe
+Jacksonville Jaguars,9,SOLD,jasonbed80295
+Kansas City Chiefs,7,SOLD,jwil1979
+Las Vegas Raiders,10,SOLD,warrewj
+Los Angeles Chargers*,7,SOLD,jwil1979
+Los Angeles Rams,6,SOLD,quiznatodd_bidness
+Miami Dolphins,6,SOLD,quiznatodd_bidness
+Minnesota Vikings*,7,SOLD,lawthe
+New England Patriots*,5,SOLD,jasonbed80295
+New York Giants*,7,SOLD,warrewj
+New York Jets,9,SOLD,warrewj
+Philadelphia Eagles,5,SOLD,jasonbed80295
+Tampa Bay Buccaneers*,11,SOLD,zdog0715
+Tennessee Titans,13,SOLD,zdog0715
+Washington Commanders,15,SOLD,warrewj
+Seattle Seahawks,8,SOLD,lawthe
+"Cleveland Browns, New Orleans Saints",14,SOLD,lawthe
+"Houston Texans, San Francisco 49ers",14,SOLD,lawthe
+"Chicago Bears, Pittsburgh Steelers",5,SOLD,jasonbed80295
+"Atlanta Falcons, Buffalo Bills",6,SOLD,jasonbed80295

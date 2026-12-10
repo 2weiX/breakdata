@@ -1,0 +1,43 @@
+spot,price,state,buyer
+#1,185,SOLD,pruffolo
+San Francisco 49ers,207,SOLD,pruffolo
+Dallas Cowboys,240,SOLD,pruffolo
+New York Giants,205,SOLD,ezmonkee012
+#5,210,SOLD,ezmonkee012
+Pittsburgh Steelers,205,SOLD,365breaks
+#7,165,SOLD,6capper
+Detroit Lions,170,SOLD,6capper
+Chicago Bears,185,SOLD,urban56
+#10,172,SOLD,6capper
+#11,180,SOLD,jnn6jnn
+Minnesota Vikings,180,SOLD,jnn6jnn
+Los Angeles Chargers,175,SOLD,6capper
+Green Bay Packers,201,SOLD,pruffolo
+#15,215,SOLD,pruffolo
+misc.,215,SOLD,pruffolo
+Tennessee Titans,210,SOLD,treverdur
+#18,200,SOLD,jnn6jnn
+Seattle Seahawks,190,SOLD,jnn6jnn
+Los Angeles Rams,190,SOLD,sheehan45
+Cincinnati Bengals,180,SOLD,sheehan45
+Miami Dolphins,188,SOLD,pruffolo
+#23,202,SOLD,sheehan45
+Tampa Bay Buccaneers,197,SOLD,sheehan45
+#25,210,SOLD,sheehan45
+Cleveland Browns,205,SOLD,sheehan45
+Baltimore Ravens,165,SOLD,jnn6jnn
+Buffalo Bills,175,SOLD,treverdur
+New England Patriots,165,SOLD,6capper
+Washington Commanders,145,SOLD,sheehan45
+Kansas City Chiefs,595,SOLD,365breaks
+Denver Broncos,141,SOLD,6capper
+Philadelphia Eagles,145,SOLD,williamtur95274
+Atlanta Falcons,42,SOLD,6capper
+Houston Texans,42,SOLD,jnn6jnn
+Jacksonville Jaguars,41,SOLD,pruffolo
+Carolina Panthers,27,SOLD,6capper
+Las Vegas Raiders,35,SOLD,pruffolo
+Indianapolis Colts,21,SOLD,bsmith5684
+New York Jets,15,SOLD,quad_jokers
+Arizona Cardinals,19,SOLD,urban56
+New Orleans Saints,18,SOLD,jnn6jnn

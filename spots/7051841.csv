@@ -1,0 +1,49 @@
+spot,price,state,buyer
+Arizona Cardinals,20,OPEN,
+Atlanta Falcons,10,OPEN,
+Baltimore Ravens,12,OPEN,
+Carolina Panthers,12,OPEN,
+#5,20,SOLD,timot85
+#6,19,SOLD,manolo979
+#7,20,SOLD,wilbur06648
+Dallas Cowboys,16,OPEN,
+#9,18,SOLD,manolo979
+Detroit Lions,13,OPEN,
+Houston Texans,10,OPEN,
+Indianapolis Colts,11,OPEN,
+Jacksonville Jaguars,13,OPEN,
+#15,29,SOLD,rkbull
+Los Angeles Chargers,15,OPEN,
+Los Angeles Rams,18,OPEN,
+#19,12,SOLD,dylanucf
+#20,58,SOLD,rigby__rips
+#21,20,SOLD,snowstorm33
+New Orleans Saints,18,OPEN,
+New York Giants,20,OPEN,
+New York Jets,20,OPEN,
+Pittsburgh Steelers,15,OPEN,
+#27,15,SOLD,trashtalkinsob
+Seattle Seahawks,14,OPEN,
+Tennessee Titans,20,OPEN,
+Washington Commanders,15,OPEN,
+#31,26,SOLD,krisfrei232323
+"Notre Dame, Ohio State, Oregon",16,OPEN,
+"USC, Oklahoma, South Carolina",14,OPEN,
+"BYU, California, Ole Miss",16,OPEN,
+"Washington, Texas A&M, Mississippi State",14,OPEN,
+Chicago Bears,20,OPEN,
+"Miami, Florida, Clemson",12,OPEN,
+Kansas City Chiefs,29,OPEN,
+"Texas, LSU, Nebraska",26,OPEN,
+Miami Dolphins,12,OPEN,
+Philadelphia Eagles,20,OPEN,
+San Francisco 49ers,15,OPEN,
+Las Vegas Raiders,55,OPEN,
+All Remaining NIL Colleges,25,OPEN,
+"Minnesota Vikings, TAMPA BAY BUCS, BUFFALLO BILLS",58,OPEN,
+Cleveland Browns,20,OPEN,
+Cincinnati Bengals,19,OPEN,
+Green Bay Packers,16,OPEN,
+New England Patriots,20,OPEN,
+"Michigan, Alabama, Georgia",18,OPEN,
+Denver Broncos,18,OPEN,

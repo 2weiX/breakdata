@@ -1,40 +1,94 @@
 spot,price,state,buyer
-Chaser 1🔥,,OPEN,
-Chaser 2🔥,,OPEN,
-Chaser 3🔥,,OPEN,
-Chaser 4🔥,,OPEN,
-Chaser 5🔥,,OPEN,
-Chaser 6🔥,,OPEN,
-Chaser 7🔥,,OPEN,
-Chaser 8🔥,,OPEN,
-Chaser 9🔥,,OPEN,
-Chaser 10🔥,,OPEN,
-Chaser 11🔥,,OPEN,
-Chaser 12🔥,,OPEN,
-Chaser 13🔥,,OPEN,
-CARDINALS,,OPEN,
-RAVENS,,OPEN,
-BILLS,,OPEN,
-PANTHERS,,OPEN,
-BEARS,,OPEN,
-BROWNS,,OPEN,
-COWBOYS,,OPEN,
-LIONS,,OPEN,
-TEXANS,,OPEN,
-COLTS,,OPEN,
-JAGUARS,,OPEN,
-VIKINGS,,OPEN,
-PATRIOTS,,OPEN,
-SAINTS,,OPEN,
-JETS,,OPEN,
-EAGLES,,OPEN,
-STEELERS,,OPEN,
-49ERS,,OPEN,
-BUCCANEERS,,OPEN,
-TITANS,,OPEN,
-COMMANDERS,,OPEN,
-BIG 12,,OPEN,
-INDEPENDENT,,OPEN,
-BIG SKY,,OPEN,
-HIGH SCHOOL,,OPEN,
-SANTA / SNOWMAN,,OPEN,
+Chaser 1🔥,8,SOLD,a1reggiekush
+Chaser 2🔥,7,SOLD,bigmikenyc
+Chaser 3🔥,1,SOLD,chadillac19802
+Chaser 4🔥,10,SOLD,freddiecru74329
+Chaser 5🔥,10,SOLD,chadillac19802
+Chaser 6🔥,4,SOLD,a1reggiekush
+Chaser 7🔥,4,SOLD,freddiecru74329
+Chaser 8🔥,5,SOLD,leorod14497
+Chaser 9🔥,10,SOLD,chadillac19802
+Chaser 10🔥,4,SOLD,dk_28
+Chaser 11🔥,6,SOLD,jasonhop33710
+Chaser 12🔥,14,SOLD,joshuak2334
+Chaser 13🔥,10,SOLD,chadillac19802
+CARDINALS,1,SOLD,chadillac19802
+RAVENS,2,SOLD,bobbo2005
+BILLS,2,SOLD,chadillac19802
+PANTHERS,4,SOLD,chadillac19802
+BEARS,3,SOLD,chadillac19802
+BROWNS,1,SOLD,chadillac19802
+COWBOYS,3,SOLD,chadillac19802
+LIONS,2,SOLD,bman2007
+TEXANS,6.3,SOLD,brianben27145
+COLTS,4,SOLD,bigmikenyc
+JAGUARS,4,SOLD,dk_28
+VIKINGS,5,SOLD,joshuak2334
+PATRIOTS,5,SOLD,dk_28
+SAINTS,6,SOLD,jasonhop33710
+JETS,8,SOLD,khampho
+EAGLES,3,SOLD,chadillac19802
+STEELERS,7,SOLD,chadillac19802
+49ERS,30,SOLD,a1reggiekush
+BUCCANEERS,6,SOLD,jasonhop33710
+TITANS,9,SOLD,leorod14497
+COMMANDERS,8,SOLD,jawdog
+BIG 12,2,SOLD,chadillac19802
+INDEPENDENT,7,SOLD,rol2293
+BIG SKY,1,SOLD,chadillac19802
+HIGH SCHOOL,5,SOLD,rol2293
+SANTA / SNOWMAN,5,SOLD,dk_28
+#7,7,SOLD,bigmikenyc
+#8,8,SOLD,a1reggiekush
+#11,3,SOLD,a1reggiekush
+#14,3,SOLD,bigmikenyc
+#16,5,SOLD,dk_28
+#18,5,SOLD,dk_28
+#19,4,SOLD,dk_28
+#20,5,SOLD,dk_28
+#21,5,SOLD,dk_28
+#22,5,SOLD,dk_28
+#23,6,SOLD,dk_28
+#24,9,SOLD,chadillac19802
+#26,10,SOLD,chadillac19802
+#27,10,SOLD,chadillac19802
+#29,10,SOLD,chadillac19802
+#31,9,SOLD,dk_28
+#32,10,SOLD,chadillac19802
+#33,7,SOLD,dk_28
+#34,8,SOLD,chadillac19802
+#36,3,SOLD,chadillac19802
+#37,3,SOLD,chadillac19802
+#38,3,SOLD,chadillac19802
+#39,3,SOLD,chadillac19802
+#40,3,SOLD,chadillac19802
+#41,3,SOLD,chadillac19802
+#42,3,SOLD,chadillac19802
+#43,3,SOLD,chadillac19802
+#44,4,SOLD,chadillac19802
+#45,4,SOLD,chadillac19802
+#46,3,SOLD,chadillac19802
+#47,3,SOLD,chadillac19802
+#48,5,SOLD,khampho
+#49,5,SOLD,khampho
+#50,4,SOLD,khampho
+#51,6,SOLD,khampho
+#52,8,SOLD,khampho
+#53,6,SOLD,khampho
+#54,6,SOLD,khampho
+#55,6,SOLD,khampho
+#56,5,SOLD,chadillac19802
+#57,6,SOLD,khampho
+#58,2,SOLD,chadillac19802
+#59,1,SOLD,chadillac19802
+#60,1,SOLD,chadillac19802
+#63,4,SOLD,dk_28
+#67,5,SOLD,khampho
+#68,5,SOLD,khampho
+#69,6,SOLD,khampho
+#70,5,SOLD,rol2293
+#71,5,SOLD,rol2293
+#73,4,SOLD,chadillac19802
+#74,4,SOLD,chadillac19802
+#75,5,SOLD,khampho
+#78,6,SOLD,khampho

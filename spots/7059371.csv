@@ -1,0 +1,46 @@
+spot,price,state,buyer
+Buffalo Bills,155,SOLD,jtvnyc
+#2,161,SOLD,esteban58
+Green Bay Packers,165,SOLD,esteban58
+Jacksonville Jaguars,170,SOLD,esteban58
+Los Angeles Chargers,166,SOLD,jksportkc
+#6,165,SOLD,jtvnyc
+Houston Texans,141.1,SOLD,skunkstreet
+Pittsburgh Steelers,167,SOLD,jtvnyc
+Dallas Cowboys,170,SOLD,jfrancis44
+#10,160,SOLD,gilada71717
+MISC,170,SOLD,gilada71717
+#12,171,SOLD,stovejobs
+Cincinnati Bengals,175,SOLD,stovejobs
+Detroit Lions,175,SOLD,stovejobs
+#15,177,SOLD,stovejobs
+New York Giants,205,SOLD,gilada71717
+#17,187,SOLD,gilada71717
+#18,185,SOLD,stovejobs
+Cleveland Browns,180,SOLD,stovejobs
+San Francisco 49ers,153.85,SOLD,patoc15119
+#21,161,SOLD,stovejobs
+#22,160,SOLD,jtvnyc
+#23,165,SOLD,waterboys1
+Atlanta Falcons,165,SOLD,stovejobs
+Los Angeles Rams,175,SOLD,waterboys1
+Minnesota Vikings,166,SOLD,gilada71717
+Denver Broncos,150,SOLD,gilada71717
+#28,150,SOLD,gilada71717
+Seattle Seahawks,150,SOLD,stovejobs
+#30,170,SOLD,stovejobs
+New England Patriots,170,SOLD,esteban58
+Kansas City Chiefs,171,SOLD,esteban58
+#33,134,SOLD,dakota27875
+#34,127,SOLD,dakota27875
+Baltimore Ravens,120,SOLD,dakota27875
+Washington Commanders,106,SOLD,johncha40031
+#37,126,SOLD,dakota27875
+Chicago Bears,120,SOLD,gilada71717
+Tampa Bay Buccaneers,50,SOLD,bearbearbeartcg
+"Arizona Cardinals, New Orleans Saints, Philadelphia Eagles",59,SOLD,bearbearbeartcg
+Miami Dolphins,11,SOLD,bearbearbeartcg
+New York Jets,9,SOLD,bearbearbeartcg
+Indianapolis Colts,9,SOLD,bearbearbeartcg
+Carolina Panthers,9,SOLD,bearbearbeartcg
+"Las Vegas Raiders, Tennessee Titans",9,SOLD,bearbearbeartcg

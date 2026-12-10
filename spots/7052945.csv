@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,49,SOLD,csponable
+Atlanta Falcons,34,SOLD,csponable
+Baltimore Ravens,90,SOLD,r41d3r
+Buffalo Bills,111,SOLD,ryanbuc07405
+Carolina Panthers,109,SOLD,brendanhen41409
+Chicago Bears,82,SOLD,davebrown56
+Cincinnati Bengals,125,SOLD,ryanbuc07405
+Cleveland Browns,110,SOLD,prosciutto_
+Dallas Cowboys,70,SOLD,skyhighcards420
+Denver Broncos,75,SOLD,r41d3r
+Detroit Lions,68,SOLD,bbnike73
+Green Bay Packers,111,SOLD,ryanbuc07405
+Houston Texans,105,SOLD,r41d3r
+Indianapolis Colts,62,SOLD,csponable
+Jacksonville Jaguars,80,SOLD,davebrown56
+Kansas City Chiefs,105,SOLD,ryanbuc07405
+Las Vegas Raiders,73,SOLD,jlab626
+Los Angeles Chargers,125,SOLD,cardgrail
+Los Angeles Rams,125,SOLD,momandsonripz1997
+Miami Dolphins,17,SOLD,c333
+Minnesota Vikings,100,SOLD,reefjoey
+New England Patriots,105,SOLD,ellbeau
+New Orleans Saints,110,SOLD,ryanbuc07405
+New York Giants,115,SOLD,jonahgri36220
+Pittsburgh Steelers,80,SOLD,pkoch990
+San Francisco 49ers,106,SOLD,jonahgri36220
+Seattle Seahawks,78,SOLD,ellbeau
+Tampa Bay Buccaneers,78,SOLD,pkoch990
+Tennessee Titans,130,SOLD,cardgrail
+Washington Commanders,74,SOLD,brendanhen41409
+MISC,79,SOLD,pkoch990
+#8,92,SOLD,r41d3r
+#12,105,SOLD,ellbeau
+#24,78,SOLD,rcustodio13
+#28,49,SOLD,jlab626
+"New York Jets, Philadelphia Eagles",50,SOLD,csponable

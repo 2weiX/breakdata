@@ -1,0 +1,45 @@
+spot,price,state,buyer
+Alabama,72,OPEN,
+App State,7,SOLD,danfalk
+Arizona St,39,OPEN,
+Arkansas,35,OPEN,
+Boston College,20,OPEN,
+BYU,92,OPEN,
+Cal,72,OPEN,
+Clemson,24,OPEN,
+FSU,25,OPEN,
+Georgia ,49,OPEN,
+Indiana,99,OPEN,
+Kentucky,48,OPEN,
+Louisville,20,SOLD,grey_area_sports_15
+LSU,72,OPEN,
+Miami,165,OPEN,
+Michigan ,150,SOLD,grey_area_sports_15
+Mississippi State,100,OPEN,
+Nebraska ,40,OPEN,
+Notre Dame,175,OPEN,
+Ohio State,72,OPEN,
+Oklahoma,55,OPEN,
+Oklahoma State ,155,OPEN,
+Ole Miss,45,OPEN,
+Oregon,55,OPEN,
+Pittsburgh,40,OPEN,
+Purdue,20,OPEN,
+Rutgers,45,OPEN,
+South Carolina,75,OPEN,
+Stanford,25,OPEN,
+Tennessee ,60,OPEN,
+Texas A&M,38.5,SOLD,danfalk
+Texas Tech,40,OPEN,
+UCF,25,OPEN,
+USC ,125,SOLD,vaultedsportsco
+Utah ,25,SOLD,grey_area_sports_15
+Vanderbilt ,45,OPEN,
+Wake Forest,55,OPEN,
+Washington,60,OPEN,
+All other ACC,49,OPEN,
+All other BIG 10,35,SOLD,danfalk
+All other BIG 12,39.2,SOLD,cdubcards2014
+All other PAC 12,31.2,SOLD,kragarrett29257
+"All other MCA/CUSA, MWC, SBC, AAC/IND",19,SOLD,brandonbor13631
+Texas + Florida,225,SOLD,jared16690
