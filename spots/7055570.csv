@@ -3,15 +3,12 @@ spot,price,state,buyer
 #3,9,OPEN,
 #4,9,OPEN,
 #5,9,OPEN,
-#6,9,OPEN,
 New York Giants,9,SOLD,miguellissabon
 Los Angeles Rams,9,SOLD,rayleigh_j_b
 #10,9,OPEN,
 Pittsburgh Steelers,9,SOLD,brayce90
-#14,9,OPEN,
 Minnesota Vikings,9,SOLD,miguellissabon
 #16,9,OPEN,
-#17,9,OPEN,
 #19,9,OPEN,
 #20,9,OPEN,
 Cincinnati Bengals,9,SOLD,bighoffes80
@@ -31,3 +28,6 @@ Carolina Panthers,9,SOLD,ter_stenz1
 Dallas Cowboys,9,SOLD,brayce90
 Miami Dolphins,9,SOLD,bighoffes80
 Houston Texans,9,SOLD,fabian_93
+Baltimore Ravens,9,SOLD,carbau79
+Los Angeles Chargers,9,SOLD,jonassch1328
+New England Patriots,9,SOLD,carbau79

@@ -1,31 +1,24 @@
 spot,price,state,buyer
-Atlanta Falcons,6,OPEN,
 Baltimore Ravens,7,SOLD,py420
 Buffalo Bills,13.6,SOLD,travisferg479
-Carolina Panthers,6,OPEN,
 Chicago Bears & Arizona Cardinals,30,SOLD,glass_cannon
 Cincinnati Bengals & San Francisco 49ers,22,SOLD,that_banger_is_mine
 Cleveland Browns,6.4,SOLD,that_banger_is_mine
 Dallas Cowboys,11,SOLD,shortynj66
 Denver Broncos,9,SOLD,simmonssucculents
-Detroit Lions,9,OPEN,
+Detroit Lions,9,SOLD,shecov
 Green Bay Packers,9,SOLD,leona460
-Houston Texans,7,OPEN,
-Indianapolis Colts,7,OPEN,
-Jacksonville Jaguars,9,OPEN,
-Kansas City Chiefs,17,OPEN,
+Kansas City Chiefs,15.3,SOLD,booobooo_steelah
 Las Vegas Raiders,20,SOLD,grails2316
-Los Angeles Chargers,6,OPEN,
-Los Angeles Rams,15,OPEN,
-Miami Dolphins,6,OPEN,
-Minnesota Vikings,8,OPEN,
-New England Patriots,14,OPEN,
-New Orleans Saints,11,OPEN,
+Los Angeles Chargers,4.2,SOLD,travisferg479
+New England Patriots,14,SOLD,shecov
+New Orleans Saints,9,SOLD,booobooo_steelah
 New York Giants,8.5,SOLD,hotrodwaters3
-New York Jets,8,OPEN,
-Philadelphia Eagles,12,OPEN,
-Pittsburgh Steelers,9,OPEN,
-Seattle Seahawks,9,OPEN,
-Tampa Bay Buccaneers,7,OPEN,
+Philadelphia Eagles,10.8,SOLD,booobooo_steelah
+Pittsburgh Steelers,9,SOLD,shecov
+Tampa Bay Buccaneers,7,SOLD,shecov
 Tennessee Titans,8,SOLD,grails2316
-Washington Commanders,7,OPEN,
+Atlanta Falcons & Carolina Panthers,10,SOLD,jerlar43951
+"Indianapolis Colts, Jacksonville Jaguars, Los Angeles Rams, Minnesota Vikings & Seattle Seahawks",39,SOLD,booobooo_steelah
+New York Jets & Miami Dolphins,10.5,SOLD,leelov20984
+Washington Commanders & Houston Texans,11,SOLD,jerlar43951
