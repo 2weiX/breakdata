@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,1,SOLD,paulie716
+Los Angeles Rams,3,SOLD,shuper1987
+San Francisco 49ers,3,SOLD,paulie716
+#4,5,SOLD,natelin95561
+Kansas City Chiefs,5,SOLD,shuper1987
+Chicago Bears,4,SOLD,danlich526
+Buffalo Bills,4,SOLD,paulie716
+Seattle Seahawks,1,SOLD,buckeyes2024
+Cincinnati Bengals,7,SOLD,johnr78
+Carolina Panthers,5,SOLD,johnr78
+"Minnesota Vikings, Philadelphia Eagles",15,SOLD,johnr78
+Dallas Cowboys,10,SOLD,johnr78
+Denver Broncos,11,SOLD,johnr78
+Atlanta Falcons,8,SOLD,johnr78
+Tampa Bay Buccaneers,8,SOLD,johnr78
+Detroit Lions,5,SOLD,adriancas11532
+Indianapolis Colts,8,SOLD,johnr78
+Los Angeles Chargers,3,SOLD,johnr78
+New England Patriots,8,SOLD,johnr78
+Baltimore Ravens,5,SOLD,johnr78
+Pittsburgh Steelers,8,SOLD,johnr78
+Green Bay Packers,6,SOLD,johnr78
+Cleveland Browns,7,SOLD,johnr78
+"Miami Dolphins, New York Giants",19,SOLD,johnr78
+Las Vegas Raiders,8,SOLD,johnr78
+Washington Commanders,5,SOLD,johnr78
+New Orleans Saints,5,SOLD,johnr78
+"Jacksonville Jaguars, Tennessee Titans",5,SOLD,resinfusion
+"Houston Texans, New York Jets",6,SOLD,johnr78
