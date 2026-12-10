@@ -2,12 +2,10 @@ spot,price,state,buyer
 Pitt,24,SOLD,waugcards
 Syracuse,25,SOLD,phillyb43
 #3,27,SOLD,waugcards
-#4,28,SOLD,waugcards
 #5,18,SOLD,brandonbor13631
 Maryland,22,SOLD,brandonbor13631
 Arizona State,4,SOLD,brandonbor13631
 Clemson,15,SOLD,brandonbor13631
-Wisconsin,16,SOLD,brandonbor13631
 Notre Dame,20,SOLD,brandonbor13631
 Georgia,18,SOLD,brandonbor13631
 Florida,20,SOLD,brandonbor13631
@@ -17,7 +15,6 @@ Boston College,21,SOLD,brandonbor13631
 TCU,26,SOLD,brandonbor13631
 #17,22,SOLD,thokin73073
 #18,23,SOLD,thokin73073
-Indiana,26,SOLD,brandonbor13631
 Ohio State,24,SOLD,lucky____duck
 FSU,23,SOLD,lucky____duck
 Rutgers,23,SOLD,thokin73073
@@ -28,7 +25,6 @@ LSU Tigers,21,SOLD,lucky____duck
 Purdue,1,SOLD,brandonbor13631
 #28,21,SOLD,lucky____duck
 Arkansas,21,SOLD,brandonbor13631
-Miami,17,SOLD,lucky____duck
 Northwestern,20,SOLD,brandonbor13631
 West Virginia,2,SOLD,brandonbor13631
 #33,15,SOLD,brandonbor13631
@@ -56,7 +52,6 @@ Boise State,1,SOLD,brandonbor13631
 #55,19,SOLD,bassmaster1971
 Nebraska,19,SOLD,brandonbor13631
 Oklahoma State,18,SOLD,bassmaster1971
-Virginia Tech,2,SOLD,lucky____duck
 Auburn,11,SOLD,bassmaster1971
 #60,13,SOLD,lucky____duck
 Mississippi State,1,SOLD,lucky____duck
@@ -73,8 +68,40 @@ Illinois,11,SOLD,brandonbor13631
 #72,14,SOLD,lucky____duck
 UNLV,12,SOLD,brandonbor13631
 #74,14,SOLD,bassmaster1971
-Utah,14,SOLD,lucky____duck
 #76,14,SOLD,bassmaster1971
 Louisville,13,SOLD,bassmaster1971
 Texas State,11,SOLD,brandonbor13631
-#79,1,OPEN,
+"Miami, Wisconsin",16,SOLD,brandonbor13631
+#19,26,SOLD,brandonbor13631
+#30,17,SOLD,lucky____duck
+"Indiana, Virginia Tech",2,SOLD,lucky____duck
+"Utah, UTAH",14,SOLD,lucky____duck
+UCLA,12,SOLD,phillyb43
+#80,7,SOLD,brandonbor13631
+#81,8,SOLD,brandonbor13631
+Stanford,8,SOLD,brandonbor13631
+Kansas,9,SOLD,brandonbor13631
+Navy,10,SOLD,brandonbor13631
+SDSU,11,SOLD,brandonbor13631
+Iowa,1,SOLD,blondkorean
+Fresno State,7,SOLD,brandonbor13631
+Michigan,11,SOLD,brandonbor13631
+Marshall,10,SOLD,thokin73073
+Western Michigan,10,SOLD,thokin73073
+UConn,10,SOLD,thokin73073
+"Wyoming, WAKE FOREST",10,SOLD,thokin73073
+Kentucky,12,SOLD,brandonbor13631
+Houston,8,SOLD,thokin73073
+Washington,10,SOLD,thokin73073
+Texas A&M,11,SOLD,brandonbor13631
+Missouri,4,SOLD,thokin73073
+Akron,9,SOLD,thokin73073
+NC State,9,SOLD,thokin73073
+UVA,9,SOLD,thokin73073
+UNC,1,SOLD,phillyb43
+Charlotte,4,SOLD,thokin73073
+UCF,6,SOLD,thokin73073
+Minnesota,6,SOLD,thokin73073
+Iowa State,6,SOLD,thokin73073
+Tulsa,6,SOLD,thokin73073
+"Georgia Tech, Arizona, Cincinnati",18,SOLD,thokin73073

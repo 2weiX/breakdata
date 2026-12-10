@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Baltimore Ravens,280,SOLD,jeremyblanton
+Buffalo Bills,259,SOLD,mettaworldpeace
+Chicago Bears,270,SOLD,vegasmann
+Cincinnati Bengals,280,SOLD,vegasmann
+Cleveland Browns,300,SOLD,vegasmann
+Denver Broncos,255,SOLD,jkirish1
+Detroit Lions,260,SOLD,justinlmedina
+Green Bay Packers,205,SOLD,jivedingo21
+Houston Texans,214,SOLD,jeremyblanton
+Jacksonville Jaguars,257,SOLD,jeremyblanton
+Kansas City Chiefs,230,SOLD,maverick31
+Los Angeles Chargers,225,SOLD,jsellzcards
+Los Angeles Rams,265,SOLD,joshfalcone
+Minnesota Vikings,266,SOLD,vegasmann
+New England Patriots,270,SOLD,mettaworldpeace
+New Orleans Saints,310,SOLD,joshfalcone
+New York Giants,302,SOLD,jkirish1
+Philadelphia Eagles,275,SOLD,jkirish1
+Pittsburgh Steelers,276,SOLD,jkirish1
+San Francisco 49ers,276,SOLD,jkirish1
+Tennessee Titans,268,SOLD,bronglazer23
+MISC,260,SOLD,vegasmann
+#6,260,SOLD,mettaworldpeace
+#12,250,SOLD,jkirish1
+#13,235,SOLD,jkirish1
+#14,240,SOLD,maverick31
+#16,265,SOLD,maverick31
+#18,310,SOLD,justinlmedina
+#19,205,SOLD,jkirish1
+#20,195,SOLD,jsellzcards
+#22,120,SOLD,bronglazer23
+#24,275,SOLD,bronglazer23
+#27,212,SOLD,jeremyblanton
+#28,279,SOLD,jeremyblanton
+#30,287,SOLD,jeremyblanton
+#36,227,SOLD,joshfalcone

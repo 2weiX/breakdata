@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Baltimore Ravens,175,SOLD,katlynbre
+Baltimore Ravens,70,SOLD,delidad3
 Buffalo Bills,230,SOLD,buzzy_sports
 Chicago Bears,195,SOLD,undisclosedinformation
 Cincinnati Bengals,216,SOLD,cisners_onlysams
@@ -10,12 +10,43 @@ Los Angeles Rams,197,SOLD,skunkycardemporium315
 Minnesota Vikings,240,SOLD,shaneno
 New England Patriots,197,SOLD,skunkycardemporium315
 MISC,185,SOLD,skunkycardemporium315
-#3,245,SOLD,shaneno
-#5,239,SOLD,shaneno
-#7,175,SOLD,skunkycardemporium315
-#9,189,SOLD,skunkycardemporium315
-#11,150,SOLD,skunkycardemporium315
-#12,180,SOLD,skunkycardemporium315
-#13,177,SOLD,skunkycardemporium315
-#19,177,SOLD,thunder_boomer
-#20,1,OPEN,
+T,245,SOLD,shaneno
+T,239,SOLD,shaneno
+T,175,SOLD,skunkycardemporium315
+T,189,SOLD,skunkycardemporium315
+T,150,SOLD,skunkycardemporium315
+T,180,SOLD,skunkycardemporium315
+T,177,SOLD,skunkycardemporium315
+Dallas Cowboys,175,SOLD,katlynbre
+T,177,SOLD,thunder_boomer
+T,180,SOLD,katlynbre
+T,141,SOLD,thunder_boomer
+T,131,SOLD,thunder_boomer
+San Francisco 49ers,129,SOLD,thunder_boomer
+T,111,SOLD,delidad3
+Philadelphia Eagles,124,SOLD,delidad3
+Seattle Seahawks,84,SOLD,buzzy_sports
+T,105,SOLD,327cards
+Washington Commanders,112,SOLD,327cards
+Los Angeles Chargers,110,SOLD,327cards
+Atlanta Falcons,47,SOLD,jdharris23
+T,77,SOLD,jdharris23
+T,81,SOLD,peterupinyou85
+Denver Broncos,117,SOLD,peterupinyou85
+T,98,SOLD,hard_cards
+Carolina Panthers,112,SOLD,hard_cards
+T,106,SOLD,jdharris23
+Pittsburgh Steelers,83,SOLD,peterupinyou85
+T,63,SOLD,jdharris23
+G,51,SOLD,skunkycardemporium315
+Detroit Lions,49,SOLD,jdharris23
+Las Vegas Raiders,47,SOLD,skunkycardemporium315
+Jacksonville Jaguars,57,SOLD,327cards
+New York Giants,51,SOLD,skunkycardemporium315
+Tampa Bay Buccaneers,45,SOLD,buzzy_sports
+Houston Texans,32,SOLD,jakethekilla
+Arizona Cardinals,18,SOLD,jakethekilla
+Tennessee Titans,12,SOLD,buzzy_sports
+Indianapolis Colts,11,SOLD,buzzy_sports
+Miami Dolphins,9,SOLD,buzzy_sports
+"New Orleans Saints, New York Jets",19,SOLD,buzzy_sports

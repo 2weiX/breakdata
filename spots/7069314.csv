@@ -1,33 +1,20 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Atlanta Falcons,12,SOLD,mars_culture
+Chicago Bears,9,SOLD,dannyp51
+Dallas Cowboys,11,SOLD,malibu_mike3
+Green Bay Packers,9,SOLD,gingahninja
+Las Vegas Raiders,10,SOLD,miketbb3
+New Orleans Saints,11,SOLD,miketbb3
+New York Jets,10,SOLD,rojo112233
+San Francisco 49ers,3,SOLD,rojo112233
+Tennessee Titans,3,SOLD,gingahninja
+Washington Commanders,4,SOLD,mango2067
+"Cincinnati Bengals, New York Giants",6,SOLD,rojo112233
+"Indianapolis Colts, Los Angeles Chargers",9,SOLD,rojo112233
+"Buffalo Bills, Detroit Lions",12,SOLD,mars_culture
+"Carolina Panthers, Kansas City Chiefs",13,SOLD,rictyler
+"Baltimore Ravens, Cleveland Browns",12,SOLD,rojo112233
+"Minnesota Vikings, Tampa Bay Buccaneers",15,SOLD,rictyler
+"Arizona Cardinals, Houston Texans",19,SOLD,saintnickb
+"Denver Broncos, Jacksonville Jaguars",14,SOLD,malibu_mike3
+"Los Angeles Rams, Miami Dolphins, New England Patriots, Philadelphia Eagles, Pittsburgh Steelers, Seattle Seahawks",28,SOLD,miketbb3

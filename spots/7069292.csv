@@ -1,33 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,18,SOLD,canes469
+Baltimore Ravens,15,SOLD,nmsasquatch
+Buffalo Bills,17,SOLD,rictyler
+Carolina Panthers,20,SOLD,spenc2322
+Chicago Bears,38,SOLD,canes469
+Cincinnati Bengals,21,SOLD,rictyler
+Cleveland Browns,20,SOLD,nmsasquatch
+Dallas Cowboys,18,SOLD,mars_culture
+Denver Broncos,21,SOLD,canes469
+Detroit Lions,16,SOLD,mars_culture
+Green Bay Packers,21,SOLD,rictyler
+Houston Texans,20,SOLD,canes469
+Indianapolis Colts,22,SOLD,nmsasquatch
+Jacksonville Jaguars,3,SOLD,rictyler
+Kansas City Chiefs,19,SOLD,rictyler
+Las Vegas Raiders,16,SOLD,rictyler
+Los Angeles Chargers,17,SOLD,mars_culture
+Los Angeles Rams,24,SOLD,fisterer12619
+Miami Dolphins,16,SOLD,canes469
+Minnesota Vikings,22,SOLD,canes469
+New England Patriots,21,SOLD,canes469
+New Orleans Saints,22,SOLD,canes469
+New York Giants,36,SOLD,mars_culture
+New York Jets,18,SOLD,spenc2322
+Philadelphia Eagles,38,SOLD,canes469
+San Francisco 49ers,20,SOLD,canes469
+Seattle Seahawks,20,SOLD,nmsasquatch
+Tampa Bay Buccaneers,16,SOLD,canes469
+Tennessee Titans,3,SOLD,mars_culture
+Washington Commanders,17,SOLD,canes469
+"Atlanta Falcons, Pittsburgh Steelers",16,SOLD,rictyler

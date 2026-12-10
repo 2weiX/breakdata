@@ -1,33 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,24,SOLD,jbuckey5
+Atlanta Falcons,6,SOLD,nayr778us
+Baltimore Ravens,24,SOLD,bigdaddydean726
+Buffalo Bills,24,SOLD,matchday
+Carolina Panthers,36,SOLD,matchday
+Chicago Bears,10,SOLD,nayr778us
+Cincinnati Bengals,27,SOLD,hmin
+Cleveland Browns,31,SOLD,beantown0624
+Dallas Cowboys,33,SOLD,matchday
+Denver Broncos,36,SOLD,pansam2
+Detroit Lions,26,SOLD,nayr778us
+Green Bay Packers,25,SOLD,nayr778us
+Houston Texans,25,SOLD,jbuckey5
+Indianapolis Colts,21,SOLD,matchday
+Jacksonville Jaguars,26,SOLD,pansam2
+Kansas City Chiefs,28,SOLD,jbuckey5
+Las Vegas Raiders,25,SOLD,bigdaddydean726
+Los Angeles Chargers,30,SOLD,jbuckey5
+Los Angeles Rams,32,SOLD,matchday
+Miami Dolphins,17,SOLD,matchday
+Minnesota Vikings,24,SOLD,johncha40031
+New England Patriots,26,SOLD,matchday
+New Orleans Saints,25,SOLD,johncha40031
+New York Giants,33,SOLD,matchday
+New York Jets,34,SOLD,matchday
+Philadelphia Eagles,25,SOLD,matchday
+Pittsburgh Steelers,37,SOLD,beantown0624
+San Francisco 49ers,26,SOLD,jbuckey5
+Seattle Seahawks,26,SOLD,matchday
+Tampa Bay Buccaneers,18,SOLD,matchday
+Tennessee Titans,34,SOLD,beantown0624
+Washington Commanders,20,SOLD,matchday
+#13,30,SOLD,pansam2
+MISC,26,SOLD,nayr778us

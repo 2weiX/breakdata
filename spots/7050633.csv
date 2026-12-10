@@ -1,0 +1,22 @@
+spot,price,state,buyer
+Atlanta Falcons,1,SOLD,alexjohnson
+Green Bay Packers,1,SOLD,alexjohnson
+New Orleans Saints,2,SOLD,kaspers_kards
+New York Giants,4,SOLD,brucebonger
+Dallas Cowboys,4,SOLD,brucebonger
+Detroit Lions,5,SOLD,alexjohnson
+Arizona Cardinals,2,SOLD,brucebonger
+Seattle Seahawks,6,SOLD,badger509
+Washington Commanders,6,SOLD,badger509
+Baltimore Ravens,7,SOLD,badger509
+Miami Dolphins,4,SOLD,badger509
+Kansas City Chiefs,3,SOLD,alexjohnson
+Houston Texans,6,SOLD,kaspers_kards
+Las Vegas Raiders,11,SOLD,badger509
+Cincinnati Bengals,11,SOLD,badger509
+San Francisco 49ers,9,SOLD,brucebonger
+Buffalo Bills,1,SOLD,brucebonger
+Los Angeles Rams,8,SOLD,helpmemrwizard
+Chicago Bears,8,SOLD,badger509
+Cleveland Browns,8,SOLD,badger509
+#21,1,OPEN,

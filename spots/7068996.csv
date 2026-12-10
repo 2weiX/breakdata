@@ -1,9 +1,17 @@
 spot,price,state,buyer
 "Chicago Bears, New York Giants, Tennessee Titans",25.2,SOLD,kd8arz
 "Cincinnati Bengals, New York Jets",18,SOLD,jupiter_joe
-Cleveland Browns,8,SOLD,jupiter_joe
 Washington Commanders,10,SOLD,lizzysbreaks
 Denver Broncos,8,SOLD,wildbeatsteve
-"Buffalo Bills, Dallas Cowboys, Philadelphia Eagles",28,SOLD,kd8arz
-"Detroit Lions, Los Angeles Rams, Minnesota Vikings",25.2,SOLD,wildbeatsteve
-#8,1,OPEN,
+Buffalo Bills,8,SOLD,jupiter_joe
+"Cleveland Browns, Dallas Cowboys, Philadelphia Eagles",28,SOLD,kd8arz
+"Detroit Lions, Minnesota Vikings, San Francisco 49ers",25.2,SOLD,wildbeatsteve
+"Arizona Cardinals, Las Vegas Raiders, Pittsburgh Steelers",32,SOLD,lonestartoyvault
+Kansas City Chiefs,8,SOLD,queesh44
+"Atlanta Falcons, Jacksonville Jaguars, Tampa Bay Buccaneers",32,SOLD,88playmaker
+"Los Angeles Rams, Miami Dolphins, New Orleans Saints",28,SOLD,queesh44
+"Baltimore Ravens, New England Patriots",16,SOLD,queesh44
+Carolina Panthers,7.2,SOLD,88playmaker
+Green Bay Packers,8,SOLD,88playmaker
+Seattle Seahawks,8,SOLD,delrosariomar
+"Houston Texans, Indianapolis Colts, Los Angeles Chargers",6,SOLD,88playmaker

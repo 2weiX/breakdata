@@ -1,25 +1,11 @@
 spot,price,state,buyer
-#1,9,OPEN,
-#3,9,OPEN,
-#4,9,OPEN,
-#5,9,OPEN,
 New York Giants,9,SOLD,miguellissabon
 Los Angeles Rams,9,SOLD,rayleigh_j_b
-#10,9,OPEN,
 Pittsburgh Steelers,9,SOLD,brayce90
 Minnesota Vikings,9,SOLD,miguellissabon
-#16,9,OPEN,
-#19,9,OPEN,
-#20,9,OPEN,
 Cincinnati Bengals,9,SOLD,bighoffes80
-#23,9,OPEN,
-#25,9,OPEN,
 Cleveland Browns,9,SOLD,miguellissabon
-#27,9,OPEN,
-#28,9,OPEN,
 Washington Commanders,9,SOLD,bighoffes80
-#30,9,OPEN,
-#32,9,OPEN,
 Seattle Seahawks,9,SOLD,lauraha97
 Jacksonville Jaguars,9,SOLD,lauraha97
 New Orleans Saints,9,SOLD,lauraha97
@@ -31,3 +17,17 @@ Houston Texans,9,SOLD,fabian_93
 Baltimore Ravens,9,SOLD,carbau79
 Los Angeles Chargers,9,SOLD,jonassch1328
 New England Patriots,9,SOLD,carbau79
+Buffalo Bills,9,SOLD,balzer86
+New York Jets,9,SOLD,jf21000
+Arizona Cardinals,9,SOLD,obb_pasy
+Chicago Bears,9,SOLD,jaekelinho
+Detroit Lions,9,SOLD,obb_pasy
+Tampa Bay Buccaneers,9,SOLD,jf21000
+Denver Broncos,9,SOLD,tomek2407
+Kansas City Chiefs,9,SOLD,jf21000
+Philadelphia Eagles,9,SOLD,jaekelinho
+San Francisco 49ers,9,SOLD,tomek2407
+Las Vegas Raiders,9,SOLD,jf21000
+Tennessee Titans,9,SOLD,obb_pasy
+Green Bay Packers,9,SOLD,brayce90
+Atlanta Falcons,9,SOLD,bighoffes80
