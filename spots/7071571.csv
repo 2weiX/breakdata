@@ -1,35 +1,33 @@
 spot,price,state,buyer
-New England Patriots,9,SOLD,tfeh
-Tampa Bay Buccaneers,12,SOLD,billyr77
-Miami Dolphins,10,SOLD,tfeh
-Cleveland Browns,10,SOLD,cardlockerllc
-Atlanta Falcons,11,SOLD,cardlockerllc
-Green Bay Packers,10,SOLD,oldintheway
-New York Jets,10,SOLD,cardlockerllc
-Cincinnati Bengals,7,SOLD,fantasy09
-Las Vegas Raiders,9,SOLD,tfeh
-Jacksonville Jaguars,9,SOLD,fantasy09
-Indianapolis Colts,11,SOLD,raidradar
-Washington Commanders,11,SOLD,billyr77
-Kansas City Chiefs,10,SOLD,andreaand62535
-Dallas Cowboys,15,SOLD,kamo99
-San Francisco 49ers,11,SOLD,andreaand62535
-Los Angeles Rams,9,SOLD,kamo99
-Houston Texans,10,SOLD,andreaand62535
-Chicago Bears,13,SOLD,andreaand62535
-Arizona Cardinals,12,SOLD,illinoisriverbottombreaks
-Buffalo Bills,13,SOLD,kamo99
-Carolina Panthers,12,SOLD,kylesut44205
-Minnesota Vikings,11,SOLD,kylesut44205
-Pittsburgh Steelers,10,SOLD,kylesut44205
-Baltimore Ravens,12,SOLD,illinoisriverbottombreaks
-New York Giants,13,SOLD,raidradar
-New Orleans Saints,12,SOLD,bronco901
-Denver Broncos,13,SOLD,bronco901
-Philadelphia Eagles,11,SOLD,illinoisriverbottombreaks
-Seattle Seahawks,12,SOLD,illinoisriverbottombreaks
-PANTHERS,15,SOLD,kamo99
-Detroit Lions,13,SOLD,bronco901
-Tennessee Titans,15,SOLD,andreaand62535
-Los Angeles Chargers,16,SOLD,andreaand62535
-NIL,81,SOLD,alex75127
+Arizona Cardinals,,OPEN,
+Atlanta Falcons,,OPEN,
+Baltimore Ravens,,OPEN,
+Buffalo Bills,,OPEN,
+Carolina Panthers,,OPEN,
+Chicago Bears,,OPEN,
+Cincinnati Bengals,,OPEN,
+Cleveland Browns,,OPEN,
+Dallas Cowboys,,OPEN,
+Denver Broncos,,OPEN,
+Detroit Lions,,OPEN,
+Green Bay Packers,,OPEN,
+Houston Texans,,OPEN,
+Indianapolis Colts,,OPEN,
+Jacksonville Jaguars,,OPEN,
+Kansas City Chiefs,,OPEN,
+Las Vegas Raiders,,OPEN,
+Los Angeles Chargers,,OPEN,
+Los Angeles Rams,,OPEN,
+Miami Dolphins,,OPEN,
+Minnesota Vikings,,OPEN,
+New England Patriots,,OPEN,
+New Orleans Saints,,OPEN,
+New York Giants,,OPEN,
+New York Jets,,OPEN,
+Philadelphia Eagles,,OPEN,
+Pittsburgh Steelers,,OPEN,
+San Francisco 49ers,,OPEN,
+Seattle Seahawks,,OPEN,
+Tampa Bay Buccaneers,,OPEN,
+Tennessee Titans,,OPEN,
+Washington Commanders,,OPEN,

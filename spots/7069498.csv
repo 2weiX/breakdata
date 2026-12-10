@@ -1,29 +1,34 @@
 spot,price,state,buyer
-New York Giants,395,SOLD,sugare4
-Pittsburgh Steelers,299,SOLD,girardcards
-T,230,SOLD,sugare4
-Los Angeles Chargers,310,SOLD,muleyfreak
-Minnesota Vikings,339,SOLD,muleyfreak
-NIL,360,SOLD,muleyfreak
-T,370,SOLD,muleyfreak
-T,390,SOLD,muleyfreak
-Los Angeles Rams,440,SOLD,muleyfreak
-Philadelphia Eagles,400,SOLD,sugare4
-New England Patriots,400,SOLD,sugare4
-Carolina Panthers,150,SOLD,girardcards
-San Francisco 49ers,395,SOLD,sugare4
-T,300,SOLD,girardcards
-Dallas Cowboys,300,SOLD,girardcards
-T,305,SOLD,sugare4
-Las Vegas Raiders,203,SOLD,briesh81437
-Kansas City Chiefs,330,SOLD,sugare4
-T,292,SOLD,sugare4
-T,297,SOLD,briesh81437
-REFUND,1,SOLD,sugare4
-T,290,SOLD,sugare4
-T,271,SOLD,sugare4
-T,250,SOLD,girardcards
-T,260,SOLD,girardcards
-Baltimore Ravens,170,SOLD,briesh81437
-T,213,SOLD,sugare4
-#28,2,SOLD,briesh81437
+Arizona Cardinals,,OPEN,
+Atlanta Falcons,,OPEN,
+Baltimore Ravens,,OPEN,
+Buffalo Bills,,OPEN,
+Carolina Panthers,,OPEN,
+Chicago Bears,,OPEN,
+Cincinnati Bengals,,OPEN,
+Cleveland Browns,,OPEN,
+Dallas Cowboys,,OPEN,
+Denver Broncos,,OPEN,
+Detroit Lions,,OPEN,
+Green Bay Packers,,OPEN,
+Houston Texans,,OPEN,
+Indianapolis Colts,,OPEN,
+Jacksonville Jaguars,,OPEN,
+Kansas City Chiefs,,OPEN,
+Las Vegas Raiders,,OPEN,
+Los Angeles Chargers,,OPEN,
+Los Angeles Rams,,OPEN,
+Miami Dolphins,,OPEN,
+Minnesota Vikings,,OPEN,
+New England Patriots,,OPEN,
+New Orleans Saints,,OPEN,
+New York Giants,,OPEN,
+New York Jets,,OPEN,
+Philadelphia Eagles,,OPEN,
+Pittsburgh Steelers,,OPEN,
+San Francisco 49ers,,OPEN,
+Seattle Seahawks,,OPEN,
+Tampa Bay Buccaneers,,OPEN,
+Tennessee Titans,,OPEN,
+Washington Commanders,,OPEN,
+NIL,,OPEN,
