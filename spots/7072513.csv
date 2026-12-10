@@ -1,34 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals*,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens*,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers*,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals*,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys*,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions*,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders*,,OPEN,
-Los Angeles Chargers*,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings*,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants*,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers*,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC*,,OPEN,
+Baltimore Ravens*,6,SOLD,warrewj
+Buffalo Bills,6,SOLD,jwil1979
+Chicago Bears,3,SOLD,tonyd35
+Cincinnati Bengals*,6,SOLD,jwil1979
+Cleveland Browns,6,SOLD,warrewj
+Denver Broncos,7,SOLD,gmanwarren44627
+Detroit Lions*,9,SOLD,jwil1979
+Green Bay Packers,8,SOLD,gmanwarren44627
+Houston Texans,6,SOLD,jwil1979
+Jacksonville Jaguars,7,SOLD,jwil1979
+Las Vegas Raiders*,8,SOLD,jwil1979
+Los Angeles Rams,5,SOLD,jwil1979
+Miami Dolphins,10,SOLD,greatdad45
+Minnesota Vikings*,6,SOLD,jwil1979
+New Orleans Saints,6,SOLD,ryanfra49600
+Philadelphia Eagles,6,SOLD,gmanwarren44627
+Pittsburgh Steelers,6,SOLD,warrewj
+San Francisco 49ers,7,SOLD,warrewj
+Seattle Seahawks,6,SOLD,jwil1979
+Tampa Bay Buccaneers*,8,SOLD,ryanfra49600
+MISC*,6,SOLD,jwil1979
+#1,1,SOLD,tonyd35
+Dallas Cowboys,10,SOLD,greatdad45
+Carolina Panthers,6,SOLD,jwil1979
+#13,1,SOLD,jwil1979
+Los Angeles Chargers,11,SOLD,warrewj
+"Atlanta Falcons, Tennessee Titans",18,SOLD,gmanwarren44627
+"Arizona Cardinals*, New York Giants*",17,SOLD,jwil1979
+"Kansas City Chiefs, New England Patriots",7,SOLD,alvarodaguilar
+"Indianapolis Colts, New York Jets, Washington Commanders",2,SOLD,tonyd35

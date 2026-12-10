@@ -1,17 +1,17 @@
 spot,price,state,buyer
 Alabama,25,OPEN,
 "All PAC 12( Boise State, Fresno State, SDSU, Texas State, WSU)",25,OPEN,
-ALL PAPER BASE(ROOKIE AND FIRST BOWMAN INCLUDED),50,SOLD,hnr_embassy
+ALL PAPER BASE(ROOKIE AND FIRST BOWMAN INCLUDED),50,OPEN,
 Arizona Cardinals,140,OPEN,
 Arizona State,20,OPEN,
 Arkansas,20,OPEN,
 Atlanta Falcons,50,OPEN,
 Baltimore Ravens,60,OPEN,
-Buffalo Bills,90,SOLD,waldo716
+Buffalo Bills,90,OPEN,
 BYU,45,OPEN,
 Cal,45,OPEN,
 Carolina Panthers,55,OPEN,
-Chicago Bears/Jackson State,75,SOLD,oldthor94
+Chicago Bears/Jackson State,75,OPEN,
 Cincinatti Bengals,100,OPEN,
 Cincinnati,25,OPEN,
 Clemson,20,OPEN,
@@ -24,17 +24,17 @@ Georgia,30,OPEN,
 Green Bay Packers,60,OPEN,
 Houston Texans,50,OPEN,
 Illinois,20,OPEN,
-"Indiana + Michigan + Rest of ACC( BC, Duke, FSU, GT, Louisville, NCSU, North Carolina, SMU, Stanford, Syracuse, Virginia, VT, WF)",100,SOLD,ohhale
+"Indiana + Michigan + Rest of ACC( BC, Duke, FSU, GT, Louisville, NCSU, North Carolina, SMU, Stanford, Syracuse, Virginia, VT, WF)",100,OPEN,
 Indianapolis Colts,50,OPEN,
 Jacksonville Jaguars,50,OPEN,
 Kansas,25,OPEN,
-Kansas City Chiefs,140,SOLD,jbz959
+Kansas City Chiefs,140,OPEN,
 Kentucky,30,OPEN,
 Las Vegas Raiders,325,OPEN,
 Los Angeles Chargers,60,OPEN,
-Los Angeles Rams,90,SOLD,ryansul14188
+Los Angeles Rams,125,OPEN,
 LSU,25,OPEN,
-Miami + Mississippi State,50,SOLD,postman_515
+Miami + Mississippi State,50,OPEN,
 Miami Dolphins,40,OPEN,
 Minnesota Vikings,50,OPEN,
 Nebraska,20,OPEN,
@@ -42,28 +42,32 @@ New England Patriots,85,OPEN,
 New Orleans Saints,85,OPEN,
 New York Giants,120,OPEN,
 New York Jets,85,OPEN,
-Notre Dame,50,SOLD,arichtradingcards
+Notre Dame,50,OPEN,
 Ohio State,20,OPEN,
 Oklahoma,25,OPEN,
-Oklahoma State,30,SOLD,firstgenfebs
+Oklahoma State,30,OPEN,
 Ole Miss,35,OPEN,
 Oregon,50,OPEN,
 Philadelphia Eagles,85,OPEN,
 Pittsburgh,20,OPEN,
 Pittsburgh Steelers,95,OPEN,
 "Rest of Big 12( Arizona, Baylor, Colorado, Houston, Iowa State, Kansas State, Texas Tech, UCF, Utah, WVU)",45,OPEN,
-"Rest of SEC( Auburn, Missouri, Tennessee)",25,SOLD,stephen_953
-San Francisco 49ers,100,SOLD,misterfishfish
+"Rest of SEC( Auburn, Missouri, Tennessee)",25,OPEN,
+San Francisco 49ers,110,OPEN,
 Seattle Seahawks,95,OPEN,
 South Carolina,45,OPEN,
 Tampa Bay Buccaneers,165,OPEN,
 TCU,15,OPEN,
 Tennessee Titans,115,OPEN,
-Texas,50,SOLD,gage121121
+Texas,50,OPEN,
 Texas A&M,30,OPEN,
 UCONN,15,OPEN,
-USC,25,SOLD,miket_0417
-Vanderbilt,12,SOLD,abm2054
+USC,35,OPEN,
+Vanderbilt,12,OPEN,
 Washington,35,OPEN,
 Washington Commanders,85,OPEN,
-"Rest of Big 10(Iowa, Maryland, Michigan State, Minnesota, Northwestern, Penn State, Purdue, Rutgers, UCLA, Wisconsin)",35,SOLD,katelyndubbs
+"Rest of Big 10(Iowa, Maryland, Michigan State, Minnesota, Northwestern, Penn State, Purdue, Rutgers, UCLA, Wisconsin)",50,OPEN,
+#34,125,SOLD,ryansul14188
+#53,50,SOLD,katelyndubbs
+#56,110,SOLD,misterfishfish
+#65,35,SOLD,miket_0417

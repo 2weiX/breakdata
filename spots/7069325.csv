@@ -1,33 +1,9 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Carolina Panthers,3,SOLD,bigesclub
+"Chicago Bears, Seattle Seahawks",4,SOLD,bigesclub
+"Detroit Lions, New Orleans Saints",4,SOLD,bigesclub
+"Denver Broncos, Indianapolis Colts",7,SOLD,malibu_mike3
+"New York Giants, San Francisco 49ers",3,SOLD,bigesclub
+"Green Bay Packers, New England Patriots",6,SOLD,premierblizzardbreaks
+"Arizona Cardinals, Buffalo Bills",1,SOLD,malibu_mike3
+"Atlanta Falcons, Baltimore Ravens, Cincinnati Bengals, Cleveland Browns, Dallas Cowboys, Houston Texans, Jacksonville Jaguars, Kansas City Chiefs, Las Vegas Raiders, Los Angeles Chargers, Los Angeles Rams, Miami Dolphins, Minnesota Vikings, New York Jets, Philadelphia Eagles, Pittsburgh Steelers, Tampa Bay Buccaneers, Tennessee Titans, Washington Commanders",25,SOLD,wowitsbink

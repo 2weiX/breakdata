@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Indianapolis Colts,3,SOLD,aquaorangecollector_1
-Chicago Bears,3,SOLD,aquaorangecollector_1
+Chicago Bears,10,SOLD,bighoffes80
 Dallas Cowboys,3,SOLD,tusmarkus
 Tampa Bay Buccaneers,7,SOLD,sc_ripz_and_flipz
 Pittsburgh Steelers,8,SOLD,sc_ripz_and_flipz
@@ -11,7 +11,7 @@ Detroit Lions,8,SOLD,michaelkramer29
 Houston Texans,7,SOLD,bighoffes80
 New England Patriots,11,SOLD,sc_ripz_and_flipz
 Cincinnati Bengals,7,SOLD,michaelkramer29
-Miami Dolphins,10,SOLD,bighoffes80
+Miami Dolphins,3,SOLD,aquaorangecollector_1
 Seattle Seahawks,9,SOLD,udowarrior
 Philadelphia Eagles,8,SOLD,udowarrior
 Los Angeles Chargers,7,SOLD,tusmarkus
@@ -28,4 +28,6 @@ New Orleans Saints,13,SOLD,jonassch1328
 Denver Broncos,13,SOLD,sc_ripz_and_flipz
 Tennessee Titans,10,SOLD,jonassch1328
 Las Vegas Raiders,11,SOLD,hansbuns608
-#30,1,OPEN,
+New York Giants,7,SOLD,michaelkramer29
+Arizona Cardinals,5,SOLD,ronny_maccaroni
+Minnesota Vikings,4,SOLD,bighoffes80

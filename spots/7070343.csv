@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,28,SOLD,richarddougs1
+Atlanta Falcons,112,SOLD,izac1234
+Baltimore Ravens,130,SOLD,sharonhead
+Buffalo Bills,136,SOLD,brianval52563
+Carolina Panthers,58,SOLD,brianval52563
+Chicago Bears,135,SOLD,charliehoge
+Cincinnati Bengals,140,SOLD,barndog_67
+Cleveland Browns,150,SOLD,charliehoge
+Dallas Cowboys,130,SOLD,dmcclanahan32
+Denver Broncos,105,SOLD,charliehoge
+Detroit Lions,150,SOLD,charliehoge
+Green Bay Packers,82,SOLD,charliehoge
+Houston Texans,77,SOLD,scottrob99
+Indianapolis Colts,24,SOLD,charliehoge
+Jacksonville Jaguars,115,SOLD,sharonhead
+Kansas City Chiefs,77,SOLD,evanber22790
+Las Vegas Raiders,140,SOLD,barndog_67
+Los Angeles Chargers,125,SOLD,tshroll
+Los Angeles Rams,135,SOLD,dmcclanahan32
+Miami Dolphins,145,SOLD,izac1234
+Minnesota Vikings,125,SOLD,dmcclanahan32
+New England Patriots,145,SOLD,barndog_67
+New Orleans Saints,130,SOLD,barndog_67
+New York Giants,143,SOLD,hutch801
+New York Jets,28,SOLD,barndog_67
+Philadelphia Eagles,140,SOLD,richarddougs1
+Pittsburgh Steelers,150,SOLD,brianval52563
+San Francisco 49ers,130,SOLD,dmcclanahan32
+Seattle Seahawks,79,SOLD,evanber22790
+Tampa Bay Buccaneers,47,SOLD,charliehoge
+Tennessee Titans,37,SOLD,charliehoge
+Washington Commanders,37,SOLD,charliehoge
+Miscellaneous,165,SOLD,charliehoge
+#3,120,SOLD,barndog_67
+#5,140,SOLD,dmcclanahan32
+#15,125,SOLD,brianval52563
+#17,130,SOLD,brianval52563
+#19,150,SOLD,dmcclanahan32
+#20,137,SOLD,barndog_67
+#22,164,SOLD,charliehoge
+#27,91,SOLD,charliehoge
+#29,111,SOLD,brianval52563

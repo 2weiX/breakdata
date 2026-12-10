@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,120,SOLD,327cards
+Baltimore Ravens,82,SOLD,rjgaristo
+Buffalo Bills,206,SOLD,eyelaser
+Carolina Panthers,71,SOLD,colinper91286
+Chicago Bears,185,SOLD,colinper91286
+Cincinnati Bengals,245,SOLD,eyelaser
+Cleveland Browns,255,SOLD,colinper91286
+Dallas Cowboys,256,SOLD,weijulia09976
+Denver Broncos,84,SOLD,colinper91286
+Detroit Lions,91,SOLD,bnel555
+Green Bay Packers,111,SOLD,joeycorn1980
+Houston Texans,225,SOLD,buzzy_sports
+Jacksonville Jaguars,214,SOLD,botrosp1979
+Kansas City Chiefs,224,SOLD,cmn421
+Las Vegas Raiders,53,SOLD,colinper91286
+Los Angeles Chargers,246,SOLD,eyelaser
+Los Angeles Rams,231,SOLD,rpadron15
+Minnesota Vikings,221,SOLD,buzzy_sports
+New England Patriots,245,SOLD,eyelaser
+New York Giants,199,SOLD,cmn421
+New York Jets,93,SOLD,bnel555
+Philadelphia Eagles,156,SOLD,rjgaristo
+Pittsburgh Steelers,186,SOLD,esteban58
+San Francisco 49ers,115,SOLD,buzzy_sports
+Seattle Seahawks,38,SOLD,joeycorn1980
+Tampa Bay Buccaneers,256,SOLD,weijulia09976
+Tennessee Titans,101,SOLD,colinper91286
+Washington Commanders,240,SOLD,botrosp1979
+MISC,205,SOLD,rpadron15
+#3,299,SOLD,cmn421
+#4,299,SOLD,cmn421
+"Indianapolis Colts, New Orleans Saints",230,SOLD,colinper91286
+#20,174,SOLD,rpadron15
+#21,165,SOLD,weijulia09976
+#22,250,SOLD,eyelaser
+#23,266,SOLD,eyelaser
+#29,105,SOLD,rjgaristo
+#35,100,SOLD,botrosp1979
+#38,52,SOLD,buzzy_sports
+"Arizona Cardinals, Miami Dolphins",42,SOLD,jdjsjskksjsj

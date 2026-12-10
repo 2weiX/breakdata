@@ -1,32 +1,30 @@
 spot,price,state,buyer
 Alabama Crimson Tide,50,OPEN,
 Arizona Cardinals,50,OPEN,
-Arkansas Razorbacks,1,SOLD,1justme
+Arkansas Razorbacks,10,OPEN,
 Atlanta Falcons,30,OPEN,
-Baltimore Ravens,20,SOLD,greysonpar84008
+Baltimore Ravens,35,OPEN,
 Buffalo Bills,35,OPEN,
-CAL Golden Bears,1,SOLD,1justme
-Carolina Panthers,15,SOLD,zcustomdrums
-Chicago Bears,35,OPEN,
+CAL Golden Bears,10,OPEN,
+Carolina Panthers,25,OPEN,
 Cincinnati Bengals,25,OPEN,
 Clemson Tigers,30,OPEN,
-Cleveland Browns,3,SOLD,scplus
+Cleveland Browns,20,OPEN,
 Dallas Cowboys,100,OPEN,
 Denver Broncos,75,OPEN,
-Detroit Lions,33,SOLD,trentlamb
-Florida State Seminoles,1,SOLD,1justme
+Detroit Lions,50,OPEN,
+Florida State Seminoles,10,OPEN,
 Georgia Bulldogs,60,OPEN,
 Green Bay Packers,50,OPEN,
-High School,1,SOLD,horjason
-Houston Cougars,1,SOLD,estevancha39806
-Houston Texans,1,SOLD,johnlikescards11
-Illinois Fighting Illini,1,SOLD,horjason
-Indiana Hoosiers,15,SOLD,bighog49
+High School,10,OPEN,
+Houston Cougars,10,OPEN,
+Houston Texans,20,OPEN,
+Illinois Fighting Illini,10,OPEN,
+Indiana Hoosiers,20,OPEN,
 Indianapolis Colts,30,OPEN,
-Jacksonville Jaguars,1,SOLD,fireflamecards
-Kansas City Chiefs,3,SOLD,fireflamecards
-Kentucky Wildcats,1,SOLD,imcoop94
-Las Vegas Raiders,25,OPEN,
+Jacksonville Jaguars,25,OPEN,
+Kansas City Chiefs,20,OPEN,
+Kentucky Wildcats,10,OPEN,
 Los Angeles Chargers,40,OPEN,
 Los Angeles Rams,35,OPEN,
 LSU Tigers,40,OPEN,
@@ -34,9 +32,9 @@ Miami Dolphins,25,OPEN,
 Miami Hurricanes,40,OPEN,
 Michigan Wolverines,30,OPEN,
 Minnesota Vikings,60,OPEN,
-Missouri Tigers,2,SOLD,horjason
-Montana State Bobcats,1,SOLD,horjason
-Nebraska Cornhuskers,1,SOLD,horjason
+Missouri Tigers,20,OPEN,
+Montana State Bobcats,10,OPEN,
+Nebraska Cornhuskers,10,OPEN,
 New England Patriots,40,OPEN,
 New Orleans Saints,35,OPEN,
 New York Giants,45,OPEN,
@@ -44,24 +42,30 @@ New York Jets,25,OPEN,
 Notre Dame Fighting Irish,75,OPEN,
 Ohio State Buckeyes,75,OPEN,
 Oklahoma Sooners,40,OPEN,
-Oklahoma State Cowboys,18.5,SOLD,cardlife4life
+Oklahoma State Cowboys,25,OPEN,
 Ole Miss Rebels,60,OPEN,
 Oregon Ducks,75,OPEN,
-Santa + Snowman,21,SOLD,1justme
+Santa + Snowman,30,OPEN,
 Penn State Nittany Lions,30,OPEN,
 Philadelphia Eagles,40,OPEN,
 Pittsburgh Steelers,50,OPEN,
-Rutgers Scarelet Knights,1,SOLD,horjason
+Rutgers Scarelet Knights,10,OPEN,
 San Francisco 49ers,45,OPEN,
-Seattle Seahawks,1,SOLD,fireflamecards
-SMU Mustangs,1,SOLD,horjason
-South Carolina Gamecocks,1,SOLD,horjason
-Stanford Cardinal,1,SOLD,horjason
+Seattle Seahawks,20,OPEN,
+SMU Mustangs,10,OPEN,
+South Carolina Gamecocks,10,OPEN,
+Stanford Cardinal,10,OPEN,
 Tampa Bay Buccaneers,25,OPEN,
 Tennessee Titans,35,OPEN,
-Tennessee Volunteers,4,SOLD,imcoop94
+Tennessee Volunteers,10,OPEN,
 Texas A&M Aggies,15,OPEN,
 Texas Longhorns,30,OPEN,
 USC Trojans,30,OPEN,
 Washington Commanders,25,OPEN,
-Washington Huskies,1,SOLD,horjason
+Washington Huskies,10,OPEN,
+#9,35,SOLD,jawsh18
+#44,75,SOLD,jawsh18
+#46,25,SOLD,cardlife4life
+#49,30,SOLD,1justme
+CLOSE OUT DEAL - 35 TEAMS !!,750,OPEN,
+#9,35,OPEN,

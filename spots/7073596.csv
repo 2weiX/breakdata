@@ -1,34 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Buffalo Bills,495,SOLD,packheights
+Carolina Panthers,321,SOLD,packheights
+Chicago Bears,671,SOLD,hagencahdz
+Cincinnati Bengals,350,SOLD,baseballcardkid28
+Cleveland Browns,332,SOLD,baseballcardkid28
+Dallas Cowboys,445,SOLD,joejoebro
+Denver Broncos,405,SOLD,packheights
+Detroit Lions,370,SOLD,baseballcardkid28
+Green Bay Packers,267,SOLD,vistacruz150
+Kansas City Chiefs,350,SOLD,packheights
+Los Angeles Chargers,405,SOLD,baseballcardkid28
+Los Angeles Rams,1220,SOLD,packheights
+Minnesota Vikings,420,SOLD,thelongcards
+New England Patriots,574,SOLD,packheights
+New Orleans Saints,281,SOLD,baseballcardkid28
+New York Giants,391,SOLD,vistacruz150
+Philadelphia Eagles,175,SOLD,robwilk123
+Pittsburgh Steelers,210,SOLD,baseballcardkid28
+San Francisco 49ers,421,SOLD,packheights
+Tampa Bay Buccaneers,405,SOLD,baseballcardkid28
+MISC,410,SOLD,packheights
+#10,310,SOLD,thelongcards
+#13,401,SOLD,baseballcardkid28
+#19,310,SOLD,baseballcardkid28
+#20,321,SOLD,packheights
+#22,370,SOLD,packheights
+#23,260,SOLD,baseballcardkid28
+#27,310,SOLD,thelongcards
+#28,351,SOLD,vistacruz150
+"Baltimore Ravens, Tennessee Titans",112,SOLD,messersportscards
+"Houston Texans, Seattle Seahawks",23,SOLD,joejoebro
+"Atlanta Falcons, Jacksonville Jaguars",27,SOLD,koz5ball
+"Indianapolis Colts, Washington Commanders",46,SOLD,sam_cards99
+"Arizona Cardinals, Las Vegas Raiders, Miami Dolphins, New York Jets",37,SOLD,sam_cards99

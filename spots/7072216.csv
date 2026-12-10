@@ -1,34 +1,41 @@
 spot,price,state,buyer
-LA Rams + LA Lakers + LA Angels,,OPEN,
-CHI Bears + CHI Bulls + CHI Cubs,,OPEN,
-NE Patriots + BOS Celtics + BOS Red Sox,,OPEN,
-LA Chargers + LA Clippers + LA Dodgers,,OPEN,
-DAL Cowboys + DAL Mavericks + TX Rangers,,OPEN,
-KC Chiefs + OKC Thunder + KC Royals,,OPEN,
-BUF Bills + TOR Raptors + TOR Blue Jays,,OPEN,
-PIT Steelers + SA Spurs + PIT Pirates,,OPEN,
-SF 49ers + GS Warriors + SF Giants,,OPEN,
-CLE Browns + CLE Cavaliers + CLE Guardians,,OPEN,
-MISC,,OPEN,
-BAL Ravens + SAC Kings + BAL Orioles,,OPEN,
-CIN Bengals + CIN Reds,,OPEN,
-MIN Vikings + MIN Timberwolves + MIN Twins,,OPEN,
-TB Buccaneers + ORL Magic + TB Rays,,OPEN,
-DEN Broncos + DEN Nuggets + CO Rockies,,OPEN,
-NY Giants + NY Knicks + NY Yankees,,OPEN,
-AZ Cardinals + PHX Suns + AZ Diamondbacks,,OPEN,
-IND Colts + IND Pacers + CHI White Sox,,OPEN,
-WAS Commanders + WAS Wizards + WAS Nationals,,OPEN,
-MIA Dolphins + MIA Heat + MIA Marlins,,OPEN,
-PHI Eagles + PHI 76ers + PHI Phillies,,OPEN,
-ATL Falcons + ATL Hawks + ATL Braves,,OPEN,
-JAX Jaguars + SD Padres,,OPEN,
-NY Jets + BK Nets + NY Mets,,OPEN,
-DET Lions + DET Pistons + DET Tigers,,OPEN,
-GB Packers + MIL Bucks + MIL Brewers,,OPEN,
-CAR Panthers + CHA Hornets,,OPEN,
-LV Raiders + UTA Jazz + OK Athletics,,OPEN,
-NO Saints + NO Pelicans,,OPEN,
-SEA Seahawks + POR Trail Blazers + SEA Mariners,,OPEN,
-HOU Texans + HOU Rockets + HOU Astros,,OPEN,
-TEN Titans + MEM Grizzlies + STL Cardinals,,OPEN,
+LA Rams + LA Lakers + LA Angels,35,SOLD,backtoback84
+CHI Bears + CHI Bulls + CHI Cubs,70,SOLD,wilziah
+NE Patriots + BOS Celtics + BOS Red Sox,64,SOLD,wilziah
+LA Chargers + LA Clippers + LA Dodgers,51,SOLD,apeezyopc
+DAL Cowboys + DAL Mavericks + TX Rangers,61,SOLD,apeezyopc
+KC Chiefs + OKC Thunder + KC Royals,75,SOLD,steelheaddan
+BUF Bills + TOR Raptors + TOR Blue Jays,63,SOLD,wilziah
+PIT Steelers + SA Spurs + PIT Pirates,57,SOLD,apeezyopc
+SF 49ers + GS Warriors + SF Giants,71,SOLD,tyb1659
+CLE Browns + CLE Cavaliers + CLE Guardians,37,SOLD,backtoback84
+MISC,65,SOLD,steelheaddan
+BAL Ravens + SAC Kings + BAL Orioles,49,SOLD,fullspeedsportscards
+CIN Bengals + CIN Reds,48,SOLD,backtoback84
+MIN Vikings + MIN Timberwolves + MIN Twins,59,SOLD,jmccain17
+TB Buccaneers + ORL Magic + TB Rays,24,SOLD,skyhighcards420
+NY Giants + NY Knicks + NY Yankees,63,SOLD,wilziah
+AZ Cardinals + PHX Suns + AZ Diamondbacks,14,SOLD,mike52381
+IND Colts + IND Pacers + CHI White Sox,8,SOLD,bivona3893
+WAS Commanders + WAS Wizards + WAS Nationals,12,SOLD,jesus_e36
+MIA Dolphins + MIA Heat + MIA Marlins,13,SOLD,baconcat
+PHI Eagles + PHI 76ers + PHI Phillies,17,SOLD,skizza81
+ATL Falcons + ATL Hawks + ATL Braves,100,SOLD,wilziah
+NY Jets + BK Nets + NY Mets,5,SOLD,thenewstandard23
+DET Lions + DET Pistons + DET Tigers,15,SOLD,skizza81
+GB Packers + MIL Bucks + MIL Brewers,8,SOLD,baconcat
+CAR Panthers + CHA Hornets,14,SOLD,baconcat
+LV Raiders + UTA Jazz + OK Athletics,12,SOLD,backtoback84
+NO Saints + NO Pelicans,14,SOLD,jesus_e36
+SEA Seahawks + POR Trail Blazers + SEA Mariners,10,SOLD,thenewstandard23
+HOU Texans + HOU Rockets + HOU Astros,14,SOLD,jesus_e36
+TEN Titans + MEM Grizzlies + STL Cardinals,27,SOLD,skyhighcards420
+#3,63,SOLD,wilziah
+#8,61,SOLD,steelheaddan
+#11,71,SOLD,jmccain17
+#16,44,SOLD,backtoback84
+#18,59,SOLD,apeezyopc
+#20,37,SOLD,backtoback84
+#21,32,SOLD,backtoback84
+"DEN Broncos + DEN Nuggets + CO Rockies, JAX Jaguars + SD Padres",50,SOLD,skyhighcards420
+#29,11.9,SOLD,skizza81

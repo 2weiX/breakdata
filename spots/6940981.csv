@@ -1,6 +1,4 @@
 spot,price,state,buyer
-Arizona Cardinals,85,OPEN,
-Baltimore Ravens,35,OPEN,
 Buffalo Bills/Seattle Seahawks/Las Vagas Raiders / New England Patriots ,248,SOLD,g_johnson19
 Carolina Panthers,15,SOLD,sodano33
 Chicago Bears/SEC/ Independent/Mountsin West,140,SOLD,dw2835
@@ -10,12 +8,12 @@ Dallas Cowboys,34,SOLD,daktr_robbs
 Denver Broncos,32.4,SOLD,daktr_robbs
 Green Bay Packers,25,SOLD,zombiebonez
 Houston Texans,15,SOLD,sodano33
-Jacksonville Jaguars,32,OPEN,
+Jacksonville Jaguars,25,SOLD,slim4578
 Kansas City Chiefs,85,SOLD,flexxdaripper
-Los Angeles Rams,52,OPEN,
+Los Angeles Rams,45,SOLD,sodano33
 Miami Dolphins,28.8,SOLD,tankerman57
 Minnesota Vikings,28,SOLD,dw2835
-New Orleans Saints,45,OPEN,
+New Orleans Saints,34,SOLD,squirtle34
 New York Jets,15,SOLD,207cardz
 Philadelphia Eagles,40,SOLD,daktr_robbs
 San Francisco 49ers,40,SOLD,nutdab
@@ -24,7 +22,6 @@ Tennessee Titans,60,SOLD,sodano33
 Washington Commanders/PittsBurgh  Steelers,70,SOLD,sodano33
 BIG 12,42,SOLD,dw2835
 BIG 10 ,50,SOLD,dw2835
-ACC,48,OPEN,
 Mid-American/American,25,SOLD,sodano33
 Pac 12,25,SOLD,hollywoodzcards
 Conference USA,18,SOLD,sodano33
@@ -32,3 +29,4 @@ Detroit Lions,32,SOLD,skipidydoodaday
 New York Giants,28,SOLD,kd2592
 Indianapolis Colts,25.5,SOLD,j_sole
 Los Angeles Chargers,40,SOLD,sodano33
+Arizona Cardinals/Acc/Baltimore Ravens,150,SOLD,tw3129

@@ -1,34 +1,57 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+Arizona Cardinals,201,SOLD,el_mon
+Atlanta Falcons,315,SOLD,givies
+Baltimore Ravens,120,SOLD,charliehoge
+Buffalo Bills,55,SOLD,drewgon14534
+Carolina Panthers,93,SOLD,charliehoge
+Chicago Bears,387,SOLD,sugare4
+Cincinnati Bengals,171,SOLD,sugare4
+Cleveland Browns,292,SOLD,sugare4
+Dallas Cowboys,210,SOLD,sugare4
+Denver Broncos,410,SOLD,girardcards
+Detroit Lions,53,SOLD,charliehoge
+Green Bay Packers,310,SOLD,texasfeelion
+Houston Texans,195,SOLD,drewgon14534
+Indianapolis Colts,405,SOLD,texasfeelion
+Jacksonville Jaguars,170,SOLD,sugare4
+Kansas City Chiefs,210,SOLD,briesh81437
+Las Vegas Raiders,250,SOLD,sugare4
+Los Angeles Chargers,465,SOLD,briesh81437
+Los Angeles Rams,490,SOLD,muleyfreak
+Miami Dolphins,285,SOLD,el_mon
+Minnesota Vikings,430,SOLD,muleyfreak
+New England Patriots,450,SOLD,girardcards
+New Orleans Saints,62,SOLD,el_mon
+New York Giants,365,SOLD,sugare4
+New York Jets,290,SOLD,givies
+Philadelphia Eagles,386,SOLD,briesh81437
+Pittsburgh Steelers,465,SOLD,girardcards
+San Francisco 49ers,475,SOLD,girardcards
+Seattle Seahawks,215,SOLD,givies
+Tampa Bay Buccaneers,195,SOLD,drewgon14534
+Tennessee Titans,47,SOLD,el_mon
+Washington Commanders,175,SOLD,el_mon
+NIL,425,SOLD,girardcards
+T,455,SOLD,muleyfreak
+T,280,SOLD,muleyfreak
+T,475,SOLD,girardcards
+T,475,SOLD,girardcards
+REFUND,1,SOLD,briesh81437
+T,370,SOLD,girardcards
+T,405,SOLD,girardcards
+T,390,SOLD,texasfeelion
+T,190,SOLD,girardcards
+T,365,SOLD,briesh81437
+T,305,SOLD,briesh81437
+T,8,SOLD,sugare4
+T,105,SOLD,sugare4
+T,157,SOLD,sugare4
+T,165,SOLD,sugare4
+T,132,SOLD,sugare4
+T,130,SOLD,sugare4
+T,130,SOLD,charliehoge
+T,151,SOLD,drewgon14534
+T,185,SOLD,drewgon14534
+T,206,SOLD,drewgon14534
+T,230,SOLD,drewgon14534
+T,176,SOLD,el_mon
