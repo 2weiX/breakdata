@@ -1,10 +1,6 @@
 spot,price,state,buyer
-Arizona Cardinals,50,OPEN,
 Atlanta Falcons,30,OPEN,
-Baltimore Ravens,25,OPEN,
 Buffalo Bills,25,OPEN,
-Carolina Panthers,25,OPEN,
-Chicago Bears,25,OPEN,
 Cincinnati Bengals,20,OPEN,
 Cleveland Browns,20,OPEN,
 Dallas Cowboys,50,OPEN,
@@ -14,7 +10,6 @@ Green Bay Packers,20,OPEN,
 Houston Texans,10,OPEN,
 Indianapolis Colts,25,OPEN,
 Jacksonville Jaguars,20,OPEN,
-Kansas City Chiefs,20,OPEN,
 Las Vegas Raiders,25,OPEN,
 Los Angeles Chargers,25,OPEN,
 Los Angeles Rams,25,OPEN,
@@ -22,41 +17,42 @@ Miami Dolphins,20,OPEN,
 Minnesota Vikings,23,SOLD,wyo_bones
 New England Patriots,25,OPEN,
 New Orleans Saints,20,OPEN,
-New York Giants,25,OPEN,
 New York Jets,20,OPEN,
 Philadelphia Eagles,20,OPEN,
-Pittsburgh Steelers,25,OPEN,
-San Francisco 49ers,20,OPEN,
 Seattle Seahawks,20,OPEN,
 Tampa Bay Buccaneers,25,OPEN,
-Tennessee Titans,30,OPEN,
-Washington Commanders,20,OPEN,
-Alabama,25,OPEN,
-BYU,25,OPEN,
 Cal ,15,SOLD,konlynp
 Clemson,10,SOLD,famoussheamus
-Florida State,10,OPEN,
 Georgia,18,SOLD,famoussheamus
 High School/Santa Claus/Snowman/,20,SOLD,sayitaintsmo
-Houston,10,OPEN,
-Illinois,10,OPEN,
-Indiana ,25,OPEN,
-Kansas State/Michigan State/Kentucky,10,OPEN,
 LSU,25,OPEN,
-Miami ,30,OPEN,
-Michigan,20,OPEN,
-Missouri/Montana State/Arkansas,10,OPEN,
-Nebraska,10,OPEN,
 Notre Dame,75,OPEN,
 Ohio State,75,OPEN,
 Oklahoma,20,OPEN,
 Oklahoma State,17,SOLD,leavinherewitsumn
 Ole Miss,50,OPEN,
 Oregon,20,SOLD,sayitaintsmo
-Penn State,15,OPEN,
 Rutgers/SMU/South Carolina,8,SOLD,leavinherewitsumn
 Stanford/Tenessee/Texas Tech,10,SOLD,famoussheamus
-Texas A&M,10,OPEN,
-Texas,20,OPEN,
 USC,14,SOLD,jayyydawgvic
-Washington,10,OPEN,
+Arizona Cardinals,30,SOLD,sayitaintsmo
+Baltimore Ravens,15,SOLD,famoussheamus
+Carolina Panthers,15,SOLD,famoussheamus
+Chicago Bears,20,SOLD,skinny2354
+Kansas City Chiefs,9,SOLD,skinny2354
+New York Giants,15,SOLD,skinny2354
+Pittsburgh Steelers,15,SOLD,alex75127
+San Francisco 49ers,14,SOLD,famoussheamus
+Tennessee Titans,20,SOLD,famoussheamus
+Washington Commanders,12,SOLD,krohy
+Alabama/Florida State/BYU/Houston,45,SOLD,famoussheamus
+Illinois,5,SOLD,famoussheamus
+Indiana ,10,SOLD,famoussheamus
+Kansas State/Michigan State/Kentucky,7,SOLD,famoussheamus
+Michigan/Miami ,20,SOLD,jayyydawgvic
+Missouri/Montana State/Arkansas,6,SOLD,famoussheamus
+Nebraska,7,SOLD,famoussheamus
+Penn State,10,SOLD,dave484
+Texas A&M,7,SOLD,famoussheamus
+Texas,12,SOLD,jayyydawgvic
+Washington,7,SOLD,famoussheamus

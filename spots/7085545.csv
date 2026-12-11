@@ -2,16 +2,10 @@ spot,price,state,buyer
 San Francisco 49ers,101,SOLD,ryanhan41096
 MISC,116,SOLD,feederlikesd
 Pittsburgh Steelers,120,SOLD,beezythatguy515
-#4,125,SOLD,beezythatguy515
-#5,135,SOLD,undisclosedinformation
-#6,141,SOLD,undisclosedinformation
 New York Giants,135,SOLD,ryanhan41096
 Buffalo Bills,130,SOLD,cardkidbreaks
 Detroit Lions,135,SOLD,ryanhan41096
 DOWNTOWN!!,145,SOLD,brettlau
-#11,150,SOLD,ryanhan41096
-Houston Texans,125,SOLD,player1of1
-#13,140,SOLD,player1of1
 Los Angeles Chargers,120,SOLD,slimmpickinz
 DOWNTOWN!!,153,SOLD,weijulia09976
 DOWNTOWN!!,107,SOLD,ryanhan41096
@@ -19,8 +13,37 @@ New Orleans Saints,85,SOLD,dogpatch_574
 Green Bay Packers,86,SOLD,kris1713
 DOWNTOWN!!,78,SOLD,steamymotorboat
 Minnesota Vikings,79,SOLD,undisclosedinformation
-#21,57,SOLD,delidad3
 Kansas City Chiefs,101,SOLD,delidad3
-#23,112,SOLD,delidad3
 Miami Dolphins,37,SOLD,steamymotorboat
-#25,1,OPEN,
+T,125,SOLD,beezythatguy515
+T,135,SOLD,undisclosedinformation
+T,141,SOLD,undisclosedinformation
+T,150,SOLD,ryanhan41096
+T,125,SOLD,player1of1
+T,140,SOLD,player1of1
+T,57,SOLD,delidad3
+T,112,SOLD,delidad3
+Cleveland Browns,90,SOLD,slimmpickinz
+Indianapolis Colts,65,SOLD,undisclosedinformation
+Baltimore Ravens,70,SOLD,undisclosedinformation
+Chicago Bears,69,SOLD,skyhighcards420
+Philadelphia Eagles,50,SOLD,steamymotorboat
+Las Vegas Raiders,56,SOLD,jagreenjr
+Denver Broncos,50,SOLD,feederlikesd
+Houston Texans,60,SOLD,feederlikesd
+Cincinnati Bengals,45,SOLD,buzzy_sports
+Los Angeles Rams,68,SOLD,feederlikesd
+T,61,SOLD,feederlikesd
+Seattle Seahawks,61,SOLD,jagreenjr
+Carolina Panthers,54,SOLD,undisclosedinformation
+T,63,SOLD,undisclosedinformation
+T,72,SOLD,undisclosedinformation
+Jacksonville Jaguars,78,SOLD,erickdel59423
+Washington Commanders,70,SOLD,erickdel59423
+Dallas Cowboys,79,SOLD,steamymotorboat
+New York Jets,32,SOLD,antalian77
+Tampa Bay Buccaneers,41,SOLD,erickdel59423
+Atlanta Falcons,47,SOLD,erickdel59423
+Tennessee Titans,42,SOLD,profittt
+New England Patriots,117,SOLD,profittt
+Arizona Cardinals,27,SOLD,erickdel59423

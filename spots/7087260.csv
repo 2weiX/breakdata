@@ -1,34 +1,21 @@
 spot,price,state,buyer
-LA Rams + LA Lakers + LA Angels,,OPEN,
-CHI Bears + CHI Bulls + CHI Cubs,,OPEN,
-NE Patriots + BOS Celtics + BOS Red Sox,,OPEN,
-LA Chargers + LA Clippers + LA Dodgers,,OPEN,
-DAL Cowboys + DAL Mavericks + TX Rangers,,OPEN,
-KC Chiefs + OKC Thunder + KC Royals,,OPEN,
-BUF Bills + TOR Raptors + TOR Blue Jays,,OPEN,
-PIT Steelers + SA Spurs + PIT Pirates,,OPEN,
-SF 49ers + GS Warriors + SF Giants,,OPEN,
-CLE Browns + CLE Cavaliers + CLE Guardians,,OPEN,
-MISC,,OPEN,
-BAL Ravens + SAC Kings + BAL Orioles,,OPEN,
-CIN Bengals + CIN Reds,,OPEN,
-MIN Vikings + MIN Timberwolves + MIN Twins,,OPEN,
-TB Buccaneers + ORL Magic + TB Rays,,OPEN,
-DEN Broncos + DEN Nuggets + CO Rockies,,OPEN,
-NY Giants + NY Knicks + NY Yankees,,OPEN,
-AZ Cardinals + PHX Suns + AZ Diamondbacks,,OPEN,
-IND Colts + IND Pacers + CHI White Sox,,OPEN,
-WAS Commanders + WAS Wizards + WAS Nationals,,OPEN,
-MIA Dolphins + MIA Heat + MIA Marlins,,OPEN,
-PHI Eagles + PHI 76ers + PHI Phillies,,OPEN,
-ATL Falcons + ATL Hawks + ATL Braves,,OPEN,
-JAX Jaguars + SD Padres,,OPEN,
-NY Jets + BK Nets + NY Mets,,OPEN,
-DET Lions + DET Pistons + DET Tigers,,OPEN,
-GB Packers + MIL Bucks + MIL Brewers,,OPEN,
-CAR Panthers + CHA Hornets,,OPEN,
-LV Raiders + UTA Jazz + OK Athletics,,OPEN,
-NO Saints + NO Pelicans,,OPEN,
-SEA Seahawks + POR Trail Blazers + SEA Mariners,,OPEN,
-HOU Texans + HOU Rockets + HOU Astros,,OPEN,
-TEN Titans + MEM Grizzlies + STL Cardinals,,OPEN,
+#1,62,SOLD,steelheaddan
+PIT Steelers + SA Spurs + PIT Pirates,65,SOLD,dixon2049
+KC Chiefs + OKC Thunder + KC Royals,68,SOLD,steelheaddan
+NY Giants + NY Knicks + NY Yankees,62,SOLD,dixon2049
+NO Saints + NO Pelicans,79,SOLD,bigglezworth
+#6,58,SOLD,bigglezworth
+LA Chargers + LA Clippers + LA Dodgers,65,SOLD,dixon2049
+LA Rams + LA Lakers + LA Angels,62,SOLD,bigglezworth
+SF 49ers + GS Warriors + SF Giants,69,SOLD,bigglezworth
+#10,65,SOLD,dixon2049
+BUF Bills + TOR Raptors + TOR Blue Jays,51,SOLD,dixon2049
+#12,53,SOLD,steelheaddan
+DAL Cowboys + DAL Mavericks + TX Rangers,58,SOLD,steelheaddan
+CLE Browns + CLE Cavaliers + CLE Guardians,60,SOLD,dixon2049
+MIN Vikings + MIN Timberwolves + MIN Twins,49,SOLD,bivona3893
+#16,36,SOLD,charlie0826
+#17,36,SOLD,charlie0826
+DEN Broncos + DEN Nuggets + CO Rockies,45,SOLD,charlie0826
+PHI Eagles + PHI 76ers + PHI Phillies,41,SOLD,charlie0826
+CIN Bengals + CIN Reds,39,SOLD,apeezyopc

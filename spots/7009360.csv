@@ -4,7 +4,6 @@ spot,price,state,buyer
 #3,10,OPEN,
 #4,10,OPEN,
 #5,10,OPEN,
-#6,10,OPEN,
 #7,10,OPEN,
 #8,10,OPEN,
 #9,10,OPEN,
@@ -31,3 +30,4 @@ spot,price,state,buyer
 #30,10,OPEN,
 #31,10,OPEN,
 #32,10,OPEN,
+#6,10,SOLD,fortyfourcollect

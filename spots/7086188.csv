@@ -1,14 +1,14 @@
 spot,price,state,buyer
-AFC North,,OPEN,
-AFC East,,OPEN,
-AFC West,,OPEN,
-AFC South,,OPEN,
-NFC East,,OPEN,
-NFC West,,OPEN,
-NFC South,,OPEN,
-NFC North,,OPEN,
-KABOOM,,OPEN,
-Black Pandora,,OPEN,
-NFL Autos,,OPEN,
-MISC,,OPEN,
-NBA,,OPEN,
+MISC,9,SOLD,spiffs_picks
+NFC North,27,SOLD,spiffs_picks
+AFC West,27,SOLD,spiffs_picks
+AFC South,27,SOLD,spiffs_picks
+AFC North,27,SOLD,spiffs_picks
+NFL Autos,27,SOLD,spiffs_picks
+NFC East,26,SOLD,spiffs_picks
+NFC South,35,SOLD,blackopsbaseball21
+NFC West,39,SOLD,blackopsbaseball21
+KABOOM,31,SOLD,dabeyta1999
+NBA,27,SOLD,dabeyta1999
+AFC East,34,SOLD,dabeyta1999
+Black Pandora,11,SOLD,dabeyta1999

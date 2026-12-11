@@ -1,34 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Los Angeles Chargers,551,SOLD,dkass75
+Denver Broncos,521,SOLD,orenwor
+Kansas City Chiefs,535,SOLD,packheights
+Minnesota Vikings,545,SOLD,dkass75
+Cleveland Browns,521,SOLD,orenwor
+#6,570,SOLD,dkass75
+Buffalo Bills,551,SOLD,orenwor
+Cincinnati Bengals,509,SOLD,packheights
+San Francisco 49ers,539,SOLD,packheights
+#10,551,SOLD,packheights
+#11,561,SOLD,packheights
+#12,531,SOLD,orenwor
+#13,385,SOLD,packheights
+Chicago Bears,521,SOLD,packheights
+#15,240,SOLD,orenwor
+#16,499,SOLD,orenwor
+Arizona Cardinals,454,SOLD,packheights
+New England Patriots,471,SOLD,packheights
+Philadelphia Eagles,461,SOLD,packheights
+New York Giants,431,SOLD,orenwor
+Dallas Cowboys,411,SOLD,orenwor
+Green Bay Packers,155,SOLD,orenwor
+Los Angeles Rams,1570,SOLD,packheights
+Pittsburgh Steelers,1180,SOLD,chasingmonsters
+MISC,334,SOLD,hp66503
+Baltimore Ravens,160,SOLD,jojowoods5181
+Detroit Lions,98,SOLD,orenwor
+#28,1,OPEN,

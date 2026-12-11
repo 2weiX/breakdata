@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+New York Giants,211,SOLD,caseyask
+Los Angeles Chargers,205,SOLD,caseyask
+Seattle Seahawks,206,SOLD,caseyask
+T,145,SOLD,undisclosedinformation
+T,125,SOLD,delidad3
+T,155,SOLD,delidad3
+Denver Broncos,171,SOLD,delidad3
+Cleveland Browns,173,SOLD,undisclosedinformation
+Minnesota Vikings,170,SOLD,delidad3
+San Francisco 49ers,160,SOLD,feederlikesd
+Chicago Bears,150,SOLD,feederlikesd
+Washington Commanders,140,SOLD,tony77max
+Pittsburgh Steelers,140,SOLD,tony77max
+T,135,SOLD,327cards
+Detroit Lions,140,SOLD,327cards
+Cincinnati Bengals,146,SOLD,dwood7714
+T,131,SOLD,dwood7714
+Las Vegas Raiders,130,SOLD,dwood7714
+T,130,SOLD,dwood7714
+New England Patriots,130,SOLD,undisclosedinformation
+Philadelphia Eagles,147,SOLD,undisclosedinformation
+Los Angeles Rams,121,SOLD,feederlikesd
+Baltimore Ravens,48,SOLD,endzonechasers
+T,71,SOLD,endzonechasers
+T,85,SOLD,austheboss22
+Green Bay Packers,117,SOLD,austheboss22
+Carolina Panthers,120,SOLD,austheboss22
+T,98,SOLD,endzonechasers
+T,110,SOLD,austheboss22
+Kansas City Chiefs,111,SOLD,austheboss22
+Jacksonville Jaguars,84,SOLD,endzonechasers
+New Orleans Saints,56,SOLD,bglenn1522
+Dallas Cowboys,91,SOLD,bglenn1522
+Buffalo Bills,127,SOLD,kobrahv
+MISC,127,SOLD,kobrahv
+Atlanta Falcons,44,SOLD,asassen
+Houston Texans,50,SOLD,steamymotorboat
+Indianapolis Colts,38,SOLD,scoopinnukes67
+#39,38,SOLD,monopolistic
+Tampa Bay Buccaneers,1,SOLD,skunkycardemporium315
+Tennessee Titans,0,SOLD,slantbreaks
+Miami Dolphins,0,SOLD,dropndimes
+Arizona Cardinals,0,SOLD,tony77max
+New York Jets,0,SOLD,sweensween6

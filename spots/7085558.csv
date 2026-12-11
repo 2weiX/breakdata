@@ -1,30 +1,40 @@
 spot,price,state,buyer
 Atlanta Falcons,520,SOLD,bigjohn1204
 "Philadelphia Eagles, Pittsburgh Steelers",495,SOLD,bigjohn1204
-#3,67,SOLD,weijulia09976
 New York Giants,180,SOLD,weijulia09976
 Los Angeles Chargers,123,SOLD,jfrancis44
-#6,165,SOLD,jfrancis44
 Los Angeles Rams,170,SOLD,delidad3
 Dallas Cowboys,205,SOLD,weijulia09976
 Chicago Bears,150,SOLD,katlynbre
 Kansas City Chiefs,80,SOLD,thunder_boomer
 Green Bay Packers,149,SOLD,bigjohn1204
-#12,105,SOLD,thunder_boomer
-#13,130,SOLD,bigjohn1204
 Las Vegas Raiders,150,SOLD,bigjohn1204
 Cleveland Browns,75,SOLD,peterupinyou85
-#16,131,SOLD,bigjohn1204
-#17,63,SOLD,jdoof27
 Minnesota Vikings,58,SOLD,jdoof27
 Washington Commanders,70,SOLD,michaelask83209
 MISC,60,SOLD,caseyask
 New Orleans Saints,55,SOLD,antalian77
 New England Patriots,70,SOLD,otoom22
-#23,50,SOLD,michaelask83209
 Detroit Lions,51,SOLD,caseyask
 Carolina Panthers,53,SOLD,weijulia09976
 Baltimore Ravens,58,SOLD,weijulia09976
 San Francisco 49ers,58,SOLD,ccline301
 Indianapolis Colts,44,SOLD,erickdel59423
-#29,1,OPEN,
+T,67,SOLD,weijulia09976
+T,165,SOLD,jfrancis44
+T,105,SOLD,thunder_boomer
+T,130,SOLD,bigjohn1204
+T,131,SOLD,bigjohn1204
+Tampa Bay Buccaneers,63,SOLD,jdoof27
+T,50,SOLD,michaelask83209
+Seattle Seahawks,42,SOLD,jdoof27
+Arizona Cardinals,45,SOLD,erickdel59423
+T,46,SOLD,jdoof27
+Cincinnati Bengals,93,SOLD,jdoof27
+Buffalo Bills,94,SOLD,undisclosedinformation
+Denver Broncos,85,SOLD,joshbro6266
+Jacksonville Jaguars,3,SOLD,slantbreaks
+Houston Texans,30,SOLD,erickdel59423
+Tennessee Titans,28,SOLD,bignickbryan
+Miami Dolphins,37,SOLD,feederlikesd
+New York Jets,26,SOLD,feederlikesd

@@ -2,7 +2,6 @@ spot,price,state,buyer
 Arizona Cardinals,219,OPEN,
 Atlanta Falcons,79,OPEN,
 Baltimore Ravens,89,OPEN,
-Buffalo Bills,189,OPEN,
 Carolina Panthers,94,OPEN,
 Chicago Bears,199,OPEN,
 Cincinnati Bengals,129,OPEN,
@@ -17,7 +16,6 @@ Jacksonville Jaguars,94,OPEN,
 Kansas City Chiefs,234.9,SOLD,pxxxz4008
 Las Vegas Raiders,359,OPEN,
 Los Angeles Chargers,84,OPEN,
-Los Angeles Rams,244,OPEN,
 Miami Dolphins,84,OPEN,
 Minnesota Vikings,84,OPEN,
 New England Patriots,259,OPEN,
@@ -25,9 +23,11 @@ New Orleans Saints,119,OPEN,
 New York Giants,159,OPEN,
 New York Jets,119,OPEN,
 Philadelphia Eagles,119,OPEN,
-Pittsburgh Steelers,114,OPEN,
 San Francisco 49ers,149,OPEN,
 Seattle Seahawks,149,OPEN,
 Tampa Bay Buccaneers,159,OPEN,
 Tennessee Titans,149,OPEN,
 Washington Commanders,119,OPEN,
+Buffalo Bills,160.65,SOLD,jbtradcards
+Los Angeles Rams,207.4,SOLD,jbtradcards
+Pittsburgh Steelers,96.9,SOLD,jbtradcards
