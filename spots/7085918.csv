@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Detroit Lions,285,SOLD,packheights
+Cleveland Browns,310,SOLD,packheights
+New York Giants,331,SOLD,packheights
+Chicago Bears,300,SOLD,karim1995
+Cincinnati Bengals,216,SOLD,packheights
+Dallas Cowboys,311,SOLD,packheights
+San Francisco 49ers,280,SOLD,packheights
+New England Patriots,301,SOLD,packheights
+Philadelphia Eagles,285,SOLD,packheights
+#10,291,SOLD,packheights
+Denver Broncos,266,SOLD,acbreakzvip_j
+#12,301,SOLD,packheights
+#13,321,SOLD,packheights
+#14,311,SOLD,acbreakzvip_j
+Pittsburgh Steelers,248,SOLD,packheights
+Los Angeles Chargers,201,SOLD,packheights
+#17,190,SOLD,packheights
+#18,201,SOLD,packheights
+Washington Commanders,147,SOLD,ajster1127
+#20,141,SOLD,ajster1127
+Kansas City Chiefs,117,SOLD,packheights
+Los Angeles Rams,690,SOLD,packheights
+#23,740,SOLD,packheights
+Buffalo Bills,227,SOLD,hagencahdz
+Minnesota Vikings,225,SOLD,ajster1127
+Green Bay Packers,225,SOLD,hagencahdz
+Baltimore Ravens,187,SOLD,texastradernavyvet
+MISC,140,SOLD,ajster1127
+Tampa Bay Buccaneers,43,SOLD,bayarea_rich_420
+Houston Texans,36,SOLD,alphajosh
+Las Vegas Raiders,40,SOLD,alphajosh
+Carolina Panthers,45,SOLD,alphajosh
+Jacksonville Jaguars,45,SOLD,alphajosh
+Atlanta Falcons,40,SOLD,rudycardshopog
+#35,1,OPEN,
+Seattle Seahawks,50,SOLD,alphajosh
+Tennessee Titans,29,SOLD,alphajosh
+Miami Dolphins,15,SOLD,bennyleedalton
+"Indianapolis Colts, New York Jets",22,SOLD,brandonharbert
+"Arizona Cardinals, New Orleans Saints",15,SOLD,mkruchten23

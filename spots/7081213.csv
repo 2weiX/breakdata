@@ -1,31 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,30,OPEN,
-Atlanta Falcons,15,OPEN,
-Baltimore Ravens,22,OPEN,
-Buffalo Bills,40,OPEN,
-Carolina Panthers,18,OPEN,
+Arizona Cardinals,25.5,SOLD,mikeyl1212
+Atlanta Falcons,10.5,SOLD,zlamere17
+Buffalo Bills,32,SOLD,pandacalves
+Carolina Panthers,10,SOLD,pandacalves
 Chicago Bears,30,SOLD,markbes08007
-Cincinnati Bengals,40,OPEN,
-Dallas Cowboys,35,OPEN,
-Denver Broncos,22,OPEN,
-Detroit Lions,22,OPEN,
-Green Bay Packers,22,OPEN,
-Houston Texans,15,OPEN,
-Indianapolis Colts,18,OPEN,
-Jacksonville Jaguars,28,OPEN,
-Kansas City Chiefs,45,OPEN,
+Cincinnati Bengals,28,SOLD,brody2016
+Dallas Cowboys,24.5,SOLD,th3beard
+Denver Broncos,17.6,SOLD,maca85
+Detroit Lions,16,SOLD,wastedwages509
+Green Bay Packers,15,SOLD,jt_205
+Houston Texans,11,SOLD,badger509
+Indianapolis Colts,13,SOLD,zlamere17
+Jacksonville Jaguars,18,SOLD,pandacalves
+Kansas City Chiefs,32,SOLD,wastedwages509
 Las Vegas Raiders,60,SOLD,thebiggzigg
-Los Angeles Chargers,15,OPEN,
-Los Angeles Rams,45,OPEN,
-Miami Dolphins,24,OPEN,
-Minnesota Vikings,20,OPEN,
+Los Angeles Chargers,9,SOLD,wastedwages509
+Los Angeles Rams,28,SOLD,2sonscards
+Miami Dolphins,15,SOLD,wastedwages509
+Minnesota Vikings,14,SOLD,glea44
 New England Patriots,28,SOLD,chetche19554
-New Orleans Saints,30,OPEN,
-New York Giants,38,OPEN,
-New York Jets,28,OPEN,
-Philadelphia Eagles,20,OPEN,
-Pittsburgh Steelers,35,OPEN,
+New York Giants,25,SOLD,thecollecther
+New York Jets,16,SOLD,johnybravo
+Philadelphia Eagles,16,SOLD,pandacalves
+Pittsburgh Steelers,25,SOLD,badger509
 San Francisco 49ers,48,SOLD,chadbec
-Seattle Seahawks,30,OPEN,
-Tampa Bay Buccaneers,30,OPEN,
-Washington Commanders,25,OPEN,
+Seattle Seahawks,22,SOLD,wastedwages509
+Tampa Bay Buccaneers,21,SOLD,espi110
+Washington Commanders (WAS $25),15,OPEN,

@@ -1,8 +1,8 @@
 spot,price,state,buyer
 Atlanta Falcons,93,SOLD,joeyq22
 Tennessee Titans,93,SOLD,din6d15
-Pittsburgh Steelers,96,SOLD,din6d15
-Green Bay Packers,93,SOLD,din6d15
+Green Bay Packers,96,SOLD,din6d15
+#4,93,SOLD,din6d15
 Kansas City Chiefs,92,SOLD,michaelpierce83
 New England Patriots,93,SOLD,din6d15
 Dallas Cowboys,97,SOLD,din6d15
@@ -13,4 +13,22 @@ Denver Broncos,133,SOLD,dwood7714
 Los Angeles Rams,142,SOLD,dwood7714
 Minnesota Vikings,112,SOLD,dwood7714
 San Francisco 49ers,111,SOLD,dwood7714
-New York Jets,105,SOLD,nohuddle_cards
+Detroit Lions,105,SOLD,nohuddle_cards
+New Orleans Saints,105,SOLD,nohuddle_cards
+Philadelphia Eagles,115,SOLD,dwood7714
+Cincinnati Bengals,115,SOLD,dwood7714
+Carolina Panthers,91,SOLD,sm_14
+Tampa Bay Buccaneers,101,SOLD,faml5259
+Baltimore Ravens,122,SOLD,dwood7714
+Seattle Seahawks,106,SOLD,din6d15
+Buffalo Bills,95,SOLD,brycebrou13
+Arizona Cardinals,112,SOLD,dwood7714
+New York Giants,91,SOLD,sm_14
+Los Angeles Chargers,95,SOLD,dwood7714
+Miami Dolphins,100,SOLD,mattcoo03061992
+Las Vegas Raiders,105,SOLD,ajgulbis
+Chicago Bears,99,SOLD,ajgulbis
+Washington Commanders,68,SOLD,ajgulbis
+Pittsburgh Steelers,64,SOLD,ajgulbis
+New York Jets,60,SOLD,ajgulbis
+Jacksonville Jaguars,100,SOLD,ajgulbis
