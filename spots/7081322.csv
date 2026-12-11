@@ -1,0 +1,37 @@
+spot,price,state,buyer
+Pittsburgh Steelers,330,SOLD,jkirish1
+Buffalo Bills,260,SOLD,jkirish1
+New York Giants,250,SOLD,cadenew22
+#4,250,SOLD,vegaslivinlee87
+#5,350,SOLD,cadenew22
+New England Patriots,275,SOLD,vegaslivinlee87
+Chicago Bears,310,SOLD,cadenew22
+#8,320,SOLD,cadenew22
+Dallas Cowboys,270,SOLD,vegaslivinlee87
+Los Angeles Chargers,280,SOLD,vegaslivinlee87
+Green Bay Packers,290,SOLD,cadenew22
+#12,250,SOLD,vegaslivinlee87
+#13,275,SOLD,cadenew22
+Cleveland Browns,245,SOLD,vegaslivinlee87
+#15,235,SOLD,cadenew22
+#16,240,SOLD,vegaslivinlee87
+#17,235,SOLD,cadenew22
+Minnesota Vikings,220,SOLD,el_mon
+#19,245,SOLD,el_mon
+San Francisco 49ers,245,SOLD,cadenew22
+Los Angeles Rams,250,SOLD,el_mon
+#22,250,SOLD,el_mon
+Las Vegas Raiders,200,SOLD,vegaslivinlee87
+Denver Broncos,250,SOLD,cadenew22
+Cincinnati Bengals,250,SOLD,el_mon
+#26,115,SOLD,vegaslivinlee87
+Detroit Lions,2,SOLD,cadenew22
+NIL,121,SOLD,el_mon
+"New York Jets, Seattle Seahawks",103,SOLD,chewmas
+"Miami Dolphins, Philadelphia Eagles",100,SOLD,vegaslivinlee87
+"Atlanta Falcons, Houston Texans",150,SOLD,chewmas
+"Indianapolis Colts, Washington Commanders",155,SOLD,jkirish1
+"New Orleans Saints, Tampa Bay Buccaneers",325,SOLD,cadenew22
+"Carolina Panthers, Tennessee Titans",370,SOLD,jkirish1
+"Arizona Cardinals, Jacksonville Jaguars",310,SOLD,el_mon
+"Baltimore Ravens, Kansas City Chiefs",470,SOLD,cadenew22
