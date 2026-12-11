@@ -1,36 +1,34 @@
 spot,price,state,buyer
-Atlanta Falcons,30,OPEN,
-Buffalo Bills,25,OPEN,
-Cincinnati Bengals,20,OPEN,
-Cleveland Browns,20,OPEN,
-Dallas Cowboys,50,OPEN,
-Denver Broncos,50,OPEN,
+Atlanta Falcons,7,SOLD,sayitaintsmo
+Buffalo Bills,10,SOLD,famoussheamus
+Cincinnati Bengals,7,SOLD,famoussheamus
+Cleveland Browns,3,SOLD,jayyydawgvic
+Dallas Cowboys,10,SOLD,sayitaintsmo
+Denver Broncos,10,SOLD,famoussheamus
 Detroit Lions,15,SOLD,mocards96
-Green Bay Packers,20,OPEN,
-Houston Texans,10,OPEN,
-Indianapolis Colts,25,OPEN,
-Jacksonville Jaguars,20,OPEN,
-Las Vegas Raiders,25,OPEN,
-Los Angeles Chargers,25,OPEN,
-Los Angeles Rams,25,OPEN,
-Miami Dolphins,20,OPEN,
+Green Bay Packers,7,SOLD,famoussheamus
+Houston Texans,5,SOLD,famoussheamus
+Indianapolis Colts,7,SOLD,sayitaintsmo
+Jacksonville Jaguars,7,SOLD,famoussheamus
+Los Angeles Chargers,7,SOLD,famoussheamus
+Miami Dolphins,7,SOLD,famoussheamus
 Minnesota Vikings,23,SOLD,wyo_bones
-New England Patriots,25,OPEN,
-New Orleans Saints,20,OPEN,
-New York Jets,20,OPEN,
-Philadelphia Eagles,20,OPEN,
-Seattle Seahawks,20,OPEN,
-Tampa Bay Buccaneers,25,OPEN,
+New England Patriots,7,SOLD,sayitaintsmo
+New Orleans Saints,7,SOLD,famoussheamus
+New York Jets,7,SOLD,famoussheamus
+Philadelphia Eagles,10,SOLD,sayitaintsmo
+Seattle Seahawks,7,SOLD,famoussheamus
+Tampa Bay Buccaneers,5,SOLD,sayitaintsmo
 Cal ,15,SOLD,konlynp
 Clemson,10,SOLD,famoussheamus
 Georgia,18,SOLD,famoussheamus
 High School/Santa Claus/Snowman/,20,SOLD,sayitaintsmo
-LSU,25,OPEN,
-Notre Dame,75,OPEN,
-Ohio State,75,OPEN,
-Oklahoma,20,OPEN,
+LSU,15,SOLD,famoussheamus
+Notre Dame,30,SOLD,sayitaintsmo
+Ohio State,30,SOLD,sayitaintsmo
+Oklahoma,7,SOLD,jayyydawgvic
 Oklahoma State,17,SOLD,leavinherewitsumn
-Ole Miss,50,OPEN,
+Ole Miss,10,SOLD,jayyydawgvic
 Oregon,20,SOLD,sayitaintsmo
 Rutgers/SMU/South Carolina,8,SOLD,leavinherewitsumn
 Stanford/Tenessee/Texas Tech,10,SOLD,famoussheamus
@@ -56,3 +54,4 @@ Penn State,10,SOLD,dave484
 Texas A&M,7,SOLD,famoussheamus
 Texas,12,SOLD,jayyydawgvic
 Washington,7,SOLD,famoussheamus
+Las Vegas Raiders/Los Angeles Rams,30,SOLD,famoussheamus

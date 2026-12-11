@@ -1,42 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-WHOEY #1,,OPEN,
-WHOEY #2,,OPEN,
-WHOEY #3,,OPEN,
-WHOEY #4,,OPEN,
-WHOEY #5,,OPEN,
-WHOEY #6,,OPEN,
-WHOEY #7,,OPEN,
-WHOEY #8,,OPEN,
+Buffalo Bills,184,SOLD,bigjohn1204
+Carolina Panthers,110,SOLD,beezythatguy515
+Chicago Bears,209,SOLD,caseyask
+Cleveland Browns,215,SOLD,caseyask
+Dallas Cowboys,285,SOLD,caseyask
+Green Bay Packers,165,SOLD,erickdel59423
+Jacksonville Jaguars,115,SOLD,caseyask
+Kansas City Chiefs,200,SOLD,bigjohn1204
+Las Vegas Raiders,109,SOLD,erickdel59423
+Los Angeles Rams,260,SOLD,caseyask
+Miami Dolphins,115.6,SOLD,vernelundfister
+Minnesota Vikings,290,SOLD,ryanhan41096
+New York Giants,163,SOLD,erickdel59423
+Philadelphia Eagles,200,SOLD,bigjohn1204
+Pittsburgh Steelers,180,SOLD,bigjohn1204
+San Francisco 49ers,195,SOLD,ryanhan41096
+Seattle Seahawks,207,SOLD,erickdel59423
+Tampa Bay Buccaneers,120,SOLD,erickdel59423
+Washington Commanders,125,SOLD,erickdel59423
+MISC,131,SOLD,austheboss22
+WHOEY #1,240,SOLD,erickdel59423
+WHOEY #2,136,SOLD,danaticats
+WHOEY #3,225,SOLD,peterupinyou85
+WHOEY #4,230,SOLD,ryanhan41096
+WHOEY #5,210,SOLD,bigjohn1204
+WHOEY #6,218,SOLD,delidad3
+WHOEY #7,66,SOLD,austheboss22
+WHOEY #8,300,SOLD,katlynbre
+#5,204,SOLD,peterupinyou85
+#7,210,SOLD,katlynbre
+#11,235,SOLD,caseyask
+#14,280,SOLD,caseyask
+#16,99,SOLD,ryanhan41096
+#17,252,SOLD,austheboss22
+#19,195,SOLD,erickdel59423
+#25,215,SOLD,ryanhan41096
+#27,187,SOLD,erickdel59423
+#28,122,SOLD,danaticats
+#31,155,SOLD,bigjohn1204
+#38,125,SOLD,austheboss22
+#40,155,SOLD,caseyask
+#41,141,SOLD,caseyask
+#43,1,OPEN,

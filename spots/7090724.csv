@@ -1,0 +1,27 @@
+spot,price,state,buyer
+"Bills, Raptors, Blue Jays",18,SOLD,ryanfra49600
+"Eagles, 76ers, Phillies",16,SOLD,ryanfra49600
+"Dolphins, Heat, Marlins",21,SOLD,dawgpoundtown
+"Packers, Bucks, Brewers",18,SOLD,dawgpoundtown
+"Colts, Pacers, White Sox",15,SOLD,dawgpoundtown
+"Chargers, Clippers, Dodgers",17,SOLD,ryanfra49600
+"Seahawks, Trail Blazers, Mariners",16,SOLD,jmorgsports
+"Rams, Lakers, Angels",15,SOLD,jmorgsports
+"Broncos, Nuggets, Rockies",15,SOLD,dawgpoundtown
+"Cowboys, Mavericks, Rangers",15,SOLD,oldintheway
+"Panthers, Hornets",17,SOLD,blacc1ne
+"Giants, Knicks, Yankees",16,SOLD,blacc1ne
+"Texans, Rockets, Astros",18,SOLD,boicekl
+"Chiefs. Thunder, Royals",22,SOLD,blacc1ne
+"Lions, Pistons, Tigers",21,SOLD,baconsamwitch
+"Patriots, Celtics, Red Sox",22,SOLD,boicekl
+"Browns, Cavs, Guardians",20,SOLD,camshobby90
+"Vikings, Wolves, Twins",24,SOLD,rich2000
+"49ers, Warriors, SFGiants",20,SOLD,code_man
+"Raiders, Jazz, Athletics",16,SOLD,mattwhit72
+"Bears, Bulls, Cubs",16,SOLD,jmorgsports
+"Buccaneers, Magic, Rays",16,SOLD,mattwhit72
+"Commanders, Wizards, Nationals",17,SOLD,camshobby90
+"Saints, Pelicans",12,SOLD,mattwhit72
+"Titans, Grizzlies, STL Cardinals",12,SOLD,oldintheway
+#26,1,OPEN,

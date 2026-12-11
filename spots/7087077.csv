@@ -1,33 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,20,SOLD,berblaine
+Atlanta Falcons,22,SOLD,gmoneytx
+Baltimore Ravens,19,SOLD,berblaine
+Buffalo Bills,24,SOLD,gmoneytx
+Carolina Panthers,25,SOLD,saintnickb
+Chicago Bears,22,SOLD,berblaine
+Cincinnati Bengals,22,SOLD,maso02
+Cleveland Browns,21,SOLD,berblaine
+Dallas Cowboys,20,SOLD,berblaine
+Denver Broncos,22,SOLD,saintnickb
+Detroit Lions,18,SOLD,berblaine
+Green Bay Packers,16,SOLD,berblaine
+Houston Texans,16,SOLD,gmoneytx
+Indianapolis Colts,25,SOLD,gmoneytx
+Jacksonville Jaguars,21,SOLD,justright024
+Kansas City Chiefs,19,SOLD,maso02
+Las Vegas Raiders,22,SOLD,gmoneytx
+Los Angeles Chargers,18,SOLD,maso02
+Los Angeles Rams,25,SOLD,gmoneytx
+Miami Dolphins,23,SOLD,saintnickb
+Minnesota Vikings,16,SOLD,berblaine
+New England Patriots,19,SOLD,canes469
+New Orleans Saints,6,SOLD,maso02
+New York Giants,15,SOLD,berblaine
+New York Jets,17,SOLD,berblaine
+Philadelphia Eagles,17,SOLD,berblaine
+San Francisco 49ers,26,SOLD,saintnickb
+Seattle Seahawks,22,SOLD,saintnickb
+Tampa Bay Buccaneers,14,SOLD,berblaine
+Washington Commanders,24,SOLD,gmoneytx
