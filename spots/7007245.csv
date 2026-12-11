@@ -1,18 +1,25 @@
 spot,price,state,buyer
 Arizona Cardinals,29,OPEN,
+Falcons/Saints (for adam),20,SOLD,adamantium805
 Baltimore Ravens,12,SOLD,swahili_samuria
+Buffalo Bills (for thegonz0) ,20,SOLD,thegonz0
 Carolina Panthers,8.8,SOLD,ethanpat13
 Chicago Bears,22.4,SOLD,zackman45135
 Cincinnati Bengals,20,SOLD,marlharley
 Cleveland Browns,15,SOLD,bstanton77
 Dallas Cowboys,11.9,SOLD,adamantium805
-Denver Broncos,23,OPEN,
+Denver Broncos,23,SOLD,havenhav57205
 Detroit Lions,12,SOLD,hauss77
 Green Bay Packers,7,SOLD,hauss77
 Houston Texans,8,SOLD,sreagan
+Indianapolis Colts,7.7,SOLD,ethanpat13
+Jacksonville Jaguars,9.8,SOLD,ethanpat13
+Chiefs/Jets,35,SOLD,chiefgamer19
 Las Vegas Raiders,60,SOLD,bstanton77
-Los Angeles Chargers,12,OPEN,
+Los Angeles Chargers,8.4,SOLD,kamiro92
 Los Angeles Rams,25,SOLD,2sonscards
+Miami Dolphins,10,SOLD,kyleice42
+Minnesota Vikings,11,SOLD,bharris816
 New England Patriots,28,OPEN,
 New York Giants,25.2,SOLD,kd2592
 Philadelphia Eagles,24,OPEN,
@@ -21,16 +28,9 @@ San Francisco 49ers,18.2,SOLD,goatsbreaks
 Seattle Seahawks,24,OPEN,
 Tampa Bay Buccaneers,34,OPEN,
 Tennessee Titans,29,OPEN,
+Washington Commanders,16,SOLD,karlolsson
 SEC,72,OPEN,
 Big Ten,52,OPEN,
-Big 12,54,OPEN,
+Big 12,43.2,SOLD,generationalheat
 ACC,56,OPEN,
 Notre Dame & All Other Conferences,37,OPEN,
-Chiefs/Jets,35,SOLD,chiefgamer19
-Miami Dolphins,10,SOLD,kyleice42
-Washington Commanders,16,SOLD,karlolsson
-Buffalo Bills (for thegonz0) ,20,SOLD,thegonz0
-Falcons/Saints (for adam),20,SOLD,adamantium805
-Indianapolis Colts,7.7,SOLD,ethanpat13
-Jacksonville Jaguars,9.8,SOLD,ethanpat13
-Minnesota Vikings,11,SOLD,bharris816
