@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,56,OPEN,
+Arizona Cardinals,48,SOLD,andy_rip_it
 Atlanta Falcons,19,OPEN,
 Baltimore Ravens,33,OPEN,
 Carolina Panthers,22,OPEN,
@@ -17,7 +17,7 @@ New England Patriots,83,OPEN,
 New York Giants,56,SOLD,kolak96
 New York Jets,41,SOLD,lotaris
 Philadelphia Eagles,46,OPEN,
-Pittsburgh Steelers,41,OPEN,
+Pittsburgh Steelers,36.9,SOLD,marvinelias04
 Tampa Bay Buccaneers,29.7,SOLD,martinste87516
 Tennessee Titans,56,OPEN,
 Washington Commanders,41,OPEN,

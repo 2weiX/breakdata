@@ -1,33 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+New York Giants,3,SOLD,kingasshat
+Las Vegas Raiders,2,SOLD,cigar_city
+Los Angeles Rams,1,SOLD,badger509
+Tampa Bay Buccaneers,2,SOLD,cigar_city
+Chicago Bears,3,SOLD,badger509
+Green Bay Packers,5,SOLD,dirtybirdbreaks
+Minnesota Vikings,5,SOLD,dirtybirdbreaks
+Washington Commanders,7,SOLD,dirtybirdbreaks
+New Orleans Saints,5,SOLD,dirtybirdbreaks
+Dallas Cowboys,4,SOLD,cigar_city
+Buffalo Bills,10,SOLD,dirtybirdbreaks
+Pittsburgh Steelers,6,SOLD,dirtybirdbreaks
+Detroit Lions,3,SOLD,bizzie616
+Houston Texans,1,SOLD,dirtybirdbreaks
+Seattle Seahawks,5,SOLD,bizzie616
+San Francisco 49ers,8,SOLD,dirtybirdbreaks
+Cincinnati Bengals,7,SOLD,bizzie616
+New England Patriots,5,SOLD,dirtybirdbreaks
+Tennessee Titans,3,SOLD,niner___nation___bang
+Kansas City Chiefs,1,SOLD,niner___nation___bang
+Denver Broncos,1,SOLD,niner___nation___bang
+Philadelphia Eagles,2,SOLD,niner___nation___bang
+Cleveland Browns,2,SOLD,dirtybirdbreaks
+Indianapolis Colts,2,SOLD,niner___nation___bang
+#25,1,OPEN,

@@ -1,10 +1,45 @@
 spot,price,state,buyer
-Miami Dolphins,22,SOLD,lampanco
+#1,22,SOLD,lampanco
 Seattle Seahawks,17,SOLD,thegvaultcards
 Buffalo Bills,26,SOLD,lampanco
-Cleveland Browns,27,SOLD,paul623
+#4,27,SOLD,paul623
 Philadelphia Eagles,33,SOLD,domjulio11
 Los Angeles Chargers,33,SOLD,lampanco
 Denver Broncos,32,SOLD,ice_n_veins
-Green Bay Packers,37,SOLD,ice_n_veins
-#9,1,OPEN,
+San Francisco 49ers,37,SOLD,ice_n_veins
+p4,48,SOLD,lampanco
+Detroit Lions,32,SOLD,ice_n_veins
+New York Giants,47,SOLD,ice_n_veins
+Los Angeles Rams,42,SOLD,ice_n_veins
+Tampa Bay Buccaneers,50,SOLD,paul623
+Dallas Cowboys,44,SOLD,lampanco
+p1,42,SOLD,ice_n_veins
+#16,35,SOLD,ice_n_veins
+#17,36,SOLD,ice_n_veins
+Pittsburgh Steelers,33,SOLD,orangestreetcards
+Minnesota Vikings,35,SOLD,yourmomiskindahot
+p6,36,SOLD,paul623
+p2,30,SOLD,paul623
+p5,24,SOLD,thegvaultcards
+#23,23,SOLD,paul623
+Green Bay Packers,1,SOLD,jacemiel
+Tennessee Titans,25,SOLD,painterblake
+Kansas City Chiefs,30,SOLD,paul623
+New Orleans Saints,25,SOLD,domjulio11
+Chicago Bears,25,SOLD,painterblake
+#29,24,SOLD,jacemiel
+Las Vegas Raiders,17,SOLD,paul623
+Jacksonville Jaguars,22,SOLD,paul623
+Washington Commanders,18,SOLD,tradermarc
+Cincinnati Bengals,24,SOLD,thegvaultcards
+New York Jets,25,SOLD,rarehitscards
+p3,27,SOLD,rarehitscards
+Indianapolis Colts,16,SOLD,rarehitscards
+Arizona Cardinals,19,SOLD,rarehitscards
+Baltimore Ravens,18,SOLD,rarehitscards
+Cleveland Browns,17,SOLD,rarehitscards
+Atlanta Falcons,16,SOLD,rarehitscards
+Carolina Panthers,1,SOLD,timmylandis1992
+Miami Dolphins,15,SOLD,paul623
+New England Patriots,15,SOLD,pdxripper
+Houston Texans,15,SOLD,jacemiel
