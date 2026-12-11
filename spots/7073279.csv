@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,219,OPEN,
-Atlanta Falcons,79,OPEN,
-Baltimore Ravens,89,OPEN,
-Carolina Panthers,94,OPEN,
-Chicago Bears,199,OPEN,
-Cincinnati Bengals,129,OPEN,
-Cleveland Browns,129,OPEN,
-Dallas Cowboys,129,OPEN,
-Denver Broncos,139,OPEN,
+Arizona Cardinals,199,OPEN,
+Atlanta Falcons,71,OPEN,
+Baltimore Ravens,79,OPEN,
+Buffalo Bills,160.65,SOLD,jbtradcards
+Carolina Panthers,84,OPEN,
+Chicago Bears,179,OPEN,
+Cincinnati Bengals,98.6,SOLD,deusmaximus
+Cleveland Browns,116,OPEN,
+Dallas Cowboys,116,OPEN,
+Denver Broncos,125,OPEN,
 Detroit Lions,92.65,SOLD,jz_1984
-Green Bay Packers,84,OPEN,
+Green Bay Packers,75,OPEN,
 Houston Texans,57,SOLD,demaeder
 Indianapolis Colts,62.9,SOLD,jz_1984
-Jacksonville Jaguars,94,OPEN,
+Jacksonville Jaguars,84,OPEN,
 Kansas City Chiefs,234.9,SOLD,pxxxz4008
-Las Vegas Raiders,359,OPEN,
-Los Angeles Chargers,84,OPEN,
-Miami Dolphins,84,OPEN,
-Minnesota Vikings,84,OPEN,
-New England Patriots,259,OPEN,
-New Orleans Saints,119,OPEN,
-New York Giants,159,OPEN,
-New York Jets,119,OPEN,
-Philadelphia Eagles,119,OPEN,
-San Francisco 49ers,149,OPEN,
-Seattle Seahawks,149,OPEN,
-Tampa Bay Buccaneers,159,OPEN,
-Tennessee Titans,149,OPEN,
-Washington Commanders,119,OPEN,
-Buffalo Bills,160.65,SOLD,jbtradcards
+Las Vegas Raiders,271.15,SOLD,deusmaximus
+Los Angeles Chargers,75,OPEN,
 Los Angeles Rams,207.4,SOLD,jbtradcards
+Miami Dolphins,75,OPEN,
+Minnesota Vikings,75,OPEN,
+New England Patriots,259,OPEN,
+New Orleans Saints,107,OPEN,
+New York Giants,144,OPEN,
+New York Jets,119,OPEN,
+Philadelphia Eagles,107,OPEN,
 Pittsburgh Steelers,96.9,SOLD,jbtradcards
+San Francisco 49ers,134,OPEN,
+Seattle Seahawks,134,OPEN,
+Tampa Bay Buccaneers,159,OPEN,
+Tennessee Titans,134,OPEN,
+Washington Commanders,107,OPEN,

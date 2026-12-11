@@ -1,6 +1,6 @@
 spot,price,state,buyer
-SEC,5,OPEN,
-ACC,5,OPEN,
-BIG 10,5,OPEN,
-ND ,5,OPEN,
-BIG 12,5,OPEN,
+SEC,13,SOLD,bigt3x913
+ACC,16,SOLD,shecov
+BIG 10,12,SOLD,big_brick_613
+ND ,15,SOLD,shecov
+BIG 12,8,SOLD,hawaiiancivic98

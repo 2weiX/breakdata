@@ -14,6 +14,7 @@ spot,price,state,buyer
 #13,808,SOLD,tunaboyz415
 #14,810,SOLD,nerses_t
 #15,810,SOLD,jhall888
+#16,849,SOLD,gavintux
 #17,900,SOLD,nerses_t
 #18,887,SOLD,tunaboyz415
 #19,950,SOLD,nerses_t
@@ -47,7 +48,7 @@ spot,price,state,buyer
 #47,78,SOLD,brownkyl8
 #48,24,SOLD,nynick716
 #49,38,SOLD,nynick716
-#50,36,SOLD,brettsch44
+#50,36,SOLD,shaqtothefuture
 #51,24,SOLD,robdog_97
 #52,23,SOLD,scottwilk23
 #53,27,SOLD,smilingsportscards
@@ -55,4 +56,3 @@ spot,price,state,buyer
 #55,33,SOLD,shortdog21
 #56,30,SOLD,davidbell78235
 #57,1,OPEN,
-#16,849,SOLD,gavintux

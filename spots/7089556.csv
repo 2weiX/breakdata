@@ -1,33 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Miami Dolphins,10,SOLD,thomasand1913
+Chicago Bears,10,SOLD,thomasand1913
+Houston Texans,11,SOLD,thomasand1913
+New York Giants,9,SOLD,grannay
+Pittsburgh Steelers,9,SOLD,cardlockerllc
+Kansas City Chiefs,7,SOLD,thomasand1913
+Detroit Lions,9,SOLD,cardlockerllc
+Tennessee Titans,9,SOLD,thomasand1913
+San Francisco 49ers,9,SOLD,grannay
+Carolina Panthers,9,SOLD,cardlockerllc
+Green Bay Packers,8,SOLD,grannay
+Indianapolis Colts,3,SOLD,chriswantscards
+Philadelphia Eagles,8,SOLD,rredkingdom2
+New York Jets,8,SOLD,rredkingdom2
+Los Angeles Rams,11,SOLD,thomasand1913
+Cincinnati Bengals,6,SOLD,chriswantscards
+Minnesota Vikings,10,SOLD,rredkingdom2
+New England Patriots,11,SOLD,rredkingdom2
+New Orleans Saints,10,SOLD,retarmy2007
+Seattle Seahawks,8,SOLD,retarmy2007
+Baltimore Ravens,8,SOLD,retarmy2007
+Washington Commanders,8,SOLD,cardlockerllc
+Los Angeles Chargers,1,SOLD,rredkingdom2
+Las Vegas Raiders,10,SOLD,cardlockerllc
+Tampa Bay Buccaneers,7,SOLD,nearyan
+Atlanta Falcons,16,SOLD,nearyan
+Arizona Cardinals,13,SOLD,nearyan
+Buffalo Bills,12,SOLD,broho1616
+Cleveland Browns,13,SOLD,crazycardcollection
+Denver Broncos,20,SOLD,broho1616
+Dallas Cowboys,14,SOLD,crazycardcollection
+Jacksonville Jaguars,1,SOLD,crazycardcollection
+SEC,24,SOLD,crazycardcollection
+BIG10,27,SOLD,topsportscardbuyer
+INDEPENDENT,24,SOLD,topsportscardbuyer
+BIG12,15,SOLD,crazycardcollection
+ACC,20,SOLD,crazycardcollection

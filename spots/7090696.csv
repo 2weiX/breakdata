@@ -1,33 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals*,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens*,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers*,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals*,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos*,,OPEN,
-Detroit Lions*,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs*,,OPEN,
-Las Vegas Raiders*,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings*,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants*,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers*,,OPEN,
-Tennessee Titans*,,OPEN,
-Washington Commanders,,OPEN,
+Indianapolis Colts,5,SOLD,camcav
+Houston Texans,4,SOLD,camcav
+Denver Broncos*,6,SOLD,tonytbone317
+Los Angeles Chargers,3,SOLD,jdeegz
+Tennessee Titans*,6,SOLD,jdeegz
+Cincinnati Bengals*,5,SOLD,jakej1987
+Cleveland Browns,6,SOLD,jwil1979
+New Orleans Saints,6,SOLD,jwil1979
+Miami Dolphins,7,SOLD,jwil1979
+Kansas City Chiefs*,8,SOLD,jwil1979
+Chicago Bears,6,SOLD,jwil1979
+Minnesota Vikings*,10,SOLD,camcav
+Pittsburgh Steelers,8,SOLD,cbledz
+Philadelphia Eagles,8,SOLD,cbledz
+Seattle Seahawks,6,SOLD,jwil1979
+Tampa Bay Buccaneers*,7,SOLD,jwil1979
+Las Vegas Raiders,7,SOLD,jwil1979
+Los Angeles Rams,7,SOLD,dave6772
+Arizona Cardinals*,7,SOLD,dave6772
+Detroit Lions*,6,SOLD,jwil1979
+Washington Commanders,6,SOLD,kyle_is_wild
+Baltimore Ravens*,9,SOLD,kyle_is_wild
+"Green Bay Packers, Jacksonville Jaguars",14,SOLD,kyle_is_wild
+#24,1,SOLD,jdeegz
+"Buffalo Bills, New York Giants*",11,SOLD,kyle_is_wild
+"Carolina Panthers, San Francisco 49ers",2,SOLD,micahcollects
+"Dallas Cowboys, New England Patriots",10,SOLD,fjventures24
+"Atlanta Falcons, New York Jets",1,SOLD,vernoneva

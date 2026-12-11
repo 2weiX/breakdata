@@ -1,31 +1,22 @@
 spot,price,state,buyer
-Buffalo Bills,115,OPEN,
-Kansas City Chiefs,120,OPEN,
-Los Angeles Rams,99,OPEN,
-Dallas Cowboys,100,OPEN,
-New England Patriots,120,OPEN,
+Buffalo Bills,78,SOLD,smitman74
+Kansas City Chiefs,85,SOLD,yondobreaks
+Los Angeles Rams,69.3,SOLD,chipinitatu
 Tennessee Titans,72,SOLD,wconley614
-New Orleans Saints,95,OPEN,
-Seattle Seahawks,90,OPEN,
-Arizona Cardinals,85,OPEN,
+Seattle Seahawks,50,SOLD,tylers2134
 New York Giants,60,SOLD,rmink845
-Philadelphia Eagles,75,OPEN,
-Baltimore Ravens,75,OPEN,
-Minnesota Vikings ,75,OPEN,
+Baltimore Ravens,35,SOLD,smiley2189
 San Francisco 49ers,65,SOLD,snyrob
-Green Bay Packers,60,OPEN,
-Detroit Lions,60,OPEN,
-Washington Commanders,60,OPEN,
 Cleveland Browns,39,SOLD,paloozas
-Denver Broncos,50,OPEN,
+Denver Broncos,35,SOLD,chipinitatu
 Pittsburgh Steelers,25,SOLD,chadillac558
 New York Jets,28,SOLD,monsterhitsclub
-Carolina Panthers,40,OPEN,
-Houston Texans,40,OPEN,
-Indianapolis Colts,35,OPEN,
-Los Angeles Chargers,35,OPEN,
-Miami Dolphins,30,OPEN,
+Miami Dolphins,18,SOLD,chipinitatu
 Jacksonville Jaguars,20,SOLD,crazygs
-Atlanta Falcons,25,OPEN,
-Cincinnati Bengals,85,OPEN,
+Cincinnati Bengals,60,SOLD,smiley2189
 Bears + Buccaneers,95,SOLD,wildturkey008
+Panthers + Chargers,50,SOLD,xxcliffordxx
+Saints + Falcons,95,SOLD,smitman74
+Eagles + Commanders,50,SOLD,hellzzzbellzzz
+Lions + Vikings + Colts,50,SOLD,tylers2134
+Dallas + Patriots + Cardinals + Packers + Texans,200,SOLD,yondobreaks
