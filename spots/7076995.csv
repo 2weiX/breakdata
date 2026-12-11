@@ -1,0 +1,14 @@
+spot,price,state,buyer
+Buffalo Bills,8,SOLD,brynobarz
+Cincinnati Bengals,8,SOLD,lafmike
+"Dallas Cowboys, Denver Broncos, Tampa Bay Buccaneers",28,SOLD,lafmike
+Seattle Seahawks,8,SOLD,brynobarz
+"Detroit Lions, New England Patriots",17,SOLD,borgie86
+"Arizona Cardinals, Baltimore Ravens",8,SOLD,borgie86
+Chicago Bears,11,SOLD,brynobarz
+"Cleveland Browns, Indianapolis Colts, Philadelphia Eagles",28,SOLD,queesh44
+FWEE,8,SOLD,houser95
+"Las Vegas Raiders, Los Angeles Rams, Pittsburgh Steelers",28,SOLD,queesh44
+Miami Dolphins,8,SOLD,houser95
+"Jacksonville Jaguars, Washington Commanders",17,SOLD,borgie86
+#13,1,OPEN,

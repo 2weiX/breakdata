@@ -1,12 +1,12 @@
 spot,price,state,buyer
-Arizona Cardinals,15,OPEN,
+Arizona Cardinals,10,SOLD,whiskywings
 Atlanta Falcons,2,SOLD,simms_saints
 Baltimore Ravens,3,SOLD,sionwil25040
-Buffalo Bills,10,OPEN,
+Buffalo Bills,6,SOLD,samirg123
 Carolina Panthers,2,SOLD,whiskywings
 Chicago Bears,8,SOLD,em23x5
 Cincinnati Bengals,3,SOLD,sionwil25040
-Cleveland Browns,10,OPEN,
+Cleveland Browns,10,SOLD,smudger130cards
 Dallas Cowboys,8,SOLD,cardrushbyjosh
 Denver Broncos,3,SOLD,sionwil25040
 Detroit Lions,4,SOLD,em23x5
@@ -20,14 +20,14 @@ Los Angeles Chargers,1,SOLD,simms_saints
 Los Angeles Rams,6,SOLD,em23x5
 Miami Dolphins,3,SOLD,em23x5
 Minnesota Vikings,1,SOLD,em23x5
-New England Patriots,8,OPEN,
+New England Patriots,3,SOLD,cardrushbyjosh
 New Orleans Saints,5,SOLD,simms_saints
-New York Giants,9,OPEN,
-New York Jets,9,OPEN,
+New York Giants,9,SOLD,smudger130cards
+New York Jets,4,SOLD,sams36421
 Philadelphia Eagles,3,SOLD,sionwil25040
-Pittsburgh Steelers,6,OPEN,
+Pittsburgh Steelers,2,SOLD,whiskywings
 San Francisco 49ers,6.7,SOLD,anotherjamess
 Seattle Seahawks,3,SOLD,sionwil25040
-Tampa Bay Buccaneers,7,OPEN,
-Tennessee Titans,9,OPEN,
-Washington Commanders,8,OPEN,
+Tampa Bay Buccaneers,3,SOLD,simms_saints
+Tennessee Titans,5,SOLD,samirg123
+Washington Commanders,3,SOLD,sionwil25040

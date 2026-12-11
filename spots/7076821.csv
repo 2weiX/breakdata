@@ -1,0 +1,26 @@
+spot,price,state,buyer
+Buffalo Bills,6,SOLD,carbscards773
+#2,6,SOLD,carbscards773
+Carolina Panthers,13,SOLD,tedste
+Seattle Seahawks,9,SOLD,half_toe
+Philadelphia Eagles,6,SOLD,half_toe
+Jacksonville Jaguars,5,SOLD,bruins1997
+Cincinnati Bengals,5,SOLD,bruins1997
+#9,7,SOLD,bruins1997
+SELECT BLASTER,8,SOLD,half_toe
+Denver Broncos,6,SOLD,half_toe
+PRISM BLASTER PACK,4,SOLD,half_toe
+#14,5,SOLD,half_toe
+Chicago Bears,3,SOLD,bruins1997
+Kansas City Chiefs,5,SOLD,bruins1997
+New England Patriots,3,SOLD,kwicks75
+Minnesota Vikings,3,SOLD,half_toe
+Los Angeles Chargers,5,SOLD,kwicks75
+PRISM BLASTER PACK,3,SOLD,bruins1997
+Dallas Cowboys,3,SOLD,kwicks75
+Arizona Cardinals,3,SOLD,kwicks75
+SELECT BLASTER,8,SOLD,carbscards773
+PRISM BLASTER PACK,8,SOLD,carbscards773
+#25,8,SOLD,half_toe
+New York Giants,10,SOLD,carbscards773
+#27,1,OPEN,

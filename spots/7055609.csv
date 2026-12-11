@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,1,OPEN,
-Atlanta Falcons,1,OPEN,
-Baltimore Ravens,1,OPEN,
-Buffalo Bills,1,OPEN,
-Carolina Panthers,1,OPEN,
-Chicago Bears,1,OPEN,
-Cincinnati Bengals,1,OPEN,
-Cleveland Browns,1,OPEN,
-Dallas Cowboys,1,OPEN,
-Denver Broncos,1,OPEN,
-Detroit Lions,1,OPEN,
+Arizona Cardinals,1,SOLD,jf21000
+Atlanta Falcons,2,SOLD,7eventv
+Baltimore Ravens,5,SOLD,jf21000
+Buffalo Bills,7,SOLD,schuetzim79
+Carolina Panthers,3,SOLD,miguellissabon
+Chicago Bears,4,SOLD,bjwormuth
+Cincinnati Bengals,9,SOLD,jobar77
+Cleveland Browns,3,SOLD,dirkkie
+Dallas Cowboys,9,SOLD,vinylmazzias
+Denver Broncos,3,SOLD,schuetzim79
+Detroit Lions,11,SOLD,jobar77
 Green Bay Packers,1,OPEN,
-Houston Texans,1,OPEN,
-Indianapolis Colts,1,OPEN,
+Houston Texans,4,SOLD,miguellissabon
+Indianapolis Colts,3,SOLD,vinylmazzias
 Jacksonville Jaguars,1,OPEN,
-Kansas City Chiefs,1,OPEN,
-Las Vegas Raiders,1,OPEN,
-Los Angeles Chargers,1,OPEN,
-Los Angeles Rams,1,OPEN,
-Miami Dolphins,1,OPEN,
+Kansas City Chiefs,9,SOLD,jobar77
+Las Vegas Raiders,6,SOLD,jf21000
+Los Angeles Chargers,4,SOLD,ecki91
+Los Angeles Rams,7,SOLD,dirkkie
+Miami Dolphins,5,SOLD,enragefrandi
 Minnesota Vikings,1,OPEN,
-New England Patriots,1,OPEN,
-New Orleans Saints,1,OPEN,
-New York Giants,1,OPEN,
-New York Jets,1,OPEN,
-Philadelphia Eagles,1,OPEN,
-Pittsburgh Steelers,1,OPEN,
+New England Patriots,9,SOLD,miguellissabon
+New Orleans Saints,5,SOLD,fabian_93
+New York Giants,5,SOLD,tomek2407
+New York Jets,5,SOLD,lotaris
+Philadelphia Eagles,10,SOLD,tomek2407
+Pittsburgh Steelers,2,SOLD,7eventv
 San Francisco 49ers,1,OPEN,
-Seattle Seahawks,1,OPEN,
-Tampa Bay Buccaneers,1,OPEN,
-Tennessee Titans,1,OPEN,
-Washington Commanders,1,OPEN,
+Seattle Seahawks,1,SOLD,rglt28
+Tampa Bay Buccaneers,13,SOLD,hellnano
+Tennessee Titans,2,SOLD,brayce90
+Washington Commanders,3,SOLD,jaekelinho

@@ -1,0 +1,27 @@
+spot,price,state,buyer
+Kansas City Chiefs,6,SOLD,burntripz
+adams SP,5,SOLD,burntripz
+Cincinnati Bengals,8,SOLD,burntripz
+Denver Broncos,5,SOLD,burntripz
+Baltimore Ravens,3,SOLD,jfkradio
+Las Vegas Raiders,4,SOLD,jfkradio
+Buffalo Bills,6,SOLD,civiccisco
+New Orleans Saints,8,SOLD,ad061
+Cleveland Browns,8,SOLD,ad061
+Philadelphia Eagles,5,SOLD,civiccisco
+Tampa Bay Buccaneers,5,SOLD,civiccisco
+New England Patriots,5,SOLD,civiccisco
+Green Bay Packers,5,SOLD,civiccisco
+Dallas Cowboys,5,SOLD,jfkradio
+San Francisco 49ers,5,SOLD,burntripz
+Houston Texans,5,SOLD,civiccisco
+"Atlanta Falcons, Los Angeles Rams",10,SOLD,burntripz
+"Arizona Cardinals, New York Jets",12,SOLD,civiccisco
+"Jacksonville Jaguars, Seattle Seahawks",12,SOLD,ad061
+"Chicago Bears, Pittsburgh Steelers",17,SOLD,ad061
+Indianapolis Colts,6,SOLD,civiccisco
+Los Angeles Chargers,5,SOLD,geoffreypac
+Miami Dolphins,4,SOLD,civiccisco
+Carolina Panthers,5,SOLD,civiccisco
+Tennessee Titans,4,SOLD,geoffreypac
+#26,1,OPEN,
