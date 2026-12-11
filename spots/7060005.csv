@@ -1,56 +1,50 @@
 spot,price,state,buyer
-Alabama Crimson Tide (AP #13),79,OPEN,
-Arizona State Sun Devils (NR),44,OPEN,
 Arkansas Razorbacks (NR),30,SOLD,bfino1973
-Auburn Tigers (AP #23),24,OPEN,
-Baylor Bears (NR),44,OPEN,
-Boise State Broncos (AP #21),34,OPEN,
-Boston College Eagles (NR),29,OPEN,
-BYU Cougars (AP #10),199,OPEN,
-California Golden Bears (NR),139,OPEN,
 Clemson Tigers (NR) + iLIINOIS + KANSAS + KANSAS STATE,100,SOLD,bfino1973
-Florida Gators (AP #18),219,OPEN,
-Florida State Seminoles (NR),35,OPEN,
-Georgia Bulldogs (AP #1),74,OPEN,
-Houston Cougars (AP #16),29,OPEN,
-Indiana Hoosiers (AP #8),129,OPEN,
-Kentucky Wildcats (NR),44,OPEN,
-Louisville Cardinals (NR),34,OPEN,
-LSU Tigers (NR),189,OPEN,
-Miami Hurricanes (AP #6),319,OPEN,
-Michigan Wolverines (NR),299,OPEN,
-Michigan State Spartans (NR),25,OPEN,
-Mississippi State Bulldogs (NR),195,OPEN,
-Missouri Tigers (NR),35,OPEN,
-Navy Midshipmen (NR),30,OPEN,
-Nebraska Cornhuskers (NR),79,OPEN,
 Northwestern Wildcats (NR) + MARYLAND + TEXAS TECH,90,SOLD,bfino1973
-Notre Dame Fighting Irish (AP #3),329,OPEN,
-Ohio State Buckeyes (AP #22),99,OPEN,
-Oklahoma Sooners (AP #17),115,OPEN,
 Oklahoma State Cowboys (NR),269.1,SOLD,mazdawg
-Ole Miss Rebels (AP #24),65,OPEN,
-Oregon Ducks (AP #20),79,OPEN,
-Pittsburgh Panthers (NR),59,OPEN,
-Purdue Boilermakers (NR),25,OPEN,
-Rutgers Scarlet Knights (NR),45,OPEN,
-San Diego State Aztecs (NR),24,OPEN,
-SMU Mustangs (NR),25,OPEN,
 South Carolina Gamecocks (NR),87.2,SOLD,willbla32241
-Stanford Cardinal (NR),19,OPEN,
-TCU Horned Frogs (NR),24,OPEN,
-Tennessee Volunteers (AP #7),69,OPEN,
-Texas Longhorns (AP #5),399,OPEN,
-Texas A&M Aggies (NR),119,OPEN,
-UCLA Bruins (AP #15),29,OPEN,
-USC Trojans (AP #12),169,OPEN,
-Utah Utes (AP #2),35,OPEN,
-Vanderbilt Commodores (NR),39,OPEN,
-Wake Forest Demon Deacons (AP #4),49,OPEN,
-Washington Huskies (AP #19),84,OPEN,
-West Virginia Mountaineers (NR),39,OPEN,
-Wisconsin Badgers (NR),25,OPEN,
-All Other ACC,69,OPEN,
-All Other Big Ten (includes Iowa AP #11),35,OPEN,
-All Other Big 12 (includes Arizona AP #14),79,OPEN,
-All Other Group of Six (includes New Mexico AP #25),149,OPEN,
+Alabama Crimson Tide (AP #13),49,SOLD,stgrag
+Arizona State Sun Devils (NR) + WISCONSIN,45,SOLD,brandonbor13631
+Auburn Tigers (AP #23),18,SOLD,brandonbor13631
+Baylor Bears (NR),31,SOLD,tate_tha
+Boise State Broncos (AP #21),28,SOLD,brandonbor13631
+Boston College Eagles (NR),19,SOLD,mazdawg
+BYU Cougars (AP #10),139,SOLD,tjmack503
+California Golden Bears (NR),111.2,SOLD,bgscd
+Florida Gators (AP #18),100,SOLD,tjmack503
+Florida State Seminoles (NR),24,SOLD,brodybur52059
+Georgia Bulldogs (AP #1),40,SOLD,va_wildman
+Houston Cougars (AP #16),18,SOLD,brandonbor13631
+Indiana Hoosiers (AP #8),101,SOLD,stgrag
+Kentucky Wildcats (NR),35.2,SOLD,brushgoblin
+Louisville Cardinals (NR),17,SOLD,robertnich61
+LSU Tigers (NR),125,SOLD,mazdawg
+Miami Hurricanes (AP #6),250,SOLD,handcuffs
+Michigan Wolverines (NR) + Ohio State,300,SOLD,tjmack503
+Michigan State Spartans (NR),15,SOLD,tjmack503
+Mississippi State Bulldogs (NR),137,SOLD,stgrag
+Missouri Tigers (NR),17,SOLD,mlocher02
+Navy Midshipmen (NR),21,SOLD,bgscd
+Nebraska Cornhuskers (NR),65,SOLD,stgrag
+Notre Dame Fighting Irish (AP #3),135,SOLD,brandonbor13631
+Oregon Ducks (AP #20),65,SOLD,tjmack503
+Pittsburgh Panthers (NR),45,SOLD,minty421
+Purdue Boilermakers (NR),15,SOLD,robertnich61
+San Diego State Aztecs (NR),24,SOLD,bgscd
+SMU Mustangs (NR),17,SOLD,bgscd
+Stanford Cardinal (NR),15,SOLD,brandonbor13631
+TCU Horned Frogs (NR),15,SOLD,robertnich61
+Tennessee Volunteers (AP #7),49,SOLD,mazdawg
+Texas Longhorns (AP #5),250,SOLD,tjmack503
+Texas A&M Aggies (NR),65,SOLD,tjmack503
+UCLA Bruins (AP #15),21,SOLD,stgrag
+USC Trojans (AP #12),140,SOLD,robertnich61
+Utah Utes (AP #2),25,SOLD,2esea
+Vanderbilt Commodores (NR) + west virginia + rutgers,61.5,SOLD,brandonbor13631
+Wake Forest Demon Deacons (AP #4),35,SOLD,2esea
+All Other ACC,96,SOLD,brandonbor13631
+All Other Big Ten (includes Iowa AP #11),28,SOLD,scottyd830
+All Other Big 12 (includes Arizona AP #14),100,SOLD,brandonbor13631
+All Other Group of Six (includes New Mexico AP #25),100,SOLD,brandonbor13631
+OLE MISS ,50,SOLD,brandonbor13631

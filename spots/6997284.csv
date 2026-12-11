@@ -6,14 +6,12 @@ spot,price,state,buyer
 "B Others: Baylor Hayes, Benjamin Brahmer, Bill Davis, Brad Jackson, Brandon Tullis, Brett Eskildsen, Broc Lowry, Bryson Donelson, Bryson Washington",15,SOLD,hookem83
 "Baylor: Gavin Freeman, Robert Griffin III, Caden Knighten, Mascot Card",12,SOLD,4boyscards
 "Boise State: Sire Gaines, Juelz Goff, Dylan Riley",9,SOLD,hookem83
-"BYU: Bear Bachmeier, Tiger Bachmeier, Steve Young",55,OPEN,
 "C Others: Caden High, Carlos Del Rio-Wilson, Cataurus Hicks, Colton Joseph, Cyncir Bowers",1,SOLD,hookem83
 "California: Jaron-Keawe Sagapolutele, Chase Hendricks, Adam Mohammed",30,OPEN,
 "D Others: Danny Scudero, DJ Vonnahme, Duane Thomas Jr., Dylan Wade",10,OPEN,
 "E+F+G Others: Eric Winters, Ethan Hapmpton, Fame Ijeboi, Garrett Oakley",10,OPEN,
 "Florida: Aaron Philo, Emmitt Smith, Tim Tebow, Danny Wuerffel, London Montgomery, TJ Abrams, Erin Andrews, Ben Hill Griffin Stadium The Swamp",75,OPEN,
 "Georgia: Landon Humphreys, Lawson Luckie, Chauncey Bowens, Dwight Phillips Jr., Isiah Canlon",25,SOLD,evanbav
-"Illinois: Katin Houser, Aidan Laughery, Ca'Lil Valentine, Collin Dixon, Jayshon Platt",25,OPEN,
 "Indiana: Turbo Richard, Josh Hoover, Nick Marsh, Khobie Martin, Tyrique Tucker, Mascot Card",20,SOLD,tsweitzer
 "J Others: J Turner, J Layne, J Barnes, J Craig, J Thomas, J Merklinger, J Smith, J Tibbs, J Scott, J Raynor, JC French IV, J Middlebrook, J Cobb, Joe Jackson, Jordan Gant, Jordan Napier, Jordan Shipp, Joseph Williams",45,OPEN,
 "K+L+Y Others: Kaelan Chudzinski, Kendrick Raphael, Lucky Sutton, Lunch Winfield, Yamir Knight, Yannick Smith, KK Smith",15,OPEN,
@@ -29,7 +27,6 @@ Kentucky: Kenny Minchey,10,SOLD,esouthatx
 "Michigan: Tom Brady, Desmond Howard, Charles Woodson, Bryce Underwood, Bryson Kuzdzal, JJ Buchanan, John Henry Daley, Michigan Stadium",90,OPEN,
 "Mississippi State: Fluff Bothwell, Kamario Taylor",90,OPEN,
 "Missouri: Jamal Roberts, Brett Norfleet, Caleb Goodie",16,SOLD,masonnich03
-"N+P+Q: Nick Minicucci, Peter Warrick, Que'Sean Brown",10,OPEN,
 "Nebraska: Anthony Colandrea, Mike Rozier, Daniel Kaelin, Kwazi Gilmer, Mascot Card",25,SOLD,keepelevated
 "Northwestern: Caleb Komolafe, Griffin Wilde, Joseph Himon II, Mike Greenberg",15,OPEN,
 "Notre Dame: CJ Carr, Brady Quinn, Joe Montana, Tim Brown, Aneyas Williams, Anthonie Knapp, Leonard Moore, Nolan James Jr., Notre Dame Stadium",156,SOLD,biggiecardshop
@@ -39,7 +36,6 @@ Kentucky: Kenny Minchey,10,SOLD,esouthatx
 "Ole Miss: Kewan Lacy, Eli Manning",35,OPEN,
 "Oregon: Dante Moore, Jamari Johnson, Aaron Flowers, Teitum Tuioti, Jeremiah McClellan",35,SOLD,esouthatx
 "R Others: Re'Shaun Sanford II, Rodney Fields Jr., Ryan Browne, Rodney Tisdale Jr. ",17,OPEN,
-"Rutgers: Dylan Lonergan, KJ Duff, Antwan Raymond, AJ Surace",25,OPEN,
 "South Carolina: LaNorris Sellers, Sterling Sharpe, Matt Fuller, Vicari Swain",40,SOLD,ddavis41
 "T+V Others: T.J. Moore, Tae Meadows, Tre Spivey, Victor Snow",15,OPEN,
 "Texas A&M: Johnny Manziel, Marcel Reed, Ashton Bethe-Roman, Jamarion Morrow, Jerome Myles, Kyle Field (Stadium)",20,SOLD,masonnich03
@@ -56,4 +52,8 @@ Firebaugh High School (Josh Allen),16,SOLD,magnolia_breakz
 "Wake Forest: Gio Lopez, Carlos Hernandez, Ty Clark III, Mascot Card",39,SOLD,grizzzzzzzzle
 "Tennessee: Braylon Staley, Peyton Manning, Ethan Davis, Javin Gordon, Neyland Stadium ",30,SOLD,lockebreakers
 "S Others: Sammy Brown, Samuel Harris",10,OPEN,
-"Texas: Arch Manning, Cam Coleman, Ricky Williams, Vince Young, Earl Campbell, Emmett Mosley V, Graceson Littleton, H Smothers, R Niblett, J Simon",165,OPEN,
+"BYU: Bear Bachmeier, Tiger Bachmeier, Steve Young",32,SOLD,drunkenhorn
+"Illinois: Katin Houser, Aidan Laughery, Ca'Lil Valentine, Collin Dixon, Jayshon Platt",15,SOLD,masonnich03
+"N+P+Q: Nick Minicucci, Que'Sean Brown",10,OPEN,
+"Rutgers: Dylan Lonergan, KJ Duff, Antwan Raymond, AJ Surace",16,SOLD,masonnich03
+"Texas: Arch Manning, Cam Coleman, Ricky Williams, Vince Young, Earl Campbell, Emmett Mosley V, Graceson Littleton, H Smothers, R Niblett, J Simon",110,SOLD,drunkenhorn

@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Chicago Bears,160,SOLD,vegasmann
+San Francisco 49ers,160,SOLD,vegasmann
+Cincinnati Bengals,170,SOLD,vegasmann
+Denver Broncos,150,SOLD,vegasmann
+Cleveland Browns,175,SOLD,ryantaca
+T1,165,SOLD,ryantaca
+Pittsburgh Steelers,150,SOLD,vegasmann
+New York Giants,165,SOLD,latkyle22044
+T2,160,SOLD,vegasmann
+T3,160,SOLD,latkyle22044
+New England Patriots,160,SOLD,vegasmann
+Los Angeles Chargers,155,SOLD,latkyle22044
+T4,155,SOLD,ryantaca
+Philadelphia Eagles,150,SOLD,vegasmann
+Green Bay Packers,150,SOLD,rocking_rolling_and_wutnot
+T5,105,SOLD,valudealz
+Tampa Bay Buccaneers,130,SOLD,valudealz
+MISC,150,SOLD,valudealz
+Los Angeles Rams,135,SOLD,valudealz
+Detroit Lions,81,SOLD,valudealz
+Minnesota Vikings,125,SOLD,latkyle22044
+Kansas City Chiefs,130,SOLD,ryantaca
+T6,94,SOLD,valudealz
+Jacksonville Jaguars,91,SOLD,valudealz
+T7,81,SOLD,chopcollects
+Miami Dolphins,94,SOLD,cardinal1cards
+Buffalo Bills,91,SOLD,latkyle22044
+Houston Texans,91,SOLD,cortsch
+Dallas Cowboys,89,SOLD,valudealz
+Seattle Seahawks,26,SOLD,chopcollects
+Las Vegas Raiders,39,SOLD,cardinal1cards
+Atlanta Falcons,35,SOLD,joeman_01
+Baltimore Ravens,34,SOLD,joeman_01
+Washington Commanders,32,SOLD,cortsch
+Carolina Panthers,29,SOLD,cortsch
+Tennessee Titans,31,SOLD,toolz33
+Indianapolis Colts,24,SOLD,saltymikecards
+New York Jets,27,SOLD,saltymikecards
+Arizona Cardinals,12,SOLD,saltymikecards
+New Orleans Saints,26,SOLD,thehammer99

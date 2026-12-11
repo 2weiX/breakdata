@@ -1,31 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,35,OPEN,
 Atlanta Falcons,5,SOLD,jeffzin
-Baltimore Ravens,15,OPEN,
-Buffalo Bills,25,OPEN,
-Carolina Panthers,10,OPEN,
 Chicago Bears,20,SOLD,jeffzin
 Cleveland Browns,15,SOLD,ptamike
-Dallas Cowboys,15,OPEN,
-Denver Broncos,15,OPEN,
-Detroit Lions,20,OPEN,
-Green Bay Packers,10,OPEN,
 Houston Texans,5,SOLD,jeffzin
-Indianapolis Colts,10,OPEN,
 "Chiefs, Jaguars, Bengals",45,SOLD,kcjmack
-Las Vegas Raiders,55,OPEN,
 Los Angeles Chargers,5,SOLD,jeffzin
-Los Angeles Rams,30,OPEN,
 Miami Dolphins,0,SOLD,jeffzin
 Minnesota Vikings,7,SOLD,evensen2001
-New England Patriots,35,OPEN,
-New Orleans Saints,20,OPEN,
-New York Giants,20,OPEN,
-New York Jets,15,OPEN,
-Philadelphia Eagles,20,OPEN,
-Pittsburgh Steelers,15,OPEN,
 San Francisco 49ers,20,SOLD,svmartinez408
-Seattle Seahawks,20,OPEN,
-Tampa Bay Buccaneers,20,OPEN,
-Tennessee Titans,20,OPEN,
 Washington Commanders,10,SOLD,daskins02
+Arizona Cardinals,12,SOLD,tvermote
+Baltimore Ravens,8,SOLD,ryanhen464646
+Buffalo Bills,13,SOLD,jeffzin
+Carolina Panthers,5,SOLD,ryanhen464646
+Dallas Cowboys,8,SOLD,ryanhen464646
+Denver Broncos,8,SOLD,ryanhen464646
+"Packers, Lions, Rams, Titans",35,SOLD,tvermote
+Indianapolis Colts,5,SOLD,ryanhen464646
+Las Vegas Raiders,22,SOLD,ryanhen464646
+New England Patriots,17,SOLD,ryanhen464646
+New Orleans Saints,10,SOLD,ryanhen464646
+New York Giants,10,SOLD,wilbur06648
+New York Jets,8,SOLD,ryanhen464646
+Eagles & Seahawks,10,SOLD,kcjmack
+Steelers & Buccaneers,15,SOLD,ryanhen464646

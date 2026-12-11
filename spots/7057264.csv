@@ -1,82 +1,74 @@
 spot,price,state,buyer
-Alabama,49,OPEN,
-Boston College,8,OPEN,
-Duke,8,OPEN,
-Louisville,8,OPEN,
-NC State,9,OPEN,
-SMU,18,OPEN,
 Syracuse,13,SOLD,waynehags91
 UNC ,13,SOLD,waynehags91
 Virginia,5,SOLD,waynehags91
 Wake Forest,31.2,SOLD,blawke
-Arizona,8,OPEN,
-Baylor,18,OPEN,
 Colorado,7,SOLD,hobottnews
 Houston,9.6,SOLD,blawke
 Iowa State,13,SOLD,waynehags91
-Akron,6,OPEN,
-Louisiana,19,OPEN,
-New Mexico,8,OPEN,
-UNLV,8,OPEN,
-Western Michigan,8,OPEN,
-Arizona State,39,OPEN,
-Arkansas,25,OPEN,
-Auburn,25,OPEN,
-Cal,75,OPEN,
-Cincinatti,29,OPEN,
 Clemson,20.3,SOLD,shawnstr82558
-Florida,39,OPEN,
-Florida State,19,OPEN,
 Georgia,49,SOLD,andrewlis
-Indiana,95,OPEN,
-Kansas,25,OPEN,
 Kentucky,40,SOLD,slkwilly23
-LSU,35,OPEN,
-Michigan,79,OPEN,
-Michigan State,29,OPEN,
-Missouri,29,OPEN,
 Nebraska,39.2,SOLD,laheike1
-Ohio State,69,OPEN,
 Oklahoma,25,SOLD,livi1321
-Ole Miss,40,OPEN,
-Oregon,59,OPEN,
-Pittsburgh,29,OPEN,
 Rutgers,27.3,SOLD,john_axle_intertube
-South Carolina,65,OPEN,
-Stanford,29,OPEN,
-TCU,25,OPEN,
-Tennessee / Isidore Newman HS,55,OPEN,
-Texas,169,OPEN,
-Texas A&M,55,OPEN,
-Texas Tech,49,OPEN,
-UCF,19,OPEN,
-UConn,18,OPEN,
-USC,69,OPEN,
-Utah,39,OPEN,
-Washington,55,OPEN,
-West Virginia,25,OPEN,
-Wisconsin,25,OPEN,
-Wyoming / Firebaugh HS,39,OPEN,
-Illinois,24,OPEN,
 Iowa,9,SOLD,andrewlis
-Maryland,10,OPEN,
-Minnesota,9,OPEN,
-Northwestern,12,OPEN,
 Penn State,5,SOLD,dennisl4601
-Purdue,14,OPEN,
-UCLA,19,OPEN,
-Boise State,14,OPEN,
 Deleware,17,SOLD,ju1ior
-Fresno State,9,OPEN,
-SDSU,12,OPEN,
 Texas State,20,SOLD,brewercardauctions
 Tulsa,12,SOLD,draigan
-Western Kentucky,19,OPEN,
 Washington State,4,SOLD,blawke
-BYU,129,OPEN,
-Kansas State,19,OPEN,
-Miami,169,OPEN,
-Mississippi State,139,OPEN,
-Notre Dame,159,OPEN,
 Oklahoma State,124,SOLD,waynehags91
-Vanderbilt,49,OPEN,
+Alabama,39.2,SOLD,duckqweefs
+Boston College,6,SOLD,bragaboutdeals
+Duke,4,SOLD,blabbyflip
+NC State,5,SOLD,blabbyflip
+SMU,30,SOLD,slkwilly23
+Arizona,2,SOLD,slkwilly23
+Akron,3,SOLD,blabbyflip
+Louisiana,15,SOLD,va_wildman
+New Mexico,4,SOLD,bragaboutdeals
+UNLV,5,SOLD,thebyrdman
+Western Michigan,6,SOLD,blabbyflip
+Arizona State,20,SOLD,va_wildman
+Arkansas,18,SOLD,cw_farms
+Auburn,16,SOLD,john_axle_intertube
+Cal,55,SOLD,bragaboutdeals
+Cincinatti,15,SOLD,va_wildman
+Florida,25,SOLD,labfam5
+Florida State,10,SOLD,jasontur57554
+Kansas,13,SOLD,itsjt123
+LSU,25,SOLD,va_wildman
+Michigan,60,SOLD,blabbyflip
+Ohio State,48.3,SOLD,squirtle34
+Ole Miss,26,SOLD,dano1292
+Oregon,39,SOLD,jfelker16
+South Carolina,46,SOLD,dilpel
+Stanford,17,SOLD,itsjt123
+TCU,13,SOLD,nicholaslou88696
+Tennessee / Isidore Newman HS,55,SOLD,andrewlis
+Texas,120,SOLD,txkyle
+Texas A&M,38.5,SOLD,squirtle34
+Texas Tech,55,SOLD,nicholaslou88696
+UCF,15,SOLD,bragaboutdeals
+UConn,12,SOLD,dennisl4601
+USC,45,SOLD,jasontur57554
+Washington,38.5,SOLD,thebyrdman
+West Virginia,10,SOLD,bragaboutdeals
+Wisconsin,8,SOLD,keepelevated
+Wyoming / Firebaugh HS,21,SOLD,slkwilly23
+Illinois,9,SOLD,keepelevated
+Maryland,5,SOLD,andrewlis
+Minnesota,1,SOLD,andrewlis
+Purdue,12,SOLD,thebyrdman
+UCLA,17,SOLD,blabbyflip
+Boise State,9,SOLD,andrewlis
+Fresno State,1,SOLD,dano1292
+SDSU,6,SOLD,vintagereno
+BYU,90.3,SOLD,bragaboutdeals
+Kansas State,9,SOLD,keepelevated
+Miami,120,SOLD,czcr_sports_cards
+Notre Dame,120,SOLD,diamondflushaa
+(slkwilly) pitt/mizzou/louisville,45,SOLD,slkwilly23
+"(rsop) miss st, utah",143,SOLD,rsop11
+indiana,64,SOLD,keepelevated

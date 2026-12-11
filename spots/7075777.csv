@@ -1,35 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,20,OPEN,
-Atlanta Falcons,20,OPEN,
-Baltimore Ravens,15,OPEN,
-Buffalo Bills,20,OPEN,
-Carolina Panthers,15,OPEN,
 Chicago Bears,20,SOLD,nathankno
-Cleveland Browns,15,OPEN,
 Dallas Cowboys,15,SOLD,erikrod8816
 Denver Broncos,20,SOLD,dmartinez_singles
-Detroit Lions,20,OPEN,
-Green Bay Packers,15,OPEN,
-Houston Texans,15,OPEN,
-Indianapolis Colts,15,OPEN,
-Jacksonville Jaguars,15,OPEN,
-Kansas City Chiefs,20,OPEN,
-Las Vegas Raiders,20,OPEN,
-Los Angeles Chargers,15,OPEN,
-Miami Dolphins,15,OPEN,
-Minnesota Vikings,15,OPEN,
-New England Patriots,20,OPEN,
-New Orleans Saints,20,OPEN,
-New York Giants,15,OPEN,
-New York Jets,15,OPEN,
-Philadelphia Eagles,15,OPEN,
-Pittsburgh Steelers,15,OPEN,
 San Francisco 49ers,15,SOLD,andyhits
-Seattle Seahawks,15,OPEN,
 Tampa Bay Buccaneers,15,SOLD,andyhits
-Tennessee Titans,15,OPEN,
-Washington Commanders,15,OPEN,
-SEC,30,OPEN,
-BIG 12,20,OPEN,
 "NOTRE DAME, BENGALS, BIG 10",50,SOLD,spac3cad3t
 "ACC, RAMS",30,SOLD,erikrod8816
+Arizona Cardinals,15,SOLD,andyhits
+Atlanta Falcons,20,SOLD,kingfelix77
+Carolina Panthers,15,SOLD,reddirtaggie
+Cleveland Browns,15,SOLD,flexxdaripper
+Green Bay Packers,15,SOLD,mags_n_slabs
+Kansas City Chiefs,20,SOLD,kingfelix77
+Las Vegas Raiders,20,SOLD,chef408
+Los Angeles Chargers,15,SOLD,kingfelix77
+New England Patriots,20,SOLD,bmac7754
+New York Giants,15,SOLD,bmac7754
+New York Jets,12,SOLD,josephj2
+Tennessee Titans,15,SOLD,flexxdaripper
+BIG 12,20,SOLD,jamesshe10726
+"SAINTS, SEC, LIONS",55,SOLD,jamesshe10726
+"EAGLES, VIKINGS, JAGUARS",35,SOLD,bmac7754
+"BILLS, COMMANDERS, RAVENS",35,SOLD,andyhits
+"SEAHAWKS, TEXANS",25,SOLD,chef408
+"DOLPHINS, COLTS, STEELERS",35,SOLD,bmac7754

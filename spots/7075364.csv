@@ -1,2 +1,7 @@
 spot,price,state,buyer
-#1,1,OPEN,
+Northwest,12,SOLD,timesa
+Southwest,18,SOLD,timesa
+Pacific,18,SOLD,ryanbr76392
+Atlantic,18,SOLD,largemayo
+Central,16,SOLD,timesa
+Southeast,16,SOLD,ziyuankan

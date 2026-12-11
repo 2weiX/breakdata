@@ -1,22 +1,12 @@
 spot,price,state,buyer
 Alabama,23,SOLD,wryans
 Arizona State,5,SOLD,nicks_vault
-BYU,68,OPEN,
-Florida,69,OPEN,
 Indiana,18,SOLD,brandonbor13631
 LSU,37,SOLD,tuckfreyer
-Miami,105,OPEN,
 Mississippi State,39,SOLD,jasontur57554
-Navy,21,OPEN,
-Northwestern,14,OPEN,
-Notre Dame,106,OPEN,
 Ohio State,33,SOLD,basically96
-Oklahoma State,112,OPEN,
 Rutgers,7,SOLD,tuckfreyer
-South Carolina,57,OPEN,
-Texas,104,OPEN,
 Texas Tech,9.1,SOLD,ajd31893
-USC,52,OPEN,
 Utah,9,SOLD,jasontur57554
 Wake Forest,32,SOLD,kyleshe12927
 Washington,16.25,SOLD,eyett5
@@ -24,3 +14,10 @@ Washington,16.25,SOLD,eyett5
 Arkansas,12,SOLD,mwsportsco
 Kansas,3,SOLD,hdbiscuit1
 "California, Baylor, FSU, Vandy",26,SOLD,hdbiscuit1
+BYU & Florida,50,SOLD,wryans
+Miami,65,SOLD,jbo5
+Navy,3,SOLD,kruse_cards28
+Northwestern,1,SOLD,kruse_cards28
+Notre Dame,66,SOLD,kruse_cards28
+Texas,69,SOLD,jasontur57554
+USC,25,SOLD,jasontur57554

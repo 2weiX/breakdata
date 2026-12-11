@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Atlanta Falcons,78,SOLD,tshroll
+#2,73,SOLD,yunghan55
+Miscellaneous,112,SOLD,jamescle79342
+Jacksonville Jaguars,74,SOLD,yunghan55
+Las Vegas Raiders,74,SOLD,yunghan55
+New England Patriots,86,SOLD,tyb1659
+Green Bay Packers,82,SOLD,tyb1659
+Washington Commanders,96,SOLD,tyb1659
+New York Giants,105,SOLD,tyb1659
+Pittsburgh Steelers,94,SOLD,tyb1659
+Baltimore Ravens,99,SOLD,tyb1659
+Kansas City Chiefs,99,SOLD,tyb1659
+Philadelphia Eagles,106,SOLD,yunghan55
+#14,94,SOLD,tyb1659
+Los Angeles Rams,155,SOLD,jamescle79342
+Cleveland Browns,111,SOLD,jamescle79342
+Denver Broncos,111,SOLD,jamescle79342
+#18,101,SOLD,jamescle79342
+#19,113,SOLD,jamescle79342
+Detroit Lions,150,SOLD,jamescle79342
+Dallas Cowboys,155,SOLD,jamescle79342
+#22,121,SOLD,jamescle79342
+#23,122,SOLD,yunghan55
+#24,111,SOLD,jamescle79342
+Buffalo Bills,135,SOLD,jamescle79342
+Carolina Panthers,130,SOLD,jeremyfun53937
+Tampa Bay Buccaneers,125,SOLD,yunghan55
+Seattle Seahawks,130,SOLD,yunghan55
+Los Angeles Chargers,116,SOLD,yunghan55
+Minnesota Vikings,94,SOLD,jeremyfun53937
+#31,114,SOLD,jeremyfun53937
+Cincinnati Bengals,135,SOLD,jamescle79342
+#33,126,SOLD,jamescle79342
+#34,140,SOLD,jamescle79342
+Arizona Cardinals,142,SOLD,jamescle79342
+San Francisco 49ers,119,SOLD,orthomurph
+Chicago Bears,95,SOLD,yunghan55
+New Orleans Saints,39,SOLD,orthomurph
+#39,1,OPEN,
