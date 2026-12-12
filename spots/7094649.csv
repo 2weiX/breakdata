@@ -2,7 +2,6 @@ spot,price,state,buyer
 #1,5,SOLD,rosssrips
 PRISM PACK,5,SOLD,bruins1997
 Cincinnati Bengals,5,SOLD,bruins1997
-San Francisco 49ers,8,SOLD,rosssrips
 Chicago Bears,5,SOLD,austinsch59554
 #6,5,SOLD,austinsch59554
 Pittsburgh Steelers,5,SOLD,rosssrips
@@ -19,7 +18,6 @@ Cleveland Browns,6,SOLD,omega_red_22
 Philadelphia Eagles,5,SOLD,omega_red_22
 PRISM PACK,6,SOLD,omega_red_22
 PRISM PACK,13,SOLD,omega_red_22
-Detroit Lions,10,SOLD,omega_red_22
 #22,5,SOLD,austinsch59554
 Baltimore Ravens,5,SOLD,rosssrips
 #24,5,SOLD,rosssrips
@@ -31,11 +29,19 @@ PRISM PACK,4,SOLD,jfkradio
 Tennessee Titans,4,SOLD,jfkradio
 PRISM PACK,4,SOLD,omega_red_22
 Indianapolis Colts,4,SOLD,jfkradio
-Las Vegas Raiders,8,SOLD,jdjesse
 PRISM PACK,5,SOLD,jdjesse
 New England Patriots,5,SOLD,jdjesse
 BLASTER,5,SOLD,jdjesse
 Seattle Seahawks,4,SOLD,jdjesse
 Jacksonville Jaguars,4,SOLD,jfkradio
 Minnesota Vikings,4,SOLD,jdjesse
-#40,1,OPEN,
+Buffalo Bills,8,SOLD,rosssrips
+Las Vegas Raiders,10,SOLD,omega_red_22
+Detroit Lions,8,SOLD,jdjesse
+PRISM PACK,5,SOLD,jdjesse
+PRISM PACK,8,SOLD,omega_red_22
+Los Angeles Chargers,1,SOLD,rosssrips
+Dallas Cowboys,6,SOLD,jdjesse
+San Francisco 49ers,5,SOLD,jdjesse
+"Arizona Cardinals, Denver Broncos, Houston Texans, Miami Dolphins, Tampa Bay Buccaneers, PRISM PACK, PRISM PACK, PRISM PACK",4,SOLD,jdjesse
+Atlanta Falcons,25,SOLD,jdjesse

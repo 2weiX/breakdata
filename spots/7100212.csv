@@ -1,0 +1,35 @@
+spot,price,state,buyer
+Denver Broncos,2385,SOLD,sam_nubz
+Jacksonville Jaguars,2750,SOLD,pinnacle307
+Houston Texans,2950,SOLD,karlin
+Cincinnati Bengals,3105,SOLD,karlin
+Los Angeles Chargers,3250,SOLD,pinnacle307
+Kansas City Chiefs,2650,SOLD,sam_nubz
+Minnesota Vikings,3100,SOLD,sam_nubz
+Chicago Bears,4222,SOLD,karlin
+Buffalo Bills,2605,SOLD,sam_nubz
+Pittsburgh Steelers,3000,SOLD,pinnacle307
+Tennessee Titans,3105,SOLD,sam_nubz
+#12,3105,SOLD,sam_nubz
+Philadelphia Eagles,1791,SOLD,pinnacle307
+San Francisco 49ers,3205,SOLD,sam_nubz
+Cleveland Browns,1721,SOLD,pinnacle307
+#16,2650,SOLD,pinnacle307
+New York Giants,3050,SOLD,pinnacle307
+#18,2350,SOLD,pinnacle307
+Dallas Cowboys,1681,SOLD,pinnacle307
+New England Patriots,2600,SOLD,sam_nubz
+New Orleans Saints,1621,SOLD,pinnacle307
+Las Vegas Raiders,2305,SOLD,fivepaw
+MISC,2355,SOLD,pinnacle307
+Seattle Seahawks,1971,SOLD,fivepaw
+Los Angeles Rams,1891,SOLD,sam_nubz
+#26,1371,SOLD,sam_nubz
+Arizona Cardinals,1371,SOLD,sam_nubz
+Indianapolis Colts,1441,SOLD,fivepaw
+Green Bay Packers,1780,SOLD,fivepaw
+Atlanta Falcons,735,SOLD,mdragicevich
+Baltimore Ravens,1920,SOLD,karlin
+Washington Commanders,790,SOLD,mdragicevich
+"Carolina Panthers, New York Jets",3100,SOLD,karlin
+"Detroit Lions, Miami Dolphins, Tampa Bay Buccaneers",1290,SOLD,fivepaw

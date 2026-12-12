@@ -1,0 +1,42 @@
+spot,price,state,buyer
+Arizona Cardinals,13,SOLD,dakotah13
+Atlanta Falcons,13,SOLD,dakotah13
+Baltimore Ravens,24,OPEN,
+Buffalo Bills,24,OPEN,
+Carolina Panthers,22,OPEN,
+Chicago Bears,24,OPEN,
+Cincinnati Bengals,22,OPEN,
+Cleveland Browns,22,OPEN,
+Dallas Cowboys,16,SOLD,dandjcollectiblesok
+Denver Broncos,24,OPEN,
+Detroit Lions,16,SOLD,justinmor32467
+Green Bay Packers,15,OPEN,
+Houston Texans,22,OPEN,
+Indianapolis Colts,24,OPEN,
+Jacksonville Jaguars,22,OPEN,
+Kansas City Chiefs,24,SOLD,coopstercards
+Las Vegas Raiders,15,SOLD,coopstercards
+Los Angeles Chargers,24,OPEN,
+Los Angeles Rams,13,SOLD,coopstercards
+Miami Dolphins,22,OPEN,
+Minnesota Vikings,24,OPEN,
+New England Patriots,24,SOLD,dacfrob
+New Orleans Saints,24,OPEN,
+New York Giants,24,OPEN,
+New York Jets,24,OPEN,
+Philadelphia Eagles,24,OPEN,
+Pittsburgh Steelers,24,OPEN,
+San Francisco 49ers,24,OPEN,
+Seattle Seahawks,24,OPEN,
+Tampa Bay Buccaneers,22,SOLD,dandjcollectiblesok
+Tennessee Titans,22,OPEN,
+Washington Commanders,22,OPEN,
+ACC,26,OPEN,
+BIG 12,20,SOLD,dandjcollectiblesok
+ND/all remaining colleges,20,SOLD,dakotah13
+"UCLA,USC,Washington,Northwestern,Nebraska,Michigan ST",22,OPEN,
+"Georgia,Auburn,Florida,LSU,Texas A&M",18,SOLD,justinmor32467
+"Texas,Oklahoma,Kentucky,Missouri,Arkansas",22,SOLD,dandjcollectiblesok
+"Tenn,Alabama,Ole Miss,South Carolina,Miss St,Vandy",22,SOLD,dakotah13
+"Indiana,Ohio ST, Wisconsin,Minnesota,Rutgers,Maryland",22,SOLD,chantzhal
+"Iowa,Oregon,Michigan,Penn ST, Illinois,Purdue",18,SOLD,dub_city_breakz

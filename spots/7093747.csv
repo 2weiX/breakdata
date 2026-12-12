@@ -1,0 +1,39 @@
+spot,price,state,buyer
+Arizona Cardinals,11,SOLD,cardshopguy
+Atlanta Falcons,11,OPEN,
+Baltimore Ravens,11,OPEN,
+Buffalo Bills,11,SOLD,cardshopguy
+Carolina Panthers,11,SOLD,owenren63919
+Chicago Bears,14,SOLD,picklericks_cards
+Cincinnati Bengals,18,SOLD,pjm31415
+Cleveland Browns,11,SOLD,jerrycasler
+Dallas Cowboys,11,SOLD,cardshopguy
+Denver Broncos,13,SOLD,kcfan81
+Detroit Lions,13,SOLD,cardshopguy
+Green Bay Packers,11,SOLD,hayespacers07
+Houston Texans,11,OPEN,
+Indianapolis Colts,11,SOLD,hunteralexander
+Jacksonville Jaguars,11,SOLD,picklericks_cards
+Kansas City Chiefs,11,SOLD,70555nb
+Las Vegas Raiders,11,SOLD,jerrycasler
+Los Angeles Chargers,11,SOLD,cahill1984
+Los Angeles Rams,11,SOLD,cardshopguy
+Miami Dolphins,13,SOLD,jerrycasler
+Minnesota Vikings,15,SOLD,cardshopguy
+New England Patriots,11,SOLD,owenren63919
+New Orleans Saints,11,SOLD,owenren63919
+New York Giants,11,SOLD,kcfan81
+New York Jets,11,OPEN,
+Philadelphia Eagles,11,OPEN,
+Pittsburgh Steelers,11,SOLD,hunteralexander
+San Francisco 49ers,11,SOLD,cardshopguy
+Seattle Seahawks,16,SOLD,70555nb
+Tampa Bay Buccaneers,11,SOLD,jerrycasler
+Tennessee Titans,11,OPEN,
+Washington Commanders,11,OPEN,
+BIG10,32,SOLD,cahill1984
+BIG12,22,SOLD,kcfan81
+SEC,26,SOLD,jerrycasler
+ACC,18,SOLD,owenren63919
+NOTREDAME,16,SOLD,kcfan81
+SW/MAC/P12/USA/SEC/AAC,2,SOLD,owenren63919

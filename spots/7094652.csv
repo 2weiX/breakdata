@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+San Francisco 49ers,201,SOLD,chranch1437
+Baltimore Ravens,200,SOLD,branddywine
+New England Patriots,430,SOLD,branddywine
+Dallas Cowboys,330,SOLD,mattm2442
+Green Bay Packers,285,SOLD,cromags
+Kansas City Chiefs,385,SOLD,cromags
+Detroit Lions,275,SOLD,chranch1437
+New Orleans Saints,285,SOLD,muleyfreak
+Miami Dolphins,399,SOLD,branddywine
+Los Angeles Rams,350,SOLD,chranch1437
+#11,360,SOLD,krispal17442
+Tampa Bay Buccaneers,240,SOLD,colinper91286
+Los Angeles Chargers,155,SOLD,girardcards
+Pittsburgh Steelers,285,SOLD,girardcards
+Atlanta Falcons,270,SOLD,bigred917
+Cincinnati Bengals,200,SOLD,organichotsauce
+Cleveland Browns,214,SOLD,girardcards
+Chicago Bears,225,SOLD,girardcards
+T,240,SOLD,girardcards
+T,255,SOLD,girardcards
+T,225,SOLD,chranch1437
+NIL,230,SOLD,bigred917
+T,145,SOLD,girardcards
+T,191,SOLD,organichotsauce
+Buffalo Bills,190,SOLD,chranch1437
+Seattle Seahawks,155,SOLD,girardcards
+Minnesota Vikings,150,SOLD,chranch1437
+New York Giants,170,SOLD,mattm2442
+T,175,SOLD,mattm2442
+Houston Texans,190,SOLD,mattm2442
+T,185,SOLD,chranch1437
+T,180,SOLD,bigred917
+T,169,SOLD,chranch1437
+T,160,SOLD,mattm2442
+New York Jets,132,SOLD,colinper91286
+Jacksonville Jaguars,72,SOLD,mattm2442
+Arizona Cardinals,95,SOLD,mattm2442
+"Indianapolis Colts, Tennessee Titans",108,SOLD,girardcards
+Philadelphia Eagles,96,SOLD,girardcards
+"Carolina Panthers, Denver Broncos, Las Vegas Raiders, Washington Commanders",209,SOLD,colinper91286

@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Philadelphia Eagles,12,SOLD,chrisfai01387
 Buffalo Bills,21,SOLD,carsy0622
 Indianapolis Colts,12,SOLD,sssmokincards
 Denver Broncos,13,SOLD,garvian
@@ -9,7 +8,6 @@ Chicago Bears,14,SOLD,schuppat1974
 Detroit Lions,13,SOLD,jjdynomite72
 New York Giants,14,SOLD,garvian
 Las Vegas Raiders,13,SOLD,carsy0622
-Pittsburgh Steelers,10,SOLD,garvian
 Tampa Bay Buccaneers,10,SOLD,schuppat1974
 Los Angeles Chargers,13,SOLD,schuppat1974
 Kansas City Chiefs,10,SOLD,jjdynomite72
@@ -21,4 +19,12 @@ Cincinnati Bengals,10,SOLD,schuppat1974
 San Francisco 49ers,16,SOLD,jjdynomite72
 "Atlanta Falcons, Dallas Cowboys",28,SOLD,queesh44
 Minnesota Vikings,13,SOLD,esouthatx
-#23,1,OPEN,
+Pittsburgh Steelers,12,SOLD,chrisfai01387
+Philadelphia Eagles,10,SOLD,garvian
+Jacksonville Jaguars,10,SOLD,chrisfai01387
+New York Jets,10,SOLD,esouthatx
+Seattle Seahawks,10,SOLD,steelerwhit35
+New Orleans Saints,10,SOLD,schuppat1974
+Washington Commanders,11,SOLD,gridironsingles
+Los Angeles Rams,12,SOLD,queesh44
+"Houston Texans, Miami Dolphins",11,SOLD,esouthatx

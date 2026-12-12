@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Pittsburgh Steelers,310,SOLD,hard_cards
+Detroit Lions,340,SOLD,hard_cards
+San Francisco 49ers,360,SOLD,dadsbankdaughtersvault
+Chicago Bears,380,SOLD,dkass75
+#5,380,SOLD,hard_cards
+Los Angeles Chargers,222,SOLD,dkass75
+#7,258,SOLD,astory306
+Kansas City Chiefs,360,SOLD,joe420co
+Dallas Cowboys,230,SOLD,dkass75
+Baltimore Ravens,240,SOLD,nholland164
+#11,293,SOLD,joe420co
+Denver Broncos,230,SOLD,nholland164
+Cincinnati Bengals,245,SOLD,christopherwor27054
+Minnesota Vikings,185,SOLD,christopherwor27054
+Miami Dolphins,255,SOLD,jaydubb16
+Green Bay Packers,255,SOLD,jaydubb16
+New York Giants,252,SOLD,jaydubb16
+Cleveland Browns,215,SOLD,christopherwor27054
+Misc.,225,SOLD,christopherwor27054
+Tampa Bay Buccaneers,185,SOLD,christopherwor27054
+#21,205,SOLD,christopherwor27054
+#22,240,SOLD,christopherwor27054
+#23,190,SOLD,christopherwor27054
+#24,210,SOLD,christopherwor27054
+#25,175,SOLD,christopherwor27054
+Los Angeles Rams,205,SOLD,maverick31
+Buffalo Bills,191,SOLD,jaydubb16
+Philadelphia Eagles,77,SOLD,bayoubreaks_nola
+#29,3,SOLD,christopherwor27054
+#30,107,SOLD,hard_cards
+New England Patriots,107,SOLD,nholland164
+"Houston Texans, Washington Commanders",6,SOLD,seanthompson_02
+"Jacksonville Jaguars, Seattle Seahawks, Las Vegas Raiders",9,SOLD,thatboydakota
+Carolina Panthers,13,SOLD,thatboydakota
+"Atlanta Falcons, Tennessee Titans",13,SOLD,cstoney27
+"Arizona Cardinals, Indianapolis Colts, New Orleans Saints, New York Jets",23,SOLD,bayoubreaks_nola

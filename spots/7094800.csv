@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,15,SOLD,ctaylor_302
+Tennessee Titans,17,SOLD,bufus818
+New York Jets,23,SOLD,bufus818
+Buffalo Bills,30,SOLD,bufus818
+Chicago Bears,16,SOLD,mattsch84217
+Cincinnati Bengals,16,SOLD,kingsfan17
+Philadelphia Eagles,6,SOLD,robwag96558
+San Francisco 49ers,16,SOLD,robwag96558
+Tampa Bay Buccaneers,15,SOLD,steelcurtain1013
+Los Angeles Rams,12.75,SOLD,steelcurtain1013
+Dallas Cowboys,25.5,SOLD,steelcurtain1013
+New Orleans Saints,16,SOLD,kingbertttt
+Las Vegas Raiders,18,SOLD,steelcurtain1013
+Kansas City Chiefs,18,SOLD,bentonmye77155
+Washington Commanders,18,SOLD,bentonmye77155
+Green Bay Packers,17,SOLD,robwag96558
+Cleveland Browns,17,SOLD,brockmat05864
+Baltimore Ravens,19,SOLD,bentonmye77155
+Jacksonville Jaguars,25,SOLD,brockmat05864
+Pittsburgh Steelers,21,SOLD,bhafermann952
+Houston Texans,19,SOLD,bhafermann952
+Denver Broncos,18,SOLD,brockmat05864
+Seattle Seahawks,30,SOLD,brockmat05864
+Indianapolis Colts,18,SOLD,robwag96558
+New York Giants,31,SOLD,bentonmye77155
+Miami Dolphins,17,SOLD,brockmat05864
+Minnesota Vikings,15,SOLD,robwag96558
+Los Angeles Chargers,16,SOLD,brockmat05864
+Carolina Panthers,13,SOLD,brockmat05864
+#30,14,SOLD,brockmat05864
+Detroit Lions,18,SOLD,fanucci
+New England Patriots,20,SOLD,ck2266
+Atlanta Falcons,16,SOLD,bhafermann952

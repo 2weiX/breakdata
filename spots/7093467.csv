@@ -1,34 +1,49 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+New York Giants,380,SOLD,hard_cards
+Chicago Bears,430,SOLD,dkass75
+Philadelphia Eagles,470,SOLD,bayoubreaks_nola
+#4,470,SOLD,bayoubreaks_nola
+Kansas City Chiefs,405,SOLD,dkass75
+Cleveland Browns,392,SOLD,dkass75
+New York Jets,180,SOLD,dkass75
+San Francisco 49ers,300,SOLD,dkass75
+#9,385,SOLD,dkass75
+Dallas Cowboys,300,SOLD,mrdunkscards
+Pittsburgh Steelers,335,SOLD,joe420co
+#12,356,SOLD,joe420co
+#13,300,SOLD,mrdunkscards
+Detroit Lions,310,SOLD,casualcollect_
+Los Angeles Chargers,325,SOLD,casualcollect_
+Misc.,312,SOLD,casualcollect_
+#17,301,SOLD,dkass75
+#18,300,SOLD,casualcollect_
+#19,280,SOLD,mrdunkscards
+Baltimore Ravens,295,SOLD,jaydubb16
+#21,300,SOLD,casualcollect_
+Green Bay Packers,265,SOLD,jaydubb16
+Los Angeles Rams,155,SOLD,nholland164
+Denver Broncos,38,SOLD,nholland164
+#25,180,SOLD,casualcollect_
+Cincinnati Bengals,105,SOLD,nholland164
+#27,131,SOLD,nholland164
+#28,175,SOLD,nholland164
+#29,160,SOLD,casualcollect_
+#30,130,SOLD,nholland164
+#31,135,SOLD,casualcollect_
+#32,140,SOLD,jaydubb16
+#33,130,SOLD,jaydubb16
+Atlanta Falcons,130,SOLD,1of1sports
+#35,140,SOLD,mrdunkscards
+Tampa Bay Buccaneers,131,SOLD,langatangmom
+#37,105,SOLD,1of1sports
+New England Patriots,132,SOLD,seanthompson_02
+#39,147,SOLD,seanthompson_02
+Seattle Seahawks,61,SOLD,langatangmom
+Las Vegas Raiders,82,SOLD,langatangmom
+Washington Commanders,62,SOLD,langatangmom
+Houston Texans,81,SOLD,langatangmom
+"Buffalo Bills, Miami Dolphins, Tennessee Titans",232,SOLD,mattdibble20
+Minnesota Vikings,260,SOLD,mattdibble20
+Jacksonville Jaguars,50,SOLD,mattdibble20
+Carolina Panthers,35,SOLD,mattdibble20
+"Arizona Cardinals, Indianapolis Colts, New Orleans Saints",55,SOLD,ilovemydaddy69420

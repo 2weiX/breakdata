@@ -1,15 +1,11 @@
 spot,price,state,buyer
 Arizona Cardinals,25,OPEN,
 Atlanta Falcons,14,OPEN,
-Baltimore Ravens,18,OPEN,
-Buffalo Bills,25,OPEN,
 Carolina Panthers,14,OPEN,
 Chicago Bears,20,SOLD,coolio_collects
 Cincinnati Bengals,20,SOLD,natewolk12
 Cleveland Browns,12.8,SOLD,sportscard_singles
 Dallas Cowboys,14,SOLD,1justme
-Denver Broncos,17,OPEN,
-Detroit Lions,17,OPEN,
 Green Bay Packers,11,SOLD,northstar_breaks
 Houston Texans,8,OPEN,
 Indianapolis Colts,14,OPEN,
@@ -17,13 +13,18 @@ Jacksonville Jaguars,17,OPEN,
 Kansas City Chiefs,17.5,SOLD,keithm48
 Las Vegas Raiders,40,SOLD,mags_n_slabs
 Los Angeles Rams,16,SOLD,sportscard_singles
-Minnesota Vikings,17,OPEN,
-New Orleans Saints,20,OPEN,
-New York Giants,18,OPEN,
-New York Jets,16,OPEN,
 Philadelphia Eagles,17,OPEN,
 Pittsburgh Steelers,17,OPEN,
 Seattle Seahawks,11.5,SOLD,sportscard_singles
 Tennessee Titans,30,OPEN,
 Washington Commanders,9.8,SOLD,1justme
 San Fransico 49ers ,28,SOLD,rhow_dawg_rippin
+Baltimore Ravens,15.3,SOLD,mags_n_slabs
+Buffalo Bills,25,SOLD,huddleup
+Denver Broncos,12,SOLD,keithm48
+Detroit Lions,17,SOLD,juangar29833
+Minnesota Vikings,14,SOLD,mags_n_slabs
+New Orleans Saints,16,SOLD,robrobertf
+New York Giants,13,SOLD,rhow_dawg_rippin
+New York Jets,12,SOLD,carla22
+"BUY OUT - 9 TEAMS = 1 Cardinals, 2 Falcons, 3 Panthers, 4 Texans 5 Colts 6 Jags, 7 Eagles, 8 Steelers,  9 Titans",118,OPEN,

@@ -1,34 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+New England Patriots,720,SOLD,casualcollect_
+Cincinnati Bengals,930,SOLD,cromags
+New York Giants,920,SOLD,cromags
+Los Angeles Chargers,990,SOLD,cromags
+#5,1000,SOLD,cromags
+Dallas Cowboys,995,SOLD,casualcollect_
+#7,980,SOLD,cromags
+#8,1000,SOLD,cromags
+Cleveland Browns,900,SOLD,dkass75
+Denver Broncos,950,SOLD,dkass75
+Baltimore Ravens,980,SOLD,joe420co
+Houston Texans,980,SOLD,luckypenny13
+Misc.,995,SOLD,badkneesbears
+Los Angeles Rams,1075,SOLD,badkneesbears
+#15,1075,SOLD,casualcollect_
+#16,980,SOLD,dkass75
+San Francisco 49ers,920,SOLD,badkneesbears
+#18,830,SOLD,dkass75
+#19,810,SOLD,dkass75
+#20,690,SOLD,luckypenny13
+Kansas City Chiefs,870,SOLD,joe420co
+#22,730,SOLD,cromags
+#23,610,SOLD,luckypenny13
+#24,680,SOLD,casualcollect_
+Chicago Bears,540,SOLD,joe420co
+#26,350,SOLD,badkneesbears
+#27,350,SOLD,badkneesbears
+Indianapolis Colts,82,SOLD,langatangmom
+Seattle Seahawks,235,SOLD,rhodyhouseofhits
+#30,260,SOLD,dkass75

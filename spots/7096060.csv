@@ -1,0 +1,45 @@
+spot,price,state,buyer
+San Francisco 49ers,0,SOLD,vectorbreaks
+#2,300,SOLD,vectorbreaks
+New York Giants,400,SOLD,tawilo
+Chicago Bears,501,SOLD,tawilo
+Pittsburgh Steelers,550,SOLD,tawilo
+Kansas City Chiefs,621,SOLD,tawilo
+#7,541,SOLD,vectorbreaks
+Cleveland Browns,460,SOLD,tawilo
+New England Patriots,451,SOLD,tawilo
+Los Angeles Rams,430,SOLD,bmarlowe6
+Dallas Cowboys,419,SOLD,miketigs54
+Buffalo Bills,443,SOLD,miketigs54
+#13,648,SOLD,miketigs54
+Los Angeles Chargers,490,SOLD,tawilo
+Seattle Seahawks,560,SOLD,tawilo
+Washington Commanders,600,SOLD,tawilo
+Carolina Panthers,650,SOLD,tawilo
+Las Vegas Raiders,360,SOLD,downtowndavidd
+Cincinnati Bengals,388,SOLD,tawilo
+#20,410,SOLD,miketigs54
+#21,370,SOLD,tawilo
+#22,520,SOLD,tawilo
+#23,440,SOLD,tawilo
+#24,380,SOLD,tawilo
+#25,205,SOLD,tawilo
+"Atlanta Falcons, Miami Dolphins, New Orleans Saints",180,SOLD,patoc15119
+Houston Texans,165,SOLD,patoc15119
+Tampa Bay Buccaneers,180,SOLD,downtowndavidd
+Green Bay Packers,55,SOLD,allball420
+Philadelphia Eagles,133,SOLD,downtowndavidd
+Indianapolis Colts,150,SOLD,ehlers712
+Denver Broncos,155,SOLD,justin_tyme_cardz
+#33,111,SOLD,tawilo
+#34,215,SOLD,tawilo
+Jacksonville Jaguars,160,SOLD,bobbleking
+Minnesota Vikings,185,SOLD,bobbleking
+#37,205,SOLD,tawilo
+Detroit Lions,125,SOLD,patoc15119
+MISC,145,SOLD,patoc15119
+#40,175,SOLD,tawilo
+Arizona Cardinals,75,SOLD,patoc15119
+Tennessee Titans,98,SOLD,patoc15119
+New York Jets,69,SOLD,patoc15119
+Baltimore Ravens,245,SOLD,patoc15119

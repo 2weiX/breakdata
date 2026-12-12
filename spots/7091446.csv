@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals	Phoenix Suns	Arizona Diamondbacks,,OPEN,
-Atlanta Falcons	Atlanta Hawks	Atlanta Braves,,OPEN,
-Baltimore Ravens	Washington Wizards	Baltimore Orioles,,OPEN,
-Buffalo Bills	Toronto Raptors	Toronto Blue Jays,,OPEN,
-Carolina Panthers	Charlotte Hornets	Philadelphia Phillies,,OPEN,
-Chicago Bears	Chicago Bulls	Chicago White Sox,,OPEN,
-Cincinnati Bengals	Indiana Pacers	Cincinnati Reds,,OPEN,
-Cleveland Browns	Cleveland Cavaliers	Cleveland Guardians,,OPEN,
-Dallas Cowboys	Dallas Mavericks	Texas Rangers,,OPEN,
-Denver Broncos	Denver Nuggets	Colorado Rockies,,OPEN,
-Detroit Lions	Detroit Pistons	Detroit Tigers,,OPEN,
-Green Bay Packers	Milwaukee Bucks	Milwaukee Brewers,,OPEN,
-Houston Texans	Houston Rockets	Houston Astros,,OPEN,
-Indianapolis Colts	Boston Celtics	Chicago Cubs,,OPEN,
-Jacksonville Jaguars	Orlando Magic	San Diego Padres,,OPEN,
-Kansas City Chiefs	Oklahoma City Thunder	Kansas City Royals,,OPEN,
-Las Vegas Raiders	Sacramento Kings	Athletics,,OPEN,
-Los Angeles Chargers	Los Angeles Lakers	Los Angeles Angels,,OPEN,
-Los Angeles Rams	LA Clippers	Los Angeles Dodgers,,OPEN,
-Miami Dolphins	Miami Heat	Miami Marlins,,OPEN,
-Minnesota Vikings	Minnesota Timberwolves	Minnesota Twins,,OPEN,
-New England Patriots		Boston Red Sox,,OPEN,
-New Orleans Saints	New Orleans Pelicans	St. Louis Cardinals,,OPEN,
-New York Giants	Brooklyn Nets	New York Yankees,,OPEN,
-New York Jets	New York Knicks	New York Mets,,OPEN,
-Philadelphia Eagles	Philadelphia 76ers,,OPEN,
-Pittsburgh Steelers	Memphis Grizzlies	Pittsburgh Pirates,,OPEN,
-San Francisco 49ers	Golden State Warriors,,OPEN,
-Seattle Seahawks	Portland Trail Blazers	Seattle Mariners,,OPEN,
-Tampa Bay Buccaneers		Tampa Bay Rays,,OPEN,
-Tennessee Titans	San Antonio Spurs	San Francisco Giants,,OPEN,
-Washington Commanders	Utah Jazz	Washington Nationals,,OPEN,
+Carolina Panthers	Charlotte Hornets	Philadelphia Phillies,25,SOLD,15vanjos
+Buffalo Bills	Toronto Raptors	Toronto Blue Jays,23,SOLD,plinepog6217
+Pittsburgh Steelers	Memphis Grizzlies	Pittsburgh Pirates,25,SOLD,aarpar
+Houston Texans	Houston Rockets	Houston Astros,22,SOLD,tallgolfer85
+New England Patriots		Boston Red Sox,23,SOLD,yumz
+Tampa Bay Buccaneers		Tampa Bay Rays,25,SOLD,yumz
+San Francisco 49ers	Golden State Warriors,24,SOLD,yumz
+Cincinnati Bengals	Indiana Pacers	Cincinnati Reds,25,SOLD,yumz
+Detroit Lions	Detroit Pistons	Detroit Tigers,21,SOLD,plinepog6217
+Green Bay Packers	Milwaukee Bucks	Milwaukee Brewers,21,SOLD,tallgolfer85
+Cleveland Browns	Cleveland Cavaliers	Cleveland Guardians,25,SOLD,plinepog6217
+Chicago Bears	Chicago Bulls	Chicago White Sox,25,SOLD,cmattson99
+Minnesota Vikings	Minnesota Timberwolves	Minnesota Twins,25,SOLD,cmattson99
+Kansas City Chiefs	Oklahoma City Thunder	Kansas City Royals,25,SOLD,plinepog6217
+Dallas Cowboys	Dallas Mavericks	Texas Rangers,25,SOLD,remitank
+Atlanta Falcons	Atlanta Hawks	Atlanta Braves,25,SOLD,15vanjos
+New York Giants	Brooklyn Nets	New York Yankees,25,SOLD,remitank
+Los Angeles Rams	LA Clippers	Los Angeles Dodgers,25,SOLD,remitank
+Los Angeles Chargers	Los Angeles Lakers	Los Angeles Angels,25,SOLD,plinepog6217
+Tennessee Titans	San Antonio Spurs	San Francisco Giants,25,SOLD,red188
+Seattle Seahawks	Portland Trail Blazers	Seattle Mariners,25,SOLD,remitank
+Las Vegas Raiders	Sacramento Kings	Athletics,25,SOLD,15vanjos
+Denver Broncos	Denver Nuggets	Colorado Rockies,25,SOLD,red188
+Jacksonville Jaguars	Orlando Magic	San Diego Padres,25,SOLD,klepaccards
+Philadelphia Eagles	Philadelphia 76ers,25,SOLD,shankwitz
+New York Jets	New York Knicks	New York Mets,15,SOLD,fortheboyz11
+New Orleans Saints	New Orleans Pelicans	St. Louis Cardinals,20,SOLD,plinepog6217
+Indianapolis Colts	Boston Celtics	Chicago Cubs,15,SOLD,plinepog6217
+Baltimore Ravens	Washington Wizards	Baltimore Orioles,21,SOLD,fortheboyz11
+Miami Dolphins	Miami Heat	Miami Marlins,17,SOLD,fortheboyz11
+Washington Commanders	Utah Jazz	Washington Nationals,19,SOLD,fortheboyz11
+Arizona Cardinals	Phoenix Suns	Arizona Diamondbacks,10,SOLD,red188

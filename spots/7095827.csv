@@ -1,0 +1,41 @@
+spot,price,state,buyer
+#1,121,SOLD,masonriver
+Dallas Cowboys,125,SOLD,masonriver
+Misc,120,SOLD,masonriver
+Jacksonville Jaguars,135,SOLD,esc17
+#5,146,SOLD,marcoflo02910
+Chicago Bears,135,SOLD,esc17
+Baltimore Ravens,126,SOLD,masonriver
+Washington Commanders,122,SOLD,brendanhen41409
+Philadelphia Eagles,130,SOLD,troymarcyes
+#10,125,SOLD,troymarcyes
+#11,124,SOLD,brendanhen41409
+Los Angeles Rams,127,SOLD,chranch1437
+Miami Dolphins,118,SOLD,troymarcyes
+Kansas City Chiefs,127,SOLD,troymarcyes
+Buffalo Bills,123,SOLD,husky23
+Detroit Lions,118,SOLD,brendanhen41409
+Cincinnati Bengals,123,SOLD,bwoodonetre
+Pittsburgh Steelers,112,SOLD,bwoodonetre
+Tampa Bay Buccaneers,108,SOLD,bwoodonetre
+Minnesota Vikings,115,SOLD,husky23
+#21,140,SOLD,mooseknucklez
+Los Angeles Chargers,135,SOLD,mooseknucklez
+#23,105,SOLD,mooseknucklez
+Denver Broncos,125,SOLD,mooseknucklez
+Cleveland Browns,120,SOLD,mooseknucklez
+#26,120,SOLD,esc17
+Las Vegas Raiders,105,SOLD,mooseknucklez
+Indianapolis Colts,121,SOLD,mooseknucklez
+San Francisco 49ers,130,SOLD,husky23
+New England Patriots,275,SOLD,chranch1437
+New York Giants,255,SOLD,husky23
+Green Bay Packers,239,SOLD,chranch1437
+Tennessee Titans,26,SOLD,bwoodonetre
+Carolina Panthers,9,SOLD,qm17
+Houston Texans,28,SOLD,jimmyjim33090
+Seattle Seahawks,24,SOLD,chranch1437
+Atlanta Falcons,23,SOLD,chranch1437
+New York Jets,18,SOLD,chranch1437
+Arizona Cardinals,17,SOLD,jimmyjim33090
+New Orleans Saints,13,SOLD,chranch1437

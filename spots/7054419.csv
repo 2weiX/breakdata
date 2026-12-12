@@ -1,33 +1,27 @@
 spot,price,state,buyer
 Arizona Cardinals,11,SOLD,upstateny87
-Atlanta Falcons,5,OPEN,
-Baltimore Ravens,12,OPEN,
 Buffalo Bills,20,SOLD,upstateny87
-Carolina Panthers,8,OPEN,
-Chicago Bears,20,OPEN,
-Cincinnati Bengals,30,OPEN,
-Cleveland Browns,12,OPEN,
 Dallas Cowboys,14,SOLD,boersmontana
-Denver Broncos,10,OPEN,
 Detroit Lions,14,SOLD,skipidydoodaday
-Green Bay Packers,10,OPEN,
 Houston Texans,5,OPEN,
-Indianapolis Colts,6,OPEN,
-Jacksonville Jaguars,10,OPEN,
 Kansas City Chiefs,16,SOLD,joeu59
 Las Vegas Raiders,36,SOLD,kent9999
-Los Angeles Chargers,6,OPEN,
 Los Angeles Rams,17,SOLD,boersmontana
-Miami Dolphins,6,OPEN,
-Minnesota Vikings,12,OPEN,
-New England Patriots,18,OPEN,
-New Orleans Saints,10,OPEN,
 New York Giants,10,OPEN,
-New York Jets,12,OPEN,
-Philadelphia Eagles,8,OPEN,
-Pittsburgh Steelers,10,OPEN,
 San Francisco 49ers,24,SOLD,darciswe
 Seattle Seahawks,14,SOLD,boersmontana
-Tampa Bay Buccaneers,12,OPEN,
-Tennessee Titans,16,OPEN,
-Washington Commanders,10,OPEN,
+Atlanta Falcons,4,SOLD,rockobreakins
+Baltimore Ravens,7,SOLD,rockobreakins
+Chicago Bears,16,OPEN,
+Cincinnati Bengals,28,OPEN,
+Cleveland Browns,8.4,SOLD,cagocards_0
+Denver Broncos,6,SOLD,rockobreakins
+Green Bay Packers,6,SOLD,rockobreakins
+Jacksonville Jaguars,7,SOLD,rockobreakins
+Minnesota Vikings,10,OPEN,
+New England Patriots,10,SOLD,rockobreakins
+New Orleans Saints,7,OPEN,
+New York Jets,7,OPEN,
+Pittsburgh Steelers,10,SOLD,lunchcube
+Tampa Bay Buccaneers,10,OPEN,
+Washington Commanders,7,OPEN,
