@@ -1,44 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-"ACC (Darian Mensah, Jaron-Keawe Sagapolutele, T.J. Moore)",,OPEN,
-American,,OPEN,
-"Big 10 (Bryce Underwood, Josh Hoover, Jayden Maiava, Tom Brady-Michigan)",,OPEN,
-"Big 12 (Drew Mestemaker, Bear Bachmeier)",,OPEN,
-Independent (CJ Carr),,OPEN,
-MAC + Jackson State,,OPEN,
-MTN West,,OPEN,
-PAC 12,,OPEN,
-"SEC (Arch Manning, LaNorris Sellers, Kamario Taylor)",,OPEN,
-Sun Belt,,OPEN,
-USA,,OPEN,
+Atlanta Falcons,6,SOLD,davbrice73104
+Baltimore Ravens,6,SOLD,brettc27
+Buffalo Bills,11,SOLD,hilltop4g
+Carolina Panthers,1,SOLD,hookem1995
+Chicago Bears,5,SOLD,hilltop4g
+Dallas Cowboys,17,SOLD,hookem1995
+Detroit Lions,10,SOLD,hilltop4g
+Jacksonville Jaguars,6,SOLD,hilltop4g
+Las Vegas Raiders,6,SOLD,brettc27
+Los Angeles Rams,6,SOLD,davbrice73104
+New England Patriots,6,SOLD,matthewmsu
+New Orleans Saints,5,SOLD,hookem1995
+New York Giants,6,SOLD,matthewmsu
+Philadelphia Eagles,6,SOLD,davbrice73104
+Pittsburgh Steelers,5,SOLD,hookem1995
+San Francisco 49ers,6,SOLD,davbrice73104
+Seattle Seahawks,6,SOLD,hookem1995
+Washington Commanders,6,SOLD,hookem1995
+"ACC (Darian Mensah, Jaron-Keawe Sagapolutele, T.J. Moore)",10,SOLD,hilltop4g
+American,5,SOLD,hookem1995
+"Big 10 (Bryce Underwood, Josh Hoover, Jayden Maiava, Tom Brady-Michigan)",9,SOLD,hilltop4g
+"Big 12 (Drew Mestemaker, Bear Bachmeier)",11,SOLD,hilltop4g
+Independent (CJ Carr),7,SOLD,hilltop4g
+PAC 12,8,SOLD,hilltop4g
+"SEC (Arch Manning, LaNorris Sellers, Kamario Taylor)",15,SOLD,hilltop4g
+USA,3,SOLD,hookem1995
+trade,10,SOLD,hilltop4g
+trade,6,SOLD,davbrice73104
+trade,6,SOLD,brettc27
+trade,6,SOLD,davbrice73104
+"Tennessee Titans, Sun Belt",19,SOLD,trherri_21
+"Kansas City Chiefs, New York Jets",13,SOLD,hookem1995
+"Cleveland Browns, Indianapolis Colts",15,SOLD,hookem1995
+"Arizona Cardinals, Cincinnati Bengals",14,SOLD,doktajs
+"Denver Broncos, MTN West",13,SOLD,trherri_21
+"Green Bay Packers, Houston Texans",11,SOLD,hookem1995
+"Los Angeles Chargers, Minnesota Vikings",10,SOLD,hookem1995
+"Miami Dolphins, Tampa Bay Buccaneers, MAC + Jackson State",12,SOLD,hookem1995

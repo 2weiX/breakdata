@@ -1,81 +1,47 @@
 spot,price,state,buyer
-Akron,5,OPEN,
 Alabama (Stadium & Crest),19.2,SOLD,va_wildman
-Arizona (Crest),5,OPEN,
-Arizona State (Mascot & Kahuna),19,OPEN,
-Arkansas (Crest),12,OPEN,
-Auburn (Stadium),12,OPEN,
-Baylor (Mascot),9,OPEN,
-Boise State,5,OPEN,
-Boston College,5,OPEN,
-BYU (Kanuna & Crest),46,OPEN,
-Cal (Kahuna & Crest),29,OPEN,
-Cincinnati (Crest),12,OPEN,
-Clemson (Crest),19,OPEN,
-Colorado,9,OPEN,
+Arizona (Crest),3,SOLD,bgscd
+Arkansas (Crest),9.6,SOLD,bgscd
+Auburn (Stadium),9.6,SOLD,buckfama
+Baylor (Mascot),6,SOLD,bgscd
+Boise State,2,SOLD,bgscd
+BYU (Kanuna & Crest),36.8,SOLD,bgscd
+Cal (Kahuna & Crest),23.2,SOLD,bgscd
 Delaware (Kahuna),7.2,SOLD,va_wildman
-"Florida (Stadium, Crest & Kahuna)",19,OPEN,
-Fresno State,5,OPEN,
-FSU,9,OPEN,
+Fresno State,2,SOLD,crispsportscards
 Georgia (Crest),15.2,SOLD,crispsportscards
-Houston,9,OPEN,
-Illinois,12,OPEN,
-"Indiana (Mascot, Kahuna & Crest)",29,OPEN,
-Iowa  ,5,OPEN,
-Iowa State (Mascot & Kahuna),9,OPEN,
-Kansas  (Mascot),14,OPEN,
-Kansas State,12,OPEN,
-Kentucky (Kahuna & Crest),24,OPEN,
-Louisville,6,OPEN,
+"Indiana (Mascot, Kahuna & Crest)",25,SOLD,wykdness
+Iowa  ,2,SOLD,bgscd
 LSU (Stadium & Crest) & Louisiana (Kahuna),23.2,SOLD,tuckfreyer
-Maryland,6,OPEN,
-Miami & Duke (Kahuna x2 & Crest),64,OPEN,
-Michigan  (Stadium & Crest),29,OPEN,
-Michigan State (Kahuna & Crest),14,OPEN,
-Minnesota,5,OPEN,
-Mississippi State (Kahuna & Crest),54,OPEN,
-Missouri (Mascot),12,OPEN,
-NC State,5,OPEN,
-"Nebraska (Mascot, Kahuna & Crest)",19,OPEN,
-New Mexico,5,OPEN,
-Northwestern,6,OPEN,
-"Notre Dame (Kahuna, Stadium & Crest)",64,OPEN,
-(Krites ONLY) Ohio State (Mascot & Crest),29,OPEN,
-Oklahoma  (Kahuna & Crest),19,OPEN,
-Oklahoma State (Kahuna & Crest),64,OPEN,
-Ole Miss (Crest),16,OPEN,
-Oregon (Crest),24,OPEN,
+Miami & Duke (Kahuna x2 & Crest),51.2,SOLD,bgscd
+New Mexico,4,SOLD,irishfan1122
+Northwestern,4.2,SOLD,gearupcards
+(Krites ONLY) Ohio State (Mascot & Crest),29,SOLD,kritessportscards
+Oklahoma State (Kahuna & Crest),51.2,SOLD,bgscd
 Penn State (Stadium),4,SOLD,dennisl4601
-Pitt (Kahuna & Crest),19,OPEN,
-Purdue,9,OPEN,
-Rutgers (Kahuna & Crest),19,OPEN,
-SDSU,5,OPEN,
-SMU (Mascot),9,OPEN,
-South Carolina,19,OPEN,
-Stanford (Mascot),12,OPEN,
-Syracuse (Mascot),9,OPEN,
-TCU (Mascot & Crest),12,OPEN,
+Pitt (Kahuna & Crest),15.2,SOLD,retnuhllah
+Rutgers (Kahuna & Crest),10,SOLD,retnuhllah
+SDSU,2,SOLD,mfleig29
+South Carolina,15,SOLD,jbm33
+TCU (Mascot & Crest),12,SOLD,bombsquad_sportscards
 Tennessee (Stadium & Crest),19.2,SOLD,livbronson
-Texas (Kahuna & Crest),64,OPEN,
-Texas A&M (Stadium & Crest),24,OPEN,
+Texas (Kahuna & Crest),51.2,SOLD,bgscd
 Texas State (Kahuna),7.2,SOLD,va_wildman
-Texas Tech,19,OPEN,
+Texas Tech,14,SOLD,jeremy26323
 Tulsa,4,SOLD,smittay42
-UCF,9,OPEN,
 UCLA (Mascot),7.2,SOLD,va_wildman
 UConn,6,SOLD,wykdness
-UNC (Mascot),9,OPEN,
-UNLV,5,OPEN,
-USC (Kahuna & Crest),29,OPEN,
-Utah (Mascot & Kahuna),19,OPEN,
-Vanderbilt (Kahuna & Crest),24,OPEN,
+Utah (Mascot & Kahuna),15.2,SOLD,tuckfreyer
+Vanderbilt (Kahuna & Crest),24,SOLD,bombsquad_sportscards
 Virginia (Mascot),4,SOLD,va_wildman
 Wake Forest (Mascot),16,SOLD,blawke
 uwhusky - Washington (Kahuna x2 & Crest),1,SOLD,uwhuskiesajm
 Washington State (Mascot),4.8,SOLD,va_wildman
-West Virginia,9,OPEN,
-Western Michigan,5,OPEN,
-Wisconsin (Kahuna),14,OPEN,
-WKU (Mascot),6,OPEN,
-Wyoming,19,OPEN,
-,1,OPEN,
+Western Michigan,2,SOLD,tuckfreyer
+Wisconsin (Kahuna),9,SOLD,beej_15
+WKU (Mascot),6,SOLD,tdjanes
+Wyoming,15,SOLD,bgscd
+Michigan /OK/USC/TAM,75,SOLD,beej_15
+"Iowa St & Notre Dame (Kahuna, Stadium & Crest)",58,SOLD,irishfan1122
+UNC & Stanford (Mascot),15,SOLD,retnuhllah
+Akron/Boise/Colorado/FSU/Houston/Lville/Maryland/Msota/NCState/Purdue/SMU/Cuse/UCF/UNLV/WV,75,SOLD,bgscd

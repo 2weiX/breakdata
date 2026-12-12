@@ -1,38 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,15,OPEN,
-Atlanta Falcons,10,OPEN,
-Baltimore Ravens,10,OPEN,
+Atlanta Falcons,10,SOLD,angel80nitto
+Baltimore Ravens,10,SOLD,rice87
 Buffalo Bills,15,SOLD,dmartinez_singles
 Carolina Panthers,8,OPEN,
 Chicago Bears,15,SOLD,wecanmakeit
-Cincinnati Bengals,15,OPEN,
 Cleveland Browns,8,SOLD,capnfury
-Dallas Cowboys,10,OPEN,
-Denver Broncos,10,OPEN,
+Dallas Cowboys,10,SOLD,braydonlit
+Denver Broncos,10,SOLD,hallshobbyhouse
 Detroit Lions,8,OPEN,
-Green Bay Packers,8,OPEN,
+Green Bay Packers,8,SOLD,wyomingisntastate
 Houston Texans,8,OPEN,
-Indianapolis Colts,8,OPEN,
-Jacksonville Jaguars,10,OPEN,
+Jacksonville Jaguars,8,OPEN,
 Kansas City Chiefs,15,SOLD,dmartinez_singles
 Las Vegas Raiders,25,SOLD,capnfury
 Los Angeles Chargers,8,OPEN,
-Los Angeles Rams,10,OPEN,
+Los Angeles Rams,10,SOLD,rice87
 Miami Dolphins,8,OPEN,
-Minnesota Vikings,10,OPEN,
 New England Patriots,15,SOLD,mudville_sports_cards
-New Orleans Saints,15,OPEN,
 New York Giants,15,SOLD,wecanmakeit
-New York Jets,10,OPEN,
+New York Jets,8,OPEN,
 Philadelphia Eagles,8,SOLD,capnfury
-Pittsburgh Steelers,10,OPEN,
+Pittsburgh Steelers,8,OPEN,
 San Francisco 49ers,10,SOLD,chipjerky75
-Seattle Seahawks,10,OPEN,
-Tampa Bay Buccaneers,15,OPEN,
-Tennessee Titans,15,OPEN,
-Washington Commanders,8,OPEN,
-SEC,60,OPEN,
-BIG 10,55,OPEN,
-ACC,50,OPEN,
-BIG 12,50,OPEN,
-NOTRE DAME + OTHER,45,OPEN,
+Seattle Seahawks,10,SOLD,wyomingisntastate
+Tennessee Titans,15,SOLD,hallshobbyhouse
+Washington Commanders,8,SOLD,angel80nitto
+SEC,45,SOLD,rice87
+ACC,45,OPEN,
+NOTRE DAME + OTHER,45,SOLD,angel80nitto
+"CARDINALS, SAINTS",25,SOLD,rice87
+"BENGALS, BUCCANEERS, VIKINGS",30,SOLD,rice87
+BIG 10 & BIG 12,80,SOLD,lickaslinga

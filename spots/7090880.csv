@@ -1,34 +1,32 @@
 spot,price,state,buyer
-Cleveland Browns,,OPEN,
-CHASER 1,,OPEN,
-Arizona Cardinals,,OPEN,
-Carolina Panthers,,OPEN,
-Dallas Cowboys,,OPEN,
-Atlanta Falcons,,OPEN,
-CHASER 2,,OPEN,
-CHASER 3,,OPEN,
-Cincinnati Bengals,,OPEN,
-Detroit Lions,,OPEN,
-Indianapolis Colts,,OPEN,
-CHASER 4,,OPEN,
-Los Angeles Rams,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 5,,OPEN,
-Los Angeles Chargers,,OPEN,
-Houston Texans,,OPEN,
-CHASER 6,,OPEN,
-Miami Dolphins,,OPEN,
-Tennessee Titans,,OPEN,
-Minnesota Vikings,,OPEN,
-CHASER 7,,OPEN,
-New York Jets,,OPEN,
-Pittsburgh Steelers,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 9,,OPEN,
-Philadelphia Eagles,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-CHASER 10,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-CHASER 8,,OPEN,
+CHASER 1,17,SOLD,davistat
+Arizona Cardinals,11,SOLD,johnsbrendan
+Carolina Panthers,18,SOLD,johnsbrendan
+Dallas Cowboys,15,SOLD,smokeydank22
+Atlanta Falcons,24,SOLD,whens_the_giveaway
+CHASER 2,20,SOLD,davistat
+CHASER 3,32,SOLD,whens_the_giveaway
+Cincinnati Bengals,26,SOLD,xitvp55
+Detroit Lions,8,SOLD,johnsbrendan
+Indianapolis Colts,39,SOLD,whens_the_giveaway
+CHASER 4,18,SOLD,smokeydank22
+Los Angeles Rams,18,SOLD,whens_the_giveaway
+Jacksonville Jaguars,9,SOLD,johnsbrendan
+Kansas City Chiefs,13,SOLD,johnsbrendan
+CHASER 5,18,SOLD,johnsbrendan
+Los Angeles Chargers,1,SOLD,johnsbrendan
+Houston Texans,16,SOLD,whens_the_giveaway
+CHASER 6,25,SOLD,whens_the_giveaway
+Miami Dolphins,9,SOLD,johnsbrendan
+Tennessee Titans,14,SOLD,cook3842
+Minnesota Vikings,28,SOLD,whens_the_giveaway
+CHASER 7,15,SOLD,cook3842
+New York Jets,22,SOLD,whens_the_giveaway
+Pittsburgh Steelers,15,SOLD,wootan22
+CHASER 9,12,SOLD,johnsbrendan
+Philadelphia Eagles,11,SOLD,johnsbrendan
+Tampa Bay Buccaneers,28,SOLD,whens_the_giveaway
+CHASER 10,32,SOLD,whens_the_giveaway
+San Francisco 49ers,21,SOLD,whens_the_giveaway
+Seattle Seahawks,21,SOLD,johnsbrendan
+CHASER 8,26,SOLD,davistat
