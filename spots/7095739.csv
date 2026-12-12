@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,71,SOLD,gilada71717
+Atlanta Falcons,13,SOLD,incognit0
+Baltimore Ravens,60,SOLD,6capper
+Buffalo Bills,68,SOLD,charlie0826
+Carolina Panthers,6,SOLD,incognit0
+Chicago Bears,241,SOLD,gilada71717
+Cincinnati Bengals,66,SOLD,incognit0
+Cleveland Browns,76,SOLD,urban56
+Dallas Cowboys,58,SOLD,urban56
+Denver Broncos,64,SOLD,urban56
+Detroit Lions,58,SOLD,incognit0
+Green Bay Packers,73,SOLD,6capper
+Houston Texans,54,SOLD,patricksoup
+Indianapolis Colts,73,SOLD,6capper
+Jacksonville Jaguars,70,SOLD,6capper
+Kansas City Chiefs,59,SOLD,urban56
+Las Vegas Raiders,87,SOLD,gilada71717
+Los Angeles Chargers,59,SOLD,gilada71717
+Los Angeles Rams,78,SOLD,charlie0826
+Miami Dolphins,17,SOLD,gilada71717
+Minnesota Vikings,87,SOLD,6capper
+New England Patriots,65,SOLD,gilada71717
+New Orleans Saints,67,SOLD,gilada71717
+New York Giants,75,SOLD,gilada71717
+New York Jets,75,SOLD,6capper
+Philadelphia Eagles,81,SOLD,charlie0826
+Pittsburgh Steelers,59,SOLD,urban56
+San Francisco 49ers,78,SOLD,gilada71717
+Seattle Seahawks,80,SOLD,gilada71717
+Tampa Bay Buccaneers,76,SOLD,6capper
+Tennessee Titans,74,SOLD,6capper
+Washington Commanders,40,SOLD,urban56
+MISC,64,SOLD,gilada71717
+#6,57,SOLD,incognit0
+#10,73,SOLD,gilada71717
+#12,72,SOLD,gilada71717
+#13,69,SOLD,gilada71717
+#14,64,SOLD,6capper
+#17,77,SOLD,incognit0
+#18,73,SOLD,6capper
+#20,96,SOLD,urban56
+#22,78,SOLD,charlie0826
+#23,90,SOLD,gilada71717
+#28,80,SOLD,gilada71717

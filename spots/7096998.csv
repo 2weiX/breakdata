@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,125,SOLD,boog63
+Atlanta Falcons,75,SOLD,charliehoge
+Baltimore Ravens,126,SOLD,flvaultbreaks13
+Buffalo Bills,125,SOLD,lucky9871
+Carolina Panthers,72,SOLD,jy_younggunz
+Chicago Bears,130,SOLD,tracy2020
+Cincinnati Bengals,75,SOLD,gordojay1991
+Cleveland Browns,69,SOLD,charliehoge
+Dallas Cowboys,83,SOLD,flvaultbreaks13
+Denver Broncos,84,SOLD,jdawggg22
+Detroit Lions,102,SOLD,billybobtheclown
+Green Bay Packers,130,SOLD,harwinkle
+Houston Texans,115,SOLD,jy_younggunz
+Indianapolis Colts,68,SOLD,charliehoge
+Jacksonville Jaguars,63,SOLD,flvaultbreaks13
+Kansas City Chiefs,132,SOLD,billybobtheclown
+Las Vegas Raiders,81,SOLD,firesheep
+Los Angeles Chargers,130,SOLD,lucky9871
+Los Angeles Rams,132,SOLD,kingdsal
+Miami Dolphins,60,SOLD,jdawggg22
+Minnesota Vikings,117,SOLD,billybobtheclown
+New England Patriots,130,SOLD,lucky9871
+New Orleans Saints,79,SOLD,jdawggg22
+New York Giants,160,SOLD,jy_younggunz
+New York Jets,79,SOLD,firesheep
+Philadelphia Eagles,115,SOLD,flvaultbreaks13
+Pittsburgh Steelers,152,SOLD,billybobtheclown
+San Francisco 49ers,133,SOLD,gordojay1991
+Seattle Seahawks,53,SOLD,tracy2020
+Tampa Bay Buccaneers,130,SOLD,harwinkle
+Tennessee Titans,51,SOLD,charliehoge
+Washington Commanders,72,SOLD,flvaultbreaks13
+Miscellaneous,127,SOLD,jy_younggunz
+#1,126,SOLD,gordojay1991
+#4,130,SOLD,lucky9871
+#15,121,SOLD,billybobtheclown
+#18,130,SOLD,kingdsal
+#22,132,SOLD,jy_younggunz
+#23,131,SOLD,jy_younggunz
+#27,91,SOLD,flvaultbreaks13
