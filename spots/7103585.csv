@@ -1,82 +1,36 @@
 spot,price,state,buyer
-Akron,,OPEN,
-Alabama,,OPEN,
-Arizona,,OPEN,
-Arizona State,,OPEN,
-Arkansas,,OPEN,
-Auburn,,OPEN,
-Baylor,,OPEN,
-Boise State,,OPEN,
-Boston College,,OPEN,
-BYU,,OPEN,
-California,,OPEN,
-Cincinnati,,OPEN,
-Clemson,,OPEN,
-Colorado,,OPEN,
-Delaware,,OPEN,
-Duke,,OPEN,
-Florida,,OPEN,
-Florida State,,OPEN,
-Fresno State,,OPEN,
-Georgia,,OPEN,
-Houston,,OPEN,
-Illinois,,OPEN,
-Indiana,,OPEN,
-Iowa,,OPEN,
-Iowa State,,OPEN,
-Kansas,,OPEN,
-Kansas State,,OPEN,
-Kentucky,,OPEN,
-Louisiana,,OPEN,
-Louisville,,OPEN,
-LSU,,OPEN,
-Maryland,,OPEN,
-Miami,,OPEN,
-Michigan,,OPEN,
-Michigan State,,OPEN,
-Minnesota,,OPEN,
-Mississippi State,,OPEN,
-Missouri,,OPEN,
-NC State,,OPEN,
-Nebraska,,OPEN,
-New Mexico,,OPEN,
-North Carolina,,OPEN,
-Northwestern,,OPEN,
-Notre Dame,,OPEN,
-Ohio State,,OPEN,
-Oklahoma,,OPEN,
-Oklahoma State,,OPEN,
-Ole Miss,,OPEN,
-Oregon,,OPEN,
-Penn State,,OPEN,
-Pittsburgh,,OPEN,
-Purdue,,OPEN,
-Rutgers,,OPEN,
-San Diego State,,OPEN,
-SMU,,OPEN,
-South Carolina,,OPEN,
-Stanford,,OPEN,
-Syracuse,,OPEN,
-TCU,,OPEN,
-Tennessee,,OPEN,
-Texas,,OPEN,
-Texas A&M,,OPEN,
-Texas State,,OPEN,
-Texas Tech,,OPEN,
-Tulsa,,OPEN,
-UCF,,OPEN,
-UCLA,,OPEN,
-UConn,,OPEN,
-UNLV,,OPEN,
-USC,,OPEN,
-Utah,,OPEN,
-Vanderbilt,,OPEN,
-Virginia,,OPEN,
-Wake Forest,,OPEN,
-Washington,,OPEN,
-Washington State,,OPEN,
-West Virginia,,OPEN,
-Western Kentucky,,OPEN,
-Western Michigan,,OPEN,
-Wisconsin,,OPEN,
-Wyoming,,OPEN,
+UCLA,24,SOLD,lakeocards
+USC,26,SOLD,lakeocards
+Colorado,27,SOLD,lakeocards
+New Mexico,28,SOLD,lukekoe44019
+San Diego State,26,SOLD,lukekoe44019
+Penn State,38,SOLD,lukekoe44019
+Minnesota,27,SOLD,blitzkriegbop
+Kansas State,26,SOLD,patty9
+Florida,28,SOLD,hobbycollects_gordo
+Illinois,33,SOLD,lukekoe44019
+Arizona,44,SOLD,kobrahv
+Washington,42,SOLD,industrybreakers
+Oklahoma State,41,SOLD,blitzkriegbop
+LSU,31,SOLD,toddsch79108
+Stanford,32,SOLD,saftv
+UConn,7,SOLD,jonmor01370
+SMU,14,SOLD,zlux11
+Oregon,27,SOLD,tylerkra52897
+NC State,28,SOLD,lukekoe44019
+Texas A&M,36,SOLD,nicholaslou88696
+Wisconsin,40,SOLD,saftv
+Texas Tech,27,SOLD,saftv
+Delaware,30,SOLD,saftv
+Washington State,31,SOLD,saftv
+Wyoming,42,SOLD,saftv
+Purdue,19,SOLD,kwright4479
+Western Kentucky,30,SOLD,nicholaslou88696
+Kentucky,27,SOLD,kwright4479
+Vanderbilt,26,SOLD,rad_sports_cards1
+Duke,31,SOLD,rad_sports_cards1
+Tennessee,29,SOLD,zlux11
+Miami,29,SOLD,patty9
+Boston College,25,SOLD,kwright4479
+Michigan State,25,SOLD,rad_sports_cards1
+#35,1,OPEN,
