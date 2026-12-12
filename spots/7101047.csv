@@ -1,37 +1,38 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Michigan,11,SOLD,jaylaw42
+Texas,16,SOLD,crazycageking21
+Notre Dame,11,SOLD,austinscards87
+Miami,12,SOLD,cardmonk
+Oregon,11,SOLD,la_the_ripper
+Tennessee,13,SOLD,mbram97
+Ole Miss,11,SOLD,la_the_ripper
+Oklahoma State,1,SOLD,cardmonk
+Texas A&M,11,SOLD,cardmonk
+Florida,11,SOLD,la_the_ripper
+Ohio State,7,SOLD,cardmonk
+USC,13,SOLD,cardmonk
+Alabama,10,SOLD,cardmonk
+Oklahoma,1,SOLD,cardmonk
+BYU,16,SOLD,cardmonk
+South Carolina,11,SOLD,cardmonk
+LSU,11,SOLD,jaylaw42
+Georgia,13,SOLD,la_the_ripper
+Clemson / NC State / Wake Forest / Charlotte,1,SOLD,cardmonk
+Florida State / UCF / Southern Miss,11,SOLD,cardmonk
+Penn State / Rutgers / Maryland / Delaware,11,SOLD,cardmonk
+Indiana / Purdue / Northwestern / Illinois,7,SOLD,cardmonk
+Nebraska / Iowa / Iowa State / Minnesota,10,SOLD,cardmonk
+Wisconsin / Michigan State / Kansas / Kansas State,10,SOLD,cardmonk
+Colorado / Utah / Wyoming / New Mexico,10,SOLD,crazycageking21
+Washington / Boise State / UNLV / Fresno State,5,SOLD,cardmonk
+California / Stanford / UCLA / San Diego State,11,SOLD,la_the_ripper
+Arizona State / Arizona / Houston / Texas State,9,SOLD,cardmonk
+Texas Tech / TCU / SMU / Tulsa,9,SOLD,cardmonk
+Baylor / Cincinnati,13,SOLD,cardmonk
+Pittsburgh / West Virginia / Syracuse / UConn,9,SOLD,crazycageking21
+Boston College / Virginia Tech / Virginia / North Carolina,1,SOLD,cardmonk
+Louisville / Kentucky / Marshall / Akron,10,SOLD,jaylaw42
+Vanderbilt / Mississippi State / Missouri / Louisiana,7,SOLD,cardmonk
+Navy / Appalachian State / Georgia Tech / Western Michigan,11,SOLD,jaylaw42
+Auburn / Arkansas,7,SOLD,cardmonk
+#30,9,SOLD,jaylaw42
