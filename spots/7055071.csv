@@ -10,7 +10,7 @@ BYU,12,SOLD,db0932
 California,6.5,SOLD,kylbod
 Cincinnati/Charlotte,5,OPEN,
 Clemson/Colorado,10,OPEN,
-Delaware/Fresno St,3,OPEN,
+Delaware/Fresno St,3,SOLD,shecov
 Florida,15,SOLD,adamp44
 Georgia/Gtech,15,OPEN,
 Houston,7,OPEN,
@@ -29,7 +29,7 @@ Mississippi State,25,OPEN,
 Missouri/Navy,8,OPEN,
 NCST/UNC/NewMexico,6,OPEN,
 Nebraska,8,OPEN,
-Notre Dame,32,OPEN,
+Notre Dame,32,SOLD,tmill1
 Ohio State,14,SOLD,jporter23
 Oklahoma,15,OPEN,
 Oklahoma State,20,SOLD,tsweitzer
@@ -40,13 +40,13 @@ SDSU/Rutgers,8,OPEN,
 South Carolina/SMU,15,OPEN,
 Stanford/Syracuse/Smiss,6,OPEN,
 Tennessee/TCU,15,OPEN,
-Texas,35,OPEN,
+Texas,30,SOLD,adamp44
 Texas A&M,15,OPEN,
-TexasTech/TexasSt,8,OPEN,
+TexasTech/TexasSt,8,SOLD,cmass22
 UCF/Tulsa,5,OPEN,
 UCLA/Uconn/UNLV,8,OPEN,
-USC,15,OPEN,
-Utah,6,OPEN,
+USC,12.75,SOLD,robertorod423
+Utah,4.8,SOLD,db0932
 Vanderbilt/WakeForest,15,OPEN,
 Virginia/Vtech,6,OPEN,
 Washington,10,OPEN,

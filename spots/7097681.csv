@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Alabama Crimson Tide,225,OPEN,
 Arizona Cardinals,100,SOLD,sayitaintsmo
-Arizona State Sun Devils,20,OPEN,
+Arizona State Sun Devils,12,SOLD,handcuffs
 Arkansas Razorbacks,50,OPEN,
 Atlanta Falcons,75,OPEN,
 Auburn Tigers,14,SOLD,famoussheamus
@@ -15,9 +15,9 @@ Chicago Bears,100,OPEN,
 Cincinnati Bengals,75,OPEN,
 Clemson Tigers,60,SOLD,famoussheamus
 Cleveland Browns,30,SOLD,sayitaintsmo
-Colorado Buffaloes,20,OPEN,
+Colorado Buffaloes,10,SOLD,famoussheamus
 Dallas Cowboys,200,OPEN,
-Denver Broncos,200,OPEN,
+Denver Broncos,130,SOLD,inouye33
 Detroit Lions,275,OPEN,
 Duke Blue Devils,40,OPEN,
 Florida Gators,125,OPEN,
@@ -25,33 +25,31 @@ Florida State Seminoles,50,OPEN,
 Georgia Bulldogs,200,SOLD,zanderson25
 Green Bay Packers,75,SOLD,sayitaintsmo
 High School And NON LISTED COLLEGES,100,OPEN,
-Houston Cougars,50,OPEN,
+Houston Cougars,35,SOLD,famoussheamus
 Houston Texans,50,OPEN,
-Illinois Fighting Illini,20,OPEN,
-Indiana Hoosiers,150,OPEN,
-Indianapolis Colts,175,OPEN,
-Jacksonville Jaguars,50,OPEN,
+Illinois Fighting Illini,14,SOLD,famoussheamus
+Indiana Hoosiers,100,SOLD,sayitaintsmo
+Indianapolis Colts,120,SOLD,sayitaintsmo
+Jacksonville Jaguars,30,SOLD,famoussheamus
 Kansas City Chiefs,35,SOLD,dr_mcstoned
 Kansas Jayhawks,18,SOLD,famoussheamus
 Kansas State Wildcats,25,SOLD,boltupchargers
 Kentucky Wildcats,38,SOLD,famoussheamus
-Los Angeles Chargers,75,OPEN,
 Los Angeles Raiders,125,OPEN,
 Los Angeles Rams,125,OPEN,
 LSU Tigers,150,OPEN,
 Miami Dolphins,68,SOLD,thetriplethreattreasures
 Miami Hurricanes,200,SOLD,sayitaintsmo
 Michigan State Spartans,15,SOLD,famoussheamus
-Michigan Wolverines,100,OPEN,
+Michigan Wolverines,60,SOLD,royale747
 Minnesota Vikings,125,OPEN,
-Missouri Tigers,75,OPEN,
-NC State Wolfpack,20,OPEN,
+NC State Wolfpack,13,SOLD,famoussheamus
 Nebraska Cornhuskers,35,SOLD,famoussheamus
 New England Patriots,125,OPEN,
 New Orleans Saints,150,OPEN,
 New York Giants,175,OPEN,
 New York Jets,100,OPEN,
-North Carolina Tar Heels,20,OPEN,
+North Carolina Tar Heels,14,SOLD,famoussheamus
 Notre Dame Fighting Irish,400,OPEN,
 Ohio State Buckeyes,295,SOLD,timban12
 Oklahoma Sooners,200,OPEN,
@@ -67,14 +65,15 @@ SMU Mustangs,17.5,SOLD,zanderson25
 South Carolina Gamecocks,100,SOLD,famoussheamus
 Stanford Cardinal,15,SOLD,timban12
 Tampa Bay Buccaneers,50,OPEN,
-TCU Horned Frogs,20,OPEN,
-Tennessee Titans,50,OPEN,
+TCU Horned Frogs,14,SOLD,famoussheamus
+Tennessee Titans,35,SOLD,nightgravy
 Tennessee Volunteers,15,SOLD,famoussheamus
 Texas A&M Aggies,75,OPEN,
 Texas Longhorns,160,SOLD,kmurph2708
-Texas Tech Red Raiders,75,OPEN,
+Texas Tech Red Raiders,50,SOLD,famoussheamus
 USC Trojans,300,OPEN,
 Virginia Cavaliers,15,SOLD,famoussheamus
-Washington Redskins,50,OPEN,
+Washington Redskins,35,SOLD,thetriplethreattreasures
 West Virginia Mountaineers/Washington Huskies/Utah Utes,42,SOLD,famoussheamus
-Wisconsin Badgers,25,OPEN,
+Wisconsin Badgers,15,SOLD,timban12
+Los Angeles Chargers/Missouri Tigers,99,SOLD,boltupchargers

@@ -1,38 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-ALL SEC,,OPEN,
-ALL BIG 10,,OPEN,
-ALL BIG 12,,OPEN,
-ALL ACC,,OPEN,
-ALL NON POWER 5 NIL,,OPEN,
+Arizona Cardinals,1,SOLD,ironworker92
+Atlanta Falcons,5,SOLD,rredkingdom2
+Baltimore Ravens,5,SOLD,ironworker92
+Buffalo Bills,6,SOLD,mrmeatball78
+Carolina Panthers,8,SOLD,moeceefus
+Chicago Bears,8,SOLD,rredkingdom2
+Cincinnati Bengals,5,SOLD,ironworker92
+Cleveland Browns,5,SOLD,mrmeatball78
+Dallas Cowboys,6,SOLD,scott8gk
+Denver Broncos,6,SOLD,mrmeatball78
+Detroit Lions,6,SOLD,1justme
+Green Bay Packers,8,SOLD,rredkingdom2
+Houston Texans,3,SOLD,lucastra61305
+Indianapolis Colts,4,SOLD,ajthor96
+Jacksonville Jaguars,8,SOLD,moeceefus
+Kansas City Chiefs,5,SOLD,gibbysportsingles
+Las Vegas Raiders,13,SOLD,moeceefus
+Los Angeles Chargers,9,SOLD,ironworker92
+Los Angeles Rams,7,SOLD,warzen24
+Miami Dolphins,4,SOLD,rredkingdom2
+Minnesota Vikings,6,SOLD,ironworker92
+New England Patriots,6,SOLD,warzen24
+New Orleans Saints,2,SOLD,moeceefus
+New York Giants,7,SOLD,rredkingdom2
+New York Jets,3,SOLD,mrmeatball78
+Philadelphia Eagles,7,SOLD,ironworker92
+Pittsburgh Steelers,3,SOLD,moeceefus
+San Francisco 49ers,7,SOLD,warzen24
+Seattle Seahawks,4,SOLD,warzen24
+Tampa Bay Buccaneers,1,SOLD,gibbysportsingles
+Tennessee Titans,3,SOLD,ironworker92
+Washington Commanders,7,SOLD,1justme
+ALL SEC,7,SOLD,rredkingdom2
+ALL BIG 10,7,SOLD,rredkingdom2
+ALL BIG 12,13,SOLD,ironworker92
+ALL ACC,9,SOLD,1justme
+ALL NON POWER 5 NIL,6,SOLD,gibbysportsingles
+#3,6,SOLD,ironworker92
+#8,1,SOLD,mrmeatball78
+#13,5,SOLD,1justme
+#22,6,SOLD,rredkingdom2
+#30,7,SOLD,rredkingdom2

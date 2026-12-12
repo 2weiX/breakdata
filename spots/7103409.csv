@@ -1,34 +1,40 @@
 spot,price,state,buyer
-🧪 Arizona Cardinals 🔬,,OPEN,
-🧬 Atlanta Falcons ⚗️,,OPEN,
-⚡ Baltimore Ravens 🧫,,OPEN,
-🔮 Buffalo Bills ⚛️,,OPEN,
-🧲 Carolina Panthers 💥,,OPEN,
-🔬 Chicago Bears ☣️,,OPEN,
-☢️ Cincinnati Bengals 🧪,,OPEN,
-⚗️ Cleveland Browns 🧬,,OPEN,
-🧫 Dallas Cowboys 🔥,,OPEN,
-⚛️ Denver Broncos 🧲,,OPEN,
-💥 Detroit Lions 🔮,,OPEN,
-☣️ Green Bay Packers ⚡,,OPEN,
-🔥 Houston Texans ☢️,,OPEN,
-🧠 Indianapolis Colts 🦠,,OPEN,
-🦠 Jacksonville Jaguars 💉,,OPEN,
-💉 Kansas City Chiefs 🧬,,OPEN,
-🧪 Las Vegas Raiders ⚡,,OPEN,
-🔬 Los Angeles Chargers ⚛️,,OPEN,
-🧬 Los Angeles Rams 💥,,OPEN,
-⚗️ Miami Dolphins 🧲,,OPEN,
-🧫 Minnesota Vikings 🔮,,OPEN,
-⚛️ New England Patriots ☢️,,OPEN,
-🧲 New Orleans Saints ☣️,,OPEN,
-⚡ New York Giants 🧠,,OPEN,
-🔮 New York Jets 🦠,,OPEN,
-💥 Philadelphia Eagles 🧪,,OPEN,
-☢️ Pittsburgh Steelers 🔬,,OPEN,
-☣️ San Francisco 49ers ⚗️,,OPEN,
-🔥 Seattle Seahawks 🧫,,OPEN,
-🧠 Tampa Bay Buccaneers ⚡,,OPEN,
-🦠 Tennessee Titans ⚛️,,OPEN,
-💉 Washington Commanders 🔥,,OPEN,
-🧑‍🔬 MISC 🧪,,OPEN,
+🧪 Arizona Cardinals 🔬,37,SOLD,cowboyfan4life
+🧬 Atlanta Falcons ⚗️,1,SOLD,cowboyfan4life
+🔮 Buffalo Bills ⚛️,61,SOLD,cowboyfan4life
+🧲 Carolina Panthers 💥,48,SOLD,cowboyfan4life
+🔬 Chicago Bears ☣️,42,SOLD,kerf1979
+☢️ Cincinnati Bengals 🧪,57,SOLD,kerf1979
+⚗️ Cleveland Browns 🧬,31,SOLD,yasintay97
+🧫 Dallas Cowboys 🔥,1,SOLD,yasintay97
+💥 Detroit Lions 🔮,38,SOLD,joncro17240
+🔥 Houston Texans ☢️,26,SOLD,cowboyfan4life
+🧠 Indianapolis Colts 🦠,59,SOLD,papatrex
+💉 Kansas City Chiefs 🧬,50,SOLD,kerf1979
+🧪 Las Vegas Raiders ⚡,44,SOLD,cowboyfan4life
+🔬 Los Angeles Chargers ⚛️,30,SOLD,daltondaf
+🧬 Los Angeles Rams 💥,45,SOLD,bchu24
+🧫 Minnesota Vikings 🔮,43,SOLD,hutch801
+⚛️ New England Patriots ☢️,47,SOLD,bchu24
+⚡ New York Giants 🧠,45,SOLD,joncro17240
+🔮 New York Jets 🦠,39,SOLD,cbledz
+💥 Philadelphia Eagles 🧪,41,SOLD,papatrex
+☣️ San Francisco 49ers ⚗️,86,SOLD,kerf1979
+🔥 Seattle Seahawks 🧫,53,SOLD,cowboyfan4life
+🧠 Tampa Bay Buccaneers ⚡,31,SOLD,joncro17240
+🦠 Tennessee Titans ⚛️,30,SOLD,yasintay97
+🧑‍🔬 MISC 🧪,36,SOLD,jagreenjr
+#5,50,SOLD,kerf1979
+#9,52,SOLD,kerf1979
+#12,48,SOLD,hutch801
+#15,50,SOLD,bchu24
+#17,59,SOLD,hutch801
+#18,48,SOLD,bchu24
+#20,39,SOLD,cbledz
+#21,47,SOLD,corndogg48
+#22,40,SOLD,bchu24
+#23,45,SOLD,bchu24
+"⚡ Baltimore Ravens 🧫, ☢️ Pittsburgh Steelers 🔬",1,SOLD,cbledz
+"☣️ Green Bay Packers ⚡, 🦠 Jacksonville Jaguars 💉",39,SOLD,corndogg48
+#36,25,SOLD,cowboyfan4life
+"⚛️ Denver Broncos 🧲, ⚗️ Miami Dolphins 🧲, 🧲 New Orleans Saints ☣️, 💉 Washington Commanders 🔥",135,SOLD,bchu24

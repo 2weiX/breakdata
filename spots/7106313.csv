@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,100,SOLD,acano21
+Atlanta Falcons,95,SOLD,mytsharp21
+Baltimore Ravens,126,SOLD,masch
+Buffalo Bills,116,SOLD,garsteveee
+Carolina Panthers,101,SOLD,moneyfromthecouch1
+Chicago Bears,97,SOLD,sharonhead
+Cincinnati Bengals,88,SOLD,macwinz
+Cleveland Browns,97,SOLD,newjon32442
+Dallas Cowboys,130,SOLD,tyb1659
+Denver Broncos,91,SOLD,masch
+Detroit Lions,102,SOLD,macwinz
+Green Bay Packers,127,SOLD,tyb1659
+Houston Texans,146,SOLD,frenchiemydawg
+Indianapolis Colts,67,SOLD,topppaa
+Jacksonville Jaguars,67,SOLD,cd1243
+Kansas City Chiefs,156,SOLD,ryanbro15730
+Las Vegas Raiders,131,SOLD,mnsportsguys23
+Los Angeles Chargers,119,SOLD,frenchiemydawg
+Los Angeles Rams,120,SOLD,masch
+Miami Dolphins,94,SOLD,sharonhead
+Minnesota Vikings,121,SOLD,tshroll
+New England Patriots,96,SOLD,moneyfromthecouch1
+New Orleans Saints,75,SOLD,mnsportsguys23
+New York Giants,111,SOLD,tshroll
+New York Jets,72,SOLD,srm12123
+Philadelphia Eagles,125,SOLD,jeremyfun53937
+Pittsburgh Steelers,130,SOLD,moneyfromthecouch1
+San Francisco 49ers,140,SOLD,scoleman82
+Seattle Seahawks,91,SOLD,mnsportsguys23
+Tampa Bay Buccaneers,104,SOLD,bucketsmcelroy
+Tennessee Titans,130,SOLD,mnsportsguys23
+Washington Commanders,87,SOLD,srm12123
+Miscellaneous,131,SOLD,sportcard_z
+#6,96,SOLD,mytsharp21
+#22,102,SOLD,frenchiemydawg
+#24,117,SOLD,jeremyfun53937
+#26,106,SOLD,frenchiemydawg
+#29,130,SOLD,scoleman82

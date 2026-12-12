@@ -1,151 +1,218 @@
 spot,price,state,buyer
-A.J. Brown,,OPEN,
-A.J. Green,,OPEN,
-A.J. Terrell + Hollywood Brown,,OPEN,
-Aaron Donald,,OPEN,
-Aaron Jones Sr. + Henry To'oTo'o,,OPEN,
-Aaron Rodgers,,OPEN,
-Abdul Carter,,OPEN,
-Adrian Peterson,,OPEN,
-Aidan Hutchinson,,OPEN,
-Aireontae Ersery + Tim Patrick,,OPEN,
-Alec Pierce + Harrison Smith,,OPEN,
-Alfred Collins,,OPEN,
-Allen Lazard + Harrison Butker,,OPEN,
-Alvin Kamara,,OPEN,
-Amon-Ra St. Brown,,OPEN,
-Andre Johnson,,OPEN,
-Andrei Iosivas + Grant Delpit,,OPEN,
-Andres Borregales + Matt Gay,,OPEN,
-Andrew Mukuba + Marvin Mims Jr.,,OPEN,
-Andrew Van Ginkel + George Karlaftis,,OPEN,
-Antonio Gates,,OPEN,
-Antwane Wells Jr. + Patrick Queen,,OPEN,
-Antwaun Powell-Ryland + MarShawn Lloyd,,OPEN,
-Armand Membou + Taysom Hill,,OPEN,
-Art Monk,,OPEN,
-Ashton Gillotte,,OPEN,
-Ashton Jeanty,,OPEN,
-Ashtyn Davis + Garrett Williams,,OPEN,
-Azareye'h Thomas + Tank Dell,,OPEN,
-Baker Mayfield,,OPEN,
-Barrett Carter + Tank Bigsby,,OPEN,
-Barry Sanders,,OPEN,
-Ben Roethlisberger,,OPEN,
-Benjamin Morrison,,OPEN,
-Bhayshul Tuten,,OPEN,
-Bijan Robinson,,OPEN,
-Billy Bowman Jr. + Taliese Fuaga,,OPEN,
-Blake Corum + Garrett Bradbury,,OPEN,
-Bo Jackson,,OPEN,
-Bo Nix,,OPEN,
-Bobby Brown III + Gabe Davis,,OPEN,
-Bobby Wagner + Evan McPherson,,OPEN,
-Boomer Esiason,,OPEN,
-Braden Smith + Evan Engram,,OPEN,
-Brady Cook + Paris Johnson Jr.,,OPEN,
-Bradyn Swinson + Marquez Valdes-Scantling,,OPEN,
-Braelon Allen + Erik McCoy,,OPEN,
-Brandin Cooks + Dyami Brown,,OPEN,
-Brandon Aiyuk,,OPEN,
-Brandon Aubrey + DJ Moore,,OPEN,
-Brashard Smith,,OPEN,
-Breece Hall,,OPEN,
-Brenton Strange + Dexter Lawrence II,,OPEN,
-Brett Favre,,OPEN,
-Brian Burns + Devontez Walker,,OPEN,
-Brian Dawkins,,OPEN,
-Brian O'Neill + Devon Witherspoon,,OPEN,
-Brian Robinson Jr. + Derrick Brown,,OPEN,
-Brian Thomas Jr.,,OPEN,
-Brian Urlacher,,OPEN,
-Brock Bowers,,OPEN,
-Brock Purdy,,OPEN,
-Bryant Young,,OPEN,
-Bryce Young,,OPEN,
-Bucky Irving,,OPEN,
-Budda Baker + Deommodore Lenoir,,OPEN,
-Cade Otton + Denzel Ward,,OPEN,
-Caleb Williams,,OPEN,
-Calvin Ridley,,OPEN,
-Cam Robinson + DeMarvion Overshown,,OPEN,
-Cam Skattebo,,OPEN,
-Cam Ward,,OPEN,
-Cameron Dicker + DeForest Buckner,,OPEN,
-Cameron Heyward + Mack Hollins,,OPEN,
-Cameron Jordan + DeAndre Hopkins,,OPEN,
-Carson Schwesinger,,OPEN,
-Cedric Tillman + Maason Smith,,OPEN,
-CeeDee Lamb,,OPEN,
-Chad Johnson,,OPEN,
-Charles Woodson,,OPEN,
-Charvarius Ward + Dawson Knox,,OPEN,
-Chase Brown,,OPEN,
-Chase McLaughlin + David Montgomery,,OPEN,
-Chase Young + Darren Waller,,OPEN,
-Chimere Dike,,OPEN,
-Chris Boswell + Luke McCaffrey,,OPEN,
-Chris Godwin + DaRon Bland,,OPEN,
-Chris Johnson,,OPEN,
-Chris Jones + Leonard Floyd,,OPEN,
-Chris Olave,,OPEN,
-Chris Paul Jr. + Lane Johnson,,OPEN,
-Christian Kirk + Darnell Mooney,,OPEN,
-Christian McCaffrey,,OPEN,
-Christian Watson + Darius Slayton,,OPEN,
-Chuba Hubbard + Olu Oluwatimi,,OPEN,
-CJ Stroud,,OPEN,
-Cobee Bryant,,OPEN,
-Cole Kmet + Darius Slay,,OPEN,
-Colston Loveland,,OPEN,
-Cooper DeJean,,OPEN,
-Cooper Kupp,,OPEN,
-Courtland Sutton + Laiatu Latu,,OPEN,
-Cris Carter,,OPEN,
-D'Andre Swift + Kyle Juszczyk,,OPEN,
-Da'Shawn Hand + Darius Robinson,,OPEN,
-Dak Prescott,,OPEN,
-Dalton Kincaid,,OPEN,
-Dalton Schultz + Daniel Jones,,OPEN,
-Dan Fouts,,OPEN,
-Dan Marino,,OPEN,
-Danny Stutsman,,OPEN,
-Darien Porter,,OPEN,
-Darius Alexander + Talanoa Hufanga,,OPEN,
-Darrelle Revis,,OPEN,
-Davante Adams,,OPEN,
-David Njoku + Kyle Dugger,,OPEN,
-De'Von Achane,,OPEN,
-DeAngelo Hall,,OPEN,
-Deebo Samuel,,OPEN,
-Delanie Walker,,OPEN,
-DeMarcus Ware,,OPEN,
-Denzel Burke,,OPEN,
-Deone Walker + Kurtis Rourke,,OPEN,
-Derek Stingley Jr. + Noah Fant,,OPEN,
-Derrick Harmon + Kool-Aid McKinstry,,OPEN,
-Derrick Henry,,OPEN,
-Devin Hester,,OPEN,
-Devin Neal + Kolton Miller,,OPEN,
-DeVonta Smith,,OPEN,
-Dillon Gabriel,,OPEN,
-DJ Giddens,,OPEN,
-DK Metcalf,,OPEN,
-Donovan Edwards + Kirk Cousins,,OPEN,
-Donovan Ezeiruaku + Khyiris Tonga,,OPEN,
-Donovan Jackson + T'Vondre Sweat,,OPEN,
-Dont'e Thornton Jr.,,OPEN,
-Doug Flutie,,OPEN,
-Drake London,,OPEN,
-Drake Maye,,OPEN,
-Drew Brees,,OPEN,
-Drew Pearson,,OPEN,
-Dylan Sampson,,OPEN,
-Earl Campbell,,OPEN,
-Ed Reed,,OPEN,
-Edgerrin James,,OPEN,
-Elic Ayomanor,,OPEN,
-Elijah Arroyo,,OPEN,
-Emeka Egbuka,,OPEN,
-Emery Jones Jr. + Khalil Shakir,,OPEN,
-Emmitt Smith,,OPEN,
+A.J. Terrell + Hollywood Brown,1,SOLD,isaiahkoe77363
+Aaron Donald,3,SOLD,ajacollect
+Aaron Jones Sr. + Henry To'oTo'o,3,SOLD,smacking4stacking25
+Aidan Hutchinson,1,SOLD,baconsamwitch
+Aireontae Ersery + Tim Patrick,1,SOLD,baconsamwitch
+Alec Pierce + Harrison Smith,1,SOLD,devdawg86
+Amon-Ra St. Brown,2,SOLD,iwannawinthis1
+Antwaun Powell-Ryland + MarShawn Lloyd,5,SOLD,gbooker1
+Art Monk,2,SOLD,hookem83
+Baker Mayfield,1,SOLD,baconsamwitch
+Barrett Carter + Tank Bigsby,4,SOLD,ajacollect
+Barry Sanders,1,SOLD,willjeter9
+Ben Roethlisberger,2,SOLD,jmasca6564og
+Billy Bowman Jr. + Taliese Fuaga,3,SOLD,azaleatrailtradingcompany
+Bo Nix,2,SOLD,ajacollect
+Bobby Wagner + Evan McPherson,2,SOLD,jmasca6564og
+Brady Cook + Paris Johnson Jr.,1,SOLD,willjeter9
+Bradyn Swinson + Marquez Valdes-Scantling,1,SOLD,smacking4stacking25
+Braelon Allen + Erik McCoy,5,SOLD,ajacollect
+Brandin Cooks + Dyami Brown,1,SOLD,isaiahkoe77363
+Brandon Aubrey + DJ Moore,2,SOLD,ajacollect
+Breece Hall,1,SOLD,baconsamwitch
+Brett Favre,1,SOLD,devdawg86
+Brian Robinson Jr. + Derrick Brown,3,SOLD,smacking4stacking25
+Brian Thomas Jr.,1,SOLD,baconsamwitch
+Brock Bowers,1,SOLD,smacking4stacking25
+Brock Purdy,1,SOLD,jmasca6564og
+Bryant Young,1,SOLD,sportboyzzz
+Bucky Irving,1,SOLD,baconsamwitch
+Caleb Williams,3,SOLD,baconsamwitch
+Calvin Ridley,3,SOLD,ajacollect
+Cam Robinson + DeMarvion Overshown,1,SOLD,baconsamwitch
+Cam Skattebo,1,SOLD,cb9_cards
+Cam Ward,1,SOLD,smacking4stacking25
+Cameron Dicker + DeForest Buckner,3,SOLD,ajacollect
+Cameron Heyward + Mack Hollins,1,SOLD,smacking4stacking25
+Carson Schwesinger,1,SOLD,baconsamwitch
+CeeDee Lamb,3,SOLD,ajacollect
+Charvarius Ward + Dawson Knox,1,SOLD,baconsamwitch
+Chase Brown,1,SOLD,661_bigboybreaks
+Chimere Dike,3,SOLD,ajacollect
+Chris Jones + Leonard Floyd,1,SOLD,baconsamwitch
+Chris Olave,3,SOLD,cb9_cards
+Christian McCaffrey,1,SOLD,baconsamwitch
+Cobee Bryant,1,SOLD,baconsamwitch
+Cole Kmet + Darius Slay,1,SOLD,jmasca6564og
+Colston Loveland,1,SOLD,baconsamwitch
+Cooper DeJean,2,SOLD,jmasca6564og
+Cooper Kupp,2,SOLD,willjeter9
+Cris Carter,1,SOLD,baconsamwitch
+Da'Shawn Hand + Darius Robinson,5,SOLD,ajacollect
+Dak Prescott,3,SOLD,devdawg86
+Dalton Kincaid,1,SOLD,baconsamwitch
+Dan Marino,1,SOLD,smacking4stacking25
+Darrelle Revis,1,SOLD,baconsamwitch
+De'Von Achane,1,SOLD,hookem83
+Deebo Samuel,1,SOLD,baconsamwitch
+DeMarcus Ware,2,SOLD,frank1alexander
+Denzel Burke,1,SOLD,baconsamwitch
+Deone Walker + Kurtis Rourke,2,SOLD,jmasca6564og
+Derek Stingley Jr. + Noah Fant,2,SOLD,frank1alexander
+Derrick Harmon + Kool-Aid McKinstry,4,SOLD,ajacollect
+Derrick Henry,1,SOLD,baconsamwitch
+Devin Hester,1,SOLD,baconsamwitch
+DeVonta Smith,1,SOLD,gerale27866
+Dillon Gabriel,3,SOLD,azaleatrailtradingcompany
+DJ Giddens,2,SOLD,isaiahkoe77363
+Donovan Edwards + Kirk Cousins,1,SOLD,smacking4stacking25
+Donovan Ezeiruaku + Khyiris Tonga,1,SOLD,baconsamwitch
+Doug Flutie,1,SOLD,baconsamwitch
+Drake Maye,1,SOLD,baconsamwitch
+Dylan Sampson,3,SOLD,ajacollect
+Earl Campbell,2,SOLD,ajacollect
+Edgerrin James,1,SOLD,willjeter9
+Elic Ayomanor,2,SOLD,azaleatrailtradingcompany
+Emeka Egbuka,1,SOLD,gerale27866
+Terrell Davis,2,SOLD,groadygremlin
+Michael Pittman Jr. + Trey Hendrickson,1,SOLD,gerale27866
+Jordan Love,1,SOLD,gerale27866
+Jalen Hurts,1,SOLD,groadygremlin
+"A.J. Brown, Bijan Robinson, J.J. McCarthy",10,SOLD,ajacollect
+"D'Andre Swift + Kyle Juszczyk, Jason Myers + Phil Mafah, Michael Vick",11,SOLD,ajacollect
+"Emmitt Smith, Ja'Tavion Sanders + Xavier McKinney, Xavier Legette",10,SOLD,ajacollect
+"Brian Burns + Devontez Walker, Isiah Pacheco + Xavier Restrepo, Ray Lewis",9,SOLD,gerale27866
+"Aaron Rodgers, Ashton Jeanty, Sterling Sharpe",7,SOLD,gbooker1
+"Budda Baker + Deommodore Lenoir, Drew Brees, Julius Peppers",4,SOLD,gerale27866
+Terry McLaurin,1,SOLD,isaiahkoe77363
+"Jayden Higgins, Quincy Riley + Troy Franklin",1,SOLD,gerale27866
+Marshall Faulk,1,SOLD,gerale27866
+Jordan Burch + Rhamondre Stevenson,1,SOLD,devdawg86
+Kurt Warner,1,SOLD,devdawg86
+Troy Polamalu,1,SOLD,devdawg86
+Jarrett Stidham + Princely Umanmielen,1,SOLD,devdawg86
+#25,4,SOLD,devdawg86
+Shemar Stewart + Troy Fautanu,1,SOLD,isaiahkoe77363
+Xavier Worthy,1,SOLD,willjeter9
+Jahlani Tavai + Trey Amos,1,SOLD,willjeter9
+JT Tuimoloau,1,SOLD,baconsamwitch
+Luther Burden III,1,SOLD,baconsamwitch
+Quentin Johnston + Will Johnson,1,SOLD,baconsamwitch
+Harold Fannin Jr.,1,SOLD,baconsamwitch
+George Kittle,1,SOLD,baconsamwitch
+Jaelan Phillips + Tyler Booker,2,SOLD,frank1alexander
+Tyreek Hill,1,SOLD,jchaines2012
+Kyler Murray,1,SOLD,baconsamwitch
+Keon Coleman,1,SOLD,jchaines2012
+Jared Goff,2,SOLD,millionarescloset
+Trevor Etienne,3,SOLD,baconsamwitch
+Jonathan Taylor,1,SOLD,jchaines2012
+Jackson Hawes + Kenny Clark,1,SOLD,baconsamwitch
+TreVeyon Henderson,2,SOLD,millionarescloset
+Isaac Bruce,1,SOLD,jchaines2012
+Nick Bosa,1,SOLD,baconsamwitch
+Jalen Carter,1,SOLD,jchaines2012
+Kenneth Walker III,1,SOLD,smacking4stacking25
+Patrick Mahomes II,1,SOLD,smacking4stacking25
+Jim Kelly,3,SOLD,smacking4stacking25
+Vince Wilfork,3,SOLD,smacking4stacking25
+Russell Wilson,3,SOLD,smacking4stacking25
+Justin Fields + Najee Harris,1,SOLD,baconsamwitch
+Tom Brady,1,SOLD,smacking4stacking25
+Kyle Kennard + Vita Vea,1,SOLD,baconsamwitch
+Ndamukong Suh,3,SOLD,baconsamwitch
+Jared Verse,1,SOLD,baconsamwitch
+Sam LaPorta,1,SOLD,smacking4stacking25
+Richard Seymour,3,SOLD,baconsamwitch
+Tyler Warren,1,SOLD,smacking4stacking25
+James Cook,1,SOLD,baconsamwitch
+Malaki Starks,1,SOLD,smacking4stacking25
+Marcus Stroud,1,SOLD,baconsamwitch
+Saquon Barkley,3,SOLD,smacking4stacking25
+Ricky Pearsall,1,SOLD,baconsamwitch
+Ladd McConkey,1,SOLD,baconsamwitch
+Pat Bryant,1,SOLD,baconsamwitch
+Tony Romo,1,SOLD,smacking4stacking25
+Savion Williams,1,SOLD,baconsamwitch
+Jared Allen,1,SOLD,baconsamwitch
+Jerry Rice,1,SOLD,baconsamwitch
+Kyle McCord,1,SOLD,baconsamwitch
+Jaxson Dart,1,SOLD,baconsamwitch
+Riley Leonard,1,SOLD,baconsamwitch
+J.K. Dobbins + Khalil Herbert,1,SOLD,baconsamwitch
+Joe Burrow,1,SOLD,baconsamwitch
+Peyton Manning,1,SOLD,baconsamwitch
+Isaiah Bond,1,SOLD,baconsamwitch
+Maxx Crosby,1,SOLD,baconsamwitch
+Will Anderson Jr.,3,SOLD,baconsamwitch
+Garrett Wilson,1,SOLD,gbooker1
+Tommy Tremble + Xavier Watts,1,SOLD,gbooker1
+Josh Simmons + Reed Blankenship,0.98,SOLD,gbooker1
+Rob Gronkowski,2,SOLD,hookem83
+Jalen Ramsey + Raheim “Rocket” Sanders,2,SOLD,hookem83
+Omarr Norman-Lott + Tucker Kraft,1,SOLD,baconsamwitch
+Tua Tagovailoa,3,SOLD,hookem83
+Joe Milton III + Kerby Joseph,2,SOLD,hookem83
+Jay Higgins IV + Robert Spillane,1,SOLD,baconsamwitch
+Jalen Coker + Roquan Smith,1,SOLD,baconsamwitch
+Lawrence Taylor,1,SOLD,baconsamwitch
+Ja'Marr Chase,1,SOLD,baconsamwitch
+Jaylon Johnson + Nick Emmanwori,2,SOLD,jmasca6564og
+Joe Montana,2,SOLD,jmasca6564og
+"Bo Jackson, Shedeur Sanders",3,SOLD,jmasca6564og
+Mykel Williams,2,SOLD,jmasca6564og
+Myles Garrett,1,SOLD,baconsamwitch
+Tetairoa McMillan,1,SOLD,jmasca6564og
+Jackson Powers-Johnson + Tyrone Tracy Jr.,1,SOLD,jmasca6564og
+Javonte Williams + Joshua Palmer,1,SOLD,baconsamwitch
+Tony Pollard + Woody Marks,1,SOLD,jmasca6564og
+Troy Aikman,2,SOLD,jmasca6564og
+Will Campbell,1,SOLD,baconsamwitch
+Kyle Williams,1,SOLD,baconsamwitch
+Nic Scourton,1,SOLD,baconsamwitch
+Jack Kiser + Roschon Johnson,1,SOLD,baconsamwitch
+LeRoy Butler,1,SOLD,baconsamwitch
+Jonas Sanker + Rico Dowdle,1,SOLD,baconsamwitch
+Jayden Daniels,1,SOLD,baconsamwitch
+Quinshon Judkins,1,SOLD,baconsamwitch
+Jason Marshall Jr. + Kamren Kinchens,1,SOLD,baconsamwitch
+Mike Evans,1,SOLD,baconsamwitch
+Jameson Williams,1,SOLD,baconsamwitch
+Jake Briningstool + Keenan Allen,1,SOLD,baconsamwitch
+Puka Nacua,1,SOLD,baconsamwitch
+Malachi Moore + Tyler Allgeier,2,SOLD,gmuns96
+Sauce Gardner,1,SOLD,baconsamwitch
+Travis Kelce,1,SOLD,smacking4stacking25
+Jaylin Noel,1,SOLD,baconsamwitch
+Trey McBride,1,SOLD,smacking4stacking25
+Rashee Rice,1,SOLD,baconsamwitch
+Josh Jacobs,1,SOLD,baconsamwitch
+Justin Herbert,1,SOLD,baconsamwitch
+Joe Klecko,2,SOLD,ajacollect
+Mason Taylor,4,SOLD,ajacollect
+Kelvin Banks Jr. + Wan'Dale Robinson,4,SOLD,ajacollect
+Tre Harris III,2,SOLD,ajacollect
+Isaac TeSlaa,5,SOLD,ajacollect
+Fred Taylor,4,SOLD,ajacollect
+Tez Johnson,1,SOLD,baconsamwitch
+Kalel Mullings + Will McDonald IV,3,SOLD,ajacollect
+Jeremy Ruckert + Luke Lachey,2,SOLD,ajacollect
+James Pearce Jr. + KaVontae Turpin,2,SOLD,ajacollect
+Kyle Pitts,2,SOLD,ajacollect
+Keyshawn Johnson,2,SOLD,azaleatrailtradingcompany
+Jake Bates + Travis Etienne Jr.,1,SOLD,azaleatrailtradingcompany
+Ricky Williams,3,SOLD,ajacollect
+Will Howard,3,SOLD,azaleatrailtradingcompany
+Michael Penix Jr.,3,SOLD,azaleatrailtradingcompany
+RJ Harvey,2,SOLD,azaleatrailtradingcompany
+Jordan James + Nate Wiggins,2,SOLD,azaleatrailtradingcompany
+Jahmyr Gibbs,3,SOLD,azaleatrailtradingcompany
+Jack Bech,3,SOLD,frank1alexander
+Jeffrey Bassa + Zach Allen,2,SOLD,azaleatrailtradingcompany
+Nico Collins,2,SOLD,azaleatrailtradingcompany
+Kyle Hamilton,5,SOLD,ajacollect
+Jacory Croskey-Merritt,1,SOLD,baconsamwitch
+Jakobi Meyers + Seth Henigan,3,SOLD,ajacollect
+Omarion Hampton,3,SOLD,ajacollect
+#217,1,OPEN,

@@ -1,44 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-"ACC (Darian Mensah, Jaron-Keawe Sagapolutele, T.J. Moore)",,OPEN,
-American,,OPEN,
-"Big 10 (Bryce Underwood, Josh Hoover, Jayden Maiava, Tom Brady-Michigan)",,OPEN,
-"Big 12 (Drew Mestemaker, Bear Bachmeier)",,OPEN,
-Independent (CJ Carr),,OPEN,
-MAC + Jackson State,,OPEN,
-MTN West,,OPEN,
-PAC 12,,OPEN,
-"SEC (Arch Manning, LaNorris Sellers, Kamario Taylor)",,OPEN,
-Sun Belt,,OPEN,
-USA,,OPEN,
+Atlanta Falcons,10,SOLD,ericrad19027
+Chicago Bears,16,SOLD,riggs70301
+Denver Broncos,13,SOLD,ericrad19027
+Detroit Lions,9,SOLD,higaaron02227
+Jacksonville Jaguars,12,SOLD,riggs70301
+Kansas City Chiefs,13,SOLD,higaaron02227
+Las Vegas Raiders,10,SOLD,schmeatwagon
+Los Angeles Chargers,14,SOLD,shayne4zuma
+Los Angeles Rams,16,SOLD,higaaron02227
+Miami Dolphins,17,SOLD,dan38449
+Minnesota Vikings,18,SOLD,dadgangcards
+New Orleans Saints,8,SOLD,riggs70301
+Philadelphia Eagles,15,SOLD,schmeatwagon
+Pittsburgh Steelers,10,SOLD,ericrad19027
+San Francisco 49ers,8,SOLD,ericrad19027
+Seattle Seahawks,14,SOLD,ericrad19027
+Tampa Bay Buccaneers,14,SOLD,ericrad19027
+Tennessee Titans,12,SOLD,dadgangcards
+Washington Commanders,9,SOLD,higaaron02227
+"ACC (Darian Mensah, Jaron-Keawe Sagapolutele, T.J. Moore)",13,SOLD,bigdaddy0728
+"Big 10 (Bryce Underwood, Josh Hoover, Jayden Maiava, Tom Brady-Michigan)",13,SOLD,dadgangcards
+Independent (CJ Carr),15,SOLD,riggs70301
+"SEC (Arch Manning, LaNorris Sellers, Kamario Taylor)",16,SOLD,higaaron02227
+trade,9,SOLD,ericrad19027
+#25,1,OPEN,
