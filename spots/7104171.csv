@@ -1,43 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-z SPECIAL 2,,OPEN,
-z SPECIAL 1,,OPEN,
-z SPECIAL 3,,OPEN,
-z SPECIAL 4,,OPEN,
-z SPECIAL 5,,OPEN,
-z SPECIAL 6,,OPEN,
-z SEC,,OPEN,
-z BIG TEN,,OPEN,
-z - ACC + NOTRE DAME,,OPEN,
-z BIG 12 + OTHER + HS,,OPEN,
+Pittsburgh Steelers,3,SOLD,ieatbeaver
+Baltimore Ravens,3,SOLD,ieatbeaver
+Seattle Seahawks,3,SOLD,coletoncardz
+New York Jets,3,SOLD,ieatbeaver
+z SPECIAL 6,3,SOLD,coletoncardz
+z SPECIAL 2,3,SOLD,coletoncardz
+Indianapolis Colts,3,SOLD,coletoncardz
+Arizona Cardinals,3,SOLD,ieatbeaver
+Tennessee Titans,4,SOLD,r13bubba
+Kansas City Chiefs,4,SOLD,49misfit
+San Francisco 49ers,9,SOLD,cliffbla93643
+#12,8,SOLD,roach731
+New England Patriots,17,SOLD,gruntwork47
+Las Vegas Raiders,15,SOLD,roach731
+Dallas Cowboys,21,SOLD,gruntwork47
+Jacksonville Jaguars,19,SOLD,gruntwork47
+Green Bay Packers,3,SOLD,roach731
+Los Angeles Chargers,3,SOLD,roach731
+z SPECIAL 4,5,SOLD,roach731
+Chicago Bears,4,SOLD,roach731
+Cincinnati Bengals,8,SOLD,roach731
+Philadelphia Eagles,8,SOLD,arob4242
+Tampa Bay Buccaneers,7,SOLD,arob4242
+Minnesota Vikings,9,SOLD,roach731
+z SPECIAL 3,7,SOLD,r13bubba
+Washington Commanders,7,SOLD,arob4242
+Houston Texans,9,SOLD,cliffbla93643
+Miami Dolphins,10,SOLD,arob4242
+Cleveland Browns,7,SOLD,cliffbla93643
+z SEC,5,SOLD,arob4242
+z - ACC + NOTRE DAME,9,SOLD,cliffbla93643
+z BIG TEN,6,SOLD,cliffbla93643
+Buffalo Bills,4,SOLD,gingerbrorips
+"Los Angeles Rams, z SPECIAL 1",13,SOLD,arob4242
+Atlanta Falcons,9,SOLD,roach731
+"Detroit Lions, New Orleans Saints",9,SOLD,r13bubba
+Denver Broncos,4,SOLD,gingerbrorips
+z SPECIAL 5,8,SOLD,arob4242
+New York Giants,6,SOLD,ieatbeaver
+"Carolina Panthers, z BIG 12 + OTHER + HS",13,SOLD,tyronemf

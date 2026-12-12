@@ -1,12 +1,12 @@
 spot,price,state,buyer
 Notre Dame,49,OPEN,
 Oklahoma State + Miami,80,SOLD,cardsdepottexas
-Texas,49,OPEN,
+Texas,49,SOLD,imaverickl
 Mississippi State,37,OPEN,
 BYU,35,OPEN,
 Indiana,29,OPEN,
 USC,28,OPEN,
-Michigan,27,OPEN,
+Michigan,27,SOLD,imaverickl
 California,22,OPEN,
 Washington,20,OPEN,
 Texas Tech,20,OPEN,
@@ -19,7 +19,7 @@ South Carolina,14,SOLD,vintagereno
 LSU,18,SOLD,griffeaux
 Oklahoma,18,OPEN,
 Ole Miss,16,OPEN,
-Nebraska,16,OPEN,
+Nebraska,12,SOLD,chappy68
 Rutgers,15,OPEN,
 Tennessee,15,OPEN,
 Clemson + Florida St,9,SOLD,ianatt70797

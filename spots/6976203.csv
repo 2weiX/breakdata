@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Arizona Cardinals,40,OPEN,
 Atlanta Falcons,13,OPEN,
-Baltimore Ravens,15,OPEN,
+Baltimore Ravens,13.5,SOLD,dkbucs
 Carolina Panthers,13,SOLD,jannik815
 Chicago Bears,32,SOLD,schmittissportcards
 Detroit Lions,15,SOLD,ldocards
@@ -18,5 +18,5 @@ New York Jets,22.5,SOLD,andy_rip_it
 Philadelphia Eagles,32,OPEN,
 Seattle Seahawks,25,SOLD,bigg_steve
 Tampa Bay Buccaneers,22,SOLD,hellnano
-Tennessee Titans,34,OPEN,
-Washington Commanders,25,OPEN,
+Tennessee Titans,34,SOLD,mttg
+Washington Commanders,25,SOLD,mttg

@@ -2,7 +2,7 @@ spot,price,state,buyer
 Akron,2,SOLD,chiefwahooo
 Alabama,89,OPEN,
 Appalachian State,35,OPEN,
-Arizona,19,OPEN,
+Arizona,5,SOLD,crazygs
 Arizona State,65,OPEN,
 Arkansas,45,OPEN,
 Auburn,55,OPEN,
@@ -18,13 +18,13 @@ Delaware,30,SOLD,ju1ior
 Duke,1,SOLD,chiefwahooo
 Florida,125,OPEN,
 Florida Atlantic,2,SOLD,chiefwahooo
-Florida State,45,OPEN,
+Florida State,29,SOLD,fsu_nole_92
 Fresno State,5,SOLD,elmateo4444
 Georgia,125,OPEN,
-Georgia Tech,35,OPEN,
+Georgia Tech,19,SOLD,kpkv
 Houston,55,OPEN,
 Illinois,75,OPEN,
-Indiana,149,OPEN,
+Indiana,100,SOLD,jhal_3
 Iowa,15,SOLD,n_unit864
 Jackson State,7,SOLD,chiefwahooo
 Kansas,59,OPEN,
@@ -41,7 +41,7 @@ Michigan State,49,OPEN,
 Mississippi State,149,OPEN,
 Missouri,45,OPEN,
 Navy,35,OPEN,
-NC State,19,OPEN,
+NC State,9,SOLD,omrebel91
 Nebraska,69,OPEN,
 New Mexico,10,SOLD,elmateo4444
 North Carolina,12,SOLD,207cardz
@@ -49,7 +49,7 @@ Northwestern,59,OPEN,
 Notre Dame,399,OPEN,
 Oklahoma,99,OPEN,
 Oklahoma State and Iowa State ,260,SOLD,chiefwahooo
-Ole Miss,99,OPEN,
+Ole Miss,65,SOLD,omrebel91
 Oregon,129,OPEN,
 Penn State,39,OPEN,
 Pittsburgh,99,OPEN,
@@ -57,7 +57,7 @@ Purdue,9,SOLD,hobottnews
 Rutgers,69,OPEN,
 San Diego State,49,OPEN,
 SMU,49,OPEN,
-South Carolina,129,OPEN,
+South Carolina,75,SOLD,omrebel91
 "Southern Miss, Charlotte, Minnesota Gophers",15,SOLD,hobottnews
 Stanford,39,OPEN,
 Syracuse,7,SOLD,bceagle515
@@ -70,7 +70,7 @@ Tulsa,5,SOLD,elmateo4444
 Texas Tech,99,OPEN,
 UCF,35,OPEN,
 UCLA,19,SOLD,aaronw1804
-UConn,19,OPEN,
+UConn,5,SOLD,crazygs
 UNLV,7,SOLD,robertpur93113theog
 USC,199,OPEN,
 Utah,69,OPEN,
@@ -79,8 +79,8 @@ Virginia,5,SOLD,stgrag
 Virginia Tech,35,OPEN,
 Wake Forest,75,SOLD,kpkv
 Washington,99,OPEN,
-Wisconsin,39,OPEN,
-WSU,15,OPEN,
+Wisconsin,25,SOLD,crazygs
+WSU,8,SOLD,seanpainter24
 Wyoming,6,SOLD,stgrag
 Arizona Cardinals,125,OPEN,
 Atlanta Falcons,35,OPEN,
@@ -91,21 +91,21 @@ Carolina Panthers,35,OPEN,
 Cleveland Browns,18,SOLD,207cardz
 Dallas Cowboys,18,SOLD,thecaptmorgan
 Denver Broncos,17.5,SOLD,207cardz
-Green Bay Packers,20,OPEN,
-Houston Texans,20,OPEN,
-Indianapolis Colts,20,OPEN,
+Green Bay Packers,15,SOLD,grailbreakers
+Houston Texans,15,SOLD,pruntypicks
+Indianapolis Colts,14,SOLD,kpkv
 Jacksonville Jaguars,17.5,SOLD,trherri_21
 Kansas City Chiefs,59,SOLD,connorkcmo
-Los Angeles Chargers,25,OPEN,
+Los Angeles Chargers,17,SOLD,pruntypicks
 Las Vegas Raiders,250,OPEN,
 Miami Dolphins,25,SOLD,esouthatx
-Minnesota Vikings,30,OPEN,
+Minnesota Vikings,19,SOLD,esouthatx
 New England Patriots,105,OPEN,
 New York Giants,145,OPEN,
 New York Jets,100,OPEN,
 Philadelphia Eagles,55,OPEN,
-Pittsburgh Steelers,80,OPEN,
+Pittsburgh Steelers,55,SOLD,pruntypicks
 Seattle Seahawks,25,SOLD,seanpainter24
 Tennessee Titans,105,OPEN,
-Washington Commanders,75,OPEN,
+Washington Commanders,50,SOLD,b67r2300
 "TB Bucs, LA Rams, Det Lions, NO Saints",148,SOLD,ohhale

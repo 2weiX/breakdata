@@ -1,31 +1,33 @@
 spot,price,state,buyer
-#1,25,SOLD,crizbbacon
-#2,9,SOLD,kellerripz92
-#3,17,SOLD,coachmikesb203
-#4,15,SOLD,grassisgreencards
-#5,1,SOLD,sc00tertrash
-#6,26,SOLD,wildturkey008
-#7,26,SOLD,wildturkey008
-#8,11,SOLD,dadand2girlzcollect
-#9,9,SOLD,sc00tertrash
-#10,27,SOLD,noneofyourbusisness
-#11,15,SOLD,sc00tertrash
-#12,16,SOLD,travisbro51504
-#13,11,SOLD,sc00tertrash
-#14,9,SOLD,travisbro51504
-#15,10,SOLD,travisbro51504
-#16,8,SOLD,travisbro51504
-#17,18,SOLD,grassisgreencards
-#18,25,SOLD,wildturkey008
-#19,3,SOLD,travisbro51504
-#20,9,SOLD,wildturkey008
-#21,25,SOLD,grassisgreencards
-#22,25,SOLD,zman315
-#23,28,SOLD,crizbbacon
-#24,26,SOLD,norbeau
-#25,29,SOLD,shanks88
-#26,25,SOLD,zman315
-#27,27,SOLD,coachmikesb203
-#28,17,SOLD,jordanslade456
-#29,32,SOLD,jordanslade456
-#30,1,OPEN,
+Chicago Bears,25,SOLD,crizbbacon
+Atlanta Falcons,9,SOLD,kellerripz92
+Kansas City Chiefs,17,SOLD,coachmikesb203
+New York Jets,15,SOLD,grassisgreencards
+Pittsburgh Steelers,1,SOLD,sc00tertrash
+Arizona Cardinals,26,SOLD,wildturkey008
+Washington Commanders,26,SOLD,wildturkey008
+Miami Dolphins,11,SOLD,dadand2girlzcollect
+Jacksonville Jaguars,9,SOLD,sc00tertrash
+San Francisco 49ers,27,SOLD,noneofyourbusisness
+Las Vegas Raiders,15,SOLD,sc00tertrash
+Minnesota Vikings,16,SOLD,travisbro51504
+New Orleans Saints,11,SOLD,sc00tertrash
+Cincinnati Bengals,9,SOLD,travisbro51504
+Houston Texans,10,SOLD,travisbro51504
+Green Bay Packers,8,SOLD,travisbro51504
+Carolina Panthers,18,SOLD,grassisgreencards
+Indianapolis Colts,25,SOLD,wildturkey008
+New England Patriots,3,SOLD,travisbro51504
+Tampa Bay Buccaneers,9,SOLD,wildturkey008
+Los Angeles Chargers,25,SOLD,grassisgreencards
+Baltimore Ravens,25,SOLD,zman315
+Dallas Cowboys,28,SOLD,crizbbacon
+Los Angeles Rams,26,SOLD,norbeau
+Seattle Seahawks,29,SOLD,shanks88
+Tennessee Titans,25,SOLD,zman315
+Philadelphia Eagles,27,SOLD,coachmikesb203
+New York Giants,17,SOLD,jordanslade456
+Denver Broncos,32,SOLD,jordanslade456
+Cleveland Browns,25,SOLD,zman315
+Buffalo Bills,33,SOLD,noneofyourbusisness
+Detroit Lions,12,SOLD,masterradar

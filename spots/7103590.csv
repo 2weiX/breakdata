@@ -1,82 +1,63 @@
 spot,price,state,buyer
-Akron,,OPEN,
-Alabama,,OPEN,
-Arizona,,OPEN,
-Arizona State,,OPEN,
-Arkansas,,OPEN,
-Auburn,,OPEN,
-Baylor,,OPEN,
-Boise State,,OPEN,
-Boston College,,OPEN,
-BYU,,OPEN,
-California,,OPEN,
-Cincinnati,,OPEN,
-Clemson,,OPEN,
-Colorado,,OPEN,
-Delaware,,OPEN,
-Duke,,OPEN,
-Florida,,OPEN,
-Florida State,,OPEN,
-Fresno State,,OPEN,
-Georgia,,OPEN,
-Houston,,OPEN,
-Illinois,,OPEN,
-Indiana,,OPEN,
-Iowa,,OPEN,
-Iowa State,,OPEN,
-Kansas,,OPEN,
-Kansas State,,OPEN,
-Kentucky,,OPEN,
-Louisiana,,OPEN,
-Louisville,,OPEN,
-LSU,,OPEN,
-Maryland,,OPEN,
-Miami,,OPEN,
-Michigan,,OPEN,
-Michigan State,,OPEN,
-Minnesota,,OPEN,
-Mississippi State,,OPEN,
-Missouri,,OPEN,
-NC State,,OPEN,
-Nebraska,,OPEN,
-New Mexico,,OPEN,
-North Carolina,,OPEN,
-Northwestern,,OPEN,
-Notre Dame,,OPEN,
-Ohio State,,OPEN,
-Oklahoma,,OPEN,
-Oklahoma State,,OPEN,
-Ole Miss,,OPEN,
-Oregon,,OPEN,
-Penn State,,OPEN,
-Pittsburgh,,OPEN,
-Purdue,,OPEN,
-Rutgers,,OPEN,
-San Diego State,,OPEN,
-SMU,,OPEN,
-South Carolina,,OPEN,
-Stanford,,OPEN,
-Syracuse,,OPEN,
-TCU,,OPEN,
-Tennessee,,OPEN,
-Texas,,OPEN,
-Texas A&M,,OPEN,
-Texas State,,OPEN,
-Texas Tech,,OPEN,
-Tulsa,,OPEN,
-UCF,,OPEN,
-UCLA,,OPEN,
-UConn,,OPEN,
-UNLV,,OPEN,
-USC,,OPEN,
-Utah,,OPEN,
-Vanderbilt,,OPEN,
-Virginia,,OPEN,
-Wake Forest,,OPEN,
-Washington,,OPEN,
-Washington State,,OPEN,
-West Virginia,,OPEN,
-Western Kentucky,,OPEN,
-Western Michigan,,OPEN,
-Wisconsin,,OPEN,
-Wyoming,,OPEN,
+Oklahoma State,25,SOLD,industrybreakers
+Louisville,21,SOLD,industrybreakers
+Wyoming,26,SOLD,radsportscards_
+Texas,24,SOLD,radsportscards_
+Mississippi State,27,SOLD,radsportscards_
+Rutgers,26,SOLD,3cs1223
+Auburn,26,SOLD,3cs1223
+Arizona,30,SOLD,nicholaslou88696
+Alabama,53,SOLD,saftv
+Texas State,60,SOLD,nicholaslou88696
+Texas Tech,22,SOLD,cubsbearsdude1983
+California,65,SOLD,nicholaslou88696
+Washington,55,SOLD,saftv
+Michigan,60,SOLD,saftv
+Georgia,60,SOLD,saftv
+West Virginia,23,SOLD,bmj8bmj8
+Florida State,27,SOLD,saftv
+Utah,30,SOLD,thokin73073
+North Carolina,30,SOLD,thokin73073
+Purdue,28,SOLD,jetcollects
+Michigan State,48,SOLD,saftv
+Miami,47,SOLD,saftv
+Fresno State,31,SOLD,bmj8bmj8
+USC,21,SOLD,3cs1223
+Delaware,27,SOLD,cubsbearsdude1983
+Tennessee,27,SOLD,thokin73073
+Syracuse,23,SOLD,cubsbearsdude1983
+Florida,10,SOLD,thokin73073
+Ole Miss,30,SOLD,thokin73073
+San Diego State,18,SOLD,bricktamland415
+Kansas,26,SOLD,thokin73073
+BYU,22,SOLD,bricktamland415
+UConn,30,SOLD,cubsbearsdude1983
+Boston College,31,SOLD,thokin73073
+Oregon,27,SOLD,lakeocards
+Baylor,15,SOLD,bmj8bmj8
+Indiana,32,SOLD,thokin73073
+Pittsburgh,32,SOLD,saftv
+UCLA,36,SOLD,saftv
+Kansas State,27,SOLD,bricktamland415
+LSU,39,SOLD,bmj8bmj8
+Oklahoma,37,SOLD,saftv
+Duke,22,SOLD,bricktamland415
+New Mexico,25,SOLD,lakeocards
+Arizona State,25,SOLD,lakeocards
+Houston,24,SOLD,toddsch79108
+Wake Forest,12,SOLD,cubsbearsdude1983
+Maryland,18,SOLD,toddsch79108
+TCU,17,SOLD,thokin73073
+Nebraska,25,SOLD,pastimeheroes
+Northwestern,28,SOLD,pastimeheroes
+Arkansas,23,SOLD,kingoftherapids
+Louisiana,28,SOLD,kingoftherapids
+Missouri,44,SOLD,kingoftherapids
+Washington State,34,SOLD,toddsch79108
+"Boise State, UNLV",36,SOLD,toddsch79108
+Vanderbilt,32,SOLD,kingoftherapids
+Cincinnati,38,SOLD,kingoftherapids
+Wisconsin,47,SOLD,kingoftherapids
+Akron,46,SOLD,saftv
+Notre Dame,54,SOLD,kingoftherapids
+#62,46,SOLD,kingoftherapids
