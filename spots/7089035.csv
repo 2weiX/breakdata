@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,55,OPEN,
-Atlanta Falcons,55,OPEN,
+Arizona Cardinals,44,SOLD,damronsamantha
+Atlanta Falcons,40,SOLD,damronsamantha
 Baltimore Ravens,45,OPEN,
 Buffalo Bills,56,SOLD,boyo047
 Carolina Panthers,70,OPEN,
-Chicago Bears,70,OPEN,
+Chicago Bears,65,SOLD,dwilson0127
 Cincinnati Bengals,125,OPEN,
-Cleveland Browns,45,OPEN,
-Dallas Cowboys,70,OPEN,
-Denver Broncos,65,OPEN,
+Cleveland Browns,40,SOLD,shawnfitz74
+Dallas Cowboys,60,SOLD,damronsamantha
+Denver Broncos,55,SOLD,damronsamantha
 Detroit Lions,65,OPEN,
-Green Bay Packers,75,OPEN,
-Houston Texans,55,OPEN,
+Green Bay Packers,65,SOLD,damronsamantha
+Houston Texans,44,SOLD,damronsamantha
 Indianapolis Colts,40,OPEN,
 Jacksonville Jaguars,65,OPEN,
 Kansas City Chiefs,180,SOLD,coachdoo
 Las Vegas Raiders,55.25,SOLD,jon_henderson00
-Los Angeles Chargers,60,OPEN,
+Los Angeles Chargers,48,SOLD,chipinitatu
 Los Angeles Rams,65,OPEN,
 Miami Dolphins,35,OPEN,
-Minnesota Vikings,42,OPEN,
-New England Patriots,65,OPEN,
+Minnesota Vikings,35,SOLD,billiemissile
+New England Patriots,55,SOLD,damronsamantha
 New Orleans Saints,40,OPEN,
-New York Giants,45,OPEN,
+New York Giants,45,SOLD,billiemissile
 New York Jets,35,OPEN,
 Philadelphia Eagles,60,OPEN,
-Pittsburgh Steelers,40,OPEN,
+Pittsburgh Steelers,32,SOLD,rltute
 San Francisco 49ers,75,OPEN,
 Seattle Seahawks,40,OPEN,
-Tampa Bay Buccaneers,46,OPEN,
+Tampa Bay Buccaneers,40,SOLD,billiemissile
 Tennessee Titans,75,OPEN,
-Washington Commanders,40,OPEN,
+Washington Commanders,40,SOLD,dwilson0127
