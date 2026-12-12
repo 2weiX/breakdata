@@ -1,0 +1,35 @@
+spot,price,state,buyer
+#1,25,SOLD,midfloridagold
+Kansas City Chiefs,27,SOLD,midfloridagold
+Pittsburgh Steelers,34,SOLD,midfloridagold
+Houston Texans,32,SOLD,midfloridagold
+#5,38,SOLD,voigtlander
+Chicago Bears,42,SOLD,voigtlander
+New York Giants,42,SOLD,nicosuave13
+Atlanta Falcons,40,SOLD,leorod14497
+Las Vegas Raiders,38,SOLD,leorod14497
+#10,38,SOLD,chipwei
+Detroit Lions,37,SOLD,chipwei
+Baltimore Ravens,35,SOLD,chipwei
+Cincinnati Bengals,42,SOLD,chipwei
+Seattle Seahawks,37,SOLD,chipwei
+New Orleans Saints,36.9,SOLD,chipwei
+Tennessee Titans,35,SOLD,chipwei
+Miami Dolphins,37,SOLD,chipwei
+Minnesota Vikings,35,SOLD,nicosuave13
+Denver Broncos,37,SOLD,chipwei
+Dallas Cowboys,26,SOLD,midfloridagold
+San Francisco 49ers,24,SOLD,otownmamma
+#22,23,SOLD,otownmamma
+MISC,21,SOLD,midfloridagold
+Arizona Cardinals,1,SOLD,otownmamma
+Washington Commanders,2,SOLD,otownmamma
+Buffalo Bills,25,SOLD,chipwei
+Green Bay Packers,5,SOLD,nicosuave13
+New York Jets,8,SOLD,nicosuave13
+Tampa Bay Buccaneers,12,SOLD,midfloridagold
+Los Angeles Chargers,14,SOLD,otownmamma
+Cleveland Browns,30,SOLD,nicosuave13
+Carolina Panthers,30,SOLD,otownmamma
+Los Angeles Rams,21,SOLD,otownmamma
+#34,1,OPEN,

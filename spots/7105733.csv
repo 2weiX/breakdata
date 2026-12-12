@@ -1,4 +1,7 @@
 spot,price,state,buyer
 Denver Broncos,9,SOLD,romeohotel
 Kansas City Chiefs,9,SOLD,romeohotel
-#3,1,OPEN,
+"Cleveland Browns, Pittsburgh Steelers",9,SOLD,yankeeripper
+Dallas Cowboys,7,SOLD,yankeeripper
+Houston Texans,7,SOLD,yankeeripper
+#6,1,OPEN,

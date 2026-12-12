@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Los Angeles Chargers,120,SOLD,jason97732
+#2,120,SOLD,damian_20
+Atlanta Falcons,120,SOLD,lickhitty
+#4,125,SOLD,lickhitty
+Buffalo Bills,125,SOLD,damian_20
+Miscellaneous,96,SOLD,tshroll
+New England Patriots,108,SOLD,joeyq22
+#8,97,SOLD,tshroll
+#9,101,SOLD,barndog_67
+#10,105,SOLD,barndog_67
+#11,113,SOLD,barndog_67
+Cincinnati Bengals,118,SOLD,tracy2020
+Las Vegas Raiders,120,SOLD,barndog_67
+Green Bay Packers,120,SOLD,brphil
+Carolina Panthers,129,SOLD,brphil
+Tampa Bay Buccaneers,135,SOLD,mattcoo03061992
+Los Angeles Rams,140,SOLD,brphil
+Pittsburgh Steelers,150,SOLD,mattcoo03061992
+Baltimore Ravens,139,SOLD,brphil
+New York Giants,97,SOLD,tibbs1000
+Indianapolis Colts,90,SOLD,barndog_67
+Detroit Lions,94,SOLD,barndog_67
+Denver Broncos,105,SOLD,kuest
+Houston Texans,88,SOLD,kuest
+Kansas City Chiefs,121,SOLD,kuest
+Chicago Bears,126,SOLD,jason97732
+#27,115,SOLD,kuest
+Philadelphia Eagles,77,SOLD,kuest
+#29,84,SOLD,jeremyfun53937
+Dallas Cowboys,106,SOLD,jeremyfun53937
+Minnesota Vikings,102,SOLD,kuest
+Cleveland Browns,77,SOLD,tomscuz00
+#33,88,SOLD,kuest
+San Francisco 49ers,77,SOLD,tomscuz00
+#35,98,SOLD,tomscuz00
+New Orleans Saints,79,SOLD,jason97732
+#37,77,SOLD,tomscuz00
+Washington Commanders,63,SOLD,adambraz
+Jacksonville Jaguars,58,SOLD,tempcool330
+Miami Dolphins,47,SOLD,tempcool330
+Arizona Cardinals,39,SOLD,mjskradski
+Tennessee Titans,21,SOLD,cortsch
+Seattle Seahawks,40,SOLD,joeyq22
+New York Jets,39,SOLD,mattcoo03061992

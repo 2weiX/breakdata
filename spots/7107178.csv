@@ -1,38 +1,18 @@
 spot,price,state,buyer
-Arizona Cardinals,14,OPEN,
 Atlanta Falcons,11,OPEN,
-Baltimore Ravens,14,OPEN,
 Buffalo Bills,12,OPEN,
-Carolina Panthers,9,OPEN,
-Chicago Bears,13,OPEN,
-Cincinnati Bengals,7,OPEN,
-Cleveland Browns,6,OPEN,
 Dallas Cowboys,23,OPEN,
-Denver Broncos,18,OPEN,
-Detroit Lions,11,OPEN,
-Green Bay Packers,15,OPEN,
-Houston Texans,5,OPEN,
-Indianapolis Colts,14,OPEN,
-Jacksonville Jaguars,6,OPEN,
-Kansas City Chiefs,10,OPEN,
-Las Vegas Raiders,11,OPEN,
 Los Angeles Chargers,8,OPEN,
 Los Angeles Rams,13,OPEN,
 Miami Dolphins,12,OPEN,
-Minnesota Vikings,14,OPEN,
-New England Patriots,12,OPEN,
-New Orleans Saints,10,OPEN,
 New York Giants,13,OPEN,
 New York Jets,6,OPEN,
 Philadelphia Eagles,8,OPEN,
 Pittsburgh Steelers,12,OPEN,
-San Francisco 49ers,12,OPEN,
-Seattle Seahawks,6,OPEN,
 Tampa Bay Buccaneers,12,SOLD,24_8sportscards
 Tennessee Titans / Houston Oilers,12,OPEN,
 Washington Commanders,7,OPEN,
 Alabama (#13),9,OPEN,
-BYU (#8),6,OPEN,
 California,8,OPEN,
 Georgia (#1),13,OPEN,
 Houston (#18),6,OPEN,
@@ -41,7 +21,6 @@ LSU,11,OPEN,
 Miami (#7),10,OPEN,
 Michigan,13,OPEN,
 Missouri,7,OPEN,
-Notre Dame (#3),12,OPEN,
 Ohio State (#20),20,OPEN,
 Oklahoma (#14),10,OPEN,
 Oklahoma State,8,OPEN,
@@ -55,3 +34,17 @@ Texas Tech (#10),8,OPEN,
 USC (#12),12,OPEN,
 Washington (#22),6,OPEN,
 13 SCHOOLS/ 13 AUTOS,16,OPEN,
+Arizona Cardinals,13,SOLD,dashopdtx
+"Baltimore Ravens, COLTS",14,SOLD,godforgiveizzy
+Chicago Bears,8,SOLD,slgad
+Cincinnati Bengals,7,SOLD,godforgiveizzy
+Cleveland Browns,4,SOLD,dashopdtx
+Denver Broncos,18,SOLD,buckedupcards85
+Green Bay Packers,15,SOLD,flexsoraw
+"Jacksonville Jaguars, SAINTS",6,SOLD,dashopdtx
+Kansas City Chiefs,8,SOLD,rhino_da1_an_only
+Las Vegas Raiders,11,SOLD,rhino_da1_an_only
+Minnesota Vikings,11.2,SOLD,chasencardz_54
+New England Patriots,4,SOLD,buckedupcards85
+San Francisco 49ers,12,SOLD,flexsoraw
+Notre Dame (#3),12,SOLD,rhino_da1_an_only

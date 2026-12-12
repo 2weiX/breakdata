@@ -1,44 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-"ACC (Darian Mensah, Jaron-Keawe Sagapolutele, T.J. Moore)",,OPEN,
-American,,OPEN,
-"Big 10 (Bryce Underwood, Josh Hoover, Jayden Maiava, Tom Brady-Michigan)",,OPEN,
-"Big 12 (Drew Mestemaker, Bear Bachmeier)",,OPEN,
-Independent (CJ Carr),,OPEN,
-MAC + Jackson State,,OPEN,
-MTN West,,OPEN,
-PAC 12,,OPEN,
-"SEC (Arch Manning, LaNorris Sellers, Kamario Taylor)",,OPEN,
-Sun Belt,,OPEN,
-USA,,OPEN,
+New Orleans Saints,11,SOLD,chal23
+Buffalo Bills,11,SOLD,tayo415
+San Francisco 49ers,17,SOLD,j2th3c
+PAC 12,12,SOLD,cardiac_kimbo
+Baltimore Ravens,14,SOLD,cardiac_kimbo
+Minnesota Vikings,17,SOLD,romjosh42041
+Tennessee Titans,9,SOLD,j2th3c
+Miami Dolphins,17,SOLD,romjosh42041
+Los Angeles Rams,14,SOLD,antpal90501
+Tampa Bay Buccaneers,14,SOLD,cardiac_kimbo
+Cleveland Browns,14,SOLD,romjosh42041
+trade,13,SOLD,antpal90501
+Washington Commanders,12,SOLD,cardiac_kimbo
+Kansas City Chiefs,15,SOLD,romjosh42041
+Seattle Seahawks,13,SOLD,antpal90501
+Arizona Cardinals,13,SOLD,j2th3c
+Independent (CJ Carr),1,SOLD,tayo415
+Carolina Panthers,12,SOLD,nicksim09966
+Chicago Bears,15,SOLD,nicksim09966
+Green Bay Packers,1,SOLD,higaaron02227
+Atlanta Falcons,15,SOLD,dadgangcards
+Sun Belt,18,SOLD,dadgangcards
+Detroit Lions,26,SOLD,ericrad19027
+"ACC (Darian Mensah, Jaron-Keawe Sagapolutele, T.J. Moore)",26,SOLD,ericrad19027
+"Big 10 (Bryce Underwood, Josh Hoover, Jayden Maiava, Tom Brady-Michigan)",25,SOLD,nicksim09966
+"Big 12 (Drew Mestemaker, Bear Bachmeier)",18,SOLD,rosstheboss112
+"SEC (Arch Manning, LaNorris Sellers, Kamario Taylor)",17,SOLD,rosstheboss112
+Las Vegas Raiders,16,SOLD,ericrad19027
+Pittsburgh Steelers,22,SOLD,romjosh42041
+#30,15,SOLD,ulldan86620
+Dallas Cowboys,13,SOLD,rosstheboss112
+Cincinnati Bengals,9,SOLD,nicksim09966
+Denver Broncos,10,SOLD,nicksim09966
+New England Patriots,12,SOLD,rosstheboss112
+MTN West,8,SOLD,ericrad19027
+Jacksonville Jaguars,8,SOLD,owensta1211
+Philadelphia Eagles,12,SOLD,romjosh42041
+MAC + Jackson State,12,SOLD,ericrad19027
+New York Giants,9,SOLD,rosstheboss112
+"Houston Texans, USA",14,SOLD,ericrad19027
+"Los Angeles Chargers, New York Jets",15,SOLD,higaaron02227
+"Indianapolis Colts, American",9,SOLD,owensta1211

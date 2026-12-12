@@ -1,34 +1,26 @@
 spot,price,state,buyer
-Cleveland Browns,,OPEN,
-CHASER 1,,OPEN,
-Arizona Cardinals,,OPEN,
-Carolina Panthers,,OPEN,
-Dallas Cowboys,,OPEN,
-Atlanta Falcons,,OPEN,
-CHASER 2,,OPEN,
-CHASER 3,,OPEN,
-Cincinnati Bengals,,OPEN,
-Detroit Lions,,OPEN,
-Indianapolis Colts,,OPEN,
-CHASER 4,,OPEN,
-Los Angeles Rams,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 5,,OPEN,
-Los Angeles Chargers,,OPEN,
-Houston Texans,,OPEN,
-CHASER 6,,OPEN,
-Miami Dolphins,,OPEN,
-Tennessee Titans,,OPEN,
-Minnesota Vikings,,OPEN,
-CHASER 7,,OPEN,
-New York Jets,,OPEN,
-Pittsburgh Steelers,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 9,,OPEN,
-Philadelphia Eagles,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-CHASER 10,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-CHASER 8,,OPEN,
+CHASER 9,18,SOLD,bennettstyle
+Miami Dolphins,16,SOLD,harrisonsellscard
+Atlanta Falcons,15,SOLD,harrisonsellscard
+Philadelphia Eagles,19,SOLD,ausmichael30068
+New York Jets,23,SOLD,ausmichael30068
+CHASER 10,25,SOLD,ausmichael30068
+CHASER 8,18,SOLD,harrisonsellscard
+CHASER 3,17,SOLD,ausmichael30068
+Cleveland Browns,11,SOLD,bryceg22
+Dallas Cowboys,13,SOLD,southslide85
+Carolina Panthers,18,SOLD,rousingsermon
+CHASER 4,19,SOLD,southslide85
+CHASER 2,15,SOLD,bryceg22
+Los Angeles Chargers,8,SOLD,cook3842
+CHASER 6,11,SOLD,ausmichael30068
+Arizona Cardinals,11,SOLD,cook3842
+CHASER 7,9,SOLD,cbyrd23
+Houston Texans,10,SOLD,southslide85
+CHASER 1,9,SOLD,cook3842
+Tampa Bay Buccaneers,7,SOLD,southslide85
+Detroit Lions,10,SOLD,southslide85
+Kansas City Chiefs,10,SOLD,southslide85
+Pittsburgh Steelers,11,SOLD,southslide85
+CHASER 5,10,SOLD,rgorman17
+"Cincinnati Bengals, Indianapolis Colts, Los Angeles Rams, Jacksonville Jaguars, Tennessee Titans, Minnesota Vikings, New Orleans Saints, San Francisco 49ers, Seattle Seahawks",8,SOLD,southslide85

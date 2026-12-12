@@ -1,38 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-ALL SEC,,OPEN,
-ALL BIG 10,,OPEN,
-ALL BIG 12,,OPEN,
-ALL ACC,,OPEN,
-ALL NON POWER 5 NIL,,OPEN,
+#1,7,SOLD,snugscardshop
+San Francisco 49ers,9,SOLD,snugscardshop
+Kansas City Chiefs,9,SOLD,snugscardshop
+Detroit Lions,10,SOLD,snugscardshop
+New York Giants,9,SOLD,snugscardshop
+Cincinnati Bengals,9,SOLD,eddiellona7
+Baltimore Ravens,13,SOLD,eddiellona7
+Los Angeles Rams,9,SOLD,snugscardshop
+Philadelphia Eagles,8,SOLD,beebizzle02
+Denver Broncos,9,SOLD,snugscardshop
+ALL ACC,11,SOLD,eddiellona7
+Cleveland Browns,9,SOLD,snugscardshop
+Pittsburgh Steelers,9,SOLD,snugscardshop
+Green Bay Packers,10,SOLD,lucastra61305
+Houston Texans,9,SOLD,snugscardshop
+Buffalo Bills,11,SOLD,eddiellona7
+ALL BIG 10,8,SOLD,beebizzle02
+#18,9,SOLD,eddiellona7
+Atlanta Falcons,9,SOLD,snugscardshop
+Seattle Seahawks,9,SOLD,snugscardshop
+ALL NON POWER 5 NIL,9,SOLD,eddiellona7
+Chicago Bears,8,SOLD,beebizzle02
+Miami Dolphins,8,SOLD,nicholaslou88696
+Dallas Cowboys,7,SOLD,woodburning
+Minnesota Vikings,12,SOLD,woodburning
+ALL BIG 12,8,SOLD,woodburning
+Los Angeles Chargers,8,SOLD,eddiellona7
+Las Vegas Raiders,11,SOLD,woodburning
+Carolina Panthers,9,SOLD,eddiellona7
+Tampa Bay Buccaneers,10,SOLD,woodburning
+New Orleans Saints,10,SOLD,woodburning
+Washington Commanders,12,SOLD,mrmeatball78
+New York Jets,10,SOLD,giantgoatfrog11
+Indianapolis Colts,10,SOLD,beebizzle02
+Arizona Cardinals,12,SOLD,giantgoatfrog11
+ALL SEC,11,SOLD,woodburning
+Tennessee Titans,10,SOLD,giantgoatfrog11
+New England Patriots,11,SOLD,woodburning
+Jacksonville Jaguars,3,SOLD,mrmeatball78

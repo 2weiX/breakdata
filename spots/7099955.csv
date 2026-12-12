@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Notre Dame,49,OPEN,
 Oklahoma State + Miami,80,SOLD,cardsdepottexas
 Texas,49,SOLD,imaverickl
 Mississippi State,37,OPEN,
@@ -11,7 +10,6 @@ California,22,OPEN,
 Washington,20,OPEN,
 Texas Tech,20,OPEN,
 Oregon,19,OPEN,
-Alabama,18,OPEN,
 Georgia,9,SOLD,ianatt70797
 Kentucky,18,OPEN,
 Texas A&M,18,OPEN,
@@ -75,9 +73,11 @@ New Mexico,5,OPEN,
 Duke,4,OPEN,
 Navy,3,OPEN,
 Charlotte,2,OPEN,
-WSU,1,OPEN,
-Georgia Tech,1,OPEN,
 Marshall,1,OPEN,
 Southern Mississippi,1,OPEN,
-Virginia Tech,1,OPEN,
 ,1,OPEN,
+Notre Dame,40,SOLD,71mm71
+Alabama,14,SOLD,71mm71
+WSU,1,SOLD,chtinaz74
+Georgia Tech,1,SOLD,chtinaz74
+Virginia Tech,1,SOLD,chtinaz74
