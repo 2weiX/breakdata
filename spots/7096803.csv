@@ -1,33 +1,21 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Philadelphia Eagles,1,SOLD,caliraider
+New England Patriots,1,SOLD,tammtcor
+Tennessee Titans,1,SOLD,a_baker44
+Jacksonville Jaguars,4,SOLD,a_baker44
+Arizona Cardinals,1,SOLD,caliraider
+Dallas Cowboys,1,SOLD,caliraider
+Seattle Seahawks,2,SOLD,caliraider
+Denver Broncos,10,SOLD,a_baker44
+Pittsburgh Steelers,2,SOLD,a_baker44
+Atlanta Falcons,5,SOLD,adrienelam
+Las Vegas Raiders,6,SOLD,a_baker44
+Kansas City Chiefs,7,SOLD,mattcolvin1103
+New York Giants,2,SOLD,recjason
+Buffalo Bills,2,SOLD,caliraider
+Cincinnati Bengals,4,SOLD,a_baker44
+Cleveland Browns,3,SOLD,mattcolvin1103
+New York Jets,5,SOLD,brad4455
+Tampa Bay Buccaneers,6,SOLD,mattcolvin1103
+Detroit Lions,7,SOLD,adrienelam
+#20,1,OPEN,
