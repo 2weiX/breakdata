@@ -1,12 +1,7 @@
 spot,price,state,buyer
-Arizona Cardinals,400,OPEN,
-Baltimore Ravens,155,OPEN,
 Buffalo Bills,240,SOLD,mickeypr16
 Carolina Panthers,95,SOLD,woosoxbaseball412
 Cincinnati Bengals,115,SOLD,romeohotel
-Cleveland Browns,185,OPEN,
-Dallas Cowboys,220,OPEN,
-Denver Broncos,160,OPEN,
 Detroit Lions,145,SOLD,j_ry_shug
 Green Bay Packers,105,SOLD,thetestguy
 Houston Texans,55,SOLD,mickeypr16
@@ -15,19 +10,24 @@ Jacksonville Jaguars,90,SOLD,dangerlogan
 Kansas City Chiefs,312,SOLD,julianlam84927
 Las Vegas Raiders,447,SOLD,julianlam84927
 Los Angeles Chargers,42,SOLD,julianlam84927
-Los Angeles Rams,375,OPEN,
 Miami Dolphins,50,SOLD,edp1321
 Minnesota Vikings,75,SOLD,billiemissile
-New England Patriots,420,OPEN,
-New Orleans Saints,240,OPEN,
-New York Giants,320,OPEN,
-New York Jets,225,OPEN,
-Philadelphia Eagles,205,OPEN,
 Pittsburgh Steelers,285,SOLD,julianlam84927
 San Francisco 49ers,130,SOLD,sssmokincards
 Seattle Seahawks,150,SOLD,mickeypr16
 Tampa Bay Buccaneers,110,SOLD,collectiballers
-Tennessee Titans,350,OPEN,
-Washington Commanders,180,OPEN,
 Atlanta Falcons,95,SOLD,braydenlin10
 Chicago Bears,210,SOLD,betternamelater
+Arizona Cardinals,370,OPEN,
+Baltimore Ravens,135,OPEN,
+Cleveland Browns,140,OPEN,
+Dallas Cowboys,175,OPEN,
+Denver Broncos,145,OPEN,
+Los Angeles Rams,220.5,SOLD,2sonscards
+New England Patriots,260,OPEN,
+New Orleans Saints,190,OPEN,
+New York Giants,220,OPEN,
+New York Jets,185,OPEN,
+Philadelphia Eagles,175,OPEN,
+Tennessee Titans,240,OPEN,
+Washington Commanders,155,OPEN,

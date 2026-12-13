@@ -1,10 +1,8 @@
 spot,price,state,buyer
 Atlanta Falcons,28,OPEN,
-Buffalo Bills,72,OPEN,
 Carolina Panthers,32,SOLD,cburt
 Chicago Bears,55,SOLD,sjpeschke
 Cincinnati Bengals,60,OPEN,
-Cleveland Browns,64,OPEN,
 Dallas Cowboys,60,OPEN,
 Denver Broncos,60,OPEN,
 Detroit Lions and Houston Texans,65,SOLD,cburt
@@ -26,4 +24,6 @@ Pittsburgh Steelers,60,SOLD,queesh44
 San Francisco 49ers,68,OPEN,
 Seattle Seahawks,60,OPEN,
 Tampa Bay Buccaneers,68,OPEN,
-Tennessee Titans,68,OPEN,
+Buffalo Bills,64,OPEN,
+Cleveland Browns,44.8,SOLD,larrymink85
+Tennessee Titans,47.6,SOLD,queesh44

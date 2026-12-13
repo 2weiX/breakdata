@@ -2,53 +2,37 @@ spot,price,state,buyer
 Alabama/Akron,14,SOLD,driver2270
 Auburn,10,SOLD,shecov
 Arizona/ASU/App State,9,SOLD,shecov
-Arkansas,7,OPEN,
-Baylor,12,OPEN,
-Boise State,7,OPEN,
-Florida St/Boston College,10,OPEN,
 BYU,12,SOLD,db0932
 California,6.5,SOLD,kylbod
-Cincinnati/Charlotte,5,OPEN,
-Clemson/Colorado,10,OPEN,
 Delaware/Fresno St,3,SOLD,shecov
 Florida,15,SOLD,adamp44
-Georgia/Gtech,12,OPEN,
-Houston,7,OPEN,
-Illinois,7,OPEN,
 Indiana,13.6,SOLD,shecov
-Iowa/IowaSt,8,OPEN,
-Kansas/KSU,10,OPEN,
-Kentucky/Louisiana,10,OPEN,
-Louisville/Marshall,5,OPEN,
 LSU,20,SOLD,yakob92
-Maryland,6,OPEN,
 Miami,25,SOLD,shecov
 Michigan,25,SOLD,mike_bl
-MSU/Minnesota,8,OPEN,
-Mississippi State,25,OPEN,
-Missouri/Navy,8,OPEN,
-NCST/UNC/NewMexico,6,OPEN,
-Nebraska,8,OPEN,
 Notre Dame,32,SOLD,tmill1
 Ohio State,14,SOLD,jporter23
 Oklahoma State,20,SOLD,tsweitzer
-Penn State/Northwestern,6,OPEN,
 Ole Miss,15,SOLD,driver2270
-Pittsburgh/Purdue,10,OPEN,
-SDSU/Rutgers,8,OPEN,
-South Carolina/SMU,12,OPEN,
-Stanford/Syracuse/Smiss,6,OPEN,
-Tennessee/TCU,15,OPEN,
 Texas,30,SOLD,adamp44
-Texas A&M,15,OPEN,
 TexasTech/TexasSt,8,SOLD,cmass22
-UCF/Tulsa,5,OPEN,
-UCLA/Uconn/UNLV,8,OPEN,
 USC,12.75,SOLD,robertorod423
 Utah,4.8,SOLD,db0932
 Vanderbilt/WakeForest/Oklahoma,25,SOLD,yakob92
-Virginia/Vtech,6,OPEN,
-Washington,10,OPEN,
-West Virginia,7,OPEN,
-Wisconsin/WMU/Wyoming,7,OPEN,
 Oregon,12,SOLD,cmass22
+Baylor,8,SOLD,kylbod
+Boise State,3.5,SOLD,hookem83
+Clemson/Colorado,6.4,SOLD,cw89gt
+Georgia/Gtech,13,SOLD,yakob92
+Kentucky/Louisiana,6.4,SOLD,cw89gt
+Mississippi State,20,SOLD,yakob92
+Missouri/Navy,30,SOLD,cardnostalgia
+Penn State/Northwestern,5,SOLD,driver2270
+Pittsburgh/Purdue/MSU/Minn/WVU/Iowa/IowaSt,22,SOLD,kylbod
+SDSU/Rutgers,6,SOLD,yakob92
+Tennessee/TCU/Kansas/KSU/SC/SMU/FSU/BC,30,SOLD,driver2270
+Texas A&M,15,SOLD,driver2270
+UCF/Tulsa,5,SOLD,cmass22
+UCLA/Uconn/UNLV,8,SOLD,driver2270
+Washington/Nebraska,10,SOLD,hookem83
+Wisconsin/WMU/Wyoming,6,SOLD,driver2270

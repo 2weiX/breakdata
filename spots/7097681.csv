@@ -2,28 +2,19 @@ spot,price,state,buyer
 Alabama Crimson Tide,225,OPEN,
 Arizona Cardinals,100,SOLD,sayitaintsmo
 Arizona State Sun Devils,12,SOLD,handcuffs
-Arkansas Razorbacks,50,OPEN,
-Atlanta Falcons,75,OPEN,
 Auburn Tigers,14,SOLD,famoussheamus
-Baltimore Ravens,100,OPEN,
 Boston College Eagles,17,SOLD,timban12
-Buffalo Bills,125,OPEN,
 BYU Cougars,200,OPEN,
 Cal Golden Bears,150,OPEN,
 Carolina Panthers,150,OPEN,
-Chicago Bears,100,OPEN,
-Cincinnati Bengals,75,OPEN,
 Clemson Tigers,60,SOLD,famoussheamus
 Cleveland Browns,30,SOLD,sayitaintsmo
 Colorado Buffaloes,10,SOLD,famoussheamus
 Dallas Cowboys,200,OPEN,
 Denver Broncos,130,SOLD,inouye33
 Detroit Lions,275,OPEN,
-Duke Blue Devils,40,OPEN,
-Florida Gators,125,OPEN,
 Georgia Bulldogs,200,SOLD,zanderson25
 Green Bay Packers,75,SOLD,sayitaintsmo
-High School And NON LISTED COLLEGES,100,OPEN,
 Houston Cougars,35,SOLD,famoussheamus
 Illinois Fighting Illini,14,SOLD,famoussheamus
 Indiana Hoosiers,100,SOLD,sayitaintsmo
@@ -43,28 +34,22 @@ Michigan Wolverines,60,SOLD,royale747
 Minnesota Vikings,125,OPEN,
 NC State Wolfpack,13,SOLD,famoussheamus
 Nebraska Cornhuskers,35,SOLD,famoussheamus
-New Orleans Saints,150,OPEN,
 New York Giants,175,OPEN,
 New York Jets,100,OPEN,
 North Carolina Tar Heels,14,SOLD,famoussheamus
-Notre Dame Fighting Irish,400,OPEN,
 Ohio State Buckeyes,295,SOLD,timban12
 Oklahoma Sooners,200,OPEN,
-Oklahoma State Cowboys,350,OPEN,
 Ole Miss Rebels,350,OPEN,
 Oregon Ducks,300,SOLD,sayitaintsmo
-Penn State Nittany Lions,75,OPEN,
 Philadelphia Eagles,40,SOLD,nightgravy
 Pittsburgh Steelers,40,SOLD,jayyydawgvic
 San Francisco 49ers,25,SOLD,timban12
 SMU Mustangs,17.5,SOLD,zanderson25
 South Carolina Gamecocks,100,SOLD,famoussheamus
 Stanford Cardinal,15,SOLD,timban12
-Tampa Bay Buccaneers,50,OPEN,
 TCU Horned Frogs,14,SOLD,famoussheamus
 Tennessee Titans,35,SOLD,nightgravy
 Tennessee Volunteers,15,SOLD,famoussheamus
-Texas A&M Aggies,75,OPEN,
 Texas Longhorns,160,SOLD,kmurph2708
 Texas Tech Red Raiders,50,SOLD,famoussheamus
 USC Trojans,300,OPEN,
@@ -77,3 +62,18 @@ Florida State Seminoles,25,SOLD,famoussheamus
 Houston Texans,25,SOLD,sayitaintsmo
 New England Patriots,70,SOLD,worobel
 Seattle Seahawks,25,SOLD,timban12
+Arkansas Razorbacks,20,SOLD,jayyydawgvic
+Atlanta Falcons,49,SOLD,zanderson25
+Baltimore Ravens,60,SOLD,famoussheamus
+Buffalo Bills,75,SOLD,timban12
+Chicago Bears,60,SOLD,tombutler784
+Cincinnati Bengals,55,SOLD,sayitaintsmo
+Duke Blue Devils,20,SOLD,jbc170
+Florida Gators,80,SOLD,sayitaintsmo
+High School And NON LISTED COLLEGES,40,SOLD,worobel
+New Orleans Saints,105,SOLD,handcuffs
+Notre Dame Fighting Irish,265,SOLD,prawnbreakers_sean
+Oklahoma State Cowboys,245,SOLD,sayitaintsmo
+Penn State Nittany Lions,40,SOLD,royale747
+Tampa Bay Buccaneers,25,SOLD,prawnbreakers_sean
+Texas A&M Aggies,40,SOLD,20golden20g

@@ -1,34 +1,58 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,410,SOLD,shaneomac144
+#2,520,SOLD,shaneomac144
+#3,490,SOLD,used82827
+Kansas City Chiefs,500,SOLD,shaneomac144
+Los Angeles Rams,575,SOLD,shaneomac144
+#6,595,SOLD,used82827
+Los Angeles Chargers,550,SOLD,shaneomac144
+Cleveland Browns,535,SOLD,shaneomac144
+Cincinnati Bengals,480,SOLD,blacktopbreaks
+Minnesota Vikings,524,SOLD,mitchelcou
+#11,525,SOLD,shaneomac144
+New England Patriots,525,SOLD,shaneomac144
+#13,555,SOLD,islesfan999_fullhouse
+#14,535,SOLD,islesfan999_fullhouse
+Pittsburgh Steelers,550,SOLD,islesfan999_fullhouse
+Chicago Bears,535,SOLD,islesfan999_fullhouse
+#17,535,SOLD,shaneomac144
+Baltimore Ravens,521,SOLD,blacktopbreaks
+#19,515,SOLD,blacktopbreaks
+Green Bay Packers,480,SOLD,jayt79
+#21,504,SOLD,jayt79
+#22,545,SOLD,shaneomac144
+#23,525,SOLD,shaneomac144
+#24,525,SOLD,shaneomac144
+#25,515,SOLD,jayt79
+Detroit Lions,695,SOLD,hutch501stlegion
+#27,565,SOLD,shaneomac144
+#28,545,SOLD,shaneomac144
+MISC,540,SOLD,jayt79
+Las Vegas Raiders,562,SOLD,shaneomac144
+Denver Broncos,545,SOLD,shaneomac144
+#32,530,SOLD,jayt79
+#33,620,SOLD,hutch501stlegion
+Buffalo Bills,556,SOLD,shaneomac144
+#35,550,SOLD,jayt79
+#36,535,SOLD,jayt79
+Philadelphia Eagles,565,SOLD,jayt79
+New York Giants,530,SOLD,jayt79
+San Francisco 49ers,369,SOLD,blacktopbreaks
+#40,360,SOLD,blacktopbreaks
+#41,360,SOLD,shaneomac144
+#42,385,SOLD,shaneomac144
+Carolina Panthers,229,SOLD,jayt79
+#44,394,SOLD,hutch501stlegion
+Dallas Cowboys,439,SOLD,hutch501stlegion
+Washington Commanders,147,SOLD,harveyiscool
+Seattle Seahawks,161,SOLD,hutch501stlegion
+Tampa Bay Buccaneers,154,SOLD,tombae1981
+Atlanta Falcons,42,SOLD,harveyiscool
+Houston Texans,51,SOLD,hutch501stlegion
+Miami Dolphins,36,SOLD,sgbear2929
+New York Jets,44,SOLD,harveyiscool
+Indianapolis Colts,54,SOLD,davdun29360
+Arizona Cardinals,63,SOLD,davdun29360
+Tennessee Titans,55,SOLD,nightowlgamer
+Jacksonville Jaguars,58,SOLD,tombae1981
+New Orleans Saints,66,SOLD,nightowlgamer

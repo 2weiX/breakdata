@@ -2,7 +2,6 @@ spot,price,state,buyer
 Arizona Cardinals,39,OPEN,
 Atlanta Falcons,13,OPEN,
 Baltimore Ravens,19,OPEN,
-Buffalo Bills,29,OPEN,
 Carolina Panthers,14,OPEN,
 Chicago Bears,49,OPEN,
 Cincinnati Bengals,15,OPEN,
@@ -14,20 +13,21 @@ Green Bay Packers,16,SOLD,brayce90
 Houston Texans,9,OPEN,
 Indianapolis Colts,13,OPEN,
 Jacksonville Jaguars,10,OPEN,
-Kansas City Chiefs,29,OPEN,
 Las Vegas Raiders,56,OPEN,
 Los Angeles Chargers,13,OPEN,
 Los Angeles Rams,44,OPEN,
 Miami Dolphins,17,OPEN,
-Minnesota Vikings,14,OPEN,
-New England Patriots,35,OPEN,
-New Orleans Saints,23,OPEN,
 New York Giants,29,OPEN,
 New York Jets,25,OPEN,
 Philadelphia Eagles,27,OPEN,
 Pittsburgh Steelers,26,OPEN,
-San Francisco 49ers,26,OPEN,
 Seattle Seahawks,22,OPEN,
-Tampa Bay Buccaneers,25,OPEN,
 Tennessee Titans,29,OPEN,
 Washington Commanders,27,OPEN,
+Buffalo Bills,25,SOLD,koeter88
+Kansas City Chiefs,29,SOLD,lauraha97
+Minnesota Vikings,12,SOLD,barabas34
+New England Patriots,35,SOLD,lauraha97
+New Orleans Saints,20,SOLD,fabian_93
+San Francisco 49ers,26,SOLD,rayleigh_j_b
+Tampa Bay Buccaneers,25,SOLD,jf21000

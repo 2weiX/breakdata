@@ -3,9 +3,9 @@ spot,price,state,buyer
 #2,9,OPEN,
 #3,9,OPEN,
 #4,9,OPEN,
-#5,9,OPEN,
 #6,9,OPEN,
 #7,9,OPEN,
-#8,9,OPEN,
 #9,9,OPEN,
 #10,9,OPEN,
+Spot 10,7.65,SOLD,rayleigh_j_b
+Spot 7,9,SOLD,jf21000

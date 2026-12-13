@@ -1,51 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals - Carson Beck (RC),55,OPEN,
 Arizona Cardinals - Jeremiyah Love (RC),60,SOLD,heffcules
 Arizona Cardinals - Others,25,SOLD,richnld
-Atlanta Falcons,75,OPEN,
 Baltimore Ravens,52.5,SOLD,mortimort
-Buffalo Bills - Josh Allen,109,OPEN,
 Buffalo Bills - Others,31.2,SOLD,kelseyvdwal
-Carolina Panthers - Bryce Young,55,OPEN,
-Carolina Panthers - Others,49,OPEN,
-Chicago Bears - Caleb Williams,99,OPEN,
 Chicago Bears - Others,38.5,SOLD,willembee
 Cincinnati Bengals - Ja'Marr Chase,19,SOLD,timen86
-Cincinnati Bengals - Joe Burrow,109,OPEN,
-Cincinnati Bengals - Others,25,OPEN,
-Cleveland Browns - Denzel Boston (RC),45,OPEN,
 Cleveland Browns - KC Concepcion (RC),20.3,SOLD,margorka
 Cleveland Browns - Others,23.2,SOLD,margorka
 Dallas Cowboys - Caleb Downs (RC),25,SOLD,heffcules
 Dallas Cowboys - Dak Prescott,39,SOLD,jwhv1
 Dallas Cowboys - Others,45,SOLD,jwhv1
-Denver Broncos - Bo Nix,65,OPEN,
-Denver Broncos - Others,65,OPEN,
 Detroit Lions Full team ,80,SOLD,patriikcerny
 Green Bay Packers,85,SOLD,heffcules
-Houston Texans,69,OPEN,
-Indianapolis Colts,69,OPEN,
 Jacksonville Jaguars - Others,14,SOLD,rikigronk87
 Jacksonville Jaguars - Trevor Lawrence,38,SOLD,rikigronk87
 Kansas City Chiefs - Others,36,SOLD,kevkus
-Kansas City Chiefs - Patrick Mahomes II,199,OPEN,
 Las Vegas Raiders - Fernando Mendoza (RC),175,SOLD,1pepe
-Las Vegas Raiders - Others,49,OPEN,
-Los Angeles Chargers,75,OPEN,
 Los Angeles Rams - Matthew Stafford,32,SOLD,gutschi03
 Los Angeles Rams - Myles Garrett,30,SOLD,gutschi03
 Los Angeles Rams - Others,23.2,SOLD,luckyducky45
 Los Angeles Rams - Ty Simpson (RC),40,SOLD,gutschi03
-Miami Dolphins,109,OPEN,
-Minnesota Vikings - Justin Jefferson,89,OPEN,
 Minnesota Vikings - Others,17,SOLD,matthiasradakovits83
 New England Patriots - Drake Maye,50,SOLD,tcgitsme
 New England Patriots - Others,32,SOLD,87hollywood87
-New England Patriots / Tampa Bay Buccaneers - Tom Brady,195,OPEN,
-New Orleans Saints - Jordyn Tyson (RC),45,OPEN,
 New Orleans Saints - Others,46,SOLD,holundermann
-New York Giants - Arvell Reese (RC),49,OPEN,
-New York Giants - Jaxson Dart,45,OPEN,
 New York Giants - Others,44,SOLD,kelseyvdwal
 New York Jets - David Bailey (RC),38.5,SOLD,nacas1990
 New York Jets - Others,38.5,SOLD,bobbytail
@@ -53,15 +31,37 @@ Philadelphia Eagles - Jalen Hurts,28,SOLD,moritzml38617
 Philadelphia Eagles - Makai Lemon (RC),35,SOLD,moritzml38617
 Philadelphia Eagles - Others,42,SOLD,moritzml38617
 Pittsburgh Steelers - Aaron Rodgers & Drew Allar,35,SOLD,gonzagarci
-Pittsburgh Steelers - Others,79,OPEN,
 San Francisco 49ers - Brock Purdy,71.2,SOLD,mca96
 San Francisco 49ers - Others,38.5,SOLD,danielber23
 Seattle Seahawks - Jaxon Smith-Njigba,79,SOLD,kilorh
 Seattle Seahawks - Others,39,SOLD,moritzml38617
 Tampa Bay Buccaneers - Others,36,SOLD,wout_t
-Tennessee Titans - Cam Ward,49,OPEN,
 Tennessee Titans - Carnell Tate,40,SOLD,mathieubru
 Tennessee Titans - Others,17.67,SOLD,mathieubru
-Washington Commanders - Jayden Daniels,79,OPEN,
 Washington Commanders - Others,11,SOLD,mathieubru
 Washington Commanders - Sonny Styles,11,SOLD,mathieubru
+Arizona Cardinals - Carson Beck (RC),30,SOLD,xbaito
+Atlanta Falcons,34,SOLD,koeter88
+Buffalo Bills - Josh Allen,87.2,SOLD,deusmaximus
+Carolina Panthers - Bryce Young,20.9,SOLD,marco_thi
+Carolina Panthers - Others,35,SOLD,henne_svd
+Chicago Bears - Caleb Williams,70,SOLD,toppertjevannoord
+Cincinnati Bengals - Joe Burrow,87.2,SOLD,deusmaximus
+Cincinnati Bengals - Others,12,SOLD,8ight6ix
+Cleveland Browns - Denzel Boston (RC),20.46,SOLD,davidsobes44
+Denver Broncos - Bo Nix,55,SOLD,thank_you_de
+Denver Broncos - Others,39,SOLD,thedue
+Houston Texans,55.2,SOLD,rhelaps
+Indianapolis Colts,33,SOLD,luckyducky45
+Kansas City Chiefs - Patrick Mahomes II,76,SOLD,kelseyvdwal
+Las Vegas Raiders - Others,35,SOLD,llaalv
+Los Angeles Chargers,50,SOLD,heffcules
+Miami Dolphins,44.65,SOLD,xbaito
+Minnesota Vikings - Justin Jefferson,28.83,SOLD,kelseyvdwal
+New England Patriots / Tampa Bay Buccaneers - Tom Brady,139.5,SOLD,heffcules
+New Orleans Saints - Jordyn Tyson (RC),36,SOLD,deusmaximus
+New York Giants - Arvell Reese (RC),30,SOLD,marco_thi
+New York Giants - Jaxson Dart,28.5,SOLD,llaalv
+Pittsburgh Steelers - Others,36,SOLD,alex889cards
+Tennessee Titans - Cam Ward,25.65,SOLD,danlos80
+Washington Commanders - Jayden Daniels,40,SOLD,gemstonecity_nico

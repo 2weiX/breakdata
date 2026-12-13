@@ -1,33 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,19,OPEN,
-Atlanta Falcons,99,OPEN,
-Baltimore Ravens,49,OPEN,
-Buffalo Bills,29,OPEN,
-Carolina Panthers,199,OPEN,
-Chicago Bears,19,OPEN,
-Cincinnati Bengals,79,OPEN,
-Cleveland Browns,19,OPEN,
-Dallas Cowboys,49,OPEN,
-Denver Broncos,76,OPEN,
-Detroit Lions,99,OPEN,
-Green Bay Packers,49,OPEN,
-Houston Texans,229,OPEN,
-Indianapolis Colts,79,OPEN,
-Jacksonville Jaguars,19,OPEN,
 Kansas City Chiefs,99,SOLD,jogray8
-Las Vegas Raiders,89,OPEN,
-Los Angeles Chargers,49,OPEN,
-Los Angeles Rams,19,OPEN,
-Miami Dolphins,49,OPEN,
-Minnesota Vikings,49,OPEN,
-New England Patriots,19,OPEN,
-New Orleans Saints,19,OPEN,
-New York Giants,59,OPEN,
-New York Jets,19,OPEN,
-Philadelphia Eagles,59,OPEN,
-Pittsburgh Steelers,19,OPEN,
-San Francisco 49ers,99,OPEN,
-Seattle Seahawks,199,OPEN,
-Tampa Bay Buccaneers,19,OPEN,
-Tennessee Titans,49,OPEN,
-Washington Commanders,19,OPEN,
+Arizona Cardinals,10,SOLD,johnm12171
+"Atlanta Falcons, San Fransisco 49ers",120,SOLD,johnm12171
+Baltimore Ravens,40,SOLD,mrarsenalace
+Buffalo Bills,25,SOLD,gomuriel1
+"Carolina Panthers, Texans, Chargers",275,SOLD,mattynel
+Chicago Bears,15,SOLD,johnm12171
+"Cincinnati Bengals, Seahawks, Colts, Broncos  ",350,SOLD,mattynel
+Cleveland Browns,15,SOLD,johnm12171
+Dallas Cowboys,40,SOLD,kyleear04857
+Detroit Lions,85,SOLD,bendro02927
+Green Bay Packers,35,SOLD,johnm12171
+Jacksonville Jaguars,19,SOLD,kungfoo
+Las Vegas Raiders,45,SOLD,johnm12171
+Los Angeles Rams,19,SOLD,dpj64
+Miami Dolphins,35,SOLD,johnm12171
+Minnesota Vikings,25,SOLD,hobieleo
+New England Patriots,19,SOLD,stegyysportscards
+New Orleans Saints,19,SOLD,stegyysportscards
+New York Giants,30,SOLD,hobieleo
+Philadelphia Eagles,30,SOLD,santanadrose
+"Pittsburgh Steelers, New York Jets",35,SOLD,bendro02927
+Tampa Bay Buccaneers,19,SOLD,santanadrose
+Tennessee Titans,30,SOLD,hobieleo
+Washington Commanders,10,SOLD,santanadrose

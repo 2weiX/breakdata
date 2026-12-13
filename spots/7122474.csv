@@ -1,0 +1,25 @@
+spot,price,state,buyer
+"Rams, Lakers, Angels, Sparks",10,SOLD,andrewliss
+"Texans, Rockets, Astros, Comets",1,SOLD,doubledown843
+"Bills, Raptors, Blue Jays, Tempo",3,SOLD,doubledown843
+"Steelers, Spurs, Pirates",5,SOLD,doubledown843
+"Packers, Bucks, Brewers",2,SOLD,yeppers
+"Bears, Bulls, Cubs, Sky",6,SOLD,yeppers
+"Colts, Pacers, White Sox, Fever",5,SOLD,doubledown843
+#8,7,SOLD,yeppers
+"Broncos, Nuggets, Rockies",5,SOLD,doubledown843
+"Ravens, SAC Kings, Orioles, Monarchs",6,SOLD,doubledown843
+"Bengals, Reds, Conn SUN",10,SOLD,doubledown843
+"Vikings, Wolves, Twins, Lynx",9,SOLD,baconsamwitch
+"Patriots, Celtics, Red Sox",8,SOLD,baconsamwitch
+"Cowboys, Mavericks, Rangers, Wings",1,SOLD,doubledown843
+"Falcons, Hawks, Braves, Dream",5,SOLD,norbeau
+"Chargers, Clippers, Dodgers",11,SOLD,baconsamwitch
+"Commanders, Wizards, Nationals, Mystics",9,SOLD,norbeau
+"Raiders, Jazz, Athletics, Aces",8,SOLD,doubledown843
+"Seahawks, Trail Blazers, Mariners, Storm",5,SOLD,norbeau
+"Chiefs. Thunder, Royals",5,SOLD,zatt1010
+"Eagles, 76ers, Phillies",5,SOLD,zatt1010
+"49ers, Warriors, SFGiants, Valkaries",10,SOLD,doubledown843
+"Saints, Pelicans",1,SOLD,zatt1010
+#24,1,OPEN,
