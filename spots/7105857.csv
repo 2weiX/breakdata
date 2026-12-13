@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Los Angeles Rams	LA Clippers	Los Angeles Dodgers,28,SOLD,mclovins98
-New York Jets	New York Knicks	New York Mets,25,SOLD,mclovins98
+trade,25,SOLD,mclovins98
 San Francisco 49ers	Golden State Warriors,30,SOLD,mclovins98
 Jacksonville Jaguars	Orlando Magic	San Diego Padres,30,SOLD,mclovins98
 Chicago Bears	Chicago Bulls	Chicago White Sox,25,SOLD,the_big_dumper
@@ -11,4 +11,25 @@ Philadelphia Eagles	Philadelphia 76ers,25,SOLD,wolocw
 Denver Broncos	Denver Nuggets	Colorado Rockies,25,SOLD,the_big_dumper
 Cincinnati Bengals	Indiana Pacers	Cincinnati Reds,25,SOLD,the_big_dumper
 Buffalo Bills	Toronto Raptors	Toronto Blue Jays,25,SOLD,the_big_dumper
-#13,1,OPEN,
+Indianapolis Colts	Boston Celtics	Chicago Cubs,25,SOLD,dogfather56
+Arizona Cardinals	Phoenix Suns	Arizona Diamondbacks,25,SOLD,the_big_dumper
+Carolina Panthers	Charlotte Hornets	Philadelphia Phillies,25,SOLD,dogfather56
+Pittsburgh Steelers	Memphis Grizzlies	Pittsburgh Pirates,25,SOLD,wolocw
+Atlanta Falcons	Atlanta Hawks	Atlanta Braves,25,SOLD,coleuswizard
+Detroit Lions	Detroit Pistons	Detroit Tigers,31,SOLD,wolocw
+Seattle Seahawks	Portland Trail Blazers	Seattle Mariners,25,SOLD,the_big_dumper
+Tennessee Titans	San Antonio Spurs	San Francisco Giants,27,SOLD,wolocw
+Las Vegas Raiders	Sacramento Kings	Athletics,25,SOLD,coleuswizard
+Tampa Bay Buccaneers		Tampa Bay Rays,25,SOLD,mclovins98
+New England Patriots		Boston Red Sox,25,SOLD,mclovins98
+#24,25,SOLD,mclovins98
+New York Jets	New York Knicks	New York Mets,25,SOLD,wolocw
+Cleveland Browns	Cleveland Cavaliers	Cleveland Guardians,25,SOLD,wolocw
+Kansas City Chiefs	Oklahoma City Thunder	Kansas City Royals,25,SOLD,remitank
+Green Bay Packers	Milwaukee Bucks	Milwaukee Brewers,27,SOLD,cmattson99
+Miami Dolphins	Miami Heat	Miami Marlins,18,SOLD,coleuswizard
+Washington Commanders	Utah Jazz	Washington Nationals,17,SOLD,coleuswizard
+New York Giants	Brooklyn Nets	New York Yankees,16,SOLD,bccardvault1
+Baltimore Ravens	Washington Wizards	Baltimore Orioles,10,SOLD,remitank
+New Orleans Saints	New Orleans Pelicans	St. Louis Cardinals,7,SOLD,remitank
+Houston Texans	Houston Rockets	Houston Astros,5,SOLD,bccardvault1

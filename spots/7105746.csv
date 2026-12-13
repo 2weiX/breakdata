@@ -1,38 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-ALL SEC,,OPEN,
-ALL BIG 10,,OPEN,
-ALL BIG 12,,OPEN,
-ALL ACC,,OPEN,
-ALL NON POWER 5 NIL,,OPEN,
+Pittsburgh Steelers,9,SOLD,woodburning
+ALL SEC,10,SOLD,woodburning
+ALL ACC,8,SOLD,beebizzle02
+#4,9,SOLD,woodburning
+Las Vegas Raiders,9,SOLD,woodburning
+Miami Dolphins,9,SOLD,woodburning
+New Orleans Saints,8,SOLD,beebizzle02
+Washington Commanders,7,SOLD,woodburning
+Buffalo Bills,7,SOLD,woodburning
+Minnesota Vikings,8,SOLD,woodburning
+Seattle Seahawks,8,SOLD,olivas702
+Kansas City Chiefs,10,SOLD,woodburning
+Tennessee Titans,7,SOLD,olivas702
+Chicago Bears,13,SOLD,olivas702
+Indianapolis Colts,1,SOLD,beebizzle02
+Philadelphia Eagles,8,SOLD,beebizzle02
+Cleveland Browns,8,SOLD,woodburning
+Denver Broncos,8,SOLD,woodburning
+New York Giants,8,SOLD,beebizzle02
+ALL BIG 10,4,SOLD,schmeatwagon
+Cincinnati Bengals,8,SOLD,leprechaunsean9
+ALL BIG 12,7,SOLD,beebizzle02
+ALL NON POWER 5 NIL,5,SOLD,woodburning
+Dallas Cowboys,6,SOLD,woodburning
+Arizona Cardinals,7,SOLD,woodburning
+Carolina Panthers,4,SOLD,woodburning
+Atlanta Falcons,7,SOLD,beebizzle02
+New England Patriots,7,SOLD,woodburning
+New York Jets,4,SOLD,leprechaunsean9
+Jacksonville Jaguars,6,SOLD,chase5521
+Tampa Bay Buccaneers,8,SOLD,chase5521
+Los Angeles Rams,3,SOLD,schmeatwagon
+Detroit Lions,7,SOLD,woodburning
+Green Bay Packers,4,SOLD,wmurphy45
+San Francisco 49ers,4,SOLD,beebizzle02
+Los Angeles Chargers,4,SOLD,woodburning
+Baltimore Ravens,3,SOLD,wmurphy45
+Houston Texans,3,SOLD,wmurphy45

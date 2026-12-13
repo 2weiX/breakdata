@@ -1,8 +1,9 @@
 spot,price,state,buyer
 Arizona Cardinals,21.7,SOLD,feedme74457
-Atlanta Falcons,18,OPEN,
+Atlanta Falcons,14.4,SOLD,joedengler93
 Baltimore Ravens,23,OPEN,
 Carolina Panthers,17,OPEN,
+Chicago Bears,17,SOLD,rockobreakins
 Cincinnati Bengals,20,OPEN,
 Cleveland Browns,16,SOLD,863barry
 Dallas Cowboys,28,SOLD,eternalfaith
@@ -11,27 +12,11 @@ Detroit Lions,29,OPEN,
 Green Bay Packers,39,OPEN,
 Houston Texans,13,OPEN,
 Indianapolis Colts,29,OPEN,
-Jacksonville Jaguars,20,OPEN,
-Kansas City Chiefs,23,OPEN,
-Los Angeles Chargers,31,OPEN,
-Los Angeles Rams,36,OPEN,
+Las Vegas Raiders/ raiders,35,SOLD,ny2cabreaks
 Miami Dolphins,18.7,SOLD,carla22
 Minnesota Vikings,24.8,SOLD,enna666
-New England Patriots,35,OPEN,
-New Orleans Saints,23,OPEN,
-New York Jets,31,OPEN,
+New Orleans Saints,18.4,SOLD,joedengler93
 Philadelphia Eagles,20,SOLD,joedengler93
 Pittsburgh Steelers,31,SOLD,kzooripz
 San Francisco 49ers,23,SOLD,rockobreakins
-Seattle Seahawks,23,OPEN,
-Tampa Bay Buccaneers,26,OPEN,
-Tennessee Titans,23,OPEN,
-Washington Commanders,23,OPEN,
-Sec,130,OPEN,
-Big 10,117,OPEN,
-Big 12 ,91,OPEN,
-Acc,59,OPEN,
-Las Vegas Raiders/ raiders,35,SOLD,ny2cabreaks
-Chicago Bears,17,SOLD,rockobreakins
-New York Giants,35,OPEN,
- independent/other,72,OPEN,
+ independent/other,25,SOLD,razzo

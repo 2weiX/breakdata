@@ -1,30 +1,29 @@
 spot,price,state,buyer
-Carolina Panthers,32,SOLD,cburt
-Chicago Bears,55,SOLD,sjpeschke
-Dallas Cowboys,60,OPEN,
-Kansas City Chiefs,64,SOLD,kansmex316
-Los Angeles Rams,64,OPEN,
-Minnesota Vikings,60,OPEN,
-New Orleans Saints,60,OPEN,
-New York Giants,48,SOLD,rmink845
-New York Jets,60,OPEN,
-Philadelphia Eagles,60,OPEN,
-Arizona Cardinals,80,OPEN,
 Atlanta Falcons,28,OPEN,
 Buffalo Bills,72,OPEN,
+Carolina Panthers,32,SOLD,cburt
+Chicago Bears,55,SOLD,sjpeschke
 Cincinnati Bengals,60,OPEN,
-Cleveland Browns,66,OPEN,
+Cleveland Browns,64,OPEN,
+Dallas Cowboys,60,OPEN,
 Denver Broncos,60,OPEN,
 Detroit Lions and Houston Texans,65,SOLD,cburt
 Green Bay Packers,44,OPEN,
 Indianapolis Colts,36,OPEN,
 Jacksonville Jaguars,60,OPEN,
+Kansas City Chiefs,64,SOLD,kansmex316
 Las Vegas Raiders,95,SOLD,apmripz
 Los Angeles Chargers,28,SOLD,cryaboutitxo
+Los Angeles Rams,64,OPEN,
 Miami Dolphins,44,OPEN,
-New England Patriots,72,OPEN,
+Minnesota Vikings,60,OPEN,
+New England Patriots,68,OPEN,
+New Orleans Saints,60,OPEN,
+New York Giants,48,SOLD,rmink845
+New York Jets,60,OPEN,
+Philadelphia Eagles,60,OPEN,
 Pittsburgh Steelers,60,SOLD,queesh44
-San Francisco 49ers,72,OPEN,
+San Francisco 49ers,68,OPEN,
 Seattle Seahawks,60,OPEN,
-Tampa Bay Buccaneers,72,OPEN,
-Tennessee Titans,72,OPEN,
+Tampa Bay Buccaneers,68,OPEN,
+Tennessee Titans,68,OPEN,

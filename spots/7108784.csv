@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Jacksonville Jaguars,126,SOLD,cutmancards
+New York Giants,120,SOLD,cutmancards
+Los Angeles Chargers,121,SOLD,rbawab01
+Cincinnati Bengals,125,SOLD,rbawab01
+Pittsburgh Steelers,125,SOLD,rbawab01
+MISC,126,SOLD,cutmancards
+#7,124,SOLD,cutmancards
+#8,25,SOLD,ellbeau
+Cleveland Browns,116,SOLD,cutmancards
+#10,129,SOLD,cutmancards
+#11,76,SOLD,nholland164
+Detroit Lions,124,SOLD,nholland164
+#13,123,SOLD,patoc15119
+Green Bay Packers,123,SOLD,patoc15119
+New England Patriots,125,SOLD,patoc15119
+Chicago Bears,125,SOLD,patoc15119
+Philadelphia Eagles,115,SOLD,ellbeau
+Dallas Cowboys,116,SOLD,cutmancards
+Washington Commanders,125,SOLD,weijulia09976
+#21,137,SOLD,weijulia09976
+#22,115,SOLD,rbawab01
+Kansas City Chiefs,100,SOLD,patoc15119
+#24,119,SOLD,rbawab01
+Denver Broncos,105,SOLD,patoc15119
+Los Angeles Rams,113,SOLD,weijulia09976
+#27,78,SOLD,patoc15119
+Baltimore Ravens,57,SOLD,delcotrader54
+#29,67,SOLD,patoc15119
+San Francisco 49ers,65,SOLD,patoc15119
+Tampa Bay Buccaneers,42,SOLD,delcotrader54
+Buffalo Bills,8,SOLD,patoc15119
+Houston Texans,14,SOLD,cutmancards
+Minnesota Vikings,53,SOLD,rbawab01
+Atlanta Falcons,13,SOLD,sladerade
+Las Vegas Raiders,1,SOLD,cutmancards
+Tennessee Titans,24,SOLD,southernbets
+Seattle Seahawks,9,SOLD,cutmancards
+Arizona Cardinals,3,SOLD,cesarmor1121
+Carolina Panthers,15,SOLD,cutmancards
+Indianapolis Colts,2,SOLD,southernbets
+Miami Dolphins,3,SOLD,cdeleau
+"New Orleans Saints, New York Jets",3,SOLD,southernbets

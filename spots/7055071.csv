@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Alabama/Akron,14,OPEN,
+Alabama/Akron,14,SOLD,driver2270
 Auburn,10,SOLD,shecov
 Arizona/ASU/App State,9,SOLD,shecov
 Arkansas,7,OPEN,
@@ -12,7 +12,7 @@ Cincinnati/Charlotte,5,OPEN,
 Clemson/Colorado,10,OPEN,
 Delaware/Fresno St,3,SOLD,shecov
 Florida,15,SOLD,adamp44
-Georgia/Gtech,15,OPEN,
+Georgia/Gtech,12,OPEN,
 Houston,7,OPEN,
 Illinois,7,OPEN,
 Indiana,13.6,SOLD,shecov
@@ -33,10 +33,10 @@ Notre Dame,32,SOLD,tmill1
 Ohio State,14,SOLD,jporter23
 Oklahoma State,20,SOLD,tsweitzer
 Penn State/Northwestern,6,OPEN,
-Ole Miss,15,OPEN,
+Ole Miss,15,SOLD,driver2270
 Pittsburgh/Purdue,10,OPEN,
 SDSU/Rutgers,8,OPEN,
-South Carolina/SMU,15,OPEN,
+South Carolina/SMU,12,OPEN,
 Stanford/Syracuse/Smiss,6,OPEN,
 Tennessee/TCU,15,OPEN,
 Texas,30,SOLD,adamp44
@@ -46,9 +46,9 @@ UCF/Tulsa,5,OPEN,
 UCLA/Uconn/UNLV,8,OPEN,
 USC,12.75,SOLD,robertorod423
 Utah,4.8,SOLD,db0932
+Vanderbilt/WakeForest/Oklahoma,25,SOLD,yakob92
 Virginia/Vtech,6,OPEN,
 Washington,10,OPEN,
 West Virginia,7,OPEN,
 Wisconsin/WMU/Wyoming,7,OPEN,
 Oregon,12,SOLD,cmass22
-Vanderbilt/WakeForest/Oklahoma,25,SOLD,yakob92

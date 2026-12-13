@@ -1,0 +1,33 @@
+spot,price,state,buyer
+Pittsburgh Steelers,1,SOLD,anderzynripz
+Chicago Bears,1,SOLD,anderzynripz
+Arizona Cardinals,3,SOLD,billdevore
+Tampa Bay Buccaneers,2,SOLD,steve9686
+(CHASER) Dallas Cowboys,2,SOLD,bk_express
+(CHASER) Jacksonville Jaguars,2,SOLD,anderzynripz
+Indianapolis Colts,3,SOLD,billdevore
+(CHASER) Las Vegas Raiders,2,SOLD,steve9686
+Seattle Seahawks,1,SOLD,anderzynripz
+New Orleans Saints,3,SOLD,billdevore
+Kansas City Chiefs,2,SOLD,joboiii
+Houston Texans,2,SOLD,steve9686
+Carolina Panthers,1,SOLD,anderzynripz
+Baltimore Ravens,2,SOLD,steve9686
+Los Angeles Rams,2,SOLD,billdevore
+(CHASER) New York Giants,2,SOLD,steve9686
+Philadelphia Eagles,1,SOLD,anderzynripz
+Denver Broncos,1,SOLD,anderzynripz
+New York Jets,1,SOLD,anderzynripz
+Detroit Lions,2,SOLD,anderzynripz
+Minnesota Vikings,2,SOLD,billdevore
+San Francisco 49ers,2,SOLD,billdevore
+Washington Commanders,2,SOLD,justinand17412
+Los Angeles Chargers,1,SOLD,joboiii
+(CHASER) Cleveland Browns,2,SOLD,joboiii
+Buffalo Bills,3,SOLD,caseripper
+Green Bay Packers,1,SOLD,billdevore
+Miami Dolphins,3,SOLD,caseripper
+Cincinnati Bengals,1,SOLD,billdevore
+New England Patriots,1,SOLD,joboiii
+Tennessee Titans,2,SOLD,billdevore
+#32,1,OPEN,

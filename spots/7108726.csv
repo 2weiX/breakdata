@@ -1,51 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-CHASER TEAM 1,,OPEN,
-Baltimore Ravens,,OPEN,
-CHASER TEAM 2,,OPEN,
-Carolina Panthers,,OPEN,
-CHASER TEAM 3,,OPEN,
-Cincinnati Bengals,,OPEN,
-CHASER TEAM 4,,OPEN,
-Dallas Cowboys,,OPEN,
-CHASER TEAM 5,,OPEN,
-Detroit Lions,,OPEN,
-CHASER TEAM 6,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-CHASER TEAM 7,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-CHASER TEAM 8,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER TEAM 9,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-CHASER TEAM 10,,OPEN,
-CHASER TEAM 11,,OPEN,
-CHASER TEAM 12,,OPEN,
-CHASER TEAM 13,,OPEN,
-Washington Commanders,,OPEN,
-HERITAGE PACK 1,,OPEN,
-HERITAGE PACK 2,,OPEN,
-HERITAGE PACK 3,,OPEN,
-HERITAGE PACK 4,,OPEN,
-HERITAGE PACK 5,,OPEN,
-HERITAGE PACK 6,,OPEN,
-HERITAGE PACK 7,,OPEN,
-HERITAGE PACK 8,,OPEN,
-HERITAGE PACK 9,,OPEN,
-HERITAGE PACK 10,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
-B10,,OPEN,
-B12,,OPEN,
-INDEPENDENTS,,OPEN,
-AMERICAN,,OPEN,
-PACK-12,,OPEN,
-REST OF NIL,,OPEN,
+Detroit Lions,6,SOLD,uptruebreed
+#2,6,SOLD,arizonaripz
+CHASER TEAM 10,7,SOLD,jordanbla57483
+Dallas Cowboys,7,SOLD,radioactivecards
+Jacksonville Jaguars,8,SOLD,radioactivecards
+CHASER TEAM 6,10,SOLD,hashytag
+CHASER TEAM 7,17,SOLD,uptruebreed
+CHASER TEAM 1,11,SOLD,hashytag
+Las Vegas Raiders,11,SOLD,hashytag
+CHASER TEAM 5,14,SOLD,radioactivecards
+CHASER TEAM 2,14,SOLD,hashytag
+HERITAGE PACK 4,13,SOLD,radioactivecards
+HERITAGE PACK 1,12,SOLD,hashytag
+#14,12,SOLD,hashytag
+#15,12,SOLD,hashytag
+HANGER 2,13,SOLD,hashytag
+Philadelphia Eagles,8,SOLD,hashytag
+SEC,9,SOLD,hashytag
+HANGER 1,12,SOLD,hashytag
+#20,10,SOLD,hashytag
+#21,11,SOLD,hashytag
+B10,8,SOLD,hashytag
+#23,8,SOLD,hashytag
+CHASER TEAM 11,5,SOLD,hashytag
+HERITAGE PACK 5,5,SOLD,uptruebreed
+HERITAGE PACK 6,8,SOLD,hashytag
+New England Patriots,8,SOLD,hashytag
+CHASER TEAM 8,11,SOLD,hashytag
+ACC,9,SOLD,hashytag
+#30,9,SOLD,hashytag
+AMERICAN,11,SOLD,uptruebreed
+CHASER TEAM 3,10,SOLD,hashytag
+#33,8,SOLD,arizonaripz
+HERITAGE PACK 2,5,SOLD,arizonaripz
+#35,6,SOLD,arizonaripz
+CHASER TEAM 12,7,SOLD,hashytag
+#37,5,SOLD,arizonaripz
+New York Jets,7,SOLD,hashytag
+Cincinnati Bengals,8,SOLD,mattmill6
+Los Angeles Rams,6,SOLD,mattmill6
+B12,6,SOLD,mattmill6
+CHASER TEAM 4,7,SOLD,hashytag
+New Orleans Saints,5,SOLD,arizonaripz
+CHASER TEAM 9,5,SOLD,hashytag
+Arizona Cardinals,5,SOLD,hashytag
+HOLIDAY PACK,5,SOLD,hashytag

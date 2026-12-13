@@ -1,7 +1,7 @@
 spot,price,state,buyer
-Seattle Seahawks,96,SOLD,patoc15119
+#1,96,SOLD,patoc15119
 Green Bay Packers,86,SOLD,patoc15119
-Denver Broncos,93,SOLD,weijulia09976
+#3,93,SOLD,weijulia09976
 #4,96,SOLD,weijulia09976
 Baltimore Ravens,80.75,SOLD,skunkstreet
 Los Angeles Rams,77,SOLD,patoc15119
@@ -10,8 +10,37 @@ Los Angeles Rams,77,SOLD,patoc15119
 Philadelphia Eagles,75,SOLD,patoc15119
 #10,78,SOLD,hard_cards
 New York Giants,90,SOLD,2reckless_
-Tennessee Titans,115,SOLD,2reckless_
+#12,115,SOLD,2reckless_
 Kansas City Chiefs,93,SOLD,hard_cards_rips
 Los Angeles Chargers,90,SOLD,hard_cards_rips
 Washington Commanders,85,SOLD,2reckless_
-#16,92,SOLD,2reckless_
+Minnesota Vikings,92,SOLD,2reckless_
+#17,105,SOLD,2reckless_
+Dallas Cowboys,95,SOLD,pol787
+#19,97,SOLD,pol787
+Jacksonville Jaguars,86,SOLD,patoc15119
+New England Patriots,85,SOLD,weijulia09976
+Pittsburgh Steelers,68,SOLD,patoc15119
+Cleveland Browns,53,SOLD,patoc15119
+#24,56,SOLD,patoc15119
+Atlanta Falcons,53,SOLD,rbawab01
+San Francisco 49ers,57,SOLD,rbawab01
+Chicago Bears,49,SOLD,hard_cards
+#28,45,SOLD,rbawab01
+Cincinnati Bengals,41,SOLD,rbawab01
+#30,1,SOLD,showmeyourhittiez
+Miami Dolphins,21,SOLD,showmeyourhittiez
+Tampa Bay Buccaneers,23,SOLD,showmeyourhittiez
+Houston Texans,28,SOLD,showmeyourhittiez
+Buffalo Bills,27,SOLD,txhellrazor
+Las Vegas Raiders,28,SOLD,txhellrazor
+#36,17,SOLD,showmeyourhittiez
+MISC,68,SOLD,cutmancards
+Detroit Lions,60,SOLD,cutmancards
+Denver Broncos,56,SOLD,bagelscards2
+Seattle Seahawks,21,SOLD,2reckless_
+New York Jets,21,SOLD,cutmancards
+Indianapolis Colts,21,SOLD,pdxripper
+Carolina Panthers,15,SOLD,cutmancards
+Arizona Cardinals,16,SOLD,pdxripper
+"New Orleans Saints, Tennessee Titans",15,SOLD,cutmancards

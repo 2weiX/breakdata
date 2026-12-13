@@ -3,7 +3,7 @@ Akron,5,SOLD,mikeell87513
 Alabama,149,OPEN,
 Arkansas,89,OPEN,
 Auburn,69,OPEN,
-Baylor,129,OPEN,
+"Baylor, Nebraska, Rutgers",260,SOLD,tmartin33
 Boise State,39.2,SOLD,boltupchargers
 Boston College,69,OPEN,
 California,199,OPEN,
@@ -27,26 +27,25 @@ Louisiana (ULL),10,SOLD,bceagle515
 Louisville,99,OPEN,
 LSU,159.2,SOLD,mikeell87513
 Maryland,69,OPEN,
-Miami,399,OPEN,
-Michigan,399,OPEN,
+Miami,335,SOLD,genson103
+Michigan,299,SOLD,mikeell87513
 Michigan State,49,OPEN,
 Minnesota,6,SOLD,bceagle515
 NC State,35,SOLD,wangchang
-Nebraska,79,OPEN,
-Northwestern,59,OPEN,
+Northwestern,40,SOLD,patty9
 Notre Dame,349,SOLD,brianmcg10688
+Ohio State,129,SOLD,tmartin33
 Oklahoma,129,OPEN,
-Oklahoma State,399,OPEN,
+Oklahoma State,340,SOLD,wooand
 Ole Miss,79,OPEN,
 Oregon,89,OPEN,
 Penn State,49,OPEN,
 Pittsburgh,39.2,SOLD,nysports96
 Purdue,49,OPEN,
-Rutgers,69,OPEN,
 San Diego State,25,SOLD,boltupchargers
 South Carolina,111.2,SOLD,dilpel
 Stanford,25,SOLD,mikeell87513
-Texas,399,OPEN,
+Texas,340,SOLD,toddkul56
 Texas State,37,SOLD,patty9
 Texas Tech,89,OPEN,
 UCLA,49,OPEN,
@@ -63,4 +62,3 @@ App State,29,SOLD,patty9
 "Miss State, BYU, Vandy, ",489,SOLD,mikeell87513
 "Tennessee, Texas A&M",195,SOLD,brianmcg10688
 "AZ, AZ ST, Colorado, Missouri, New Mex, Smu, Syracuse, TCU, Tulsa, WKU, WSU, , ALL OTHER TEAMS MISSING ON BOARD",500,SOLD,brianmcg10688
-Ohio State,129,SOLD,tmartin33

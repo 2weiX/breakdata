@@ -3,6 +3,7 @@ Arizona Cardinals,80,OPEN,
 Atlanta Falcons,30,OPEN,
 Baltimore Ravens,40,OPEN,
 Buffalo Bills,80,OPEN,
+Carolina Panthers,20,SOLD,chrismoo39767
 Chicago Bears,70,OPEN,
 Cincinnati Bengals,70,OPEN,
 Cleveland Browns,50,OPEN,
@@ -14,6 +15,7 @@ Houston Texans,30,OPEN,
 Indianapolis Colts,40,OPEN,
 Jacksonville Jaguars,60,OPEN,
 Kansas City Chiefs,90,OPEN,
+Las Vegas Raiders,110,OPEN,
 Los Angeles Chargers,30,OPEN,
 Los Angeles Rams,60,SOLD,2sonscards
 Miami Dolphins,45,OPEN,
@@ -23,11 +25,10 @@ New Orleans Saints,80,OPEN,
 New York Giants,60,OPEN,
 New York Jets,40,OPEN,
 Philadelphia Eagles,50,OPEN,
+Pittsburgh Steelers,60,SOLD,chrismoo39767
 San Francisco 49ers,60,SOLD,chadbec
 Seattle Seahawks,50,OPEN,
 Tampa Bay Buccaneers,60,OPEN,
 Tennessee Titans,80,OPEN,
 Washington Commanders,50,OPEN,
-Carolina Panthers,20,SOLD,chrismoo39767
-Las Vegas Raiders,110,OPEN,
-Pittsburgh Steelers,60,SOLD,chrismoo39767
+Falcons/Texans/Chargers/Jets/Packers,100,OPEN,

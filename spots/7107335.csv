@@ -1,0 +1,43 @@
+spot,price,state,buyer
+Arizona Cardinals,20,OPEN,
+Atlanta Falcons,15,OPEN,
+Baltimore Ravens,12,OPEN,
+Buffalo Bills,12,OPEN,
+Carolina Panthers,12,OPEN,
+Chicago Bears,12,OPEN,
+Cincinnati Bengals,8,OPEN,
+Cleveland Browns,8,OPEN,
+Dallas Cowboys,20,OPEN,
+Denver Broncos,15,OPEN,
+Detroit Lions,9,SOLD,jbowen608
+Green Bay Packers,12,OPEN,
+Indianapolis Colts,12,OPEN,
+Jacksonville Jaguars,8,OPEN,
+Kansas City Chiefs,8,OPEN,
+Las Vegas Raiders,12,OPEN,
+Los Angeles Chargers,15,OPEN,
+Los Angeles Rams,12,OPEN,
+Miami Dolphins,8,OPEN,
+Minnesota Vikings,12,SOLD,calvinkni
+New England Patriots,9.6,SOLD,pimps_sports_cards
+New Orleans Saints & Notre Dame (bigsab29),20,SOLD,bigsab29
+New York Giants,8.5,SOLD,hollywoodhogan
+New York Jets,8,OPEN,
+Philadelphia Eagles,8,OPEN,
+Pittsburgh Steelers,16,SOLD,jasondun64826
+San Francisco 49ers,15,OPEN,
+Tampa Bay Buccaneers,9.6,SOLD,robs_card_collection
+Tennessee Titans,15,OPEN,
+Washington Commanders,8,SOLD,ding_rips
+ALABAMA,8,OPEN,
+GEORGIA,15,OPEN,
+MIAMI,8,OPEN,
+MICHIGAN,8,SOLD,robs_card_collection
+OHIO ST.,16,SOLD,jasondav61000
+OLE MISS,12,SOLD,johnnyla4627
+OREGON,15,OPEN,
+"CAL, BYU, INDIANA",12,OPEN,
+"MISSOURI, TEXAS, KENTUCKY",12,OPEN,
+"OKLAHOMA, LSU, NEBRASKA",12,OPEN,
+"USC, SOUTH CAROLINA, OKLAHOMA ST.",15,OPEN,
+"ARKANSAS, CLEMSON, FLORIDA ST., HOUSTON, ILLINOIS, MONTANA ST. RUTGERS, SMU, STANFORD, TENNESSEE, TEXAS A&M, TEXAS TECH, WASHINGTON",15,OPEN,
