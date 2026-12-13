@@ -1,44 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-USA,,OPEN,
-SUN BELT,,OPEN,
-MTN WEST,,OPEN,
-MAC + JAC,,OPEN,
-INDEPENDENT,,OPEN,
-AMERICAN,,OPEN,
-PAC 12,,OPEN,
-BIG 12,,OPEN,
-BIG 10,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
+Baltimore Ravens,13,SOLD,kpotter1788
+MAC + JAC,14,SOLD,debbievegasvgk
+BIG 10,14,SOLD,djs1979
+Miami Dolphins,12,SOLD,kpotter1788
+ACC,13,SOLD,debbievegasvgk
+Tennessee Titans,14,SOLD,whitetailslayer
+Washington Commanders,13,SOLD,whitetailslayer
+SEC,13,SOLD,kpotter1788
+INDEPENDENT,14,SOLD,whitetailslayer
+Pittsburgh Steelers,15,SOLD,djs1979
+New England Patriots,13,SOLD,debbievegasvgk
+SUN BELT,17,SOLD,amonts
+Tradeback,13,SOLD,whitetailslayer
+BIG 12,16,SOLD,kpotter1788
+Atlanta Falcons,14,SOLD,kpotter1788
+Arizona Cardinals,12,SOLD,kpotter1788
+Minnesota Vikings,18,SOLD,kpotter1788
+PAC 12,16,SOLD,kpotter1788
+Green Bay Packers,19,SOLD,kpotter1788
+New York Giants,13,SOLD,djs1979
+Seattle Seahawks,14,SOLD,kpotter1788
+San Francisco 49ers,14,SOLD,djs1979
+Cincinnati Bengals,15,SOLD,rvazach
+Buffalo Bills,15,SOLD,kpotter1788
+MTN WEST,15,SOLD,djs1979
+Cleveland Browns,15,SOLD,martyeva86962
+Kansas City Chiefs,15,SOLD,martyeva86962
+Dallas Cowboys,15,SOLD,djs1979
+Houston Texans,13,SOLD,earmfield
+Philadelphia Eagles,12,SOLD,kpotter1788
+Las Vegas Raiders,14.45,SOLD,kpotter1788
+Tradeback,16,SOLD,bluechipscards
+New York Jets,12,SOLD,kpotter1788
+New Orleans Saints,16,SOLD,bluechipscards
+AMERICAN,16,SOLD,bluechipscards
+Tampa Bay Buccaneers,19,SOLD,debbievegasvgk
+Los Angeles Chargers,15,SOLD,bluechipscards
+Jacksonville Jaguars,14,SOLD,bluechipscards
+Carolina Panthers,15,SOLD,bluechipscards
+USA,15,SOLD,bluechipscards
+Los Angeles Rams,15,SOLD,djs1979
+Denver Broncos,18,SOLD,rvazach
+Detroit Lions,18,SOLD,bluechipscards
+Indianapolis Colts,16,SOLD,rctc
+Chicago Bears,23,SOLD,bluechipscards

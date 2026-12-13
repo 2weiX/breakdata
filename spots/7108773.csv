@@ -1,35 +1,29 @@
 spot,price,state,buyer
 Arizona Cardinals,15,SOLD,michaelgib49686
-Atlanta Falcons,10,OPEN,
-Baltimore Ravens,10,OPEN,
-Carolina Panthers,8,OPEN,
-Cleveland Browns,8,OPEN,
-Dallas Cowboys,10,OPEN,
 Denver Broncos,10,SOLD,jb091999
-Detroit Lions,8,OPEN,
 Green Bay Packers MAGS,3,SOLD,mags_n_slabs
-Houston Texans,8,OPEN,
-Indianapolis Colts,8,OPEN,
-Jacksonville Jaguars,10,OPEN,
 Kansas City Chiefs,15,SOLD,pma1
 Las Vegas Raiders,25,SOLD,mags_n_slabs
-Los Angeles Chargers,8,OPEN,
-Los Angeles Rams,10,OPEN,
-Minnesota Vikings,10,OPEN,
 New England Patriots,15,SOLD,mags_n_slabs
-New Orleans Saints,15,OPEN,
-Philadelphia Eagles,8,OPEN,
-Pittsburgh Steelers,10,OPEN,
 San Francisco 49ers,10,SOLD,pma1
-Seattle Seahawks,10,OPEN,
 Tampa Bay Buccaneers,15,SOLD,dammitdave561
 Tennessee Titans,15,SOLD,rice87
 Washington Commanders,8,SOLD,pma1
-SEC,50,OPEN,
-BIG 10,45,OPEN,
-ACC,45,OPEN,
-BIG 12,45,OPEN,
-NOTRE DAME + OTHER,45,OPEN,
 "DOLPHINS, JETS",15,SOLD,rvi_bangers
 "BILLS, BENGALS",25,SOLD,collectorshq
 "BEARS, GIANTS",25,SOLD,collectorshq
+Atlanta Falcons,10,SOLD,kingfelix77
+Carolina Panthers,8,SOLD,jb091999
+Cleveland Browns,8,SOLD,tha_illest
+Dallas Cowboys,10,SOLD,kingfelix77
+Houston Texans,6,SOLD,jb091999
+Jacksonville Jaguars,6,SOLD,jb091999
+Los Angeles Chargers,8,SOLD,freshoutthebox
+Los Angeles Rams,10,SOLD,tha_illest
+Minnesota Vikings,10,SOLD,tha_illest
+New Orleans Saints,15,SOLD,tha_illest
+Seattle Seahawks,10,SOLD,kingfelix77
+SEC,50,SOLD,tha_illest
+"BIG 10, STEELERS, RAVENS",53,SOLD,spac3cad3t
+"EAGLES, LIONS, ACC",50,SOLD,jamesshe10726
+"BIG 12, NOTRE DAME OTHERS",75,SOLD,tha_illest

@@ -2,7 +2,6 @@ spot,price,state,buyer
 Los Angeles Chargers,232,SOLD,joe420co
 #2,225,SOLD,hard_cards
 Denver Broncos,235,SOLD,antanavich67
-#4,236,SOLD,antanavich67
 New York Giants,260,SOLD,badkneesbears
 Misc.,245,SOLD,tcleg23
 Cleveland Browns,250,SOLD,badkneesbears
@@ -13,16 +12,31 @@ Arizona Cardinals,294,SOLD,hoss1717
 Chicago Bears,265,SOLD,thomashea21420
 Philadelphia Eagles,255,SOLD,tcleg23
 Kansas City Chiefs,240,SOLD,thomashea21420
-#15,245,SOLD,thomashea21420
 Green Bay Packers,240,SOLD,casualcollect_
 #17,260,SOLD,casualcollect_
-#18,249,SOLD,thomashea21420
 New England Patriots,220,SOLD,nholland164
 Cincinnati Bengals,200,SOLD,backermann8
 Dallas Cowboys,185,SOLD,backermann8
 Los Angeles Rams,180,SOLD,tcleg23
-#23,160,SOLD,tcleg23
 Seattle Seahawks,105,SOLD,nholland164
 #25,120,SOLD,nholland164
-Indianapolis Colts,130,SOLD,jfo18041
-#27,1,OPEN,
+Jacksonville Jaguars,236,SOLD,antanavich67
+New York Jets,245,SOLD,thomashea21420
+Tampa Bay Buccaneers,249,SOLD,thomashea21420
+Washington Commanders,160,SOLD,tcleg23
+Minnesota Vikings,130,SOLD,jfo18041
+#27,127,SOLD,jfo18041
+#28,97,SOLD,thomashea21420
+Miami Dolphins,2,SOLD,bluechipscards
+#30,132,SOLD,nholland164
+Buffalo Bills,135,SOLD,alexbaseball89
+Atlanta Falcons,64,SOLD,joe420co
+#33,95,SOLD,thomashea21420
+#34,115,SOLD,thomashea21420
+Carolina Panthers,160,SOLD,acecaughtemall
+Baltimore Ravens,86,SOLD,acecaughtemall
+San Francisco 49ers,167,SOLD,acecaughtemall
+Detroit Lions,69,SOLD,meykel67
+Las Vegas Raiders,16,SOLD,antanavich67
+Houston Texans,18,SOLD,tcleg23
+"Indianapolis Colts, New Orleans Saints, Tennessee Titans",26,SOLD,tcleg23

@@ -1,34 +1,33 @@
 spot,price,state,buyer
-Cleveland Browns,,OPEN,
-CHASER 1,,OPEN,
-Arizona Cardinals,,OPEN,
-Carolina Panthers,,OPEN,
-Dallas Cowboys,,OPEN,
-Atlanta Falcons,,OPEN,
-CHASER 2,,OPEN,
-CHASER 3,,OPEN,
-Cincinnati Bengals,,OPEN,
-Detroit Lions,,OPEN,
-Indianapolis Colts,,OPEN,
-CHASER 4,,OPEN,
-Los Angeles Rams,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 5,,OPEN,
-Los Angeles Chargers,,OPEN,
-Houston Texans,,OPEN,
-CHASER 6,,OPEN,
-Miami Dolphins,,OPEN,
-Tennessee Titans,,OPEN,
-Minnesota Vikings,,OPEN,
-CHASER 7,,OPEN,
-New York Jets,,OPEN,
-Pittsburgh Steelers,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 9,,OPEN,
-Philadelphia Eagles,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-CHASER 10,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-CHASER 8,,OPEN,
+Dallas Cowboys,18,SOLD,waterview9320
+Los Angeles Chargers,20,SOLD,waterview9320
+Jacksonville Jaguars,25,SOLD,cook3842
+Minnesota Vikings,20,SOLD,waterview9320
+New York Jets,24,SOLD,waterview9320
+Seattle Seahawks,24,SOLD,waterview9320
+CHASER 10,20,SOLD,waterview9320
+Tennessee Titans,20,SOLD,waterview9320
+Philadelphia Eagles,23,SOLD,waterview9320
+Kansas City Chiefs,27,SOLD,waterview9320
+Arizona Cardinals,34,SOLD,waterview9320
+CHASER 3,38,SOLD,mrpaint760
+CHASER 4,31,SOLD,mrpaint760
+New Orleans Saints,27,SOLD,ehreli
+CHASER 6,20,SOLD,mrpaint760
+CHASER 2,20,SOLD,waterview9320
+Cincinnati Bengals,20,SOLD,mrpaint760
+Carolina Panthers,21,SOLD,warrewj
+Atlanta Falcons,26,SOLD,waterview9320
+CHASER 5,26,SOLD,mrpaint760
+CHASER 9,20,SOLD,waterview9320
+San Francisco 49ers,19,SOLD,warrewj
+Houston Texans,20,SOLD,waterview9320
+CHASER 1,21,SOLD,mrpaint760
+CHASER 7,17,SOLD,stormgotme
+Indianapolis Colts,12,SOLD,warrewj
+Pittsburgh Steelers,14,SOLD,stormgotme
+Cleveland Browns,17,SOLD,warrewj
+Miami Dolphins,17,SOLD,johnsbrendan
+Detroit Lions,20,SOLD,johnsbrendan
+CHASER 8,33,SOLD,johnsbrendan
+"Los Angeles Rams, Tampa Bay Buccaneers",2,SOLD,stormgotme

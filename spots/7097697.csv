@@ -1,33 +1,24 @@
 spot,price,state,buyer
-Arizona Cardinals,29,OPEN,
-Atlanta Falcons,9,OPEN,
 Baltimore Ravens,9,SOLD,patthib34
-Buffalo Bills,19,OPEN,
-Carolina Panthers,9,OPEN,
 Chicago Bears,7.5,SOLD,dw2835
 Cincinnati Bengals,16,SOLD,tibs_sports_cards
-Cleveland Browns,19,OPEN,
-Dallas Cowboys,19,OPEN,
-Denver Broncos,9,OPEN,
-Detroit Lions,9,OPEN,
 Green Bay Packers,9,SOLD,patthib34
-Houston Texans,9,OPEN,
 Indianapolis Colts,9,SOLD,patthib34
-Jacksonville Jaguars,9,OPEN,
-Kansas City Chiefs,19,OPEN,
-Las Vegas Raiders,39,OPEN,
-Los Angeles Chargers,9,OPEN,
-Los Angeles Rams,39,OPEN,
-Miami Dolphins,9,OPEN,
-Minnesota Vikings,9,OPEN,
-New England Patriots,19,OPEN,
 New Orleans Saints,19,SOLD,patthib34
 New York Giants,19,SOLD,jeramierob
 New York Jets,15.2,SOLD,matt_rushmore
-Philadelphia Eagles,19,OPEN,
-Pittsburgh Steelers,19,OPEN,
 San Francisco 49ers,9,SOLD,jeff_klem
 Seattle Seahawks,9,SOLD,patthib34
 Tampa Bay Buccaneers,9,SOLD,patthib34
-Tennessee Titans,19,OPEN,
-Washington Commanders,9,OPEN,
+Arizona Cardinals/Rams/Eagles/Steelers,40,SOLD,theunruly1
+Atlanta Falcons/Texans/Vivkings/Chargers,15,SOLD,tibs_sports_cards
+Buffalo Bills,13.3,SOLD,chipinitatu
+Carolina Panthers,5,SOLD,patthib34
+Dallas Cowboys,9,SOLD,phantom_planet
+Denver Broncos,5,SOLD,hostsneed2stopcryn
+Detroit Lions,5,SOLD,patthib34
+Jacksonville Jaguars,5,SOLD,patthib34
+Kansas City Chiefs,13.3,SOLD,chipinitatu
+Miami Dolphins/Radiers/Titans/Browns,50,SOLD,viatorpw
+New England Patriots,12,SOLD,jeramierob
+Washington Commanders,7,SOLD,hostsneed2stopcryn

@@ -1,43 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,20,OPEN,
-Atlanta Falcons,15,OPEN,
-Baltimore Ravens,12,OPEN,
-Buffalo Bills,12,OPEN,
-Carolina Panthers,12,OPEN,
-Chicago Bears,12,OPEN,
-Cincinnati Bengals,8,OPEN,
-Cleveland Browns,8,OPEN,
-Dallas Cowboys,20,OPEN,
-Denver Broncos,15,OPEN,
 Detroit Lions,9,SOLD,jbowen608
-Green Bay Packers,12,OPEN,
-Indianapolis Colts,12,OPEN,
-Jacksonville Jaguars,8,OPEN,
-Kansas City Chiefs,8,OPEN,
-Las Vegas Raiders,12,OPEN,
-Los Angeles Chargers,15,OPEN,
-Los Angeles Rams,12,OPEN,
-Miami Dolphins,8,OPEN,
 Minnesota Vikings,12,SOLD,calvinkni
 New England Patriots,9.6,SOLD,pimps_sports_cards
 New Orleans Saints & Notre Dame (bigsab29),20,SOLD,bigsab29
 New York Giants,8.5,SOLD,hollywoodhogan
-New York Jets,8,OPEN,
-Philadelphia Eagles,8,OPEN,
 Pittsburgh Steelers,16,SOLD,jasondun64826
-San Francisco 49ers,15,OPEN,
 Tampa Bay Buccaneers,9.6,SOLD,robs_card_collection
-Tennessee Titans,15,OPEN,
 Washington Commanders,8,SOLD,ding_rips
-ALABAMA,8,OPEN,
-GEORGIA,15,OPEN,
-MIAMI,8,OPEN,
 MICHIGAN,8,SOLD,robs_card_collection
 OHIO ST.,16,SOLD,jasondav61000
 OLE MISS,12,SOLD,johnnyla4627
-OREGON,15,OPEN,
-"CAL, BYU, INDIANA",12,OPEN,
-"MISSOURI, TEXAS, KENTUCKY",12,OPEN,
-"OKLAHOMA, LSU, NEBRASKA",12,OPEN,
-"USC, SOUTH CAROLINA, OKLAHOMA ST.",15,OPEN,
-"ARKANSAS, CLEMSON, FLORIDA ST., HOUSTON, ILLINOIS, MONTANA ST. RUTGERS, SMU, STANFORD, TENNESSEE, TEXAS A&M, TEXAS TECH, WASHINGTON",15,OPEN,
+Arizona Cardinals,10,SOLD,razz3210
+Atlanta Falcons,5,SOLD,jnx1
+Baltimore Ravens,1,SOLD,jasondun64826
+Buffalo Bills,5,SOLD,jnx1
+Carolina Panthers,5,SOLD,hollywoodhogan
+Chicago Bears,2,SOLD,hollywoodhogan
+Cincinnati Bengals,1,SOLD,hollywoodhogan
+Cleveland Browns,1,SOLD,jasondun64826
+Dallas Cowboys,10,SOLD,brucey_bruce
+Denver Broncos,8,SOLD,ding_rips
+Indianapolis Colts,1,SOLD,calvinkni
+Jacksonville Jaguars,1,SOLD,hollywoodhogan
+Kansas City Chiefs,3,SOLD,h2oboy99
+Las Vegas Raiders,2,SOLD,brucey_bruce
+Los Angeles Chargers,0,SOLD,hollywoodhogan
+Los Angeles Rams,5,SOLD,jnx1
+Miami Dolphins,1,SOLD,edp1321
+New York Jets,1,SOLD,jasondun64826
+Philadelphia Eagles,1,SOLD,jasondun64826
+San Francisco 49ers,5,SOLD,the_gz_cheeze
+Tennessee Titans,6,SOLD,razz3210
+ALABAMA,1,SOLD,calvinkni
+GEORGIA,5,SOLD,the_gz_cheeze
+MIAMI,1,SOLD,hollywoodhogan
+OREGON,6,SOLD,brucey_bruce
+"CAL, BYU, INDIANA",6,SOLD,jnx1
+"MISSOURI, TEXAS, KENTUCKY",5,SOLD,calvinkni
+"OKLAHOMA, LSU, NEBRASKA",5,SOLD,h2oboy99
+"USC, SOUTH CAROLINA, OKLAHOMA ST.",8,SOLD,h2oboy99
+"ARKANSAS, CLEMSON, FLORIDA ST., HOUSTON, ILLINOIS, MONTANA ST. RUTGERS, SMU, STANFORD, TENNESSEE, TEXAS A&M, TEXAS TECH, WASHINGTON",1,SOLD,the_gz_cheeze

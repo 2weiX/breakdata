@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Houston Texans,34,SOLD,ellbeau
+Detroit Lions,53,SOLD,717_rips
+#3,45,SOLD,ellbeau
+Dallas Cowboys,59,SOLD,weijulia09976
+Pittsburgh Steelers,64,SOLD,zainshe40714
+Cleveland Browns,62,SOLD,zainshe40714
+Baltimore Ravens,65,SOLD,zainshe40714
+Chicago Bears,65,SOLD,zainshe40714
+Kansas City Chiefs,68,SOLD,weijulia09976
+#10,59,SOLD,zainshe40714
+New England Patriots,57,SOLD,zainshe40714
+Tampa Bay Buccaneers,66,SOLD,rahulgup2019
+#13,71,SOLD,rahulgup2019
+Los Angeles Rams,58,SOLD,rob_goose
+Washington Commanders,77,SOLD,rob_goose
+Los Angeles Chargers,66,SOLD,zainshe40714
+New York Jets,73,SOLD,rob_goose
+Minnesota Vikings,82,SOLD,weijulia09976
+#19,70,SOLD,zainshe40714
+#20,69,SOLD,zainshe40714
+#21,69,SOLD,zainshe40714
+Las Vegas Raiders,78,SOLD,zainshe40714
+#23,58,SOLD,zainshe40714
+#24,74,SOLD,sagepack47
+Philadelphia Eagles,72,SOLD,zainshe40714
+#26,65,SOLD,zainshe40714
+#27,60,SOLD,zainshe40714
+#28,60,SOLD,rob_goose
+New York Giants,45,SOLD,zainshe40714
+Green Bay Packers,46,SOLD,bunchfarms
+Cincinnati Bengals,51,SOLD,kingofcards1131
+Carolina Panthers,56,SOLD,toddfather7
+Atlanta Falcons,53,SOLD,bunchfarms
+Tennessee Titans,40,SOLD,shaungil01242
+MISC,47,SOLD,toddfather7
+#36,49,SOLD,zainshe40714
+Denver Broncos,68,SOLD,zainshe40714
+Seattle Seahawks,53,SOLD,cheims09
+New Orleans Saints,57,SOLD,shaungil01242
+Miami Dolphins,54,SOLD,cheims09
+Arizona Cardinals,47,SOLD,cheims09
+Jacksonville Jaguars,51,SOLD,shaungil01242
+Buffalo Bills,82,SOLD,jksportkc
+"Indianapolis Colts, San Francisco 49ers",137,SOLD,jerseyshorecards1

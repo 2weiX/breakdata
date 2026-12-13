@@ -1,34 +1,54 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+New York Giants,320,SOLD,joe420co
+Denver Broncos,365,SOLD,joe420co
+Los Angeles Chargers,365,SOLD,joe420co
+San Francisco 49ers,386,SOLD,porch622
+#5,365,SOLD,joe420co
+Misc.,330,SOLD,badkneesbears
+Los Angeles Rams,351,SOLD,badkneesbears
+#8,399,SOLD,joe420co
+Tampa Bay Buccaneers,390,SOLD,porch622
+#10,400,SOLD,joe420co
+New England Patriots,378,SOLD,porch622
+#12,385,SOLD,joe420co
+Buffalo Bills,379,SOLD,dkass75
+Baltimore Ravens,365,SOLD,dkass75
+#15,335,SOLD,badkneesbears
+#16,345,SOLD,badkneesbears
+#17,355,SOLD,badkneesbears
+#18,377,SOLD,badkneesbears
+Chicago Bears,315,SOLD,porch622
+#20,200,SOLD,porch622
+#21,195,SOLD,porch622
+#22,200,SOLD,dkass75
+Philadelphia Eagles,259,SOLD,jfo18041
+#24,200,SOLD,jfo18041
+#25,210,SOLD,dkass75
+Minnesota Vikings,230,SOLD,casualcollect_
+Seattle Seahawks,225,SOLD,casualcollect_
+#28,221,SOLD,casualcollect_
+Houston Texans,215,SOLD,austheboss22
+#30,206,SOLD,austheboss22
+Cincinnati Bengals,235,SOLD,erickdel59423
+Arizona Cardinals,220,SOLD,nholland164
+#33,235,SOLD,casualcollect_
+Pittsburgh Steelers,259,SOLD,wirenut207
+Kansas City Chiefs,270,SOLD,wirenut207
+Dallas Cowboys,240,SOLD,wirenut207
+#37,220,SOLD,hard_cards_rips
+Green Bay Packers,280,SOLD,miked3127
+Carolina Panthers,300,SOLD,miked3127
+Jacksonville Jaguars,310,SOLD,erickdel59423
+Tennessee Titans,305,SOLD,mattm2442
+Detroit Lions,345,SOLD,mattm2442
+Las Vegas Raiders,385,SOLD,erickdel59423
+"Miami Dolphins, New Orleans Saints, New York Jets",345,SOLD,mattm2442
+Cleveland Browns,320,SOLD,erickdel59423
+#46,345,SOLD,erickdel59423
+#47,340,SOLD,mattm2442
+#48,295,SOLD,erickdel59423
+#49,320,SOLD,erickdel59423
+Atlanta Falcons,615,SOLD,wirenut207
+Washington Commanders,150,SOLD,miked3127
+Indianapolis Colts,89,SOLD,wirenut207
+#53,1,SOLD,mattm2442

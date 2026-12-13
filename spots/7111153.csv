@@ -1,37 +1,39 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Tradeback,9,SOLD,papathom2026
+Colorado / Utah / Wyoming / New Mexico,9,SOLD,maxsmash
+Clemson / NC State / Wake Forest / Charlotte,6,SOLD,papathom2026
+Nebraska / Iowa / Iowa State / Minnesota,8,SOLD,maxsmash
+Boston College / Virginia Tech / Virginia / North Carolina,5,SOLD,samk55193
+Oklahoma State,7,SOLD,papathom2026
+Alabama,7,SOLD,repackguru8718
+Florida,7,SOLD,voodooranger1
+Tennessee,6,SOLD,voodooranger1
+Miami,18,SOLD,brandonbor13631
+Florida State / UCF / Southern Miss,25,SOLD,houstonj68
+Oregon,6,SOLD,voodooranger1
+Ole Miss,7,SOLD,voodooranger1
+Michigan,10,SOLD,voodooranger1
+Texas,13,SOLD,voodooranger1
+Pittsburgh / West Virginia / Syracuse / UConn,13,SOLD,repackguru8718
+Auburn / Arkansas,10,SOLD,voodooranger1
+USC,11,SOLD,papathom2026
+Ohio State,7,SOLD,repackguru8718
+Tradeback,8,SOLD,repackguru8718
+Indiana / Purdue / Northwestern / Illinois,8,SOLD,johnnyjim95802
+Wisconsin / Michigan State / Kansas / Kansas State,15,SOLD,repackguru8718
+Louisville / Kentucky / Marshall / Akron,7,SOLD,johnnyjim95802
+Baylor / Cincinnati,10,SOLD,johnnyjim95802
+Arizona State / Arizona / Houston / Texas State,8,SOLD,repackguru8718
+South Carolina,7,SOLD,207cardz
+Vanderbilt / Mississippi State / Missouri / Louisiana,7,SOLD,steveramsey
+Texas Tech / TCU / SMU / Tulsa,7,SOLD,207cardz
+Oklahoma,7,SOLD,papathom2026
+Georgia,7,SOLD,brandonbor13631
+LSU,8,SOLD,brandonbor13631
+Navy / Appalachian State / Georgia Tech / Western Michigan,13,SOLD,brandonbor13631
+Texas A&M,12,SOLD,brandonbor13631
+Penn State / Rutgers / Maryland / Delaware,15,SOLD,brandonbor13631
+Notre Dame,12,SOLD,brandonbor13631
+California / Stanford / UCLA / San Diego State,8,SOLD,brandonbor13631
+BYU,8,SOLD,repackguru8718
+Washington / Boise State / UNLV / Fresno State,1,SOLD,jarrodspe58770

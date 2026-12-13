@@ -1,9 +1,6 @@
 spot,price,state,buyer
 DOWNTOWN,31,SOLD,sweensween6
 Dallas Cowboys,92,SOLD,sweensween6
-#3,93,SOLD,sweensween6
-#4,63,SOLD,masonriver
-#5,93,SOLD,erickdel59423
 DOWNTOWN,124,SOLD,erickdel59423
 Los Angeles Rams,88,SOLD,jkb_burns
 Kansas City Chiefs,86,SOLD,erickdel59423
@@ -17,17 +14,35 @@ Seattle Seahawks,65,SOLD,erickdel59423
 Pittsburgh Steelers,57,SOLD,erickdel59423
 Buffalo Bills,54,SOLD,erickdel59423
 Baltimore Ravens,49,SOLD,erickdel59423
-#19,54,SOLD,erickdel59423
 MISC,51,SOLD,allen2626
-#21,58,SOLD,allen2626
 Minnesota Vikings,55,SOLD,erickdel59423
 New England Patriots,63,SOLD,ethanlee30127
-#24,62,SOLD,erickdel59423
 New York Giants,58,SOLD,skunkycardemporium315
-#26,50,SOLD,erickdel59423
-#27,56,SOLD,erickdel59423
-#28,48,SOLD,tony77max
 Denver Broncos,53,SOLD,chadhoo19974
 Philadelphia Eagles,54,SOLD,delidad3
 Carolina Panthers,62,SOLD,tony77max
-#32,1,OPEN,
+T,93,SOLD,sweensween6
+T,63,SOLD,masonriver
+T,93,SOLD,erickdel59423
+T,54,SOLD,erickdel59423
+T,58,SOLD,allen2626
+T,62,SOLD,erickdel59423
+T,50,SOLD,erickdel59423
+T,56,SOLD,erickdel59423
+T,48,SOLD,tony77max
+T,51,SOLD,delidad3
+Washington Commanders,22,SOLD,allen2626
+Tampa Bay Buccaneers,48,SOLD,steamymotorboat
+Los Angeles Chargers,54,SOLD,delidad3
+DOWNTOWN,48,SOLD,steamymotorboat
+Tennessee Titans,19,SOLD,terrifier1992
+Cincinnati Bengals,22,SOLD,terrifier1992
+New Orleans Saints,12,SOLD,allen2626
+Indianapolis Colts,0,SOLD,slantbreaks
+Jacksonville Jaguars,14,SOLD,terrifier1992
+Atlanta Falcons,12,SOLD,skunkycardemporium315
+New York Jets,13,SOLD,weijulia09976
+Miami Dolphins,15,SOLD,weijulia09976
+Detroit Lions,11,SOLD,weijulia09976
+Houston Texans,11,SOLD,steamymotorboat
+Arizona Cardinals,12,SOLD,erickdel59423

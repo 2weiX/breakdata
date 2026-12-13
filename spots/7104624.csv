@@ -1,10 +1,8 @@
 spot,price,state,buyer
 Arizona Cardinals,400,OPEN,
-Atlanta Falcons,80,OPEN,
 Baltimore Ravens,155,OPEN,
 Buffalo Bills,240,SOLD,mickeypr16
 Carolina Panthers,95,SOLD,woosoxbaseball412
-Chicago Bears,300,OPEN,
 Cincinnati Bengals,115,SOLD,romeohotel
 Cleveland Browns,185,OPEN,
 Dallas Cowboys,220,OPEN,
@@ -31,3 +29,5 @@ Seattle Seahawks,150,SOLD,mickeypr16
 Tampa Bay Buccaneers,110,SOLD,collectiballers
 Tennessee Titans,350,OPEN,
 Washington Commanders,180,OPEN,
+Atlanta Falcons,95,SOLD,braydenlin10
+Chicago Bears,210,SOLD,betternamelater

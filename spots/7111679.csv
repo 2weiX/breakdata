@@ -1,34 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Misc,,OPEN,
+#1,109,SOLD,chranch1437
+New England Patriots,118,SOLD,chranch1437
+Buffalo Bills,135,SOLD,chranch1437
+Cincinnati Bengals,110,SOLD,chranch1437
+Seattle Seahawks,117,SOLD,chranch1437
+San Francisco 49ers,111,SOLD,jamescle79342
+#7,111,SOLD,jamescle79342
+#8,130,SOLD,jamescle79342
+#9,166,SOLD,jamescle79342
+Pittsburgh Steelers,150,SOLD,chranch1437
+Los Angeles Chargers,154,SOLD,jamescle79342
+Kansas City Chiefs,126,SOLD,chranch1437
+#13,135,SOLD,jamescle79342
+Cleveland Browns,149,SOLD,chranch1437
+#15,150,SOLD,jamescle79342
+#16,145,SOLD,chranch1437
+#17,155,SOLD,chranch1437
+Baltimore Ravens,105,SOLD,chranch1437
+Los Angeles Rams,130,SOLD,jamescle79342
+Chicago Bears,149,SOLD,jamescle79342
+Green Bay Packers,100,SOLD,jamescle79342
+Detroit Lions,122,SOLD,jamescle79342
+#23,99,SOLD,jamescle79342
+Philadelphia Eagles,100,SOLD,jamescle79342
+Jacksonville Jaguars,99,SOLD,jamescle79342
+Misc,26,SOLD,bglenn1522
+#27,99,SOLD,jamescle79342
+Las Vegas Raiders,53,SOLD,peterupinyou85
+Tennessee Titans,68,SOLD,peterupinyou85
+New York Giants,46,SOLD,bglenn1522
+Dallas Cowboys,245,SOLD,chranch1437
+Minnesota Vikings,102,SOLD,masonriver
+Tampa Bay Buccaneers,53,SOLD,masonriver
+Denver Broncos,39,SOLD,masonriver
+Washington Commanders,18,SOLD,bglenn1522
+Houston Texans,20,SOLD,bglenn1522
+Carolina Panthers,16,SOLD,masonriver
+Atlanta Falcons,22,SOLD,masonriver
+Indianapolis Colts,6,SOLD,bglenn1522
+New Orleans Saints,9,SOLD,bglenn1522
+Miami Dolphins,11,SOLD,bglenn1522
+Arizona Cardinals,15,SOLD,bglenn1522
+New York Jets,13,SOLD,bglenn1522

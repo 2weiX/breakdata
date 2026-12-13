@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+Dallas Cowboys,335,SOLD,cromags
+Traded,450,SOLD,cromags
+Los Angeles Chargers,350,SOLD,bigred917
+Green Bay Packers,315,SOLD,girardcards
+Traded,360,SOLD,cromags
+Traded,390,SOLD,cromags
+Detroit Lions,335,SOLD,alexbaseball89
+NIL,401,SOLD,cromags
+Pittsburgh Steelers,383,SOLD,cromags
+Traded,387,SOLD,girardcards
+Traded,385,SOLD,girardcards
+Baltimore Ravens,304,SOLD,colinper91286
+Traded,325,SOLD,chranch1437
+Philadelphia Eagles,400,SOLD,chranch1437
+Tampa Bay Buccaneers,390,SOLD,girardcards
+Traded,409,SOLD,colinper91286
+Traded,389,SOLD,cromags
+Traded,390,SOLD,cromags
+Cleveland Browns,419,SOLD,cromags
+Traded,396,SOLD,cromags
+Traded,379,SOLD,cromags
+Atlanta Falcons,425,SOLD,chrisreg1977
+Traded,465,SOLD,cromags
+New York Giants,395,SOLD,muleyfreak
+Minnesota Vikings,440,SOLD,cromags
+Chicago Bears,385,SOLD,briesh81437
+Traded,488,SOLD,briesh81437
+Cincinnati Bengals,360,SOLD,cromags
+Buffalo Bills,362,SOLD,cromags
+Traded,410,SOLD,cromags
+Las Vegas Raiders,420,SOLD,girardcards
+Los Angeles Rams,446,SOLD,girardcards
+Kansas City Chiefs,338,SOLD,skinny_t
+New England Patriots,345,SOLD,shawnegan1975
+Traded,180,SOLD,girardcards
+Traded,185,SOLD,jrube2
+Traded,180,SOLD,girardcards
+Denver Broncos,205,SOLD,girardcards
+Washington Commanders,162,SOLD,jrube2
+San Francisco 49ers,300,SOLD,cromags
+"Carolina Panthers, Indianapolis Colts",37,SOLD,cromags
+"Arizona Cardinals, Miami Dolphins",41,SOLD,sucker87
+"New York Jets, Seattle Seahawks",36,SOLD,shaungil01242
+"Houston Texans, Jacksonville Jaguars, New Orleans Saints, Tennessee Titans",68,SOLD,jpendo11
