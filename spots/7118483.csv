@@ -1,0 +1,42 @@
+spot,price,state,buyer
+#1,13,SOLD,jeffbilberry
+Seattle Seahawks,13,SOLD,jeffbilberry
+Chicago Bears,15,SOLD,jeffbilberry
+Houston Texans,14,SOLD,jeffbilberry
+Detroit Lions,16,SOLD,jeffbilberry
+Kansas City Chiefs,18,SOLD,freereggie
+SUN BELT,16,SOLD,jeffbilberry
+"SEC, CONF USA, AMERICAN",18,SOLD,high_dti
+#9,18,SOLD,freereggie
+New Orleans Saints,20,SOLD,high_dti
+San Francisco 49ers,20,SOLD,high_dti
+Minnesota Vikings,21,SOLD,jmfw1
+Miami Dolphins,24,SOLD,jmfw1
+Las Vegas Raiders,37,SOLD,jmfw1
+Los Angeles Chargers,26,SOLD,freereggie
+Green Bay Packers,30,SOLD,jmfw1
+FBS INDEPENDENT,30,SOLD,jmfw1
+Washington Commanders,30,SOLD,jmfw1
+Denver Broncos,34,SOLD,jmfw1
+BIG 10,60,SOLD,jmfw1
+Tampa Bay Buccaneers,27,SOLD,jmfw1
+BIG 12,26,SOLD,jmfw1
+Pittsburgh Steelers,26,SOLD,jmfw1
+"Philadelphia Eagles, ACC",25,SOLD,jmfw1
+"Jacksonville Jaguars, Tennessee Titans",62,SOLD,jmfw1
+Carolina Panthers,63,SOLD,jmfw1
+Arizona Cardinals,27,SOLD,jmfw1
+Atlanta Falcons,25,SOLD,high_dti
+New York Jets,26,SOLD,jmfw1
+"Los Angeles Rams, PAC 12",62,SOLD,jmfw1
+Cincinnati Bengals,50,SOLD,high_dti
+#32,51,SOLD,jmfw1
+"Indianapolis Colts, MAC + JACKSON ST",51,SOLD,high_dti
+Buffalo Bills,30,SOLD,jmfw1
+New York Giants,16,SOLD,high_dti
+Cleveland Browns,22,SOLD,high_dti
+Dallas Cowboys,1,SOLD,high_dti
+MOUNTAIN WEST,23,SOLD,jmfw1
+#39,40,SOLD,jmfw1
+New England Patriots,23,SOLD,jmfw1
+Baltimore Ravens,20,SOLD,high_dti

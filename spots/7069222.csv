@@ -1,41 +1,41 @@
 spot,price,state,buyer
 Arizona Cardinals - Carson Beck (RC),55,OPEN,
-Arizona Cardinals - Jeremiyah Love (RC),75,OPEN,
-Arizona Cardinals - Others,35,OPEN,
+Arizona Cardinals - Jeremiyah Love (RC),60,SOLD,heffcules
+Arizona Cardinals - Others,25,SOLD,richnld
 Atlanta Falcons,75,OPEN,
-Baltimore Ravens,75,OPEN,
+Baltimore Ravens,52.5,SOLD,mortimort
 Buffalo Bills - Josh Allen,109,OPEN,
-Buffalo Bills - Others,39,OPEN,
+Buffalo Bills - Others,31.2,SOLD,kelseyvdwal
 Carolina Panthers - Bryce Young,55,OPEN,
 Carolina Panthers - Others,49,OPEN,
 Chicago Bears - Caleb Williams,99,OPEN,
-Chicago Bears - Others,55,OPEN,
+Chicago Bears - Others,38.5,SOLD,willembee
 Cincinnati Bengals - Ja'Marr Chase,19,SOLD,timen86
 Cincinnati Bengals - Joe Burrow,109,OPEN,
 Cincinnati Bengals - Others,25,OPEN,
 Cleveland Browns - Denzel Boston (RC),45,OPEN,
 Cleveland Browns - KC Concepcion (RC),20.3,SOLD,margorka
 Cleveland Browns - Others,23.2,SOLD,margorka
-Dallas Cowboys - Caleb Downs (RC),35,OPEN,
+Dallas Cowboys - Caleb Downs (RC),25,SOLD,heffcules
 Dallas Cowboys - Dak Prescott,39,SOLD,jwhv1
 Dallas Cowboys - Others,45,SOLD,jwhv1
 Denver Broncos - Bo Nix,65,OPEN,
 Denver Broncos - Others,65,OPEN,
 Detroit Lions Full team ,80,SOLD,patriikcerny
-Green Bay Packers,109,OPEN,
+Green Bay Packers,85,SOLD,heffcules
 Houston Texans,69,OPEN,
 Indianapolis Colts,69,OPEN,
 Jacksonville Jaguars - Others,14,SOLD,rikigronk87
 Jacksonville Jaguars - Trevor Lawrence,38,SOLD,rikigronk87
 Kansas City Chiefs - Others,36,SOLD,kevkus
 Kansas City Chiefs - Patrick Mahomes II,199,OPEN,
-Las Vegas Raiders - Fernando Mendoza (RC),239,OPEN,
+Las Vegas Raiders - Fernando Mendoza (RC),175,SOLD,1pepe
 Las Vegas Raiders - Others,49,OPEN,
 Los Angeles Chargers,75,OPEN,
-Los Angeles Rams - Matthew Stafford,39,OPEN,
-Los Angeles Rams - Myles Garrett,35,OPEN,
+Los Angeles Rams - Matthew Stafford,32,SOLD,gutschi03
+Los Angeles Rams - Myles Garrett,30,SOLD,gutschi03
 Los Angeles Rams - Others,23.2,SOLD,luckyducky45
-Los Angeles Rams - Ty Simpson (RC),49,OPEN,
+Los Angeles Rams - Ty Simpson (RC),40,SOLD,gutschi03
 Miami Dolphins,109,OPEN,
 Minnesota Vikings - Justin Jefferson,89,OPEN,
 Minnesota Vikings - Others,17,SOLD,matthiasradakovits83
@@ -46,18 +46,18 @@ New Orleans Saints - Jordyn Tyson (RC),45,OPEN,
 New Orleans Saints - Others,46,SOLD,holundermann
 New York Giants - Arvell Reese (RC),49,OPEN,
 New York Giants - Jaxson Dart,45,OPEN,
-New York Giants - Others,55,OPEN,
-New York Jets - David Bailey (RC),55,OPEN,
+New York Giants - Others,44,SOLD,kelseyvdwal
+New York Jets - David Bailey (RC),38.5,SOLD,nacas1990
 New York Jets - Others,38.5,SOLD,bobbytail
-Philadelphia Eagles - Jalen Hurts,39,OPEN,
-Philadelphia Eagles - Makai Lemon (RC),49,OPEN,
-Philadelphia Eagles - Others,59,OPEN,
-Pittsburgh Steelers - Aaron Rodgers & Drew Allar,49,OPEN,
+Philadelphia Eagles - Jalen Hurts,28,SOLD,moritzml38617
+Philadelphia Eagles - Makai Lemon (RC),35,SOLD,moritzml38617
+Philadelphia Eagles - Others,42,SOLD,moritzml38617
+Pittsburgh Steelers - Aaron Rodgers & Drew Allar,35,SOLD,gonzagarci
 Pittsburgh Steelers - Others,79,OPEN,
 San Francisco 49ers - Brock Purdy,71.2,SOLD,mca96
 San Francisco 49ers - Others,38.5,SOLD,danielber23
-Seattle Seahawks - Jaxon Smith-Njigba,79,OPEN,
-Seattle Seahawks - Others,55,OPEN,
+Seattle Seahawks - Jaxon Smith-Njigba,79,SOLD,kilorh
+Seattle Seahawks - Others,39,SOLD,moritzml38617
 Tampa Bay Buccaneers - Others,36,SOLD,wout_t
 Tennessee Titans - Cam Ward,49,OPEN,
 Tennessee Titans - Carnell Tate,40,SOLD,mathieubru

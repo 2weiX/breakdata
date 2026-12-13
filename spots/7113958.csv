@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Akron,9,OPEN,
-Alabama,52,OPEN,
+Alabama,44,SOLD,stevenporfin
 Appalachian State - Luke Combs,12,SOLD,patty9
 Arizona,13,OPEN,
 Arizona State,32,OPEN,
@@ -12,20 +12,20 @@ BYU,155,OPEN,
 California,120,OPEN,
 Charlotte,8,OPEN,
 Cincinnati,20,OPEN,
-Clemson,24,OPEN,
+Clemson,21,SOLD,stevenporfin
 Colorado,18,OPEN,
 Delaware,13.75,SOLD,livi1321
 Florida - Erin Andrews,140,OPEN,
 Florida State,28,OPEN,
-Fresno State,9,OPEN,
-Georgia,52,OPEN,
+Fresno State,6.5,SOLD,stevenporfin
+Georgia,44,SOLD,stevenporfin
 Georgia Tech,35,OPEN,
 Houston,20,OPEN,
 Illinois,34,OPEN,
 Indiana,84,OPEN,
 Iowa,19,OPEN,
 Iowa State,28,OPEN,
-Kansas,21,OPEN,
+Kansas,17.5,SOLD,stevenporfin
 Kansas State,24,OPEN,
 Kentucky,78,OPEN,
 Louisiana,25,OPEN,
@@ -42,7 +42,7 @@ Navy,29,OPEN,
 NC State,29,OPEN,
 Nebraska,55,OPEN,
 New Mexico,12,OPEN,
-North Carolina,13,OPEN,
+North Carolina,10,SOLD,stevenporfin
 Northwestern,30,SOLD,sportscollectorsyndicate
 Notre Dame,212,SOLD,lvcoachk
 Ohio State,75,SOLD,sportscollectorsyndicate
@@ -72,7 +72,7 @@ UCLA,25,OPEN,
 UConn,15,OPEN,
 UNLV,9,OPEN,
 USC,139,OPEN,
-Utah,23,OPEN,
+Utah,19.5,SOLD,stevenporfin
 Vanderbilt,119,OPEN,
 Virginia,19,OPEN,
 Virginia Tech,15,OPEN,
