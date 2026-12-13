@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-CHASER 8,,OPEN,
-Atlanta Falcons,,OPEN,
-CHASER 4,,OPEN,
-Carolina Panthers,,OPEN,
-CHASER 6,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-CHASER 2,,OPEN,
-Detroit Lions,,OPEN,
-Houston Texans,,OPEN,
-CHASER 9,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 3,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-CHASER 5,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 1,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-CHASER 7,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Tennessee Titans,,OPEN,
-CHASER 10,,OPEN,
+CHASER 8,9,SOLD,isaacsia
+CHASER 4,10,SOLD,edgarflo209
+Carolina Panthers,13,SOLD,jnguye13
+CHASER 6,8,SOLD,derek4422
+Cleveland Browns,10,SOLD,edgarflo209
+CHASER 2,10,SOLD,edgarflo209
+Houston Texans,10,SOLD,highkey_sportscards
+CHASER 9,14,SOLD,highkey_sportscards
+Jacksonville Jaguars,14,SOLD,jnguye13
+Kansas City Chiefs,9,SOLD,isaacsia
+CHASER 3,11,SOLD,lincoln2023
+Los Angeles Chargers,6,SOLD,cook3842
+Minnesota Vikings,10,SOLD,lincoln2023
+CHASER 5,11,SOLD,cook3842
+CHASER 1,15,SOLD,lincoln2023
+CHASER 7,10,SOLD,highkey_sportscards
+San Francisco 49ers,10,SOLD,jmoney_247
+Seattle Seahawks,11,SOLD,jmoney_247
+Tennessee Titans,11,SOLD,derek4422
+CHASER 10,6,SOLD,cook3842
+#4,1,SOLD,derek4422
+#5,6,SOLD,derek4422
+#11,12,SOLD,highkey_sportscards
+#12,13,SOLD,highkey_sportscards
+#15,11,SOLD,edgarflo209
+#16,9,SOLD,edgarflo209
+#17,11,SOLD,edgarflo209
+#20,8,SOLD,edgarflo209
+#21,10,SOLD,edgarflo209
+#22,10,SOLD,lincoln2023
+#23,8,SOLD,lincoln2023
+#24,9,SOLD,lincoln2023
+#26,10,SOLD,lincoln2023
+#27,10,SOLD,lincoln2023
+#32,10,SOLD,lincoln2023
+#33,10,SOLD,lincoln2023
+#34,10,SOLD,edgarflo209
+#36,10,SOLD,lincoln2023
+"Arizona Cardinals, Atlanta Falcons, Cincinnati Bengals, Dallas Cowboys, Detroit Lions, Indianapolis Colts, Los Angeles Rams, Miami Dolphins, New Orleans Saints, New York Jets, Philadelphia Eagles, Tampa Bay Buccaneers, Pittsburgh Steelers",10,SOLD,lincoln2023

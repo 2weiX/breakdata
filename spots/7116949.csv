@@ -1,12 +1,5 @@
 spot,price,state,buyer
-AFC North,,OPEN,
-AFC East,,OPEN,
-AFC West,,OPEN,
-AFC South,,OPEN,
-NFC North,,OPEN,
-NFC East,,OPEN,
-NFC West,,OPEN,
-NFC South,,OPEN,
-Misc,,OPEN,
-1/1,,OPEN,
-Downtown/Uptown,,OPEN,
+AFC South,15,SOLD,paydaymike
+NFC West,15,SOLD,chingybruh
+NFC South,15,SOLD,michaelask83209
+#4,1,OPEN,

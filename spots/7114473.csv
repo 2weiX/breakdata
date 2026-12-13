@@ -1,34 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,3,SOLD,strand1924
+Atlanta Falcons,95,SOLD,strand1924
+Baltimore Ravens,116,SOLD,mikehar61504
+Buffalo Bills,125,SOLD,acdubripz
+Chicago Bears,110,SOLD,patoc15119
+Cincinnati Bengals,131,SOLD,patoc15119
+Cleveland Browns,92,SOLD,strand1924
+Dallas Cowboys,49,SOLD,raywhite317
+Denver Broncos,96,SOLD,strand1924
+Detroit Lions,116,SOLD,wetbannana
+Green Bay Packers,125,SOLD,jtvnyc
+Houston Texans,90,SOLD,motmic
+Indianapolis Colts,23,SOLD,strand1924
+Kansas City Chiefs,125,SOLD,christinakelly18
+Las Vegas Raiders,94,SOLD,raywhite317
+Los Angeles Chargers,122,SOLD,terminaltakes
+Los Angeles Rams,131,SOLD,patoc15119
+Miami Dolphins,5,SOLD,strand1924
+Minnesota Vikings,92,SOLD,raywhite317
+New England Patriots,120,SOLD,christinakelly18
+New Orleans Saints,12,SOLD,centralhitstation
+New York Giants,115,SOLD,jtvnyc
+New York Jets,7,SOLD,strand1924
+Philadelphia Eagles,131,SOLD,jtvnyc
+Pittsburgh Steelers,126,SOLD,skunkycardemporium315
+San Francisco 49ers,125,SOLD,jtvnyc
+Seattle Seahawks,9,SOLD,strand1924
+Tampa Bay Buccaneers,125,SOLD,acdubripz
+Tennessee Titans,115,SOLD,christinakelly18
+Washington Commanders,93,SOLD,strand1924
+MISC,123,SOLD,patoc15119
+#1,121,SOLD,terminaltakes
+#5,117,SOLD,patoc15119
+#18,115,SOLD,raywhite317
+#22,90,SOLD,acdubripz
+#32,4,SOLD,strand1924
+"Carolina Panthers, Jacksonville Jaguars",11,SOLD,motmic

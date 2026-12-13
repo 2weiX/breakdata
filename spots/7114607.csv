@@ -1,33 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,40,SOLD,mars_culture
+Atlanta Falcons,23,SOLD,mikerussell366
+Buffalo Bills,46,SOLD,scrubitkook
+Carolina Panthers,11,SOLD,mikerussell366
+Chicago Bears,44,SOLD,mikerussell366
+Cincinnati Bengals,5,SOLD,mikerussell366
+Cleveland Browns,28,SOLD,jm__cards
+Denver Broncos,36,SOLD,mars_culture
+Detroit Lions,46,SOLD,mars_culture
+Houston Texans,30,SOLD,mikerussell366
+Indianapolis Colts,35,SOLD,madmoneymyke
+Jacksonville Jaguars,33,SOLD,mikerussell366
+Kansas City Chiefs,37,SOLD,premierblizzardbreaks
+Las Vegas Raiders,27,SOLD,mikerussell366
+Los Angeles Rams,20,SOLD,wowitsbink
+New England Patriots,20,SOLD,scrubitkook
+New Orleans Saints,3,SOLD,gschwervo
+New York Giants,22,SOLD,christophercap1202
+New York Jets,30,SOLD,skarr1338
+Philadelphia Eagles,27,SOLD,mikerussell366
+Pittsburgh Steelers,29,SOLD,jm__cards
+San Francisco 49ers,28,SOLD,mikerussell366
+Seattle Seahawks,36,SOLD,mikerussell366
+Tampa Bay Buccaneers,51,SOLD,mikerussell366
+"Baltimore Ravens, Miami Dolphins",47,SOLD,scrubitkook
+"Green Bay Packers, Tennessee Titans",39,SOLD,mikerussell366
+"Dallas Cowboys, Los Angeles Chargers, Minnesota Vikings, Washington Commanders",47,SOLD,mikerussell366
+#28,1,OPEN,

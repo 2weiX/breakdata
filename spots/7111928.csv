@@ -1,38 +1,43 @@
 spot,price,state,buyer
-New York Jets,,OPEN,
-Carolina Panthers,,OPEN,
-New York Giants,,OPEN,
-BIG 12,,OPEN,
-Buffalo Bills,,OPEN,
-Los Angeles Chargers,,OPEN,
-Cincinnati Bengals,,OPEN,
-Baltimore Ravens,,OPEN,
-New Orleans Saints,,OPEN,
-Seattle Seahawks,,OPEN,
-Las Vegas Raiders,,OPEN,
-Houston Texans,,OPEN,
-Notre Dame & Every Small Conference!,,OPEN,
-BIG 10,,OPEN,
-Detroit Lions,,OPEN,
-Atlanta Falcons,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Jacksonville Jaguars,,OPEN,
-SEC,,OPEN,
-Cleveland Browns,,OPEN,
-Miami Dolphins,,OPEN,
-San Francisco 49ers,,OPEN,
-Kansas City Chiefs,,OPEN,
-Tennessee Titans,,OPEN,
-Philadelphia Eagles,,OPEN,
-Indianapolis Colts,,OPEN,
-Chicago Bears,,OPEN,
-Washington Commanders,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Denver Broncos,,OPEN,
-ACC,,OPEN,
-Green Bay Packers,,OPEN,
-Arizona Cardinals,,OPEN,
-Los Angeles Rams,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-Dallas Cowboys,,OPEN,
+New York Jets,18,SOLD,beardensports
+Carolina Panthers,13.5,SOLD,pullthepin614
+New York Giants,20,SOLD,beardensports
+BIG 12,24.3,SOLD,pullthepin614
+Buffalo Bills,21,SOLD,duster44
+Los Angeles Chargers,13,SOLD,pubpl13600
+Cincinnati Bengals,26.1,SOLD,pubpl13600
+Baltimore Ravens,21,SOLD,cardinalsconnection
+New Orleans Saints,27,SOLD,pullthepin614
+Seattle Seahawks,7,SOLD,miked418
+Las Vegas Raiders,19,SOLD,duster44
+Houston Texans,9,SOLD,bigmo921
+Notre Dame & Every Small Conference!,24,SOLD,beardensports
+BIG 10,22.5,SOLD,miked418
+Detroit Lions,15,SOLD,beardensports
+Atlanta Falcons,8,SOLD,cardinalsconnection
+Pittsburgh Steelers,24,SOLD,pullthepin614
+Jacksonville Jaguars,24,SOLD,pullthepin614
+SEC,40,SOLD,beardensports
+Cleveland Browns,26,SOLD,pubpl13600
+Miami Dolphins,11,SOLD,pubpl13600
+San Francisco 49ers,20,SOLD,pubpl13600
+Kansas City Chiefs,20,SOLD,miked418
+Tennessee Titans,27,SOLD,cardinalsconnection
+Philadelphia Eagles,20,SOLD,miked418
+Indianapolis Colts,21,SOLD,cardinalsconnection
+Chicago Bears,21,SOLD,bigmo921
+Washington Commanders,22,SOLD,beardensports
+Tampa Bay Buccaneers,17,SOLD,beardensports
+Denver Broncos,31,SOLD,duster44
+ACC,20,SOLD,cardinalsconnection
+Green Bay Packers,21,SOLD,duster44
+Arizona Cardinals,20,SOLD,beardensports
+Los Angeles Rams,21,SOLD,cardinalsconnection
+Minnesota Vikings,27,SOLD,cardinalsconnection
+New England Patriots,20,SOLD,beardensports
+Dallas Cowboys,23.4,SOLD,pubpl13600
+#1,10,SOLD,beardensports
+#7,15,SOLD,beardensports
+#14,10,SOLD,duster44
+#27,25,SOLD,pubpl13600
+#33,17,SOLD,duster44

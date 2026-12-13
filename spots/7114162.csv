@@ -2,7 +2,6 @@ spot,price,state,buyer
 #1,6,OPEN,
 #2,6,OPEN,
 #3,6,OPEN,
-#4,6,OPEN,
 #5,6,OPEN,
 #6,6,OPEN,
 #7,6,OPEN,
@@ -31,3 +30,4 @@ spot,price,state,buyer
 #30,6,OPEN,
 #31,6,OPEN,
 #32,6,OPEN,
+Jacksonville Jaguars,6,SOLD,tpsbmp93821

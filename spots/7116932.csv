@@ -1,33 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals (Downtown) (Dual),,OPEN,
-Atlanta Falcons (Downtown) (Dual),,OPEN,
-Baltimore Ravens (Downtown),,OPEN,
-Buffalo Bills (Downtown),,OPEN,
-Carolina Panthers (Downtown),,OPEN,
-Chicago Bears (Downtown),,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys (Downtown) (Dual),,OPEN,
-Denver Broncos (Downtown) (Dual),,OPEN,
-Detroit Lions (Downtown) (Dual),,OPEN,
-Green Bay Packers (Downtown),,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts (Downtown),,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders (Downtown),,OPEN,
-Los Angeles/San Diego Chargers (Downtown) (Dual),,OPEN,
-Los Angeles Rams (Downtown),,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings (Downtown) (Dual),,OPEN,
-New England Patriots (Downtown),,OPEN,
-New Orleans Saints (Downtown) (Dual),,OPEN,
-New York Giants (Downtown),,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers (Downtown) (Dual),,OPEN,
-San Francisco 49ers (Downtown) (Dual),,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers (Downtown),,OPEN,
-Tennessee Titans (Downtown),,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals (Downtown) (Dual),11,SOLD,ozzie2397
+Atlanta Falcons (Downtown) (Dual),15,SOLD,willwil54830
+Baltimore Ravens (Downtown),3,SOLD,muhahos10
+Buffalo Bills (Downtown),5,SOLD,quinnkunberger
+Carolina Panthers (Downtown),13,SOLD,michaelcob66141
+Chicago Bears (Downtown),15,SOLD,ozzie2397
+Cincinnati Bengals,5,SOLD,derekeellis2
+Cleveland Browns,6,SOLD,willwil54830
+Dallas Cowboys (Downtown) (Dual),15,SOLD,ozzie2397
+Denver Broncos (Downtown) (Dual),11,SOLD,jmscott31187
+Detroit Lions (Downtown) (Dual),15,SOLD,willwil54830
+Green Bay Packers (Downtown),10,SOLD,tonyhen
+Houston Texans,13,SOLD,jmscott31187
+Indianapolis Colts (Downtown),11,SOLD,jmscott31187
+Jacksonville Jaguars,10,SOLD,tonyhen
+Kansas City Chiefs,5,SOLD,muhahos10
+Las Vegas Raiders (Downtown),15,SOLD,michaelcob66141
+Los Angeles/San Diego Chargers (Downtown) (Dual),16,SOLD,markdai66896
+Los Angeles Rams (Downtown),11,SOLD,jmscott31187
+Miami Dolphins,1,SOLD,muhahos10
+Minnesota Vikings (Downtown) (Dual),11,SOLD,allpressure_rell
+New England Patriots (Downtown),18,SOLD,michaelcob66141
+New Orleans Saints (Downtown) (Dual),15,SOLD,markdai66896
+New York Giants (Downtown),10,SOLD,michaelcob66141
+New York Jets,10,SOLD,allpressure_rell
+Philadelphia Eagles,8,SOLD,jmscott31187
+Pittsburgh Steelers (Downtown) (Dual),10,SOLD,jmscott31187
+San Francisco 49ers (Downtown) (Dual),14,SOLD,riderofrohan1994
+Seattle Seahawks,5,SOLD,quinnkunberger
+Tampa Bay Buccaneers (Downtown),10,SOLD,tonyhen
+Tennessee Titans (Downtown),7,SOLD,bigadanu
+Washington Commanders,17,SOLD,jmscott31187
+#1,4,SOLD,ladalfie
+NOTRE DAME REST OF OTHERS,23,SOLD,quinnkunberger
+SEC,20,SOLD,fatboy1580
+BIG 10,20,SOLD,fatboy1580
+BIG 12,19,SOLD,fatboy1580
+ACC,11,SOLD,michaelcob66141

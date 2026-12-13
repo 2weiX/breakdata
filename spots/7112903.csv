@@ -1,4 +1,49 @@
 spot,price,state,buyer
 Las Vegas Raiders,120,SOLD,collectiblecardman30
-Jacksonville Jaguars,130,SOLD,danielwei52125
+Jacksonville Jaguars,48,SOLD,schujo47
 Baltimore Ravens,140,SOLD,collectiblecardman30
+#2,130,SOLD,danielwei52125
+Detroit Lions,140,SOLD,lucky9871
+Minnesota Vikings,140,SOLD,sportcard_z
+Buffalo Bills,180,SOLD,sportcard_z
+#7,150,SOLD,tracy2020
+Dallas Cowboys,150,SOLD,lucky9871
+Chicago Bears,150,SOLD,danielwei52125
+Cincinnati Bengals,148,SOLD,tracy2020
+Green Bay Packers,145,SOLD,lucky9871
+New England Patriots,141,SOLD,ajgiants13
+Miscellaneous,150,SOLD,marineoorah
+#14,150,SOLD,danielwei52125
+#15,165,SOLD,danielwei52125
+Philadelphia Eagles,165,SOLD,lucky9871
+New Orleans Saints,170,SOLD,flvaultbreaks13
+#18,170,SOLD,lucky9871
+San Francisco 49ers,165,SOLD,tracy2020
+Los Angeles Chargers,160,SOLD,flvaultbreaks13
+#21,145,SOLD,ajgiants13
+New York Giants,135,SOLD,ajgiants13
+#23,145,SOLD,lucky9871
+Pittsburgh Steelers,150,SOLD,ajgiants13
+Cleveland Browns,150,SOLD,lucky9871
+#26,140,SOLD,ajgiants13
+#27,136,SOLD,flvaultbreaks13
+Atlanta Falcons,135,SOLD,danielwei52125
+Los Angeles Rams,130,SOLD,danielwei52125
+Washington Commanders,130,SOLD,lucky9871
+#31,125,SOLD,lucky9871
+Carolina Panthers,132,SOLD,mcease10
+#33,125,SOLD,lucky9871
+#34,120,SOLD,ajgiants13
+#35,135,SOLD,ajgiants13
+#36,125,SOLD,collectiblecardman30
+#37,140,SOLD,ajgiants13
+Houston Texans,130,SOLD,collectiblecardman30
+Kansas City Chiefs,125,SOLD,ajgiants13
+Seattle Seahawks,81,SOLD,mcease10
+New York Jets,60,SOLD,flvaultbreaks13
+Arizona Cardinals,59,SOLD,flvaultbreaks13
+Denver Broncos,59,SOLD,berblaine
+Indianapolis Colts,54,SOLD,flvaultbreaks13
+Miami Dolphins,56,SOLD,flvaultbreaks13
+Tennessee Titans,1,SOLD,flvaultbreaks13
+Tampa Bay Buccaneers,43,SOLD,tracy2020

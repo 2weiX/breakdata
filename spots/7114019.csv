@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,28,SOLD,hurricanehayess
+Atlanta Falcons,30,SOLD,hurricanehayess
+Baltimore Ravens,37,SOLD,ct2083
+Buffalo Bills,32,SOLD,hurricanehayess
+Carolina Panthers,30,SOLD,sofranek10
+Chicago Bears,47,SOLD,estradaca
+Cincinnati Bengals,53,SOLD,hurricanehayess
+Cleveland Browns,38,SOLD,gooodyyy
+Dallas Cowboys,53,SOLD,hurricanehayess
+Denver Broncos,53,SOLD,hurricanehayess
+Detroit Lions,67,SOLD,letmehavethat
+Green Bay Packers,62,SOLD,ct2083
+Houston Texans,30,SOLD,hurricanehayess
+Indianapolis Colts,27,SOLD,andrewcar14987
+Jacksonville Jaguars,22,SOLD,ct2083
+Kansas City Chiefs,54,SOLD,ct2083
+Las Vegas Raiders,40,SOLD,chonjavez
+Los Angeles Chargers,55,SOLD,ct2083
+Los Angeles Rams,56,SOLD,hurricanehayess
+Miami Dolphins,49,SOLD,sofranek10
+Minnesota Vikings,48,SOLD,hurricanehayess
+New England Patriots,72,SOLD,ct2083
+New Orleans Saints,30,SOLD,hurricanehayess
+New York Giants,43,SOLD,gooodyyy
+New York Jets,36,SOLD,andrewcar14987
+Philadelphia Eagles,29,SOLD,andrewcar14987
+Pittsburgh Steelers,74,SOLD,chasingmonsters
+San Francisco 49ers,35,SOLD,3billzbuyz
+Seattle Seahawks,52,SOLD,hurricanehayess
+Tampa Bay Buccaneers,56,SOLD,ct2083
+Tennessee Titans,27,SOLD,ct2083
+Washington Commanders,39,SOLD,hurricanehayess
+MISC,33,SOLD,ct2083
+#1,34,SOLD,gooodyyy
+#5,47,SOLD,ct2083
+#7,57,SOLD,letmehavethat
+#12,53,SOLD,hurricanehayess
+#13,51,SOLD,hurricanehayess
+#15,54,SOLD,ct2083
+#16,54,SOLD,hurricanehayess
+#18,56,SOLD,hurricanehayess
+#19,64,SOLD,hurricanehayess
