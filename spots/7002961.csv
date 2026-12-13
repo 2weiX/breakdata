@@ -1,70 +1,70 @@
 spot,price,state,buyer
-Alabama Crimson Tide (DOWNTOWN Chance),2,OPEN,
-Arizona Cardinals(DOWNTOWN Chance),2,OPEN,
-Arkansas Razorbacks,1,OPEN,
-Atlanta Falcons(DOWNTOWN Chance),2,OPEN,
-Baltimore Ravens(DOWNTOWN Chance),2,OPEN,
-Buffalo Bills(DOWNTOWN Chance),2,OPEN,
-BYU Cougars,1,OPEN,
-Cal Golden Bears(DOWNTOWN Chance),2,OPEN,
-Carolina Panthers(DOWNTOWN Chance),2,OPEN,
-Chicago Bears(DOWNTOWN Chance),2,OPEN,
-Cincinnati Bengals (UPTOWN Chance),2,OPEN,
-Clemson Tigers,1,OPEN,
-Cleveland Browns (UPTOWN Chance),2,OPEN,
-Dallas Cowboys(DOWNTOWN Chance),2,OPEN,
-Denver Broncos(DOWNTOWN Chance),2,OPEN,
-Detroit Lions(DOWNTOWN Chance),2,OPEN,
-Florida State Seminoles,1,OPEN,
-Georgia Bulldogs(DOWNTOWN Chance),2,OPEN,
-Green Bay Packers(DOWNTOWN Chance),2,OPEN,
-High School + Uptown Santa & Snowman,1,OPEN,
-Houston Cougars,1,OPEN,
-Houston Texans,1,OPEN,
-Illinois Fighting Illini,1,OPEN,
-Indiana Hoosiers,1,OPEN,
-Indianapolis Colts(DOWNTOWN Chance),2,OPEN,
-Jacksonville Jaguars(UPTOWN Chance),2,OPEN,
-Kansas City Chiefs(UPTOWN Chance),2,OPEN,
-Kansas State Wildcats,1,OPEN,
-Kentucky Wildcats,1,OPEN,
-Las Vegas Raiders(DOWNTOWN Chance),2,OPEN,
-Los Angeles Chargers(DOWNTOWN Chance),2,OPEN,
-Los Angeles Rams(DOWNTOWN Chance),2,OPEN,
-LSU Tigers,1,OPEN,
-Miami Dolphins(UPTOWN Chance),2,OPEN,
-Miami Hurricanes(DOWNTOWN Chance),2,OPEN,
-Michigan State Spartans,1,OPEN,
-Michigan Wolverines(DOWNTOWN Chance),2,OPEN,
-Minnesota Vikings(DOWNTOWN Chance),2,OPEN,
-Missouri Tigers(DOWNTOWN Chance),2,OPEN,
-Montana State Bobcats,1,OPEN,
-Nebraska Cornhuskers,1,OPEN,
-New England Patriots(DOWNTOWN Chance),2,OPEN,
-New Orleans Saints(DOWNTOWN Chance),2,OPEN,
-New York Giants(DOWNTOWN Chance),2,OPEN,
-New York Jets (UPTOWN Chance),2,OPEN,
-Notre Dame Fighting Irish(DOWNTOWN Chance),2,OPEN,
-Ohio State Buckeyes(DOWNTOWN Chance),2,OPEN,
-Oklahoma Sooners(DOWNTOWN Chance),2,OPEN,
-Oklahoma State Cowboys,1,OPEN,
-Ole Miss Rebels(DOWNTOWN Chance),2,OPEN,
-Oregon Ducks(DOWNTOWN Chance),2,OPEN,
-Penn State Nittany Lions(DOWNTOWN Chance),2,OPEN,
-Philadelphia Eagles(UPTOWN Chance),2,OPEN,
-Pittsburgh Steelers(DOWNTOWN Chance),2,OPEN,
-Rutgers Scarlet Knights,1,OPEN,
-San Francisco 49ers(DOWNTOWN Chance),2,OPEN,
-Seattle Seahawks,1,OPEN,
-SMU Mustangs,1,OPEN,
-South Carolina Gamecocks,1,OPEN,
-Stanford Cardinal,1,OPEN,
-Tampa Bay Buccaneers(DOWNTOWN Chance),2,OPEN,
-Tennessee Titans(DOWNTOWN Chance),2,OPEN,
-Tennessee Volunteers,1,OPEN,
-Texas A&M Aggies,1,OPEN,
-Texas Longhorns,1,OPEN,
-Texas Tech Red Raiders,1,OPEN,
-USC Trojans(DOWNTOWN Chance),2,OPEN,
-Washington Commanders(UPTOWN Chance),2,OPEN,
-Washington Huskies,1,OPEN,
+Alabama Crimson Tide (DOWNTOWN Chance),2,SOLD,jan2407
+Arizona Cardinals(DOWNTOWN Chance),2,SOLD,jan2407
+Arkansas Razorbacks,1,SOLD,bighoffes80
+Atlanta Falcons(DOWNTOWN Chance),3,SOLD,faboom90
+Baltimore Ravens(DOWNTOWN Chance),3,SOLD,chrische93
+Buffalo Bills(DOWNTOWN Chance),6,SOLD,jan2407
+BYU Cougars,2,SOLD,agility2
+Cal Golden Bears(DOWNTOWN Chance),2,SOLD,bighoffes80
+Carolina Panthers(DOWNTOWN Chance),2,SOLD,faboom90
+Chicago Bears(DOWNTOWN Chance),3,SOLD,faboom90
+Cincinnati Bengals (UPTOWN Chance),2,SOLD,bighoffes80
+Clemson Tigers,2,SOLD,germanhawkscards
+Cleveland Browns (UPTOWN Chance),2,SOLD,germanhawkscards
+Dallas Cowboys(DOWNTOWN Chance),3,SOLD,faboom90
+Denver Broncos(DOWNTOWN Chance),2,SOLD,faboom90
+Detroit Lions(DOWNTOWN Chance),3,SOLD,faboom90
+Florida State Seminoles,2,SOLD,chrische93
+Georgia Bulldogs(DOWNTOWN Chance),10,SOLD,chrische93
+Green Bay Packers(DOWNTOWN Chance),4,SOLD,germanhawkscards
+High School + Uptown Santa & Snowman,4,SOLD,fabhup
+Houston Cougars,1,SOLD,dennislb
+Houston Texans,2,SOLD,dennislb
+Illinois Fighting Illini,2,SOLD,bighoffes80
+Indiana Hoosiers,4,SOLD,bighoffes80
+Indianapolis Colts(DOWNTOWN Chance),3,SOLD,germanhawkscards
+Jacksonville Jaguars(UPTOWN Chance),3,SOLD,enragefrandi
+Kansas City Chiefs(UPTOWN Chance),2,SOLD,germanhawkscards
+Kansas State Wildcats,2,SOLD,agility2
+Kentucky Wildcats,1,SOLD,bighoffes80
+Las Vegas Raiders(DOWNTOWN Chance),6,SOLD,blackforestcards
+Los Angeles Chargers(DOWNTOWN Chance),2,SOLD,germanhawkscards
+Los Angeles Rams(DOWNTOWN Chance),3,SOLD,germanhawkscards
+LSU Tigers,3,SOLD,bighoffes80
+Miami Dolphins(UPTOWN Chance),6,SOLD,bighoffes80
+Miami Hurricanes(DOWNTOWN Chance),5,SOLD,bighoffes80
+Michigan State Spartans,1,SOLD,germanhawkscards
+Michigan Wolverines(DOWNTOWN Chance),5,SOLD,agility2
+Minnesota Vikings(DOWNTOWN Chance),5,SOLD,niklasbravo13
+Missouri Tigers(DOWNTOWN Chance),3,SOLD,agility2
+Montana State Bobcats,1,SOLD,bighoffes80
+Nebraska Cornhuskers,2,SOLD,chrische93
+New England Patriots(DOWNTOWN Chance),3,SOLD,bokeeh
+New Orleans Saints(DOWNTOWN Chance),5,SOLD,faboom90
+New York Giants(DOWNTOWN Chance),3,SOLD,faboom90
+New York Jets (UPTOWN Chance),3,SOLD,arminius90
+Notre Dame Fighting Irish(DOWNTOWN Chance),6,SOLD,faboom90
+Ohio State Buckeyes(DOWNTOWN Chance),8,SOLD,arminius90
+Oklahoma Sooners(DOWNTOWN Chance),8,SOLD,arminius90
+Oklahoma State Cowboys,6,SOLD,bighoffes80
+Ole Miss Rebels(DOWNTOWN Chance),6,SOLD,arminius90
+Oregon Ducks(DOWNTOWN Chance),7,SOLD,arminius90
+Penn State Nittany Lions(DOWNTOWN Chance),3,SOLD,agility2
+Philadelphia Eagles(UPTOWN Chance),4,SOLD,wblackzero_de
+Pittsburgh Steelers(DOWNTOWN Chance),5,SOLD,alex889cards
+Rutgers Scarlet Knights,1,SOLD,bokeeh
+San Francisco 49ers(DOWNTOWN Chance),5,SOLD,faboom90
+Seattle Seahawks,5,SOLD,blackforestcards
+SMU Mustangs,3,SOLD,bighoffes80
+South Carolina Gamecocks,3,SOLD,agility2
+Stanford Cardinal,2,SOLD,germanhawkscards
+Tampa Bay Buccaneers(DOWNTOWN Chance),4,SOLD,arminius90
+Tennessee Titans(DOWNTOWN Chance),3,SOLD,henfi27
+Tennessee Volunteers,3,SOLD,agility2
+Texas A&M Aggies,3,SOLD,agility2
+Texas Longhorns,7,SOLD,bighoffes80
+Texas Tech Red Raiders,3,SOLD,henfi27
+USC Trojans(DOWNTOWN Chance),5,SOLD,arminius90
+Washington Commanders(UPTOWN Chance),6,SOLD,arminius90
+Washington Huskies,1,SOLD,dennislb

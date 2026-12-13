@@ -1,37 +1,32 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Michigan,15,SOLD,chasindaheat111
+Miami,14,SOLD,haggermaker_9
+Oregon,11,SOLD,haggermaker_9
+Tennessee,23,SOLD,haggermaker_9
+Ole Miss,11,SOLD,haggermaker_9
+Oklahoma State,16,SOLD,haggermaker_9
+Florida,13,SOLD,haggermaker_9
+USC,11,SOLD,haggermaker_9
+Alabama,31,SOLD,stevieguy
+Oklahoma,16,SOLD,haggermaker_9
+BYU,21,SOLD,haggermaker_9
+South Carolina,18,SOLD,haggermaker_9
+LSU,14,SOLD,stevieguy
+Georgia,27,SOLD,stevieguy
+Clemson / NC State / Wake Forest / Charlotte,9,SOLD,kardking33
+Penn State / Rutgers / Maryland / Delaware,3,SOLD,kardking33
+Indiana / Purdue / Northwestern / Illinois,15,SOLD,stevieguy
+Nebraska / Iowa / Iowa State / Minnesota,8,SOLD,chasindaheat111
+Wisconsin / Michigan State / Kansas / Kansas State,10,SOLD,jobykawaski
+California / Stanford / UCLA / San Diego State,14,SOLD,cardkillacorey
+Louisville / Kentucky / Marshall / Akron,10,SOLD,haggermaker_9
+Vanderbilt / Mississippi State / Missouri / Louisiana,11,SOLD,haggermaker_9
+Navy / Appalachian State / Georgia Tech / Western Michigan,1,SOLD,chasindaheat111
+Auburn / Arkansas,10,SOLD,kardking33
+"Colorado / Utah / Wyoming / New Mexico, Boston College / Virginia Tech / Virginia / North Carolina",40,SOLD,stevieguy
+"Notre Dame, Pittsburgh / West Virginia / Syracuse / UConn",24,SOLD,stevieguy
+"Arizona State / Arizona / Houston / Texas State, Baylor / Cincinnati",30,SOLD,stevieguy
+"Texas A&M, Texas Tech / TCU / SMU / Tulsa",16,SOLD,haggermaker_9
+"Texas, Ohio State",23,SOLD,haggermaker_9
+"Florida State / UCF / Southern Miss, Washington / Boise State / UNLV / Fresno State",13,SOLD,haggermaker_9
+#28,13,SOLD,haggermaker_9

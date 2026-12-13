@@ -1,33 +1,33 @@
 spot,price,state,buyer
-#1,19,OPEN,
-#2,19,OPEN,
-#3,19,OPEN,
 Washington Commanders,19,SOLD,berto0407
 Cincinnati Bengals,19,SOLD,mjjunior90
-New England Patriots,19,SOLD,fussballmann
 Jacksonville Jaguars,19,SOLD,berto0407
 Philadelphia Eagles,19,SOLD,raiderkalle
 New York Giants,19,SOLD,nikern
 Pittsburgh Steelers,19,SOLD,dkbucs
 New Orleans Saints,19,SOLD,fabian_93
-Dallas Cowboys,19,SOLD,bokeeh
 Tampa Bay Buccaneers,19,SOLD,mjjunior90
 Miami Dolphins,19,SOLD,jonassch1328
 Atlanta Falcons,19,SOLD,blackforestcards
 Arizona Cardinals,19,SOLD,mjjunior90
 Detroit Lions,19,SOLD,berto0407
-Chicago Bears,19,SOLD,bokeeh
-#19,19,OPEN,
+Chicago Bears,19,SOLD,fussballmann
 Buffalo Bills,19,SOLD,dkbucs
 Baltimore Ravens,19,SOLD,sashue
 Cleveland Browns,19,SOLD,noragemode
 Seattle Seahawks,19,SOLD,blackforestcards
-#24,19,OPEN,
-#25,19,OPEN,
-#26,19,OPEN,
 Carolina Panthers,19,SOLD,raiderkalle
-#28,19,OPEN,
 Los Angeles Rams,19,SOLD,pawo298
-#30,19,OPEN,
-#31,19,OPEN,
 Green Bay Packers,19,SOLD,mjjunior90
+Kansas City Chiefs,19,SOLD,nikern
+Houston Texans,17,SOLD,dkbucs
+San Francisco 49ers,19,SOLD,berto0407
+"Dallas Cowboys, New England Patriots",19,SOLD,bokeeh
+trade,19,SOLD,bokeeh
+Tennessee Titans,19,SOLD,mjjunior90
+Las Vegas Raiders,19,SOLD,berto0407
+New York Jets,18,SOLD,dkbucs
+Minnesota Vikings,19,SOLD,berto0407
+Denver Broncos,19,SOLD,nikern
+Indianapolis Colts,16,SOLD,berto0407
+Los Angeles Chargers,19,SOLD,berto0407

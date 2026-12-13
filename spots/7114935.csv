@@ -1,19 +1,19 @@
 spot,price,state,buyer
-#1,16,OPEN,
-#2,16,OPEN,
-#3,16,OPEN,
-#4,16,OPEN,
 #5,16,OPEN,
 #6,16,OPEN,
 #7,16,OPEN,
-#8,16,OPEN,
-#9,16,OPEN,
 #10,16,OPEN,
 #11,16,OPEN,
-#12,16,OPEN,
 #13,16,OPEN,
 #14,16,OPEN,
 #15,16,OPEN,
 #16,16,OPEN,
 #17,16,OPEN,
 #18,16,OPEN,
+Spot 16,16,SOLD,seb0411
+Spot 31,16,SOLD,berto0407
+Spot 3,16,SOLD,jf2100
+Spot 12,16,SOLD,anne2912
+Spot 7,16,SOLD,jf2100
+Spot 9,16,SOLD,tomek2407
+Spot 5,16,SOLD,berto0407

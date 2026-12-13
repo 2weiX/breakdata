@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,53,SOLD,327cards
+Atlanta Falcons,135,SOLD,caseyask
+Baltimore Ravens,40,SOLD,breakinbacon
+Buffalo Bills,68,SOLD,breakinbacon
+Carolina Panthers,23,SOLD,steamymotorboat
+Chicago Bears,113,SOLD,lanbri46107
+Cincinnati Bengals,83,SOLD,endzonechasers
+Cleveland Browns,145,SOLD,lanbri46107
+Dallas Cowboys,160,SOLD,lanbri46107
+Denver Broncos,126,SOLD,lanbri46107
+Detroit Lions,71,SOLD,steamymotorboat
+Green Bay Packers,160,SOLD,327cards
+Houston Texans,64,SOLD,weijulia09976
+Indianapolis Colts,51,SOLD,breakinbacon
+Jacksonville Jaguars,63,SOLD,endzonechasers
+Kansas City Chiefs,126,SOLD,skunkycardemporium315
+Las Vegas Raiders,71,SOLD,steamymotorboat
+Los Angeles Chargers,160,SOLD,caseyask
+Los Angeles Rams,127,SOLD,327cards
+Miami Dolphins,160,SOLD,caseyask
+Minnesota Vikings,113,SOLD,lanbri46107
+New England Patriots,181,SOLD,caseyask
+New Orleans Saints,63,SOLD,caseyask
+New York Giants,68,SOLD,endzonechasers
+New York Jets,148,SOLD,327cards
+Philadelphia Eagles,78,SOLD,caseyask
+Pittsburgh Steelers,105,SOLD,skunkycardemporium315
+San Francisco 49ers,170,SOLD,327cards
+Seattle Seahawks,154,SOLD,lanbri46107
+Tampa Bay Buccaneers,150,SOLD,lanbri46107
+Tennessee Titans,27,SOLD,skunkycardemporium315
+Washington Commanders,70,SOLD,boom_boom_boom_777
+MISC,80,SOLD,breakinbacon
+t,115,SOLD,lanbri46107
+t,120,SOLD,lanbri46107
+t,67,SOLD,lanbri46107

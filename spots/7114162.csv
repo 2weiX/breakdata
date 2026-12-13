@@ -1,16 +1,10 @@
 spot,price,state,buyer
-#1,6,OPEN,
 #2,6,OPEN,
 #3,6,OPEN,
 #6,6,OPEN,
 #12,6,OPEN,
-#14,6,OPEN,
-#17,6,OPEN,
-#18,6,OPEN,
-#20,6,OPEN,
 #24,6,OPEN,
 #28,6,OPEN,
-#29,6,OPEN,
 #32,6,OPEN,
 Jacksonville Jaguars,6,SOLD,tpsbmp93821
 Seattle Seahawks,6,SOLD,alex889cards
@@ -31,3 +25,9 @@ Tennessee Titans,6,SOLD,miguellissabon
 Buffalo Bills,6,SOLD,koeter88
 Atlanta Falcons,6,SOLD,schuetzim79
 Green Bay Packers,6,SOLD,schuetzim79
+Kansas City Chiefs,6,SOLD,cranksinatra
+Tampa Bay Buccaneers,6,SOLD,hustinho
+Baltimore Ravens,6,SOLD,alex889cards
+Philadelphia Eagles,6,SOLD,tomek2407
+Dallas Cowboys,6,SOLD,bokeeh
+New Orleans Saints,6,SOLD,hustinho

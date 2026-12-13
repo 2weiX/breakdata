@@ -1,15 +1,14 @@
 spot,price,state,buyer
 Arizona Cardinals ,3,OPEN,
 Atlanta Falcons,3,OPEN,
-Baltimore Ravens,3,SOLD,coachpaul44
+Baltimore Ravens,3,OPEN,
 Buffalo Bills,3,OPEN,
 Carolina Panthers,3,OPEN,
-Chicago Bears,3,SOLD,shujohnn63571
+Chicago Bears,3,OPEN,
 Cincinnati Bengals,3,OPEN,
 Cleveland Browns,3,OPEN,
-Dallas Cowboys,3,SOLD,atc002z
 Denver Broncos,3,OPEN,
-Detroit Lions,3,SOLD,coachpaul44
+Detroit Lions,3,OPEN,
 Green Bay Packers,3,OPEN,
 Houston Texans,3,OPEN,
 Indianapolis Colts,3,OPEN,
@@ -22,12 +21,13 @@ Miami Dolphins,3,OPEN,
 Minnesota Vikings,3,OPEN,
 New England Patriots,3,OPEN,
 New Orleans Saints,3,OPEN,
-New York Giants,3,SOLD,coachpaul44
+New York Giants,3,OPEN,
 New York Jets,3,OPEN,
 Philadelphia Eagles,3,OPEN,
 Pittsburgh Steelers,3,OPEN,
-San Francisco 49ers,3,SOLD,shujohnn63571
+San Francisco 49ers,3,OPEN,
 Seattle Seahawks,3,OPEN,
 Tampa Bay Buccaneers,3,OPEN,
 Tennessee Titans,3,OPEN,
 Washington Commanders,3,OPEN,
+#9,3,OPEN,

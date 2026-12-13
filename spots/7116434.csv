@@ -1,24 +1,16 @@
 spot,price,state,buyer
-Tennessee Titans,24,OPEN,
-New York Giants,27,OPEN,
+New York Giants,21.6,SOLD,johng99409
 Carolina Panthers,18,OPEN,
-New Orleans Saints,18,OPEN,
-Tampa Bay Buccaneers,21,OPEN,
-Seattle Seahawks,16,OPEN,
-Los Angeles Chargers,18,OPEN,
-New England Patriots,24,OPEN,
-Buffalo Bills,21,OPEN,
-Los Angeles Rams,16,OPEN,
-Indianapolis Colts,18,OPEN,
-Baltimore Ravens,13,OPEN,
-Cincinnati Bengals,21,OPEN,
-Pittsburgh Steelers,13,OPEN,
+New Orleans Saints,14.4,SOLD,johng99409
+Seattle Seahawks,16,SOLD,jbz959
+Los Angeles Chargers,14,SOLD,redneckcardz
+New England Patriots,24,SOLD,redneckcardz
+Los Angeles Rams,13,SOLD,sqirly1998
+Indianapolis Colts,14,SOLD,redneckcardz
 Philadelphia Eagles,13,OPEN,
-Detroit Lions,11,OPEN,
-Miami Dolphins,8,OPEN,
-Minnesota Vikings,10,OPEN,
-Arizona Cardinals,8,OPEN,
-Atlanta Falcons,8,OPEN,
+Minnesota Vikings,8,SOLD,johng99409
+Arizona Cardinals,8,SOLD,cameronwal87606
+Atlanta Falcons,6.4,SOLD,johng99409
 Washington Commanders,13,OPEN,
 Jacksonville Jaguars,14.4,SOLD,johng99409
 Las Vegas Raiders/cowboys/jets,38,SOLD,isetfires427
@@ -29,3 +21,7 @@ Denver Broncos,12.8,SOLD,johng99409
 San Francisco 49ers,11.7,SOLD,thunkyy
 Green Bay Packers,10,SOLD,golden_goddess_09
 Houston Texans,6.8,SOLD,redneckcardz
+Tennessee Titans/Lions,30,SOLD,sqirly1998
+Buffalo Bills/bucs,34,SOLD,jbz959
+Cincinnati Bengals/RAVENS,27,SOLD,redneckcardz
+Pittsburgh Steelers/DOLPHINS,17.5,SOLD,tankerman57

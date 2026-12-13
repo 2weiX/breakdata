@@ -1,23 +1,14 @@
 spot,price,state,buyer
 #2,6,OPEN,
-#4,6,OPEN,
 #6,6,OPEN,
-#7,6,OPEN,
-#8,6,OPEN,
 #14,6,OPEN,
 #15,6,OPEN,
-#16,6,OPEN,
-#17,6,OPEN,
-#18,6,OPEN,
 #19,6,OPEN,
-#21,6,OPEN,
 #22,6,OPEN,
 #23,6,OPEN,
 #24,6,OPEN,
 #25,6,OPEN,
 #26,6,OPEN,
-#27,6,OPEN,
-#28,6,OPEN,
 #29,6,OPEN,
 #30,6,OPEN,
 #32,6,OPEN,
@@ -31,3 +22,12 @@ New England Patriots,6,SOLD,kaypi84
 Kansas City Chiefs,6,SOLD,rayleigh_j_b
 Detroit Lions,6,SOLD,bokeeh
 Philadelphia Eagles,6,SOLD,matzelinho_90
+Jacksonville Jaguars,6,SOLD,bokeeh
+Los Angeles Chargers,6,SOLD,grathies_cardcollector
+Washington Commanders,6,SOLD,grathies_cardcollector
+Cincinnati Bengals,6,SOLD,grathies_cardcollector
+Green Bay Packers,6,SOLD,jf2100
+Indianapolis Colts,6,SOLD,tomek2407
+Carolina Panthers,6,SOLD,hustinho
+Cleveland Browns,6,SOLD,tomek2407
+San Francisco 49ers,6,SOLD,hustinho

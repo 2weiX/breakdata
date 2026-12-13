@@ -1,18 +1,16 @@
 spot,price,state,buyer
-Alabama Crimson Tide,225,OPEN,
 Arizona Cardinals,100,SOLD,sayitaintsmo
 Arizona State Sun Devils,12,SOLD,handcuffs
 Auburn Tigers,14,SOLD,famoussheamus
 Boston College Eagles,17,SOLD,timban12
-BYU Cougars,200,OPEN,
-Cal Golden Bears,150,OPEN,
-Carolina Panthers,150,OPEN,
+Cal Golden Bears,80,SOLD,markalanmanny21
+Carolina Panthers,85,SOLD,famoussheamus
 Clemson Tigers,60,SOLD,famoussheamus
 Cleveland Browns,30,SOLD,sayitaintsmo
 Colorado Buffaloes,10,SOLD,famoussheamus
-Dallas Cowboys,200,OPEN,
+Dallas Cowboys,130,SOLD,markalanmanny21
 Denver Broncos,130,SOLD,inouye33
-Detroit Lions,275,OPEN,
+Detroit Lions,150,SOLD,makebeardsgreatagain
 Georgia Bulldogs,200,SOLD,zanderson25
 Green Bay Packers,75,SOLD,sayitaintsmo
 Houston Cougars,35,SOLD,famoussheamus
@@ -24,22 +22,21 @@ Kansas City Chiefs,35,SOLD,dr_mcstoned
 Kansas Jayhawks,18,SOLD,famoussheamus
 Kansas State Wildcats,25,SOLD,boltupchargers
 Kentucky Wildcats,38,SOLD,famoussheamus
-Los Angeles Raiders,125,OPEN,
-Los Angeles Rams,125,OPEN,
-LSU Tigers,150,OPEN,
+Los Angeles Raiders,80,SOLD,makebeardsgreatagain
+Los Angeles Rams,75,SOLD,famoussheamus
+LSU Tigers,90,SOLD,makebeardsgreatagain
 Miami Dolphins,68,SOLD,thetriplethreattreasures
 Miami Hurricanes,200,SOLD,sayitaintsmo
 Michigan State Spartans,15,SOLD,famoussheamus
 Michigan Wolverines,60,SOLD,royale747
-Minnesota Vikings,125,OPEN,
+Minnesota Vikings,75,SOLD,terrytron
 NC State Wolfpack,13,SOLD,famoussheamus
 Nebraska Cornhuskers,35,SOLD,famoussheamus
-New York Giants,175,OPEN,
-New York Jets,100,OPEN,
+New York Giants,95,SOLD,makebeardsgreatagain
+New York Jets,60,SOLD,dawat17
 North Carolina Tar Heels,14,SOLD,famoussheamus
 Ohio State Buckeyes,295,SOLD,timban12
-Oklahoma Sooners,200,OPEN,
-Ole Miss Rebels,350,OPEN,
+Ole Miss Rebels,240,SOLD,dawat17
 Oregon Ducks,300,SOLD,sayitaintsmo
 Philadelphia Eagles,40,SOLD,nightgravy
 Pittsburgh Steelers,40,SOLD,jayyydawgvic
@@ -52,7 +49,6 @@ Tennessee Titans,35,SOLD,nightgravy
 Tennessee Volunteers,15,SOLD,famoussheamus
 Texas Longhorns,160,SOLD,kmurph2708
 Texas Tech Red Raiders,50,SOLD,famoussheamus
-USC Trojans,300,OPEN,
 Virginia Cavaliers,15,SOLD,famoussheamus
 Washington Redskins,35,SOLD,thetriplethreattreasures
 West Virginia Mountaineers/Washington Huskies/Utah Utes,42,SOLD,famoussheamus
@@ -77,3 +73,5 @@ Oklahoma State Cowboys,245,SOLD,sayitaintsmo
 Penn State Nittany Lions,40,SOLD,royale747
 Tampa Bay Buccaneers,25,SOLD,prawnbreakers_sean
 Texas A&M Aggies,40,SOLD,20golden20g
+Alabama Crimson Tide/BYU Cougars,260,SOLD,markalanmanny21
+Oklahoma Sooners/USC Trojans,300,SOLD,sayitaintsmo

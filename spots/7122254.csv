@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,89,SOLD,tracy2020
+Atlanta Falcons,66,SOLD,paulnew03664
+Baltimore Ravens,68,SOLD,chewkoh
+Buffalo Bills,84,SOLD,lamarvelous18
+Carolina Panthers,97,SOLD,bythebeach
+Chicago Bears,118,SOLD,dmcclanahan32
+Cincinnati Bengals,95,SOLD,masch
+Cleveland Browns,65,SOLD,masch
+Dallas Cowboys,97,SOLD,tracy2020
+Denver Broncos,97,SOLD,steelheaddan
+Detroit Lions,84,SOLD,cmpp
+Green Bay Packers,58,SOLD,willriv43766
+Houston Texans,81,SOLD,jason97732
+Indianapolis Colts,80,SOLD,cmpp
+Jacksonville Jaguars,62,SOLD,willriv43766
+Kansas City Chiefs,112,SOLD,stablesfriend
+Las Vegas Raiders,92,SOLD,bythebeach
+Los Angeles Chargers,97,SOLD,bythebeach
+Los Angeles Rams,80,SOLD,jason97732
+Miami Dolphins,60,SOLD,paulnew03664
+Minnesota Vikings,125,SOLD,masch
+New England Patriots,82,SOLD,bythebeach
+New Orleans Saints,87,SOLD,lamarvelous18
+New York Giants,120,SOLD,tracy2020
+New York Jets,69,SOLD,paulnew03664
+Philadelphia Eagles,140,SOLD,stablesfriend
+Pittsburgh Steelers,105,SOLD,tracy2020
+San Francisco 49ers,72,SOLD,lamarvelous18
+Seattle Seahawks,65,SOLD,tshroll
+Tampa Bay Buccaneers,100,SOLD,tomscuz00
+Tennessee Titans,63,SOLD,faulk28
+Washington Commanders,94,SOLD,paulnew03664
+Miscellaneous,64,SOLD,3putt4double
+#2,64,SOLD,willriv43766
+#6,100,SOLD,masch
+#8,130,SOLD,dmcclanahan32
+#9,118,SOLD,dmcclanahan32
+#14,84,SOLD,bythebeach
+#22,69,SOLD,3putt4double
+#23,72,SOLD,steelheaddan
+#24,79,SOLD,steelheaddan
+#26,90,SOLD,tomscuz00
+#27,122,SOLD,tomscuz00
+#28,94,SOLD,steelheaddan
+#34,106,SOLD,steelheaddan

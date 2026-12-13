@@ -1,18 +1,11 @@
 spot,price,state,buyer
 #2,8,OPEN,
-#3,8,OPEN,
-#7,8,OPEN,
-#8,8,OPEN,
-#10,8,OPEN,
-#14,8,OPEN,
 #17,8,OPEN,
 #18,8,OPEN,
 #19,8,OPEN,
-#20,8,OPEN,
 #24,8,OPEN,
 #25,8,OPEN,
 #28,8,OPEN,
-#30,8,OPEN,
 Green Bay Packers,8,SOLD,tpsbmp93821
 New Orleans Saints,8,SOLD,miguellissabon
 Las Vegas Raiders,8,SOLD,jf21000
@@ -31,3 +24,10 @@ New York Giants,8,SOLD,koeter88
 Atlanta Falcons,8,SOLD,rayleigh_j_b
 Chicago Bears,8,SOLD,matzelinho_90
 Los Angeles Chargers,8,SOLD,schuetzim79
+Pittsburgh Steelers,8,SOLD,bokeeh
+Washington Commanders,8,SOLD,barabas34
+Los Angeles Rams,8,SOLD,hustinho
+New York Jets,8,SOLD,rayleigh_j_b
+Detroit Lions,8,SOLD,fabian_93
+Cincinnati Bengals,8,SOLD,hustinho
+New England Patriots,8,SOLD,hustinho
