@@ -1,44 +1,66 @@
 spot,price,state,buyer
-SHOVEL 1,,OPEN,
-SHOVEL 2,,OPEN,
-SHOVEL 3,,OPEN,
-SHOVEL 4,,OPEN,
-SHOVEL 5,,OPEN,
-SHOVEL 6,,OPEN,
-SHOVEL 7,,OPEN,
-SHOVEL 8,,OPEN,
-SHOVEL 9,,OPEN,
-SHOVEL 10,,OPEN,
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL/MISC,,OPEN,
+SHOVEL 1,53,SOLD,zrb847
+SHOVEL 2,45,SOLD,conant
+SHOVEL 3,79,SOLD,2glowrider
+SHOVEL 4,36,SOLD,zrb847
+SHOVEL 5,73,SOLD,stormy117
+SHOVEL 6,51,SOLD,ericnic50991
+SHOVEL 7,28,SOLD,italian83i
+SHOVEL 8,72,SOLD,nsquizzy
+SHOVEL 9,85,SOLD,stormy117
+SHOVEL 10,62,SOLD,gooodyyy
+Atlanta Falcons,26,SOLD,conant
+Baltimore Ravens,27,SOLD,conant
+Buffalo Bills,9,SOLD,conant
+Carolina Panthers,38,SOLD,ericnic50991
+Chicago Bears,56,SOLD,joelikecards
+Cincinnati Bengals,45,SOLD,simmarion
+Cleveland Browns,42,SOLD,conant
+Dallas Cowboys,33,SOLD,faircatchsportscards
+Denver Broncos,11,SOLD,2glowrider
+Detroit Lions,45,SOLD,italian83i
+Green Bay Packers,30,SOLD,chrisheik43
+Indianapolis Colts,30,SOLD,conant
+Kansas City Chiefs,70,SOLD,stormy117
+Las Vegas Raiders,40,SOLD,gooodyyy
+Los Angeles Chargers,34,SOLD,conant
+Los Angeles Rams,45,SOLD,2glowrider
+Minnesota Vikings,36,SOLD,conant
+New England Patriots,64,SOLD,italian83i
+New York Giants,70,SOLD,2glowrider
+Philadelphia Eagles,43,SOLD,conant
+Pittsburgh Steelers,17,SOLD,conant
+San Francisco 49ers,60,SOLD,stormy117
+Seattle Seahawks,50,SOLD,2glowrider
+Tennessee Titans,34,SOLD,italian83i
+Washington Commanders,45,SOLD,nsquizzy
+NIL/MISC,21,SOLD,conant
+T,51,SOLD,stormy117
+T,56,SOLD,stormy117
+T,75,SOLD,stormy117
+T,68,SOLD,stormy117
+T,63,SOLD,gooodyyy
+T,61,SOLD,joelikecards
+T,59,SOLD,italian83i
+T,63,SOLD,italian83i
+T,64,SOLD,nsquizzy
+T,70,SOLD,gooodyyy
+T,76,SOLD,2glowrider
+T,70,SOLD,gooodyyy
+T,65,SOLD,joelikecards
+T,54,SOLD,chrisheik43
+T,76,SOLD,zrb847
+T,41,SOLD,chrisheik43
+T,44,SOLD,2glowrider
+T,46,SOLD,2glowrider
+T,37,SOLD,zrb847
+T,27,SOLD,zrb847
+T,32,SOLD,italian83i
+T,46,SOLD,faircatchsportscards
+T,50,SOLD,faircatchsportscards
+T,39,SOLD,conant
+T,41,SOLD,simmarion
+T,32,SOLD,gooodyyy
+"Houston Texans, Jacksonville Jaguars",22,SOLD,2glowrider
+"New Orleans Saints, Tampa Bay Buccaneers",20,SOLD,2glowrider
+"Arizona Cardinals, Miami Dolphins, New York Jets",32,SOLD,bignol_breaks

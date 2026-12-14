@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals/Phoenix Suns/Diamondbacks - HEAT,,OPEN,
-Atlanta Falcons/Hawks/Braves - HEAT,,OPEN,
-Baltimore Ravens/Sacramento Kings/Orioles - HEAT,,OPEN,
-Buffalo Bills/Toronto Raptors/Blue Jays - HEAT,,OPEN,
-Carolina Panthers/Charlotte Hornets - HEAT,,OPEN,
-Chicago Bears/Bulls/Cubs - HEAT,,OPEN,
-Cincinnati Bengals/Reds - HEAT,,OPEN,
-Cleveland Browns/Cavaliers/Guardians - HEAT,,OPEN,
-Dallas Cowboys/Mavericks/Texas Rangers - HEAT,,OPEN,
-Denver Broncos/Nuggets/Colorado Rockies - HEAT,,OPEN,
-Detroit Lions/Pistons/Tigers - HEAT,,OPEN,
-Green Bay Packers/Milwaukee Bucks/Brewers - HEAT,,OPEN,
-Houston Texans/Rockets/Astros - HEAT,,OPEN,
-Indianapolis Colts/Indiana Pacers/Chicago White Sox - HEAT,,OPEN,
-Jacksonville Jaguars/San Diego Padres - HEAT,,OPEN,
-Kansas City Chiefs/Oklahoma City Thunder/Royals - HEAT,,OPEN,
-Las Vegas Raiders/Utah Jazz/Oakland A's  -HEAT,,OPEN,
-Los Angeles Chargers/Clippers/Dodgers - HEAT,,OPEN,
-Los Angeles Rams/Lakers/Angels - HEAT,,OPEN,
-Miami Dolphins/Heat/Marlins - HEAT,,OPEN,
-Minnesota Vikings/Timberwolves/Twins - HEAT,,OPEN,
-New England Patriots/Boston Celtics/Red Sox - HEAT,,OPEN,
-New Orleans Saints/Pelicans - HEAT,,OPEN,
-New York Giants/Knicks/Yankees - HEAT,,OPEN,
-New York Jets/Nets/Mets - HEAT,,OPEN,
-Philadelphia Eagles/76ers/Phillies - HEAT,,OPEN,
-Pittsburgh Steelers/San Antonio Spurs/Pirates - HEAT,,OPEN,
-San Francisco 49ers/Golden State Warriors/Giants - HEAT,,OPEN,
-Seattle Seahawks/Portland Trailblazers/Mariners - HEAT,,OPEN,
-Tampa Bay Buccaneers/Orlando Magic/Rays - HEAT,,OPEN,
-Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals - HEAT,,OPEN,
-Washington Commanders/Wizards/Nationals - HEAT,,OPEN,
-MISC - HEAT,,OPEN,
+Arizona Cardinals/Phoenix Suns/Diamondbacks - HEAT,34,SOLD,fsrbullet
+Atlanta Falcons/Hawks/Braves - HEAT,60,SOLD,hibbs41
+Baltimore Ravens/Sacramento Kings/Orioles - HEAT,99,SOLD,polarjim
+Buffalo Bills/Toronto Raptors/Blue Jays - HEAT,145,SOLD,kpey7
+Carolina Panthers/Charlotte Hornets - HEAT,59,SOLD,polarjim
+Chicago Bears/Bulls/Cubs - HEAT,166,SOLD,rifoo7
+Cincinnati Bengals/Reds - HEAT,108,SOLD,polarjim
+Cleveland Browns/Cavaliers/Guardians - HEAT,181,SOLD,rpadron15
+Dallas Cowboys/Mavericks/Texas Rangers - HEAT,180,SOLD,botrosp1979
+Denver Broncos/Nuggets/Colorado Rockies - HEAT,90,SOLD,bradrob05658
+Detroit Lions/Pistons/Tigers - HEAT,145,SOLD,thecardboardclub
+Green Bay Packers/Milwaukee Bucks/Brewers - HEAT,135,SOLD,polarjim
+Houston Texans/Rockets/Astros - HEAT,140,SOLD,polarjim
+Indianapolis Colts/Indiana Pacers/Chicago White Sox - HEAT,38,SOLD,bradrob05658
+Jacksonville Jaguars/San Diego Padres - HEAT,135,SOLD,ferdahobby7
+Kansas City Chiefs/Oklahoma City Thunder/Royals - HEAT,160,SOLD,smalltownballerz
+Las Vegas Raiders/Utah Jazz/Oakland A's  -HEAT,97,SOLD,hibbs41
+Los Angeles Chargers/Clippers/Dodgers - HEAT,173,SOLD,thecardboardclub
+Los Angeles Rams/Lakers/Angels - HEAT,155,SOLD,barry33
+Miami Dolphins/Heat/Marlins - HEAT,38,SOLD,polarjim
+Minnesota Vikings/Timberwolves/Twins - HEAT,190,SOLD,barry33
+New England Patriots/Boston Celtics/Red Sox - HEAT,141,SOLD,ferdahobby7
+New Orleans Saints/Pelicans - HEAT,145,SOLD,hibbs41
+New York Giants/Knicks/Yankees - HEAT,140,SOLD,kpey7
+New York Jets/Nets/Mets - HEAT,34,SOLD,bennyboy86
+Philadelphia Eagles/76ers/Phillies - HEAT,155,SOLD,hibbs41
+Pittsburgh Steelers/San Antonio Spurs/Pirates - HEAT,165,SOLD,rpadron15
+San Francisco 49ers/Golden State Warriors/Giants - HEAT,160,SOLD,kpey7
+Seattle Seahawks/Portland Trailblazers/Mariners - HEAT,38,SOLD,bennyboy86
+Tampa Bay Buccaneers/Orlando Magic/Rays - HEAT,135,SOLD,polarjim
+Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals - HEAT,36,SOLD,bennyboy86
+Washington Commanders/Wizards/Nationals - HEAT,58,SOLD,polarjim
+MISC - HEAT,145,SOLD,kpey7
+#1,181,SOLD,barry33
+#6,170,SOLD,rpadron15
+#11,150,SOLD,kpey7
+#12,171,SOLD,kpey7
+#15,156,SOLD,kpey7
+#17,200,SOLD,kpey7
+#20,185,SOLD,kpey7
+#21,166,SOLD,thecardboardclub
+#36,58,SOLD,polarjim
+#38,57,SOLD,polarjim
+#41,34,SOLD,doubledcollectables
+#45,38,SOLD,hibbs41

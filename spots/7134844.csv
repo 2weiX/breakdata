@@ -1,34 +1,51 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,63,SOLD,thatsembarrassingcards
+Atlanta Falcons,138,SOLD,endzonechasers
+Baltimore Ravens,43,SOLD,dupbrent
+Buffalo Bills,180,SOLD,erickdel59423
+Carolina Panthers,101,SOLD,weijulia09976
+Chicago Bears,171,SOLD,undisclosedinformation
+Cincinnati Bengals,230,SOLD,undisclosedinformation
+Cleveland Browns,123,SOLD,erickdel59423
+Dallas Cowboys,175,SOLD,undisclosedinformation
+Denver Broncos,132,SOLD,endzonechasers
+Detroit Lions,145,SOLD,buzzy_sports
+Green Bay Packers,140,SOLD,troymarcyes
+Houston Texans,22,SOLD,cw9c
+Indianapolis Colts,75,SOLD,thatsembarrassingcards
+Jacksonville Jaguars,69,SOLD,endzonechasers
+Kansas City Chiefs,160,SOLD,scootdodoubleg
+Las Vegas Raiders,60,SOLD,thatsembarrassingcards
+Los Angeles Chargers,119,SOLD,dupbrent
+Los Angeles Rams,99,SOLD,cw9c
+Miami Dolphins,58,SOLD,danaticats
+Minnesota Vikings,140,SOLD,buzzy_sports
+New England Patriots,176,SOLD,weijulia09976
+New Orleans Saints,32,SOLD,mtolli
+New York Giants,98,SOLD,danaticats
+New York Jets,76,SOLD,buzzy_sports
+Philadelphia Eagles,210,SOLD,undisclosedinformation
+Pittsburgh Steelers,167,SOLD,undisclosedinformation
+San Francisco 49ers,215,SOLD,undisclosedinformation
+Seattle Seahawks,99,SOLD,cw9c
+Tampa Bay Buccaneers,60,SOLD,dupbrent
+Tennessee Titans,80,SOLD,erickdel59423
+Washington Commanders,64,SOLD,gamedaygallery
+MISC,105,SOLD,endzonechasers
+T,161,SOLD,undisclosedinformation
+T,170,SOLD,undisclosedinformation
+T,172,SOLD,undisclosedinformation
+T,60,SOLD,buzzy_sports
+T,150,SOLD,buzzy_sports
+T,145,SOLD,buzzy_sports
+T,155,SOLD,undisclosedinformation
+T,167,SOLD,undisclosedinformation
+T,140,SOLD,troymarcyes
+T,129,SOLD,endzonechasers
+T,114,SOLD,endzonechasers
+T,122,SOLD,endzonechasers
+T,106,SOLD,endzonechasers
+t,92,SOLD,dupbrent
+T,99,SOLD,cw9c
+T,60,SOLD,dupbrent
+T,61,SOLD,dupbrent

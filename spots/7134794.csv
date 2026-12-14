@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,112,SOLD,undisclosedinformation
+Atlanta Falcons,18,SOLD,endzonechasers
+Baltimore Ravens,70,SOLD,delidad3
+Buffalo Bills,49,SOLD,dinodan12
+Carolina Panthers,71,SOLD,delidad3
+Chicago Bears,42,SOLD,undisclosedinformation
+Cincinnati Bengals,68,SOLD,steamymotorboat
+Cleveland Browns,111,SOLD,undisclosedinformation
+Dallas Cowboys,102,SOLD,missthenormalcrew
+Denver Broncos,114,SOLD,undisclosedinformation
+Detroit Lions,102,SOLD,missthenormalcrew
+Green Bay Packers,111,SOLD,undisclosedinformation
+Houston Texans,55,SOLD,missthenormalcrew
+Indianapolis Colts,57,SOLD,endzonechasers
+Jacksonville Jaguars,48,SOLD,delidad3
+Kansas City Chiefs,146,SOLD,undisclosedinformation
+Las Vegas Raiders,42,SOLD,dinodan12
+Los Angeles Chargers,96,SOLD,masonriver
+Los Angeles Rams,60,SOLD,steamymotorboat
+Miami Dolphins,62,SOLD,steamymotorboat
+Minnesota Vikings,63,SOLD,undisclosedinformation
+New England Patriots,126,SOLD,missthenormalcrew
+New Orleans Saints,61,SOLD,missthenormalcrew
+New York Giants,67,SOLD,endzonechasers
+New York Jets,57,SOLD,endzonechasers
+Philadelphia Eagles,112,SOLD,undisclosedinformation
+Pittsburgh Steelers,81,SOLD,delidad3
+San Francisco 49ers,89,SOLD,missthenormalcrew
+Seattle Seahawks,111,SOLD,undisclosedinformation
+Tampa Bay Buccaneers,93,SOLD,missthenormalcrew
+Tennessee Titans,9,SOLD,dcpboy0026
+Washington Commanders,30,SOLD,buzzy_sports
+MISC,111,SOLD,missthenormalcrew
+T,85,SOLD,missthenormalcrew
+T,117,SOLD,undisclosedinformation
+T,47,SOLD,missthenormalcrew
+T,60,SOLD,undisclosedinformation
+T,64,SOLD,undisclosedinformation
+T,63,SOLD,undisclosedinformation
+T,36,SOLD,dinodan12
+T,47,SOLD,delidad3
+T,66,SOLD,delidad3

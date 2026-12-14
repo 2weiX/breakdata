@@ -1,38 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-ND/Other,,OPEN,
-Big 10,,OPEN,
-SEC,,OPEN,
-ACC,,OPEN,
-Big 12,,OPEN,
+Arizona Cardinals,4,SOLD,dmonty1224
+Atlanta Falcons,8,SOLD,wsc2
+Baltimore Ravens,5,SOLD,182
+Buffalo Bills,5,SOLD,tmeck25
+Carolina Panthers,5,SOLD,dagigabyte12
+Chicago Bears,8,SOLD,shanedan71801
+Cincinnati Bengals,4,SOLD,wsc2
+Cleveland Browns,5,SOLD,dmonty1224
+Dallas Cowboys,6,SOLD,mattfrankus
+Denver Broncos,5,SOLD,dmonty1224
+Detroit Lions,5,SOLD,tmeck25
+Green Bay Packers,5,SOLD,182
+Houston Texans,3,SOLD,wsc2
+Jacksonville Jaguars,8,SOLD,dmonty1224
+Kansas City Chiefs,5,SOLD,wsc2
+Las Vegas Raiders,5,SOLD,smidus
+Los Angeles Chargers,5,SOLD,brandt_collectibles
+Los Angeles Rams,4,SOLD,fancynancy111999
+Miami Dolphins,6,SOLD,dmonty1224
+Minnesota Vikings,5,SOLD,fancynancy111999
+New England Patriots,6,SOLD,182
+New Orleans Saints,5,SOLD,tmeck25
+New York Giants,4,SOLD,mattragz
+New York Jets,6,SOLD,wsc2
+Philadelphia Eagles,4,SOLD,182
+Pittsburgh Steelers,4,SOLD,mattragz
+Seattle Seahawks,5,SOLD,dmonty1224
+Tampa Bay Buccaneers,6,SOLD,codymx515
+Tennessee Titans,4,SOLD,mattragz
+Washington Commanders,5,SOLD,182
+ND/Other,3,SOLD,mattragz
+Big 10,6,SOLD,182
+SEC,7,SOLD,fancynancy111999
+ACC,5,SOLD,mattragz
+Big 12,4,SOLD,fancynancy111999
+#22,6,SOLD,chiefsfan9497

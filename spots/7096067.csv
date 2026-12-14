@@ -1,36 +1,36 @@
 spot,price,state,buyer
 Arizona Cardinals,10,OPEN,
-Atlanta Falcons,7,OPEN,
+Atlanta Falcons,7,SOLD,roland42004
 Baltimore Ravens,7,OPEN,
 Buffalo Bills,7,SOLD,grvl_bert83
 Carolina Panthers,6,SOLD,henne_svd
 Chicago Bears,6,SOLD,heneik
 Cincinnati Bengals,5,SOLD,grvl_bert83
-Cleveland Browns,5,OPEN,
+Cleveland Browns,5,SOLD,arminius90
 Dallas Cowboys,12,SOLD,joekuhl
-Denver Broncos,10,OPEN,
+Denver Broncos,10,SOLD,sontrax82
 Detroit Lions,6,SOLD,janrei01690
 Green Bay Packers,6,SOLD,fussballmann
-Houston Texans,5,OPEN,
-Indianapolis Colts,6,OPEN,
-Jacksonville Jaguars,5,OPEN,
+Houston Texans,5,SOLD,sontrax82
+Indianapolis Colts,6,SOLD,oatsharpgaming
+Jacksonville Jaguars,5,SOLD,sontrax82
 Kansas City Chiefs,5,SOLD,janrei01690
 Las Vegas Raiders,7,SOLD,grvl_bert83
 Los Angeles Chargers,10,OPEN,
-Los Angeles Rams,7,OPEN,
-Miami Dolphins,5,OPEN,
+Los Angeles Rams,7,SOLD,lucalau65456
+Miami Dolphins,5,SOLD,arminius90
 Minnesota Vikings,10,SOLD,henne_svd
 New England Patriots,8,SOLD,buzzufo
-New Orleans Saints,6,OPEN,
-New York Giants,6,OPEN,
-New York Jets,5,OPEN,
-Philadelphia Eagles,5,OPEN,
+New Orleans Saints,6,SOLD,fussballmann
+New York Giants,6,SOLD,sontrax82
+New York Jets,5,SOLD,luffysan93
+Philadelphia Eagles,5,SOLD,arminius90
 Pittsburgh Steelers,12,OPEN,
 San Francisco 49ers,7,SOLD,grvl_bert83
-Seattle Seahawks,5,OPEN,
-Tampa Bay Buccaneers,7,OPEN,
+Seattle Seahawks,5,SOLD,luffysan93
+Tampa Bay Buccaneers,7,SOLD,sontrax82
 Tennessee Titans,10,OPEN,
-Washington Commanders,5,OPEN,
+Washington Commanders,5,SOLD,sontrax82
 Alabama Crimson Tide,5,SOLD,zonedfence
 Georgia Bulldogs,7,SOLD,ronny_maccaroni
 Michigan Wolverines,10,OPEN,
