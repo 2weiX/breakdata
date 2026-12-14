@@ -1,33 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,23,OPEN,
 Atlanta Falcons,5,SOLD,sashue
-Baltimore Ravens,13,OPEN,
-Buffalo Bills,55,OPEN,
-Carolina Panthers,13,OPEN,
-Chicago Bears,29,OPEN,
 Cincinnati Bengals,25,SOLD,pawo298
-Cleveland Browns,14,OPEN,
-Dallas Cowboys,15,OPEN,
-Denver Broncos,14,OPEN,
 Detroit Lions,19,SOLD,jonassch1328
 Green Bay Packers,15,SOLD,manina46
 Houston Texans,9,SOLD,ronny_maccaroni
-Indianapolis Colts,8,OPEN,
-Jacksonville Jaguars,14,OPEN,
 Kansas City Chiefs,65,SOLD,sontrax82
-Las Vegas Raiders,79,OPEN,
 Los Angeles Chargers,6,SOLD,ronny_maccaroni
-Los Angeles Rams,42,OPEN,
 Miami Dolphins,9,SOLD,sashue
-Minnesota Vikings,14,OPEN,
-New England Patriots,59,OPEN,
-New Orleans Saints,14,OPEN,
-New York Giants,18,OPEN,
-New York Jets,14,OPEN,
-Philadelphia Eagles,14,OPEN,
 Pittsburgh Steelers,15,SOLD,bokeeh
-San Francisco 49ers,45,OPEN,
 Seattle Seahawks,19,SOLD,mjjunior90
 Tampa Bay Buccaneers,25,SOLD,dkbucs
-Tennessee Titans,25,OPEN,
-Washington Commanders,13,OPEN,
+Arizona Cardinals,21,SOLD,tomsch02541
+Baltimore Ravens,13,SOLD,8a8ymonster
+Buffalo Bills,29,SOLD,tomsch02541
+Carolina Panthers,1,SOLD,purpurn
+Chicago Bears,24,SOLD,timaug62603
+Cleveland Browns,10,SOLD,vinylmazzias
+Dallas Cowboys,12,SOLD,purpurn
+Denver Broncos,14,SOLD,sontrax82
+Indianapolis Colts,6,SOLD,fussballmann
+Jacksonville Jaguars,11,SOLD,purpurn
+Las Vegas Raiders,45,SOLD,mjjunior90
+Los Angeles Rams,32,SOLD,tomsch02541
+Minnesota Vikings,21,SOLD,8a8ymonster
+New Orleans Saints,10,SOLD,felixsch79026
+Philadelphia Eagles,14,SOLD,timaug62603
+San Francisco 49ers,45,SOLD,franzsch68772
+Tennessee Titans,15,SOLD,tomsch02541
+Washington Commanders,13,SOLD,sontrax82
+NY-Bundle: Giants+Jets,25,SOLD,bokeeh

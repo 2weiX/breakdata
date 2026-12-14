@@ -1,0 +1,34 @@
+spot,price,state,buyer
+Dallas Cowboys,118,SOLD,patoc15119
+Minnesota Vikings,125,SOLD,jacket36917
+Denver Broncos,120,SOLD,vegasmann
+MISC,130,SOLD,patoc15119
+Washington Commanders,137,SOLD,astory306
+Kansas City Chiefs,141,SOLD,astory306
+Detroit Lions,125,SOLD,vegasmann
+#8,130,SOLD,vegasmann
+New England Patriots,145,SOLD,badkneesbears
+Green Bay Packers,136,SOLD,fthatwheel
+Cincinnati Bengals,132,SOLD,patoc15119
+Tampa Bay Buccaneers,134,SOLD,patoc15119
+Arizona Cardinals,145,SOLD,fthatwheel
+Buffalo Bills,140,SOLD,fthatwheel
+#15,126,SOLD,gilada71717
+#16,156,SOLD,el_mon
+Chicago Bears,170,SOLD,el_mon
+San Francisco 49ers,146,SOLD,nholland164
+#19,146,SOLD,gilada71717
+Los Angeles Rams,136,SOLD,patoc15119
+Los Angeles Chargers,116,SOLD,patoc15119
+Pittsburgh Steelers,140,SOLD,vegasmann
+#23,130,SOLD,patoc15119
+Houston Texans,3,SOLD,patoc15119
+#25,83,SOLD,patoc15119
+Las Vegas Raiders,93,SOLD,patoc15119
+#27,96,SOLD,patoc15119
+Atlanta Falcons,70,SOLD,shaungil01242
+#29,63,SOLD,shaungil01242
+Philadelphia Eagles,72,SOLD,kevinpetersen4
+#31,76,SOLD,kevinpetersen4
+#32,72,SOLD,patoc15119
+#33,1,OPEN,

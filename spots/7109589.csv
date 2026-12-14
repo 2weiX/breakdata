@@ -1,43 +1,13 @@
 spot,price,state,buyer
-"Akron, Alabalma, Arizona",,OPEN,
-"Arizona State, Arkansas, Auburn",,OPEN,
-"Baylor, Boise State, Boston College",,OPEN,
-BYU,,OPEN,
-California,,OPEN,
-"Cincinnati, Clemson, Colorado",,OPEN,
-"Delaware, Duke, Florida State",,OPEN,
-Florida,,OPEN,
-"Fresno State, Houston, Illinois",,OPEN,
-Georgia,,OPEN,
-Indiana,,OPEN,
-"Iowa, Iowa State, Kansas State",,OPEN,
-Kansas,,OPEN,
-Kentucky,,OPEN,
-LSU,,OPEN,
-Miami,,OPEN,
-Michigan,,OPEN,
-"Michigan State, Louisville, Maryland",,OPEN,
-"Minnesota, Missouri, NC State",,OPEN,
-Mississippi State,,OPEN,
-"Nebraska, New Mexico, Northwestern",,OPEN,
-Notre Dame,,OPEN,
-Ohio State,,OPEN,
-Oklahoma,,OPEN,
-Oklahoma State,,OPEN,
-Ole Miss,,OPEN,
-Oregon,,OPEN,
-"Penn State, Pittsburgh, Purdue",,OPEN,
-"Rutgers, San Diego State, SMU",,OPEN,
-South Carolina,,OPEN,
-"Stanford, Syracuse, TCU",,OPEN,
-Tennessee - Peyton Manning / Isidore Newman School,,OPEN,
-Texas,,OPEN,
-"Texas A&M, Texas State, Texas Tech",,OPEN,
-"Tulsa, UCF, Uconn",,OPEN,
-"UCLA, UNC, UNLV",,OPEN,
-USC,,OPEN,
-"Utah, Vanderbilt, Virginia",,OPEN,
-"Wake Forest, West Virginia, Western Kentucky",,OPEN,
-Washington,,OPEN,
-"Western Michigan, Wisconsin, WSU",,OPEN,
-Wyoming - Josh Allen - Firebaugh High School,,OPEN,
+"Minnesota, Missouri, NC State",4,SOLD,evanbav
+South Carolina,3,SOLD,charlitosbaby3
+"Delaware, Duke, Florida State",6,SOLD,tigertoothcards
+Ohio State,5,SOLD,tigertoothcards
+Georgia,5,SOLD,trevorgeo
+"Iowa, Iowa State, Kansas State",6,SOLD,tigertoothcards
+Washington,6,SOLD,tigertoothcards
+"Wake Forest, West Virginia, Western Kentucky",5,SOLD,tigertoothcards
+"Arizona State, Arkansas, Auburn",6,SOLD,evanbav
+Indiana,7,SOLD,nicholaslou88696
+"Rutgers, San Diego State, SMU",6,SOLD,trevorgeo
+#12,7,SOLD,nicholaslou88696

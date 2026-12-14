@@ -1,17 +1,4 @@
 spot,price,state,buyer
-#2,6,OPEN,
-#6,6,OPEN,
-#14,6,OPEN,
-#15,6,OPEN,
-#19,6,OPEN,
-#22,6,OPEN,
-#23,6,OPEN,
-#24,6,OPEN,
-#25,6,OPEN,
-#26,6,OPEN,
-#29,6,OPEN,
-#30,6,OPEN,
-#32,6,OPEN,
 Los Angeles Rams,6,SOLD,schuetzim79
 Houston Texans,6,SOLD,kaypi84
 Atlanta Falcons,6,SOLD,jf21000
@@ -19,7 +6,6 @@ Las Vegas Raiders,6,SOLD,rayleigh_j_b
 Seattle Seahawks,6,SOLD,jf21000
 New York Jets,6,SOLD,jaekelinho
 New England Patriots,6,SOLD,kaypi84
-Kansas City Chiefs,6,SOLD,rayleigh_j_b
 Detroit Lions,6,SOLD,bokeeh
 Philadelphia Eagles,6,SOLD,matzelinho_90
 Jacksonville Jaguars,6,SOLD,bokeeh
@@ -30,4 +16,18 @@ Green Bay Packers,6,SOLD,jf2100
 Indianapolis Colts,6,SOLD,tomek2407
 Carolina Panthers,6,SOLD,hustinho
 Cleveland Browns,6,SOLD,tomek2407
-San Francisco 49ers,6,SOLD,hustinho
+Tennessee Titans,6,SOLD,nfl_houseofcards
+Tampa Bay Buccaneers,6,SOLD,huberto_97
+San Francisco 49ers,6,SOLD,rayleigh_j_b
+Baltimore Ravens,5.4,SOLD,seb0411
+Arizona Cardinals,4.8,SOLD,jf2100
+Chicago Bears,6,SOLD,nfl_houseofcards
+Dallas Cowboys,5.4,SOLD,huberto_97
+Pittsburgh Steelers,6,SOLD,jhl83
+Minnesota Vikings,6,SOLD,barabas34
+New Orleans Saints,6,SOLD,noragemode
+Buffalo Bills,6,SOLD,koeter88
+Kansas City Chiefs,6,SOLD,hustinho
+Denver Broncos,6,SOLD,rayleigh_j_b
+New York Giants,6,SOLD,nfl_houseofcards
+Miami Dolphins,6,SOLD,barabas34

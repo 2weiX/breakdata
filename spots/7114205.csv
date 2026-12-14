@@ -1,11 +1,9 @@
 spot,price,state,buyer
 #1,9,OPEN,
 #2,9,OPEN,
-#3,9,OPEN,
-#4,9,OPEN,
 #6,9,OPEN,
-#7,9,OPEN,
-#9,9,OPEN,
 #10,9,OPEN,
 Spot 10,7.65,SOLD,rayleigh_j_b
 Spot 7,9,SOLD,jf21000
+Spot 8,9,SOLD,noragemode
+Spot 3,9,SOLD,tomek2407

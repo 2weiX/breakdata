@@ -1,9 +1,5 @@
 spot,price,state,buyer
 Carolina Panthers,11,SOLD,georgedanger
-#2,11,OPEN,
-#3,11,OPEN,
-#4,11,OPEN,
-#5,11,OPEN,
 #6,11,OPEN,
 #7,11,OPEN,
 #8,11,OPEN,
@@ -31,3 +27,7 @@ Carolina Panthers,11,SOLD,georgedanger
 #30,11,OPEN,
 #31,11,OPEN,
 #32,11,OPEN,
+#2,9,OPEN,
+#3,10,OPEN,
+#4,10,OPEN,
+#5,10,OPEN,
