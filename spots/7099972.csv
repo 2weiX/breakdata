@@ -1,18 +1,16 @@
 spot,price,state,buyer
 Alabama,69.3,SOLD,danfalk
-Appalachian State + Boston College,59,OPEN,
-Arizona + Arizona State + Fresno State,49,OPEN,
-Arkansas,69,OPEN,
-Auburn,59,OPEN,
-Baylor + Boise State,59,OPEN,
-BYU+ Delaware,169,OPEN,
-California + New Mexico,169,OPEN,
-Clemson,49,OPEN,
+Appalachian State + Boston College,8,SOLD,chargedcards
+Arizona + Arizona State + Fresno State,39.2,SOLD,chargedcards
+Auburn,47.2,SOLD,chargedcards
+Baylor + Boise State,47.2,SOLD,chargedcards
+BYU+ Delaware,118.3,SOLD,chargedcards
+California + New Mexico,169,SOLD,chargedcards
+Clemson,39.2,SOLD,chargedcards
 Florida + UCF,169,SOLD,jared16690
-Georgia + Georgia Tech,79,OPEN,
 Indiana,103.2,SOLD,grey_area_sports_15
 Iowa + Iowa State,39.2,SOLD,cdubcards2014
-Kentucky + Louisville,99,OPEN,
+Kentucky + Louisville,60,SOLD,austinscards87
 LSU + Louisiana,119,SOLD,mocksmonsters
 Miami + Marshall,155,SOLD,bricktamland415
 Michigan + Michigan St + Western MI,175.2,SOLD,danfalk
@@ -25,10 +23,9 @@ Ohio State + Akron,99,SOLD,lfgsc
 Oklahoma + Cincinnati,79.2,SOLD,cadegulager
 Oklahoma State + Tulsa,159.2,SOLD,kragarrett29257
 Oregon,55.2,SOLD,cdubcards2014
-Purdue,39,OPEN,
 Rutgers,20.3,SOLD,trevorgeo
 Stanford + SMU + San Diego St,23.2,SOLD,va_wildman
-South Carolina + Syracuse,99,OPEN,
+South Carolina + Syracuse,79.2,SOLD,chargedcards
 Texas + TCU + Texas State,239,SOLD,homestake
 Texas A&M,41.3,SOLD,danfalk
 Texas Tech,24,SOLD,sznsam
@@ -38,7 +35,6 @@ West Virginia + Virginia + VA Tech,31.2,SOLD,stevenant43738
 Wake Forrest + Nebraska + UNLV,89,SOLD,tmartin33
 All High School Spots/ All other Colleges,48.3,SOLD,danfalk
 Washington + Wisconsin + Wyoming+ Florida St,90,SOLD,austinscards87
-Colorado + Houston + Illinois,59,OPEN,
 Florida + UCF,118.3,SOLD,danfalk
-Maryland + Northwestern,49,OPEN,
+Maryland + Northwestern,25,SOLD,sznsam
 "KU, KSTATE, Pittsburgh, Penn State, Duke, Ole Mis, Tenn, Vandy",1,SOLD,danfalk

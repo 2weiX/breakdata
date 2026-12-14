@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,4,OPEN,
+Arizona Cardinals,4,SOLD,jaymurphy42
 Atlanta Falcons,5,OPEN,
 Baltimore Ravens,4,OPEN,
 Buffalo Bills,6,SOLD,mikekuc
@@ -21,7 +21,7 @@ Minnesota Vikings,4,SOLD,isaac60193
 New England Patriots,4,SOLD,mikekuc
 New Orleans Saints,4,SOLD,alexcgum07
 New York Giants,4,SOLD,alika52
-New York Jets,4,OPEN,
+New York Jets,2.8,SOLD,alika52
 Philadelphia Eagles,3,SOLD,hetgavin
 Pittsburgh Steelers,4,SOLD,hetgavin
 San Francisco 49ers,5,SOLD,alika52

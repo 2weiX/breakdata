@@ -1,34 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+Atlanta Falcons,74,SOLD,skunkycardemporium315
+Baltimore Ravens,125,SOLD,vegaslivinlee87
+Chicago Bears,105,SOLD,erich1974
+Cincinnati Bengals,150,SOLD,vegaslivinlee87
+Cleveland Browns,155,SOLD,erich1974
+Dallas Cowboys,140,SOLD,vegaslivinlee87
+Denver Broncos,153,SOLD,undisclosedinformation
+Green Bay Packers,120,SOLD,erich1974
+Houston Texans,46,SOLD,vegaslivinlee87
+Jacksonville Jaguars,40,SOLD,vegaslivinlee87
+Kansas City Chiefs,168,SOLD,undisclosedinformation
+Los Angeles Chargers,94,SOLD,vegaslivinlee87
+Los Angeles Rams,162,SOLD,undisclosedinformation
+Minnesota Vikings,166,SOLD,undisclosedinformation
+New England Patriots,150,SOLD,erich1974
+New York Giants,147,SOLD,skunkycardemporium315
+Philadelphia Eagles,35,SOLD,vegaslivinlee87
+Pittsburgh Steelers,105,SOLD,erich1974
+San Francisco 49ers,155,SOLD,vegaslivinlee87
+Seattle Seahawks,125,SOLD,grillinator86
+NIL,162,SOLD,undisclosedinformation
+#4,153,SOLD,undisclosedinformation
+#11,165,SOLD,vegaslivinlee87
+#13,127,SOLD,grillinator86
+#14,155,SOLD,vegaslivinlee87
+#15,155,SOLD,vegaslivinlee87
+#17,145,SOLD,erich1974
+#26,20,SOLD,vegaslivinlee87
+"Buffalo Bills, Indianapolis Colts",45,SOLD,robinwad01448
+"New Orleans Saints, Tennessee Titans",5,SOLD,vegaslivinlee87
+"Las Vegas Raiders, Washington Commanders",19,SOLD,robinwad01448
+"New York Jets, Tampa Bay Buccaneers",20,SOLD,tfinch1102
+"Carolina Panthers, Miami Dolphins",33,SOLD,tfinch1102
+"Arizona Cardinals, Detroit Lions",38,SOLD,tfinch1102

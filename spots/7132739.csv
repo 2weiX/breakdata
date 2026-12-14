@@ -1,36 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NUKE,,OPEN,
-NUKE,,OPEN,
-NUKE,,OPEN,
+Arizona Cardinals,24,SOLD,mdegma
+Atlanta Falcons,29,SOLD,mdegma
+Baltimore Ravens,43,SOLD,bwhizzz
+Buffalo Bills,34,SOLD,ttran1044burner
+Carolina Panthers,27,SOLD,hbrandt14
+Chicago Bears,34,SOLD,kennedysgoldenbreaks
+Cincinnati Bengals,32,SOLD,hbrandt14
+Cleveland Browns,40,SOLD,hodge_podge_
+Dallas Cowboys,32,SOLD,mdegma
+Denver Broncos,29,SOLD,coby2s
+Detroit Lions,35,SOLD,mdegma
+Green Bay Packers,37,SOLD,ttran1044burner
+Houston Texans,32,SOLD,hbrandt14
+Indianapolis Colts,26,SOLD,hbrandt14
+Jacksonville Jaguars,34,SOLD,mdegma
+Kansas City Chiefs,34,SOLD,ericnic50991
+Las Vegas Raiders,38,SOLD,mdegma
+Los Angeles Chargers,37,SOLD,mdegma
+Los Angeles Rams,37,SOLD,mdegma
+Miami Dolphins,34,SOLD,acbreezy1025
+Minnesota Vikings,39,SOLD,hodge_podge_
+New England Patriots,40,SOLD,hodge_podge_
+New Orleans Saints,34,SOLD,ericnic50991
+New York Giants,42,SOLD,jasonbed80295
+New York Jets,26,SOLD,mdegma
+Philadelphia Eagles,40,SOLD,ttran1044burner
+Pittsburgh Steelers,42,SOLD,ttran1044burner
+San Francisco 49ers,40,SOLD,hodge_podge_
+Seattle Seahawks,36,SOLD,mdegma
+Tampa Bay Buccaneers,36,SOLD,kennedysgoldenbreaks
+Tennessee Titans,24,SOLD,mdegma
+Washington Commanders,56,SOLD,mdegma
+NUKE,40,SOLD,ttran1044burner
+NUKE,38,SOLD,acbreezy1025
+NUKE,34,SOLD,acbreezy1025
+#6,38,SOLD,ttran1044burner
+MISC,56,SOLD,mdegma

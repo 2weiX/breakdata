@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,102,SOLD,thelunatic77
+Atlanta Falcons,126,SOLD,jamescle79342
+Baltimore Ravens,160,SOLD,tracy2020
+Buffalo Bills,90,SOLD,botrosp1979
+Carolina Panthers,101,SOLD,tgriff3695
+Chicago Bears,99,SOLD,tyb1659
+Cincinnati Bengals,175,SOLD,jamescle79342
+Cleveland Browns,88,SOLD,tyb1659
+Dallas Cowboys,160,SOLD,jamescle79342
+Denver Broncos,150,SOLD,jamescle79342
+Detroit Lions,165,SOLD,jamescle79342
+Green Bay Packers,96,SOLD,thelunatic77
+Houston Texans,110,SOLD,brownkyl8
+Indianapolis Colts,94,SOLD,mnsportsguys23
+Jacksonville Jaguars,110,SOLD,mnsportsguys23
+Kansas City Chiefs,165,SOLD,jamescle79342
+Las Vegas Raiders,130,SOLD,jamescle79342
+Los Angeles Chargers,165,SOLD,jamescle79342
+Los Angeles Rams,165,SOLD,jamescle79342
+Miami Dolphins,106,SOLD,mnsportsguys23
+Minnesota Vikings,140,SOLD,jamescle79342
+New England Patriots,170,SOLD,jamescle79342
+New Orleans Saints,135,SOLD,mnsportsguys23
+New York Giants,136,SOLD,jamescle79342
+New York Jets,18,SOLD,mnsportsguys23
+Philadelphia Eagles,100,SOLD,tyb1659
+Pittsburgh Steelers,145,SOLD,botrosp1979
+San Francisco 49ers,123,SOLD,mnsportsguys23
+Seattle Seahawks,125,SOLD,mnsportsguys23
+Tampa Bay Buccaneers,117,SOLD,mnsportsguys23
+Tennessee Titans,98,SOLD,tyb1659
+Washington Commanders,100,SOLD,mnsportsguys23
+Miscellaneous,105,SOLD,tyb1659
+#15,160,SOLD,jamescle79342
+#17,165,SOLD,jamescle79342
+#24,171,SOLD,jamescle79342
