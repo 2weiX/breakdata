@@ -1,68 +1,57 @@
 spot,price,state,buyer
-Akron,9,OPEN,
 Alabama,44,SOLD,stevenporfin
 Appalachian State - Luke Combs,12,SOLD,patty9
-Arizona,13,OPEN,
-Arizona State,32,OPEN,
-Auburn,24,OPEN,
-Baylor,36,OPEN,
+Arizona State,25,SOLD,dunross19400
+Auburn,19.2,SOLD,dunross19400
+Baylor,27,SOLD,tate_tha
 BYU,155,OPEN,
 California,120,OPEN,
-Charlotte,8,OPEN,
 Cincinnati,20,OPEN,
 Clemson,21,SOLD,stevenporfin
 Colorado,18,OPEN,
 Delaware,13.75,SOLD,livi1321
-Florida - Erin Andrews,140,OPEN,
 Florida State,20,SOLD,stevenporfin
 Fresno State,6.5,SOLD,stevenporfin
 Georgia,44,SOLD,stevenporfin
 Georgia Tech,35,OPEN,
 Houston,16,SOLD,nicholaslou88696
 Illinois,34,OPEN,
-Indiana,84,OPEN,
-Iowa,19,OPEN,
+Iowa,15.2,SOLD,dunross19400
 Iowa State,28,OPEN,
 Kansas,17.5,SOLD,stevenporfin
 Kansas State,24,OPEN,
 Kentucky,78,OPEN,
 Louisiana,18,SOLD,sargecards84
 LSU - Tim Mcgraw,155,OPEN,
-Marshall,10,OPEN,
 Michigan,275,OPEN,
 Michigan State,19.2,SOLD,cw89gt
-Minnesota,13,OPEN,
 Mississippi State,115,SOLD,bricktamland415
 Missouri,25,OPEN,
-Navy,29,OPEN,
+Navy,23,SOLD,tate_tha
 NC State,29,OPEN,
 Nebraska,40,SOLD,sargecards84
-New Mexico,12,OPEN,
 North Carolina,10,SOLD,stevenporfin
 Northwestern,30,SOLD,sportscollectorsyndicate
 Notre Dame,212,SOLD,lvcoachk
 Ohio State,75,SOLD,sportscollectorsyndicate
 Oklahoma,82,OPEN,
-Oklahoma State,265,OPEN,
+Oklahoma State,200,SOLD,wooand
 Ole Miss,57,SOLD,photobombchamp
 Oregon,68,OPEN,
-Pittsburgh,42,OPEN,
+Pittsburgh,29.5,SOLD,stevenporfin
 Purdue,16,SOLD,chris97085
 Rutgers,44,OPEN,
 San Diego State,28,OPEN,
 SMU,22,OPEN,
 South Carolina,58,SOLD,nicholaslou88696
-Southern Miss,10,OPEN,
-Stanford,32,OPEN,
+Stanford,23,SOLD,stevenporfin
 TCU,39,OPEN,
-Tennessee,72,OPEN,
+Tennessee,57.6,SOLD,dunross19400
 Texas A&M,75,OPEN,
 "Texas Tech, Maryland, and Arkansas",70,SOLD,wooand
 Tulsa,9.6,SOLD,gatorraid319
 UCF,23,SOLD,sargecards84
-UCLA,25,OPEN,
-UConn,15,OPEN,
-UNLV,9,OPEN,
+UCLA,20,SOLD,dunross19400
 USC,98,SOLD,sargecards84
 Utah,19.5,SOLD,stevenporfin
 Vanderbilt,119,OPEN,
@@ -72,11 +61,13 @@ Wake Forest,58,SOLD,bricktamland415
 Washington,68,OPEN,
 West Virginia,33,OPEN,
 Western Michigan,18,OPEN,
-Wisconsin,22,OPEN,
-Wyoming,10,OPEN,
+Wisconsin,18,SOLD,sargecards84
 "Boston College, Boise State, and Syracuse",46,SOLD,bceagle515
 Louisville,20,SOLD,mutter502
 Texas State,15,SOLD,sargecards84
 Miami,206,SOLD,wooand
 Penn State,10.5,SOLD,dennisl4601
 Texas,200,SOLD,toddkul56
+"Akron, Charlotte, Marshall, New Mexico, Southern Miss, and UNLV",58,OPEN,
+"Arizona, Minnesota, Uconn, Wyoming",40.8,SOLD,dunross19400
+Indiana and Florida,170,SOLD,sargecards84

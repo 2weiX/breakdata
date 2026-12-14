@@ -1,38 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Big12,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-SEC,,OPEN,
-Denver Broncos,,OPEN,
-ACC,,OPEN,
-Green Bay Packers,,OPEN,
-Dallas Cowboys,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-New England Patriots,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Detroit Lions,,OPEN,
-Big 10,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-Chicago Bears,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Minnesota Vikings,,OPEN,
-Houston Texans,,OPEN,
-ND/Other,,OPEN,
-New York Jets,,OPEN,
-Los Angeles Chargers,,OPEN,
+Arizona Cardinals,8,SOLD,schiff_the_rip
+Atlanta Falcons,8,SOLD,mstelter1
+Baltimore Ravens,14,SOLD,rccardsandmore
+Buffalo Bills,9,SOLD,mstelter1
+Carolina Panthers,10,SOLD,jrjones76
+Big12,12,SOLD,jgraf8005
+Cincinnati Bengals,7,SOLD,mstelter1
+Cleveland Browns,6,SOLD,williambar87620
+SEC,13,SOLD,rccardsandmore
+Denver Broncos,12,SOLD,carp301
+ACC,11,SOLD,jrjones76
+Green Bay Packers,12,SOLD,mstelter1
+Dallas Cowboys,15,SOLD,dj_raider
+Indianapolis Colts,12,SOLD,mstelter1
+Jacksonville Jaguars,5,SOLD,jrjones76
+Kansas City Chiefs,13,SOLD,dj_raider
+Las Vegas Raiders,12,SOLD,dj_raider
+New England Patriots,12,SOLD,dj_raider
+Los Angeles Rams,9,SOLD,mstelter1
+Miami Dolphins,12,SOLD,mstelter1
+Detroit Lions,13,SOLD,rccardsandmore
+Big 10,12,SOLD,mstelter1
+New Orleans Saints,8,SOLD,deerkiller1970
+New York Giants,12,SOLD,dj_raider
+Chicago Bears,13,SOLD,elairuts
+Philadelphia Eagles,8,SOLD,donaldrob92755
+Pittsburgh Steelers,11,SOLD,andreweld46403
+San Francisco 49ers,11,SOLD,jrjones76
+Seattle Seahawks,9,SOLD,jrjones76
+Tampa Bay Buccaneers,8,SOLD,mstelter1
+Tennessee Titans,11,SOLD,mstelter1
+Washington Commanders,6,SOLD,schiff_the_rip
+Minnesota Vikings,10,SOLD,mstelter1
+Houston Texans,10,SOLD,mstelter1
+ND/Other,13,SOLD,dj_raider
+New York Jets,9,SOLD,jrjones76
+Los Angeles Chargers,12,SOLD,mstelter1
+#20,12,SOLD,rccardsandmore

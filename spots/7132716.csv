@@ -1,0 +1,11 @@
+spot,price,state,buyer
+Atlanta Braves,11,SOLD,stormycards
+Baltimore Orioles,14,SOLD,stormycards
+Minnesota Twins,10,SOLD,stormycards
+Oakland Athletics,11,SOLD,craftyj17
+St. Louis Cardinals,13,SOLD,breakingbaconcards
+all others non sports,12,SOLD,craftyj17
+Pittsburgh Pirates,11,SOLD,breakingbaconcards
+Toronto Blue Jays,15,SOLD,craftyj17
+New York Yankees,13,SOLD,breakingbaconcards
+#10,1,OPEN,

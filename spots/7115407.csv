@@ -1,33 +1,27 @@
 spot,price,state,buyer
 Arizona Cardinals,29,OPEN,
-Atlanta Falcons,11,OPEN,
-Baltimore Ravens,13,OPEN,
-Buffalo Bills,29,OPEN,
-Carolina Panthers,15,OPEN,
+Atlanta Falcons,7.7,SOLD,7eventv
+Baltimore Ravens,11.05,SOLD,rayleigh_j_b
+Buffalo Bills,22,SOLD,koeter88
+Carolina Panthers,7,SOLD,sahnemann1892
 Chicago Bears,32,OPEN,
-Cincinnati Bengals,23,OPEN,
-Cleveland Browns,18,OPEN,
+Cincinnati Bengals,18.4,SOLD,danb311
 Dallas Cowboys,16.15,SOLD,jaekelinho
-Denver Broncos,18,OPEN,
-Detroit Lions,17,OPEN,
-Green Bay Packers,16,OPEN,
-Houston Texans,9,OPEN,
-Indianapolis Colts,11,OPEN,
-Jacksonville Jaguars,14,OPEN,
+Denver Broncos,12,SOLD,bokeeh
+Indianapolis Colts,5,SOLD,koeter88
+Jacksonville Jaguars,8,SOLD,tomek2407
 Kansas City Chiefs,28.05,SOLD,schmexlenny
 Las Vegas Raiders,52,OPEN,
-Los Angeles Chargers,9,OPEN,
+Los Angeles Chargers,7.65,SOLD,koeter88
 Los Angeles Rams,33,OPEN,
-Miami Dolphins,16,OPEN,
-Minnesota Vikings,14,OPEN,
-New England Patriots,29,OPEN,
-New Orleans Saints,19,OPEN,
-New York Giants,22,OPEN,
-New York Jets,21,OPEN,
-Philadelphia Eagles,19,OPEN,
-Pittsburgh Steelers,20,OPEN,
-Seattle Seahawks,19,OPEN,
+Minnesota Vikings,12,SOLD,ecki91
+New England Patriots,25,SOLD,nfl_houseofcards
+New York Giants,19.8,SOLD,tomek2407
+New York Jets,17.85,SOLD,jf2100
+Philadelphia Eagles,17.1,SOLD,tomek2407
+Pittsburgh Steelers,17,SOLD,bokeeh
+Seattle Seahawks,17,SOLD,bokeeh
 Tampa Bay Buccaneers,24,OPEN,
 Tennessee Titans,26,OPEN,
-Washington Commanders,17,OPEN,
-San Francisco 49ers,22,OPEN,
+Washington Commanders,15,SOLD,bokeeh
+San Francisco 49ers,22,SOLD,sahnemann1892

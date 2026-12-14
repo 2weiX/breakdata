@@ -1,0 +1,4 @@
+spot,price,state,buyer
+"Chicago Bears, San Francisco 49ers",4.25,SOLD,bigmjl
+"Buffalo Bills, Minnesota Vikings",4.25,SOLD,bigmjl
+"Detroit Lions, Green Bay Packers",5,SOLD,bigmjl

@@ -1,32 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,5,OPEN,
-Atlanta Falcons,6,OPEN,
-Baltimore Ravens,6,OPEN,
+Arizona Cardinals,3,SOLD,boyo047
+Atlanta Falcons,3,SOLD,boyo047
+Baltimore Ravens,4,SOLD,boyo047
 Buffalo Bills,18,OPEN,
-Carolina Panthers,22,OPEN,
+Carolina Panthers,16,SOLD,gooddudescards
 Chicago Bears,22,SOLD,big_bear_duff
-Cincinnati Bengals,12,OPEN,
-Dallas Cowboys,10,OPEN,
-Denver Broncos,18,OPEN,
-Detroit Lions,15,OPEN,
-Green Bay Packers,15,OPEN,
-Houston Texans,12,OPEN,
-Indianapolis Colts,12,OPEN,
-Jacksonville Jaguars,18,OPEN,
-Kansas City Chiefs,20,OPEN,
-Las Vegas Raiders,28,OPEN,
-Los Angeles Chargers,12,OPEN,
-Los Angeles Rams,15,OPEN,
-Minnesota Vikings,10,OPEN,
-New England Patriots,22,OPEN,
-New Orleans Saints,22,OPEN,
-New York Jets,10,OPEN,
-Philadelphia Eagles,8,OPEN,
+Cincinnati Bengals,9.5,SOLD,alecmor83456
+Dallas Cowboys,7,SOLD,alecmor83456
+Detroit Lions,12,SOLD,stonecold77
+Green Bay Packers,12,SOLD,stonecold77
+Houston Texans,7,SOLD,alecmor83456
+Indianapolis Colts,8,SOLD,alecmor83456
+Las Vegas Raiders,24,SOLD,boyo047
+Los Angeles Chargers,6,SOLD,boyo047
+Los Angeles Rams,5,SOLD,boyo047
+Minnesota Vikings,7,SOLD,boyo047
+New England Patriots,22,SOLD,gooddudescards
+New York Jets,7,SOLD,alecmor83456
+Philadelphia Eagles,6.4,SOLD,normyb022476
 Pittsburgh Steelers,6.4,SOLD,looneygoons28
-Seattle Seahawks,10,OPEN,
-Tampa Bay Buccaneers,15,OPEN,
-Washington Commanders,15,OPEN,
+Seattle Seahawks,8.5,SOLD,alecmor83456
+Tampa Bay Buccaneers,10,SOLD,alecmor83456
+Washington Commanders,9,SOLD,alecmor83456
 Fish and 9er's,18,SOLD,ajfish22
-Cleveland Browns,28,OPEN,
-New York Giants,36,OPEN,
-Tennessee Titans,25,OPEN,
+Cleveland Browns,28,SOLD,bridgemonkey09
+New York Giants,31,SOLD,boyo047
+Tennessee Titans,25,SOLD,bridgemonkey09
+"Close out!  Bills, Broncos, Jags, Chiefs and Saints",65,SOLD,boyo047

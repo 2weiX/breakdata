@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,21,OPEN,
+Arizona Cardinals,20,SOLD,lambastersportscards
 Atlanta Falcons,10,OPEN,
 Baltimore Ravens,16,OPEN,
 Buffalo Bills,18,OPEN,
@@ -7,7 +7,7 @@ Carolina Panthers,16,SOLD,jollygreenaverageheight
 Chicago Bears,18,OPEN,
 Cincinnati Bengals,19,OPEN,
 Denver Broncos,21,OPEN,
-Detroit Lions,15,OPEN,
+Detroit Lions,14,SOLD,lambright84
 Houston Texans,8,OPEN,
 Indianapolis Colts,12,OPEN,
 Jacksonville Jaguars,13,OPEN,

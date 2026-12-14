@@ -1,41 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-SEC,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-ACC,,OPEN,
-NOTRE DAME/ UCONN,,OPEN,
-PAC 12,,OPEN,
-AMERICAN,,OPEN,
-CONFERENCE USA,,OPEN,
-SUN BELT & MAC,,OPEN,
+Arizona Cardinals,9,SOLD,stevemuenzer1323
+Atlanta Falcons,8,SOLD,bhs78james
+Baltimore Ravens,7.2,SOLD,gabemac44900
+Buffalo Bills,9,SOLD,damionbea20727
+Carolina Panthers,9,SOLD,davemce143
+Chicago Bears,8,SOLD,gabemac44900
+Cincinnati Bengals,8,SOLD,cottonmc14
+Cleveland Browns,9,SOLD,damionbea20727
+Dallas Cowboys,8,SOLD,gabemac44900
+Denver Broncos,5,SOLD,saumoan
+Detroit Lions,9,SOLD,brandonbro28
+Green Bay Packers,6,SOLD,damionbea20727
+Houston Texans,5,SOLD,cottonmc14
+Jacksonville Jaguars,8,SOLD,saumoan
+Kansas City Chiefs,8,SOLD,gabemac44900
+Las Vegas Raiders,9,SOLD,ok_amber
+Los Angeles Chargers,8,SOLD,mckenzieandmason22
+Los Angeles Rams,8,SOLD,crockett78302
+Miami Dolphins,8,SOLD,cottonmc14
+Minnesota Vikings,9,SOLD,saumoan
+New England Patriots,8,SOLD,damionbea20727
+New Orleans Saints,11,SOLD,cottonmc14
+New York Giants,8,SOLD,damionbea20727
+New York Jets,8,SOLD,gabemac44900
+Philadelphia Eagles,7.2,SOLD,cottonmc14
+Pittsburgh Steelers,5,SOLD,saumoan
+San Francisco 49ers,8,SOLD,cottonmc14
+Seattle Seahawks,8,SOLD,cottonmc14
+Tampa Bay Buccaneers,8,SOLD,brandonbro28
+Tennessee Titans,8,SOLD,saumoan
+Washington Commanders,5,SOLD,saumoan
+SEC,8,SOLD,ok_amber
+BIG 10,17,SOLD,brandonbro28
+BIG 12,9,SOLD,cottonmc14
+ACC,10,SOLD,damionbea20727
+NOTRE DAME/ UCONN,8,SOLD,renz1325
+PAC 12,8.1,SOLD,stevemuenzer1323
+AMERICAN,11.7,SOLD,stevemuenzer1323
+CONFERENCE USA,9,SOLD,gabemac44900
+SUN BELT & MAC,5,SOLD,cottonmc14
+#24,8,SOLD,mckenzieandmason22
