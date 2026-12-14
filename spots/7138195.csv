@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Jacksonville Jaguars,7,SOLD,fregon95610
 New Orleans Saints,8,SOLD,fregon95610
 Indianapolis Colts,7,SOLD,hammbonehits
 Philadelphia Eagles,8,SOLD,fregon95610
@@ -18,4 +17,17 @@ New England Patriots,11,SOLD,extensioncord
 Washington Commanders,7,SOLD,hammbonehits
 New York Jets,7,SOLD,calzag
 Atlanta Falcons,7,SOLD,calzag
-#20,1,OPEN,
+#1,7,SOLD,fregon95610
+Seattle Seahawks,9,SOLD,calzag
+Tennessee Titans,7,SOLD,miket0024
+Kansas City Chiefs,7,SOLD,miket0024
+Houston Texans,7,SOLD,malcchap6
+Cleveland Browns,6,SOLD,vivid_vault_cards
+Carolina Panthers,7,SOLD,malcchap6
+Cincinnati Bengals,8,SOLD,malcchap6
+Miami Dolphins,7,SOLD,rhino_da1_an_only
+Los Angeles Rams,5,SOLD,malcchap6
+Green Bay Packers,7,SOLD,calzag
+Los Angeles Chargers,6,SOLD,miket0024
+Denver Broncos,25,SOLD,rhino_da1_an_only
+#32,1,OPEN,

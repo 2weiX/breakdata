@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,73,SOLD,antonesan1985
+Atlanta Falcons,135,SOLD,lickhitty
+Baltimore Ravens,118,SOLD,yunghan55
+Buffalo Bills,118,SOLD,lickhitty
+Carolina Panthers,74,SOLD,pbeezy126
+Chicago Bears,124,SOLD,jdawggg22
+Cincinnati Bengals,116,SOLD,jeremyfun53937
+Cleveland Browns,131,SOLD,jdawggg22
+Dallas Cowboys,97,SOLD,yunghan55
+Denver Broncos,115,SOLD,yunghan55
+Detroit Lions,140,SOLD,claytoncrum47
+Green Bay Packers,80,SOLD,pbeezy126
+Houston Texans,75,SOLD,pbeezy126
+Indianapolis Colts,81,SOLD,jeremyfun53937
+Jacksonville Jaguars,74,SOLD,pansam2
+Kansas City Chiefs,111,SOLD,lickhitty
+Las Vegas Raiders,83,SOLD,rictyler
+Los Angeles Chargers,100,SOLD,yunghan55
+Los Angeles Rams,84,SOLD,jdawggg22
+Miami Dolphins,71,SOLD,pbeezy126
+Minnesota Vikings,130,SOLD,claytoncrum47
+New England Patriots,110,SOLD,tyb1659
+New Orleans Saints,59,SOLD,juicedbox
+New York Giants,140,SOLD,claytoncrum47
+New York Jets,63,SOLD,pbeezy126
+Philadelphia Eagles,120,SOLD,yunghan55
+Pittsburgh Steelers,73,SOLD,pbeezy126
+San Francisco 49ers,135,SOLD,claytoncrum47
+Seattle Seahawks,92,SOLD,yunghan55
+Tampa Bay Buccaneers,41,SOLD,juicedbox
+Tennessee Titans,80,SOLD,jdawggg22
+Washington Commanders,101,SOLD,yunghan55
+Miscellaneous,117,SOLD,lickhitty
+#3,111,SOLD,tyb1659
+#5,101,SOLD,yunghan55
+#6,100,SOLD,jeremyfun53937
+#9,106,SOLD,yunghan55
+#12,110,SOLD,lickhitty
+#15,135,SOLD,claytoncrum47
+#25,69,SOLD,jdawggg22
+#27,86,SOLD,jeremyfun53937

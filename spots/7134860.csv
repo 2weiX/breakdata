@@ -1,38 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-GOAT,,OPEN,
-GOAT,,OPEN,
-GOAT,,OPEN,
-GOAT,,OPEN,
+Arizona Cardinals,13,SOLD,missthenormalcrew
+Atlanta Falcons,0,SOLD,danaticats
+Baltimore Ravens,126,SOLD,scootdodoubleg
+Buffalo Bills,26,SOLD,angerymatt
+Carolina Panthers,17,SOLD,buzzy_sports
+Chicago Bears,116,SOLD,weijulia09976
+Cincinnati Bengals,120,SOLD,scootdodoubleg
+Cleveland Browns,136,SOLD,angerymatt
+Dallas Cowboys,90,SOLD,buzzy_sports
+Denver Broncos,34,SOLD,angerymatt
+Detroit Lions,130,SOLD,bryog
+Green Bay Packers,125,SOLD,initiativewon
+Houston Texans,18,SOLD,alphahits21
+Indianapolis Colts,14,SOLD,buzzy_sports
+Jacksonville Jaguars,40,SOLD,dupbrent
+Kansas City Chiefs,120,SOLD,scootdodoubleg
+Las Vegas Raiders,63,SOLD,buzzy_sports
+Los Angeles Chargers,136,SOLD,delidad3
+Los Angeles Rams,62,SOLD,danaticats
+Miami Dolphins,34,SOLD,alphahits21
+Minnesota Vikings,130,SOLD,scootdodoubleg
+New England Patriots,111,SOLD,danaticats
+New Orleans Saints,12,SOLD,missthenormalcrew
+New York Giants,125,SOLD,danaticats
+New York Jets,11,SOLD,missthenormalcrew
+Philadelphia Eagles,37,SOLD,bryog
+Pittsburgh Steelers,51,SOLD,jagreenjr
+San Francisco 49ers,52,SOLD,dupbrent
+Seattle Seahawks,31,SOLD,jagreenjr
+Tampa Bay Buccaneers,61,SOLD,delidad3
+Tennessee Titans,14,SOLD,alphahits21
+Washington Commanders,145,SOLD,weijulia09976
+MISC,135,SOLD,jagreenjr
+GOAT,136,SOLD,scootdodoubleg
+GOAT,130,SOLD,weijulia09976
+GOAT,101,SOLD,missthenormalcrew
+GOAT,57,SOLD,dupbrent
+T,120,SOLD,initiativewon
+T,100,SOLD,delidad3
+T,129,SOLD,danaticats
+T,205,SOLD,danaticats
+T,102,SOLD,danaticats
+T,110,SOLD,weijulia09976
+T,67,SOLD,dupbrent
+T,70,SOLD,delidad3
+T,69,SOLD,dupbrent
+T,35,SOLD,bryog
