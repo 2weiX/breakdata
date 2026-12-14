@@ -1,15 +1,4 @@
 spot,price,state,buyer
-#5,16,OPEN,
-#6,16,OPEN,
-#7,16,OPEN,
-#10,16,OPEN,
-#11,16,OPEN,
-#13,16,OPEN,
-#14,16,OPEN,
-#15,16,OPEN,
-#16,16,OPEN,
-#17,16,OPEN,
-#18,16,OPEN,
 Spot 16,16,SOLD,seb0411
 Spot 31,16,SOLD,berto0407
 Spot 3,16,SOLD,jf2100
@@ -17,3 +6,13 @@ Spot 12,16,SOLD,anne2912
 Spot 7,16,SOLD,jf2100
 Spot 9,16,SOLD,tomek2407
 Spot 5,16,SOLD,berto0407
+Spot 2,16,SOLD,jhl83
+Spot 6,16,SOLD,matzelinho_90
+Spot 11,16,SOLD,eska91
+Spot 15,14.4,SOLD,rayleigh_j_b
+Spot 17,16,SOLD,fabian_93
+Spot 14,16,SOLD,tpsbmp93821
+Spot 8,16,SOLD,eska91
+Spot 4,16,SOLD,rayleigh_j_b
+Spot 10,16,SOLD,koeter88
+Spot 1,16,SOLD,lauraha97

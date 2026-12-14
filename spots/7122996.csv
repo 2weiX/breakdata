@@ -1,41 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-C1,,OPEN,
-C2,,OPEN,
-C3,,OPEN,
-C4,,OPEN,
-C5,,OPEN,
-C6,,OPEN,
-C7,,OPEN,
-C8,,OPEN,
+C4,0.85,SOLD,merchgrouppros
+San Francisco 49ers,1,SOLD,merchgrouppros
+Carolina Panthers,1,SOLD,merchgrouppros
+C7,1,SOLD,merchgrouppros
+Jacksonville Jaguars,2,SOLD,tripledoubletrading
+#6,3,SOLD,starfreeze
+Philadelphia Eagles,1,SOLD,merchgrouppros
+Detroit Lions,3,SOLD,starfreeze
+Chicago Bears,3,SOLD,starfreeze
+Minnesota Vikings,4,SOLD,starfreeze
+New York Giants,3,SOLD,starfreeze
+Cincinnati Bengals,4,SOLD,starfreeze
+New England Patriots,4,SOLD,merchgrouppros
+C5,3,SOLD,starfreeze
+#15,4,SOLD,merchgrouppros
+C1,1,SOLD,merchgrouppros
+C3,3,SOLD,starfreeze
+Las Vegas Raiders,2,SOLD,starfreeze
+Los Angeles Rams,1,SOLD,merchgrouppros
+Dallas Cowboys,3,SOLD,merchgrouppros
+C2,3,SOLD,merchgrouppros
+#22,2,SOLD,starfreeze
+C8,3,SOLD,starfreeze
+Buffalo Bills,6,SOLD,krob6699
+Arizona Cardinals,3,SOLD,krob6699
+Washington Commanders,5,SOLD,wildthing18
+Seattle Seahawks,5,SOLD,krob6699
+Pittsburgh Steelers,6,SOLD,dlwahlstrom
+Houston Texans,5,SOLD,wildthing18
+C6,1,SOLD,krob6699
+Baltimore Ravens,2,SOLD,krob6699
+New York Jets,1,SOLD,dlwahlstrom
+Denver Broncos,2,SOLD,dlwahlstrom
+Indianapolis Colts,1,SOLD,krob6699
+New Orleans Saints,1,SOLD,dlwahlstrom
+Tampa Bay Buccaneers,1,SOLD,wildthing18
+Tennessee Titans,2,SOLD,wildthing18
+Kansas City Chiefs,2,SOLD,krob6699
+Atlanta Falcons,2,SOLD,dlwahlstrom
+Cleveland Browns,3,SOLD,justinmil95254
+Green Bay Packers,2,SOLD,justinmil95254
+Miami Dolphins,2,SOLD,justinmil95254
+Los Angeles Chargers,2,SOLD,dlwahlstrom

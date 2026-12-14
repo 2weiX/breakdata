@@ -1,47 +1,30 @@
 spot,price,state,buyer
-T,224,SOLD,beannbay
 Los Angeles Rams,263.5,SOLD,beannbay
 Dallas Cowboys,201,SOLD,skunkycardemporium315
-T,155,SOLD,delidad3
 New York Giants,30,SOLD,erickdel59423
 Kansas City Chiefs,130,SOLD,masonriver
-T,160,SOLD,missthenormalcrew
 Los Angeles Chargers,185,SOLD,missthenormalcrew
 Seattle Seahawks,190,SOLD,therealjoshlew
 Cleveland Browns,200,SOLD,therealjoshlew
 Denver Broncos,190,SOLD,delidad3
 Philadelphia Eagles,195,SOLD,micmcg42
 MISC,180,SOLD,everythinginsurance
-T,200,SOLD,everythinginsurance
-T,160,SOLD,everythinginsurance
-T,195,SOLD,micmcg42
-T,156,SOLD,skunkycardemporium315
 New England Patriots,205,SOLD,skunkycardemporium315
 Pittsburgh Steelers,175,SOLD,everythinginsurance
 Atlanta Falcons,121,SOLD,beannbay
-T,130,SOLD,delidad3
 Cincinnati Bengals,111,SOLD,missthenormalcrew
-T,131,SOLD,micmcg42
-T,121,SOLD,jessegerulis13
 Green Bay Packers,140,SOLD,jessegerulis13
-T,145,SOLD,jessegerulis13
 Minnesota Vikings,161,SOLD,jessegerulis13
-T,126,SOLD,jessegerulis13
-Arizona Cardinals,20,SOLD,erickdel59423
-San Francisco 49ers,170,SOLD,jessegerulis13
-Chicago Bears,120,SOLD,jessegerulis13
-Detroit Lions,63,SOLD,jessegerulis13
-Tampa Bay Buccaneers,62,SOLD,jessegerulis13
-Baltimore Ravens,66,SOLD,jessegerulis13
-Carolina Panthers,58,SOLD,chuckapp
-#36,55,SOLD,skunkycardemporium315
-New Orleans Saints,27,SOLD,chuckapp
-Washington Commanders,32,SOLD,chuckapp
-Miami Dolphins,28,SOLD,andersrb87
-Jacksonville Jaguars,27,SOLD,terrifier1992
-Buffalo Bills,30,SOLD,everythinginsurance
-New York Jets,25,SOLD,redford518
-Tennessee Titans,30,SOLD,therealjoshlew
-Las Vegas Raiders,32,SOLD,therealjoshlew
-Houston Texans,27,SOLD,hollywood3825
-#46,1,OPEN,
+#1,224,SOLD,beannbay
+#4,155,SOLD,delidad3
+#7,160,SOLD,missthenormalcrew
+#14,200,SOLD,everythinginsurance
+#15,160,SOLD,everythinginsurance
+#16,195,SOLD,micmcg42
+#17,156,SOLD,skunkycardemporium315
+#21,130,SOLD,delidad3
+#23,131,SOLD,micmcg42
+#24,121,SOLD,jessegerulis13
+#26,145,SOLD,jessegerulis13
+Jacksonville Jaguars,126,SOLD,jessegerulis13
+#29,170,SOLD,erickdel59423

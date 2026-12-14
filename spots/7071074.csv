@@ -2,7 +2,6 @@ spot,price,state,buyer
 Arizona Cardinals,25,SOLD,deeerocc
 Atlanta Falcons,22,SOLD,richamus
 Baltimore Ravens,22,OPEN,
-Buffalo Bills,35,OPEN,
 Carolina Panthers,20,SOLD,thayron1111
 Chicago Bears,35,SOLD,richamus
 Cincinnati Bengals,25,SOLD,rioeduardo91063
@@ -17,7 +16,6 @@ Jacksonville Jaguars,3,SOLD,deeerocc
 Kansas City Chiefs,10,SOLD,shawnszudy1
 Las Vegas Raiders,45,SOLD,samhaynne
 Los Angeles Chargers,25,OPEN,
-Los Angeles Rams,25,OPEN,
 Miami Dolphins,20,SOLD,richamus
 Minnesota Vikings,25,OPEN,
 New England Patriots,38,OPEN,
@@ -30,9 +28,10 @@ San Francisco 49ers,30,SOLD,rioeduardo91063
 Seattle Seahawks,25,OPEN,
 Tampa Bay Buccaneers,17,SOLD,thayron1111
 Tennessee Titans,30,OPEN,
-Washington Commanders,28,OPEN,
 SEC,45,SOLD,samhaynne
 ACC,35,SOLD,thayron1111
 Big Ten,50,SOLD,samhaynne
 Big 12,25,SOLD,thayron1111
 Other / Independents,20,SOLD,tymucho
+Los Angeles Rams,20,SOLD,rioeduardo91063
+Washington Commanders,20,SOLD,deeerocc

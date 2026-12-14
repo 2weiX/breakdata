@@ -3,7 +3,6 @@ spot,price,state,buyer
 Bears,24,SOLD,ey_southside_slammers_collect
 Bengals,20,OPEN,
 Bills,30,SOLD,matthewcon76869
-Broncos,28,SOLD,joshualac
 Browns,10,SOLD,plywood85
 Buccaneers,10.5,SOLD,thenewstandard23
 Cardinals,40,OPEN,
@@ -11,18 +10,13 @@ Chargers,20,OPEN,
 Chiefs,15,SOLD,squeals
 Colts,20,SOLD,spudfed208
 Commanders,20,OPEN,
-Cowboys,55,SOLD,christiandan
 Dolphins,20,OPEN,
 Eagles,20,OPEN,
-Falcons,24.5,SOLD,joshualac
 Giants,25,SOLD,matthewcon76869
 Jaguars,10,SOLD,sasquachswamppacksswfl
 Jets,15,OPEN,
-Lions,45,SOLD,christiandan
-Packers,24,SOLD,flirtyfumes
 Panthers,20,OPEN,
 Patriots,40,OPEN,
-Raiders,18,SOLD,atombomb1989
 Rams,25,OPEN,
 Ravens,20,OPEN,
 Saints,16,SOLD,spudfed208
@@ -31,3 +25,9 @@ Steelers,30,OPEN,
 Texans,7,SOLD,jamesguaragna
 Titans,15,OPEN,
 Vikings,24,SOLD,spudfed208
+Broncos,40,OPEN,
+Cowboys,55,OPEN,
+Falcons,35,OPEN,
+Lions,45,OPEN,
+Packers,30,OPEN,
+Raiders,25,OPEN,

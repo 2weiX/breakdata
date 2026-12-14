@@ -1,17 +1,14 @@
 spot,price,state,buyer
 New York Giants,21.6,SOLD,johng99409
-Carolina Panthers,18,OPEN,
 New Orleans Saints,14.4,SOLD,johng99409
 Seattle Seahawks,16,SOLD,jbz959
 Los Angeles Chargers,14,SOLD,redneckcardz
 New England Patriots,24,SOLD,redneckcardz
 Los Angeles Rams,13,SOLD,sqirly1998
 Indianapolis Colts,14,SOLD,redneckcardz
-Philadelphia Eagles,13,OPEN,
 Minnesota Vikings,8,SOLD,johng99409
 Arizona Cardinals,8,SOLD,cameronwal87606
 Atlanta Falcons,6.4,SOLD,johng99409
-Washington Commanders,13,OPEN,
 Jacksonville Jaguars,14.4,SOLD,johng99409
 Las Vegas Raiders/cowboys/jets,38,SOLD,isetfires427
 Cleveland Browns,20.4,SOLD,toaojosh
@@ -25,3 +22,4 @@ Tennessee Titans/Lions,30,SOLD,sqirly1998
 Buffalo Bills/bucs,34,SOLD,jbz959
 Cincinnati Bengals/RAVENS,27,SOLD,redneckcardz
 Pittsburgh Steelers/DOLPHINS,17.5,SOLD,tankerman57
+Carolina Panthers/eagles/WFT,40.5,SOLD,redneckcardz

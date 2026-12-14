@@ -24,11 +24,8 @@ UNLV,4.2,SOLD,dscott69
 Western Michigan,6,SOLD,retnuhllah
 Alabama,30,SOLD,blawke
 Arkansas,15,SOLD,andrewlis
-Auburn,7,SOLD,cw_farms
 Boise State,20,SOLD,va_wildman
 Boston College,15,SOLD,andrewlis
-BYU,37,SOLD,patty9
-Cal,22,SOLD,rustid
 Florida,80,SOLD,jfedora
 Florida State,12,SOLD,blawke
 Georgia ,28,SOLD,kingdawg
@@ -45,9 +42,7 @@ Mississippi State ohio state,150,SOLD,rsop11
 Missouri,10,SOLD,rodb71
 Nebraska,49,SOLD,andrewlis
 Oklahoma,30,SOLD,andrewlis
-Oregon,25,SOLD,rem1974
 Penn State,6,SOLD,john_axle_intertube
-Rutgers,15,SOLD,john_axle_intertube
 South Carolina,49,SOLD,andrewlis
 TCU,8,SOLD,dscott69
 Tennessee,65,SOLD,dano1292
@@ -57,7 +52,6 @@ USC,50,SOLD,ricsco
 Vanderbilt,25,SOLD,tuckfreyer
 Virginia,3,SOLD,john_axle_intertube
 Virginia Tech,6,SOLD,retnuhllah
-Washington,20,SOLD,tuckfreyer
 "West Virginia, ucla texas tech",42,SOLD,ricsco
 Wisconsin,7,SOLD,blawke
 Iowa,5,SOLD,andrewlis
@@ -73,3 +67,9 @@ Stanford,6.4,SOLD,john_axle_intertube
 (wbb) tulsa & baylor,25,SOLD,wbb21
 "kansas , utah",33,SOLD,ricsco
 Northwestern,8,SOLD,blawke
+Auburn,19,OPEN,
+BYU,99,OPEN,
+Cal,59,OPEN,
+Oregon,59,OPEN,
+Rutgers,39,OPEN,
+Washington,39,OPEN,

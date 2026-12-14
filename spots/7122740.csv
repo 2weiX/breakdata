@@ -1,41 +1,55 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-C1,,OPEN,
-C2,,OPEN,
-C3,,OPEN,
-C4,,OPEN,
-C5,,OPEN,
-C6,,OPEN,
-C7,,OPEN,
-C8,,OPEN,
+Detroit Lions,3,SOLD,kcguy2024
+New York Giants,3,SOLD,justinmil95254
+C6,3,SOLD,kcguy2024
+#4,4,SOLD,justinmil95254
+Miami Dolphins,4,SOLD,merchgrouppros
+#6,3,SOLD,kcguy2024
+#7,7,SOLD,coykyle
+#8,8,SOLD,kevinful06936
+Cincinnati Bengals,6,SOLD,coykyle
+#10,7,SOLD,kevinful06936
+Jacksonville Jaguars,6,SOLD,coykyle
+C1,6.3,SOLD,coykyle
+#13,6,SOLD,kevinful06936
+#14,5,SOLD,kevinful06936
+Chicago Bears,6,SOLD,coykyle
+#16,6,SOLD,justinmil95254
+New Orleans Saints,5,SOLD,kcguy2024
+C4,5,SOLD,merchgrouppros
+C5,4,SOLD,kevinful06936
+C8,8,SOLD,coykyle
+C3,3,SOLD,kcguy2024
+Washington Commanders,3,SOLD,justinmil95254
+#23,2,SOLD,kevinful06936
+Kansas City Chiefs,3,SOLD,kevinful06936
+Minnesota Vikings,3,SOLD,kcguy2024
+Los Angeles Rams,4,SOLD,kcguy2024
+#27,3,SOLD,kevinful06936
+#28,3,SOLD,kevinful06936
+Cleveland Browns,4,SOLD,bbqguru
+#30,4,SOLD,kevinful06936
+#31,5,SOLD,kevinful06936
+Baltimore Ravens,5,SOLD,bbqguru
+Carolina Panthers,4,SOLD,bbqguru
+San Francisco 49ers,5,SOLD,bbqguru
+Arizona Cardinals,6,SOLD,bbqguru
+Houston Texans,6,SOLD,frosty015_
+Indianapolis Colts,8,SOLD,bbqguru
+Tennessee Titans,9,SOLD,frosty015_
+Philadelphia Eagles,9.9,SOLD,frosty015_
+#40,11,SOLD,bbqguru
+C7,12,SOLD,frosty015_
+Green Bay Packers,10,SOLD,bbqguru
+Pittsburgh Steelers,9,SOLD,frosty015_
+Atlanta Falcons,6,SOLD,bbqguru
+Seattle Seahawks,6,SOLD,kevinful06936
+Buffalo Bills,6,SOLD,bbqguru
+Dallas Cowboys,4,SOLD,bbqguru
+Denver Broncos,8,SOLD,frosty015_
+New England Patriots,7,SOLD,kansas_kollectibles
+Las Vegas Raiders,9,SOLD,bbqguru
+Los Angeles Chargers,11,SOLD,kansas_kollectibles
+C2,22,SOLD,bbqguru
+New York Jets,2,SOLD,kcguy2024
+Tampa Bay Buccaneers,3,SOLD,kansas_kollectibles

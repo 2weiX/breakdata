@@ -1,16 +1,47 @@
 spot,price,state,buyer
-Carolina Panthers,135,SOLD,buzzy_sports
 Chicago Bears,110,SOLD,thunder_boomer
 Cincinnati Bengals,120,SOLD,buzzy_sports
 Cleveland Browns,90,SOLD,masonriver
 Denver Broncos,125,SOLD,allen2626
-Jacksonville Jaguars,106,SOLD,endzonechasers
 Kansas City Chiefs,140,SOLD,troymarcyes
 New England Patriots,171,SOLD,delidad3
 New York Giants,170,SOLD,delidad3
 San Francisco 49ers,130,SOLD,allen2626
 MISC,133,SOLD,buzzy_sports
-#3,100,SOLD,buzzy_sports
-#6,155,SOLD,delidad3
-#8,151,SOLD,buzzy_sports
-#15,1,OPEN,
+T,100,SOLD,buzzy_sports
+T,155,SOLD,delidad3
+T,151,SOLD,buzzy_sports
+Seattle Seahawks,106,SOLD,endzonechasers
+T,135,SOLD,buzzy_sports
+Philadelphia Eagles,133,SOLD,buzzy_sports
+T,136,SOLD,buzzy_sports
+T,133,SOLD,buzzy_sports
+Dallas Cowboys,132,SOLD,buzzy_sports
+Buffalo Bills,133,SOLD,buzzy_sports
+Los Angeles Chargers,125,SOLD,endzonechasers
+Minnesota Vikings,114,SOLD,endzonechasers
+T,106,SOLD,endzonechasers
+T,113,SOLD,missouririvercardco
+Atlanta Falcons,105,SOLD,missouririvercardco
+T,112,SOLD,endzonechasers
+Baltimore Ravens,111,SOLD,buzzy_sports
+T,117,SOLD,missouririvercardco
+Detroit Lions,112,SOLD,endzonechasers
+Las Vegas Raiders,86,SOLD,masonriver
+T,115,SOLD,missouririvercardco
+T,112,SOLD,endzonechasers
+Green Bay Packers,106,SOLD,missouririvercardco
+Jacksonville Jaguars,95,SOLD,endzonechasers
+Houston Texans,101,SOLD,missouririvercardco
+"Carolina Panthers, T",96,SOLD,peterupinyou85
+Arizona Cardinals,134,SOLD,peterupinyou85
+Pittsburgh Steelers,117,SOLD,missouririvercardco
+T,120,SOLD,missouririvercardco
+Tampa Bay Buccaneers,107,SOLD,missouririvercardco
+Indianapolis Colts,111,SOLD,missouririvercardco
+Tennessee Titans,97.75,SOLD,bryog
+New Orleans Saints,105,SOLD,missouririvercardco
+Los Angeles Rams,115,SOLD,missouririvercardco
+Washington Commanders,25,SOLD,masonriver
+Miami Dolphins,14,SOLD,nubz_cards
+New York Jets,15,SOLD,otoom22

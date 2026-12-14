@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals (Downtown Chance),5,OPEN,
-Atlanta Falcons,1,OPEN,
-Baltimore Ravens(Downtown Chance),5,OPEN,
-Buffalo Bills(Downtown Chance),5,OPEN,
-Carolina Panthers(Downtown Chance),5,OPEN,
-Chicago Bears(Downtown Chance),5,OPEN,
-Cincinnati Bengals (Uptown Chance),5,OPEN,
-Cleveland Browns(Downtown Chance),5,OPEN,
-Dallas Cowboys(Downtown Chance),5,OPEN,
-Denver Broncos(Downtown Chance),5,OPEN,
-Detroit Lions(Downtown Chance),5,OPEN,
-Green Bay Packers(Downtown Chance),5,OPEN,
-Houston Texans,1,OPEN,
-Indianapolis Colts,1,OPEN,
-Jacksonville Jaguars(Downtown Chance),5,OPEN,
-Kansas City Chiefs(Downtown Chance),5,OPEN,
-Las Vegas Raiders(Downtown Chance),5,OPEN,
-Los Angeles Chargers(Downtown Chance),5,OPEN,
-Los Angeles Rams(Downtown Chance),5,OPEN,
-Miami Dolphins(Downtown Chance),5,OPEN,
-Minnesota Vikings,1,OPEN,
-New England Patriots(Uptown Chance),5,OPEN,
-New Orleans Saints(Downtown Chance),5,OPEN,
-New York Giants(Downtown Chance),5,OPEN,
-New York Jets(Downtown Chance),5,OPEN,
-Philadelphia Eagles(Downtown Chance),5,OPEN,
-Pittsburgh Steelers(Downtown Chance),5,OPEN,
-San Francisco 49ers(Downtown Chance),5,OPEN,
-Seattle Seahawks(Downtown Chance),5,OPEN,
-Tampa Bay Buccaneers(Downtown Chance),5,OPEN,
-Tennessee Titans(Downtown Chance),5,OPEN,
-Washington Commanders(Downtown Chance),5,OPEN,
+Arizona Cardinals (Downtown Chance),2,SOLD,arminius90
+Atlanta Falcons,1,SOLD,agility2
+Baltimore Ravens(Downtown Chance),5,SOLD,alexte
+Buffalo Bills(Downtown Chance),5,SOLD,bighoffes80
+Carolina Panthers(Downtown Chance),5,SOLD,benjiw02
+Chicago Bears(Downtown Chance),5,SOLD,bighoffes80
+Cincinnati Bengals (Uptown Chance),5,SOLD,bighoffes80
+Cleveland Browns(Downtown Chance),5,SOLD,bighoffes80
+Dallas Cowboys(Downtown Chance),2,SOLD,alexte
+Denver Broncos(Downtown Chance),2,SOLD,patscollect
+Detroit Lions(Downtown Chance),6,SOLD,jonassch1328
+Green Bay Packers(Downtown Chance),5,SOLD,matthiasradakovits83
+Houston Texans,1,SOLD,felixsch79026
+Indianapolis Colts,3,SOLD,matthiasradakovits83
+Jacksonville Jaguars(Downtown Chance),2,SOLD,marcmg35
+Kansas City Chiefs(Downtown Chance),5,SOLD,agility2
+Las Vegas Raiders(Downtown Chance),10,SOLD,marcmg35
+Los Angeles Chargers(Downtown Chance),1,SOLD,patscollect
+Los Angeles Rams(Downtown Chance),2,SOLD,schwallek31
+Miami Dolphins(Downtown Chance),5,SOLD,enragefrandi
+Minnesota Vikings,4,SOLD,jonassch1328
+New England Patriots(Uptown Chance),6,SOLD,felixsch79026
+New Orleans Saints(Downtown Chance),5,SOLD,matthiasradakovits83
+New York Giants(Downtown Chance),8,SOLD,agility2
+New York Jets(Downtown Chance),2,SOLD,arminius90
+Philadelphia Eagles(Downtown Chance),5,SOLD,marcmg35
+Pittsburgh Steelers(Downtown Chance),10,SOLD,schwallek31
+San Francisco 49ers(Downtown Chance),7,SOLD,kisluca
+Seattle Seahawks(Downtown Chance),2,SOLD,benjiw02
+Tampa Bay Buccaneers(Downtown Chance),2,SOLD,arminius90
+Tennessee Titans(Downtown Chance),6,SOLD,alexte
+Washington Commanders(Downtown Chance),2,SOLD,arminius90

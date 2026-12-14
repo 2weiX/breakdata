@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Dallas Cowboys,293,SOLD,baseballcardkid28
+Cleveland Browns,305,SOLD,packheights
+Houston Texans,341,SOLD,hp66503
+Cincinnati Bengals,350,SOLD,not_triple_from_adude
+Buffalo Bills,353,SOLD,kingcarcollects
+Carolina Panthers,371,SOLD,packheights
+Los Angeles Chargers,385,SOLD,pinnacle307
+MISC,395,SOLD,el_mon
+Tampa Bay Buccaneers,405,SOLD,pinnacle307
+San Francisco 49ers,415,SOLD,el_mon
+#11,405,SOLD,pinnacle307
+Los Angeles Rams,413,SOLD,hp66503
+#13,361,SOLD,pinnacle307
+Philadelphia Eagles,355,SOLD,pinnacle307
+Kansas City Chiefs,380,SOLD,pinnacle307
+Pittsburgh Steelers,333,SOLD,orenwor
+Tennessee Titans,295,SOLD,pinnacle307
+Atlanta Falcons,312,SOLD,not_triple_from_adude
+Detroit Lions,235,SOLD,cromags
+Minnesota Vikings,331,SOLD,krystalanddavid2
+#21,320,SOLD,orenwor
+New York Jets,331,SOLD,packheights
+Green Bay Packers,331,SOLD,orenwor
+New England Patriots,320,SOLD,packheights
+#25,1,SOLD,not_triple_from_adude
+Las Vegas Raiders,286,SOLD,orenwor
+Seattle Seahawks,331,SOLD,packheights
+Chicago Bears,1008,SOLD,cromags
+New York Giants,703,SOLD,baseballcardkid28
+#30,1,OPEN,
+Denver Broncos,131,SOLD,packheights
+Baltimore Ravens,67,SOLD,hp66503
+Jacksonville Jaguars,13,SOLD,jetjohnphy
+Washington Commanders,32,SOLD,prairiestatesports
+"Indianapolis Colts, Miami Dolphins",27,SOLD,milcol
+"Arizona Cardinals, New Orleans Saints",2,SOLD,milcol
