@@ -1,13 +1,9 @@
 spot,price,state,buyer
-Cincinnati Bengals,4,SOLD,chrishar71527
-Buffalo Bills,3,SOLD,chrishar71527
 Baltimore Ravens,6,SOLD,toddf1492
 Green Bay Packers,6,SOLD,toddf1492
 Los Angeles Rams,5,SOLD,teamcvaultbreakers
-Atlanta Falcons,6,SOLD,chrishar71527
 Arizona Cardinals,7,SOLD,donloyal90
 Philadelphia Eagles,7,SOLD,donloyal90
-New Orleans Saints,9,SOLD,chrishar71527
 New York Giants,5,SOLD,donloyal90
 San Francisco 49ers,6,SOLD,toddf1492
 Las Vegas Raiders,8,SOLD,sev3n2_ripz
@@ -18,12 +14,10 @@ Seattle Seahawks,7,SOLD,gufmichael
 Chicago Bears,7,SOLD,gufmichael
 New England Patriots,9,SOLD,sev3n2_ripz
 Los Angeles Chargers,6,SOLD,toddf1492
-Carolina Panthers,6,SOLD,chrishar71527
 Dallas Cowboys,7,SOLD,sev3n2_ripz
 Cleveland Browns,6,SOLD,sev3n2_ripz
 Tennessee Titans,8,SOLD,sev3n2_ripz
 Houston Texans,6,SOLD,toddf1492
-Pittsburgh Steelers,5,SOLD,chrishar71527
 Miami Dolphins,5,SOLD,mlowry833225
 Tampa Bay Buccaneers,4,SOLD,mlowry833225
 "Indianapolis Colts, New York Jets",6,SOLD,toddf1492
@@ -31,3 +25,9 @@ Washington Commanders,1,SOLD,marsalesaf
 Jacksonville Jaguars,7,SOLD,marsalesaf
 Kansas City Chiefs,9,SOLD,marsalesaf
 #32,1,OPEN,
+Cincinnati Bengals,4,SOLD,chris_harwin
+Buffalo Bills,3,SOLD,chris_harwin
+Atlanta Falcons,6,SOLD,chris_harwin
+New Orleans Saints,9,SOLD,chris_harwin
+Carolina Panthers,6,SOLD,chris_harwin
+Pittsburgh Steelers,5,SOLD,chris_harwin
