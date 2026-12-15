@@ -1,5 +1,4 @@
 spot,price,state,buyer
-"Akron, Charlotte, Marshall, New Mexico, Southern Miss, and UNLV",58,OPEN,
 Alabama,44,SOLD,stevenporfin
 Appalachian State - Luke Combs,12,SOLD,patty9
 "Arizona, Minnesota, Uconn, Wyoming",40.8,SOLD,dunross19400
@@ -7,34 +6,25 @@ Arizona State,25,SOLD,dunross19400
 Auburn,19.2,SOLD,dunross19400
 Baylor,27,SOLD,tate_tha
 "Boston College, Boise State, and Syracuse",46,SOLD,bceagle515
-BYU,155,OPEN,
-California,120,OPEN,
-Cincinnati,20,OPEN,
 Clemson,21,SOLD,stevenporfin
 Colorado,13,SOLD,stevenporfin
 Delaware,13.75,SOLD,livi1321
 Florida State,20,SOLD,stevenporfin
 Fresno State,6.5,SOLD,stevenporfin
 Georgia,44,SOLD,stevenporfin
-Georgia Tech,35,OPEN,
 Houston,16,SOLD,nicholaslou88696
 Illinois,24,SOLD,jason90086
 Indiana and Florida,170,SOLD,sargecards84
 Iowa,15.2,SOLD,dunross19400
-Iowa State,28,OPEN,
 Kansas,17.5,SOLD,stevenporfin
 Kansas State,17,SOLD,stevenporfin
-Kentucky,78,OPEN,
 Louisiana,18,SOLD,sargecards84
 Louisville,20,SOLD,mutter502
-LSU - Tim Mcgraw,155,OPEN,
 Miami,206,SOLD,wooand
-Michigan,275,OPEN,
 Michigan State,19.2,SOLD,cw89gt
 Mississippi State,115,SOLD,bricktamland415
 Missouri,20,SOLD,dunross19400
 Navy,23,SOLD,tate_tha
-NC State,29,OPEN,
 Nebraska,40,SOLD,sargecards84
 North Carolina,10,SOLD,stevenporfin
 Northwestern,30,SOLD,sportscollectorsyndicate
@@ -43,19 +33,13 @@ Ohio State,75,SOLD,sportscollectorsyndicate
 Oklahoma,82,SOLD,elusivetattootools
 Oklahoma State,200,SOLD,wooand
 Ole Miss,57,SOLD,photobombchamp
-Oregon,68,OPEN,
 Penn State,10.5,SOLD,dennisl4601
 Pittsburgh,29.5,SOLD,stevenporfin
 Purdue,16,SOLD,chris97085
-Rutgers,44,OPEN,
-San Diego State,28,OPEN,
-SMU,22,OPEN,
 South Carolina,58,SOLD,nicholaslou88696
 Stanford,23,SOLD,stevenporfin
-TCU,39,OPEN,
 Tennessee,57.6,SOLD,dunross19400
 Texas,200,SOLD,toddkul56
-Texas A&M,75,OPEN,
 Texas State,15,SOLD,sargecards84
 "Texas Tech, Maryland, and Arkansas",70,SOLD,wooand
 Tulsa,9.6,SOLD,gatorraid319
@@ -63,11 +47,23 @@ UCF,23,SOLD,sargecards84
 UCLA,20,SOLD,dunross19400
 USC,98,SOLD,sargecards84
 Utah,19.5,SOLD,stevenporfin
-Vanderbilt,119,OPEN,
-Virginia,19,OPEN,
-Virginia Tech,15,OPEN,
 Wake Forest,58,SOLD,bricktamland415
-Washington,68,OPEN,
-West Virginia,33,OPEN,
 Western Michigan,12,SOLD,gatorraid319
 Wisconsin,18,SOLD,sargecards84
+"Akron, Marshall, New Mexico, Southern Miss, and UNLV",32,SOLD,dunross19400
+BYU,110,SOLD,toddkul56
+California,75,SOLD,sargecards84
+"Cincinnati, Iowa State, NC State, San Diego St, SMU ",95,SOLD,wooand
+Georgia Tech,23.5,SOLD,card_fanatic16
+Kentucky,55,SOLD,dunross19400
+LSU - Tim Mcgraw,100,SOLD,dunross19400
+Michigan,185,SOLD,wooand
+Oregon,45,SOLD,toddkul56
+Rutgers,32,SOLD,wooand
+TCU,27,SOLD,dunross19400
+Texas A&M,50,SOLD,sargecards84
+Vanderbilt,50,SOLD,sargecards84
+Virginia,12,SOLD,card_fanatic16
+Virginia Tech,10.5,SOLD,tate_tha
+Washington and West Virginia,71,SOLD,dunross19400
+Charlotte,1,SOLD,card_fanatic16

@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Minnesota Vikings,440,SOLD,timelesscollection
+#2,398,SOLD,casualcollect_
+Dallas Cowboys,400,SOLD,casualcollect_
+Detroit Lions,435,SOLD,mahcarter
+Denver Broncos,450,SOLD,cooperdejawn
+#6,461,SOLD,vectorbreaks
+Los Angeles Rams,460,SOLD,dadsbankdaughtersvault
+Philadelphia Eagles,463,SOLD,timelesscollection
+Cleveland Browns,499,SOLD,dadsbankdaughtersvault
+New England Patriots,510,SOLD,jingob
+#11,520,SOLD,dadsbankdaughtersvault
+New York Giants,485,SOLD,jingob
+San Francisco 49ers,490,SOLD,casualcollect_
+Chicago Bears,490,SOLD,timelesscollection
+#15,490,SOLD,jingob
+Houston Texans,360,SOLD,dkass75
+#17,425,SOLD,timelesscollection
+Kansas City Chiefs,360,SOLD,dkass75
+Misc.,50,SOLD,riggs_ny
+Los Angeles Chargers,30,SOLD,riggs_ny
+Pittsburgh Steelers,160,SOLD,dkass75
+#22,50,SOLD,riggs_ny
+Las Vegas Raiders,87,SOLD,nholland164
+#24,126,SOLD,cooperdejawn
+Atlanta Falcons,96,SOLD,nholland164
+#26,94,SOLD,nholland164
+Cincinnati Bengals,130,SOLD,mvbcollections
+Baltimore Ravens,130,SOLD,mvbcollections
+Green Bay Packers,130,SOLD,mvbcollections
+Buffalo Bills,150,SOLD,mvbcollections
+Seattle Seahawks,150,SOLD,mvbcollections
+Indianapolis Colts,75,SOLD,mvbcollections
+"New York Jets, Tampa Bay Buccaneers",32,SOLD,coarct_sports
+Washington Commanders,38,SOLD,coarct_sports
+Miami Dolphins,50,SOLD,mvbcollections
+Tennessee Titans,54,SOLD,mvbcollections
+Jacksonville Jaguars,18,SOLD,mvbcollections
+"Arizona Cardinals, New Orleans Saints",20,SOLD,mvbcollections
+Carolina Panthers,8,SOLD,coarct_sports
+#40,13,SOLD,mvbcollections

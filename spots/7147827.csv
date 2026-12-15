@@ -1,0 +1,19 @@
+spot,price,state,buyer
+BIG 10,11,SOLD,buckeyes2024
+SEC,10,SOLD,coachyates
+REST OF THE COLLEGES,10,SOLD,coachyates
+BIG 12,9,SOLD,coachyates
+New York Giants,9,SOLD,coachyates
+Las Vegas Raiders,9,SOLD,coachyates
+San Francisco 49ers,9,SOLD,coachyates
+Chicago Bears,9,SOLD,coachyates
+Kansas City Chiefs,9,SOLD,coachyates
+Cleveland Browns,9,SOLD,coachyates
+Indianapolis Colts,6,SOLD,coachyates
+"Dallas Cowboys, Seattle Seahawks",6,SOLD,coachyates
+Buffalo Bills,6,SOLD,coachyates
+New Orleans Saints,6,SOLD,coachyates
+Los Angeles Chargers,6,SOLD,coachyates
+New England Patriots,9,SOLD,fabian_le_breaks
+Baltimore Ravens,6,SOLD,coachyates
+#18,1,OPEN,

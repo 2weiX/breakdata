@@ -1,2 +1,19 @@
 spot,price,state,buyer
-#1,1,OPEN,
+"Buffalo Bills, Dallas Cowboys",9,SOLD,swampdonkey2323
+"Cleveland Browns, Tampa Bay Buccaneers",9,SOLD,swampdonkey2323
+"Cincinnati Bengals, New Orleans Saints",9,SOLD,mattram79385
+Atlanta Falcons,4,SOLD,mattram79385
+"Los Angeles Chargers, Minnesota Vikings, Seattle Seahawks",11,SOLD,swampdonkey2323
+"New York Giants, New York Jets, San Francisco 49ers",13,SOLD,mattram79385
+"Green Bay Packers, Kansas City Chiefs, Tennessee Titans",11,SOLD,swampdonkey2323
+"Carolina Panthers, Houston Texans, Los Angeles Rams",13,SOLD,mattram79385
+"Chicago Bears, Detroit Lions, Washington Commanders",11,SOLD,cchurch1127
+Miami Dolphins,4,SOLD,cchurch1127
+"Arizona Cardinals, Las Vegas Raiders, Pittsburgh Steelers",10,SOLD,mattram79385
+Indianapolis Colts,1,SOLD,mattram79385
+Philadelphia Eagles,1,SOLD,mattram79385
+New England Patriots,1,SOLD,mattram79385
+Baltimore Ravens,1,SOLD,mattram79385
+Denver Broncos,1,SOLD,mattram79385
+Jacksonville Jaguars,1,SOLD,mattram79385
+Mystery Slab,1,SOLD,mattram79385

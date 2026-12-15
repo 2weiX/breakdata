@@ -1,18 +1,39 @@
 spot,price,state,buyer
 #1,49,SOLD,hutch801
-Philadelphia Eagles,35,SOLD,sanguineblade1129
 Minnesota Vikings,37,SOLD,hutch801
-Detroit Lions,60,SOLD,hutch801
 Baltimore Ravens,34,SOLD,nate32367
 MISC,3,SOLD,danksinatra23
 Los Angeles Chargers,1,SOLD,danksinatra23
-Indianapolis Colts,22,SOLD,jesgar29487
 Cleveland Browns,38,SOLD,wsucoug55
 Houston Texans,27,SOLD,wsucoug55
 Cincinnati Bengals,60,SOLD,ryanrus58693
 Pittsburgh Steelers,60,SOLD,chriss54
-Tampa Bay Buccaneers,36,SOLD,sanguineblade1129
 Los Angeles Rams,50,SOLD,sanguineblade1129
 San Francisco 49ers,68,SOLD,nathanmus
 New Orleans Saints,43,SOLD,mkmorici
-#17,1,OPEN,
+#2,35,SOLD,sanguineblade1129
+#4,60,SOLD,hutch801
+#8,22,SOLD,jesgar29487
+Chicago Bears,36,SOLD,sanguineblade1129
+Buffalo Bills,51,SOLD,sanguineblade1129
+Dallas Cowboys,51,SOLD,hutch801
+New York Giants,35,SOLD,mkmorici
+Arizona Cardinals,32,SOLD,nate32367
+Jacksonville Jaguars,56,SOLD,chriss54
+Kansas City Chiefs,40,SOLD,sanguineblade1129
+#23,37,SOLD,chriss54
+Washington Commanders,37,SOLD,chriss54
+New England Patriots,41,SOLD,sanguineblade1129
+Las Vegas Raiders,41,SOLD,jesgar29487
+Seattle Seahawks,23,SOLD,nate32367
+Atlanta Falcons,28,SOLD,nate32367
+Tampa Bay Buccaneers,7,SOLD,mkmorici
+Carolina Panthers,40,SOLD,chriss54
+New York Jets,40,SOLD,jasonlee224
+Miami Dolphins,40,SOLD,acelor05
+Green Bay Packers,40,SOLD,acelor05
+Philadelphia Eagles,25,SOLD,sanguineblade1129
+Detroit Lions,20,SOLD,proruss
+Tennessee Titans,22,SOLD,loftus47
+Indianapolis Colts,26,SOLD,loftus47
+Denver Broncos,27,SOLD,acelor05

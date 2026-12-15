@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Houston Texans,59,SOLD,kembro
+Las Vegas Raiders,61,SOLD,ellbeau
+Detroit Lions,63,SOLD,ellbeau
+Baltimore Ravens,63,SOLD,ellbeau
+#5,59,SOLD,kembro
+Cleveland Browns,63,SOLD,ellbeau
+Cincinnati Bengals,55,SOLD,kembro
+New York Giants,55,SOLD,astory306
+#9,65,SOLD,baddestkneesbears
+#10,63,SOLD,urban56
+Denver Broncos,66,SOLD,baddestkneesbears
+New England Patriots,68,SOLD,jesgar29487
+Dallas Cowboys,75,SOLD,baddestkneesbears
+Buffalo Bills,72,SOLD,jesgar29487
+Chicago Bears,73,SOLD,shaungil01242
+Kansas City Chiefs,64,SOLD,jesgar29487
+Green Bay Packers,63,SOLD,urban56
+Atlanta Falcons,67,SOLD,shaungil01242
+Los Angeles Rams,69,SOLD,urban56
+"Jacksonville Jaguars, Washington Commanders",63,SOLD,urban56
+#21,66,SOLD,shaungil01242
+#22,63,SOLD,urban56
+Los Angeles Chargers,62,SOLD,urban56
+Minnesota Vikings,65,SOLD,shaungil01242
+#25,62,SOLD,urban56
+#26,54,SOLD,jtvnyc
+MISC,56,SOLD,jtvnyc
+Tampa Bay Buccaneers,48,SOLD,kembro
+#29,51,SOLD,urban56
+#30,56,SOLD,rahulgup2019
+Arizona Cardinals,62,SOLD,rahulgup2019
+Tennessee Titans,60,SOLD,jp22777
+#33,70,SOLD,urban56
+New York Jets,73,SOLD,olliemigcards
+Philadelphia Eagles,71,SOLD,olliemigcards
+Pittsburgh Steelers,115,SOLD,olliemigcards
+San Francisco 49ers,141,SOLD,baddestkneesbears
+Seattle Seahawks,9,SOLD,beaujoe33
+"Carolina Panthers, Indianapolis Colts",10,SOLD,olliemigcards
+"Miami Dolphins, New Orleans Saints",26,SOLD,beaujoe33

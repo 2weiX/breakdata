@@ -1,34 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,35,OPEN,
-Atlanta Falcons,35,OPEN,
-Baltimore Ravens,38,OPEN,
-Buffalo Bills,50,OPEN,
 Carolina Panthers,34,SOLD,noahmc7550
 Chicago Bears,52,SOLD,seb9888
-Cincinnati Bengals,43,OPEN,
-Cleveland Browns,89,OPEN,
-Dallas Cowboys,35,OPEN,
-Denver Broncos,43,OPEN,
 Detroit Lions,28,SOLD,noahmc7550
-Green Bay Packers,42,OPEN,
 Houston Texans,25,SOLD,noahmc7550
 Indianapolis Colts,27,SOLD,noahmc7550
-Jacksonville Jaguars,75,OPEN,
-Kansas City Chiefs,45,OPEN,
-Las Vegas Raiders,81,OPEN,
-Los Angeles Chargers,39,OPEN,
 Los Angeles Rams,25,SOLD,michaelvil24005
-Miami Dolphins,35,OPEN,
-Minnesota Vikings,39,OPEN,
-New England Patriots,69,OPEN,
-New Orleans Saints,65,OPEN,
-New York Giants,99,OPEN,
-New York Jets,35,OPEN,
-Philadelphia Eagles,41,OPEN,
-Pittsburgh Steelers,35,OPEN,
 San Francisco 49ers,28,SOLD,mg1826
-Seattle Seahawks,39,OPEN,
 Tampa Bay Buccaneers,32,SOLD,michaelvil24005
-Tennessee Titans,89,OPEN,
-Washington Commanders,35,OPEN,
 NIL SPOT,21.25,SOLD,sent604
+Arizona Cardinals,25,SOLD,ksm36199
+Baltimore Ravens,33,SOLD,saskpacks
+"Buffalo Bills,Saints",100,SOLD,ashbutler1
+Cincinnati Bengals,34,SOLD,michaelvil24005
+Cleveland Browns,80.1,SOLD,matthewemm94205
+Dallas Cowboys,28,SOLD,mitchydgk
+Denver Broncos,32,SOLD,mitchydgk
+Jacksonville Jaguars,62,SOLD,ashbutler1
+Kansas City Chiefs,39,SOLD,hoosierfodder
+Las Vegas Raiders,65,SOLD,ashbutler1
+Los Angeles Chargers,32,SOLD,matthewemm94205
+Miami Dolphins,28,SOLD,matthewemm94205
+"Minnesota Vikings, Greenbay Packers",68,SOLD,saskpacks
+New England Patriots,50,SOLD,brianhor73885
+New York Giants,89,SOLD,matthewemm94205
+New York Jets,6,SOLD,brianhor73885
+Philadelphia Eagles,34,SOLD,yeschef91
+Seattle Seahawks,31,SOLD,ksm36199
+"Tennessee Titans,Steelers,Falcoons",100,SOLD,ashbutler1
+Washington Commanders,22,SOLD,brianhor73885

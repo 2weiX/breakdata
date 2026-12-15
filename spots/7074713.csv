@@ -1,45 +1,59 @@
 spot,price,state,buyer
-"Akron, Appalachian State",14,OPEN,
 Alabama,11.2,SOLD,va_wildman
 "Arizona, Arizona State",13,SOLD,chrismcg35300
-"Arkansas, Auburn",15,OPEN,
-"Baylor, Boise State, Boston College",25,OPEN,
 BYU in both breaks,42,SOLD,dw2835
 California,14.45,SOLD,pack_mule_cards
-"Charlotte, Cincinatti, Delaware",20,OPEN,
-"Clemson, Colorado",20,OPEN,
-"Florida, Florida State",42,OPEN,
-"Fresno State, Houston, Illinois",20,OPEN,
 "Georgia, Georgia Tech",19,SOLD,vivianac_
 Indiana,17,SOLD,chrismcg35300
 "Iowa, Iowa State, michigan, ole miss",54,SOLD,johnnyarr
-"Kansas, Kansas State",14,OPEN,
 Kentucky,9.6,SOLD,va_wildman
-"Louisiana, Louisville",15,OPEN,
-"Marshall, Maryland",14,OPEN,
-"Michigan State, Minnesota, Missouri",25,OPEN,
-Mississippi State,35,OPEN,
 Nebraska,13,SOLD,trentonmcg41220
-"North Carolina, NC State",14,OPEN,
-"Northwestern, New Mexico",14,OPEN,
 Ohio State,12.8,SOLD,johnnyarr
-Oklahoma,19,OPEN,
 Oklahoma State,41.4,SOLD,pack_mule_cards
 Oregon,12.8,SOLD,johnnyarr
-"Penn State, Purdue",14,OPEN,
-Rutgers,10,OPEN,
-"San Diego State, SMU",14,OPEN,
-South Carolina,13,OPEN,
-"Southern Mississippi, Stanford, Syracuse",22,OPEN,
 Tennessee,11.2,SOLD,va_wildman
 Texas,40,SOLD,pack_mule_cards
-Texas A&M,14,OPEN,
 "Texas Tech, Texas State",16,SOLD,johnnyarr
-"Tulsa, TCU",14,OPEN,
-"UCF, UCONN, UCLA",22,OPEN,
-"UNLV, Utah",14,OPEN,
-Vanderbilt,14,OPEN,
-"Virginia, Virginia Tech",14,OPEN,
 Wake Forest in both breaks,20,SOLD,dw2835
-Washington,16,OPEN,
 "West Virginia, Western Michigan, Wisconsin, Wyoming, miami, lsu",82,SOLD,nickcardz
+"Akron, Appalachian State",5,SOLD,dominicryd
+Arkansas,5,SOLD,cashs_singles
+Baylor,4,SOLD,pack_mule_cards
+Charlotte,3,SOLD,vjrcards
+Florida,28,SOLD,pack_mule_cards
+Fresno State,0,SOLD,chrismcg35300
+Kansas,4,SOLD,bugginboysnj
+Louisiana,3,SOLD,pack_mule_cards
+"Marshall, Maryland",3,SOLD,lilpenguin2001
+"Michigan State, Minnesota, Missouri",9,SOLD,johnnyarr
+Mississippi State,25.5,SOLD,pack_mule_cards
+"North Carolina, NC State",4,SOLD,cashs_singles
+Northwestern,2,SOLD,lilpenguin2001
+Oklahoma,15,SOLD,johnnyarr
+"Penn State, Purdue",6,SOLD,johnnyarr
+Rutgers,3,SOLD,dw2835
+"San Diego State, SMU",4,SOLD,johnnyarr
+South Carolina,13,SOLD,johnnyarr
+"Southern Mississippi, Stanford, Syracuse",6,SOLD,johnnyarr
+Texas A&M,11.2,SOLD,nicholaslou88696
+Tulsa,3,SOLD,johnnyarr
+"UCF, UCONN, UCLA",6,SOLD,dw2835
+"UNLV, Utah",11,SOLD,dw2835
+Vanderbilt,11,SOLD,johnnyarr
+"Virginia, Virginia Tech",4,SOLD,trentonmcg41220
+Washington,2,SOLD,dw2835
+Auburn,1,SOLD,nickcardz
+Navy,5,SOLD,chrismcg35300
+Boston College,2,SOLD,chrismcg35300
+Boise State,6.4,SOLD,johnnyarr
+clemson,5,SOLD,chrismcg35300
+Colorado,2,SOLD,lilpenguin2001
+Cincinati,3,SOLD,cashs_singles
+Delaware,3,SOLD,lilpenguin2001
+Houston,4,SOLD,chrismcg35300
+Illinois,2,SOLD,cashs_singles
+Florida State,5,SOLD,pack_mule_cards
+Kansas State,5,SOLD,pack_mule_cards
+Louisville,2,SOLD,cashs_singles
+TCU,2,SOLD,pack_mule_cards
+New Mexico,3,SOLD,lilpenguin2001

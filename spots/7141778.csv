@@ -1,86 +1,86 @@
 spot,price,state,buyer
-Akron,,OPEN,
-Alabama 🔥🔥,,OPEN,
-Appalachian State,,OPEN,
-Arizona,,OPEN,
-Arizona State🔥,,OPEN,
-Arkansas🔥,,OPEN,
-Auburn 🔥,,OPEN,
-Baylor🔥🔥🔥,,OPEN,
-Boise State 🔥,,OPEN,
-Boston College 🔥,,OPEN,
-BYU 🔥🔥🔥,,OPEN,
-California 🔥,,OPEN,
-Charlotte,,OPEN,
-Cincinnati 🔥,,OPEN,
-Clemson 🔥,,OPEN,
-Colorado,,OPEN,
-Delaware 🔥,,OPEN,
-Florida 🔥🔥🔥,,OPEN,
-Florida State 🔥,,OPEN,
-Fresno State,,OPEN,
-Georgia 🔥🔥🔥,,OPEN,
-Georgia Tech,,OPEN,
-Houston🔥,,OPEN,
-Illinois🔥,,OPEN,
-Indiana 🔥,,OPEN,
-Iowa,,OPEN,
-Iowa State,,OPEN,
-Kansas🔥,,OPEN,
-Kansas State,,OPEN,
-Kentucky🔥,,OPEN,
-Louisiana,,OPEN,
-Louisville 🔥,,OPEN,
-LSU 🔥🔥🔥,,OPEN,
-Marshall,,OPEN,
-Maryland🔥,,OPEN,
-Miami 🔥🔥🔥,,OPEN,
-Michigan 🔥🔥🔥,,OPEN,
-Michigan State,,OPEN,
-Minnesota,,OPEN,
-Mississippi State 🔥,,OPEN,
-Missouri,,OPEN,
-Navy🔥,,OPEN,
-NC State,,OPEN,
-Nebraska 🔥🔥,,OPEN,
-New Mexico,,OPEN,
-North Carolina,,OPEN,
-Northwestern🔥,,OPEN,
-Notre Dame 🔥🔥🔥,,OPEN,
-Ohio State 🔥🔥,,OPEN,
-Oklahoma 🔥🔥🔥,,OPEN,
-Oklahoma State 🔥🔥🔥,,OPEN,
-Ole Miss 🔥🔥,,OPEN,
-Oregon 🔥,,OPEN,
-Penn State,,OPEN,
-Pittsburgh 🔥,,OPEN,
-Purdue,,OPEN,
-Rutgers 🔥🔥,,OPEN,
-San Diego State 🔥,,OPEN,
-SMU,,OPEN,
-South Carolina 🔥🔥🔥,,OPEN,
-Southern Mississippi,,OPEN,
-Stanford🔥,,OPEN,
-Syracuse,,OPEN,
-TCU,,OPEN,
-Tennessee 🔥🔥,,OPEN,
-Texas🔥🔥🔥,,OPEN,
-Texas A&M 🔥🔥,,OPEN,
-Texas State,,OPEN,
-Texas Tech 🔥,,OPEN,
-Tulsa,,OPEN,
-UCF🔥,,OPEN,
-UCLA,,OPEN,
-Uconn,,OPEN,
-UNLV,,OPEN,
-USC🔥🔥🔥,,OPEN,
-Utah 🔥,,OPEN,
-Vanderbilt 🔥,,OPEN,
-Virginia,,OPEN,
-Virginia Tech,,OPEN,
-Wake Forest 🔥🔥,,OPEN,
-Washington,,OPEN,
-West Virginia🔥,,OPEN,
-Western Michigan,,OPEN,
-Wisconsin,,OPEN,
-Wyoming,,OPEN,
+Auburn 🔥,2,SOLD,gregorygra
+Washington,4,SOLD,gregorygra
+Miami 🔥🔥🔥,4,SOLD,zephyers
+Penn State,5,SOLD,gregorygra
+Houston🔥,4,SOLD,zephyers
+Boston College 🔥,5,SOLD,gregorygra
+West Virginia🔥,1,SOLD,zephyers
+#8,1,SOLD,zephyers
+Stanford🔥,1,SOLD,zephyers
+SMU,4,SOLD,quinnkunberger
+Pittsburgh 🔥,4,SOLD,quinnkunberger
+Texas🔥🔥🔥,4,SOLD,quinnkunberger
+Clemson 🔥,4,SOLD,quinnkunberger
+UCF🔥,6,SOLD,quinnkunberger
+Wake Forest 🔥🔥,7,SOLD,quinnkunberger
+California 🔥,8,SOLD,quinnkunberger
+Illinois🔥,8,SOLD,quinnkunberger
+Arizona State🔥,8,SOLD,kragarrett29257
+LSU 🔥🔥🔥,3,SOLD,kragarrett29257
+Notre Dame 🔥🔥🔥,3,SOLD,kragarrett29257
+Navy🔥,1,SOLD,tomdev
+USC🔥🔥🔥,3,SOLD,zephyers
+#23,3,SOLD,zephyers
+Ohio State 🔥🔥,3,SOLD,zephyers
+Kentucky🔥,3,SOLD,zephyers
+Cincinnati 🔥,4,SOLD,death23
+Mississippi State 🔥,5,SOLD,death23
+UNLV,6,SOLD,darrylk05
+Tennessee 🔥🔥,6,SOLD,darrylk05
+Oklahoma State 🔥🔥🔥,6,SOLD,death23
+New Mexico,6,SOLD,death23
+Syracuse,5,SOLD,nerling21
+Iowa,5,SOLD,nerling21
+Ole Miss 🔥🔥,5,SOLD,nerling21
+Florida State 🔥,5,SOLD,nerling21
+#36,4,SOLD,zephyers
+Louisiana,4,SOLD,nerling21
+Akron,5,SOLD,death23
+Indiana 🔥,6,SOLD,death23
+Oklahoma 🔥🔥🔥,6,SOLD,darrylk05
+Vanderbilt 🔥,4,SOLD,tadzielinski
+TCU,4,SOLD,tadzielinski
+Maryland🔥,3,SOLD,tomdev
+North Carolina,4,SOLD,tadzielinski
+South Carolina 🔥🔥🔥,5,SOLD,quinnkunberger
+Northwestern🔥,5,SOLD,zephyers
+Delaware 🔥,4,SOLD,tomdev
+#48,3,SOLD,zephyers
+Texas Tech 🔥,4,SOLD,nerling21
+#50,4,SOLD,zephyers
+Baylor🔥🔥🔥,3,SOLD,tomdev
+BYU 🔥🔥🔥,3,SOLD,zephyers
+Texas A&M 🔥🔥,1,SOLD,zephyers
+Appalachian State,3,SOLD,madcap158
+Michigan 🔥🔥🔥,4,SOLD,madcap158
+Georgia 🔥🔥🔥,4,SOLD,madcap158
+Utah 🔥,4,SOLD,madcap158
+Virginia Tech,4,SOLD,madcap158
+Tulsa,7,SOLD,keithlehn
+Louisville 🔥,14,SOLD,keithlehn
+Kansas🔥,13,SOLD,keithlehn
+Boise State 🔥,6,SOLD,dank3350
+Oregon 🔥,5,SOLD,keithlehn
+San Diego State 🔥,5,SOLD,keithlehn
+Nebraska 🔥🔥,4,SOLD,dank3350
+Wisconsin,5,SOLD,kameronyarb
+Arizona,1,SOLD,dank3350
+NC State,3,SOLD,dank3350
+Charlotte,3,SOLD,kameronyarb
+Kansas State,1,SOLD,dank3350
+Arkansas🔥,1,SOLD,kameronyarb
+Virginia,3,SOLD,kameronyarb
+UCLA,2,SOLD,darrylk05
+Georgia Tech,2,SOLD,zephyers
+Purdue,2,SOLD,zephyers
+Western Michigan,3,SOLD,adamkla1998
+Alabama 🔥🔥,4,SOLD,tomdev
+Rutgers 🔥🔥,4,SOLD,adamkla1998
+Florida 🔥🔥🔥,5,SOLD,collinscardmadness
+Michigan State,3,SOLD,dank3350
+Colorado,2,SOLD,brianmacross61
+Uconn,2,SOLD,collinscardmadness
+Missouri,2,SOLD,brianmacross61
+Marshall,1,SOLD,collinscardmadness
+"Fresno State, Iowa State, Minnesota, Southern Mississippi, Texas State, Wyoming",2,SOLD,brianmacross61

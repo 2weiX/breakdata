@@ -1,14 +1,8 @@
 spot,price,state,buyer
 Las Vegas Raiders,108,SOLD,badgateway
-Los Angeles Rams,100,OPEN,
-Arizona Cardinals,100,OPEN,
-Kansas City Chiefs,85,OPEN,
-New England Patriots,85,OPEN,
 San Francisco 49ers,85,SOLD,rrooney6704
-Tennessee Titans,65,OPEN,
 Dallas Cowboys,28,SOLD,wiz714sportscards
 Cleveland Browns,52,SOLD,badgateway
-Philadelphia Eagles,50,OPEN,
 "Bills, Los Angeles Chargers",66,SOLD,kobebry56749
 Seattle Seahawks,40,SOLD,wiz714sportscards
 New Orleans Saints,50,SOLD,rrooney6704
@@ -27,3 +21,8 @@ Washington Commanders,7,SOLD,raidersdowntown
 New York Jets,15,SOLD,cakelady785
 Miami Dolphins,1,SOLD,rrooney6704
 Atlanta Falcons,15,SOLD,tomsmi63227
+"Los Angeles Rams,Arizona Cardinals",150,SOLD,frontlinerips
+Kansas City Chiefs,60,SOLD,brandonsmo
+New England Patriots,54,SOLD,kobebry56749
+Tennessee Titans,40,SOLD,brandonsmo
+Philadelphia Eagles,25,SOLD,brandonsmo

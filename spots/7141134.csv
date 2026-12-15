@@ -1,34 +1,56 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Minnesota Vikings,960,SOLD,casualcollect_
+Cincinnati Bengals,980,SOLD,cromags
+Buffalo Bills,990,SOLD,casualcollect_
+Kansas City Chiefs,910,SOLD,cromags
+Los Angeles Chargers,980,SOLD,casualcollect_
+New York Giants,960,SOLD,cromags
+Misc.,930,SOLD,jingob
+#8,950,SOLD,casualcollect_
+#9,960,SOLD,cromags
+Denver Broncos,940,SOLD,jingob
+Dallas Cowboys,989,SOLD,miketigs54
+Pittsburgh Steelers,989,SOLD,miketigs54
+Houston Texans,990,SOLD,miketigs54
+New England Patriots,1000,SOLD,miketigs54
+Chicago Bears,910,SOLD,timelesscollection
+Baltimore Ravens,830,SOLD,luckypenny13
+Los Angeles Rams,810,SOLD,luckypenny13
+#18,860,SOLD,jingob
+#19,600,SOLD,casualcollect_
+Cleveland Browns,660,SOLD,luckypenny13
+#21,750,SOLD,cromags
+#22,858,SOLD,miketigs54
+#23,809,SOLD,miketigs54
+#24,810,SOLD,miketigs54
+#25,810,SOLD,casualcollect_
+#26,650,SOLD,timelesscollection
+#27,500,SOLD,luckypenny13
+#28,500,SOLD,jingob
+#29,440,SOLD,luckypenny13
+#30,450,SOLD,casualcollect_
+#31,428,SOLD,casualcollect_
+#32,520,SOLD,casualcollect_
+San Francisco 49ers,360,SOLD,mvbcollections
+Detroit Lions,420,SOLD,mvbcollections
+Tampa Bay Buccaneers,560,SOLD,mvbcollections
+Washington Commanders,266,SOLD,mvbcollections
+Green Bay Packers,390,SOLD,mvbcollections
+Jacksonville Jaguars,390,SOLD,mvbcollections
+Tennessee Titans,440,SOLD,mvbcollections
+Miami Dolphins,480,SOLD,mvbcollections
+Las Vegas Raiders,520,SOLD,mvbcollections
+Philadelphia Eagles,485,SOLD,jay2141
+Seattle Seahawks,500,SOLD,jay2141
+#44,550,SOLD,miketigs54
+#45,620,SOLD,miketigs54
+#46,280,SOLD,mvbcollections
+#47,240,SOLD,jay2141
+#48,330,SOLD,jay2141
+#49,61,SOLD,mvbcollections
+#50,175,SOLD,mvbcollections
+Atlanta Falcons,88,SOLD,delidad3
+"Carolina Panthers, Indianapolis Colts",44,SOLD,johncec41293
+#53,49,SOLD,mvbcollections
+#54,69,SOLD,mvbcollections
+"Arizona Cardinals, New Orleans Saints, New York Jets",27,SOLD,johncec41293
