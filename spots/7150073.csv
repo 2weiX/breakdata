@@ -1,0 +1,27 @@
+spot,price,state,buyer
+Buffalo Bills,12,SOLD,unpaidbill
+Dallas Cowboys,10,SOLD,unpaidbill
+Cleveland Browns,12,SOLD,unpaidbill
+Arizona Cardinals,13,SOLD,jeffbel24091
+Baltimore Ravens,5,SOLD,michaelknight007
+Los Angeles Chargers,13,SOLD,jeffbel24091
+Las Vegas Raiders,8,SOLD,michaelknight007
+Carolina Panthers,8,SOLD,jeffbel24091
+Denver Broncos,13,SOLD,jeffbel24091
+Houston Texans,1,SOLD,michaelknight007
+San Francisco 49ers,10,SOLD,jeffbel24091
+New Orleans Saints,18,SOLD,jeffbel24091
+Green Bay Packers,19,SOLD,jeffbel24091
+Minnesota Vikings,8,SOLD,hectorof97
+Tampa Bay Buccaneers,15,SOLD,hectorof97
+Miami Dolphins,7,SOLD,mjpinson12
+Detroit Lions,8,SOLD,hectorof97
+Tennessee Titans,9,SOLD,hectorof97
+Philadelphia Eagles,9,SOLD,stefano87
+Kansas City Chiefs,8,SOLD,hectorof97
+New York Jets,9,SOLD,stefano87
+"Cincinnati Bengals, Seattle Seahawks",35,SOLD,jeffbel24091
+"Chicago Bears, Jacksonville Jaguars",42,SOLD,hectorof97
+"Atlanta Falcons, New York Giants",19,SOLD,jeffbel24091
+"Indianapolis Colts, Pittsburgh Steelers, Washington Commanders",38,SOLD,jeffbel24091
+"Los Angeles Rams, New England Patriots",44,SOLD,jeffbel24091
