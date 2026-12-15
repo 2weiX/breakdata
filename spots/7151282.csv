@@ -1,10 +1,10 @@
 spot,price,state,buyer
-⚗️ Cleveland Browns 🧬,25,SOLD,sanguineblade1129
+#1,25,SOLD,sanguineblade1129
 🔬 Chicago Bears ☣️,27,SOLD,brasto12542
 🧬 Los Angeles Rams 💥,29,SOLD,sanguineblade1129
 🧪 Arizona Cardinals 🔬,28,SOLD,frenchiemydawg
 🧫 Minnesota Vikings 🔮,34,SOLD,johnwyatt
-⚛️ New England Patriots ☢️,32,SOLD,johnwyatt
+#6,32,SOLD,johnwyatt
 #7,44,SOLD,johnwyatt
 🧫 Dallas Cowboys 🔥,50,SOLD,sal_breaks
 🔮 New York Jets 🦠,51,SOLD,brasto12542
@@ -12,4 +12,26 @@ spot,price,state,buyer
 #11,42,SOLD,brasto12542
 #12,67,SOLD,johnwyatt
 ⚡ New York Giants 🧠,85,SOLD,johnwyatt
-🔥 Houston Texans ☢️,49,SOLD,johnwyatt
+#14,49,SOLD,johnwyatt
+☢️ Cincinnati Bengals 🧪,78,SOLD,johnwyatt
+💉 Kansas City Chiefs 🧬,47,SOLD,sanguineblade1129
+#17,41,SOLD,sanguineblade1129
+☣️ Green Bay Packers ⚡,41,SOLD,johnwyatt
+☢️ Pittsburgh Steelers 🔬,32,SOLD,alecburke23
+⚛️ Denver Broncos 🧲,26,SOLD,brasto12542
+⚛️ New England Patriots ☢️,57,SOLD,sanguineblade1129
+#22,46,SOLD,brasto12542
+#23,80,SOLD,johnwyatt
+#24,28,SOLD,johnwyatt
+"💥 Detroit Lions 🔮, 🦠 Tennessee Titans ⚛️",32,SOLD,johnwyatt
+#26,22,SOLD,johnwyatt
+☣️ San Francisco 49ers ⚗️,44,SOLD,brasto12542
+"🦠 Jacksonville Jaguars 💉, 🧠 Tampa Bay Buccaneers ⚡",42,SOLD,sanguineblade1129
+🧪 Las Vegas Raiders ⚡,41,SOLD,sanguineblade1129
+"🔮 Buffalo Bills ⚛️, 🔬 Los Angeles Chargers ⚛️",35,SOLD,brasto12542
+💥 Philadelphia Eagles 🧪,44,SOLD,richpau96437
+"⚡ Baltimore Ravens 🧫, ⚗️ Miami Dolphins 🧲",50,SOLD,richpau96437
+"🧲 New Orleans Saints ☣️, 🧑‍🔬 MISC 🧪",27,SOLD,huxsy
+"🔥 Houston Texans ☢️, 🧠 Indianapolis Colts 🦠",15,SOLD,randyr6689
+"🧲 Carolina Panthers 💥, ⚗️ Cleveland Browns 🧬",21,SOLD,mwalsh24
+"🧬 Atlanta Falcons ⚗️, 💉 Washington Commanders 🔥",30,SOLD,brasto12542
