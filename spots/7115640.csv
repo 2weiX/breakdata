@@ -1,23 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,20,OPEN,
+Arizona Cardinals,15,OPEN,
 Buffalo Bills,10,SOLD,kevinada99422
 Chicago Bears,15,SOLD,rice87
-Denver Broncos,20,OPEN,
+Denver Broncos,15,OPEN,
 Detroit Lions,15,SOLD,rice87
 Green Bay Packers,15,SOLD,smidus
-Las Vegas Raiders,15,OPEN,
-Los Angeles Rams,15,OPEN,
-Minnesota Vikings,15,OPEN,
-New England Patriots,15,OPEN,
+Las Vegas Raiders,10,OPEN,
+Los Angeles Rams,10,OPEN,
+Minnesota Vikings,10,SOLD,kingstonstu47547
+New England Patriots,10,OPEN,
 New York Giants,10,OPEN,
 Seattle Seahawks,4,SOLD,blueprintvintage
-Georgia Bulldogs,25,OPEN,
-Michigan Wolverines,25,OPEN,
-Ohio State Buckeyes,35,OPEN,
-Oregon Ducks,30,OPEN,
+Georgia Bulldogs,20,OPEN,
+Michigan Wolverines,20,OPEN,
+Ohio State Buckeyes,30,OPEN,
+Oregon Ducks,25,OPEN,
 Texas Longhorns,15,SOLD,blueprintvintage
-USC Trojans,20,OPEN,
-Big 10,35,OPEN,
+USC Trojans,15,OPEN,
+Big 10,30,OPEN,
 SEC,44,SOLD,jw25721
 Dallas Cowboys,28,SOLD,dandjcollectiblesok
 Miami Dolphins,8,SOLD,bmason_breaks_and_memorabilia
@@ -29,6 +29,6 @@ Kansas City Chiefs,7,SOLD,howardmcg
 San Francisco 49ers,10,SOLD,howardmcg
 Washington Commanders,8,SOLD,howardmcg
 "Colts, Texans, Titans, Jaguars",25,OPEN,
-"Steelers, Ravens, Bengals, Browns",30,OPEN,
+"Steelers, Ravens, Bengals, Browns",25,OPEN,
 "Chargers, Jets, Eagles",20,OPEN,
 "Falcons, Panthers, Saints",16,SOLD,blueprintvintage

@@ -1,0 +1,38 @@
+spot,price,state,buyer
+#1,185,SOLD,masonriver
+Cleveland Browns,199,SOLD,masonriver
+Pittsburgh Steelers,215,SOLD,karim1995
+#4,200,SOLD,masonriver
+#5,1,OPEN,
+Los Angeles Rams,205,SOLD,case_or_skunk
+#7,221,SOLD,masonriver
+Buffalo Bills,223,SOLD,masonriver
+Denver Broncos,230,SOLD,cardynastyy
+Baltimore Ravens,238,SOLD,cardynastyy
+#11,257,SOLD,case_or_skunk
+#12,237,SOLD,cardynastyy
+Detroit Lions,220,SOLD,case_or_skunk
+#14,205,SOLD,case_or_skunk
+#15,215,SOLD,chaseingdisneymagic
+Washington Commanders,235,SOLD,chaseingdisneymagic
+Minnesota Vikings,240,SOLD,johnny_the_greek
+Los Angeles Chargers,235,SOLD,chasingmonsters
+Kansas City Chiefs,255,SOLD,chasingmonsters
+New England Patriots,250,SOLD,johnny_the_greek
+New Orleans Saints,232,SOLD,chaseingdisneymagic
+Philadelphia Eagles,216,SOLD,chasingmonsters
+MISC,220,SOLD,chasingmonsters
+Green Bay Packers,250,SOLD,chasingmonsters
+Seattle Seahawks,210,SOLD,chasingmonsters
+New York Giants,215,SOLD,chasingmonsters
+#27,215,SOLD,chasingmonsters
+Houston Texans,215,SOLD,chasingmonsters
+#29,230,SOLD,chasingmonsters
+Cincinnati Bengals,230,SOLD,chasingmonsters
+#31,245,SOLD,chasingmonsters
+Tampa Bay Buccaneers,240,SOLD,chasingmonsters
+Chicago Bears,240,SOLD,chasingmonsters
+Tennessee Titans,210,SOLD,chasingmonsters
+Arizona Cardinals,235,SOLD,chaseingdisneymagic
+#36,215,SOLD,chasingmonsters
+#37,1,OPEN,

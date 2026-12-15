@@ -2,7 +2,6 @@ spot,price,state,buyer
 Aaron Philo,6,SOLD,sicwyatt
 Alonza Barnett III,2,SOLD,sicwyatt
 Anthony Colandrea,2,SOLD,sicwyatt
-Anthony Edwards,25,OPEN,
 Arch Manning,110,SOLD,psyhunter
 Arvell Reese,25,OPEN,
 Bear Bachmeier,50,OPEN,
@@ -16,7 +15,7 @@ Bryce Young,11,SOLD,sicwyatt
 CJ Carr,100,OPEN,
 Cade Klubnik,35,OPEN,
 Caleb Williams,70,SOLD,samanthasabrina
-Cam Coleman,50,OPEN,
+Cam Coleman,45,OPEN,
 Cam Ward,10,SOLD,psyhunter
 Cameron Dickey,25,OPEN,
 Carnell Tate,39,SOLD,kamiro92
@@ -27,7 +26,7 @@ Chris Brazzell II,25,OPEN,
 Cutter Boley,25,OPEN,
 Dak Prescott,14,SOLD,anywhofaq_808
 Dante Moore,25,OPEN,
-Darian Mensah,40,OPEN,
+Darian Mensah,35,OPEN,
 David Bailey,25,OPEN,
 De'Von Achane,6,SOLD,sicwyatt
 De'Zhaun Stribling,10,SOLD,scottnel48718
@@ -51,17 +50,14 @@ Jaden Craig,25,OPEN,
 Jared Curtis,25,OPEN,
 Jaron-Keawe Sagapolutele,60,OPEN,
 Jaxon Smith-Njigba,25,SOLD,psyhunter
-Jaxson Dart,65,OPEN,
 Jayden Daniels,25,OPEN,
 Jayden Maiava,40,OPEN,
 Jeremiyah Love,85,OPEN,
 Jerome Myles,25,OPEN,
 Joe Burrow,70,OPEN,
 Joe Montana,25,OPEN,
-Jordyn Tyson,60,OPEN,
 Josh Allen,100,OPEN,
-Josh Hoover,30,OPEN,
-Justin Jefferson,40,OPEN,
+Josh Hoover,25,OPEN,
 Kamario Taylor,30,OPEN,
 Kenny Minchey,30,OPEN,
 Kevin Durant,25,OPEN,
@@ -83,7 +79,6 @@ Omar Cooper Jr.,25,OPEN,
 Parker Livingstone,25,OPEN,
 Patrick Mahomes II,70,SOLD,kamiro92
 Paul Skenes,25,OPEN,
-Puka Nacua,25,OPEN,
 Sonny Styles,25,OPEN,
 T.J. Moore,25,OPEN,
 Tom Brady,85,OPEN,
@@ -164,7 +159,7 @@ Cooper Barkate / Jake Merklinger / Sauce Gardner / Dillon Gabriel,14,OPEN,
 Courtland Sutton / Jake Golday / Shedeur Sanders / Derrick Harmon,14,OPEN,
 D'Angelo Ponds / Jai'Den Thomas / Tae Meadows / Deone Walker,14,OPEN,
 DJ Vonnahme / Jaden Barnes / Tre Spivey / Denzel Burke,14,OPEN,
-Dani Dennis-Sutton / Jack Endries / Yamir Knight / Darren Waller,14,OPEN,
+Dani Dennis-Sutton / Jack Endries / Yamir Knight / Darren Waller,14,SOLD,kwood2123
 Daniel Hill Jr. / Ja'Kyrian Turner / Barry Sanders / Darien Porter,14,SOLD,firstgenfebs
 Daniel Kaelin / J'Koby Williams / Dan Marino / Dameon Pierce,14,OPEN,
 Danny Scudero / Isiah Canion / Eli Manning / DJ Giddens,14,OPEN,
@@ -172,7 +167,7 @@ Davante Adams / Isaiah Bond / Emmitt Smith / Cooper Rush,14,OPEN,
 DeJuan Williams / Hollywood Smothers / J.J. McCarthy / Cobee Bryant,14,OPEN,
 Deion Burks / Harold Perkins Jr. / Joe Anoa'I / Chris Marshall,14,OPEN,
 Demon June / Graceson Littleton / Ray Lewis / Chris Barnes,6,SOLD,firstgenfebs
-Demond Claiborne / Gio Lopez / Adam Thielen / Chimere Dike,14,OPEN,
+Demond Claiborne / Gio Lopez / Adam Thielen / Chimere Dike,14,SOLD,finalwhistlefinds
 Dillon Thieneman / George Pickens / Ahmed Hassanein / Carlos Hernandez,14,OPEN,
 Donte Lee Jr. / George Kittle / Alec Pierce / Cameron Williams,14,OPEN,
 Drake London / Gavin Freeman / Allen Lazard / Calen Bullock,14,OPEN,
@@ -199,3 +194,5 @@ Caleb Lomu / Jayshon Platt / Jamari Johnson / Isiah Pacheco,7,SOLD,whatcolorisyo
 Dallen Bentley / Jacob Rodriguez / Vicari Swain / DeMarvion Overshown,16,SOLD,christianmar77353
 KC Concepcion,25,SOLD,miket0024
 Antwan Raymond / Kyri Shoels / Zahir Mathis / Lawayne McCoy / Kyle Pitts,4,SOLD,thecollector818
+"Anthony Edwards, Jordan Tyson, Puka Nacua",85,SOLD,ethanmoa72690
+Jaxson Dart/ Justin Jefferson,85,SOLD,ethanmoa72690

@@ -1,10 +1,10 @@
 spot,price,state,buyer
 Arizona Cardinals,120,SOLD,hayesy27
 Buffalo Bills,80,SOLD,seppy67
-Chicago Bears,100,OPEN,
+Chicago Bears,70,SOLD,siimaa
 Cleveland Browns,55,SOLD,seppy67
 Denver Broncos,50,SOLD,luckylocky
-Kansas City Chiefs,110,OPEN,
+Kansas City Chiefs,70,SOLD,siimaa
 Las Vegas Raiders,155,SOLD,hayesy27
 Los Angeles Rams,65,SOLD,luckylocky
 New England Patriots,100,SOLD,hayesy27
@@ -12,4 +12,4 @@ New Orleans Saints,32,SOLD,electricpooha
 New York Giants,45,SOLD,julzdeg67
 New York Jets,25,SOLD,stormypicks
 Seattle Seahawks,48,SOLD,bryzza26
-Tampa Bay Buccaneers,90,OPEN,
+Tampa Bay Buccaneers,53,SOLD,electricpooha
