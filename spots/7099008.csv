@@ -1,13 +1,15 @@
 spot,price,state,buyer
 "A Others: Adam Schobel, Alessio Milivojevic, Alonza Barnett III, Amare Thomas, Amari Odom",12,OPEN,
 "Alabama: Cederian Morgan, Bryce Young, Daniel Hill Jr., Ezavier Crowell, Kevin Riley, Lotzeir Brooks, Yhonzae Pierre, Saban Field at Bryant-Denny Stadium",20,SOLD,va_wildman
-"Arizona State: Cutter Boley, Omarion Miller, Raiden Vines-Bright, Mascot Card",9,OPEN,
+"Arizona State: Cutter Boley, Omarion Miller, Raiden Vines-Bright, Mascot Card",9,SOLD,kz420
 "Arkansas: KJ Jackson, Sutton Smith, Antwann Hill Jr., Chris Marshall",6,SOLD,masonnich03
 "B Others: Baylor Hayes, Benjamin Brahmer, Bill Davis, Brad Jackson, Brandon Tullis, Brett Eskildsen, Broc Lowry, Bryson Donelson, Bryson Washington",19,OPEN,
 "Baylor: Gavin Freeman, Robert Griffin III, Caden Knighten, Mascot Card",6,SOLD,va_wildman
 "Boise State: Sire Gaines, Juelz Goff, Dylan Riley",9,SOLD,va_wildman
 "BYU: Bear Bachmeier, Tiger Bachmeier, Steve Young",72,OPEN,
 "C Others: Caden High, Carlos Del Rio-Wilson, Cataurus Hicks, Colton Joseph, Cyncir Bowers",9,OPEN,
+"California: Jaron-Keawe Sagapolutele, Chase Hendricks, Adam Mohammed",23,SOLD,andrewslater67
+"D Others: Danny Scudero, DJ Vonnahme, Duane Thomas Jr., Dylan Wade",7,SOLD,marcusbrock
 "E+F+G Others: Eric Winters, Ethan Hapmpton, Fame Ijeboi, Garrett Oakley",7,OPEN,
 "Florida: Aaron Philo, Emmitt Smith, Tim Tebow, Danny Wuerffel, London Montgomery, TJ Abrams, Erin Andrews, Ben Hill Griffin Stadium The Swamp",70,OPEN,
 "Florida State: Lawayne McCoy, Micahi Danzy",53,OPEN,
@@ -26,6 +28,7 @@ Kentucky: Kenny Minchey,12,SOLD,va_wildman
 "Mascot all Others: Iowa State, Stanford, SMU, Syracuse, TCU, Missouri, UNC, Virginia, WKU, WSU",61,OPEN,
 "Miami: Darian Mensah, CharMar Brown, Cam Vaughn, Ray Lewis, Ed Reed, Michael Irvin, Bryce Fitzgerald, Jushua Moore, Cooper Barkate, Vandrevius Jacobs",96,OPEN,
 "Michigan: Tom Brady, Desmond Howard, Charles Woodson, Bryce Underwood, Bryson Kuzdzal, JJ Buchanan, John Henry Daley, Michigan Stadium",96,OPEN,
+"Mississippi State: Fluff Bothwell, Kamario Taylor",48,SOLD,andrewslater67
 "Missouri: Jamal Roberts, Brett Norfleet, Caleb Goodie",14,OPEN,
 "N+P+Q: Nick Minicucci, Que'Sean Brown",6,SOLD,va_wildman
 "Nebraska: Anthony Colandrea, Mike Rozier, Daniel Kaelin, Kwazi Gilmer, Mascot Card",37,SOLD,cindymike1968
@@ -44,16 +47,13 @@ Kentucky: Kenny Minchey,12,SOLD,va_wildman
 "Tennessee: Braylon Staley, Peyton Manning, Ethan Davis, Javin Gordon, Neyland Stadium ",26,OPEN,
 "Texas A&M: Johnny Manziel, Marcel Reed, Ashton Bethe-Roman, Jamarion Morrow, Jerome Myles, Kyle Field (Stadium)",25,OPEN,
 "Texas: Arch Manning, Cam Coleman, Ricky Williams, Vince Young, Earl Campbell, Emmett Mosley V, Graceson Littleton, Hollywood Smothers, Ryan Niblett, James Simon",131,OPEN,
-"Texas Tech: Will Hammond, Donte Lee Jr., Cameron Dickey, J'Koby Williams, Terrance Carter Jr, Mascot Card",19,OPEN,
+"Texas Tech: Will Hammond, Donte Lee Jr., Cameron Dickey, J'Koby Williams, Terrance Carter Jr, Mascot Card",15,SOLD,serialranger
+"UCLA: Mikey Matthews, Dylan Lee, Wayne Knight, Mascot Card",7,SOLD,ripperjones36
 "USC: Terrell Anderson, Jayden Maiava, Caleb Williams, Waymond Jordan, Marcus Allen, King Miller, Matt Leinart",49,OPEN,
 "Utah: Kyri Shoels, Braden Pegan, Byrd Ficklin, Mascot Card",9,SOLD,cola_bombsquad
+Vanderbilt Jared Curtis,17,SOLD,andrewslater67
 "Wake Forest: Gio Lopez, Carlos Hernandez, Ty Clark III, Mascot Card",35,OPEN,
 "Washington: Dezmen Roebuck, Demond Williams Jr., Elijah Brown, Jayden Limar",12,SOLD,cola_bombsquad
 "West Virginia (Tavon Austin Auto, Cam Cook Auto, Scotty Fox, Jr.)",39,OPEN,
 Firebaugh High School (Josh Allen),17,SOLD,jessricmai
 "Stadium All Others: Jordan-Hare Stadium (Auburn), Beaver Stadium (Penn State)",28,OPEN,
-"California: Jaron-Keawe Sagapolutele, Chase Hendricks, Adam Mohammed",23,SOLD,andrewslater67
-"Mississippi State: Fluff Bothwell, Kamario Taylor",48,SOLD,andrewslater67
-Vanderbilt Jared Curtis,17,SOLD,andrewslater67
-"UCLA: Mikey Matthews, Dylan Lee, Wayne Knight, Mascot Card",7,SOLD,ripperjones36
-"D Others: Danny Scudero, DJ Vonnahme, Duane Thomas Jr., Dylan Wade",7,SOLD,marcusbrock

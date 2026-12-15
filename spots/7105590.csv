@@ -1,43 +1,36 @@
 spot,price,state,buyer
-Arizona Cardinals Arizona + Tulsa,,OPEN,
-Atlanta Falcons LSU + Virginia,,OPEN,
-Baltimore Ravens Auburn + Southern Miss,,OPEN,
-Buffalo Bills Wisconsin + UCF,,OPEN,
-Carolina Panthers Mississippi State + Wake Forest,,OPEN,
-Chicago Bears Boise State + Northwestern,,OPEN,
-Cincinnati Bengals West Virginia + Marshall,,OPEN,
-Cleveland Browns Indiana + Virginia Tech,,OPEN,
-Dallas Cowboys Western Kentucky + NC State,,OPEN,
-Denver Broncos South Carolina + Wyoming,,OPEN,
-Detroit Lions Texas A&M + Houston,,OPEN,
-Green Bay Packers Kentucky + Minnesota,,OPEN,
-Texas + Montana State + High School / Unlisted,,OPEN,
-USC + Nebraska + Kansas State,,OPEN,
-Oregon+ Florida + UCLA,,OPEN,
-Ole Miss + Rutgers,,OPEN,
-Oklahoma State+ UNLV + Jackson State,,OPEN,
-Ohio State + Tennessee + Georgia Tech,,OPEN,
-Notre Dame+ Kansas,,OPEN,
-Michigan + Purdue + UConn,,OPEN,
-Miami + Duke + North Carolina,,OPEN,
-California + Stanford + Boston College,,OPEN,
-Houston Texans Penn State + Georgia,,OPEN,
-Indianapolis Colts Missouri + Fresno State,,OPEN,
-Jacksonville Jaguars + Oklahoma + New Mexico,,OPEN,
-Kansas City Chiefs+ Iowa + Maryland,,OPEN,
-Las Vegas Raiders+  Delaware,,OPEN,
-Los Angeles Chargers+ Vanderbilt + Clemson,,OPEN,
-Los Angeles Rams + San Diego State,,OPEN,
-Miami Dolphins + BYU + Louisville,,OPEN,
-Minnesota Vikings + Iowa State + Akron,,OPEN,
-New England Patriots + Baylor + Arkansas,,OPEN,
-New Orleans Saints+ Colorado + Louisiana,,OPEN,
-New York Giants + Syracuse + Charlotte,,OPEN,
-New York Jets + Arizona State + Illinois,,OPEN,
-Philadelphia Eagles + Alabama + Washington State,,OPEN,
-Pittsburgh Steelers + Texas Tech,,OPEN,
-San Francisco 49ers + SMU + Utah,,OPEN,
-Seattle Seahawks + Washington + TCU + Pittsburgh,,OPEN,
-Tampa Bay Buccaneers + Florida Atlantic + Texas State,,OPEN,
-Tennessee Titans + Florida State,,OPEN,
-Washington Commanders  + Cincinnati + Michigan State + Western Michigan,,OPEN,
+Ohio State + Tennessee + Georgia Tech,3,SOLD,biglou_trades
+Oklahoma State+ UNLV + Jackson State,1,SOLD,biglou_trades
+Los Angeles Rams + San Diego State,3,SOLD,biglou_trades
+Washington Commanders  + Cincinnati + Michigan State + Western Michigan,3,SOLD,biglou_trades
+Chicago Bears Boise State + Northwestern,2,SOLD,biglou_trades
+Miami + Duke + North Carolina,2,SOLD,biglou_trades
+Las Vegas Raiders+  Delaware,1,SOLD,jackc175433
+Texas + Montana State + High School / Unlisted,1,SOLD,balls91
+Houston Texans Penn State + Georgia,3,SOLD,squirtle34
+Buffalo Bills Wisconsin + UCF,3,SOLD,balls91
+Jacksonville Jaguars + Oklahoma + New Mexico,4,SOLD,breakndadstv
+Green Bay Packers Kentucky + Minnesota,4,SOLD,breakndadstv
+California + Stanford + Boston College,3,SOLD,squirtle34
+Baltimore Ravens Auburn + Southern Miss,4,SOLD,coymil90
+Dallas Cowboys Western Kentucky + NC State,4,SOLD,looneybincnc
+New York Jets + Arizona State + Illinois,3,SOLD,coymil90
+Minnesota Vikings + Iowa State + Akron,3,SOLD,jfkradio
+Cincinnati Bengals West Virginia + Marshall,3,SOLD,coymil90
+"Ole Miss + Rutgers, Philadelphia Eagles + Alabama + Washington State",8,SOLD,coymil90
+"Atlanta Falcons LSU + Virginia, Kansas City Chiefs+ Iowa + Maryland",8,SOLD,coymil90
+Seattle Seahawks + Washington + TCU + Pittsburgh,6,SOLD,coymil90
+New York Giants + Syracuse + Charlotte,6,SOLD,squirtle34
+Miami Dolphins + BYU + Louisville,6,SOLD,squirtle34
+"Detroit Lions Texas A&M + Houston, Notre Dame+ Kansas",8,SOLD,jfkradio
+Tennessee Titans + Florida State,4,SOLD,coymil90
+New England Patriots + Baylor + Arkansas,5,SOLD,squirtle34
+USC + Nebraska + Kansas State,3,SOLD,coymil90
+Cleveland Browns Indiana + Virginia Tech,4,SOLD,coymil90
+Arizona Cardinals Arizona + Tulsa,4,SOLD,shecov
+Denver Broncos South Carolina + Wyoming,4,SOLD,shecov
+Michigan + Purdue + UConn,3,SOLD,shecov
+"Carolina Panthers Mississippi State + Wake Forest, Oregon+ Florida + UCLA",11,SOLD,mncardguy
+"Indianapolis Colts Missouri + Fresno State, San Francisco 49ers + SMU + Utah",10,SOLD,mncardguy
+"Pittsburgh Steelers + Texas Tech, Tampa Bay Buccaneers + Florida Atlantic + Texas State",5,SOLD,shecov
+"Los Angeles Chargers+ Vanderbilt + Clemson, New Orleans Saints+ Colorado + Louisiana",6,SOLD,shecov

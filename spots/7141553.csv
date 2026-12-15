@@ -1,7 +1,7 @@
 spot,price,state,buyer
 #1,30,SOLD,davinrom208
 X 2,33,SOLD,dylantho18848
-Jacksonville Jaguars,34,SOLD,mandybreaks
+#3,34,SOLD,mandybreaks
 Seattle Seahawks,33,SOLD,mandybreaks
 #5,33,SOLD,mandybreaks
 Philadelphia Eagles,35,SOLD,cousinzcardz
@@ -9,6 +9,41 @@ Denver Broncos,39,SOLD,stony512
 #8,42,SOLD,stony512
 Green Bay Packers,38,SOLD,cousinzcardz
 San Francisco 49ers,36,SOLD,dylantho18848
-New England Patriots,37,SOLD,theunit77
+Detroit Lions,37,SOLD,theunit77
 Kansas City Chiefs,37,SOLD,theunit77
-Los Angeles Chargers,38,SOLD,theunit77
+#13,38,SOLD,theunit77
+Atlanta Falcons,38,SOLD,jmjohnson15
+X 3,37,SOLD,cousinzcardz
+#16,39,SOLD,wsucoug55
+Chicago Bears,37,SOLD,wsucoug55
+New York Giants,37,SOLD,okimotojp
+Baltimore Ravens,37,SOLD,mandybreaks
+#20,40,SOLD,okimotojp
+New England Patriots,23,SOLD,mandybreaks
+Arizona Cardinals,39,SOLD,theunit77
+#23,38,SOLD,jmjohnson15
+Washington Commanders,42,SOLD,okimotojp
+Cleveland Browns,46,SOLD,ericnic50991
+#26,45,SOLD,theunit77
+#27,32,SOLD,jmjohnson15
+X 1,32,SOLD,theunit77
+Pittsburgh Steelers,38,SOLD,okimotojp
+Tampa Bay Buccaneers,36,SOLD,theunit77
+Cincinnati Bengals,36,SOLD,jmjohnson15
+New York Jets,42,SOLD,tilter21
+#33,38,SOLD,theunit77
+Indianapolis Colts,21,SOLD,ericnic50991
+Las Vegas Raiders,24,SOLD,jesgar29487
+Los Angeles Chargers,16,SOLD,wsucoug55
+New Orleans Saints,16,SOLD,wsucoug55
+Los Angeles Rams,16,SOLD,wsucoug55
+Dallas Cowboys,20,SOLD,wsucoug55
+MISC,17,SOLD,dylantho18848
+Buffalo Bills,20,SOLD,stony512
+#42,26,SOLD,wsucoug55
+Houston Texans,24,SOLD,stony512
+Minnesota Vikings,27,SOLD,jesgar29487
+Jacksonville Jaguars,25,SOLD,stony512
+Miami Dolphins,1,SOLD,mandybreaks
+Tennessee Titans,8,SOLD,tmains3
+Carolina Panthers,10,SOLD,mandybreaks

@@ -1,9 +1,4 @@
 spot,price,state,buyer
-Carolina Panthers,20,SOLD,chrismoo39767
-Detroit Lions,28,SOLD,justinmor32467
-Los Angeles Rams,60,SOLD,2sonscards
-Pittsburgh Steelers,60,SOLD,chrismoo39767
-San Francisco 49ers,60,SOLD,chadbec
 Arizona Cardinals,60,OPEN,
 Atlanta Falcons,20,OPEN,
 Baltimore Ravens,30,OPEN,
@@ -13,6 +8,7 @@ Cincinnati Bengals,55,OPEN,
 Cleveland Browns,40,OPEN,
 Dallas Cowboys,40,OPEN,
 Denver Broncos,45,OPEN,
+#11,40,SOLD,justinmor32467
 Green Bay Packers,30,OPEN,
 Houston Texans,20,OPEN,
 Indianapolis Colts,30,OPEN,
@@ -20,6 +16,7 @@ Jacksonville Jaguars,45,OPEN,
 Kansas City Chiefs,75,OPEN,
 Las Vegas Raiders,100,OPEN,
 Los Angeles Chargers,20,OPEN,
+#19,80,SOLD,2sonscards
 Miami Dolphins,30,OPEN,
 Minnesota Vikings,45,OPEN,
 New England Patriots,65,OPEN,
@@ -27,7 +24,13 @@ New Orleans Saints,65,OPEN,
 New York Giants,50,OPEN,
 New York Jets,30,OPEN,
 Philadelphia Eagles,40,OPEN,
+#28,70,SOLD,chadbec
 Seattle Seahawks,40,OPEN,
 Tampa Bay Buccaneers,45,OPEN,
 Tennessee Titans,65,OPEN,
 Washington Commanders,40,OPEN,
+Pittsburgh Steelers,60,OPEN,
+Carolina Panthers,30,OPEN,
+Detroit Lions,40,OPEN,
+Los Angeles Rams,80,OPEN,
+San Francisco 49ers,70,OPEN,

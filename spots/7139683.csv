@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Tennessee Titans,1,SOLD,hubs
+Houston Texans,6,SOLD,candlepin420
+Los Angeles Chargers,5,SOLD,hubs
+Philadelphia Eagles,3,SOLD,kevb29959
+Kansas City Chiefs,5,SOLD,kevb29959
+Jacksonville Jaguars,5,SOLD,hubs
+Cincinnati Bengals,3,SOLD,candlepin420
+Minnesota Vikings,6,SOLD,kevb29959
+New York Giants,4,SOLD,candlepin420
+Atlanta Falcons,3,SOLD,kevb29959
+Las Vegas Raiders,5,SOLD,kevb29959
+Detroit Lions,4,SOLD,jjdaman0220
+Chicago Bears,4,SOLD,candlepin420
+Green Bay Packers,4,SOLD,kevb29959
+Miami Dolphins,3,SOLD,hubs
+Buffalo Bills,2,SOLD,hubs
+New Orleans Saints,4,SOLD,kevb29959
+New England Patriots,5,SOLD,kevb29959
+Seattle Seahawks,6,SOLD,jeremyabel208
+New York Jets,6,SOLD,kevb29959
+Tampa Bay Buccaneers,7,SOLD,williamyet
+Arizona Cardinals,6,SOLD,jeremyabel208
+Washington Commanders,6,SOLD,jeremyabel208
+Carolina Panthers,7,SOLD,kevb29959
+Los Angeles Rams,6,SOLD,williamyet
+#26,7,SOLD,kevb29959
+Baltimore Ravens,7,SOLD,jeremyabel208
+Cleveland Browns,9,SOLD,fancynancy111999
+Dallas Cowboys,5,SOLD,hubs
+San Francisco 49ers,6,SOLD,jeremyabel208
+Indianapolis Colts,1,SOLD,steiny89
+Denver Broncos,3,SOLD,steiny89
+Pittsburgh Steelers,4,SOLD,hubs
