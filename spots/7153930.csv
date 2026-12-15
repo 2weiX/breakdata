@@ -1,0 +1,40 @@
+spot,price,state,buyer
+#1,5,SOLD,hontzy_42
+Dallas Cowboys,5,SOLD,hontzy_42
+Kansas City Chiefs,5,SOLD,c_b_13
+#4,5,SOLD,c_b_13
+Los Angeles Rams,10,SOLD,c_b_13
+Baltimore Ravens,5,SOLD,mcnasty516
+New York Jets,6,SOLD,hontzy_42
+Buffalo Bills,7,SOLD,hontzy_42
+Tampa Bay Buccaneers,16,SOLD,hontzy_42
+#10,6,SOLD,michaeljn1423
+#11,12,SOLD,ajacollect
+Jacksonville Jaguars,11,SOLD,michaeljn1423
+Chicago Bears,7,SOLD,barkerstv32
+Cincinnati Bengals,14,SOLD,michaeljn1423
+#15,11,SOLD,ajacollect
+Denver Broncos,10,SOLD,ajacollect
+Pittsburgh Steelers,11,SOLD,barkerstv32
+San Francisco 49ers,11,SOLD,ajacollect
+Cleveland Browns,12,SOLD,ajacollect
+Detroit Lions,13,SOLD,hontzy_42
+Tennessee Titans,14,SOLD,hontzy_42
+Carolina Panthers,15,SOLD,hontzy_42
+Arizona Cardinals,16,SOLD,chiefhill
+New England Patriots,18,SOLD,hontzy_42
+Indianapolis Colts,18,SOLD,hontzy_42
+New Orleans Saints,21,SOLD,barkerstv32
+Miami Dolphins,19,SOLD,hontzy_42
+Philadelphia Eagles,18,SOLD,ajacollect
+HOLIDAY MEGA,20,SOLD,hontzy_42
+Atlanta Falcons,16,SOLD,barkerstv32
+New York Giants,15,SOLD,ajacollect
+Seattle Seahawks,15,SOLD,chiefhill
+Los Angeles Chargers,20,SOLD,ajacollect
+Washington Commanders,19,SOLD,ajacollect
+Houston Texans,17,SOLD,ajacollect
+Minnesota Vikings,22,SOLD,chiefhill
+Las Vegas Raiders,25,SOLD,ajacollect
+HOLIDAY MEGA,21,SOLD,ajacollect
+Green Bay Packers,1,SOLD,mcnasty516

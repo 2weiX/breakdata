@@ -1,0 +1,30 @@
+spot,price,state,buyer
+New York Giants,6,SOLD,wool43015
+Buffalo Bills,5,SOLD,wool43015
+New England Patriots,8,SOLD,ajacollect
+Detroit Lions,11,SOLD,ajacollect
+Denver Broncos,10,SOLD,benniepue
+Atlanta Falcons,9,SOLD,wool43015
+Houston Texans,11,SOLD,tyler3456
+Pittsburgh Steelers,8,SOLD,wool43015
+Kansas City Chiefs,8,SOLD,firechicken81
+Chicago Bears,8,SOLD,firechicken81
+SELECT BLASTER,11,SOLD,benniepue
+SELECT BLASTER,9,SOLD,benniepue
+#13,11,SOLD,tyler3456
+Carolina Panthers,8,SOLD,benniepue
+Green Bay Packers,10,SOLD,benniepue
+Minnesota Vikings,9,SOLD,benniepue
+New Orleans Saints,8,SOLD,benniepue
+Los Angeles Chargers,9,SOLD,tyler3456
+Cleveland Browns,8,SOLD,benniepue
+New York Jets,10,SOLD,hontzy_42
+Jacksonville Jaguars,7,SOLD,firechicken81
+Indianapolis Colts,8,SOLD,benniepue
+Baltimore Ravens,11,SOLD,benniepue
+Arizona Cardinals,11,SOLD,benniepue
+Dallas Cowboys,11,SOLD,wool43015
+Cincinnati Bengals,10,SOLD,benniepue
+Philadelphia Eagles,10,SOLD,wool43015
+Seattle Seahawks,13,SOLD,hontzy_42
+#29,1,OPEN,

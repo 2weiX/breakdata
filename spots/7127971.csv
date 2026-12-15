@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,14,OPEN,
-Atlanta Falcons,5,OPEN,
-Baltimore Ravens,8,OPEN,
-Buffalo Bills,9,OPEN,
-Carolina Panthers,6,OPEN,
-Cincinnati Bengals,8,OPEN,
-Cleveland Browns,8,OPEN,
-Dallas Cowboys,7,OPEN,
-Denver Broncos,7,OPEN,
-Detroit Lions,8,OPEN,
-Green Bay Packers,6,OPEN,
-Houston Texans,5,OPEN,
-Indianapolis Colts,5,OPEN,
-Jacksonville Jaguars,6,OPEN,
-Kansas City Chiefs,12,OPEN,
-Las Vegas Raiders,18,OPEN,
-Los Angeles Chargers,6,OPEN,
-Los Angeles Rams,12,OPEN,
-Miami Dolphins,6,OPEN,
-Minnesota Vikings,6,OPEN,
-New England Patriots,10,OPEN,
-New Orleans Saints,8,OPEN,
-New York Giants,12,OPEN,
-New York Jets,9,OPEN,
-Philadelphia Eagles,8,OPEN,
-Pittsburgh Steelers,8,OPEN,
-San Francisco 49ers,8,OPEN,
-Seattle Seahawks,8,OPEN,
-Tampa Bay Buccaneers,6,OPEN,
-Tennessee Titans,12,OPEN,
-Washington Commanders,8,OPEN,
+Arizona Cardinals,10,SOLD,jz_1984
+Atlanta Falcons,4,SOLD,mattiahr
+Baltimore Ravens,1,SOLD,mattiahr
+Buffalo Bills,9,SOLD,mjjunior90
+Carolina Panthers,4,SOLD,andreasa3183
 Chicago Bears,9,SOLD,bjwormuth
+Cincinnati Bengals,8,SOLD,mhpatrick
+Cleveland Browns,7.2,SOLD,ryanrollins123
+Dallas Cowboys,5,SOLD,manfredschulz3502
+Denver Broncos,5.6,SOLD,haniscz
+Detroit Lions,6.4,SOLD,janrei01690
+Green Bay Packers,5.4,SOLD,haniscz
+Houston Texans,3,SOLD,janrei01690
+Indianapolis Colts,4,SOLD,jz_1984
+Jacksonville Jaguars,5,SOLD,birdymaus
+Kansas City Chiefs,9.6,SOLD,janrei01690
+Las Vegas Raiders,18,SOLD,mjjunior90
+Los Angeles Chargers,5,SOLD,andreasa3183
+Los Angeles Rams,9.6,SOLD,andreasa3183
+Miami Dolphins,5,SOLD,birdymaus
+Minnesota Vikings,5.1,SOLD,adamgarai
+New England Patriots,8,SOLD,jz_1984
+New Orleans Saints,6.4,SOLD,jz_1984
+New York Giants,10,SOLD,js5cards
+New York Jets,8.1,SOLD,andreasroh
+Philadelphia Eagles,6.5,SOLD,mattiahr
+Pittsburgh Steelers,6.8,SOLD,bokeeh
+Seattle Seahawks,7.2,SOLD,andreasroh
+Tampa Bay Buccaneers,5,SOLD,tusmarkus
+Tennessee Titans,9.6,SOLD,jz_1984
+Washington Commanders,3,SOLD,andreasa3183
+SF 49ers,7,SOLD,tusmarkus

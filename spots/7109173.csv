@@ -1,34 +1,50 @@
 spot,price,state,buyer
-Arizona Cardinals/Phoenix Suns/Diamondbacks - HEAT,,OPEN,
-Atlanta Falcons/Hawks/Braves - HEAT,,OPEN,
-Baltimore Ravens/Sacramento Kings/Orioles - HEAT,,OPEN,
-Buffalo Bills/Toronto Raptors/Blue Jays - HEAT,,OPEN,
-Carolina Panthers/Charlotte Hornets - HEAT,,OPEN,
-Chicago Bears/Bulls/Cubs - HEAT,,OPEN,
-Cincinnati Bengals/Reds - HEAT,,OPEN,
-Cleveland Browns/Cavaliers/Guardians - HEAT,,OPEN,
-Dallas Cowboys/Mavericks/Texas Rangers - HEAT,,OPEN,
-Denver Broncos/Nuggets/Colorado Rockies - HEAT,,OPEN,
-Detroit Lions/Pistons/Tigers - HEAT,,OPEN,
-Green Bay Packers/Milwaukee Bucks/Brewers - HEAT,,OPEN,
-Houston Texans/Rockets/Astros - HEAT,,OPEN,
-Indianapolis Colts/Indiana Pacers/Chicago White Sox - HEAT,,OPEN,
-Jacksonville Jaguars/San Diego Padres - HEAT,,OPEN,
-Kansas City Chiefs/Oklahoma City Thunder/Royals - HEAT,,OPEN,
-Las Vegas Raiders/Utah Jazz/Oakland A's  -HEAT,,OPEN,
-Los Angeles Chargers/Clippers/Dodgers - HEAT,,OPEN,
-Los Angeles Rams/Lakers/Angels - HEAT,,OPEN,
-Miami Dolphins/Heat/Marlins - HEAT,,OPEN,
-Minnesota Vikings/Timberwolves/Twins - HEAT,,OPEN,
-New England Patriots/Boston Celtics/Red Sox - HEAT,,OPEN,
-New Orleans Saints/Pelicans - HEAT,,OPEN,
-New York Giants/Knicks/Yankees - HEAT,,OPEN,
-New York Jets/Nets/Mets - HEAT,,OPEN,
-Philadelphia Eagles/76ers/Phillies - HEAT,,OPEN,
-Pittsburgh Steelers/San Antonio Spurs/Pirates - HEAT,,OPEN,
-San Francisco 49ers/Golden State Warriors/Giants - HEAT,,OPEN,
-Seattle Seahawks/Portland Trailblazers/Mariners - HEAT,,OPEN,
-Tampa Bay Buccaneers/Orlando Magic/Rays - HEAT,,OPEN,
-Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals - HEAT,,OPEN,
-Washington Commanders/Wizards/Nationals - HEAT,,OPEN,
-MISC - HEAT,,OPEN,
+Buffalo Bills/Toronto Raptors/Blue Jays - HEAT,201,SOLD,bmsgoats
+Cleveland Browns/Cavaliers/Guardians - HEAT,225,SOLD,derekt90
+MISC - HEAT,232,SOLD,credit_card_declined
+Denver Broncos/Nuggets/Colorado Rockies - HEAT,235,SOLD,spyc21
+Los Angeles Rams/Lakers/Angels - HEAT,245,SOLD,val2799
+#6,240,SOLD,derekt90
+#7,206,SOLD,credit_card_declined
+Detroit Lions/Pistons/Tigers - HEAT,231,SOLD,derekt90
+San Francisco 49ers/Golden State Warriors/Giants - HEAT,225,SOLD,credit_card_declined
+#10,230,SOLD,mikebww13
+#11,260,SOLD,derekt90
+#12,263,SOLD,spyc21
+Kansas City Chiefs/Oklahoma City Thunder/Royals - HEAT,254,SOLD,spyc21
+Minnesota Vikings/Timberwolves/Twins - HEAT,225,SOLD,spyc21
+Cincinnati Bengals/Reds - HEAT,242,SOLD,mikebww13
+#16,250,SOLD,karim1995
+#17,254,SOLD,mikebww13
+New England Patriots/Boston Celtics/Red Sox - HEAT,271,SOLD,karim1995
+Baltimore Ravens/Sacramento Kings/Orioles - HEAT,185,SOLD,mikebww13
+#20,200,SOLD,mikebww13
+Pittsburgh Steelers/San Antonio Spurs/Pirates - HEAT,210,SOLD,mikebww13
+Houston Texans/Rockets/Astros - HEAT,209,SOLD,credit_card_declined
+#23,206,SOLD,credit_card_declined
+Green Bay Packers/Milwaukee Bucks/Brewers - HEAT,176,SOLD,bmsgoats
+#25,190,SOLD,rpadron15
+#26,185,SOLD,rpadron15
+Chicago Bears/Bulls/Cubs - HEAT,215,SOLD,jkirish1
+#28,180,SOLD,jkirish1
+New York Giants/Knicks/Yankees - HEAT,200,SOLD,jkirish1
+#30,209,SOLD,jkirish1
+#31,160,SOLD,credit_card_declined
+#32,170,SOLD,credit_card_declined
+#33,145,SOLD,rpadron15
+Philadelphia Eagles/76ers/Phillies - HEAT,157,SOLD,rpadron15
+Indianapolis Colts/Indiana Pacers/Chicago White Sox - HEAT,152,SOLD,509mytime
+Dallas Cowboys/Mavericks/Texas Rangers - HEAT,160,SOLD,509mytime
+Los Angeles Chargers/Clippers/Dodgers - HEAT,130,SOLD,donnelly845
+Tampa Bay Buccaneers/Orlando Magic/Rays - HEAT,37,SOLD,willzcardzz
+Carolina Panthers/Charlotte Hornets - HEAT,18,SOLD,domcot87
+Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals - HEAT,23,SOLD,doubledcollectables
+Las Vegas Raiders/Utah Jazz/Oakland A's  -HEAT,25,SOLD,doubledcollectables
+New York Jets/Nets/Mets - HEAT,24,SOLD,manningd8
+Arizona Cardinals/Phoenix Suns/Diamondbacks - HEAT,34,SOLD,smalltownballerz
+Washington Commanders/Wizards/Nationals - HEAT,40,SOLD,mattman07783
+New Orleans Saints/Pelicans - HEAT,40,SOLD,doubledcollectables
+Miami Dolphins/Heat/Marlins - HEAT,40,SOLD,derekt90
+Atlanta Falcons/Hawks/Braves - HEAT,43,SOLD,manningd8
+Jacksonville Jaguars/San Diego Padres - HEAT,53,SOLD,derekt90
+Seattle Seahawks/Portland Trailblazers/Mariners - HEAT,47,SOLD,doubledcollectables
