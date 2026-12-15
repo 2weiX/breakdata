@@ -1,38 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
+Seattle Seahawks,165,SOLD,spyc21
+New England Patriots,170,SOLD,undisclosedinformation
+T,175,SOLD,undisclosedinformation
+Kansas City Chiefs,156,SOLD,undisclosedinformation
+T,174,SOLD,undisclosedinformation
+Atlanta Falcons,181,SOLD,jaxpav
+T,180,SOLD,undisclosedinformation
+Chicago Bears,179,SOLD,undisclosedinformation
+Pittsburgh Steelers,180,SOLD,undisclosedinformation
+Los Angeles Rams,180,SOLD,undisclosedinformation
+T,145,SOLD,spyc21
+Los Angeles Chargers,165,SOLD,spyc21
+DOWNTOWN,156,SOLD,spyc21
+Carolina Panthers,125,SOLD,scootdodoubleg
+DOWNTOWN,125,SOLD,scootdodoubleg
+T,65,SOLD,bglenn1522
+Dallas Cowboys,135,SOLD,scootdodoubleg
+Cincinnati Bengals,135,SOLD,mitchcman
+Cleveland Browns,121,SOLD,bglenn1522
+New York Giants,120,SOLD,scootdodoubleg
+New York Jets,130,SOLD,mitchcman
+T,105,SOLD,4boyscards
+Minnesota Vikings,120,SOLD,4boyscards
+T,125,SOLD,dupbrent
+T,125,SOLD,dupbrent
+DOWNTOWN,132,SOLD,dupbrent
+T,109,SOLD,dupbrent
+Green Bay Packers,105,SOLD,mitchcman
+DOWNTOWN,93,SOLD,dupbrent
+Buffalo Bills,60,SOLD,dupbrent
+San Francisco 49ers,53,SOLD,dupbrent
+T,42,SOLD,jaxpav
+MISC,42,SOLD,jaxpav
+Las Vegas Raiders,27,SOLD,jaxpav
+Philadelphia Eagles,35,SOLD,jaxpav
+Tampa Bay Buccaneers,30,SOLD,jaxpav
+Detroit Lions,30,SOLD,mitchcman
+Denver Broncos,27,SOLD,capo8300
+New Orleans Saints,25,SOLD,capo8300
+Miami Dolphins,19,SOLD,capo8300
+Washington Commanders,23,SOLD,capo8300
+Jacksonville Jaguars,21,SOLD,capo8300
+Baltimore Ravens,22,SOLD,ryguy50
+Tennessee Titans,18,SOLD,mitchcman
+Indianapolis Colts,18,SOLD,mitchcman
+Houston Texans,18,SOLD,mitchcman
+Arizona Cardinals,21,SOLD,ceravolocards

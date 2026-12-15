@@ -1,19 +1,17 @@
 spot,price,state,buyer
 Arizona Cardinals,50,OPEN,
-Atlanta Falcons,15,OPEN,
+"Atlanta Falcons, Panthers, Jags",25,SOLD,louis1128
 Baltimore Ravens,15,OPEN,
 Buffalo Bills,30,SOLD,amcrosby85
-Carolina Panthers,15,OPEN,
-Chicago Bears,30,OPEN,
-Cincinnati Bengals,25,OPEN,
+Chicago Bears,24,SOLD,browtine
+Cincinnati Bengals,20,SOLD,klkcollectibles
 Cleveland Browns,13,SOLD,207cardz
 Dallas Cowboys,20,OPEN,
 Denver Broncos,15,SOLD,saucedo3700
-Detroit Lions,15,OPEN,
+Detroit Lions,11,SOLD,jamjam77835
 Green Bay Packers,15,OPEN,
 Houston Texans,7,SOLD,kamiro92
 Indianapolis Colts,5,SOLD,saucedo3700
-Jacksonville Jaguars,15,OPEN,
 Kansas City Chiefs,24,SOLD,browtine
 Las Vegas Raiders,130,OPEN,
 Los Angeles Chargers,1,SOLD,207cardz
@@ -30,21 +28,21 @@ San Francisco 49ers,25,OPEN,
 Seattle Seahawks,20,OPEN,
 Tampa Bay Buccaneers,25,OPEN,
 Tennessee Titans,75,OPEN,
-Washington Commanders,15,OPEN,
+Washington Commanders,12,SOLD,frozenbird72
 Alabama,12,SOLD,saucedo3700
 Arizona State,3,SOLD,kamiro92
 Auburn,1,SOLD,kamiro92
 BYU,25,OPEN,
 California,40,OPEN,
-Cincinnati,10,OPEN,
+Cincinnati,1,SOLD,swahili_samuria
 Florida,10,OPEN,
 Georgia,12,SOLD,207cardz
 Indiana,30,OPEN,
-Miami,35,OPEN,
+Miami,28,SOLD,louis1128
 Michigan,25,OPEN,
 Mississippi State,20,SOLD,henrymuddybut
 Notre Dame,60,SOLD,andrewlis
-Ohio State,15,OPEN,
+Ohio State,10,SOLD,lisawag04509
 Oklahoma State,40,OPEN,
 Ole Miss,20,OPEN,
 South Carolina,25,OPEN,
@@ -52,8 +50,7 @@ Texas,65,SOLD,browtine
 Texas A&M,25,OPEN,
 USC,25,OPEN,
 Washington,25,OPEN,
-All Other ACC,25,OPEN,
-All Other Big 12,25,OPEN,
+All Other ACC (15 TEAMS) and ALL Other SEC,45,SOLD,andrewlis
+All Other Big 12 (12 TEAMS),25,OPEN,
 All Other Big Ten,30,SOLD,andrewlis
-All Other SEC,30,OPEN,
-All Other Colleges,25,OPEN,
+All Other Colleges (18 TEAMS),25,OPEN,

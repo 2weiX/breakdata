@@ -1,53 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-BYU,,OPEN,
-CALIFORNIA,,OPEN,
-INDIANA,,OPEN,
-MIAMIU,,OPEN,
-MICHIGAN,,OPEN,
-MISSISSIPPI STATE,,OPEN,
-NOTRE DAME,,OPEN,
-OKLAHOMA STATE,,OPEN,
-SOUTH CAROLINA,,OPEN,
-TEXAS,,OPEN,
-USC,,OPEN,
-WASHINGTON,,OPEN,
-KENTUCKY,,OPEN,
-CINCINATTI,,OPEN,
-VANDERBILT,,OPEN,
-OHIO STATE + LSU,,OPEN,
-OKLAHOMA,,OPEN,
-GEORGIA + ALABAMA,,OPEN,
-OLE MISS + OREGON,,OPEN,
-TEXAS A&M + TEXAS TECH,,OPEN,
+USC,5,SOLD,rewskeee23
+Detroit Lions,3,SOLD,cdlizz
+Kansas City Chiefs,4,SOLD,cdlizz
+TEXAS A&M + TEXAS TECH,3,SOLD,rewskeee23
+OKLAHOMA,3,SOLD,rewskeee23
+Philadelphia Eagles,3,SOLD,rewskeee23
+Seattle Seahawks,4,SOLD,cdlizz
+Denver Broncos,4,SOLD,cdlizz
+MISSISSIPPI STATE,3,SOLD,rewskeee23
+Miami Dolphins,3,SOLD,rewskeee23
+"Carolina Panthers, Dallas Cowboys",8,SOLD,trajar93577
+"BYU, MIAMIU",9,SOLD,rewskeee23
+Washington Commanders,3,SOLD,rewskeee23
+New York Giants,4,SOLD,trajar93577
+CINCINATTI,4,SOLD,ercmerc1
+MICHIGAN,4,SOLD,ercmerc1
+Baltimore Ravens,4,SOLD,ercmerc1
+Indianapolis Colts,4,SOLD,chasenesa2014
+Cleveland Browns,5,SOLD,harmon08312002
+OHIO STATE + LSU,6,SOLD,bizisbiz
+New Orleans Saints,10,SOLD,harmon08312002
+Buffalo Bills,6,SOLD,harmon08312002
+Tennessee Titans,7,SOLD,harmon08312002
+WASHINGTON,6,SOLD,harmon08312002
+Los Angeles Rams,6,SOLD,jkc713
+Los Angeles Chargers,1,SOLD,harmon08312002
+Tradeback,9,SOLD,bizisbiz
+INDIANA,8,SOLD,harmon08312002
+Chicago Bears,7,SOLD,bizisbiz
+"New York Jets, SOUTH CAROLINA",27,SOLD,harmon08312002
+"Arizona Cardinals, New England Patriots",24,SOLD,harmon08312002
+#32,1,SOLD,bizisbiz

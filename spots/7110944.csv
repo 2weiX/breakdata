@@ -1,11 +1,13 @@
 spot,price,state,buyer
 Arizona Cardinals,20,SOLD,lambastersportscards
 Atlanta Falcons,10,OPEN,
-Baltimore Ravens,16,OPEN,
+Baltimore Ravens,13,SOLD,916card_daddy
 Buffalo Bills,18,OPEN,
 Carolina Panthers,16,SOLD,jollygreenaverageheight
-Chicago Bears,18,OPEN,
+Chicago Bears,16,SOLD,916card_daddy
 Cincinnati Bengals,19,OPEN,
+Cleveland Browns,13,SOLD,jimmypopscardshack
+Dallas Cowboys,19.8,SOLD,mstonilynn
 Denver Broncos,21,OPEN,
 Detroit Lions,14,SOLD,lambright84
 Houston Texans,8,OPEN,
@@ -15,7 +17,7 @@ Kansas City Chiefs,23.4,SOLD,squeals
 Los Angeles Chargers,13,OPEN,
 Los Angeles Rams,20,OPEN,
 Miami Dolphins,18,SOLD,bigkevsportscards
-Minnesota Vikings,13,OPEN,
+Minnesota Vikings,11,SOLD,916card_daddy
 New England Patriots,19,OPEN,
 New Orleans Saints,16,OPEN,
 New York Giants,22,OPEN,
@@ -24,7 +26,7 @@ Philadelphia Eagles,16,OPEN,
 Pittsburgh Steelers,24,OPEN,
 San Francisco 49ers,19,OPEN,
 Seattle Seahawks,15,OPEN,
-Tampa Bay Buccaneers,15,OPEN,
+Tampa Bay Buccaneers,13,SOLD,916card_daddy
 Tennessee Titans,19,OPEN,
 Washington Commanders,16,OPEN,
 SEC,59,SOLD,delawareknifeguy
@@ -32,5 +34,3 @@ Big 10,49,SOLD,delawareknifeguy
 ACC and Raiders,79,SOLD,jollygreenaverageheight
 Big 12,29,SOLD,silverslugercards
 Other Colleges/Independents,29,SOLD,silverslugercards
-Cleveland Browns,13,SOLD,jimmypopscardshack
-Dallas Cowboys,19.8,SOLD,mstonilynn

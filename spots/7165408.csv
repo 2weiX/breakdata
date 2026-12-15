@@ -1,34 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Dallas Cowboys,181,SOLD,ileftwilsonontheisland
+Baltimore Ravens,185,SOLD,lukeyports
+Cleveland Browns,224,SOLD,lukeyports
+New England Patriots,201,SOLD,ileftwilsonontheisland
+#5,235,SOLD,farheezy
+New York Giants,200,SOLD,colinper91286
+Philadelphia Eagles,206,SOLD,colinper91286
+#8,241,SOLD,colinper91286
+MISC,236,SOLD,ileftwilsonontheisland
+Green Bay Packers,211,SOLD,chrisbol18022
+Chicago Bears,271,SOLD,ileftwilsonontheisland
+Pittsburgh Steelers,280,SOLD,ileftwilsonontheisland
+Los Angeles Chargers,230,SOLD,lutherburden
+Los Angeles Rams,269,SOLD,ileftwilsonontheisland
+Arizona Cardinals,270,SOLD,ileftwilsonontheisland
+Atlanta Falcons,250,SOLD,lutherburden
+Carolina Panthers,161,SOLD,lutherburden
+Kansas City Chiefs,210,SOLD,lutherburden
+#19,236,SOLD,lutherburden
+Miami Dolphins,165,SOLD,ileftwilsonontheisland
+New Orleans Saints,175,SOLD,eyelaser
+Detroit Lions,192,SOLD,chrisbol18022
+San Francisco 49ers,231,SOLD,farheezy
+Tampa Bay Buccaneers,211,SOLD,lukeyports
+#25,170,SOLD,farheezy
+Seattle Seahawks,123,SOLD,lukeyports
+#27,100,SOLD,ileftwilsonontheisland
+New York Jets,110,SOLD,lukeyports
+Denver Broncos,121,SOLD,bnel555
+Cincinnati Bengals,123,SOLD,bigpete7676
+Minnesota Vikings,91,SOLD,bnel555
+Buffalo Bills,92,SOLD,chrisbol18022
+Washington Commanders,26,SOLD,schreiad
+Tennessee Titans,8,SOLD,schreiad
+Las Vegas Raiders,26,SOLD,buzzy_sports
+Jacksonville Jaguars,26,SOLD,unclericosbreaksandsingles
+"Houston Texans, Indianapolis Colts",34,SOLD,unclericosbreaksandsingles

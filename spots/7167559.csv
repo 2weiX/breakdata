@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,65,SOLD,pumpdup
+#2,68,SOLD,pumpdup
+Green Bay Packers,68,SOLD,princeali2501
+Buffalo Bills,71,SOLD,princeali2501
+Philadelphia Eagles,71,SOLD,sirnicholasthegreat
+New York Giants,74,SOLD,sirnicholasthegreat
+MISC,71,SOLD,princeali2501
+#8,72,SOLD,sirnicholasthegreat
+Los Angeles Rams,74,SOLD,6capper
+#10,74,SOLD,bleachersbleachedazzhole
+Baltimore Ravens,70,SOLD,pumpdup
+Los Angeles Chargers,73,SOLD,princeali2501
+Dallas Cowboys,70,SOLD,pumpdup
+Houston Texans,88,SOLD,cryptoclips213
+Cincinnati Bengals,73,SOLD,cryptoclips213
+Pittsburgh Steelers,100,SOLD,cryptoclips213
+#17,63,SOLD,princeali2501
+San Francisco 49ers,71,SOLD,fthatwheel
+#19,81,SOLD,princeali2501
+Detroit Lions,53,SOLD,fthatwheel
+Denver Broncos,59,SOLD,fthatwheel
+Kansas City Chiefs,53,SOLD,princeali2501
+#23,78,SOLD,fthatwheel
+#24,74,SOLD,fthatwheel
+Chicago Bears,70,SOLD,fthatwheel
+Minnesota Vikings,69,SOLD,fthatwheel
+#27,64,SOLD,fthatwheel
+#28,58,SOLD,princeali2501
+New Orleans Saints,3,SOLD,pumpdup
+#30,42,SOLD,princeali2501
+Las Vegas Raiders,44,SOLD,fthatwheel
+Jacksonville Jaguars,25,SOLD,pumpdup
+Indianapolis Colts,34,SOLD,pumpdup
+Miami Dolphins,32,SOLD,dinodan12
+New York Jets,37,SOLD,dinodan12
+Cleveland Browns,37,SOLD,6capper
+Carolina Panthers,32,SOLD,fthatwheel
+Atlanta Falcons,37,SOLD,fthatwheel
+Arizona Cardinals,32,SOLD,6capper
+#40,1,OPEN,

@@ -1,34 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+T,380,SOLD,cromags
+T,0,SOLD,muleyfreak
+Kansas City Chiefs,432,SOLD,cromags
+Buffalo Bills,412,SOLD,briesh81437
+T,395,SOLD,muleyfreak
+Los Angeles Chargers,540,SOLD,muleyfreak
+Indianapolis Colts,505,SOLD,karim1995
+San Francisco 49ers,525,SOLD,karim1995
+Pittsburgh Steelers,475,SOLD,briesh81437
+T,490,SOLD,girardcards
+T,515,SOLD,girardcards
+Minnesota Vikings,490,SOLD,muleyfreak
+T,490,SOLD,briesh81437
+T,480,SOLD,girardcards
+Cleveland Browns,430,SOLD,girardcards
+New York Jets,365,SOLD,briesh81437
+T,238,SOLD,girardcards
+T,208,SOLD,girardcards
+Carolina Panthers,440,SOLD,muleyfreak
+Los Angeles Rams,210,SOLD,girardcards
+T,331,SOLD,bailey_breaks
+T,175,SOLD,bailey_breaks
+Green Bay Packers,340,SOLD,bailey_breaks
+Arizona Cardinals,285,SOLD,bailey_breaks
+Chicago Bears,311,SOLD,bailey_breaks
+Cincinnati Bengals,252,SOLD,huschr74313
+T,290,SOLD,huschr74313
+T,325,SOLD,huschr74313
+T,345,SOLD,huschr74313
+#30,1,OPEN,

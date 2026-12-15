@@ -1,21 +1,18 @@
 spot,price,state,buyer
-Alabama   | (CREST),99,OPEN,
 Arizona State   | (CREST / KAHUNA),48.3,SOLD,bleezy11
 Arkansas   | (CREST),29,SOLD,bgscd
-Auburn,44,OPEN,
+Auburn,25,SOLD,retnuhllah
 BYU   | (KAHUNA / CREST) ,185,SOLD,czcr_sports_cards
 Baylor,15,SOLD,taylor2693
 California   | (KAHUNA / CREST),112,SOLD,cb2_calibayjakey
 Cincinnati   | (CREST),11,SOLD,nakona52
-Clemson   | (CREST),49,OPEN,
 Colorado ,15,SOLD,hobottnews
 Delaware   | (KAHUNA),29,SOLD,ju1ior
 Florida   | (KAHUNA / CREST),55,SOLD,beej_15
 Florida State ,15,SOLD,johnnymo70
 Georgia   | (CREST),76,SOLD,rickyken
 Houston ,8,SOLD,hobottnews
-Illinois,39,OPEN,
-Indiana   | (KAHUNA / CREST),179,OPEN,
+Indiana   | (KAHUNA / CREST),129,SOLD,joshuahow62062
 Iowa State   | (KAHUNA),22,SOLD,cbenson1
 Kansas   | (KAHUNA / CREST),29,SOLD,itsmikey123abc
 Kansas State,25,SOLD,rsop11
@@ -23,10 +20,9 @@ Kentucky   | (KAHUNA / CREST),65,SOLD,mxpjoke8
 Louisiana,15.2,SOLD,tuckfreyer
 LSU   | (CREST),47.2,SOLD,tuckfreyer
 Miami   | (KAHUNA / CREST),297,SOLD,bricktamland415
-Michigan   | (CREST),149,OPEN,
 Michigan State   | (KAHUNA / CREST),25,SOLD,johnnymo70
 *****RUST*** - Mississippi State   | (KAHUNA / CREST),229,SOLD,rustid
-Missouri,49,OPEN,
+Missouri,25,SOLD,rustid
 Nebraska   | (KAHUNA / CREST),59,SOLD,trentonmcg41220
 **BEEJ*** - Texas A&M | North Carolina,95,SOLD,beej_15
 Notre Dame   | (KAHUNA / CREST),300,SOLD,mxpjoke8
@@ -43,17 +39,15 @@ SMU,15,SOLD,taylor2693
 South Carolina,69,SOLD,nakona52
 Stanford,35,SOLD,ghostcollectz
 Syracuse,20.3,SOLD,bceagle515
-TCU   | (CREST / KAHUNA),39,OPEN,
+TCU   | (CREST / KAHUNA),22,SOLD,retnuhllah
 Tennessee / Isidore Newman School   | (CREST),89.1,SOLD,rickyken
-Texas   | (KAHUNA / CREST),349,OPEN,
+Texas   | (KAHUNA / CREST),295,SOLD,adambur84868
 Texas State   | (KAHUNA),29,SOLD,ranga_rips
-Texas Tech,89,OPEN,
+Texas Tech,65,SOLD,bol_bat_city
 UCF,15,SOLD,itsmikey123abc
 UCLA,15,SOLD,taylor2693
 UConn,10,SOLD,rustid
-USC   | (KAHUNA / CREST),149,OPEN,
 Utah   | (KAHUNA),48,SOLD,dennisl4601
-Vanderbilt   | (KAHUNA / CREST),99,OPEN,
 Virginia | Mascot Only,9,SOLD,slkwilly23
 Wake Forest,85,SOLD,mxpjoke8
 Washington   | (KAHUNA / CREST),72,SOLD,ghostcollectz
@@ -62,7 +56,8 @@ Western Kentucky,11,SOLD,mxpjoke8
 West Virginia ,15,SOLD,jonpeay
 Wisconsin   | (KAHUNA),29,SOLD,207cardz
 Wyoming / Firebaugh High School,69,SOLD,ranga_rips
-ACC COMBO : Boston College | Duke| Louisville | NC State ,39,OPEN,
+ACC COMBO : Boston College | Duke| Louisville | NC State ,20,SOLD,kritessportscards
 Big Ten COMBO : Iowa | Maryland | Minnesota | Northwestern ,25,SOLD,iahawkeye76
 Pac-12 COMBO : Boise State | Fresno State | San Diego State ,18,SOLD,dennisl4601
 Other COMBO : Arizona (CREST)| Akron | New Mexico | Tulsa | UNLV | Western Michigan,28,SOLD,ghostcollectz
+*MPHAWK* - Clemson | Illinois,60,SOLD,mphawk

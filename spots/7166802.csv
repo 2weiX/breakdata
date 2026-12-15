@@ -1,9 +1,9 @@
 spot,price,state,buyer
 New York Giants,250,SOLD,rugluigi12
-New Orleans Saints,280,SOLD,kzkardz9
+#2,280,SOLD,kzkardz9
 Buffalo Bills,300,SOLD,kzkardz9
 Denver Broncos,300,SOLD,kzkardz9
-#5,300,SOLD,kzkardz9
+Green Bay Packers,300,SOLD,kzkardz9
 Los Angeles Rams,315,SOLD,kzkardz9
 Chicago Bears,300,SOLD,kzkardz9
 Kansas City Chiefs,305,SOLD,kzkardz9
@@ -15,4 +15,27 @@ Pittsburgh Steelers,275,SOLD,texasfeelion
 #14,285,SOLD,rugluigi12
 #15,285,SOLD,rugluigi12
 San Francisco 49ers,200,SOLD,texasfeelion
-#17,1,OPEN,
+Dallas Cowboys,230,SOLD,texasfeelion
+#18,101,SOLD,theluxevaultco
+New England Patriots,145,SOLD,theluxevaultco
+#20,76,SOLD,frostincards
+Cleveland Browns,121,SOLD,frostincards
+Las Vegas Raiders,122,SOLD,frostincards
+#23,115,SOLD,frostincards
+#24,135,SOLD,frostincards
+Houston Texans,130,SOLD,frostincards
+Carolina Panthers,111,SOLD,frostincards
+MISC,114,SOLD,frostincards
+Baltimore Ravens,112,SOLD,frostincards
+Los Angeles Chargers,102,SOLD,frostincards
+Tennessee Titans,86,SOLD,frostincards
+#31,154,SOLD,kzkardz9
+Detroit Lions,91,SOLD,collectionvault_151
+Philadelphia Eagles,106,SOLD,frostincards
+Tampa Bay Buccaneers,63,SOLD,zzzzhahazzzz
+Washington Commanders,51,SOLD,kzkardz9
+Atlanta Falcons,32,SOLD,collectionvault_151
+Seattle Seahawks,32,SOLD,sucker87
+Miami Dolphins,23,SOLD,kzkardz9
+Jacksonville Jaguars,23,SOLD,kzkardz9
+"Arizona Cardinals, Indianapolis Colts, New Orleans Saints, New York Jets",73,SOLD,kzkardz9

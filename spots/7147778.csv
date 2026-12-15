@@ -1,9 +1,16 @@
 spot,price,state,buyer
-Indianapolis Colts,4,SOLD,adhd_venturz
 Arizona Cardinals,4,SOLD,breakersbankllc
-Kansas City Chiefs,4,SOLD,adhd_venturz
 Detroit Lions,4,SOLD,slowburn6l
-Denver Broncos,4,SOLD,adhd_venturz
 Cincinnati Bengals,4,SOLD,reignydaze
 Jacksonville Jaguars,4,SOLD,1justme
-#8,1,OPEN,
+Philadelphia Eagles,4,SOLD,tatershed
+Carolina Panthers,4,SOLD,tatershed
+Chicago Bears,4,SOLD,tatershed
+"Minnesota Vikings, San Francisco 49ers, Tampa Bay Buccaneers",9,SOLD,chtinaz74
+"Denver Broncos, Los Angeles Chargers, Miami Dolphins",8,SOLD,tatershed
+"Los Angeles Rams, New York Giants, Seattle Seahawks",8,SOLD,chtinaz74
+"Kansas City Chiefs, New Orleans Saints, Washington Commanders",8,SOLD,tatershed
+"Atlanta Falcons, Las Vegas Raiders, New England Patriots",8,SOLD,ottersallday
+"Baltimore Ravens, Dallas Cowboys, Houston Texans",8,SOLD,robrobertf
+"Buffalo Bills, New York Jets, Pittsburgh Steelers",8,SOLD,ottersallday
+"Green Bay Packers, Indianapolis Colts, Tennessee Titans",7,SOLD,tatershed

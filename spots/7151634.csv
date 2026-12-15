@@ -2,21 +2,21 @@ spot,price,state,buyer
 Arizona Cardinals,59,OPEN,
 Atlanta Falcons,29,OPEN,
 Baltimore Ravens,45,OPEN,
-Buffalo Bills,59,OPEN,
+Buffalo Bills,44,SOLD,mhpatrick
 Carolina Panthers,35,OPEN,
 Chicago Bears,59,OPEN,
 Cincinnati Bengals,49,SOLD,oliversfarsa
 Cleveland Browns,49,OPEN,
 Dallas Cowboys,55,OPEN,
-Denver Broncos,45,OPEN,
-Detroit Lions,55,OPEN,
-Green Bay Packers,45,OPEN,
+Denver Broncos,36,SOLD,nbaspotcards
+Detroit Lions,32,SOLD,andreasa3183
+Green Bay Packers,35,SOLD,andreasa3183
 Houston Texans,29,OPEN,
-Indianapolis Colts,29,OPEN,
+Indianapolis Colts,19,SOLD,andreasa3183
 Jacksonville Jaguars,25,SOLD,nudla1210
 Kansas City Chiefs,79,SOLD,sontrax82
-Las Vegas Raiders,99,OPEN,
-Los Angeles Chargers,39,OPEN,
+Las Vegas Raiders,79,SOLD,andreasa3183
+Los Angeles Chargers,33.15,SOLD,sontrax82
 Los Angeles Rams,49,SOLD,andreasa3183
 Miami Dolphins,35,OPEN,
 Minnesota Vikings,45,OPEN,
@@ -26,9 +26,9 @@ New York Giants,59,OPEN,
 New York Jets,39,OPEN,
 Philadelphia Eagles,59,OPEN,
 Pittsburgh Steelers,45,OPEN,
-San Francisco 49ers,69,OPEN,
+San Francisco 49ers,49,SOLD,andreasa3183
 Seattle Seahawks,59,SOLD,mjjunior90
-Tampa Bay Buccaneers,45,OPEN,
+Tampa Bay Buccaneers,36,SOLD,andreasa3183
 Tennessee Titans,65,OPEN,
 Washington Commanders,45,OPEN,
 College – ACC,49,OPEN,
