@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,25,SOLD,conant
+Baltimore Ravens,60,SOLD,slimmpickinz
+Buffalo Bills,142,SOLD,king_kooopa
+Carolina Panthers,194,SOLD,fthatwheel
+Chicago Bears,164,SOLD,johnc28
+Cincinnati Bengals,170,SOLD,alexbaseball89
+Cleveland Browns,175,SOLD,hiddengemsports_nj
+Dallas Cowboys,203,SOLD,alexbaseball89
+Denver Broncos,91,SOLD,327cards
+Detroit Lions,175,SOLD,alexbaseball89
+Green Bay Packers,160,SOLD,alexbaseball89
+Houston Texans,34,SOLD,jakewen11979
+Indianapolis Colts,40,SOLD,redformula2k
+Jacksonville Jaguars,26,SOLD,gbang
+Kansas City Chiefs,170,SOLD,gbang
+Las Vegas Raiders,37,SOLD,327cards
+Los Angeles Chargers,99,SOLD,gbang
+Miami Dolphins,36,SOLD,ddeters24
+Minnesota Vikings,141,SOLD,gbang
+New England Patriots,177,SOLD,alexbaseball89
+Philadelphia Eagles,90,SOLD,alexbaseball89
+Pittsburgh Steelers,184,SOLD,alexbaseball89
+San Francisco 49ers,177,SOLD,alexbaseball89
+Seattle Seahawks,246,SOLD,johnc28
+Tampa Bay Buccaneers,49,SOLD,jakewen11979
+Tennessee Titans,32,SOLD,conant
+Washington Commanders,32,SOLD,redformula2k
+MISC,240,SOLD,johnc28
+#1,245,SOLD,one2bob
+#2,220,SOLD,johnc28
+#5,246,SOLD,johnc28
+"Los Angeles Rams, New York Giants",209,SOLD,johnc28
+#10,184,SOLD,johnc28
+#12,187,SOLD,alexbaseball89
+#13,199,SOLD,alexbaseball89
+#14,203,SOLD,johnc28
+#19,160,SOLD,johnc28
+#21,137,SOLD,alexbaseball89
+#22,102,SOLD,hiddengemsports_nj
+"Atlanta Falcons, New Orleans Saints, New York Jets",44,SOLD,conant
