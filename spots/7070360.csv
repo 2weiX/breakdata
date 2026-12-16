@@ -1,33 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Baltimore Ravens,7,SOLD,valtarbob
+Carolina Panthers,8,SOLD,jstew3949
+Cleveland Browns,4,SOLD,kerriejon
+Dallas Cowboys,9,SOLD,andrealan71775
+Green Bay Packers,7,SOLD,clintonste7363
+Houston Texans,5,SOLD,leelov20984
+Indianapolis Colts,4,SOLD,kerriejon
+Jacksonville Jaguars,6,SOLD,howardmcg
+Kansas City Chiefs,4,SOLD,kerriejon
+Las Vegas Raiders,4,SOLD,valtarbob
+Los Angeles Chargers,4,SOLD,howardmcg
+Miami Dolphins,8,SOLD,andrealan71775
+Minnesota Vikings,6,SOLD,valtarbob
+New England Patriots,4,SOLD,jstew3949
+New York Jets,8,SOLD,leelov20984
+Philadelphia Eagles,4,SOLD,jstew3949
+Seattle Seahawks,8,SOLD,jstew3949
+"Cincinnati Bengals, Detroit Lions, New Orleans Saints",15,SOLD,valtarbob
+"Pittsburgh Steelers, San Francisco 49ers, Tampa Bay Buccaneers",19,SOLD,howardmcg
+"Arizona Cardinals, New York Giants, Washington Commanders",15,SOLD,valtarbob
+"Buffalo Bills, Chicago Bears, Los Angeles Rams",15,SOLD,koolaide5
+"Atlanta Falcons, Denver Broncos, Tennessee Titans",15,SOLD,valtarbob

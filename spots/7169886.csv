@@ -1,6 +1,5 @@
 spot,price,state,buyer
 #2,8,OPEN,
-#3,8,OPEN,
 Cleveland Browns,8,SOLD,bokeeh
 #5,8,OPEN,
 Tampa Bay Buccaneers,7,SOLD,carbau79
@@ -12,7 +11,6 @@ Seattle Seahawks,8,SOLD,mightytim84
 Buffalo Bills,8,SOLD,anfraheha
 Los Angeles Chargers,8,SOLD,barabas34
 Arizona Cardinals,8,SOLD,carbau79
-#15,8,OPEN,
 Las Vegas Raiders,8,SOLD,mightytim84
 Kansas City Chiefs,8,SOLD,murmel74
 Miami Dolphins,5,SOLD,bokeeh
@@ -25,9 +23,11 @@ Denver Broncos,8,SOLD,bighoffes80
 #25,8,OPEN,
 Carolina Panthers,8,SOLD,anfraheha
 New York Giants,8,SOLD,carbau79
-#28,8,OPEN,
 Dallas Cowboys,8,SOLD,bighoffes80
 #30,8,OPEN,
 Tennessee Titans,8,SOLD,mightytim84
 Detroit Lions,8,SOLD,anfraheha
 New Orleans Saints,8,SOLD,barabas34
+Houston Texans,8,SOLD,goldcreek_sportcards_by_linne
+New England Patriots,8,SOLD,goldcreek_sportcards_by_linne
+Jacksonville Jaguars,8,SOLD,bighoffes80

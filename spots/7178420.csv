@@ -1,34 +1,51 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,15,SOLD,astrocityrips
+Atlanta Falcons,15,SOLD,stevenhar96590
+Baltimore Ravens,410,SOLD,fizzy_
+Buffalo Bills,475,SOLD,doctor___nick23
+Carolina Panthers,479,SOLD,jbethree_805
+Chicago Bears,600,SOLD,jkirish1
+Cincinnati Bengals,452,SOLD,rohlbleycardbrothers
+Cleveland Browns,469,SOLD,python37
+Dallas Cowboys,558,SOLD,jkirish1
+Denver Broncos,468,SOLD,python37
+Detroit Lions,460,SOLD,python37
+Green Bay Packers,418,SOLD,python37
+Houston Texans,517,SOLD,jbethree_805
+Indianapolis Colts,17,SOLD,blessdd
+Jacksonville Jaguars,30,SOLD,blessdd
+Kansas City Chiefs,600,SOLD,jbethree_805
+Las Vegas Raiders,21,SOLD,blessdd
+Los Angeles Chargers,660,SOLD,jkirish1
+Los Angeles Rams,540,SOLD,jkirish1
+Miami Dolphins,31,SOLD,blessdd
+Minnesota Vikings,530,SOLD,jbethree_805
+New York Giants,400,SOLD,fizzy_
+New York Jets,22,SOLD,astrocityrips
+Philadelphia Eagles,469,SOLD,python37
+Pittsburgh Steelers,470,SOLD,deeezl
+San Francisco 49ers,588,SOLD,jkirish1
+Seattle Seahawks,459,SOLD,shirleyyyy20
+Tampa Bay Buccaneers,161,SOLD,tysonfuj
+Washington Commanders,343,SOLD,deeezl
+MISC,469,SOLD,doctor___nick23
+#1,301,SOLD,jkirish1
+#7,538,SOLD,jkirish1
+#10,460,SOLD,doctor___nick23
+#12,460,SOLD,doctor___nick23
+#15,520,SOLD,doctor___nick23
+#17,570,SOLD,jbethree_805
+#21,474,SOLD,python37
+#22,473,SOLD,python37
+#23,424,SOLD,python37
+#27,430,SOLD,python37
+#28,419,SOLD,python37
+#31,464,SOLD,python37
+#33,454,SOLD,shirleyyyy20
+#35,420,SOLD,fizzy_
+#36,418,SOLD,shirleyyyy20
+#37,445,SOLD,jbethree_805
+#40,235,SOLD,tysonfuj
+#41,245,SOLD,tysonfuj
+#42,302,SOLD,donzyyy
+"New England Patriots, New Orleans Saints, Tennessee Titans",26,SOLD,donzyyy
