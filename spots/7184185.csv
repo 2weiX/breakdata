@@ -1,34 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,35,SOLD,2reckless_
+Atlanta Falcons,18,SOLD,ibeatmywife
+Baltimore Ravens,35,SOLD,area_420
+Buffalo Bills,50,SOLD,area_420
+Carolina Panthers,21,SOLD,danm033080
+Chicago Bears,50,SOLD,area_420
+Cincinnati Bengals,47,SOLD,danm033080
+Cleveland Browns,36,SOLD,steve120722
+Dallas Cowboys,51,SOLD,danm033080
+Denver Broncos,30,SOLD,bglenn1522
+Detroit Lions,33,SOLD,danm033080
+Green Bay Packers,20,SOLD,ibeatmywife
+Houston Texans,40,SOLD,steve120722
+Jacksonville Jaguars,13,SOLD,bglenn1522
+Kansas City Chiefs,48,SOLD,prepper616
+Las Vegas Raiders,16,SOLD,bglenn1522
+Los Angeles Chargers,40,SOLD,steve120722
+Los Angeles Rams,38,SOLD,danm033080
+Minnesota Vikings,36,SOLD,bglenn1522
+New England Patriots,32,SOLD,1of1sports
+New Orleans Saints,19,SOLD,ibeatmywife
+New York Giants,45,SOLD,steve120722
+New York Jets,50,SOLD,area_420
+Philadelphia Eagles,40,SOLD,steve120722
+Pittsburgh Steelers,45,SOLD,danm033080
+San Francisco 49ers,25,SOLD,2reckless_
+Seattle Seahawks,26,SOLD,ibeatmywife
+Tampa Bay Buccaneers,18,SOLD,ibeatmywife
+Tennessee Titans,13,SOLD,steve120722
+Washington Commanders,17,SOLD,ibeatmywife
+MISC,34,SOLD,area_420
+#4,47,SOLD,danm033080
+#15,35,SOLD,alecburke23
+#16,39,SOLD,danm033080
+#19,33,SOLD,area_420
+#20,34,SOLD,area_420
+"Indianapolis Colts, Miami Dolphins",11,SOLD,ibeatmywife

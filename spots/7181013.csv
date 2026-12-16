@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,21,SOLD,steamymotorboat
+Atlanta Falcons,83,SOLD,dstezzi44
+Baltimore Ravens,79,SOLD,steamymotorboat
+Buffalo Bills,130,SOLD,danaticats
+Carolina Panthers,27,SOLD,breakinbacon
+Chicago Bears,81,SOLD,steamymotorboat
+Cincinnati Bengals,135,SOLD,endzonechasers
+Cleveland Browns,145,SOLD,breakinbacon
+Dallas Cowboys,130,SOLD,dupbrent
+Denver Broncos,140,SOLD,ryanhan41096
+Detroit Lions,88,SOLD,jaxpav
+Green Bay Packers,105,SOLD,endzonechasers
+Houston Texans,138,SOLD,endzonechasers
+Indianapolis Colts,12,SOLD,steamymotorboat
+Jacksonville Jaguars,81,SOLD,steamymotorboat
+Kansas City Chiefs,135,SOLD,endzonechasers
+Las Vegas Raiders,21,SOLD,steamymotorboat
+Los Angeles Chargers,5,SOLD,endzonechasers
+Los Angeles Rams,135,SOLD,dupbrent
+Miami Dolphins,11,SOLD,steamymotorboat
+Minnesota Vikings,93,SOLD,danaticats
+New England Patriots,145,SOLD,breakinbacon
+New Orleans Saints,19,SOLD,otoom22
+New York Giants,135,SOLD,dstezzi44
+New York Jets,19,SOLD,breakinbacon
+Philadelphia Eagles,20,SOLD,buzzy_sports
+Pittsburgh Steelers,129,SOLD,ryanhan41096
+San Francisco 49ers,139,SOLD,ryanhan41096
+Seattle Seahawks,130,SOLD,dupbrent
+Tampa Bay Buccaneers,107,SOLD,endzonechasers
+Tennessee Titans,38,SOLD,steamymotorboat
+Washington Commanders,11,SOLD,buzzy_sports
+MISC,79,SOLD,dstezzi44
+T,138,SOLD,breakinbacon
+T,135,SOLD,dupbrent
+T,113,SOLD,endzonechasers
+T,133,SOLD,ryanhan41096
+T,139,SOLD,endzonechasers
+T,3,SOLD,danaticats
+T,80,SOLD,jaxpav
+T,68,SOLD,dstezzi44
+T,78,SOLD,endzonechasers
+T,72,SOLD,dstezzi44
+T,93,SOLD,dstezzi44
