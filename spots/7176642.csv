@@ -2,21 +2,37 @@ spot,price,state,buyer
 Houston Texans,168,SOLD,masoncya
 New York Giants,176,SOLD,masoncya
 Minnesota Vikings,168,SOLD,masoncya
-#4,185,SOLD,joshuayou44782
 #5,175,SOLD,astory306
-#6,190,SOLD,nholland164
 Buffalo Bills,200,SOLD,hard_cards
 New England Patriots,210,SOLD,vip_trey
 Cleveland Browns,195,SOLD,masoncya
 Denver Broncos,190,SOLD,masoncya
-#11,186,SOLD,masoncya
 Cincinnati Bengals,185,SOLD,joshuayou44782
 #13,180,SOLD,masoncya
 Green Bay Packers,176,SOLD,rpadron15
 Detroit Lions,186,SOLD,rpadron15
-#16,205,SOLD,prost
 Dallas Cowboys,215,SOLD,prost
 Kansas City Chiefs,225,SOLD,prost
 #19,196,SOLD,masoncya
 Los Angeles Rams,191,SOLD,ellbeau
-#21,1,OPEN,
+Indianapolis Colts,185,SOLD,joshuayou44782
+Atlanta Falcons,190,SOLD,nholland164
+Pittsburgh Steelers,186,SOLD,masoncya
+Los Angeles Chargers,205,SOLD,prost
+San Francisco 49ers,120,SOLD,rpadron15
+Baltimore Ravens,210,SOLD,rpadron15
+#23,2,SOLD,rpadron15
+MISC,200,SOLD,patoc15119
+Chicago Bears,125,SOLD,patoc15119
+Las Vegas Raiders,175,SOLD,joshuayou44782
+#27,91,SOLD,masoncya
+#28,79,SOLD,astory306
+"Miami Dolphins, Jacksonville Jaguars, New York Jets, New Orleans Saints",6,SOLD,tradeupnsales
+Tennessee Titans,6,SOLD,tradeupnsales
+Seattle Seahawks,17,SOLD,joshuayou44782
+Arizona Cardinals,6,SOLD,tradeupnsales
+Carolina Panthers,6,SOLD,tradeupnsales
+Washington Commanders,20,SOLD,joshuayou44782
+Tampa Bay Buccaneers,37,SOLD,patoc15119
+Philadelphia Eagles,68,SOLD,patoc15119
+#37,600,SOLD,prost

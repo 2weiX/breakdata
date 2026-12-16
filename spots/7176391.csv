@@ -1,31 +1,31 @@
 spot,price,state,buyer
-#1,16.5,OPEN,
-#2,16.5,OPEN,
-#3,16.5,SOLD,daniellebro991505
-#4,16.5,OPEN,
-#5,16.5,OPEN,
-#6,1,SOLD,timothysmi39597
-#7,16.5,SOLD,kostas80
-#8,16.5,SOLD,dustin785
-#9,16.5,SOLD,williamlance77
-#10,16.5,SOLD,dubd56
-#11,39,SOLD,timothysmi39597
-#12,16.5,OPEN,
-#13,16.5,SOLD,kostas80
-#14,16.5,SOLD,dabking510
-#15,16.5,OPEN,
-#16,16.5,OPEN,
-#17,16.5,SOLD,sellout075
-#18,16.5,OPEN,
-#19,16.5,OPEN,
-#20,16.5,SOLD,wiserone
-#21,1,SOLD,timothysmi39597
-#22,16.5,SOLD,slickss
-#23,16.5,SOLD,williamlance77
-#24,16.5,SOLD,slickss
-#25,16.5,OPEN,
-#26,16.5,OPEN,
-#27,16.5,SOLD,wiserone
-#28,16.5,SOLD,wiserone
-#29,16.5,OPEN,
-#30,16.5,SOLD,sellout075
+Indiana Pacers,16,SOLD,drealb
+New York Knicks,13,SOLD,kostas80
+LA Lakers,16.5,SOLD,daniellebro991505
+Atlanta Hawks,11,SOLD,drealb
+Golden State Warriors,13,SOLD,slickss
+San Antonio Spurs,1,SOLD,timothysmi39597
+Sacramento Kings,16.5,SOLD,kostas80
+Chicago Bulls,16.5,SOLD,dustin785
+Milwaukee Bucks,16.5,SOLD,williamlance77
+Houston Rockets,16.5,SOLD,dubd56
+New Orleans Pelicans,39,SOLD,timothysmi39597
+Philadelphia Sixers,13,SOLD,kostas80
+Boston Celtics,16.5,SOLD,kostas80
+Denver Nuggets,16.5,SOLD,dabking510
+Brooklyn Nets,27,SOLD,slickss
+LA Clippers,1,SOLD,slickss
+Miami Heat,16.5,SOLD,sellout075
+Memphis Grizzlies,14,SOLD,wiserone
+Toronto Raptors,13,SOLD,kostas80
+Portland Trail Blazers,16.5,SOLD,wiserone
+Orlando Magic,1,SOLD,timothysmi39597
+Detroit Pistons,16.5,SOLD,slickss
+Oklahoma City Thunder,16.5,SOLD,williamlance77
+Washington Wizards,16.5,SOLD,slickss
+Charlotte Hornets,15,SOLD,daniellebro991505
+Minnesota Timberwolves,17,SOLD,rilow_mcfly
+Dallas Mavericks,16.5,SOLD,wiserone
+Cleveland Cavaliers,16.5,SOLD,wiserone
+Utah Jazz,14,SOLD,slickss
+Phoenix Suns,16.5,SOLD,sellout075

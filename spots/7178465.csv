@@ -3,7 +3,6 @@ spot,price,state,buyer
 New York Giants,1361,SOLD,sam_nubz
 Dallas Cowboys,1420,SOLD,sam_nubz
 Buffalo Bills,1371,SOLD,baseballcardkid28
-#5,1391,SOLD,tstar14
 Tampa Bay Buccaneers,1409,SOLD,tstar14
 Pittsburgh Steelers,1370,SOLD,baseballcardkid28
 Chicago Bears,1440,SOLD,henrymes
@@ -14,7 +13,6 @@ Kansas City Chiefs,1340,SOLD,tstar14
 MISC,1720,SOLD,henrymes
 New England Patriots,1270,SOLD,vicconcordiacards
 #15,1120,SOLD,vicconcordiacards
-#16,1038,SOLD,vicconcordiacards
 Philadelphia Eagles,1161,SOLD,vicconcordiacards
 Washington Commanders,1159,SOLD,vicconcordiacards
 Los Angeles Chargers,1180,SOLD,vicconcordiacards
@@ -28,5 +26,15 @@ Denver Broncos,1000,SOLD,tstar14
 Houston Texans,1079,SOLD,sam_nubz
 San Francisco 49ers,1125,SOLD,vicconcordiacards
 Minnesota Vikings,740,SOLD,sam_nubz
-#30,787,SOLD,tstar14
-#31,787,SOLD,prosperityfund
+Las Vegas Raiders,1391,SOLD,tstar14
+Carolina Panthers,1038,SOLD,vicconcordiacards
+Indianapolis Colts,787,SOLD,tstar14
+Atlanta Falcons,787,SOLD,prosperityfund
+#32,1400,SOLD,sam_nubz
+New Orleans Saints,410,SOLD,tstar14
+New York Jets,521,SOLD,henrymes
+Jacksonville Jaguars,630,SOLD,vicconcordiacards
+Seattle Seahawks,660,SOLD,tstar14
+Los Angeles Rams,690,SOLD,henrymes
+Detroit Lions,105,SOLD,js45515
+"Arizona Cardinals, Miami Dolphins, Tennessee Titans",101,SOLD,js45515

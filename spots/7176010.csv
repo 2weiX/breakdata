@@ -1,30 +1,27 @@
 spot,price,state,buyer
-Arizona Diamondbacks,15,OPEN,
 Atlanta Braves,45,SOLD,williamlance77
 Baltimore Orioles,35,SOLD,foski_cards
 Boston Red Sox,70,SOLD,dustin785
 Chicago Cubs,35,SOLD,sellout075
-Chicago White Sox,70,OPEN,
-Cincinnati Reds,70,OPEN,
-Cleveland Guardians,50,OPEN,
-Colorado Rockies,20,OPEN,
+Chicago White Sox,70,SOLD,drealb
+Cincinnati Reds,55,SOLD,drealb
 Detroit Tigers,50,SOLD,foski_cards
 Houston Astros,20,SOLD,kostas80
-Kansas City Royals,70,OPEN,
-Los Angeles Angels,75,OPEN,
+Kansas City Royals,40,SOLD,kostas80
+Los Angeles Angels,75,SOLD,drealb
 Los Angeles Dodgers,80,SOLD,foski_cards
 Miami Marlins,20,SOLD,kostas80
-Milwaukee Brewers,90,OPEN,
+Milwaukee Brewers,60,SOLD,kostas80
 Minnesota Twins / Mariners,30,SOLD,dustin785
 New York Yankees,75,SOLD,williamlance77
-New York Mets,45,OPEN,
+New York Mets,35,SOLD,drealb
 Athletics,80,SOLD,williamlance77
 Philadelphia Phillies,20,SOLD,dustin785
-Pittsburgh Pirates,75,OPEN,
+Pittsburgh Pirates,75,SOLD,drealb
 San Diego Padres,20,SOLD,jasonwil85228
-San Francisco Giants,35,OPEN,
-St. Louis Cardinals,60,OPEN,
-Tampa Bay Rays,20,OPEN,
+San Francisco Giants,30,SOLD,drealb
+St. Louis Cardinals,50,SOLD,drealb
 Texas Rangers,15,SOLD,jasonwil85228
 Toronto Blue Jays,25,SOLD,jasonwil85228
-Washington Nationals,55,OPEN,
+Washington Nationals,55,SOLD,drealb
+Arizona Diamondbacks / Rays / Rockies,34,SOLD,drealb

@@ -1,34 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,1,SOLD,jakeblizz
+Atlanta Falcons,14,SOLD,jakeblizz
+Baltimore Ravens,37,SOLD,sirnicholasthegreat
+Buffalo Bills,68,SOLD,sirnicholasthegreat
+Carolina Panthers,9,SOLD,druuuu96
+Chicago Bears,34,SOLD,tyb1659
+Cincinnati Bengals,43,SOLD,erich1974
+Cleveland Browns,40,SOLD,justbreak3
+Dallas Cowboys,97,SOLD,erekfen
+Denver Broncos,22,SOLD,sirnicholasthegreat
+Detroit Lions,10,SOLD,erekfen
+Green Bay Packers,41,SOLD,tyb1659
+Houston Texans,11,SOLD,jakeblizz
+Indianapolis Colts,10,SOLD,erich1974
+Jacksonville Jaguars,11,SOLD,erekfen
+Kansas City Chiefs,30,SOLD,erich1974
+Las Vegas Raiders,8,SOLD,druuuu96
+Los Angeles Chargers,39,SOLD,erich1974
+Los Angeles Rams,42,SOLD,tyb1659
+Miami Dolphins,7,SOLD,sunnyrippz
+Minnesota Vikings,39,SOLD,sirnicholasthegreat
+New England Patriots,30,SOLD,user_2813308004
+New Orleans Saints,42,SOLD,natemarcum
+New York Giants,40,SOLD,sirnicholasthegreat
+New York Jets,20,SOLD,erekfen
+Philadelphia Eagles,20,SOLD,erekfen
+Pittsburgh Steelers,34,SOLD,sirnicholasthegreat
+San Francisco 49ers,36,SOLD,natemarcum
+Seattle Seahawks,10,SOLD,sunnyrippz
+Tampa Bay Buccaneers,39,SOLD,erich1974
+Tennessee Titans,17,SOLD,druuuu96
+Washington Commanders,18,SOLD,mitchelcou
+MISC,39,SOLD,erich1974
+#1,37,SOLD,tyb1659
+#5,42,SOLD,tyb1659
+#11,35,SOLD,erich1974
+#13,38,SOLD,erich1974
+#17,47,SOLD,sirnicholasthegreat
+#22,36,SOLD,justbreak3
+#23,30,SOLD,erich1974
+#25,32,SOLD,erich1974
+#26,21,SOLD,sirnicholasthegreat
+#35,10,SOLD,erich1974

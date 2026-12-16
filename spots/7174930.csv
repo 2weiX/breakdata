@@ -1,39 +1,36 @@
 spot,price,state,buyer
 Arizona Cardinals,18,SOLD,seansummers
-Atlanta Falcons,49,OPEN,
-Baltimore Ravens,49,OPEN,
+Atlanta Falcons,36,SOLD,strinity19
+Baltimore Ravens,19,SOLD,mfic69
 Buffalo Bills,99,SOLD,alohabats
 Carolina Panthers,59,SOLD,alohabats
 Chicago Bears,179,SOLD,alohabats
 Cincinnati Bengals & Lions JB,139,SOLD,jbusick
 Cleveland Browns,89,SOLD,jbusick
 Dallas Cowboys,69,SOLD,alohabats
-Denver Broncos,129,OPEN,
-Green Bay Packers,49,OPEN,
-Houston Texans,49,OPEN,
-Indianapolis Colts,49,OPEN,
+Green Bay Packers,49,SOLD,beetskwod
+Houston Texans,35,SOLD,taylorhendricksglazer
+Indianapolis Colts,49,SOLD,alohabats
 Jacksonville Jaguars,99,OPEN,
 Kansas City Chiefs,169,SOLD,spitfire20
 Las Vegas Raiders,199,SOLD,mfic69
-Los Angeles Chargers,59,OPEN,
+Los Angeles Chargers,35,SOLD,spitfire20
 Los Angeles Rams,59,SOLD,spitfire20
-Miami Dolphins,49,OPEN,
-Minnesota Vikings,49,OPEN,
-New England Patriots,149,OPEN,
-New Orleans Saints,69,OPEN,
-New York Giants,149,OPEN,
-New York Jets,49,OPEN,
+Miami Dolphins,20,SOLD,strinity19
+Minnesota Vikings,37,SOLD,shanegra8
+New England Patriots,105,SOLD,taylorhendricksglazer
+New Orleans Saints,49,SOLD,ttribs41
+New York Jets,49,SOLD,alohabats
 Philadelphia Eagles,59,OPEN,
 Pittsburgh Steelers,59,SOLD,captainjeter2
 San Francisco 49ers,69,SOLD,spitfire20
-Seattle Seahawks,69,OPEN,
+Seattle Seahawks,58.65,SOLD,core_lcs
 Tampa Bay Buccaneers,99,SOLD,alohabats
 Tennessee Titans,149,OPEN,
 Washington Commanders,89.1,SOLD,mitch9999
-"COLLEGE: ENTIRE BIG TEN: Michigan, Ohio State, Penn State, Oregon, USC, Washington, Illinois, Indiana, Iowa, Maryland, Michigan State, Minnesota, Nebraska, Northwestern, Purdue, Rutgers, UCLA, and Wisconsin",29,OPEN,
-"COLLEGE: Entire SEC EXCEPT TEXAS (TEXAS SOLD INDVIDUALLY): ALABAMA, ARKANSAS, AUBURN, FLORIDA, GEORGIA, KENTUCKY, LSU, MISSISSIPI STATE, MISSOURI, OKLAHAMA, OLE MISS, SOUTH CAROLINA, TENNESSEE, TEXAS A & M, VANDERBILT",29,OPEN,
-"COLLEGE: ENTIRE BIG TWELVE: Arizona, Baylor, Colorado, Utah, Arizona State, BYU, Cincinnati, Houston, Iowa State, Kansas, Kansas State, Oklahoma State, TCU, Texas Tech, UCF, and West Virginia",29,OPEN,
-"COLLEGE: ENTIRE ACC: Clemson, Florida State, Miami, Stanford, Boston College, California, Duke, Louisville, NC State, Pittsburgh, SMU, Syracuse, UNC, Virginia, and Wake Forest",29,OPEN,
+"COLLEGE: ENTIRE BIG TEN: Michigan, Ohio State, Penn State, Oregon, USC, Washington, Illinois, Indiana, Iowa, Maryland, Michigan State, Minnesota, Nebraska, Northwestern, Purdue, Rutgers, UCLA, and Wisconsin",89,SOLD,alohabats
 TEXAS,19,SOLD,tcs_collective
 "COLLEGE: GROUP OF FIVE AND UCONN AND HIGH SCHOOLS: Akron, Boise State, Delaware, Fresno State, Louisiana (ULL), New Mexico, San Diego State, Texas State, Tulsa, UNLV, Western Kentucky, Western Michigan, Washington State, and Wyoming",3,SOLD,seansummers
 NOTRE DAME,15,SOLD,tcs_collective
+Skwod,210,SOLD,beetskwod
+Pittsburgh Steelers,59,SOLD,taylorhendricksglazer
