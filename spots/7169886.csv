@@ -1,0 +1,33 @@
+spot,price,state,buyer
+#1,8,OPEN,
+#2,8,OPEN,
+#3,8,OPEN,
+Cleveland Browns,8,SOLD,bokeeh
+#5,8,OPEN,
+Tampa Bay Buccaneers,7,SOLD,carbau79
+Minnesota Vikings,8,SOLD,anfraheha
+Washington Commanders,8,SOLD,bighoffes80
+Indianapolis Colts,8,SOLD,carbau79
+Los Angeles Rams,8,SOLD,bokeeh
+Seattle Seahawks,8,SOLD,mightytim84
+Buffalo Bills,8,SOLD,anfraheha
+Los Angeles Chargers,8,SOLD,barabas34
+Arizona Cardinals,8,SOLD,carbau79
+#15,8,OPEN,
+Las Vegas Raiders,8,SOLD,mightytim84
+Kansas City Chiefs,8,SOLD,murmel74
+Miami Dolphins,5,SOLD,bokeeh
+Philadelphia Eagles,8,SOLD,anfraheha
+San Francisco 49ers,8,SOLD,bighoffes80
+Pittsburgh Steelers,8,SOLD,bighoffes80
+Atlanta Falcons,8,SOLD,anfraheha
+Cincinnati Bengals,8,SOLD,barabas34
+Denver Broncos,8,SOLD,bighoffes80
+#25,8,OPEN,
+Carolina Panthers,8,SOLD,anfraheha
+New York Giants,8,SOLD,carbau79
+#28,8,OPEN,
+Dallas Cowboys,8,SOLD,bighoffes80
+#30,8,OPEN,
+Tennessee Titans,8,SOLD,mightytim84
+Detroit Lions,8,SOLD,anfraheha

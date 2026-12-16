@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,15,OPEN,
+Arizona Cardinals,10.5,SOLD,chrislee2026
 Buffalo Bills,10,SOLD,kevinada99422
 Chicago Bears,15,SOLD,rice87
 Dallas Cowboys,28,SOLD,dandjcollectiblesok
@@ -11,8 +11,8 @@ Las Vegas Raiders,10,SOLD,joelamb41
 Los Angeles Rams,10,OPEN,
 Miami Dolphins,8,SOLD,bmason_breaks_and_memorabilia
 Minnesota Vikings,10,SOLD,kingstonstu47547
-New England Patriots,10,OPEN,
-New York Giants,10,OPEN,
+New England Patriots,8,SOLD,joelamb41
+New York Giants,8,SOLD,joelamb41
 San Francisco 49ers,10,SOLD,howardmcg
 Seattle Seahawks,4,SOLD,blueprintvintage
 Tampa Bay Buccaneers,8,SOLD,dandjcollectiblesok
@@ -22,9 +22,9 @@ Michigan Wolverines,20,OPEN,
 Ohio State Buckeyes,30,OPEN,
 Oklahoma Sooners,20,SOLD,dandjcollectiblesok
 Ole Miss Rebels,28,SOLD,johnnyla4627
-Oregon Ducks,25,OPEN,
+Oregon Ducks,17.5,SOLD,chrislee2026
 Texas Longhorns,15,SOLD,blueprintvintage
-USC Trojans,15,OPEN,
+USC Trojans,12,SOLD,sawcards
 ACC,24,SOLD,bmason_breaks_and_memorabilia
 Big 10,30,OPEN,
 SEC,44,SOLD,jw25721

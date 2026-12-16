@@ -1,0 +1,34 @@
+spot,price,state,buyer
+"Bears, Bulls, Cubs",10,SOLD,lowemoney
+"Lions, Pistons, Tigers",6,SOLD,lowemoney
+"Giants, Knicks, Yankees",8,SOLD,lowemoney
+"49ers, Warriors, SFGiants",7,SOLD,mattbone23
+"Buccaneers, Magic, Rays",1,SOLD,mattbone23
+"Bills, Raptors, Blue Jays",1,SOLD,mattbone23
+"Cowboys, Mavericks, Rangers",5,SOLD,mattbone23
+"Browns, Cavs, Guardians",1,SOLD,mattbone23
+"Saints, Pelicans",4,SOLD,baconsamwitch
+"Broncos, Nuggets, Rockies",5,SOLD,mattbone23
+"Colts, Pacers, White Sox",6,SOLD,baconsamwitch
+"Chargers, Clippers, Dodgers",5,SOLD,baconsamwitch
+"Dolphins, Heat, Marlins",6,SOLD,baconsamwitch
+"Falcons, Hawks, Braves",5,SOLD,jchaines2012
+"Patriots, Celtics, Red Sox",7,SOLD,mattbone23
+"Chiefs. Thunder, Royals",6,SOLD,juangar29833
+"Cardinals, Diamondbacks,Suns",4,SOLD,yourmad21
+"Rams, Lakers, Angels",4,SOLD,yourmad21
+"Titans, Grizzlies, STL Cardinals",4,SOLD,johncasperjr
+"Jets, Nets, Mets",6,SOLD,johncasperjr
+"Vikings, Wolves, Twins",8,SOLD,johncasperjr
+#22,7,SOLD,mattbone23
+"Jaguars, Padres",7,SOLD,mattbone23
+"Raiders, Jazz, Athletics",6,SOLD,lowemoney
+"Texans, Rockets, Astros",6,SOLD,melsmi22308
+"Ravens, SAC Kings, Orioles",6,SOLD,melsmi22308
+"Commanders, Wizards, Nationals",7,SOLD,melsmi22308
+"Packers, Bucks, Brewers",7,SOLD,melsmi22308
+"Steelers, Spurs, Pirates",12,SOLD,melsmi22308
+"Eagles, 76ers, Phillies",6,SOLD,melsmi22308
+"Panthers, Hornets",6,SOLD,melsmi22308
+"Seahawks, Trail Blazers, Mariners",8,SOLD,melsmi22308
+"Bengals, Reds",32,SOLD,melsmi22308

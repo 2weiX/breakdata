@@ -1,32 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,19,SOLD,bizisbiz
+Atlanta Falcons,19,SOLD,manbearpigcards
+Baltimore Ravens,4,SOLD,gr8day
+Buffalo Bills,26,SOLD,bizisbiz
+Carolina Panthers,19,SOLD,norcal_kv
+Chicago Bears,19,SOLD,manbearpigcards
+Cincinnati Bengals,19,SOLD,bizisbiz
+Cleveland Browns,19,SOLD,norcal_kv
+Dallas Cowboys,15,SOLD,hibmatt
+Denver Broncos,19,SOLD,hornsfan247
+Detroit Lions,19,SOLD,fregon95610
+Green Bay Packers,19,SOLD,hornsfan247
+Houston Texans,19,SOLD,fregon95610
+Indianapolis Colts,19,SOLD,fregon95610
+Jacksonville Jaguars,19,SOLD,norcal_kv
+Kansas City Chiefs,19,SOLD,pc_nashville
+Los Angeles Chargers,19,SOLD,manbearpigcards
+Los Angeles Rams,19,SOLD,fregon95610
+Miami Dolphins,21,SOLD,pc_nashville
+Minnesota Vikings,19,SOLD,43vr_772
+New England Patriots,19,SOLD,norcal_kv
+New Orleans Saints,19,SOLD,kyle8718
+New York Giants,20,SOLD,manbearpigcards
+New York Jets,19,SOLD,norcal_kv
+Philadelphia Eagles,19,SOLD,manbearpigcards
+Pittsburgh Steelers,45,SOLD,bizisbiz
+San Francisco 49ers,25,SOLD,mikebhockey44
+Seattle Seahawks,19,SOLD,bizisbiz
+Tampa Bay Buccaneers,25,SOLD,pc_nashville
+Tennessee Titans,19,SOLD,bizisbiz
+Washington Commanders,19,SOLD,hornsfan247
+#11,23,SOLD,bizisbiz

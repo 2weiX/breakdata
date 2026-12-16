@@ -1,0 +1,45 @@
+spot,price,state,buyer
+#1,26,SOLD,masonriver
+#2,47,SOLD,masonriver
+Cleveland Browns,47,SOLD,masonriver
+Los Angeles Rams,62,SOLD,masonriver
+Tampa Bay Buccaneers,62,SOLD,bjcardz
+Dallas Cowboys,63,SOLD,masonriver
+Green Bay Packers,59,SOLD,bjcardz
+#8,54,SOLD,huda337
+Denver Broncos,51,SOLD,huda337
+Pittsburgh Steelers,60,SOLD,huda337
+#11,56,SOLD,huda337
+#12,61,SOLD,huda337
+#13,58,SOLD,huda337
+#14,54,SOLD,huda337
+Buffalo Bills,62,SOLD,huda337
+#16,58,SOLD,huda337
+#17,61,SOLD,huda337
+MISC,69,SOLD,pizzafrenchfries
+New England Patriots,75,SOLD,huda337
+#20,73,SOLD,huda337
+Los Angeles Chargers,80,SOLD,huda337
+Cincinnati Bengals,83,SOLD,pizzafrenchfries
+New York Giants,87,SOLD,bigjohn1204
+#24,81,SOLD,csponable
+#25,85,SOLD,bigjohn1204
+Washington Commanders,82,SOLD,csponable
+Minnesota Vikings,84,SOLD,bigjohn1204
+Chicago Bears,81,SOLD,pizzafrenchfries
+#29,72,SOLD,pizzafrenchfries
+#30,70,SOLD,bjcardz
+#31,72,SOLD,pizzafrenchfries
+#32,56,SOLD,dman2525
+San Francisco 49ers,63,SOLD,dman2525
+#34,47,SOLD,pizzafrenchfries
+Detroit Lions,44,SOLD,dman2525
+Jacksonville Jaguars,42,SOLD,csponable
+Kansas City Chiefs,41,SOLD,bigjohn1204
+Atlanta Falcons,22,SOLD,melsmi22308
+New York Jets,1,SOLD,melsmi22308
+Philadelphia Eagles,12,SOLD,melsmi22308
+Baltimore Ravens,8,SOLD,melsmi22308
+"Houston Texans, Indianapolis Colts, Seattle Seahawks",3,SOLD,melsmi22308
+"Carolina Panthers, Las Vegas Raiders, New Orleans Saints",9,SOLD,melsmi22308
+"Arizona Cardinals, Miami Dolphins, Tennessee Titans",14,SOLD,aterlucks

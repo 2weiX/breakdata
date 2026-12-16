@@ -1,34 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Arizona Cardinals,85,SOLD,jeremyn88
+Baltimore Ravens,255,SOLD,michaelpop58614
+Buffalo Bills,710,SOLD,cromags
+Carolina Panthers,370,SOLD,johncec41293
+Chicago Bears,545,SOLD,cromags
+Cincinnati Bengals,515,SOLD,johncec41293
+Cleveland Browns,710,SOLD,cromags
+Dallas Cowboys,520,SOLD,undisclosedinformation
+Denver Broncos,150,SOLD,casualcollect_
+Detroit Lions,290,SOLD,casualcollect_
+Green Bay Packers,135,SOLD,johncec41293
+Houston Texans,185,SOLD,jeremyn88
+Indianapolis Colts,595,SOLD,cromags
+Jacksonville Jaguars,180,SOLD,casualcollect_
+Kansas City Chiefs,710,SOLD,cromags
+Misc.,365,SOLD,johncec41293
+Los Angeles Chargers,760,SOLD,cromags
+Los Angeles Rams,710,SOLD,cromags
+Minnesota Vikings,175,SOLD,johncec41293
+New England Patriots,710,SOLD,cromags
+New Orleans Saints,101,SOLD,johncec41293
+New York Giants,585,SOLD,cromags
+Philadelphia Eagles,520,SOLD,undisclosedinformation
+Pittsburgh Steelers,810,SOLD,cromags
+San Francisco 49ers,760,SOLD,cromags
+Seattle Seahawks,125,SOLD,kbuch950003
+Tampa Bay Buccaneers,134,SOLD,jeremyn88
+Tennessee Titans,119,SOLD,jeremyn88
+Washington Commanders,205,SOLD,jeremyn88
+Las Vegas Raiders,355,SOLD,casualcollect_
+#13,690,SOLD,cromags
+#14,575,SOLD,cromags
+#15,565,SOLD,cromags
+#17,507,SOLD,cromags
+#18,518,SOLD,cromags
+#21,520,SOLD,undisclosedinformation
+#22,475,SOLD,undisclosedinformation
+#23,313,SOLD,cromags
+#28,315,SOLD,cromags
+#29,320,SOLD,cromags
+#30,350,SOLD,cromags
+#36,165,SOLD,casualcollect_
+#37,160,SOLD,casualcollect_
+#38,135,SOLD,casualcollect_
+#44,100,SOLD,jeremyn88
+#46,240,SOLD,johncec41293
+"Atlanta Falcons, Miami Dolphins, New York Jets",54,SOLD,michaelpop58614

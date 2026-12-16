@@ -1,60 +1,58 @@
 spot,price,state,buyer
-Arizona Cardinals,50,OPEN,
-Atlanta Falcons,15,OPEN,
-Baltimore Ravens,15,OPEN,
-Buffalo Bills,30,OPEN,
-Carolina Panthers,15,OPEN,
-Chicago Bears,30,OPEN,
-Cincinnati Bengals,25,OPEN,
-Cleveland Browns,15,OPEN,
-Dallas Cowboys,20,OPEN,
-Denver Broncos,15,OPEN,
-Detroit Lions,15,OPEN,
-Green Bay Packers,15,OPEN,
-Houston Texans,10,OPEN,
-Indianapolis Colts,10,OPEN,
-Jacksonville Jaguars,15,OPEN,
+Arizona Cardinals,35,SOLD,mb1355
+Atlanta Falcons,12,SOLD,louis1128
+Baltimore Ravens,8,SOLD,chrismatt33
+Carolina Panthers,12,SOLD,chrisbrazzell19
+Chicago Bears,24,SOLD,browtine
+Cincinnati Bengals,17.5,SOLD,mccreary2195
+Cleveland Browns,12,SOLD,louis1128
+Dallas Cowboys,15,SOLD,mrluigie
+Denver Broncos,15,SOLD,saucedo3700
+Detroit Lions,11,SOLD,justinmor32467
+Houston Texans,5,SOLD,kamiro92
+Indianapolis Colts,5,SOLD,kamiro92
+Jacksonville Jaguars,11,SOLD,chrismatt33
 Kansas City Chiefs,25,SOLD,forgecardshop
-Las Vegas Raiders,130,OPEN,
-Los Angeles Chargers,10,OPEN,
+Las Vegas Raiders,130,SOLD,mccreary2195
+Los Angeles Chargers,5,SOLD,kamiro92
 Los Angeles Rams,32,SOLD,kamiro92
-Miami Dolphins,15,OPEN,
-Minnesota Vikings,15,OPEN,
-New England Patriots,30,OPEN,
-New Orleans Saints,40,OPEN,
-New York Giants,35,OPEN,
-New York Jets,40,OPEN,
-Philadelphia Eagles,20,OPEN,
-Pittsburgh Steelers,35,OPEN,
-San Francisco 49ers,25,OPEN,
-Seattle Seahawks,20,OPEN,
-Tampa Bay Buccaneers,25,OPEN,
-Tennessee Titans,75,OPEN,
-Washington Commanders,15,OPEN,
-Alabama,15,OPEN,
-Arizona State,10,OPEN,
-Auburn,10,OPEN,
-BYU,25,OPEN,
-California,40,OPEN,
-Cincinnati,10,OPEN,
-Florida,10,OPEN,
-Georgia,15,OPEN,
-Indiana,30,OPEN,
-LSU,10,OPEN,
-Miami,35,OPEN,
-Michigan,25,OPEN,
+Miami Dolphins,12,SOLD,browtine
+Minnesota Vikings,12,SOLD,bigtimber77
+New England Patriots,20,SOLD,andrewlis
+New York Giants,28,SOLD,louis1128
+Philadelphia Eagles,14,SOLD,chilldoh
+Pittsburgh Steelers,25,SOLD,browtine
+San Francisco 49ers,25,SOLD,mccreary2195
+Seattle Seahawks,10,SOLD,mccreary2195
+Tampa Bay Buccaneers,15,SOLD,maxscollection
+Tennessee Titans,65,SOLD,louis1128
+Washington Commanders,10.5,SOLD,chrismatt33
+Alabama,8,SOLD,andrewlis
+Arizona State,3,SOLD,shanny2195
+Auburn,1,SOLD,bigtimber77
+BYU,25,SOLD,andrewlis
+California,20,SOLD,mccreary2195
+Cincinnati,1,SOLD,kamiro92
+Florida,6,SOLD,owen_hoge11
+Georgia,12,SOLD,louis1128
+Indiana,20,SOLD,phantic1964
+LSU,5,SOLD,mccreary2195
+Miami,28,SOLD,browtine
+Michigan,10,SOLD,mccreary2195
 Mississippi State,20,SOLD,andrewsla08510
-Notre Dame,60,OPEN,
-Ohio State,15,OPEN,
-Oklahoma State,40,OPEN,
-Ole Miss,20,OPEN,
-South Carolina,25,OPEN,
-Texas,75,OPEN,
-Texas A&M,25,OPEN,
-USC,25,OPEN,
-Washington,25,OPEN,
-All Other ACC,25,OPEN,
-All Other Big 12,25,OPEN,
-All Other Big Ten,30,OPEN,
-All Other SEC,30,OPEN,
-All Other Colleges,25,OPEN,
+Notre Dame,50,SOLD,andrewlis
+Ohio State,12,SOLD,browtine
+Ole Miss,10,SOLD,masonbea17173
+South Carolina,15,SOLD,mccreary2195
+Texas,65,SOLD,andrewlis
+Texas A&M,7,SOLD,saucedo3700
+USC,6,SOLD,chrismatt33
+Washington,4,SOLD,mb1355
+All Other Big 12,20,SOLD,louis1128
+All Other Big Ten,30,SOLD,andrewlis
+All Other SEC,24,SOLD,louis1128
+"Green Bay Packers, Bills, Base Paper",60,SOLD,bigtimber77
+"New Orleans Saints, Jets, Oklahoma State",84.99,SOLD,andrewsla08510
+All Other ACC (15 TEAMS),20,SOLD,mccreary2195
+All Other Colleges (18 TEAMS),15,SOLD,phantic1964
+Arizona State,1,SOLD,phantic1964

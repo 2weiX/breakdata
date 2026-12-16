@@ -1,34 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Baltimore Ravens,300,SOLD,timelesscollection
+Buffalo Bills,160,SOLD,astory306
+Carolina Panthers,370,SOLD,kzkardz9
+Chicago Bears,380,SOLD,kzkardz9
+Cincinnati Bengals,410,SOLD,kzkardz9
+Cleveland Browns,330,SOLD,kzkardz9
+Dallas Cowboys,155,SOLD,micmcg42
+Denver Broncos,121,SOLD,llama919
+Detroit Lions,304,SOLD,downtowndavidd
+Green Bay Packers,275,SOLD,mattm2442
+Houston Texans,125,SOLD,downtowndavidd
+Kansas City Chiefs,383,SOLD,kzkardz9
+Misc.,130,SOLD,micmcg42
+Los Angeles Chargers,175,SOLD,casualcollect_
+Los Angeles Rams,280,SOLD,downtowndavidd
+Minnesota Vikings,332,SOLD,dadsbankdaughtersvault
+New England Patriots,301,SOLD,vectorbreaks
+New York Giants,250,SOLD,mattm2442
+Philadelphia Eagles,155,SOLD,llama919
+Pittsburgh Steelers,400,SOLD,dadsbankdaughtersvault
+San Francisco 49ers,400,SOLD,kzkardz9
+Seattle Seahawks,399,SOLD,kzkardz9
+Washington Commanders,28,SOLD,shedhunter
+#2,300,SOLD,vectorbreaks
+#5,334,SOLD,dadsbankdaughtersvault
+#15,235,SOLD,casualcollect_
+#16,300,SOLD,mattm2442
+#18,330,SOLD,casualcollect_
+#20,340,SOLD,casualcollect_
+#21,330,SOLD,kzkardz9
+#23,340,SOLD,kzkardz9
+#25,260,SOLD,mattm2442
+"Arizona Cardinals, Miami Dolphins, New York Jets",140,SOLD,downtowndavidd
+#28,150,SOLD,timelesscollection
+#32,120,SOLD,kzkardz9
+#34,175,SOLD,kzkardz9
+#36,140,SOLD,micmcg42
+#37,180,SOLD,micmcg42
+#38,72,SOLD,kzkardz9
+#39,52,SOLD,llama919
+#40,70,SOLD,llama919
+#41,202,SOLD,llama919
+"Atlanta Falcons, Tampa Bay Buccaneers, Las Vegas Raiders",21,SOLD,shedhunter
+"New Orleans Saints, Tennessee Titans",13,SOLD,kadedillard5
+"Indianapolis Colts, Jacksonville Jaguars",21,SOLD,braxtonmcc22430
+#46,15,SOLD,downtowndavidd

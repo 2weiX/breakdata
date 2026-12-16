@@ -1,0 +1,32 @@
+spot,price,state,buyer
+#1,140,SOLD,kevinpetersen4
+New England Patriots,175,SOLD,nholland164
+Las Vegas Raiders,165,SOLD,prosciutto_
+New York Giants,204,SOLD,ccline301
+Dallas Cowboys,235,SOLD,astory306
+Kansas City Chiefs,230,SOLD,el_mon
+#7,255,SOLD,el_mon
+Los Angeles Chargers,235,SOLD,rhodyhouseofhits
+Cincinnati Bengals,220,SOLD,ccline301
+Green Bay Packers,229,SOLD,ccline301
+Los Angeles Rams,205,SOLD,rhodyhouseofhits
+#12,220,SOLD,astory306
+#13,182,SOLD,astory306
+Pittsburgh Steelers,160,SOLD,kevinpetersen4
+Chicago Bears,185,SOLD,patoc15119
+Atlanta Falcons,200,SOLD,nicboy
+Washington Commanders,145,SOLD,astory306
+#18,102,SOLD,astory306
+San Francisco 49ers,77,SOLD,tannermow
+Baltimore Ravens,62,SOLD,patoc15119
+Buffalo Bills,130,SOLD,patoc15119
+Indianapolis Colts,105,SOLD,tannermow
+#23,119,SOLD,patoc15119
+Seattle Seahawks,25,SOLD,tmanbay
+Jacksonville Jaguars,22,SOLD,noelhal56603
+Houston Texans,20,SOLD,tmanbay
+Carolina Panthers,13,SOLD,tmanbay
+New York Jets,11,SOLD,tmanbay
+Tennessee Titans,15,SOLD,noelhal56603
+New Orleans Saints,7,SOLD,tmanbay
+#31,1,OPEN,

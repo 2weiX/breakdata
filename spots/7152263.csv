@@ -1,31 +1,29 @@
 spot,price,state,buyer
-Atlanta Falcons,8,OPEN,
-Baltimore Ravens,8,OPEN,
-Buffalo Bills,15,OPEN,
-Carolina Panthers,8,OPEN,
-Chicago Bears,15,OPEN,
-Cincinnati Bengals,8,OPEN,
-Cleveland Browns,10,OPEN,
+Atlanta Falcons,4,OPEN,
+Baltimore Ravens,5,OPEN,
+Carolina Panthers,5,OPEN,
+Chicago Bears,11,SOLD,titansnation1986
+Cincinnati Bengals,8,SOLD,mckinney77
+Cleveland Browns,8,OPEN,
 Dallas Cowboys,8,SOLD,shecov
-Denver Broncos,8,OPEN,
+Denver Broncos,6,SOLD,crazy_cards2
 Detroit Lions,6.4,SOLD,chrismarlin1973
 Green Bay Packers,8,OPEN,
-Houston Texans,8,OPEN,
-Indianapolis Colts,8,OPEN,
-Jacksonville Jaguars,10,OPEN,
-Kansas City Chiefs,20,OPEN,
-Las Vegas Raiders,30,OPEN,
+Houston Texans,4,OPEN,
+Indianapolis Colts,8,SOLD,mckinney77
+Jacksonville Jaguars,8,OPEN,
+Kansas City Chiefs,12,OPEN,
 Los Angeles Chargers,10,SOLD,thisguy1982
-Los Angeles Rams,8,OPEN,
-Miami Dolphins,8,OPEN,
-Minnesota Vikings,10,OPEN,
-New England Patriots,15,OPEN,
-New Orleans Saints,15,OPEN,
-New York Jets,7,OPEN,
-Philadelphia Eagles,8,OPEN,
+Los Angeles Rams,4,OPEN,
+Miami Dolphins,4,OPEN,
+Minnesota Vikings,10,SOLD,miljosh30218
+New England Patriots,12,OPEN,
+New Orleans Saints,12,OPEN,
+New York Jets,4,OPEN,
+Philadelphia Eagles,4,OPEN,
 Pittsburgh Steelers,8,SOLD,shecov
 San Francisco 49ers,6.4,SOLD,chrismarlin1973
 Tampa Bay Buccaneers,6.4,SOLD,chrismarlin1973
 Tennessee Titans,20,SOLD,titansnation1986
-Washington Commanders,8,OPEN,
-Seatlle Seahawks,8,OPEN,
+Washington Commanders,4,OPEN,
+Las Vegas Raiders bills,34,SOLD,mckinney77
