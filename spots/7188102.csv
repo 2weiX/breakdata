@@ -1,0 +1,33 @@
+spot,price,state,buyer
+Pittsburgh Steelers,7,SOLD,painterblake
+Atlanta Falcons,7,SOLD,armjason
+Tennessee Titans,6,SOLD,painterblake
+"Carolina Panthers*, Seattle Seahawks",15,SOLD,armjason
+Baltimore Ravens,8,SOLD,rojo112233
+Arizona Cardinals,7,SOLD,arizonaripz
+Kansas City Chiefs,12,SOLD,painterblake
+Detroit Lions,10,SOLD,rojo112233
+Chicago Bears,10,SOLD,rojo112233
+New York Giants*,11,SOLD,painterblake
+Philadelphia Eagles,11,SOLD,rojo112233
+Green Bay Packers,10,SOLD,rojo112233
+Dallas Cowboys*,11,SOLD,jwil1979
+San Francisco 49ers,10,SOLD,armjason
+Los Angeles Chargers,9,SOLD,arizonaripz
+Cincinnati Bengals,11,SOLD,juicedbox
+New Orleans Saints,12,SOLD,jwil1979
+Washington Commanders,11,SOLD,in_the_hyphen
+New England Patriots*,15,SOLD,in_the_hyphen
+Tampa Bay Buccaneers*,12,SOLD,painterblake
+MISC*,8,SOLD,armjason
+Cleveland Browns,7,SOLD,cb_slabs
+Buffalo Bills,9,SOLD,zkanet
+New York Jets,9,SOLD,in_the_hyphen
+Miami Dolphins,9,SOLD,arizonaripz
+Houston Texans,11,SOLD,in_the_hyphen
+Denver Broncos,11,SOLD,jwil1979
+Los Angeles Rams,16,SOLD,in_the_hyphen
+Jacksonville Jaguars,17,SOLD,jwil1979
+Minnesota Vikings*,25,SOLD,painterblake
+Indianapolis Colts,16,SOLD,jwil1979
+Las Vegas Raiders*,25,SOLD,jwil1979

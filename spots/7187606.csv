@@ -1,0 +1,51 @@
+spot,price,state,buyer
+New York Jets,34,SOLD,glid_420
+#2,35,SOLD,glid_420
+#3,36,SOLD,voigtlander
+Washington Commanders,38,SOLD,voigtlander
+Las Vegas Raiders,38,SOLD,kapgabe82843
+#6,44,SOLD,weber21
+Tampa Bay Buccaneers,54,SOLD,otownmamma
+HEATWAVE,51,SOLD,otownmamma
+Cleveland Browns,62,SOLD,weber21
+Tennessee Titans,60,SOLD,otownmamma
+HEATWAVE,65,SOLD,otownmamma
+Atlanta Falcons,67,SOLD,weber21
+Detroit Lions,65,SOLD,otownmamma
+New England Patriots,65,SOLD,otownmamma
+Minnesota Vikings,65,SOLD,otownmamma
+#16,65,SOLD,otownmamma
+#17,64,SOLD,weber21
+Philadelphia Eagles,60,SOLD,otownmamma
+Dallas Cowboys,63,SOLD,weber21
+Pittsburgh Steelers,63,SOLD,weber21
+#21,64,SOLD,otownmamma
+HEATWAVE,61,SOLD,weber21
+#23,61,SOLD,otownmamma
+#24,40,SOLD,glid_420
+Green Bay Packers,41,SOLD,otownmamma
+#26,47,SOLD,glid_420
+Los Angeles Chargers,42,SOLD,otownmamma
+Baltimore Ravens,37,SOLD,glid_420
+Carolina Panthers,30,SOLD,glid_420
+New York Giants,42,SOLD,otownmamma
+Arizona Cardinals,47,SOLD,zerotonin
+Kansas City Chiefs,37,SOLD,otownmamma
+#33,41,SOLD,otownmamma
+#34,41,SOLD,otownmamma
+#35,41,SOLD,otownmamma
+#36,42,SOLD,otownmamma
+Buffalo Bills,47,SOLD,weber21
+Denver Broncos,36,SOLD,otownmamma
+Indianapolis Colts,43,SOLD,otownmamma
+San Francisco 49ers,46,SOLD,jakegan99880
+Seattle Seahawks,45,SOLD,otownmamma
+Jacksonville Jaguars,41,SOLD,otownmamma
+MISC,22.5,SOLD,otownmamma
+New Orleans Saints,21,SOLD,otownmamma
+Chicago Bears,40,SOLD,otownmamma
+Miami Dolphins,44,SOLD,otownmamma
+Houston Texans,45,SOLD,otownmamma
+Los Angeles Rams,51,SOLD,otownmamma
+HEATWAVE,58,SOLD,otownmamma
+Cincinnati Bengals,20,SOLD,glid_420

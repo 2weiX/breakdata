@@ -1,82 +1,76 @@
 spot,price,state,buyer
 Akron,2,SOLD,famoussheamus
-Alabama Crimson Tide,35,OPEN,
+Alabama Crimson Tide,20,SOLD,timban12
 Appalachian State Mountaineers/Clemson Tigers,16,SOLD,famoussheamus
 Arizona State Sun Devils,16,SOLD,chtinaz74
 Arizona Wildcats,2,SOLD,famoussheamus
-Arkansas Razorbacks,10,OPEN,
+Arkansas Razorbacks,2,SOLD,curtis37827
 Auburn Tigers,5,SOLD,famoussheamus
-Baylor Bears,20,OPEN,
+Baylor Bears,6,SOLD,famoussheamus
 Boise State Broncos,5,SOLD,famoussheamus
-Boston College Eagles,10,OPEN,
-BYU Cougars,50,OPEN,
-California Golden Bears,40,OPEN,
-Charlotte 49ers,5,OPEN,
+Boston College Eagles,3,SOLD,famoussheamus
+BYU Cougars,25,SOLD,timban12
+California Golden Bears,20,SOLD,famoussheamus
+Charlotte 49ers,2,SOLD,curtis37827
 Cincinnati Bearcats,4,SOLD,jayyydawgvic
-Colorado Buffaloes,5,OPEN,
+Colorado Buffaloes,2,SOLD,curtis37827
 Delaware Blue Hens,3,SOLD,sayitaintsmo
-Florida Gators,60,OPEN,
 Florida State Seminoles,8,SOLD,collinscardmadness
-Fresno State Bulldogs,5,OPEN,
-Georgia Bulldogs,35,OPEN,
-Georgia Tech Yellow Jackets,5,OPEN,
+Fresno State Bulldogs,2,SOLD,curtis37827
+Georgia Bulldogs,20,SOLD,famoussheamus
+Georgia Tech Yellow Jackets,2,SOLD,curtis37827
 Houston Cougars,8,SOLD,famoussheamus
 Illinois Fighting Illini,5,SOLD,famoussheamus
-Indiana Hoosiers,30,OPEN,
+Indiana Hoosiers,15,SOLD,famoussheamus
 Iowa Hawkeyes,4,SOLD,collinscardmadness
-Iowa State Cyclones,5,OPEN,
-Kansas Jayhawks,15,OPEN,
-Kansas State Wildcats,10,OPEN,
+Iowa State Cyclones,2,SOLD,curtis37827
+Kansas Jayhawks,5,SOLD,famoussheamus
 Kentucky Wildcats,10,SOLD,famoussheamus
 Louisiana Ragin' Cajuns,3,SOLD,jayyydawgvic
-Louisville Cardinals,15,OPEN,
-LSU Tigers,75,OPEN,
-Marshall Thundering Herd,5,OPEN,
-Maryland Terrapins,10,OPEN,
-Miami Hurricanes,80,OPEN,
+Louisville Cardinals,5,SOLD,famoussheamus
+LSU Tigers,35,SOLD,sayitaintsmo
+Marshall Thundering Herd,2,SOLD,curtis37827
+Miami Hurricanes,40,SOLD,sayitaintsmo
 Michigan State Spartans,5,SOLD,ky_moto
-Michigan Wolverines,85,OPEN,
-Minnesota Golden Gophers,5,OPEN,
-Mississippi State Bulldogs,75,OPEN,
-Missouri Tigers,10,OPEN,
-Navy Midshipmen,10,OPEN,
-NC State Wolfpack,5,OPEN,
+Minnesota Golden Gophers,2,SOLD,curtis37827
+Mississippi State Bulldogs,35,SOLD,sayitaintsmo
+Missouri Tigers,3,SOLD,famoussheamus
+Navy Midshipmen,3,SOLD,famoussheamus
+NC State Wolfpack,2,SOLD,curtis37827
 Nebraska Cornhuskers,17.5,SOLD,trentonmcg41220
-New Mexico Lobos,5,OPEN,
+New Mexico Lobos,2,SOLD,curtis37827
 North Carolina Tar Heels,5,SOLD,jollygreenaverageheight
-Northwestern Wildcats,10,OPEN,
-Notre Dame Fighting Irish,100,OPEN,
-Ohio State Buckeyes,50,OPEN,
-Oklahoma Sooners,50,OPEN,
-Oklahoma State Cowboys,85,OPEN,
-Ole Miss Rebels,30,OPEN,
+Northwestern Wildcats,3,SOLD,famoussheamus
+Notre Dame Fighting Irish,45,SOLD,ryancas22002
+Ohio State Buckeyes,20,SOLD,sayitaintsmo
+Oklahoma Sooners,20,SOLD,sayitaintsmo
+Oklahoma State Cowboys,40,SOLD,timban12
+Ole Miss Rebels,15,SOLD,famoussheamus
 Penn State Nittany Lions,3,SOLD,chtinaz74
-Pittsburgh Panthers,20,OPEN,
-Purdue Boilermakers,10,OPEN,
+Pittsburgh Panthers,7,SOLD,famoussheamus
+Purdue Boilermakers,3,SOLD,chtinaz74
 Rutgers Scarlet Knights,10,SOLD,jayyydawgvic
-San Diego State Aztecs,10,OPEN,
 SMU Mustangs,8,SOLD,famoussheamus
-South Carolina Gamecocks,50,OPEN,
-Southern Miss Golden Eagles,5,OPEN,
+South Carolina Gamecocks,25,SOLD,sayitaintsmo
+Southern Miss Golden Eagles,2,SOLD,curtis37827
 Stanford Cardinal,2,SOLD,chtinaz74
-Syracuse Orange,5,OPEN,
-TCU Horned Frogs,10,OPEN,
-Texas A&M Aggies,30,OPEN,
+Syracuse Orange,2,SOLD,famoussheamus
+Texas A&M Aggies,10,SOLD,famoussheamus
 Texas Longhorns/USC Trojans/Oregon Ducks,165,SOLD,sayitaintsmo
 Texas State Bobcats,4,SOLD,gatorraid319
 Texas Tech Red Raiders,14,SOLD,famoussheamus
 Tulsa Golden Hurricane,4,SOLD,gatorraid319
-UCF Knights,10,OPEN,
-UCLA Bruins,15,OPEN,
+UCLA Bruins,5,SOLD,famoussheamus
 UConn Huskies,2,SOLD,chtinaz74
-UNLV Rebels,5,OPEN,
-Utah Utes,15,OPEN,
-Vanderbilt Commodores,20,OPEN,
+UNLV Rebels,2,SOLD,famoussheamus
+Utah Utes,6,SOLD,famoussheamus
+Vanderbilt Commodores,5,SOLD,jayyydawgvic
 Virginia Cavaliers,2,SOLD,sayitaintsmo
 Virginia Tech Hokies,3,SOLD,famoussheamus
 Wake Forest Demon Deacons/Tennessee Volunteers FOR FAME,40,SOLD,famoussheamus
 Washington Huskies,20,SOLD,famoussheamus
-West Virginia Mountaineers,20,OPEN,
+West Virginia Mountaineers,5,SOLD,famoussheamus
 Western Michigan Broncos,3,SOLD,gatorraid319
-Wisconsin Badgers,10,OPEN,
-Wyoming Cowboys,5,OPEN,
+Wyoming Cowboys,2,SOLD,famoussheamus
+Maryland Terrapins/Kansas State Wildcats/San Diego State Aztecs/TCU Horned Frogs/UCF Knights/Wisconsin Badgers,18,SOLD,famoussheamus
+Michigan Wolverines/Florida Gators,65,SOLD,sayitaintsmo

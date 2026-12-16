@@ -1,8 +1,8 @@
 spot,price,state,buyer
-Arizona Cardinals,25,OPEN,
+Arizona Cardinals,18,OPEN,
 Atlanta Falcons,14,OPEN,
 Baltimore Ravens,18,OPEN,
-Carolina Panthers,14,OPEN,
+Carolina Panthers,14,SOLD,highsteaks
 Chicago Bears,32,SOLD,coolio_collects
 Cincinnati Bengals,25,OPEN,
 Cleveland Browns,12.8,SOLD,sportscard_singles
@@ -14,7 +14,6 @@ Houston Texans,5,SOLD,gmo5984
 Indianapolis Colts,14,OPEN,
 Jacksonville Jaguars,17,SOLD,madcap158
 Kansas City Chiefs,25,SOLD,gmo5984
-Las Vegas Raiders,50,OPEN,
 Los Angeles Rams,22,OPEN,
 Minnesota Vikings,17,SOLD,scruffix
 New Orleans Saints,16,SOLD,robrobertf
@@ -26,3 +25,4 @@ Seattle Seahawks,16,OPEN,
 Tampa Bay Buccaneers,18,OPEN,
 Tennessee Titans,25,OPEN,
 Washington Commanders,10,SOLD,gmo5984
+Las Vegas Raiders  and Patriots ,51,SOLD,highsteaks

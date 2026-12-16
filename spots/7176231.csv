@@ -2,7 +2,7 @@ spot,price,state,buyer
 Patrick Mahomes II (IV) (GG x2) (ETCH) (UV x2) (AUTO) (HELIX) (SE) (KAIJU) (LG) (TECMO),5000,SOLD,danielmarg
 Tom Brady (IV) (KAIJU x2) (UV x2) (AUTO x4) (HELIX) (GG),8999,OPEN,
 Jaxson Dart (PREM1ERE) (AUTO x5) (RPA) (TECMO AUTO) (DUAL) (RR) (HELIX) (GG) (KAIJU) (UV) (TECMO) (IV) (91 AUTO),6999,OPEN,
-Fernando Mendoza (RR) (GG) (KAIJU) (IV) (ETCH) (UV) (91 AUTO) (AUTO x2) (DUAL),6999,OPEN,
+Fernando Mendoza (RR) (GG) (KAIJU) (IV) (ETCH) (UV) (91 AUTO) (AUTO x2) (DUAL),2750,SOLD,huskerviking
 Caleb Williams (IV) (UV) (91 AUTO) (AUTO x4) (PREM1ERE) (HELIX) (SE) (GG) (KAIJU),6999,OPEN,
 Drake Maye (IV) (HELIX) (KAIJU) (ETCH) (SBAN) (TECMO) (PREM1ERE) (AUTO x4) (UV),5999,OPEN,
 Josh Allen (IV) (GG x2) (HELIX x2) (MADDEN) (ETCH) (UV) (AUTO x3) (SHIELD) (TECMO AUTO) (DUAL) (SE) (KAIJU) (LG) (TECMO),5999,OPEN,
@@ -23,7 +23,7 @@ Bryce Young (IV) (GG) (HELIX) (91 AUTO) (AUTO x3) (DUAL) (PREM1ERE),2499,OPEN,
 Carnell Tate (RR) (GG) (HELIX) (KAIJU) (IV) (UV) (91 AUTO) (AUTO x2) (DUAL),1450,SOLD,uncledoodoo
 Jeremiyah Love (RR) (GG) (HELIX) (KAIJU) (IV) (ETCH) (UV) (91 AUTO) (AUTO x2) (DUAL),1399.99,SOLD,huskerviking
 Justin Jefferson (AUTO x3) (HELIX) (SE) (GG) (UV) (IV) (KAIJU) (TECMO) (TECMO AUTO),1999,OPEN,
-Shedeur Sanders (PREM1ERE) (AUTO) (RR) (GG),1999,OPEN,
+Shedeur Sanders (PREM1ERE) (AUTO) (RR) (GG),1000,SOLD,thomashea21420
 Jalen Hurts (AUTO x2) (TECMO AUTO) (HELIX) (SE) (GG) (KAIJU) (TECMO) (IV) (DUAL),1749,OPEN,
 Carson Beck (RR) (IV) (DUAL) (AUTO),1749,OPEN,
 Ty Simpson (RR) (GG) (HELIX) (IV) (UV) (91 AUTO) (AUTO x2) (DUAL),1749,OPEN,
@@ -38,7 +38,6 @@ Peyton Manning (AUTO x2) (UV),999,OPEN,
 Bijan Robinson (IV) (PREM1ERE) (HELIX) (SE) (GG) (UV),999,OPEN,
 Trevor Lawrence (IV) (GG) (ETCH) (AUTO),722,SOLD,uncledoodoo
 Justin Herbert (GG) (UV) (AUTO) (HELIX),999,OPEN,
-Emeka Egbuka (PREM1ERE) (AUTO x5) (RPA) (DUAL x2) (RR) (SE) (GG) (91 AUTO),999,OPEN,
 Dak Prescott (IV) (GG) (HELIX) (KAIJU) (ETCH) (AUTO x4) (DUAL) + James Pearce Jr.,899,OPEN,
 Jared Goff (IV) (ETCH) (91 AUTO) (AUTO x2) + Steve Avila/Olu Oluwatimi,899,OPEN,
 Jerry Rice (IV) (HELIX) (TECMO) (AUTO) (TECMO AUTO),799,OPEN,
@@ -50,10 +49,9 @@ Tyler Warren (DUAL) (AUTO x5) (RPA) (PREM1ERE) (RR),675,OPEN,
 Zay Flowers (AUTO) (PREM1ERE),599,OPEN,
 Matthew Golden (PREM1ERE) (AUTO x5),280,SOLD,havoc247
 TreVeyon Henderson (AUTO x4) (RPA) (PREM1ERE) (RR) (SE) (SBAN),599,OPEN,
-Quinshon Judkins (PREM1ERE) (AUTO x3) (RPA) (RR) (91 AUTO),599,OPEN,
 Omarion Hampton (PREM1ERE) (AUTO x4) (RPA) (DUAL) (RR) (HELIX) (SE) (GG) (UV),210,SOLD,titanslore
 Jordyn Tyson (RR) (GG) (HELIX) (IV) (ETCH) (91 AUTO) (DUAL) (AUTO),400,SOLD,havoc247
-Amon-Ra St. Brown (GG) (HELIX) (UV) (AUTO x2) (DUAL) (SE),599,OPEN,
+Amon-Ra St. Brown (GG) (HELIX) (UV) (AUTO x2) (DUAL) (SE),205,SOLD,ctick566
 Garrett Nussmeier (IV) (AUTO),599,OPEN,
 Jordan Addison (AUTO x3) (PREM1ERE),599,OPEN,
 KC Concepcion (RR) (IV) (DUAL) (AUTO),400,SOLD,havoc247
@@ -63,7 +61,7 @@ CeeDee Lamb (AUTO x3) (DUAL) (HELIX) (SE) (GG) (UV),255,SOLD,kyo2140
 Drew Allar (RR) (IV) (AUTO),300,SOLD,ryansul14188
 Cade Klubnik (RR) (AUTO),449,OPEN,
 Christian McCaffrey (UV) (91 AUTO) (AUTO) (SE),240,SOLD,brian33935
-Denzel Boston (RR) (IV) (DUAL) (AUTO),349,OPEN,
+Denzel Boston (RR) (IV) (DUAL) (AUTO),200,SOLD,micmac70869
 Derrick Henry (TECMO) (UV) (AUTO x2) (TECMO AUTO) (HELIX) (SE) (GG),285,SOLD,stillandboxbreaks
 Jadarian Price (RR) (IV) (AUTO),349,OPEN,
 Makai Lemon (RR) (GG) (HELIX) (IV) (UV) (AUTO x2),240,SOLD,tommy2250
@@ -71,24 +69,24 @@ Michael Penix Jr. (PREM1ERE) (AUTO),349,OPEN,
 Xavier Worthy (91 AUTO) (AUTO x2) (PREM1ERE),349,OPEN,
 Riley Leonard (AUTO) (RPA),299,OPEN,
 Cam Little (PREM1ERE),299,OPEN,
-Brian Thomas Jr. (AUTO x3) (PREM1ERE),249,OPEN,
 Caleb Downs (RR) (IV) (DUAL) (AUTO),200,SOLD,tommy2250
 Sam Darnold (GG) (HELIX) (SBAN) (91 AUTO) (DUAL) (AUTO),200,SOLD,tommy2250
 Joe Milton III (PREM1ERE),249,OPEN,
 Bo Jackson (AUTO) (TECMO AUTO) (TECMO) + Azareye'h Thomas (PREM1ERE),140,SOLD,singlesandslabs2122
-Parker Washington (PREM1ERE),199,OPEN,
+Parker Washington (PREM1ERE),100,SOLD,adrian2132
 Sean Taylor (UV),199,OPEN,
 Jalen Coker (PREM1ERE),199,OPEN,
 Ladd McConkey (AUTO x4) (PREM1ERE),150,SOLD,mann33
-Tez Johnson (AUTO x2) (RPA),199,OPEN,
+Tez Johnson (AUTO x2) (RPA),44,SOLD,thomashea21420
 Arvell Reese (RR) (IV) (DUAL) (AUTO),150,SOLD,dch82082
 Christian Gonzalez (SBAN) (PREM1ERE),125,SOLD,craigtheredscm
 Drew Brees (AUTO x2) (DUAL),159.2,SOLD,hard_cards
-Michael Wilson (AUTO) (PREM1ERE),199,OPEN,
+Michael Wilson (AUTO) (PREM1ERE),159.2,SOLD,erq
 Randy Moss (AUTO x2),150,SOLD,sportsarenacardsandbreaks
 Sonny Styles (RR) (IV) (AUTO),140,SOLD,rommeyk
 George Kittle (IV) (UV) (AUTO x2) (SE),125,SOLD,j2young74
 Blake Corum (PREM1ERE),125,SOLD,dmonopz
 Kenyon Sadiq (RR) (AUTO),125,SOLD,tommy2250
-Keon Coleman (AUTO x4) (PREM1ERE),199,OPEN,
-Malachi Fields (AUTO),199,OPEN,
+Keon Coleman (AUTO x4) (PREM1ERE),100,SOLD,dmonopz
+Malachi Fields (AUTO),100,SOLD,dmonopz
+Emeka Egbuka (PREM1ERE) (AUTO x5) (RPA) (DUAL x2) (RR) (SE) (GG) (91 AUTO) + Quinshon Judkins+ Brian Thomas Jr.,900,SOLD,das_cards

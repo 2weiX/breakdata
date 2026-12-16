@@ -1,34 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,215,SOLD,spursguy87
+Baltimore Ravens,230,SOLD,mahomesfan1
+Buffalo Bills,205,SOLD,bnel555
+Carolina Panthers,220,SOLD,buzzy_sports
+Chicago Bears,215,SOLD,bnel555
+Cincinnati Bengals,207,SOLD,colinper91286
+Cleveland Browns,195,SOLD,bnel555
+Dallas Cowboys,135,SOLD,paulchaney
+Denver Broncos,92,SOLD,chrisbol18022
+Detroit Lions,181,SOLD,buzzy_sports
+Green Bay Packers,190,SOLD,colinper91286
+Houston Texans,0,SOLD,rj_l_ryan
+Indianapolis Colts,180,SOLD,johnc28
+Jacksonville Jaguars,120,SOLD,colinper91286
+Kansas City Chiefs,188,SOLD,esteban58
+Las Vegas Raiders,213,SOLD,buzzy_sports
+Los Angeles Chargers,175,SOLD,esteban58
+Los Angeles Rams,195,SOLD,buzzy_sports
+Miami Dolphins,175,SOLD,bnel555
+Minnesota Vikings,145,SOLD,bnel555
+New England Patriots,210,SOLD,flandizzle
+New Orleans Saints,15,SOLD,unclericosbreaksandsingles
+New York Giants,160,SOLD,colinper91286
+New York Jets,190,SOLD,buzzy_sports
+Philadelphia Eagles,185,SOLD,bnel555
+Pittsburgh Steelers,226,SOLD,colinper91286
+San Francisco 49ers,170,SOLD,buzzy_sports
+Tampa Bay Buccaneers,200,SOLD,johnc28
+Tennessee Titans,20,SOLD,ajackz777
+Washington Commanders,94,SOLD,chrisbol18022
+MISC,216,SOLD,flandizzle
+#1,152,SOLD,flandizzle
+#5,260,SOLD,mahomesfan1
+#25,186,SOLD,mahomesfan1
+#27,126,SOLD,buzzy_sports
+#28,165,SOLD,bnel555
+#29,156,SOLD,flandizzle
+#30,226,SOLD,bnel555
+#31,129,SOLD,buzzy_sports
+#32,126,SOLD,bnel555
+#33,135,SOLD,johnc28
+#38,93,SOLD,buzzy_sports
+"Arizona Cardinals, Seattle Seahawks",24,SOLD,paulchaney

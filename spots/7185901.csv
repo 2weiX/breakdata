@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,37,SOLD,1of1sports
+Baltimore Ravens,57,SOLD,6capper
+Buffalo Bills,41,SOLD,1of1sports
+Chicago Bears,58,SOLD,tomscuz00
+Cincinnati Bengals,77,SOLD,tomscuz00
+Cleveland Browns,68,SOLD,6capper
+Dallas Cowboys,133,SOLD,chranch1437
+Denver Broncos,54,SOLD,6capper
+Detroit Lions,43,SOLD,dubsportsw
+Green Bay Packers,65,SOLD,mikebal2332
+Houston Texans,76,SOLD,ct2083
+Jacksonville Jaguars,10,SOLD,bglenn1522
+Kansas City Chiefs,85,SOLD,tomscuz00
+Los Angeles Chargers,64,SOLD,skunkstreet
+Los Angeles Rams,74,SOLD,ct2083
+Minnesota Vikings,42,SOLD,dubsportsw
+New England Patriots,81,SOLD,ct2083
+New York Giants,72,SOLD,tomscuz00
+Philadelphia Eagles,41,SOLD,1of1sports
+Pittsburgh Steelers,81,SOLD,ct2083
+San Francisco 49ers,54,SOLD,tomscuz00
+Tampa Bay Buccaneers,53,SOLD,tomscuz00
+Tennessee Titans,10,SOLD,bagelscards2
+Washington Commanders,20,SOLD,justbreak3
+MISC,132,SOLD,chranch1437
+#5,75,SOLD,tomscuz00
+#9,64,SOLD,tomscuz00
+#10,54,SOLD,mikebal2332
+#11,90,SOLD,ct2083
+#14,74,SOLD,tomscuz00
+#19,46,SOLD,dubsportsw
+#22,28,SOLD,dubsportsw
+#24,42,SOLD,1of1sports
+#26,41,SOLD,1of1sports
+#32,28,SOLD,justbreak3
+#33,25,SOLD,6capper
+"Las Vegas Raiders, Seattle Seahawks",25,SOLD,6capper
+"Carolina Panthers, Indianapolis Colts",17,SOLD,justbreak3
+"Miami Dolphins, New York Jets",7,SOLD,dubsportsw
+"Arizona Cardinals, New Orleans Saints",6,SOLD,bglenn1522
+#41,6,SOLD,bglenn1522
+#42,4,SOLD,dubsportsw

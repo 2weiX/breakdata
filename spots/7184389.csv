@@ -7,12 +7,28 @@ spot,price,state,buyer
 "Texans, Rockets, Astros",6,SOLD,bilkster
 "Eagles, 76ers, Phillies",8,SOLD,jimchaser
 "Raiders, Jazz, Athletics",7,SOLD,bilkster
-"Falcons, Hawks, Braves",5,SOLD,colonygolf
+"Falcons, Hawks, Braves",3,SOLD,colonygolf
 "Commanders, Wizards, Nationals",5,SOLD,bowram
 "Steelers, Spurs, Pirates",6,SOLD,bilkster
 "Bears, Bulls, Cubs",5,SOLD,colonygolf
 "Vikings, Wolves, Twins",5,SOLD,colonygolf
 "Saints, Pelicans",4,SOLD,bilkster
-"Dolphins, Heat, Marlins",3.8,SOLD,colonygolf
+"Dolphins, Heat, Marlins",4,SOLD,colonygolf
 "Colts, Pacers, White Sox",4,SOLD,bilkster
 "Rams, Lakers, Angels",6,SOLD,wayneg979
+#9,5,SOLD,colonygolf
+"Cowboys, Mavericks, Rangers",3.8,SOLD,colonygolf
+"Bills, Raptors, Blue Jays",6,SOLD,wayneg979
+"Panthers, Hornets",6,SOLD,bilkster
+"Jets, Nets, Mets",6,SOLD,colonygolf
+"Buccaneers, Magic, Rays",5,SOLD,bilkster
+"Broncos, Nuggets, Rockies",4,SOLD,danielramossales
+"Titans, Grizzlies, STL Cardinals",7,SOLD,jaredsilly
+"Browns, Cavs, Guardians",6,SOLD,jaredsilly
+"Cardinals, Diamondbacks,Suns",7,SOLD,bilkster
+"Bengals, Reds",5,SOLD,jaredsilly
+"49ers, Warriors, SFGiants",4,SOLD,bilkster
+"Lions, Pistons, Tigers",3,SOLD,colonygolf
+"Chargers, Clippers, Dodgers",3,SOLD,baconsamwitch
+"Seahawks, Trail Blazers, Mariners",2,SOLD,colonygolf
+"Jaguars, Padres",11,SOLD,colonygolf
