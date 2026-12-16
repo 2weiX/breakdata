@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+#1,85,SOLD,tyb1659
+Miscellaneous,78,SOLD,tyb1659
+Atlanta Falcons,78,SOLD,tyb1659
+Indianapolis Colts,102,SOLD,noahf71738
+Los Angeles Chargers,102,SOLD,noahf71738
+Buffalo Bills,102,SOLD,noahf71738
+Las Vegas Raiders,83,SOLD,noahf71738
+Los Angeles Rams,102,SOLD,noahf71738
+Kansas City Chiefs,102,SOLD,noahf71738
+#10,100,SOLD,noahf71738
+#11,89,SOLD,tyb1659
+Detroit Lions,84,SOLD,tyb1659
+Philadelphia Eagles,82,SOLD,tshroll
+New England Patriots,76,SOLD,quentin6
+Cleveland Browns,86,SOLD,chillinonthebeach
+San Francisco 49ers,81,SOLD,chillinonthebeach
+Washington Commanders,85,SOLD,chillinonthebeach
+Cincinnati Bengals,68,SOLD,williammil17907
+Seattle Seahawks,1,SOLD,c333
+Baltimore Ravens,84,SOLD,mywifesaidno1
+#21,85,SOLD,mywifesaidno1
+New York Giants,78,SOLD,mywifesaidno1
+#23,92,SOLD,mywifesaidno1
+Denver Broncos,78,SOLD,mywifesaidno1
+#25,78,SOLD,mywifesaidno1
+Pittsburgh Steelers,93,SOLD,quentin6
+Green Bay Packers,73,SOLD,mywifesaidno1
+Jacksonville Jaguars,77,SOLD,mywifesaidno1
+Dallas Cowboys,76,SOLD,nike_jacket
+Minnesota Vikings,65,SOLD,quentin6
+#31,36,SOLD,quentin6
+#32,59,SOLD,mywifesaidno1
+Chicago Bears,54,SOLD,quentin6
+New York Jets,35,SOLD,ozzie2397
+#35,40,SOLD,ozzie2397
+#36,40,SOLD,ozzie2397
+Miami Dolphins,40,SOLD,timmylandis1992
+Carolina Panthers,32,SOLD,ozzie2397
+New Orleans Saints,32,SOLD,ozzie2397
+Tennessee Titans,30,SOLD,paulnew03664
+Houston Texans,32,SOLD,paulnew03664
+#42,34,SOLD,timmylandis1992
+Tampa Bay Buccaneers,30,SOLD,ethanbreakzzz
+Arizona Cardinals,22,SOLD,paulnew03664

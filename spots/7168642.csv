@@ -1,53 +1,49 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-BYU,,OPEN,
-CALIFORNIA,,OPEN,
-INDIANA,,OPEN,
-MIAMIU,,OPEN,
-MICHIGAN,,OPEN,
-MISSISSIPPI STATE,,OPEN,
-NOTRE DAME,,OPEN,
-OKLAHOMA STATE,,OPEN,
-SOUTH CAROLINA,,OPEN,
-TEXAS,,OPEN,
-USC,,OPEN,
-WASHINGTON,,OPEN,
-KENTUCKY,,OPEN,
-CINCINATTI,,OPEN,
-VANDERBILT,,OPEN,
-OHIO STATE + LSU,,OPEN,
-OKLAHOMA,,OPEN,
-GEORGIA + ALABAMA,,OPEN,
-OLE MISS + OREGON,,OPEN,
-TEXAS A&M + TEXAS TECH,,OPEN,
+CALIFORNIA,7,SOLD,lowemoney
+Chicago Bears,8,SOLD,lowemoney
+Tradeback,8,SOLD,lowemoney
+USC,8,SOLD,bizisbiz
+Baltimore Ravens,8,SOLD,bizisbiz
+San Francisco 49ers,7,SOLD,bizisbiz
+Miami Dolphins,7,SOLD,jrips3020123
+NOTRE DAME,4,SOLD,trajar93577
+"Jacksonville Jaguars, Minnesota Vikings",27,SOLD,bizisbiz
+"Cincinnati Bengals, Las Vegas Raiders",30,SOLD,bizisbiz
+"MIAMIU, TEXAS A&M + TEXAS TECH",15,SOLD,gabbytay99066
+Detroit Lions,6,SOLD,bailmoneybreaks
+BYU,5,SOLD,trajar93577
+Carolina Panthers,6,SOLD,bailmoneybreaks
+Denver Broncos,6,SOLD,prjacobsen86
+Los Angeles Chargers,6,SOLD,prjacobsen86
+OKLAHOMA STATE,6,SOLD,ercmerc1
+GEORGIA + ALABAMA,6,SOLD,prjacobsen86
+New Orleans Saints,5,SOLD,prjacobsen86
+Tampa Bay Buccaneers,6,SOLD,dangerzonerips
+TEXAS,7,SOLD,casechaserscrds
+Tennessee Titans,7,SOLD,casechaserscrds
+MICHIGAN,7,SOLD,casechaserscrds
+Indianapolis Colts,6,SOLD,prjacobsen86
+Dallas Cowboys,6,SOLD,ercmerc1
+New England Patriots,13,SOLD,bizisbiz
+OKLAHOMA,13,SOLD,bizisbiz
+Cleveland Browns,13,SOLD,bizisbiz
+"Los Angeles Rams, KENTUCKY",23,SOLD,casechaserscrds
+"Green Bay Packers, Seattle Seahawks",16,SOLD,prjacobsen86
+"Kansas City Chiefs, OLE MISS + OREGON",15,SOLD,prjacobsen86
+SOUTH CAROLINA,6,SOLD,scodon94694
+Pittsburgh Steelers,6,SOLD,scodon94694
+Washington Commanders,5,SOLD,prjacobsen86
+Buffalo Bills,6,SOLD,casechaserscrds
+WASHINGTON,1,SOLD,scodon94694
+Atlanta Falcons,5,SOLD,casechaserscrds
+Arizona Cardinals,1,SOLD,scodon94694
+VANDERBILT,4,SOLD,scodon94694
+New York Jets,4,SOLD,scodon94694
+MISSISSIPPI STATE,4,SOLD,tayo415
+Philadelphia Eagles,8,SOLD,tayo415
+INDIANA,7,SOLD,tayo415
+New York Giants,6,SOLD,tayo415
+OHIO STATE + LSU,6,SOLD,tayo415
+CINCINATTI,1,SOLD,scodon94694
+Houston Texans,1,SOLD,scodon94694
+NIL - ALL OTHER COLLEGES!!!,15,SOLD,scodon94694

@@ -1,0 +1,35 @@
+spot,price,state,buyer
+Arizona Cardinals,15,OPEN,
+Atlanta Falcons,10,OPEN,
+Baltimore Ravens,10,OPEN,
+Carolina Panthers,8,OPEN,
+Cincinnati Bengals,15,OPEN,
+Cleveland Browns,10,OPEN,
+Dallas Cowboys,10,OPEN,
+Denver Broncos,10,OPEN,
+Detroit Lions,8,OPEN,
+Green Bay Packers,8,OPEN,
+Houston Texans,8,OPEN,
+Jacksonville Jaguars,10,OPEN,
+Kansas City Chiefs,15,SOLD,kingfelix77
+Las Vegas Raiders,25,SOLD,hallshobbyhouse
+Los Angeles Chargers,8,OPEN,
+Los Angeles Rams,10,SOLD,go_birds_yo
+Miami Dolphins,8,OPEN,
+Minnesota Vikings,10,OPEN,
+New England Patriots,15,OPEN,
+New Orleans Saints,15,OPEN,
+New York Giants,15,SOLD,go_birds_yo
+New York Jets,10,OPEN,
+Philadelphia Eagles,8,SOLD,go_birds_yo
+Pittsburgh Steelers,10,OPEN,
+Seattle Seahawks,10,SOLD,go_birds_yo
+Tampa Bay Buccaneers,15,OPEN,
+Tennessee Titans,15,SOLD,wconley614
+Washington Commanders,8,OPEN,
+SEC,60,SOLD,kingfelix77
+ACC,45,OPEN,
+BIG 12,45,OPEN,
+BIG 10,50,OPEN,
+NOTRE DAME + OTHERS 21 TEAMS,45,OPEN,
+"49ERS, BILLS",15,SOLD,go_birds_yo

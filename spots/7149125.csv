@@ -1,13 +1,13 @@
 spot,price,state,buyer
 Arizona Cardinals,30,OPEN,
 Atlanta Falcons,10,OPEN,
-Baltimore Ravens,10,OPEN,
+Baltimore Ravens,7,SOLD,1justme
 Buffalo Bills,30,OPEN,
 Carolina Panthers,10,OPEN,
 Chicago Bears,20,SOLD,big_bear_duff
 Cleveland Browns,19,SOLD,sportscard_singles
 Dallas Cowboys,15,OPEN,
-Denver Broncos,15,OPEN,
+Denver Broncos,15,SOLD,sdmfberzerker
 Detroit Lions,15,OPEN,
 Green Bay Packers,10,OPEN,
 Houston Texans,10,OPEN,

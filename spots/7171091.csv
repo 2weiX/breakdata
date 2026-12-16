@@ -2,21 +2,55 @@ spot,price,state,buyer
 Cleveland Browns,60,SOLD,sweensween6
 MISC,237,SOLD,scootdodoubleg
 Los Angeles Rams,250,SOLD,scootdodoubleg
-#4,60,SOLD,sweensween6
+T,60,SOLD,sweensween6
 DT,279,SOLD,erickdel59423
-#6,275,SOLD,missouririvercardco
+T,275,SOLD,missouririvercardco
 GOAT,298,SOLD,erickdel59423
 Minnesota Vikings,100,SOLD,sweensween6
 New England Patriots,310,SOLD,bigjohn1204
-Detroit Lions,311,SOLD,bigjohn1204
+DT,311,SOLD,bigjohn1204
 Dallas Cowboys,332,SOLD,sweensween6
-#12,331,SOLD,scootdodoubleg
-#13,119,SOLD,sweensween6
+T,331,SOLD,scootdodoubleg
+T,119,SOLD,sweensween6
 Pittsburgh Steelers,248,SOLD,sweensween6
-#15,340,SOLD,missouririvercardco
+Washington Commanders,340,SOLD,missouririvercardco
 DT,370,SOLD,sweensween6
-#17,340,SOLD,missouririvercardco
+New York Giants,340,SOLD,missouririvercardco
 GOAT,330,SOLD,missouririvercardco
-#19,200,SOLD,erickdel59423
-Washington Commanders,286,SOLD,missouririvercardco
-#21,1,OPEN,
+T,200,SOLD,erickdel59423
+T,286,SOLD,missouririvercardco
+Denver Broncos,353,SOLD,missouririvercardco
+GOAT,300,SOLD,bigjohn1204
+T,270,SOLD,bigjohn1204
+DT,280,SOLD,bigjohn1204
+T,210,SOLD,bigjohn1204
+Philadelphia Eagles,175,SOLD,bigjohn1204
+T,160,SOLD,bigjohn1204
+Los Angeles Chargers,20,SOLD,erickdel59423
+Buffalo Bills,160,SOLD,scootdodoubleg
+GOAT,154,SOLD,bigjohn1204
+New Orleans Saints,58,SOLD,scootdodoubleg
+Detroit Lions,139,SOLD,bigjohn1204
+Kansas City Chiefs,140,SOLD,missouririvercardco
+T,0,SOLD,erickdel59423
+Atlanta Falcons,17,SOLD,1of1sports
+Tampa Bay Buccaneers,54,SOLD,spyy134
+T,0,SOLD,erickdel59423
+Baltimore Ravens,71,SOLD,rifoo7
+Green Bay Packers,68,SOLD,dstezzi44
+T,75,SOLD,missouririvercardco
+T,86,SOLD,dupbrent
+T,108,SOLD,dupbrent
+Cincinnati Bengals,44,SOLD,erickdel59423
+San Francisco 49ers,50,SOLD,erickdel59423
+Chicago Bears,105,SOLD,dupbrent
+Tennessee Titans,18,SOLD,dupbrent
+Las Vegas Raiders,0,SOLD,dropndimes
+Seattle Seahawks,37,SOLD,buzzy_sports
+Jacksonville Jaguars,30,SOLD,therealjoshlew
+Carolina Panthers,24,SOLD,therealjoshlew
+Houston Texans,12.75,SOLD,breezybreaks19
+Arizona Cardinals,15,SOLD,breezybreaks19
+Indianapolis Colts,13,SOLD,sandmancards15
+Miami Dolphins,14,SOLD,breezybreaks19
+New York Jets,12,SOLD,jacobz2736

@@ -1,15 +1,15 @@
 spot,price,state,buyer
 Arizona Cardinals,50,OPEN,
 "Atlanta Falcons, Panthers, Jags",25,SOLD,louis1128
-Baltimore Ravens,15,OPEN,
+Baltimore Ravens,12,SOLD,kgrizzly
 Buffalo Bills,30,SOLD,amcrosby85
 Chicago Bears,24,SOLD,browtine
 Cincinnati Bengals,20,SOLD,klkcollectibles
 Cleveland Browns,13,SOLD,207cardz
-Dallas Cowboys,20,OPEN,
+Dallas Cowboys,16,SOLD,zakin50
 Denver Broncos,15,SOLD,saucedo3700
 Detroit Lions,11,SOLD,jamjam77835
-Green Bay Packers,15,OPEN,
+Green Bay Packers,10,SOLD,zakin50
 Houston Texans,7,SOLD,kamiro92
 Indianapolis Colts,5,SOLD,saucedo3700
 Kansas City Chiefs,24,SOLD,browtine
@@ -18,39 +18,39 @@ Los Angeles Chargers,1,SOLD,207cardz
 Los Angeles Rams,30,SOLD,kamiro92
 Miami Dolphins,15,SOLD,jg1cards
 Minnesota Vikings,10,SOLD,kamiro92
-New England Patriots,30,OPEN,
-New Orleans Saints,40,OPEN,
+New England Patriots,20,SOLD,zakin50
+New Orleans Saints,25,SOLD,andrewsla08510
 New York Giants,30,SOLD,louis1128
-New York Jets,40,OPEN,
+New York Jets,32,SOLD,zakin50
 Philadelphia Eagles and LSU ,20,SOLD,207cardz
 Pittsburgh Steelers,35,OPEN,
-San Francisco 49ers,25,OPEN,
-Seattle Seahawks,20,OPEN,
-Tampa Bay Buccaneers,25,OPEN,
+San Francisco 49ers,20,SOLD,zakin50
+Seattle Seahawks,11,SOLD,forgecardshop
+Tampa Bay Buccaneers,18,SOLD,maxscollection
 Tennessee Titans,75,OPEN,
 Washington Commanders,12,SOLD,frozenbird72
 Alabama,12,SOLD,saucedo3700
 Arizona State,3,SOLD,kamiro92
 Auburn,1,SOLD,kamiro92
-BYU,25,OPEN,
+BYU,18,SOLD,zakin50
 California,40,OPEN,
 Cincinnati,1,SOLD,swahili_samuria
-Florida,10,OPEN,
+Florida,5,SOLD,jg1cards
 Georgia,12,SOLD,207cardz
-Indiana,30,OPEN,
+Indiana,15,SOLD,browtine
 Miami,28,SOLD,louis1128
-Michigan,25,OPEN,
+Michigan,18,SOLD,traderjeffs
 Mississippi State,20,SOLD,henrymuddybut
 Notre Dame,60,SOLD,andrewlis
 Ohio State,10,SOLD,lisawag04509
-Oklahoma State,40,OPEN,
-Ole Miss,20,OPEN,
-South Carolina,25,OPEN,
+Oklahoma State,25,SOLD,postman_515
+Ole Miss,11,SOLD,louis1128
+South Carolina,20,SOLD,jg1cards
 Texas,65,SOLD,browtine
-Texas A&M,25,OPEN,
-USC,25,OPEN,
-Washington,25,OPEN,
+Texas A&M,10,SOLD,traderjeffs
+USC,15,SOLD,traderjeffs
+Washington,10,SOLD,louis1128
 All Other ACC (15 TEAMS) and ALL Other SEC,45,SOLD,andrewlis
-All Other Big 12 (12 TEAMS),25,OPEN,
+All Other Big 12 (12 TEAMS),20,SOLD,zakin50
 All Other Big Ten,30,SOLD,andrewlis
-All Other Colleges (18 TEAMS),25,OPEN,
+All Other Colleges (18 TEAMS),25,SOLD,andrewlis

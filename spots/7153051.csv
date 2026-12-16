@@ -1,6 +1,6 @@
 spot,price,state,buyer
-Akron,10,OPEN,
-Alabama,55,OPEN,
+Akron,1,SOLD,dham8238
+Alabama,40,SOLD,ohhale
 Appalachian State,5,SOLD,famoussheamus
 Arizona State,40,OPEN,
 Arkansas,14,SOLD,famoussheamus
@@ -10,42 +10,40 @@ Boise State,22,OPEN,
 Boston College,25,OPEN,
 BYU,56,SOLD,harleyguy1285
 California,49,SOLD,harleyguy1285
-Charlotte,10,OPEN,
+Charlotte,5,SOLD,aces3up
 Cincinnati,10.5,SOLD,famoussheamus
 Clemson,25,SOLD,famoussheamus
 Colorado,25,OPEN,
 Delaware,1,SOLD,bonnie727
-Florida,60,OPEN,
-Fresno State,10,OPEN,
-Georgia,45,OPEN,
+Fresno State,1,SOLD,terrytron
 Georgia Tech/Arizona,15,SOLD,swishschoolnate
 Houston,15,OPEN,
 Illinois,12,SOLD,lauraa9312
-Indiana,60,OPEN,
+Indiana,42,SOLD,ryancas22002
 Iowa,14,SOLD,harleyguy1285
 Iowa State,12,SOLD,nittanylion506
-Kansas State,20,OPEN,
+Kansas State,1,SOLD,tommy_2spins
 Kentucky,20,SOLD,bonnie727
-Louisville,20,OPEN,
+Louisville,10,SOLD,aye_deejay
 LSU,38,SOLD,bonnie727
 Marshall,10,OPEN,
 Maryland,25,OPEN,
 Miami,125,SOLD,terrytron
-Michigan,155,OPEN,
-Michigan State,15,OPEN,
+Michigan,125,SOLD,tommy_2spins
+Michigan State,1,SOLD,tommy_2spins
 Minnesota,15,OPEN,
 Mississippi State,46,SOLD,cola_bombsquad
 Missouri,15,OPEN,
-Navy,10,OPEN,
+Navy,5,SOLD,ryancas22002
 NC State,20,OPEN,
 Nebraska,40,OPEN,
 North Carolina,20,OPEN,
-Northwestern,15,OPEN,
+Northwestern,1,SOLD,tommy_2spins
 Notre Dame,115,SOLD,harleyguy1285
 Ohio State,75,OPEN,
 Oklahoma/Texas Tech/FSU,92,SOLD,ohhale
 Oklahoma State,69,SOLD,cola_bombsquad
-Ole Miss,60,OPEN,
+Ole Miss,45,SOLD,terrytron
 Penn State,15,OPEN,
 Pittsburgh,12,SOLD,nysports96
 Purdue,20,OPEN,
@@ -53,7 +51,7 @@ San Diego State/New Mexico,18,SOLD,tommy_2spins
 SMU,20,OPEN,
 South Carolina,85,OPEN,
 Southern Mississippi,2,SOLD,tommy_2spins
-Stanford,15,OPEN,
+Stanford,5,SOLD,tommy_2spins
 Syracuse,20,OPEN,
 TCU,20,OPEN,
 Tennessee,30,SOLD,famoussheamus
@@ -63,16 +61,16 @@ Texas State,2,SOLD,tommy_2spins
 Tulsa/Rutgers/Kansas,30,SOLD,lauraa9312
 UCF,12,SOLD,famoussheamus
 UCLA,20,OPEN,
-UConn,10,OPEN,
+UConn,1,SOLD,tommy_2spins
 UNLV,2,SOLD,tommy_2spins
 USC/Oregon,150,SOLD,bucketducker
-Utah,20,OPEN,
+Utah/Georgia/Florida,85,SOLD,bucketducker
 Vanderbilt/Louisiana ,18,SOLD,aye_deejay
 Virginia,20,OPEN,
 Virginia Tech,20,OPEN,
 Wake Forest,24,SOLD,bmason_breaks_and_memorabilia
 Washington,55,OPEN,
 West Virginia,25,OPEN,
-Western Michigan,10,OPEN,
+Western Michigan,1,SOLD,dham8238
 Wisconsin,20,OPEN,
-Wyoming,10,OPEN,
+Wyoming,1,SOLD,dham8238

@@ -1,34 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Dallas Cowboys,58,SOLD,bigglezworth
+Cleveland Browns,59,SOLD,bigglezworth
+New York Giants,53,SOLD,bigglezworth
+Buffalo Bills,65,SOLD,mmcrae2323
+#5,67,SOLD,mmcrae2323
+Philadelphia Eagles,58,SOLD,bigglezworth
+Pittsburgh Steelers,80,SOLD,bigglezworth
+Jacksonville Jaguars,71,SOLD,bigglezworth
+New England Patriots,73,SOLD,scuddmissle
+Chicago Bears,68,SOLD,6capper
+New York Jets,40,SOLD,bigglezworth
+Kansas City Chiefs,64,SOLD,gatesmarke
+#13,73,SOLD,bigglezworth
+Los Angeles Chargers,58,SOLD,rickroo
+MISC,35,SOLD,chranch1437
+Cincinnati Bengals,53,SOLD,hd_breakz
+Baltimore Ravens,59,SOLD,chranch1437
+New Orleans Saints,57,SOLD,chranch1437
+Minnesota Vikings,58,SOLD,chranch1437
+Detroit Lions,84,SOLD,chranch1437
+Arizona Cardinals,63,SOLD,chranch1437
+San Francisco 49ers,69,SOLD,chranch1437
+Tampa Bay Buccaneers,50,SOLD,6capper
+#24,59,SOLD,chranch1437
+#25,78,SOLD,chranch1437
+Tennessee Titans,56,SOLD,6capper
+Green Bay Packers,66,SOLD,chranch1437
+Indianapolis Colts,53,SOLD,scuddmissle
+Las Vegas Raiders,59,SOLD,scuddmissle
+Los Angeles Rams,27,SOLD,6capper
+Miami Dolphins,11,SOLD,bigglezworth
+Denver Broncos,9,SOLD,chicentral2
+Houston Texans,1,SOLD,chicentral2
+Seattle Seahawks,3,SOLD,msegoviano
+Washington Commanders,1,SOLD,chicentral2
+#36,2,SOLD,bigglezworth
+"Atlanta Falcons, Carolina Panthers",3,SOLD,carterken75737

@@ -1,37 +1,35 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Oregon,6,SOLD,oodrivero
+Washington / Boise State / UNLV / Fresno State,1,SOLD,awesomassager
+South Carolina,6,SOLD,awesomassager
+Pittsburgh / West Virginia / Syracuse / UConn,4,SOLD,oodrivero
+Florida State / UCF / Southern Miss,6,SOLD,poedaniel
+Arizona State / Arizona / Houston / Texas State,6,SOLD,mikewhi43883
+Georgia,7,SOLD,oodrivero
+California / Stanford / UCLA / San Diego State,8,SOLD,waynehags91
+Ole Miss,8,SOLD,waynehags91
+Baylor / Cincinnati,13,SOLD,poedaniel
+Miami,9,SOLD,mikewhi43883
+Texas,9,SOLD,warszone1
+Florida,1,SOLD,oodrivero
+Wisconsin / Michigan State / Kansas / Kansas State,5,SOLD,awesomassager
+Tennessee,5,SOLD,warszone1
+Notre Dame,2,SOLD,awesomassager
+Boston College / Virginia Tech / Virginia / North Carolina,8,SOLD,waynehags91
+"Michigan, Colorado / Utah / Wyoming / New Mexico",18,SOLD,awesomassager
+"Indiana / Purdue / Northwestern / Illinois, Vanderbilt / Mississippi State / Missouri / Louisiana",17,SOLD,awesomassager
+"USC, Clemson / NC State / Wake Forest / Charlotte",18,SOLD,oodrivero
+Penn State / Rutgers / Maryland / Delaware,9,SOLD,brianjan
+Alabama,11,SOLD,awesomassager
+Texas Tech / TCU / SMU / Tulsa,11,SOLD,brianjan
+Oklahoma,13,SOLD,oodrivero
+Oklahoma State,10,SOLD,brianjan
+Texas A&M,8,SOLD,brianjan
+#27,14,SOLD,travish1123
+BYU,13,SOLD,lobolob51507
+Nebraska / Iowa / Iowa State / Minnesota,13,SOLD,cotton21
+LSU,16,SOLD,hobbycollects_gordo
+Ohio State,17,SOLD,hobbycollects_gordo
+Auburn / Arkansas,11,SOLD,brianjan
+Louisville / Kentucky / Marshall / Akron,12,SOLD,brianjan
+Navy / Appalachian State / Georgia Tech / Western Michigan,8,SOLD,awesomassager

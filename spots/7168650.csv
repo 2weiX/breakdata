@@ -1,53 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-BYU,,OPEN,
-CALIFORNIA,,OPEN,
-INDIANA,,OPEN,
-MIAMIU,,OPEN,
-MICHIGAN,,OPEN,
-MISSISSIPPI STATE,,OPEN,
-NOTRE DAME,,OPEN,
-OKLAHOMA STATE,,OPEN,
-SOUTH CAROLINA,,OPEN,
-TEXAS,,OPEN,
-USC,,OPEN,
-WASHINGTON,,OPEN,
-KENTUCKY,,OPEN,
-CINCINATTI,,OPEN,
-VANDERBILT,,OPEN,
-OHIO STATE + LSU,,OPEN,
-OKLAHOMA,,OPEN,
-GEORGIA + ALABAMA,,OPEN,
-OLE MISS + OREGON,,OPEN,
-TEXAS A&M + TEXAS TECH,,OPEN,
+Pittsburgh Steelers,10,SOLD,mikeperham
+Arizona Cardinals,15,SOLD,bizisbiz
+MIAMIU,8,SOLD,mikeperham
+KENTUCKY,1,SOLD,mikeperham
+Detroit Lions,1,SOLD,mikeperham
+Tampa Bay Buccaneers,7,SOLD,mikeperham
+GEORGIA + ALABAMA,7,SOLD,mikeperham
+New York Jets,4,SOLD,mikeperham
+Minnesota Vikings,6,SOLD,mikeperham
+TEXAS A&M + TEXAS TECH,5,SOLD,mikeperham
+"Washington Commanders, OLE MISS + OREGON",17,SOLD,mikeperham
+"BYU, MISSISSIPPI STATE",25,SOLD,bizisbiz
+"Philadelphia Eagles, NOTRE DAME",33,SOLD,bizisbiz
+"San Francisco 49ers, OKLAHOMA STATE",15,SOLD,mikeperham
+INDIANA,11,SOLD,mikeperham
+MICHIGAN,9,SOLD,mikeperham
+New Orleans Saints,10,SOLD,mikeperham
+New England Patriots,9,SOLD,jasondav61000
+Cleveland Browns,10,SOLD,christopherwin02334
+Indianapolis Colts,10,SOLD,mikeperham
+Denver Broncos,10,SOLD,jasondav61000
+Carolina Panthers,11,SOLD,cown
+Baltimore Ravens,13,SOLD,cown
+Tradeback,10,SOLD,jasondav61000
+Los Angeles Rams,10,SOLD,cown
+"SOUTH CAROLINA, OHIO STATE + LSU",25,SOLD,mikeperham
+"Dallas Cowboys, WASHINGTON",23,SOLD,cown
+"Los Angeles Chargers, VANDERBILT",26,SOLD,mikeperham
+"CALIFORNIA, USC",25,SOLD,christopherwin02334
+Cincinnati Bengals,10,SOLD,jasondav61000
+Las Vegas Raiders,11,SOLD,mikeperham
+Tradeback,10,SOLD,cown
+Houston Texans,10,SOLD,silvertaco7666
+Atlanta Falcons,11,SOLD,mikeperham
+Tradeback,11,SOLD,silvertaco7666
+Seattle Seahawks,16,SOLD,jasondav61000
+OKLAHOMA,14,SOLD,silvertaco7666
