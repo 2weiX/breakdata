@@ -1,33 +1,18 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,14,SOLD,cardguy_kevin
+Carolina Panthers,13,SOLD,cgoodbar
+Chicago Bears,13,SOLD,cardguy_kevin
+Cincinnati Bengals,14,SOLD,cgoodbar
+Denver Broncos,14,SOLD,soulja317
+Detroit Lions,13,SOLD,nicknaksc
+Las Vegas Raiders,14,SOLD,soulja317
+Los Angeles Chargers,13,SOLD,nicknaksc
+Los Angeles Rams,13,SOLD,cgoodbar
+Miami Dolphins,14,SOLD,cardguy_kevin
+New England Patriots,13,SOLD,nicknaksc
+New Orleans Saints,13,SOLD,nicknaksc
+New York Giants,13,SOLD,nicknaksc
+San Francisco 49ers,13,SOLD,cgoodbar
+Seattle Seahawks,13,SOLD,nicknaksc
+#13,13,SOLD,cgoodbar
+#17,13,SOLD,wbb21

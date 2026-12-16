@@ -1,3 +1,90 @@
 spot,price,state,buyer
-Cincinnati Reds,232.8,SOLD,joeycorn1980
-Denver Broncos,133,SOLD,joeycorn1980
+#1,232.8,SOLD,joeycorn1980
+Denver Nuggets,133,SOLD,joeycorn1980
+#3,185,SOLD,joeycorn1980
+Milwaukee Bucks,206,SOLD,joeycorn1980
+#5,220,SOLD,joeycorn1980
+Philadelphia 76ers,214,SOLD,joeycorn1980
+#7,204,SOLD,ricky_tan_1
+Detroit Lions,214,SOLD,ricky_tan_1
+#9,203,SOLD,fizzy_
+#10,205,SOLD,fizzy_
+New York Yankees,215,SOLD,fizzy_
+New York Giants,170,SOLD,credit_card_declined
+Oklahoma City Thunder,175,SOLD,credit_card_declined
+Minnesota Vikings,190,SOLD,miracleseats
+Buffalo Bills,185,SOLD,credit_card_declined
+Los Angeles Dodgers,170,SOLD,credit_card_declined
+#17,175,SOLD,fizzy_
+Tampa Bay Buccaneers,180,SOLD,fizzy_
+Golden State Warriors,175,SOLD,grayghost1579
+Los Angeles Lakers,155,SOLD,credit_card_declined
+San Francisco Giants,232,SOLD,jojowoods5181
+Boston Red Sox,180,SOLD,barry33
+#23,200,SOLD,barry33
+SOCCER,180,SOLD,jojowoods5181
+#25,185,SOLD,barry33
+Cincinnati Bengals,188,SOLD,fizzy_
+#27,155,SOLD,barry33
+Chicago Bears,170,SOLD,feelsofree33
+Cleveland Browns,175,SOLD,barry33
+#30,175,SOLD,feelsofree33
+San Francisco 49ers,183,SOLD,ricky_tan_1
+Kansas City Royals,155,SOLD,barry33
+#33,160,SOLD,feelsofree33
+#34,155,SOLD,barry33
+Dallas Mavericks,160,SOLD,mikebww13
+#36,190,SOLD,mikebww13
+Cleveland Cavaliers,171,SOLD,feelsofree33
+Los Angeles Angels,175,SOLD,jsbrown7
+WNBA,185,SOLD,327cards
+#40,192,SOLD,jsbrown7
+#41,170,SOLD,327cards
+#42,187,SOLD,kuest
+ALL OTHER MISC,187,SOLD,kuest
+Minnesota Timberwolves,193,SOLD,kuest
+Houston Rockets,185,SOLD,feelsofree33
+#46,188,SOLD,tuggy32
+#47,187,SOLD,tuggy32
+#48,187,SOLD,kuest
+Dallas Cowboys,189,SOLD,barry33
+Toronto Raptors,192,SOLD,kuest
+#51,200,SOLD,kuest
+Los Angeles Rams,220,SOLD,kuest
+#53,210,SOLD,kuest
+New York Knicks,203,SOLD,jojowoods5181
+#55,190,SOLD,kuest
+#56,185,SOLD,kuest
+#57,201,SOLD,tuggy32
+Kansas City Chiefs,190,SOLD,undisclosedinformation
+#59,194,SOLD,undisclosedinformation
+Pittsburgh Pirates,188,SOLD,tuggy32
+Orlando Magic,190,SOLD,kuest
+#62,190,SOLD,kuest
+Detroit Pistons,190,SOLD,kuest
+#64,206,SOLD,kuest
+#65,207,SOLD,kuest
+Toronto Blue Jays,199,SOLD,ferdahobby7
+Green Bay Packers,192,SOLD,feelsofree33
+#68,202,SOLD,ferdahobby7
+#69,190,SOLD,barry33
+New England Patriots,207,SOLD,barry33
+#71,53,SOLD,ferdahobby7
+Los Angeles Chargers,142,SOLD,joeycorn1980
+Chicago Cubs,132,SOLD,joeycorn1980
+#74,180,SOLD,joeycorn1980
+Los Angeles Clippers,180,SOLD,joeycorn1980
+#76,175,SOLD,joeycorn1980
+#77,186,SOLD,joeycorn1980
+San Antonio Spurs,170,SOLD,jojowoods5181
+#79,100,SOLD,jojowoods5181
+#80,115,SOLD,jojowoods5181
+"TCG - POKEMON, DISNEY, ONE PIECE ETC",130,SOLD,jojowoods5181
+#82,175,SOLD,jojowoods5181
+Pittsburgh Steelers,125,SOLD,jojowoods5181
+#84,161,SOLD,feelsofree33
+#85,185,SOLD,kuest
+#86,185,SOLD,kuest
+Philadelphia Eagles,171,SOLD,kuest
+Miami Marlins,160,SOLD,jsellzcards
+#89,1,OPEN,

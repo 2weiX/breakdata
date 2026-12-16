@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Patrick Mahomes II (IV) (GG x2) (ETCH) (UV x2) (AUTO) (HELIX) (SE) (KAIJU) (LG) (TECMO),9999,OPEN,
+Patrick Mahomes II (IV) (GG x2) (ETCH) (UV x2) (AUTO) (HELIX) (SE) (KAIJU) (LG) (TECMO),5000,SOLD,danielmarg
 Tom Brady (IV) (KAIJU x2) (UV x2) (AUTO x4) (HELIX) (GG),8999,OPEN,
 Jaxson Dart (PREM1ERE) (AUTO x5) (RPA) (TECMO AUTO) (DUAL) (RR) (HELIX) (GG) (KAIJU) (UV) (TECMO) (IV) (91 AUTO),6999,OPEN,
 Fernando Mendoza (RR) (GG) (KAIJU) (IV) (ETCH) (UV) (91 AUTO) (AUTO x2) (DUAL),6999,OPEN,
@@ -12,7 +12,7 @@ Bo Nix (KAIJU) (ETCH) (91 AUTO) (AUTO x5) (DUAL) (PREM1ERE) (HELIX) (GG) (UV) + 
 Jaxon Smith-Njigba (IV) (MADDEN) (ETCH) (SBAN) (UV) (AUTO x3) (DUAL) (GOLD SHIELD AUTO) (GOLD SHIELD) (PREM1ERE),2250,SOLD,mathieufaucon
 Cam Ward (AUTO x5) (RPA) (PREM1ERE) (TECMO AUTO) (RR) (HELIX) (SE) (GG) (KAIJU) (LG) (UV) (TECMO) (91 AUTO),3999,OPEN,
 Tetairoa McMillan (ETCH) (AUTO x3) (DUAL) (GOLD SHIELD AUTO) (GOLD SHIELD) (PREM1ERE) (RR) (HELIX) (GG) (UV),3499,OPEN,
-Brock Purdy (IV) (GG) (ETCH) (AUTO x3) (DUAL) (HELIX) (UV),3499,OPEN,
+Brock Purdy (IV) (GG) (ETCH) (AUTO x3) (DUAL) (HELIX) (UV),2250,SOLD,mcgdustin
 CJ Stroud (IV) (GG) (PREM1ERE) (AUTO x2) (SE) + Tutu Atwell,2999,OPEN,
 Matthew Stafford (IV) (HELIX) (BUYBACK) (MADDEN) (ETCH) (UV) (AUTO x3) (GOLD SHIELD AUTO) (GOLD SHIELD),2999,OPEN,
 Jahmyr Gibbs (AUTO x3) (DUAL) (PREM1ERE) (SE) (GG) + Taliese Fuaga,2999,OPEN,
@@ -20,7 +20,7 @@ Puka Nacua (AUTO x5) (PREM1ERE) (DUAL) (HELIX) (SE),2499,OPEN,
 Brock Bowers (IV) (91 AUTO) (AUTO x4) (PREM1ERE) (DUAL) + Zach Wilson,2499,OPEN,
 Myles Garrett (IV) (KAIJU) (MADDEN) (TECMO) (UV) (TECMO AUTO) (GOLD SHIELD AUTO) (GOLD SHIELD) (AUTO x2),2499,OPEN,
 Bryce Young (IV) (GG) (HELIX) (91 AUTO) (AUTO x3) (DUAL) (PREM1ERE),2499,OPEN,
-Carnell Tate (RR) (GG) (HELIX) (KAIJU) (IV) (UV) (91 AUTO) (AUTO x2) (DUAL),1999,OPEN,
+Carnell Tate (RR) (GG) (HELIX) (KAIJU) (IV) (UV) (91 AUTO) (AUTO x2) (DUAL),1450,SOLD,uncledoodoo
 Jeremiyah Love (RR) (GG) (HELIX) (KAIJU) (IV) (ETCH) (UV) (91 AUTO) (AUTO x2) (DUAL),1399.99,SOLD,huskerviking
 Justin Jefferson (AUTO x3) (HELIX) (SE) (GG) (UV) (IV) (KAIJU) (TECMO) (TECMO AUTO),1999,OPEN,
 Shedeur Sanders (PREM1ERE) (AUTO) (RR) (GG),1999,OPEN,
@@ -36,7 +36,7 @@ Malik Nabers (AUTO x4) (SE),1249,OPEN,
 Lamar Jackson (IV) (KAIJU) (HELIX) (SE) (GG) (LG) (UV),1249,OPEN,
 Peyton Manning (AUTO x2) (UV),999,OPEN,
 Bijan Robinson (IV) (PREM1ERE) (HELIX) (SE) (GG) (UV),999,OPEN,
-Trevor Lawrence (IV) (GG) (ETCH) (AUTO),999,OPEN,
+Trevor Lawrence (IV) (GG) (ETCH) (AUTO),722,SOLD,uncledoodoo
 Justin Herbert (GG) (UV) (AUTO) (HELIX),999,OPEN,
 Emeka Egbuka (PREM1ERE) (AUTO x5) (RPA) (DUAL x2) (RR) (SE) (GG) (91 AUTO),999,OPEN,
 Dak Prescott (IV) (GG) (HELIX) (KAIJU) (ETCH) (AUTO x4) (DUAL) + James Pearce Jr.,899,OPEN,
@@ -62,7 +62,7 @@ Bucky Irving (PREM1ERE) (AUTO x2) (DUAL) + Tyler Allgeier,599,OPEN,
 CeeDee Lamb (AUTO x3) (DUAL) (HELIX) (SE) (GG) (UV),599,OPEN,
 Drew Allar (RR) (IV) (AUTO),499,OPEN,
 Cade Klubnik (RR) (AUTO),449,OPEN,
-Christian McCaffrey (UV) (91 AUTO) (AUTO) (SE),399,OPEN,
+Christian McCaffrey (UV) (91 AUTO) (AUTO) (SE),240,SOLD,brian33935
 Denzel Boston (RR) (IV) (DUAL) (AUTO),349,OPEN,
 Derrick Henry (TECMO) (UV) (AUTO x2) (TECMO AUTO) (HELIX) (SE) (GG),285,SOLD,stillandboxbreaks
 Jadarian Price (RR) (IV) (AUTO),349,OPEN,
@@ -79,13 +79,13 @@ Bo Jackson (AUTO) (TECMO AUTO) (TECMO) + Azareye'h Thomas (PREM1ERE),249,OPEN,
 Parker Washington (PREM1ERE),199,OPEN,
 Sean Taylor (UV),199,OPEN,
 Jalen Coker (PREM1ERE),199,OPEN,
-Ladd McConkey (AUTO x4) (PREM1ERE),199,OPEN,
+Ladd McConkey (AUTO x4) (PREM1ERE),150,SOLD,mann33
 Tez Johnson (AUTO x2) (RPA),199,OPEN,
 Arvell Reese (RR) (IV) (DUAL) (AUTO),150,SOLD,dch82082
-Christian Gonzalez (SBAN) (PREM1ERE),199,OPEN,
+Christian Gonzalez (SBAN) (PREM1ERE),125,SOLD,craigtheredscm
 Drew Brees (AUTO x2) (DUAL),159.2,SOLD,hard_cards
 Michael Wilson (AUTO) (PREM1ERE),199,OPEN,
-Randy Moss (AUTO x2),199,OPEN,
+Randy Moss (AUTO x2),150,SOLD,sportsarenacardsandbreaks
 Sonny Styles (RR) (IV) (AUTO),140,SOLD,rommeyk
 George Kittle (IV) (UV) (AUTO x2) (SE),125,SOLD,j2young74
 Blake Corum (PREM1ERE),125,SOLD,dmonopz

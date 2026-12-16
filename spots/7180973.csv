@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,27,SOLD,jaxpav
+Atlanta Falcons,66,SOLD,steamymotorboat
+Baltimore Ravens,135,SOLD,ryanhan41096
+Buffalo Bills,104,SOLD,delidad3
+Carolina Panthers,36,SOLD,asassen
+Chicago Bears,155,SOLD,dupbrent
+Cincinnati Bengals,86,SOLD,jaxpav
+Cleveland Browns,94,SOLD,dstezzi44
+Denver Broncos,96,SOLD,delidad3
+Detroit Lions,145,SOLD,dupbrent
+Green Bay Packers,61,SOLD,steamymotorboat
+Houston Texans,52,SOLD,jaxpav
+Indianapolis Colts,56,SOLD,jaxpav
+Jacksonville Jaguars,48,SOLD,cisners_onlysams
+Kansas City Chiefs,150,SOLD,buzzy_sports
+Las Vegas Raiders,97,SOLD,dstezzi44
+Los Angeles Chargers,98,SOLD,flandersnj32
+Los Angeles Rams,185,SOLD,asassen
+Miami Dolphins,54,SOLD,steamymotorboat
+Minnesota Vikings,149,SOLD,ryanhan41096
+New England Patriots,150,SOLD,flandersnj32
+New Orleans Saints,55,SOLD,steamymotorboat
+New York Giants,136,SOLD,dupbrent
+New York Jets,61,SOLD,cisners_onlysams
+Philadelphia Eagles,65,SOLD,ryanhan41096
+Pittsburgh Steelers,125,SOLD,dupbrent
+Seattle Seahawks,170,SOLD,asassen
+Tampa Bay Buccaneers,90,SOLD,steamymotorboat
+Tennessee Titans,28,SOLD,asassen
+Washington Commanders,64,SOLD,ryanhan41096
+MISC,99,SOLD,delidad3
+"Dallas Cowboys, San Francisco 49ers",745,SOLD,cisners_onlysams
+T,166,SOLD,asassen
+T,145,SOLD,dupbrent
+T,141,SOLD,dupbrent
+T,148,SOLD,flandersnj32
+T,150,SOLD,flandersnj32
+T,155,SOLD,dupbrent
+T,136,SOLD,ryanhan41096
+T,135,SOLD,flandersnj32
+T,76,SOLD,steamymotorboat
+T,100,SOLD,ryanhan41096
+T,92,SOLD,dstezzi44
+T,47,SOLD,jaxpav
+T,53,SOLD,jaxpav

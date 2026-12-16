@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,245,SOLD,jameszda
+Baltimore Ravens,102,SOLD,ileftwilsonontheisland
+Buffalo Bills,390,SOLD,gatorade_man
+Carolina Panthers,20,SOLD,jameszda
+Chicago Bears,235,SOLD,jsn9811
+Cincinnati Bengals,404,SOLD,ileftwilsonontheisland
+Cleveland Browns,421,SOLD,karim1995
+Dallas Cowboys,530,SOLD,ileftwilsonontheisland
+Denver Broncos,240,SOLD,ileftwilsonontheisland
+Detroit Lions,440,SOLD,ileftwilsonontheisland
+Green Bay Packers,235,SOLD,ileftwilsonontheisland
+Houston Texans,255,SOLD,farheezy
+Indianapolis Colts,38,SOLD,jameszda
+Jacksonville Jaguars,17,SOLD,ileftwilsonontheisland
+Kansas City Chiefs,521,SOLD,ileftwilsonontheisland
+Las Vegas Raiders,180,SOLD,olekennym
+Los Angeles Chargers,430,SOLD,mahomesfan1
+Los Angeles Rams,420,SOLD,jsn9811
+Minnesota Vikings,280,SOLD,jsn9811
+New England Patriots,420,SOLD,ileftwilsonontheisland
+New York Giants,401,SOLD,ileftwilsonontheisland
+Philadelphia Eagles,429,SOLD,ileftwilsonontheisland
+Pittsburgh Steelers,411,SOLD,jsn9811
+San Francisco 49ers,445,SOLD,jsn9811
+Seattle Seahawks,173,SOLD,gatorade_man
+Tampa Bay Buccaneers,127,SOLD,jameszda
+Tennessee Titans,11,SOLD,jameszda
+Washington Commanders,51,SOLD,jameszda
+MISC,178,SOLD,johnc28
+#1,394,SOLD,jsn9811
+#10,441,SOLD,jsn9811
+#12,450,SOLD,mahomesfan1
+#13,450,SOLD,jsn9811
+#14,440,SOLD,ileftwilsonontheisland
+#16,360,SOLD,jsn9811
+#17,245,SOLD,jsn9811
+#19,245,SOLD,ileftwilsonontheisland
+#20,240,SOLD,ileftwilsonontheisland
+#22,255,SOLD,ileftwilsonontheisland
+#23,260,SOLD,jsn9811
+#26,375,SOLD,farheezy
+#30,132,SOLD,johnc28
+#32,148,SOLD,olekennym
+"Arizona Cardinals, Miami Dolphins, New Orleans Saints, New York Jets",22,SOLD,ileftwilsonontheisland

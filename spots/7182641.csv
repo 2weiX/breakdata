@@ -1,31 +1,31 @@
 spot,price,state,buyer
-#1,9,SOLD,mrgnmtthw85
-#2,10,SOLD,beatsandslabs
-#3,10,SOLD,corrado331
-#4,9,SOLD,mrgnmtthw85
-#5,10,SOLD,monctonmojo
-#6,7,SOLD,rickyton51789
-#7,9,SOLD,rydavis
-#8,11,SOLD,frajilistix
-#9,9,SOLD,yoooguy
-#10,8,SOLD,amaturehour87
-#11,9,SOLD,beatsandslabs
-#12,9,SOLD,papa_g35
-#13,8,SOLD,noah_g___17
-#14,8,SOLD,noah_g___17
-#15,7,SOLD,rickyton51789
-#16,10,SOLD,patrickogh
-#17,9,SOLD,dfarky
-#18,48,SOLD,beatsandslabs
-#19,8,SOLD,frajilistix
-#20,8,SOLD,yoooguy
-#21,9,SOLD,dfarky
-#22,7,SOLD,dalman88
-#23,10,SOLD,beatsandslabs
-#24,8,SOLD,dfarky
-#25,8,SOLD,ogscubaguyver
-#26,9,SOLD,mucvin
-#27,7,SOLD,rickyton51789
-#28,7,SOLD,amaturehour87
-#29,9,SOLD,dfarky
-#30,8,SOLD,papa_g35
+Detroit Pistons,9,SOLD,mrgnmtthw85
+LA Lakers,10,SOLD,beatsandslabs
+Charlotte Hornets,10,SOLD,corrado331
+LA Clippers,9,SOLD,mrgnmtthw85
+Atlanta Hawks,10,SOLD,monctonmojo
+Minnesota Timberwolves,7,SOLD,rickyton51789
+New Orleans Pelicans,9,SOLD,rydavis
+Indiana Pacers,11,SOLD,frajilistix
+Cleveland Cavaliers,9,SOLD,yoooguy
+Memphis Grizzlies,8,SOLD,amaturehour87
+Milwaukee Bucks,9,SOLD,beatsandslabs
+New York Knicks,9,SOLD,papa_g35
+Denver Nuggets,8,SOLD,noah_g___17
+Houston Rockets,8,SOLD,noah_g___17
+Boston Celtics,7,SOLD,rickyton51789
+Phoenix Suns,10,SOLD,patrickogh
+Oklahoma City Thunder,9,SOLD,dfarky
+Brooklyn Nets,48,SOLD,beatsandslabs
+Golden State Warriors,8,SOLD,frajilistix
+Chicago Bulls,8,SOLD,yoooguy
+San Antonio Spurs,9,SOLD,dfarky
+Washington Wizards,7,SOLD,dalman88
+Utah Jazz,10,SOLD,beatsandslabs
+Dallas Mavericks,8,SOLD,dfarky
+Philadelphia Sixers,8,SOLD,ogscubaguyver
+Miami Heat,9,SOLD,mucvin
+Toronto Raptors,7,SOLD,rickyton51789
+Sacramento Kings,7,SOLD,amaturehour87
+Portland Trail Blazers,9,SOLD,dfarky
+Orlando Magic,8,SOLD,papa_g35

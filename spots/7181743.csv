@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Cincinnati Bengals,1,SOLD,violentbydesign
 Cleveland Browns,14,SOLD,no_whammies_
-#3,17,SOLD,themonk63
 Los Angeles Rams,23,SOLD,themonk63
 #5,16,SOLD,themonk63
 Las Vegas Raiders,26,SOLD,themonk63
@@ -29,4 +28,12 @@ Houston Texans,15,SOLD,mobilejoe
 Baltimore Ravens,30,SOLD,tylerwil23684
 New England Patriots,49,SOLD,donnytlovespeen
 Pittsburgh Steelers,49,SOLD,king_kooopa
-#31,1,OPEN,
+Detroit Lions,17,SOLD,themonk63
+Green Bay Packers,49,SOLD,king_kooopa
+#32,17,SOLD,themonk63
+Tampa Bay Buccaneers,1,SOLD,mobilejoe
+Washington Commanders,6,SOLD,blackopsbaseball21
+Seattle Seahawks,8,SOLD,violentbydesign
+New York Jets,11,SOLD,king_kooopa
+Jacksonville Jaguars,14,SOLD,violentbydesign
+MISC,44,SOLD,king_kooopa

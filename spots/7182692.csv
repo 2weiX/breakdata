@@ -1,0 +1,39 @@
+spot,price,state,buyer
+#1,30,SOLD,backtoback88
+Dallas Cowboys,33,SOLD,backtoback88
+Seattle Seahawks,30,SOLD,bigglezworth
+Pittsburgh Steelers,31,SOLD,charlie0826
+#5,34,SOLD,charlie0826
+#6,44,SOLD,jamiewy77
+Baltimore Ravens,44,SOLD,bigglezworth
+San Francisco 49ers,45,SOLD,jamiewy77
+Chicago Bears,41,SOLD,jamiewy77
+Los Angeles Chargers,43,SOLD,steelheaddan
+#11,47,SOLD,jamiewy77
+Houston Texans,40,SOLD,bigglezworth
+#13,40,SOLD,steelheaddan
+Los Angeles Rams,40,SOLD,masch
+#15,39,SOLD,masch
+Atlanta Falcons,40,SOLD,masch
+Philadelphia Eagles,37,SOLD,bigglezworth
+Jacksonville Jaguars,35,SOLD,bigglezworth
+Denver Broncos,37,SOLD,bigglezworth
+Kansas City Chiefs,53,SOLD,backtoback88
+New York Giants,40,SOLD,bigglezworth
+Carolina Panthers,30,SOLD,bigglezworth
+Cincinnati Bengals,34,SOLD,bigglezworth
+Arizona Cardinals,30,SOLD,backtoback88
+New England Patriots,34,SOLD,backtoback88
+Green Bay Packers,28,SOLD,backtoback88
+"Tennessee Titans, Washington Commanders",18,SOLD,jjoyner23
+Las Vegas Raiders,24,SOLD,jjoyner23
+MISC,22,SOLD,jamiewy77
+Tampa Bay Buccaneers,24,SOLD,masch
+Cleveland Browns,22,SOLD,jjoyner23
+Detroit Lions,16,SOLD,jjoyner23
+Buffalo Bills,16,SOLD,jjoyner23
+Indianapolis Colts,8,SOLD,jjoyner23
+Minnesota Vikings,7,SOLD,backtoback88
+New York Jets,2,SOLD,jjoyner23
+Miami Dolphins,2,SOLD,jjoyner23
+New Orleans Saints,5,SOLD,jjoyner23

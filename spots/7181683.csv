@@ -1,14 +1,14 @@
 spot,price,state,buyer
-AFC North,,OPEN,
-AFC East,,OPEN,
-AFC West,,OPEN,
-AFC South,,OPEN,
-NFC East,,OPEN,
-NFC West,,OPEN,
-NFC South,,OPEN,
-NFC North,,OPEN,
-KABOOM,,OPEN,
-Black Pandora,,OPEN,
-NFL Autos,,OPEN,
-MISC,,OPEN,
-NBA,,OPEN,
+AFC North,27,SOLD,amerspy1
+AFC East,34,SOLD,blackopsbaseball21
+AFC West,25,SOLD,danadou
+AFC South,22,SOLD,mariosantana10
+NFC East,27,SOLD,amerspy1
+NFC West,23,SOLD,gschwervo
+NFC South,22,SOLD,slaterk5
+NFC North,25,SOLD,_valdes_
+KABOOM,1,SOLD,danadou
+Black Pandora,25,SOLD,danadou
+NFL Autos,25,SOLD,mariosantana10
+MISC,25,SOLD,amerspy1
+NBA,25,SOLD,_valdes_
