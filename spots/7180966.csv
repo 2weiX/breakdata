@@ -1,12 +1,9 @@
 spot,price,state,buyer
 Detroit Lions,113,SOLD,lantzuh
 Los Angeles Rams,131,SOLD,ryanhan41096
-T,138,SOLD,lantzuh
 DOWNTOWN,117,SOLD,ryanhan41096
-T,105,SOLD,gardaitron39
 New York Giants,79,SOLD,gardaitron39
 DOWNTOWN,63,SOLD,bglenn1522
-T,88,SOLD,bglenn1522
 San Francisco 49ers,63,SOLD,masonriver
 New England Patriots,78,SOLD,steamymotorboat
 Jacksonville Jaguars,74,SOLD,gardaitron39
@@ -31,16 +28,9 @@ Cleveland Browns,41,SOLD,sweensween6
 Seattle Seahawks,38,SOLD,sweensween6
 Arizona Cardinals,48,SOLD,steamymotorboat
 Las Vegas Raiders,12,SOLD,vernelundfister
-T,41,SOLD,vernelundfister
 Miami Dolphins,38,SOLD,hyperpullz
-T,38,SOLD,ruenolan
-MISC,44,SOLD,ruenolan
-Kansas City Chiefs,45,SOLD,vernelundfister
-Indianapolis Colts,27,SOLD,hyperpullz
-Baltimore Ravens,1,SOLD,buzzy_sports
-New York Jets,0,SOLD,slantbreaks
-Atlanta Falcons,12,SOLD,alecburke23
-Tennessee Titans,0,SOLD,bryog
-New Orleans Saints,16,SOLD,alecburke23
-Washington Commanders,14,SOLD,vernelundfister
-Houston Texans,0,SOLD,slantbreaks
+#3,138,SOLD,lantzuh
+#5,105,SOLD,gardaitron39
+#8,88,SOLD,bglenn1522
+#33,41,SOLD,vernelundfister
+#35,1,OPEN,
