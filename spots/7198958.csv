@@ -1,34 +1,28 @@
 spot,price,state,buyer
-🧪 Arizona Cardinals 🔬,,OPEN,
-🧬 Atlanta Falcons ⚗️,,OPEN,
-⚡ Baltimore Ravens 🧫,,OPEN,
-🔮 Buffalo Bills ⚛️,,OPEN,
-🧲 Carolina Panthers 💥,,OPEN,
-🔬 Chicago Bears ☣️,,OPEN,
-☢️ Cincinnati Bengals 🧪,,OPEN,
-⚗️ Cleveland Browns 🧬,,OPEN,
-🧫 Dallas Cowboys 🔥,,OPEN,
-⚛️ Denver Broncos 🧲,,OPEN,
-💥 Detroit Lions 🔮,,OPEN,
-☣️ Green Bay Packers ⚡,,OPEN,
-🔥 Houston Texans ☢️,,OPEN,
-🧠 Indianapolis Colts 🦠,,OPEN,
-🦠 Jacksonville Jaguars 💉,,OPEN,
-💉 Kansas City Chiefs 🧬,,OPEN,
-🧪 Las Vegas Raiders ⚡,,OPEN,
-🔬 Los Angeles Chargers ⚛️,,OPEN,
-🧬 Los Angeles Rams 💥,,OPEN,
-⚗️ Miami Dolphins 🧲,,OPEN,
-🧫 Minnesota Vikings 🔮,,OPEN,
-⚛️ New England Patriots ☢️,,OPEN,
-🧲 New Orleans Saints ☣️,,OPEN,
-⚡ New York Giants 🧠,,OPEN,
-🔮 New York Jets 🦠,,OPEN,
-💥 Philadelphia Eagles 🧪,,OPEN,
-☢️ Pittsburgh Steelers 🔬,,OPEN,
-☣️ San Francisco 49ers ⚗️,,OPEN,
-🔥 Seattle Seahawks 🧫,,OPEN,
-🧠 Tampa Bay Buccaneers ⚡,,OPEN,
-🦠 Tennessee Titans ⚛️,,OPEN,
-💉 Washington Commanders 🔥,,OPEN,
-🧑‍🔬 MISC 🧪,,OPEN,
+🔮 Buffalo Bills ⚛️,65,SOLD,joncro17240
+🔬 Chicago Bears ☣️,35,SOLD,joncro17240
+💥 Detroit Lions 🔮,46,SOLD,joncro17240
+☣️ Green Bay Packers ⚡,32,SOLD,bisonlesh67
+💉 Kansas City Chiefs 🧬,16,SOLD,markbuyz
+🔬 Los Angeles Chargers ⚛️,30,SOLD,sanguineblade1129
+🧬 Los Angeles Rams 💥,35,SOLD,sanguineblade1129
+⚡ New York Giants 🧠,35,SOLD,joncro17240
+☢️ Pittsburgh Steelers 🔬,32,SOLD,bisonlesh67
+☣️ San Francisco 49ers ⚗️,32,SOLD,joncro17240
+🔥 Seattle Seahawks 🧫,30,SOLD,hutch801
+🧠 Tampa Bay Buccaneers ⚡,35,SOLD,sanguineblade1129
+#2,30,SOLD,sanguineblade1129
+"🧬 Atlanta Falcons ⚗️, ⚛️ New England Patriots ☢️",19,SOLD,markbuyz
+#8,40,SOLD,joncro17240
+#12,35,SOLD,joncro17240
+#13,26,SOLD,hutch801
+#17,25,SOLD,hutch801
+#18,28,SOLD,sanguineblade1129
+#20,27,SOLD,sanguineblade1129
+"⚡ Baltimore Ravens 🧫, 🧫 Dallas Cowboys 🔥",79,SOLD,sanguineblade1129
+"🔥 Houston Texans ☢️, 🧑‍🔬 MISC 🧪",78,SOLD,squidbilly469
+"🧠 Indianapolis Colts 🦠, 💥 Philadelphia Eagles 🧪",81,SOLD,sanguineblade1129
+#24,30,SOLD,hutch801
+"☢️ Cincinnati Bengals 🧪, 🦠 Jacksonville Jaguars 💉",39,SOLD,squidbilly469
+"🧪 Arizona Cardinals 🔬, 🧫 Minnesota Vikings 🔮",0,SOLD,sanguineblade1129
+"🧲 Carolina Panthers 💥, ⚗️ Cleveland Browns 🧬, ⚛️ Denver Broncos 🧲, 🧪 Las Vegas Raiders ⚡, ⚗️ Miami Dolphins 🧲, 🧲 New Orleans Saints ☣️, 🔮 New York Jets 🦠, 🦠 Tennessee Titans ⚛️, 💉 Washington Commanders 🔥",50,SOLD,squidbilly469

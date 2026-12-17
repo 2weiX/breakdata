@@ -1,33 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,250,OPEN,
-Atlanta Falcons,100,OPEN,
+Arizona Cardinals,220,SOLD,aleccan31204
+Atlanta Falcons,90,SOLD,aleccan31204
 Baltimore Ravens,130,OPEN,
-Buffalo Bills,275,OPEN,
-Carolina Panthers,130,OPEN,
-Chicago Bears,300,OPEN,
-Cincinnati Bengals,230,OPEN,
-Cleveland Browns,185,OPEN,
-Dallas Cowboys,215,OPEN,
-Denver Broncos,200,OPEN,
+Buffalo Bills,240,SOLD,lwinn1439
+Carolina Panthers,115,SOLD,hightimes94
+Chicago Bears,300,SOLD,asiansens8ion
+Cleveland Browns,166.5,SOLD,dramabeat21
+Dallas Cowboys,191,SOLD,thecatdaddy1
+Denver Broncos,175,SOLD,aleccan31204
 Detroit Lions,170,OPEN,
 Green Bay Packers,100,OPEN,
-Houston Texans,60,OPEN,
+Houston Texans,60,SOLD,aleccan31204
 Indianapolis Colts,100,OPEN,
-Jacksonville Jaguars,80,OPEN,
+Jacksonville Jaguars,64,SOLD,thecatdaddy1
 Kansas City Chiefs,250,OPEN,
-Las Vegas Raiders,600,OPEN,
+Las Vegas Raiders,690,SOLD,chitown_breakz
 Los Angeles Chargers,100,OPEN,
 Los Angeles Rams,300,OPEN,
-Miami Dolphins,70,OPEN,
+Miami Dolphins,69,OPEN,
 Minnesota Vikings,125,OPEN,
 New England Patriots,350,OPEN,
 New Orleans Saints,155,SOLD,rjhumes17
-New York Giants,250,OPEN,
+New York Giants,220,SOLD,mackburtlin
 New York Jets,180,OPEN,
 Philadelphia Eagles,200,OPEN,
 Pittsburgh Steelers,200,OPEN,
 San Francisco 49ers,300,OPEN,
 Seattle Seahawks,180,OPEN,
 Tampa Bay Buccaneers,215,OPEN,
-Tennessee Titans,250,OPEN,
+Tennessee Titans,250,SOLD,littlepack
 Washington Commanders,200,OPEN,

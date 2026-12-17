@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,110,OPEN,
-Atlanta Falcons,50,OPEN,
+Atlanta Falcons,34,SOLD,lone_star_putters
 Baltimore Ravens,80,OPEN,
 Buffalo Bills,82,SOLD,chrisbol18022
 Carolina Panthers,30,SOLD,brettyboo0670
@@ -17,7 +17,7 @@ Jacksonville Jaguars,60,OPEN,
 Kansas City Chiefs,90,SOLD,jasonhig06015
 Las Vegas Raiders,154,SOLD,chrisbol18022
 Los Angeles Chargers,50,OPEN,
-Miami Dolphins,46,OPEN,
+Miami Dolphins,30,SOLD,lone_star_putters
 Minnesota Vikings,52,SOLD,brettyboo0670
 New England Patriots,110,OPEN,
 New Orleans Saints,80,OPEN,
