@@ -1,0 +1,33 @@
+spot,price,state,buyer
+Detroit Lions,10,SOLD,steamymotorboat
+Buffalo Bills,15,SOLD,steamymotorboat
+Denver Broncos,15,SOLD,steamymotorboat
+Indianapolis Colts,11,SOLD,roberts082894
+Atlanta Falcons,21,SOLD,michaelfox50204
+New England Patriots,20,SOLD,lieffring
+Arizona Cardinals,21,SOLD,lieffring
+Dallas Cowboys,19,SOLD,doublegrips
+Kansas City Chiefs,32,SOLD,doublegrips
+Cincinnati Bengals,32,SOLD,lieffring
+trade,19,SOLD,doublegrips
+trade,18,SOLD,steamymotorboat
+New York Giants,17,SOLD,steamymotorboat
+NIL/COLLEGE,20,SOLD,doublegrips
+Jacksonville Jaguars,17,SOLD,coppus
+Las Vegas Raiders,11,SOLD,coppus
+Minnesota Vikings,20,SOLD,smwdna
+Baltimore Ravens,9,SOLD,steamymotorboat
+trade,21,SOLD,smwdna
+Pittsburgh Steelers,24,SOLD,lieffring
+trade,21,SOLD,smwdna
+New York Jets,23,SOLD,jasonscottmcfarland
+San Francisco 49ers,21,SOLD,smwdna
+Los Angeles Rams,18,SOLD,breakdaddy
+Los Angeles Chargers,17,SOLD,smwdna
+trade,22,SOLD,gerryryker
+Washington Commanders,21,SOLD,gerryryker
+Green Bay Packers,18,SOLD,ayorudaaay
+Tennessee Titans,18,SOLD,doublegrips
+Philadelphia Eagles,24,SOLD,jagreenjr
+Chicago Bears,20,SOLD,jagreenjr
+#32,1,OPEN,

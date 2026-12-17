@@ -1,4 +1,4 @@
 spot,price,state,buyer
-SEC,10,OPEN,
-"ND, ACC, BIG12",10,OPEN,
-BIG 10,10,OPEN,
+SEC,15,SOLD,shecov
+"ND, ACC, BIG12",16,SOLD,shecov
+BIG 10,17,SOLD,brushgoblin
