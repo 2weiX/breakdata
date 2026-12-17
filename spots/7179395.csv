@@ -1,12 +1,11 @@
 spot,price,state,buyer
 Arizona Cardinals,27,OPEN,
-Atlanta Falcons,22,OPEN,
+Atlanta Falcons,17,SOLD,dripskoolcollection
 Baltimore Ravens,25,OPEN,
 Buffalo Bills,25,OPEN,
 Carolina Panthers,25,OPEN,
 Chicago Bears,28,SOLD,geezythegreat
-Cincinnati Bengals,25,OPEN,
-Cleveland Browns,25,OPEN,
+Cleveland Browns,19,SOLD,snappertapper
 Dallas Cowboys,24,SOLD,sloppyjoetradingco
 Denver Broncos,35,OPEN,
 Detroit Lions,27,OPEN,
@@ -25,7 +24,7 @@ New Orleans Saints,30,OPEN,
 New York Giants,30,OPEN,
 New York Jets,22,OPEN,
 Philadelphia Eagles,23,OPEN,
-Pittsburgh Steelers,25,OPEN,
+Pittsburgh Steelers,25,SOLD,itsloading
 San Francisco 49ers,27,OPEN,
 Seattle Seahawks,20,OPEN,
 Tampa Bay Buccaneers,25,OPEN,
@@ -36,3 +35,4 @@ BIG 12,50,OPEN,
 BIG 10,50,OPEN,
 ACC,45,OPEN,
 NOTRE DAME &ALL NON POWER 4 TEAMS,45,OPEN,
+Cincinnati Bengals on both,40,SOLD,cookinupcollectibles

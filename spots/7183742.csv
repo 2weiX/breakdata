@@ -1,33 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,22,SOLD,alexhen27613
+Atlanta Falcons,27,SOLD,biggie_eyoh
+Baltimore Ravens,26,SOLD,biggie_eyoh
+Buffalo Bills,23,SOLD,jwells34
+Carolina Panthers,1,SOLD,jwells34
+Chicago Bears,26,SOLD,biggie_eyoh
+Cincinnati Bengals,24,SOLD,coco_89
+Cleveland Browns,19,SOLD,borzy
+Dallas Cowboys,22,SOLD,borzy
+Denver Broncos,24,SOLD,jwells34
+Detroit Lions,26,SOLD,borzy
+Green Bay Packers,23,SOLD,borzy
+Houston Texans,25,SOLD,biggie_eyoh
+Indianapolis Colts,27,SOLD,alexhen27613
+Jacksonville Jaguars,21,SOLD,coco_89
+Kansas City Chiefs,32,SOLD,alexhen27613
+Las Vegas Raiders,30,SOLD,biggie_eyoh
+Los Angeles Chargers,25,SOLD,christophermac40690
+Los Angeles Rams,21,SOLD,mucvin
+Miami Dolphins,23,SOLD,coco_89
+Minnesota Vikings,21,SOLD,jwells34
+New England Patriots,22,SOLD,biggie_eyoh
+New Orleans Saints,27,SOLD,borzy
+New York Giants,21,SOLD,borzy
+New York Jets,17,SOLD,borzy
+Philadelphia Eagles,27,SOLD,borzy
+Pittsburgh Steelers,32,SOLD,biggie_eyoh
+San Francisco 49ers,26,SOLD,biggie_eyoh
+Seattle Seahawks,26,SOLD,biggie_eyoh
+Tampa Bay Buccaneers,27,SOLD,alexhen27613
+Tennessee Titans,26,SOLD,coco_89
+Washington Commanders,25,SOLD,coco_89
+#7,27,SOLD,biggie_eyoh
+#11,27,SOLD,biggie_eyoh

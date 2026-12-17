@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,190,OPEN,
+Arizona Cardinals,185,OPEN,
 Atlanta Falcons,50,OPEN,
 Baltimore Ravens,120,OPEN,
 Buffalo Bills,175,OPEN,
@@ -26,7 +26,7 @@ New York Giants,135,OPEN,
 New York Jets,165,OPEN,
 Philadelphia Eagles,185,OPEN,
 Pittsburgh Steelers,125,OPEN,
-San Francisco 49ers,135,OPEN,
+San Francisco 49ers,1,SOLD,scotka
 Seattle Seahawks,95,OPEN,
 Tampa Bay Buccaneers,120,OPEN,
 Tennessee Titans,200,OPEN,
