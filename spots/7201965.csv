@@ -1,38 +1,49 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-OMG 1,,OPEN,
-OMG 2,,OPEN,
-OMG 3,,OPEN,
-OMG 4,,OPEN,
+Cincinnati Bengals,27,SOLD,prepper616
+Green Bay Packers,30,SOLD,willriv43766
+Pittsburgh Steelers,26,SOLD,dropndimes
+Philadelphia Eagles,29,SOLD,prepper616
+OMG 3,29,SOLD,prepper616
+#6,26,SOLD,steamymotorboat
+Cleveland Browns,27,SOLD,steamymotorboat
+#8,29,SOLD,bglenn1522
+Seattle Seahawks,29,SOLD,bglenn1522
+New York Giants,29,SOLD,steamymotorboat
+Minnesota Vikings,29,SOLD,steamymotorboat
+Los Angeles Chargers,30,SOLD,steamymotorboat
+Chicago Bears,29,SOLD,steamymotorboat
+Kansas City Chiefs,29,SOLD,steamymotorboat
+OMG 4,29,SOLD,steamymotorboat
+#16,28,SOLD,steamymotorboat
+Baltimore Ravens,26,SOLD,steamymotorboat
+OMG 1,26,SOLD,steamymotorboat
+OMG 2,26,SOLD,steamymotorboat
+Los Angeles Rams,25,SOLD,steamymotorboat
+New England Patriots,21,SOLD,steamymotorboat
+Carolina Panthers,15,SOLD,prepper616
+Dallas Cowboys,11,SOLD,prepper616
+Miami Dolphins,11,SOLD,dropndimes
+Las Vegas Raiders,15,SOLD,steve120722
+Buffalo Bills,15,SOLD,steve120722
+Arizona Cardinals,20,SOLD,steamymotorboat
+Denver Broncos,16,SOLD,steve120722
+Detroit Lions,17,SOLD,steve120722
+#30,18,SOLD,steamymotorboat
+Jacksonville Jaguars,19,SOLD,ahammill
+#32,20,SOLD,steamymotorboat
+#33,21,SOLD,steve120722
+Washington Commanders,21,SOLD,ahammill
+Tampa Bay Buccaneers,22,SOLD,dropndimes
+#36,21,SOLD,ahammill
+#37,20,SOLD,steve120722
+New Orleans Saints,17,SOLD,ahammill
+#39,17,SOLD,steamymotorboat
+San Francisco 49ers,17,SOLD,dropndimes
+New York Jets,8,SOLD,ahammill
+MISC,17,SOLD,prepper616
+Atlanta Falcons,5,SOLD,dropndimes
+Tennessee Titans,4,SOLD,prepper616
+Houston Texans,5,SOLD,steve120722
+Indianapolis Colts,3,SOLD,bglenn1522
+#47,1,SOLD,dropndimes
+#48,2,SOLD,ahammill

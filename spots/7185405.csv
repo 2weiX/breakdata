@@ -1,33 +1,21 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+New Orleans Saints,18,SOLD,rojo112233
+Carolina Panthers,20,SOLD,rojo112233
+Cleveland Browns,16,SOLD,cfam47
+Seattle Seahawks,19,SOLD,rojo112233
+Miami Dolphins,18,SOLD,rojo112233
+New York Jets,21,SOLD,rojo112233
+Chicago Bears,21,SOLD,rojo112233
+Tampa Bay Buccaneers,23,SOLD,nmsasquatch
+Tennessee Titans,22,SOLD,rojo112233
+San Francisco 49ers,24,SOLD,rojo112233
+New England Patriots,24,SOLD,rojo112233
+Baltimore Ravens,7,SOLD,cfam47
+Washington Commanders,18,SOLD,cfam47
+New York Giants,18,SOLD,cfam47
+Indianapolis Colts,20,SOLD,rojo112233
+Cincinnati Bengals,15,SOLD,cfam47
+Buffalo Bills,8,SOLD,rojo112233
+"Los Angeles Rams, Pittsburgh Steelers",12,SOLD,rojo112233
+"Detroit Lions, Jacksonville Jaguars",16,SOLD,rojo112233
+Green Bay Packers,11,SOLD,cfam47

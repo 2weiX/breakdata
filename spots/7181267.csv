@@ -1,33 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Cincinnati Bengals,3,SOLD,stephanheb
+Tennessee Titans,4,SOLD,kextronixx
+New York Giants,4,SOLD,trvin
+San Francisco 49ers,4,SOLD,germanhawkscards
+Los Angeles Chargers,3,SOLD,konradkarsch
+New York Jets,5,SOLD,kextronixx
+Kansas City Chiefs,1,SOLD,konradkarsch
+Cleveland Browns,4,SOLD,trvin
+Los Angeles Rams,4,SOLD,kextronixx
+Buffalo Bills,3,SOLD,konradkarsch
+Carolina Panthers,3,SOLD,konradkarsch
+Minnesota Vikings,4,SOLD,kextronixx
+Miami Dolphins,4,SOLD,stephanheb
+Green Bay Packers,4,SOLD,kextronixx
+Washington Commanders,3,SOLD,konradkarsch
+Chicago Bears,5,SOLD,kextronixx
+Jacksonville Jaguars,4,SOLD,darth_olli
+Houston Texans,4,SOLD,kextronixx
+Philadelphia Eagles,3,SOLD,konradkarsch
+Denver Broncos,3,SOLD,konradkarsch
+Baltimore Ravens,3,SOLD,konradkarsch
+Seattle Seahawks,4,SOLD,kextronixx
+Pittsburgh Steelers,3,SOLD,konradkarsch
+Detroit Lions,4,SOLD,germanhawkscards
+Arizona Cardinals,3,SOLD,kextronixx
+#26,4,SOLD,konradkarsch
