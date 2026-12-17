@@ -1,0 +1,43 @@
+spot,price,state,buyer
+#1,200,SOLD,el_mon
+Pittsburgh Steelers,200,SOLD,el_mon
+Cleveland Browns,210,SOLD,daltondaf
+Minnesota Vikings,185,SOLD,murphdog1
+#5,190,SOLD,daltondaf
+Kansas City Chiefs,229,SOLD,y_top
+New York Giants,230,SOLD,daltondaf
+#8,245,SOLD,y_top
+NIL,256,SOLD,y_top
+#10,249,SOLD,murphdog1
+Green Bay Packers,256,SOLD,y_top
+Denver Broncos,200,SOLD,el_mon
+Chicago Bears,212,SOLD,y_top
+Detroit Lions,175,SOLD,daltondaf
+Cincinnati Bengals,194,SOLD,daltondaf
+#16,155,SOLD,lukejaf
+#17,175,SOLD,daltondaf
+Atlanta Falcons,190,SOLD,daltondaf
+#19,181,SOLD,murphdog1
+#20,195,SOLD,murphdog1
+Los Angeles Chargers,205,SOLD,grillinator86
+#22,195,SOLD,jaf_sports
+#23,194,SOLD,el_mon
+New England Patriots,194,SOLD,el_mon
+#25,175,SOLD,murphdog1
+Buffalo Bills,155,SOLD,murphdog1
+#27,150,SOLD,el_mon
+Dallas Cowboys,209,SOLD,el_mon
+#29,250,SOLD,jaf_sports
+Los Angeles Rams,175,SOLD,murphdog1
+Baltimore Ravens,175,SOLD,el_mon
+San Francisco 49ers,155,SOLD,murphdog1
+Seattle Seahawks,1,SOLD,jdizzle313
+Philadelphia Eagles,70,SOLD,grillinator86
+#35,91,SOLD,grillinator86
+Tennessee Titans,86,SOLD,steve0h1
+#37,77,SOLD,murphdog1
+"Arizona Cardinals, Houston Texans, New York Jets",74,SOLD,willeyswarehouse25
+"Indianapolis Colts, Miami Dolphins",68,SOLD,willeyswarehouse25
+"Carolina Panthers, New Orleans Saints",76,SOLD,willeyswarehouse25
+"Jacksonville Jaguars, Washington Commanders",72,SOLD,willeyswarehouse25
+"Las Vegas Raiders, Tampa Bay Buccaneers",80,SOLD,willeyswarehouse25

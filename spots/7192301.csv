@@ -1,0 +1,11 @@
+spot,price,state,buyer
+PACK 2,25,SOLD,mathewsams
+PACK 1,25,SOLD,stevenkoh
+PACK 4,38,SOLD,ayo_theedle
+HIT PACK,21.25,SOLD,tehbigkards
+B2 P4,25,SOLD,stevenkoh
+B2 P3,25,SOLD,stevenkoh
+B2 P2,25,SOLD,stevenkoh
+PACK 3,25,SOLD,stevenkoh
+B2 HP,21.25,SOLD,stevenkoh
+#10,1,OPEN,

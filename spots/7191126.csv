@@ -1,0 +1,45 @@
+spot,price,state,buyer
+CIN Bengals + CIN Reds,37,SOLD,steelheaddan
+CHI Bears + CHI Bulls + CHI Cubs,43,SOLD,theluckbreak
+#3,46,SOLD,theluckbreak
+#4,39,SOLD,steelheaddan
+#5,40,SOLD,steelheaddan
+LA Rams + LA Lakers + LA Angels,56,SOLD,steelheaddan
+GB Packers + MIL Bucks + MIL Brewers,32.3,SOLD,thegoatcaleb
+BUF Bills + TOR Raptors + TOR Blue Jays,39,SOLD,thegoatcaleb
+CLE Browns + CLE Cavaliers + CLE Guardians,51,SOLD,bigglezworth
+#10,41,SOLD,thegoatcaleb
+PHI Eagles + PHI 76ers + PHI Phillies,38,SOLD,apeezyopc
+SF 49ers + GS Warriors + SF Giants,39,SOLD,thegoatcaleb
+DEN Broncos + DEN Nuggets + CO Rockies,37,SOLD,thegoatcaleb
+#14,38,SOLD,theluckbreak
+PIT Steelers + SA Spurs + PIT Pirates,39,SOLD,thegoatcaleb
+DAL Cowboys + DAL Mavericks + TX Rangers,35,SOLD,apeezyopc
+#17,32,SOLD,bigglezworth
+MIN Vikings + MIN Timberwolves + MIN Twins,51,SOLD,bigglezworth
+NY Giants + NY Knicks + NY Yankees,48,SOLD,apeezyopc
+MISC,32,SOLD,theluckbreak
+#21,38,SOLD,bigglezworth
+DET Lions + DET Pistons + DET Tigers,25,SOLD,thegoatcaleb
+#23,46,SOLD,steelheaddan
+LA Chargers + LA Clippers + LA Dodgers,44,SOLD,thegoatcaleb
+#25,19,SOLD,thegoatcaleb
+TEN Titans + MEM Grizzlies + STL Cardinals,28,SOLD,thegoatcaleb
+#27,39,SOLD,weavyfam
+BAL Ravens + SAC Kings + BAL Orioles,33,SOLD,weavyfam
+#29,25,SOLD,thegoatcaleb
+IND Colts + IND Pacers + CHI White Sox,38,SOLD,weavyfam
+#31,24,SOLD,thegoatcaleb
+KC Chiefs + OKC Thunder + KC Royals,43,SOLD,weavyfam
+SEA Seahawks + POR Trail Blazers + SEA Mariners,16,SOLD,thegoatcaleb
+LV Raiders + UTA Jazz + OK Athletics,34,SOLD,anotherone149
+NE Patriots + BOS Celtics + BOS Red Sox,38,SOLD,weavyfam
+HOU Texans + HOU Rockets + HOU Astros,13,SOLD,anotherone149
+#37,12,SOLD,anotherone149
+CAR Panthers + CHA Hornets,3,SOLD,anotherone149
+AZ Cardinals + PHX Suns + AZ Diamondbacks,8,SOLD,williades
+JAX Jaguars + SD Padres,13,SOLD,williades
+TB Buccaneers + ORL Magic + TB Rays,10,SOLD,williades
+ATL Falcons + ATL Hawks + ATL Braves,3,SOLD,krug
+WAS Commanders + WAS Wizards + WAS Nationals,4,SOLD,krug
+"MIA Dolphins + MIA Heat + MIA Marlins, NY Jets + BK Nets + NY Mets, NO Saints + NO Pelicans",13,SOLD,williades

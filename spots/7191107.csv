@@ -1,0 +1,44 @@
+spot,price,state,buyer
+#1,62,SOLD,tyb1659
+BUF Bills + TOR Raptors + TOR Blue Jays,64,SOLD,tyb1659
+#3,62,SOLD,apeezyopc
+SF 49ers + GS Warriors + SF Giants,81,SOLD,bigglezworth
+#5,65,SOLD,apeezyopc
+DEN Broncos + DEN Nuggets + CO Rockies,59,SOLD,bigglezworth
+KC Chiefs + OKC Thunder + KC Royals,81,SOLD,bigglezworth
+#8,59,SOLD,apeezyopc
+NE Patriots + BOS Celtics + BOS Red Sox,59,SOLD,apeezyopc
+#10,60,SOLD,bigglezworth
+NY Giants + NY Knicks + NY Yankees,37,SOLD,apeezyopc
+DAL Cowboys + DAL Mavericks + TX Rangers,32,SOLD,apeezyopc
+PIT Steelers + SA Spurs + PIT Pirates,51,SOLD,bigglezworth
+BAL Ravens + SAC Kings + BAL Orioles,34,SOLD,bigglezworth
+#15,43,SOLD,bigglezworth
+CLE Browns + CLE Cavaliers + CLE Guardians,65,SOLD,bigglezworth
+#17,40,SOLD,bigglezworth
+PHI Eagles + PHI 76ers + PHI Phillies,39,SOLD,tyb1659
+GB Packers + MIL Bucks + MIL Brewers,35,SOLD,tyb1659
+#20,57,SOLD,bigglezworth
+MIN Vikings + MIN Timberwolves + MIN Twins,51,SOLD,tyb1659
+LV Raiders + UTA Jazz + OK Athletics,28,SOLD,apeezyopc
+#23,42,SOLD,apeezyopc
+CIN Bengals + CIN Reds,41,SOLD,stevewins84
+#25,38,SOLD,markfin66093
+TB Buccaneers + ORL Magic + TB Rays,56,SOLD,markfin66093
+#27,47,SOLD,stevewins84
+#28,37,SOLD,stevewins84
+CHI Bears + CHI Bulls + CHI Cubs,66,SOLD,markfin66093
+SEA Seahawks + POR Trail Blazers + SEA Mariners,38,SOLD,steelheaddan
+LA Chargers + LA Clippers + LA Dodgers,56,SOLD,steelheaddan
+DET Lions + DET Pistons + DET Tigers,18,SOLD,stevewins84
+MISC,18,SOLD,stevewins84
+#34,21,SOLD,stevewins84
+TEN Titans + MEM Grizzlies + STL Cardinals,17,SOLD,dlove3434
+HOU Texans + HOU Rockets + HOU Astros,18,SOLD,stevewins84
+#37,15,SOLD,bigglezworth
+LA Rams + LA Lakers + LA Angels,30,SOLD,markfin66093
+IND Colts + IND Pacers + CHI White Sox,1,SOLD,bigglezworth
+JAX Jaguars + SD Padres,3,SOLD,dlove3434
+CAR Panthers + CHA Hornets,8,SOLD,dlove3434
+WAS Commanders + WAS Wizards + WAS Nationals,1,SOLD,robertdod73348
+"AZ Cardinals + PHX Suns + AZ Diamondbacks, MIA Dolphins + MIA Heat + MIA Marlins, ATL Falcons + ATL Hawks + ATL Braves, NY Jets + BK Nets + NY Mets, NO Saints + NO Pelicans",8,SOLD,robertdod73348

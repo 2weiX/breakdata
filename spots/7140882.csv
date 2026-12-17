@@ -1,0 +1,33 @@
+spot,price,state,buyer
+Arizona Cardinals,195,OPEN,
+Atlanta Falcons,60,OPEN,
+Baltimore Ravens,75,OPEN,
+Buffalo Bills,90,SOLD,bdr_sportscards
+Carolina Panthers,70,OPEN,
+Chicago Bears,85,SOLD,stephaniehar83245
+Cincinnati Bengals,110,SOLD,dwest8533
+Cleveland Browns,100,SOLD,drk115
+Dallas Cowboys,85,SOLD,dudewheresmycards2025
+Denver Broncos,62,SOLD,stephaniehar83245
+Detroit Lions,70,SOLD,justinmor32467
+Green Bay Packers,60,SOLD,mattpatrick1125
+Houston Texans,55,OPEN,
+Indianapolis Colts,43,SOLD,arodtaylor
+Jacksonville Jaguars,52,SOLD,knnthp3
+Kansas City Chiefs,84,SOLD,dplattner
+Los Angeles Chargers,22,SOLD,perfripscards
+Los Angeles Rams,155,OPEN,
+Miami Dolphins,55,SOLD,rharr4493
+Minnesota Vikings,52,SOLD,nate_the_grate
+New England Patriots,100,SOLD,bdr_sportscards
+New Orleans Saints,130,OPEN,
+New York Giants,90,SOLD,dudewheresmycards2025
+New York Jets,110,OPEN,
+Philadelphia Eagles,130,OPEN,
+Pittsburgh Steelers,70,SOLD,stephaniehar83245
+San Francisco 49ers,95,SOLD,bdoubledcards
+Seattle Seahawks,100,OPEN,
+Tampa Bay Buccaneers,55,SOLD,dudewheresmycards2025
+Tennessee Titans,165,SOLD,arodtaylor
+Washington Commanders,75,OPEN,
+Cards/Falcons/Ravens/Panthers/Texans/Rams/Saints/Jets/Eagles/Seahawks/Commanders,1,SOLD,dwest8533

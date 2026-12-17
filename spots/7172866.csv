@@ -1,32 +1,21 @@
 spot,price,state,buyer
-Arizona Cardinals,15,OPEN,
-Atlanta Falcons,15,OPEN,
-Baltimore Ravens,15,OPEN,
-Buffalo Bills,15,OPEN,
-Carolina Panthers,18,OPEN,
 Chicago Bears,15,SOLD,romeohotel
 Cincinnati Bengals,15,SOLD,romeohotel
-Cleveland Browns,18,OPEN,
-Dallas Cowboys,15,OPEN,
-Denver Broncos,15,OPEN,
-Detroit Lions,15,OPEN,
 Green Bay Packers,10.5,SOLD,bbjojo
-Houston Texans,15,OPEN,
-Indianapolis Colts,15,OPEN,
-Jacksonville Jaguars,18,OPEN,
-Kansas City Chiefs,15,OPEN,
-Las Vegas Raiders,18,OPEN,
-Los Angeles Chargers,15,OPEN,
-Los Angeles Rams,15,OPEN,
-Miami Dolphins,15,OPEN,
 Minnesota Vikings,15,SOLD,melanieges
-New England Patriots,15,OPEN,
-New Orleans Saints,18,OPEN,
-New York Jets,15,OPEN,
-Philadelphia Eagles,15,OPEN,
 Pittsburgh Steelers,11,SOLD,thankful_always_first_of_1
-San Francisco 49ers,15,OPEN,
-Seattle Seahawks,15,OPEN,
-Tampa Bay Buccaneers,15,OPEN,
-Tennessee Titans,18,OPEN,
-Washington Commanders,18,OPEN,
+Atlanta Falcons,10,OPEN,
+Buffalo Bills,15,SOLD,nb1788
+Denver Broncos,15,SOLD,mattleg20015
+Houston Texans,10,OPEN,
+Indianapolis Colts,10,OPEN,
+Jacksonville Jaguars,80,SOLD,ctron22
+Las Vegas Raiders,65,SOLD,ctron22
+Los Angeles Rams,63,SOLD,mattleg20015
+Miami Dolphins,15,SOLD,crazymiguelssports
+New England Patriots,15,SOLD,mattleg20015
+New York Jets,10,OPEN,
+Seattle Seahawks,11,SOLD,michaelmcc559
+Tampa Bay Buccaneers,12,SOLD,loveslc
+Washington Commanders,10,SOLD,michaelmcc559
+LAST 7 TEAMS PLUS 12 SCORE -a- TREAT PACKS,50,OPEN,
