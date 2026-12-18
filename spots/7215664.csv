@@ -1,40 +1,76 @@
 spot,price,state,buyer
-Chaser 1🔥,,OPEN,
-Chaser 2🔥,,OPEN,
-Chaser 3🔥,,OPEN,
-Chaser 4🔥,,OPEN,
-Chaser 5🔥,,OPEN,
-Chaser 6🔥,,OPEN,
-Chaser 7🔥,,OPEN,
-Chaser 8🔥,,OPEN,
-Chaser 9🔥,,OPEN,
-Chaser 10🔥,,OPEN,
-Chaser 11🔥,,OPEN,
-Chaser 12🔥,,OPEN,
-Chaser 13🔥,,OPEN,
-CARDINALS,,OPEN,
-FALCONS,,OPEN,
-RAVENS,,OPEN,
-BILLS,,OPEN,
-BENGALS,,OPEN,
-BROWNS,,OPEN,
-LIONS,,OPEN,
-PACKERS,,OPEN,
-COLTS,,OPEN,
-CHARGERS,,OPEN,
-DOLPHINS,,OPEN,
-VIKINGS,,OPEN,
-JETS,,OPEN,
-EAGLES,,OPEN,
-49ERS,,OPEN,
-BUCCANEERS,,OPEN,
-TITANS,,OPEN,
-COMMANDERS,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-ACC,,OPEN,
-BIG 10,,OPEN,
-INDEPENDENT,,OPEN,
-BIG SKY,,OPEN,
-HIGH SCHOOL,,OPEN,
-SANTA / SNOWMAN,,OPEN,
+#1,14,SOLD,21badams
+Chaser 8🔥,25,SOLD,21badams
+#3,13.6,SOLD,jawdog
+#4,15.3,SOLD,jawdog
+Chaser 10🔥,30,SOLD,21badams
+Chaser 13🔥,7,SOLD,jawdog
+#7,11,SOLD,21badams
+Chaser 9🔥,10,SOLD,21badams
+#9,10,SOLD,steelerfan559
+Chaser 2🔥,11,SOLD,steelerfan559
+#11,14,SOLD,steelerfan559
+#12,13,SOLD,steelerfan559
+#13,17,SOLD,steelerfan559
+#14,20,SOLD,21badams
+#15,15,SOLD,bease
+#16,20,SOLD,bease
+Chaser 7🔥,20,SOLD,bease
+Chaser 3🔥,12,SOLD,bease
+BUCCANEERS,20,SOLD,bease
+#20,34,SOLD,21badams
+TITANS,39,SOLD,bease
+Chaser 4🔥,1,SOLD,21badams
+Chaser 6🔥,8,SOLD,steelerfan559
+BIG SKY,9,SOLD,sal_breaks
+#25,3,SOLD,olenwig
+#26,11,SOLD,chrisdude
+#27,11,SOLD,chrisdude
+#28,13,SOLD,chrisdude
+#29,13,SOLD,steelerfan559
+#30,14,SOLD,chrisdude
+#31,13,SOLD,olenwig
+JETS,13,SOLD,chrisdude
+Chaser 11🔥,9,SOLD,olenwig
+#34,9,SOLD,steelerfan559
+#35,11,SOLD,steelerfan559
+INDEPENDENT,11,SOLD,huewynews2026
+BIG 10,13,SOLD,huewynews2026
+#38,13,SOLD,huewynews2026
+#39,14,SOLD,steelerfan559
+#40,15,SOLD,21badams
+#41,15,SOLD,steelerfan559
+#42,16,SOLD,steelerfan559
+DOLPHINS,14,SOLD,steelerfan559
+SANTA / SNOWMAN,12,SOLD,olenwig
+#45,11,SOLD,21badams
+CHARGERS,11,SOLD,21badams
+Chaser 1🔥,11,SOLD,olenwig
+BENGALS,5,SOLD,kj_breakz
+#49,20,SOLD,gavinphi07222
+#50,21,SOLD,gavinphi07222
+#51,19,SOLD,gavinphi07222
+#52,16,SOLD,gavinphi07222
+#53,20,SOLD,gavinphi07222
+#54,16,SOLD,gavinphi07222
+#55,15,SOLD,gavinphi07222
+#56,16,SOLD,gavinphi07222
+Chaser 12🔥,16,SOLD,gavinphi07222
+LIONS,15,SOLD,gavinphi07222
+CARDINALS,11,SOLD,mellowcat1989
+COMMANDERS,11,SOLD,trohal
+FALCONS,11,SOLD,kj_breakz
+#62,9,SOLD,brandoncos99318
+HIGH SCHOOL,7,SOLD,steelerfan559
+49ERS,12,SOLD,steelerfan559
+BIG 12,13,SOLD,steelerfan559
+PACKERS,19,SOLD,steelerfan559
+Chaser 5🔥,15,SOLD,steelerfan559
+COLTS,11,SOLD,olenwig
+EAGLES,11,SOLD,steelerfan559
+BILLS,9,SOLD,zgp1520
+SEC,15,SOLD,steelerfan559
+RAVENS,14,SOLD,gavinphi07222
+VIKINGS,18,SOLD,gavinphi07222
+ACC,16,SOLD,gavinphi07222
+BROWNS,142,SOLD,steelerfan559

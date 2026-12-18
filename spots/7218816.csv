@@ -1,0 +1,33 @@
+spot,price,state,buyer
+Kansas City Chiefs,8,SOLD,zkanet
+Cincinnati Bengals,9,SOLD,zkanet
+Cleveland Browns,9,SOLD,in_the_hyphen
+Atlanta Falcons,10,SOLD,in_the_hyphen
+Miami Dolphins,7,SOLD,zkanet
+Tampa Bay Buccaneers,8,SOLD,in_the_hyphen
+Philadelphia Eagles,4,SOLD,in_the_hyphen
+San Francisco 49ers,6,SOLD,painterblake
+Washington Commanders,7,SOLD,painterblake
+New York Giants,9,SOLD,painterblake
+Tennessee Titans,7,SOLD,painterblake
+Chicago Bears,10,SOLD,painterblake
+Jacksonville Jaguars,6,SOLD,zkanet
+Indianapolis Colts,8,SOLD,in_the_hyphen
+Arizona Cardinals,13,SOLD,glennleb
+Green Bay Packers,12,SOLD,glennleb
+Baltimore Ravens,14,SOLD,glennleb
+Houston Texans,14,SOLD,glennleb
+Los Angeles Chargers,13,SOLD,glennleb
+Seattle Seahawks,16,SOLD,glennleb
+Pittsburgh Steelers,18,SOLD,glennleb
+New Orleans Saints,15,SOLD,glennleb
+New England Patriots,11,SOLD,glennleb
+Denver Broncos,15,SOLD,glennleb
+Dallas Cowboys,17,SOLD,glennleb
+Buffalo Bills,17,SOLD,glennleb
+Los Angeles Rams,15,SOLD,glennleb
+New York Jets,17,SOLD,painterblake
+Carolina Panthers,16,SOLD,glennleb
+Detroit Lions,18,SOLD,glennleb
+Las Vegas Raiders,17,SOLD,glennleb
+Minnesota Vikings,11,SOLD,glennleb

@@ -1,11 +1,9 @@
 spot,price,state,buyer
 Akron,12,OPEN,
 Alabama,79,OPEN,
-Appalachian State,29,OPEN,
 Arizona,12,OPEN,
 Arizona State,59,OPEN,
 Arkansas,39,OPEN,
-Auburn,39,OPEN,
 Baylor,39,OPEN,
 Boise State,49,OPEN,
 Boston College,19,OPEN,
@@ -16,8 +14,6 @@ Cincinnati,29,OPEN,
 Clemson,29,OPEN,
 Colorado,25,OPEN,
 Delaware,39,OPEN,
-Duke,12,OPEN,
-Florida,125,OPEN,
 Florida Atlantic,12,OPEN,
 Florida State,39,OPEN,
 Fresno State,12,OPEN,
@@ -26,14 +22,11 @@ Georgia Tech,29,OPEN,
 Houston,49,OPEN,
 Illinois,49,OPEN,
 Indiana,139,OPEN,
-Iowa,19,OPEN,
 Iowa State,15,OPEN,
 Jackson State,12,OPEN,
 Kansas,39,OPEN,
 Kansas State,35,SOLD,connorkcmo
-Kentucky,59,OPEN,
 Louisiana,25,OPEN,
-Louisville,29,OPEN,
 LSU,169,OPEN,
 Marshall,12,OPEN,
 Maryland,39,OPEN,
@@ -41,21 +34,16 @@ Miami,249,OPEN,
 Michigan,249,OPEN,
 Michigan State,39,OPEN,
 Minnesota,12,OPEN,
-Mississippi State,119,OPEN,
 Missouri,39,OPEN,
 Navy,15,OPEN,
 NC State,12,OPEN,
-Nebraska,59,OPEN,
 New Mexico,12,OPEN,
-North Carolina,12,OPEN,
 Northwestern,39,OPEN,
 Notre Dame,369,OPEN,
-Ohio State,89,OPEN,
 Oklahoma,89,OPEN,
 Oklahoma State,349,OPEN,
 Ole Miss,89,OPEN,
 Oregon,109,OPEN,
-Penn State,25,OPEN,
 Pittsburgh,89,OPEN,
 Purdue,19,OPEN,
 Rutgers,49,OPEN,
@@ -63,46 +51,31 @@ San Diego State,25,OPEN,
 SMU,39,OPEN,
 South Carolina,109,OPEN,
 Southern Miss,12,OPEN,
-Stanford,25,OPEN,
-Syracuse,12,OPEN,
 TCU,25,OPEN,
 Tennessee,110,OPEN,
 Texas,389,OPEN,
 Texas A&M,99,OPEN,
 Texas State,45,OPEN,
-Tulsa,12,OPEN,
 Texas Tech,99,OPEN,
 UCF,25,OPEN,
 UCLA,35,OPEN,
 UConn,15,OPEN,
 UNLV,12,OPEN,
 USC,169,OPEN,
-Utah,49,OPEN,
 Vanderbilt,69,OPEN,
 Virginia,12,OPEN,
-Virginia Tech,25,OPEN,
 Wake Forest,125,OPEN,
 Washington,99,OPEN,
 West Virginia,29,OPEN,
 Western Kentucky,12,OPEN,
-Western Michigan,12,OPEN,
-Wisconsin,29,OPEN,
-WSU,12,OPEN,
 Wyoming,12,OPEN,
 Arizona Cardinals,110,OPEN,
-Atlanta Falcons,29,OPEN,
 Baltimore Ravens,39,OPEN,
-Buffalo Bills,110,OPEN,
 Carolina Panthers,35,OPEN,
-Chicago Bears,59,OPEN,
-Cincinnati Bengals,39,OPEN,
 Cleveland Browns,59,OPEN,
-Dallas Cowboys,39,OPEN,
 Denver Broncos,59,OPEN,
 Detroit Lions,49,OPEN,
 Green Bay Packers,29,OPEN,
-Houston Texans,29,OPEN,
-Indianapolis Colts,29,OPEN,
 Jacksonville Jaguars,39,OPEN,
 Kansas City Chiefs,60,SOLD,connorkcmo
 Los Angeles Chargers,29,OPEN,
@@ -116,8 +89,34 @@ New York Giants,110,OPEN,
 New York Jets,99,OPEN,
 Philadelphia Eagles,59,OPEN,
 Pittsburgh Steelers,75,OPEN,
-Seattle Seahawks,49,OPEN,
 San Francisco 49ers,79,OPEN,
-Tampa Bay Buccaneers,39,OPEN,
 Tennessee Titans,99,OPEN,
 Washington Commanders,69,OPEN,
+Appalachian State,22,SOLD,turn2racing
+Auburn,27.5,SOLD,im_so_850
+Duke,8,SOLD,jeffzin
+Florida,89,SOLD,zecklow
+Iowa,19,SOLD,slobberx
+Kentucky,45,SOLD,va_wildman
+Louisville,22,SOLD,1ofustreasurehunter
+Mississippi State,96.5,SOLD,filly86
+Nebraska,41.3,SOLD,trentonmcg41220
+North Carolina,6,SOLD,va_wildman
+Ohio State,71.2,SOLD,thankyoupal
+Penn State,19,SOLD,mattyrd9
+Stanford,20,SOLD,itsjt123
+Syracuse,8.4,SOLD,wccards864
+Tulsa Western Michigan,16,SOLD,hobottnews
+Utah,49,SOLD,grdnfan124
+Virginia Tech,20,SOLD,jasonjon21953
+WSU,8,SOLD,seanpainter24
+Atlanta Falcons,20,SOLD,wccards864
+Buffalo Bills,88,SOLD,grdnfan124
+Chicago Bears,42,SOLD,jeffzin
+Cincinnati Bengals,29,SOLD,turn2racing
+Dallas Cowboys Wisconsin Badgers,39,SOLD,207cardz
+Houston Texans,20,SOLD,dadandthekiddosrippacks
+Indianapolis Colts,20,SOLD,1ofustreasurehunter
+Seattle Seahawks,39,SOLD,seanpainter24
+Tampa Bay Buccaneers,28,SOLD,grdnfan124
+Utah ,39,SOLD,grdnfan124

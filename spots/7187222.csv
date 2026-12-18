@@ -1,11 +1,12 @@
 spot,price,state,buyer
-Pack 1,,OPEN,
-Pack 2,,OPEN,
-Pack 3,,OPEN,
-Pack 4,,OPEN,
-Pack 5,,OPEN,
-Pack 6,,OPEN,
-Pack 7,,OPEN,
-Pack 8,,OPEN,
-Pack 9,,OPEN,
-Pack 10,,OPEN,
+Pack 4,2,SOLD,jonassch1328
+Pack 3,3,SOLD,effrokk
+Pack 1,2,SOLD,effrokk
+Pack 7,2,SOLD,effrokk
+Pack 6,2,SOLD,jonassch1328
+Pack 9,3,SOLD,fkoglu
+Pack 2,2,SOLD,effrokk
+Pack 5,2,SOLD,fkoglu
+Pack 10,2,SOLD,fkoglu
+Pack 8,4,SOLD,user_9c211185dc88
+#12,2,OPEN,

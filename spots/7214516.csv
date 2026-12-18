@@ -1,0 +1,17 @@
+spot,price,state,buyer
+Seattle Seahawks,3,SOLD,stevehoffman1985
+"Carolina Panthers, Houston Texans",18,SOLD,redneckcardz
+Washington Commanders,1,SOLD,redneckcardz
+Chicago Bears,2,SOLD,tylerpeh
+New Orleans Saints,2,SOLD,redneckcardz
+"Las Vegas Raiders, New York Giants",18,SOLD,redneckcardz
+Minnesota Vikings,5,SOLD,redneckcardz
+San Francisco 49ers,5,SOLD,tylerpeh
+"New York Jets, Tennessee Titans",17,SOLD,redneckcardz
+Miami Dolphins,1,SOLD,howardmcg
+Dallas Cowboys,5,SOLD,howardmcg
+Kansas City Chiefs,5,SOLD,howardmcg
+Atlanta Falcons,1,SOLD,redneckcardz
+Detroit Lions,1,SOLD,redneckcardz
+Baltimore Ravens,7,SOLD,redneckcardz
+#16,1,OPEN,
