@@ -1,34 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,320,SOLD,_c_k_
+Kansas City Chiefs,321,SOLD,_c_k_
+Tampa Bay Buccaneers,289,SOLD,zfaiad86
+Green Bay Packers,301,SOLD,_c_k_
+#5,316,SOLD,ghoem5
+Cincinnati Bengals,332,SOLD,dg1982
+New York Giants,332,SOLD,zfaiad86
+Minnesota Vikings,365,SOLD,dg1982
+Los Angeles Chargers,317,SOLD,ghoem5
+MISC,332,SOLD,dg1982
+Carolina Panthers,280,SOLD,zfaiad86
+Houston Texans,509,SOLD,jdp44jags
+Cleveland Browns,570,SOLD,jdp44jags
+Philadelphia Eagles,343,SOLD,dg1982
+Buffalo Bills,345,SOLD,jdp44jags
+Chicago Bears,360,SOLD,dg1982
+New England Patriots,352,SOLD,zfaiad86
+Arizona Cardinals,391,SOLD,jdp44jags
+Miami Dolphins,402,SOLD,dg1982
+Detroit Lions,296,SOLD,jdp44jags
+Indianapolis Colts,340,SOLD,jdp44jags
+Dallas Cowboys,362,SOLD,dg1982
+Pittsburgh Steelers,580,SOLD,zfaiad86
+Washington Commanders,510,SOLD,zfaiad86
+Jacksonville Jaguars,493,SOLD,jdp44jags
+Atlanta Falcons,351,SOLD,jdp44jags
+#27,350,SOLD,dg1982
+San Francisco 49ers,260,SOLD,jdp44jags
+Baltimore Ravens,121,SOLD,ferdahobby7
+Seattle Seahawks,190,SOLD,owinthehouse
+Tennessee Titans,216,SOLD,owinthehouse
+Denver Broncos,216,SOLD,owinthehouse
+Los Angeles Rams,262,SOLD,owinthehouse
+"Las Vegas Raiders, New Orleans Saints, New York Jets",21,SOLD,zfaiad86

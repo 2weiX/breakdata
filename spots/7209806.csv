@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+#1,107,SOLD,ellbeau
+Green Bay Packers,110,SOLD,lucky9871
+#3,110,SOLD,lucky9871
+Tennessee Titans,110,SOLD,jayteethree
+Washington Commanders,110,SOLD,tracy2020
+Miscellaneous,115,SOLD,ellbeau
+Buffalo Bills,110,SOLD,tracy2020
+Cleveland Browns,116,SOLD,ellbeau
+Detroit Lions,121,SOLD,codycha94949
+New England Patriots,120,SOLD,lucky9871
+Seattle Seahawks,120,SOLD,codycha94949
+#12,115,SOLD,tracy2020
+Pittsburgh Steelers,120,SOLD,jeremyfun53937
+#14,116,SOLD,jeremyfun53937
+Dallas Cowboys,116,SOLD,lucky9871
+Cincinnati Bengals,116,SOLD,codycha94949
+Minnesota Vikings,116,SOLD,jeremyfun53937
+Kansas City Chiefs,110,SOLD,tracy2020
+Los Angeles Chargers,109,SOLD,ellbeau
+#20,113,SOLD,lucky9871
+New York Giants,102,SOLD,jeremyfun53937
+Los Angeles Rams,117,SOLD,jeffbar83088
+Philadelphia Eagles,91,SOLD,lucky9871
+Baltimore Ravens,89,SOLD,ellbeau
+Atlanta Falcons,88,SOLD,jayteethree
+San Francisco 49ers,91,SOLD,codycha94949
+Las Vegas Raiders,65,SOLD,jeremyfun53937
+Chicago Bears,53,SOLD,jayteethree
+Tampa Bay Buccaneers,33,SOLD,jewymart
+Miami Dolphins,26,SOLD,jewymart
+New Orleans Saints,37,SOLD,jayteethree
+Carolina Panthers,45,SOLD,jewymart
+Houston Texans,43,SOLD,jayteethree
+Denver Broncos,42,SOLD,jewymart
+Jacksonville Jaguars,40,SOLD,sladerade
+Indianapolis Colts,21,SOLD,jayteethree
+Arizona Cardinals,21,SOLD,jayteethree
+New York Jets,25,SOLD,jayteethree

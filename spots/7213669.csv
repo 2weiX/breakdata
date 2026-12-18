@@ -1,32 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Las Vegas Raiders,4,SOLD,49misfit
+#2,7,SOLD,sanjose49er
+New England Patriots,4,SOLD,49misfit
+Miami Dolphins,4,SOLD,sanjose49er
+#5,11,SOLD,sanjose49er
+Atlanta Falcons,5,SOLD,jamsan90736
+Tennessee Titans,8,SOLD,sanjose49er
+#8,5,SOLD,kikryan
+Baltimore Ravens,5,SOLD,cdana44
+Denver Broncos,7,SOLD,49misfit
+Tampa Bay Buccaneers,5,SOLD,davidgum
+#12,5,SOLD,sanjose49er
+Arizona Cardinals,7,SOLD,jamsan90736
+New Orleans Saints,7,SOLD,49misfit
+Buffalo Bills,5,SOLD,jamsan90736
+Dallas Cowboys,7,SOLD,davidgum
+Cleveland Browns,5,SOLD,jamsan90736
+New York Giants,4,SOLD,kikryan
+Detroit Lions,7,SOLD,49misfit
+Chicago Bears,6,SOLD,jamsan90736
+Kansas City Chiefs,6,SOLD,sanjose49er
+Pittsburgh Steelers,4,SOLD,49misfit
+Cincinnati Bengals,4,SOLD,joshand64341
+#24,2,SOLD,kikryan
+Jacksonville Jaguars,5,SOLD,sanjose49er
+San Francisco 49ers,5,SOLD,49misfit
+#27,4,SOLD,joshand64341
+Green Bay Packers,4,SOLD,kikryan
+New York Jets,2,SOLD,cdana44
+Seattle Seahawks,5,SOLD,stank1103
+Philadelphia Eagles,5,SOLD,sanjose49er
+Indianapolis Colts,5,SOLD,joshand64341
+Los Angeles Chargers,3,SOLD,stank1103
+Houston Texans,4,SOLD,stank1103
+Minnesota Vikings,5,SOLD,idethomas
+Carolina Panthers,5,SOLD,stank1103
+Washington Commanders,5,SOLD,justinf246

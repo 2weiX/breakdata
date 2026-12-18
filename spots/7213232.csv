@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Chicago Bears,7,SOLD,frustratedgoat
 Detroit Lions,3,SOLD,tsp1286
-Philadelphia Eagles,3,SOLD,tsp1286
+Dallas Cowboys,3,SOLD,tsp1286
 "Cleveland Browns, Kansas City Chiefs",7,SOLD,frustratedgoat
 "Arizona Cardinals, New Orleans Saints",7,SOLD,tsp1286
 Los Angeles Rams,3,SOLD,bubba510hwd
@@ -14,9 +14,12 @@ Atlanta Falcons,3,SOLD,happygilmoregolf
 Denver Broncos,4,SOLD,happygilmoregolf
 Baltimore Ravens,3,SOLD,bubba510hwd
 New York Jets,3,SOLD,redman2769
-Minnesota Vikings,3,SOLD,thesportsbreaklab
+Cincinnati Bengals,3,SOLD,thesportsbreaklab
 Pittsburgh Steelers,3,SOLD,the_toy_shop
-"Dallas Cowboys, San Francisco 49ers",7,SOLD,frustratedgoat
+"Philadelphia Eagles, San Francisco 49ers",7,SOLD,frustratedgoat
 Tampa Bay Buccaneers,3,SOLD,redman2769
-Cincinnati Bengals,3,SOLD,jazzyjones222
-#21,1,OPEN,
+Minnesota Vikings,3,SOLD,jazzyjones222
+"Carolina Panthers, New England Patriots",6,SOLD,jazzyjones222
+"Jacksonville Jaguars, Seattle Seahawks",5,SOLD,frustratedgoat
+"Indianapolis Colts, Miami Dolphins",5,SOLD,moonman36433
+Los Angeles Chargers,3,SOLD,moonman36433

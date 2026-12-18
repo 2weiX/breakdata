@@ -1,43 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-ACC,,OPEN,
-Big 12,,OPEN,
-Fbs Independant,,OPEN,
-MAC + Jackson St,,OPEN,
-Mountain West,,OPEN,
-Pac-12,,OPEN,
-Sun Belt,,OPEN,
-American,,OPEN,
-Big Ten,,OPEN,
-Conference USA,,OPEN,
+trade spot,14,SOLD,albertwis29785
+Buffalo Bills,10,SOLD,albertwis29785
+Big Ten,11,SOLD,albertwis29785
+Cleveland Browns,11,SOLD,albertwis29785
+trade spot,11,SOLD,albertwis29785
+Tampa Bay Buccaneers,11,SOLD,albertwis29785
+Detroit Lions,11,SOLD,albertwis29785
+New England Patriots,13,SOLD,albertwis29785
+Fbs Independant,11,SOLD,hamburgerrtime
+Cincinnati Bengals,12,SOLD,albertwis29785
+New Orleans Saints,15,SOLD,albertwis29785
+MAC + Jackson St,11,SOLD,jimmybates30
+Philadelphia Eagles,16,SOLD,cnc671
+Jacksonville Jaguars,16,SOLD,albertwis29785
+Houston Texans,14,SOLD,cnc671
+Denver Broncos,13,SOLD,cnc671
+Los Angeles Rams,27,SOLD,albertwis29785
+Sun Belt,13,SOLD,cnc671
+Big 12,18,SOLD,albertwis29785
+New York Giants,10,SOLD,hamburgerrtime
+trade spot,8,SOLD,albertwis29785
+Kansas City Chiefs,14,SOLD,albertwis29785
+Tennessee Titans,8,SOLD,albertwis29785
+San Francisco 49ers,11,SOLD,albertwis29785
+Baltimore Ravens,13,SOLD,albertwis29785
+Chicago Bears,13,SOLD,albertwis29785
+Washington Commanders,13,SOLD,albertwis29785
+Arizona Cardinals,11,SOLD,albertwis29785
+Las Vegas Raiders,13,SOLD,albertwis29785
+Pac-12,7,SOLD,albertwis29785
+Atlanta Falcons,7,SOLD,albertwis29785
+Indianapolis Colts,9,SOLD,albertwis29785
+Dallas Cowboys,7,SOLD,albertwis29785
+Carolina Panthers,8,SOLD,albertwis29785
+Miami Dolphins,7,SOLD,albertwis29785
+ACC,8,SOLD,albertwis29785
+Minnesota Vikings,7,SOLD,albertwis29785
+Green Bay Packers,3,SOLD,albertwis29785
+Pittsburgh Steelers,8,SOLD,albertwis29785
+New York Jets,7,SOLD,jimmybates30
+Conference USA,7,SOLD,eyemilkmen
+Los Angeles Chargers,8,SOLD,albertwis29785
+American,4,SOLD,eyemilkmen
+Seattle Seahawks,9,SOLD,albertwis29785
+Mountain West + SEC,20,SOLD,albertwis29785

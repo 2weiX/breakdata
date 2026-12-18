@@ -1,53 +1,54 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Indianapolis Colts,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Rams,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Ohio State,,OPEN,
-Oregon,,OPEN,
-Texas,,OPEN,
-Michigan,,OPEN,
-Alabama,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Texas A&M,,OPEN,
-Georgia,,OPEN,
-Ole Miss,,OPEN,
-Indiana,,OPEN,
-BYU,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Denver Broncos,,OPEN,
-Oklahoma State,,OPEN,
-Cincinnati Bengals,,OPEN,
-Houston Texans,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Minnesota Vikings,,OPEN,
-USC,,OPEN,
-Dallas Cowboys,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Miami Dolphins,,OPEN,
-Los Angeles Chargers,,OPEN,
-Big 12,,OPEN,
-ALL OTHER + HIGH SCHOOL,,OPEN,
-Oklahoma,,OPEN,
-Cleveland Browns,,OPEN,
-San Francisco 49ers,,OPEN,
-Big Ten,,OPEN,
+San Francisco 49ers,21,SOLD,shakenbake1
+#2,19,SOLD,markihno
+Notre Dame,24,SOLD,mshook09
+New England Patriots,37,SOLD,noahbainer
+Cleveland Browns,24,SOLD,recognise
+New York Giants,28,SOLD,recognise
+Green Bay Packers,26,SOLD,recognise
+Houston Texans,42,SOLD,pushin_pacs25
+Ohio State,40,SOLD,mshook09
+USC,32,SOLD,jddolan21
+Carolina Panthers,40,SOLD,mshook09
+ACC Others,28,SOLD,recognise
+Michigan,32,SOLD,markihno
+Oklahoma State,23,SOLD,himothy44
+Washington Commanders,37,SOLD,nicholaslou88696
+Miami,41,SOLD,himothy44
+Miami Dolphins,37,SOLD,nicholaslou88696
+BYU,39,SOLD,himothy44
+Texas A&M,46,SOLD,himothy44
+SEC Others,46,SOLD,nicholaslou88696
+Las Vegas Raiders,36,SOLD,nicholaslou88696
+Cincinnati Bengals,34,SOLD,linman0181
+Georgia,44,SOLD,rippinautos
+New Orleans Saints,37,SOLD,mshook09
+Big 12 Other,44,SOLD,mshook09
+Oklahoma,36,SOLD,linman0181
+Minnesota Vikings,47,SOLD,handcuffs
+Los Angeles Rams,26,SOLD,2drunkbrothers
+Indianapolis Colts,43,SOLD,handcuffs
+Detroit Lions,28,SOLD,handcuffs
+ALL OTHER + HIGH SCHOOL,28,SOLD,jlu0384
+Los Angeles Chargers,28,SOLD,handcuffs
+Tennessee Titans,28,SOLD,himothy44
+Baltimore Ravens,43,SOLD,plumber_az95
+Philadelphia Eagles,27,SOLD,jlu0384
+Atlanta Falcons,36,SOLD,handcuffs
+Ole Miss,28,SOLD,himothy44
+Jacksonville Jaguars,25,SOLD,2drunkbrothers
+Indiana,25,SOLD,crazyone34
+Texas,24,SOLD,2drunkbrothers
+Denver Broncos,21,SOLD,handcuffs
+Oregon,22,SOLD,jlu0384
+Chicago Bears,21,SOLD,handcuffs
+Dallas Cowboys,15,SOLD,crazyone34
+Pittsburgh Steelers,17,SOLD,handcuffs
+Alabama,15,SOLD,jddolan21
+New York Jets,20,SOLD,noahbainer
+Arizona Cardinals,17,SOLD,noahbainer
+Big Ten Others,17,SOLD,ryancas22002
+Kansas City Chiefs,13,SOLD,ryancas22002
+Tampa Bay Buccaneers,10,SOLD,stefano87
+Seattle Seahawks,19,SOLD,stefano87
+Buffalo Bills,20,SOLD,fatz_27
