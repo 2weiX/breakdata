@@ -1,0 +1,5 @@
+spot,price,state,buyer
+NORTH,4,OPEN,
+EAST,4,OPEN,
+SOUTH,4,OPEN,
+WEST,4,OPEN,

@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-misc,,OPEN,
+Arizona Cardinals,27,SOLD,duanebeach
+Atlanta Falcons,73,SOLD,huxzilla
+Baltimore Ravens,91,SOLD,6capper
+Buffalo Bills,87,SOLD,ezmonkee012
+Carolina Panthers,61,SOLD,ezmonkee012
+Chicago Bears,88,SOLD,ezmonkee012
+Cincinnati Bengals,91,SOLD,johnh717
+Cleveland Browns,136,SOLD,gooodyyy
+Dallas Cowboys,105,SOLD,6capper
+Denver Broncos,7,SOLD,huxzilla
+Detroit Lions,90,SOLD,ezmonkee012
+Green Bay Packers,88,SOLD,ezmonkee012
+Houston Texans,38,SOLD,nosoupforyou7
+Indianapolis Colts,53,SOLD,duanebeach
+Jacksonville Jaguars,63,SOLD,joeb000555
+Kansas City Chiefs,47,SOLD,gooodyyy
+Las Vegas Raiders,83,SOLD,duanebeach
+Los Angeles Chargers,130,SOLD,gooodyyy
+Los Angeles Rams,130,SOLD,gooodyyy
+Miami Dolphins,23,SOLD,duanebeach
+Minnesota Vikings,110,SOLD,6capper
+New England Patriots,156,SOLD,duanebeach
+New Orleans Saints,70,SOLD,ezmonkee012
+New York Giants,135,SOLD,duanebeach
+New York Jets,106,SOLD,incognit0
+Philadelphia Eagles,105,SOLD,6capper
+Pittsburgh Steelers,110,SOLD,6capper
+San Francisco 49ers,105,SOLD,joeb000555
+Seattle Seahawks,81,SOLD,6capper
+Tampa Bay Buccaneers,75,SOLD,6capper
+Tennessee Titans,48,SOLD,nosoupforyou7
+Washington Commanders,32,SOLD,nosoupforyou7
+misc,96,SOLD,gooodyyy
+#2,130,SOLD,gooodyyy
+#7,130,SOLD,gooodyyy
+#14,106,SOLD,6capper
+#17,87,SOLD,6capper
+#18,125,SOLD,6capper
+#19,87,SOLD,johnh717
+#23,92,SOLD,ezmonkee012
+#24,88,SOLD,ezmonkee012

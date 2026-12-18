@@ -1,11 +1,11 @@
 spot,price,state,buyer
-A + T,21,OPEN,
+A + T,21,SOLD,cdub_402
 B + O,21,SOLD,aie_slabs
-C + E,25,OPEN,
+C + E,22,SOLD,cdub_402
 D+W,25,SOLD,jrho44
-G+L,21,OPEN,
-H+U,25,OPEN,
+G+L,21,SOLD,cdub_402
+H+U,25,SOLD,cdub_402
 I+S+Z,25,SOLD,jakebob1
 J+K,29,SOLD,jrho44
 M+Q,36,SOLD,jrho44
-N+R,21,OPEN,
+N+R,18,SOLD,cdub_402

@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,260,SOLD,gueromora1es
+Baltimore Ravens,278,SOLD,gueromora1es
+Buffalo Bills,257,SOLD,gbang
+Carolina Panthers,175,SOLD,buzzy_sports
+Chicago Bears,251,SOLD,gueromora1es
+Cincinnati Bengals,235,SOLD,tmg_cards
+Cleveland Browns,271,SOLD,chrisbol18022
+Dallas Cowboys,235,SOLD,gbang
+Denver Broncos,235,SOLD,gbang
+Detroit Lions,228,SOLD,gueromora1es
+Green Bay Packers,241,SOLD,bnel555
+Houston Texans,215,SOLD,tmg_cards
+Indianapolis Colts,264,SOLD,gueromora1es
+Jacksonville Jaguars,252,SOLD,gueromora1es
+Kansas City Chiefs,260,SOLD,vectorbreaks
+Las Vegas Raiders,260,SOLD,buzzy_sports
+Los Angeles Chargers,334,SOLD,miketigs54
+Los Angeles Rams,275,SOLD,undisclosedinformation
+Miami Dolphins,60,SOLD,llama919
+Minnesota Vikings,155,SOLD,moxythebuyer
+New England Patriots,266,SOLD,undisclosedinformation
+New York Giants,210,SOLD,buzzy_sports
+New York Jets,240,SOLD,chrisbol18022
+Philadelphia Eagles,229,SOLD,chrisbol18022
+Pittsburgh Steelers,255,SOLD,chrisbol18022
+San Francisco 49ers,350,SOLD,gueromora1es
+Seattle Seahawks,260,SOLD,chrisbol18022
+Tampa Bay Buccaneers,265,SOLD,buzzy_sports
+Tennessee Titans,261,SOLD,theselkow
+Washington Commanders,225,SOLD,gueromora1es
+MISC,195,SOLD,theselkow
+#3,239,SOLD,bnel555
+#8,244,SOLD,bnel555
+#19,264,SOLD,tmg_cards
+#20,267,SOLD,chrisbol18022
+#30,264,SOLD,gueromora1es
+#33,260,SOLD,gueromora1es
+#37,165,SOLD,llama919
+#38,125,SOLD,chrisbol18022
+"Arizona Cardinals, New Orleans Saints",50,SOLD,buzzy_sports
+#41,8,SOLD,buzzy_sports

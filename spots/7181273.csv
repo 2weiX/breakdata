@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,6,SOLD,vanlordloki
+Atlanta Falcons,4,SOLD,kextronixx
+Baltimore Ravens,1,SOLD,konradkarsch
+Buffalo Bills,5,SOLD,konradkarsch
+Carolina Panthers,5,SOLD,konradkarsch
+Chicago Bears,6,SOLD,kextronixx
+Cincinnati Bengals,6,SOLD,kextronixx
+Cleveland Browns,5,SOLD,konradkarsch
+Dallas Cowboys,5,SOLD,vanlordloki
+Denver Broncos,6,SOLD,vanlordloki
+Detroit Lions,4,SOLD,kextronixx
+Green Bay Packers,3,SOLD,konradkarsch
+Houston Texans,6,SOLD,kextronixx
+Indianapolis Colts,6,SOLD,hv_cards
+Jacksonville Jaguars,4,SOLD,jonassch1328
+Kansas City Chiefs,5,SOLD,vanlordloki
+Las Vegas Raiders,5,SOLD,trvin
+Los Angeles Chargers,5,SOLD,konradkarsch
+Los Angeles Rams,3,SOLD,konradkarsch
+Miami Dolphins,6,SOLD,vanlordloki
+Minnesota Vikings,6,SOLD,germanhawkscards
+New England Patriots,5,SOLD,konradkarsch
+New Orleans Saints,6,SOLD,kextronixx
+New York Giants,5,SOLD,konradkarsch
+New York Jets,5,SOLD,konradkarsch
+Philadelphia Eagles,7,SOLD,vanlordloki
+Pittsburgh Steelers,4,SOLD,trvin
+San Francisco 49ers,6,SOLD,kextronixx
+Seattle Seahawks,6,SOLD,kextronixx
+Tampa Bay Buccaneers,5,SOLD,konradkarsch
+Tennessee Titans,5,SOLD,trvin
+Washington Commanders,7,SOLD,jonassch1328
+#33,4,OPEN,

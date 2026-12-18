@@ -1,29 +1,29 @@
 spot,price,state,buyer
 Arizona Cardinals,20,SOLD,b_harts_holos
 Atlanta Falcons,1,SOLD,samuelberry100618
-Baltimore Ravens,2,SOLD,livin4thefun
+Baltimore Ravens,6,SOLD,livin4thefun
 Buffalo Bills,5,SOLD,jerlar43951
 Carolina Panthers,1,SOLD,hunter252
-Chicago Bears,6,SOLD,livin4thefun
+Chicago Bears,2,SOLD,livin4thefun
 Cincinnati Bengals,5,SOLD,jerlar43951
 Cleveland Browns,5,SOLD,jerlar43951
 Dallas Cowboys,15,SOLD,draigan
 Denver Broncos,7.5,SOLD,b_harts_holos
 Detroit Lions,10,SOLD,kodiak83
-Green Bay Packers,12,OPEN,
+Green Bay Packers,6,SOLD,jingle90210
 Houston Texans,10,SOLD,sawcards
-Indianapolis Colts,12,OPEN,
-Jacksonville Jaguars,7,OPEN,
+Indianapolis Colts,6,SOLD,jingle90210
+Jacksonville Jaguars,3,SOLD,jingle90210
 Kansas City Chiefs,7,SOLD,samuelberry100618
 Las Vegas Raiders,10,SOLD,kodiak83
 Los Angeles Chargers,5,SOLD,jerlar43951
-Los Angeles Rams,12,OPEN,
-Miami Dolphins,7,OPEN,
-Minnesota Vikings,7,OPEN,
-New England Patriots,7,OPEN,
+Los Angeles Rams,12,SOLD,jingle90210
+Miami Dolphins,3,SOLD,livin4thefun
+Minnesota Vikings,7,SOLD,jingle90210
+New England Patriots,7,SOLD,781cards
 New Orleans Saints,7,SOLD,samuelberry100618
 New York Giants,8,SOLD,thejessman888
-New York Jets,7,OPEN,
+New York Jets,2,SOLD,jerlar43951
 Philadelphia Eagles,10,SOLD,samuelberry100618
 Pittsburgh Steelers,1,SOLD,hunter252
 San Francisco 49ers,10.5,SOLD,jerlar43951
@@ -31,17 +31,17 @@ Seattle Seahawks,5,SOLD,b_harts_holos
 Tampa Bay Buccaneers,10,SOLD,t4runner99
 Tennessee Titans,10,SOLD,t4runner99
 Washington Commanders,10,SOLD,samuelberry100618
-Texas,20,OPEN,
-Texas AM,20,OPEN,
+Texas,10,SOLD,781cards
+Texas AM,10,SOLD,jingle90210
 Ohio State,8,SOLD,b_harts_holos
-Oregon,15,OPEN,
+Oregon,4,SOLD,rsoko15
 Ole Miss,12,SOLD,rsoko15
 Notre Dame,12,SOLD,rsoko15
-Alabama,15,OPEN,
-Miami Hurricanes,15,OPEN,
-LSU,15,OPEN,
-Michigan,15,OPEN,
+Alabama,6,SOLD,jingle90210
+Miami Hurricanes,7,SOLD,rsoko15
+LSU,6,SOLD,rsoko15
+Michigan,5,SOLD,kodiak83
 Big Ten bundle,20,SOLD,rsoko15
-SEC bundle,20,OPEN,
-ACC bundle,10,OPEN,
+SEC bundle,10,SOLD,rsoko15
+ACC bundle,10,SOLD,jingle90210
 Big 12 bundle,10,SOLD,draigan

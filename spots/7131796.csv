@@ -1,11 +1,10 @@
 spot,price,state,buyer
-SPOT 1,,OPEN,
-SPOT 2,,OPEN,
-SPOT 3,,OPEN,
-SPOT 4,,OPEN,
-SPOT 5,,OPEN,
-SPOT 6,,OPEN,
-SPOT 7,,OPEN,
-SPOT 8,,OPEN,
-SPOT 9,,OPEN,
-SPOT 11,,OPEN,
+SPOT 1,16,SOLD,rhale415
+SPOT 2,15,SOLD,jwbm_rocketcity_breaks
+SPOT 3,18,SOLD,will_break_it
+SPOT 4,16,SOLD,rhale415
+SPOT 5,19,SOLD,curtmoney24
+SPOT 6,19,SOLD,cashmoneyclay
+SPOT 7,17,SOLD,rhale415
+SPOT 8,17,SOLD,rhale415
+SPOT 11,16,SOLD,cashmoneyclay

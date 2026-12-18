@@ -1,0 +1,45 @@
+spot,price,state,buyer
+#1,51,SOLD,tancol1984
+#2,58,SOLD,astory306
+MISC,61,SOLD,astory306
+#4,68,SOLD,tancol1984
+LA Chargers + LA Clippers + LA Dodgers,81,SOLD,tancol1984
+SF 49ers + GS Warriors + SF Giants,84,SOLD,tancol1984
+LA Rams + LA Lakers + LA Angels,75,SOLD,tancol1984
+#8,38,SOLD,tancol1984
+GB Packers + MIL Bucks + MIL Brewers,56,SOLD,astory306
+PHI Eagles + PHI 76ers + PHI Phillies,58,SOLD,astory306
+CLE Browns + CLE Cavaliers + CLE Guardians,58,SOLD,charlie0826
+DAL Cowboys + DAL Mavericks + TX Rangers,74,SOLD,charlie0826
+NE Patriots + BOS Celtics + BOS Red Sox,72,SOLD,kmac1234
+#14,62,SOLD,charlie0826
+KC Chiefs + OKC Thunder + KC Royals,75,SOLD,steelheaddan
+#16,43,SOLD,charlie0826
+#17,36,SOLD,thegoatcaleb
+BAL Ravens + SAC Kings + BAL Orioles,38,SOLD,thegoatcaleb
+#19,36,SOLD,thegoatcaleb
+CHI Bears + CHI Bulls + CHI Cubs,39,SOLD,thegoatcaleb
+#21,41,SOLD,cashslabs
+#22,44,SOLD,cashslabs
+CIN Bengals + CIN Reds,42,SOLD,cashslabs
+DEN Broncos + DEN Nuggets + CO Rockies,45,SOLD,cashslabs
+TB Buccaneers + ORL Magic + TB Rays,33,SOLD,thegoatcaleb
+PIT Steelers + SA Spurs + PIT Pirates,34,SOLD,tancol1984
+#27,1,SOLD,thegoatcaleb
+HOU Texans + HOU Rockets + HOU Astros,27,SOLD,russobreaks
+MIN Vikings + MIN Timberwolves + MIN Twins,42,SOLD,thegoatcaleb
+#30,31,SOLD,thegoatcaleb
+#31,34,SOLD,markfin66093
+BUF Bills + TOR Raptors + TOR Blue Jays,22,SOLD,markfin66093
+#33,20,SOLD,thegoatcaleb
+#34,26,SOLD,markfin66093
+#35,24,SOLD,russobreaks
+#36,26,SOLD,markfin66093
+WAS Commanders + WAS Wizards + WAS Nationals,25,SOLD,cashslabs
+#38,30,SOLD,cashslabs
+NO Saints + NO Pelicans,26,SOLD,markfin66093
+NY Giants + NY Knicks + NY Yankees,25,SOLD,thegoatcaleb
+DET Lions + DET Pistons + DET Tigers,5,SOLD,qm17
+SEA Seahawks + POR Trail Blazers + SEA Mariners,5,SOLD,qm17
+TEN Titans + MEM Grizzlies + STL Cardinals,8,SOLD,tancol1984
+"AZ Cardinals + PHX Suns + AZ Diamondbacks, IND Colts + IND Pacers + CHI White Sox, MIA Dolphins + MIA Heat + MIA Marlins, ATL Falcons + ATL Hawks + ATL Braves, JAX Jaguars + SD Padres, NY Jets + BK Nets + NY Mets, CAR Panthers + CHA Hornets, LV Raiders + UTA Jazz + OK Athletics",30,SOLD,kmac1234

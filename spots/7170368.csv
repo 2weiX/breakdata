@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,15,OPEN,
+Arizona Cardinals,15,SOLD,rndstarstorm
 Atlanta Falcons,30,SOLD,rndstarstorm
 Baltimore Ravens,15,OPEN,
 Buffalo Bills,28.05,SOLD,derrick_whitford_ew
@@ -17,7 +17,7 @@ Jacksonville Jaguars,16,OPEN,
 Kansas City Chiefs,16,OPEN,
 Las Vegas Raiders,32,OPEN,
 Los Angeles Chargers,22,OPEN,
-Los Angeles Rams,15,OPEN,
+Los Angeles Rams,15,SOLD,rndstarstorm
 Miami Dolphins,25,OPEN,
 Minnesota Vikings,20,SOLD,rndstarstorm
 New Orleans Saints,36,OPEN,
@@ -29,4 +29,4 @@ San Francisco 49ers,36,OPEN,
 Tampa Bay Buccaneers,18,OPEN,
 Tennessee Titans,16,OPEN,
 Washington Commanders,20,OPEN,
-NIL /All Collage teams ,175,OPEN,
+NIL,175,OPEN,

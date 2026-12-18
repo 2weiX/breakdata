@@ -1,38 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,1,OPEN,
-Atlanta Falcons,1,OPEN,
-Baltimore Ravens,1,OPEN,
-Buffalo Bills,1,OPEN,
-Carolina Panthers,1,OPEN,
-Chicago Bears,1,OPEN,
-Cincinnati Bengals,1,OPEN,
-Cleveland Browns,1,OPEN,
-Dallas Cowboys,1,OPEN,
-Denver Broncos,1,OPEN,
-Detroit Lions,1,OPEN,
-Green Bay Packers,1,OPEN,
-Houston Texans,1,OPEN,
-Indianapolis Colts,1,OPEN,
-Jacksonville Jaguars,1,OPEN,
-Kansas City Chiefs,1,OPEN,
-Las Vegas Raiders,1,OPEN,
-Los Angeles Chargers,1,OPEN,
-Los Angeles Rams,1,OPEN,
-Miami Dolphins,1,OPEN,
-Minnesota Vikings,1,OPEN,
-New England Patriots,1,OPEN,
-New Orleans Saints,1,OPEN,
-New York Giants,1,OPEN,
-New York Jets,1,OPEN,
-Philadelphia Eagles,1,OPEN,
-Pittsburgh Steelers,1,OPEN,
-San Francisco 49ers,1,OPEN,
-Seattle Seahawks,1,OPEN,
-Tampa Bay Buccaneers,1,OPEN,
-Tennessee Titans,1,OPEN,
-Washington Commanders,1,OPEN,
-SEC (16 Teams),1,OPEN,
-Big Ten (18 Teams),1,OPEN,
-ACC (17 Teams),1,OPEN,
-Big 12 (16 Teams),1,OPEN,
-Notre Dame & All Other Conferences,1,OPEN,
+Arizona Cardinals,2,SOLD,ter_stenz1
+Atlanta Falcons,4,SOLD,barabas34
+Baltimore Ravens,5,SOLD,kawara
+Buffalo Bills,7,SOLD,mhtradingcards
+Carolina Panthers,11,SOLD,tremat59
+Chicago Bears,8,SOLD,chaoskoelner
+Cincinnati Bengals,5,SOLD,aleee2310
+Cleveland Browns,6,SOLD,mhtradingcards
+Dallas Cowboys,6,SOLD,bobbytail
+Denver Broncos,7,SOLD,knurzmaus
+Detroit Lions,8,SOLD,hannibal939
+Green Bay Packers,5,SOLD,finstephan
+Houston Texans,4,SOLD,barabas34
+Indianapolis Colts,3,SOLD,mhtradingcards
+Jacksonville Jaguars,7,SOLD,fkoglu
+Kansas City Chiefs,6,SOLD,hannibal939
+Las Vegas Raiders,10,SOLD,oldmanoli
+Los Angeles Chargers,3,SOLD,barabas34
+Los Angeles Rams,5,SOLD,mbordon
+Miami Dolphins,3,SOLD,aquaorangecollector_1
+Minnesota Vikings,6,SOLD,oldmanoli
+New England Patriots,5,SOLD,martin_nfl_fan
+New Orleans Saints,5,SOLD,ktsportscards
+New York Giants,5,SOLD,barabas34
+New York Jets,4,SOLD,bobbytail
+Philadelphia Eagles,4,SOLD,mhtradingcards
+Pittsburgh Steelers,5,SOLD,fkoglu
+San Francisco 49ers,8,SOLD,mhtradingcards
+Seattle Seahawks,7,SOLD,andrix77
+Tampa Bay Buccaneers,5,SOLD,ter_stenz1
+Tennessee Titans,8,SOLD,mhtradingcards
+Washington Commanders,5,SOLD,chaoskoelner
+SEC (16 Teams),26,SOLD,ktsportscards
+Big Ten (18 Teams),19,SOLD,masterfish59210
+ACC (17 Teams),17.6,SOLD,mhtradingcards
+Big 12 (16 Teams),17,SOLD,masterfish59210
+Notre Dame & All Other Conferences,19,SOLD,masterfish59210

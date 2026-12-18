@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,4,SOLD,konradkarsch
+Atlanta Falcons,4,SOLD,quehlgeist
+Baltimore Ravens,4,SOLD,stephanheb
+Buffalo Bills,4,SOLD,konradkarsch
+Carolina Panthers,4,SOLD,konradkarsch
+Chicago Bears,4,SOLD,konradkarsch
+Cincinnati Bengals,5,SOLD,trvin
+Cleveland Browns,5,SOLD,kextronixx
+Dallas Cowboys,4,SOLD,konradkarsch
+Denver Broncos,3,SOLD,konradkarsch
+Detroit Lions,3,SOLD,germanhawkscards
+Green Bay Packers,4,SOLD,jonassch1328
+Houston Texans,3,SOLD,germanhawkscards
+Indianapolis Colts,5,SOLD,vanlordloki
+Jacksonville Jaguars,3,SOLD,konradkarsch
+Kansas City Chiefs,4,SOLD,darth_olli
+Las Vegas Raiders,3,SOLD,konradkarsch
+Los Angeles Chargers,5,SOLD,stephanheb
+Los Angeles Rams,5,SOLD,vanlordloki
+Miami Dolphins,5,SOLD,vanlordloki
+Minnesota Vikings,4,SOLD,quehlgeist
+New England Patriots,4,SOLD,darth_olli
+New Orleans Saints,5,SOLD,trvin
+New York Giants,5,SOLD,kextronixx
+New York Jets,5,SOLD,vanlordloki
+Philadelphia Eagles,5,SOLD,kextronixx
+Pittsburgh Steelers,4,SOLD,vanlordloki
+San Francisco 49ers,4,SOLD,trvin
+Seattle Seahawks,5,SOLD,kextronixx
+Tampa Bay Buccaneers,4,SOLD,darth_olli
+Tennessee Titans,4,SOLD,darth_olli
+Washington Commanders,6,SOLD,vanlordloki
+#33,3,OPEN,

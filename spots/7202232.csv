@@ -1,34 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,55,SOLD,rpadron15
+Baltimore Ravens,174,SOLD,john424424
+Buffalo Bills,131,SOLD,thriftymerchant
+Chicago Bears,218,SOLD,john424424
+Cincinnati Bengals,125,SOLD,buzzy_sports
+Cleveland Browns,176,SOLD,jaxon2012
+Dallas Cowboys,185,SOLD,thriftymerchant
+Denver Broncos,195,SOLD,thriftymerchant
+Detroit Lions,12,SOLD,rpadron15
+Green Bay Packers,70,SOLD,ileftwilsonontheisland
+Kansas City Chiefs,170,SOLD,thriftymerchant
+Las Vegas Raiders,56,SOLD,ileftwilsonontheisland
+Los Angeles Chargers,230,SOLD,ileftwilsonontheisland
+Los Angeles Rams,275,SOLD,bailey_breaks
+Miami Dolphins,140,SOLD,rpadron15
+Minnesota Vikings,193,SOLD,john424424
+New England Patriots,196,SOLD,ileftwilsonontheisland
+New York Giants,245,SOLD,vectorbreaks
+Philadelphia Eagles,166,SOLD,buzzy_sports
+Pittsburgh Steelers,195,SOLD,bnel555
+San Francisco 49ers,150,SOLD,bailey_breaks
+Seattle Seahawks,32,SOLD,jordi88
+Tampa Bay Buccaneers,243,SOLD,bailey_breaks
+Tennessee Titans,184,SOLD,bailey_breaks
+Washington Commanders,170,SOLD,jaxon2012
+"New Orleans Saints, MISC",190,SOLD,ileftwilsonontheisland
+#14,160,SOLD,mahcarter
+#16,180,SOLD,jaxon2012
+#20,200,SOLD,thriftymerchant
+#23,165,SOLD,bailey_breaks
+#24,136,SOLD,bnel555
+"Atlanta Falcons, Carolina Panthers, Houston Texans, Indianapolis Colts, Jacksonville Jaguars, New York Jets",151,SOLD,ileftwilsonontheisland

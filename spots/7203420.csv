@@ -1,34 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals*,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens*,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers*,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos*,,OPEN,
-Detroit Lions*,,OPEN,
-Green Bay Packers*,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars*,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders*,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams*,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks*,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders*,,OPEN,
-MISC*,,OPEN,
+Arizona Cardinals*,7,SOLD,in_the_hyphen
+Atlanta Falcons,11,SOLD,rojo112233
+Buffalo Bills,2,SOLD,papaterm
+Chicago Bears,7,SOLD,markhes28942
+Cincinnati Bengals,6,SOLD,painterblake
+Cleveland Browns,5,SOLD,miller4
+Dallas Cowboys,11,SOLD,rojo112233
+Denver Broncos*,7,SOLD,howard207
+Detroit Lions*,6,SOLD,painterblake
+Green Bay Packers*,14,SOLD,warrewj
+Houston Texans,6,SOLD,warrewj
+Indianapolis Colts,10,SOLD,blackopsbaseball21
+Jacksonville Jaguars*,8,SOLD,joehal66539
+Kansas City Chiefs,8,SOLD,painterblake
+Las Vegas Raiders*,9,SOLD,in_the_hyphen
+Los Angeles Chargers,8,SOLD,warrewj
+Miami Dolphins,6,SOLD,painterblake
+New England Patriots,5,SOLD,papaterm
+New Orleans Saints,5,SOLD,painterblake
+New York Giants,4,SOLD,papaterm
+New York Jets,5,SOLD,papaterm
+Philadelphia Eagles,4,SOLD,papaterm
+Pittsburgh Steelers,6,SOLD,papaterm
+San Francisco 49ers,6,SOLD,rojo112233
+Seattle Seahawks*,9,SOLD,painterblake
+Tampa Bay Buccaneers,5,SOLD,joehal66539
+Tennessee Titans,2,SOLD,papaterm
+Washington Commanders*,6,SOLD,rojo112233
+MISC*,6,SOLD,painterblake
+Carolina Panthers,5,SOLD,papaterm
+Los Angeles Rams,6,SOLD,rojo112233
+"Baltimore Ravens, Minnesota Vikings",2,SOLD,miller4

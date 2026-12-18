@@ -1,44 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-FBS INDEPENDENT,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-SEC,,OPEN,
-CONF USA,,OPEN,
-MOUNTAIN WEST,,OPEN,
-ACC,,OPEN,
-AMERICAN,,OPEN,
-MAC + JACKSON ST,,OPEN,
-SUN BELT,,OPEN,
-PAC 12,,OPEN,
+Arizona Cardinals,14,SOLD,murtongil
+Atlanta Falcons,21,SOLD,choppinbreaks
+Baltimore Ravens,23,SOLD,johnnypoppinz
+Buffalo Bills,20,SOLD,murtongil
+Chicago Bears,11,SOLD,huntervan14099
+Cincinnati Bengals,26,SOLD,choppinbreaks
+Cleveland Browns,26,SOLD,choppinbreaks
+Dallas Cowboys,22,SOLD,choppinbreaks
+Denver Broncos,13,SOLD,bobbyjam60825
+Detroit Lions,14,SOLD,kylelass
+Houston Texans,16,SOLD,huntervan14099
+Indianapolis Colts,15,SOLD,johnnypoppinz
+Kansas City Chiefs,13,SOLD,bobbyjam60825
+Las Vegas Raiders,13,SOLD,johnnypoppinz
+Los Angeles Chargers,18,SOLD,johnnypoppinz
+Los Angeles Rams,21,SOLD,choppinbreaks
+Miami Dolphins,19,SOLD,murtongil
+Minnesota Vikings,23,SOLD,murtongil
+New England Patriots,23,SOLD,phoenix_ry
+New Orleans Saints,24,SOLD,jlszes73
+New York Jets,23,SOLD,kylelass
+Philadelphia Eagles,18,SOLD,jlszes73
+Pittsburgh Steelers,12,SOLD,jordanmor96973
+San Francisco 49ers,18,SOLD,civicblaza29
+Seattle Seahawks,18,SOLD,murtongil
+Tampa Bay Buccaneers,17,SOLD,choppinbreaks
+Tennessee Titans,25,SOLD,murtongil
+Washington Commanders,24,SOLD,phoenix_ry
+FBS INDEPENDENT,17,SOLD,johnnypoppinz
+BIG 10,21,SOLD,choppinbreaks
+BIG 12,21,SOLD,jordanmor96973
+SEC,38,SOLD,bobbyjam60825
+ACC,18,SOLD,bobbyjam60825
+#3,24,SOLD,kylelass
+Tradeback,18,SOLD,choppinbreaks
+Tradeback,14,SOLD,choppinbreaks
+Tradeback,19,SOLD,jlszes73
+"CONF USA, PAC 12",13,SOLD,johnnypoppinz
+Tradeback,13,SOLD,johnnypoppinz
+"New York Giants, MOUNTAIN WEST",34,SOLD,bobbyjam60825
+"Carolina Panthers, MAC + JACKSON ST",32,SOLD,phoenix_ry
+"Jacksonville Jaguars, AMERICAN",13,SOLD,polishrifle44
+"Green Bay Packers, SUN BELT",11,SOLD,phoenix_ry

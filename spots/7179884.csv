@@ -1,32 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,110,OPEN,
+Arizona Cardinals,70,SOLD,jasonhig06015
 Atlanta Falcons,34,SOLD,lone_star_putters
-Baltimore Ravens,80,OPEN,
+Baltimore Ravens,70,OPEN,
 Buffalo Bills,82,SOLD,chrisbol18022
 Carolina Panthers,30,SOLD,brettyboo0670
 Chicago Bears,77,SOLD,dw2835
 Cincinnati Bengals,82,SOLD,wildwest_cards
 Cleveland Browns,45,SOLD,jasonhig06015
-Dallas Cowboys,76,OPEN,
-Denver Broncos,90,OPEN,
+Dallas Cowboys,70,OPEN,
+Denver Broncos,80,OPEN,
 Detroit Lions,65,SOLD,wildwest_cards
-Green Bay Packers,76,OPEN,
+Green Bay Packers,75,OPEN,
 Houston Texans,28,SOLD,jasonhig06015
-Indianapolis Colts,40,OPEN,
-Jacksonville Jaguars,60,OPEN,
+Indianapolis Colts,50,OPEN,
+Jacksonville Jaguars,55,OPEN,
 Kansas City Chiefs,90,SOLD,jasonhig06015
 Las Vegas Raiders,154,SOLD,chrisbol18022
-Los Angeles Chargers,50,OPEN,
+Los Angeles Chargers,30,SOLD,zucco0120
 Miami Dolphins,30,SOLD,lone_star_putters
 Minnesota Vikings,52,SOLD,brettyboo0670
-New England Patriots,110,OPEN,
-New Orleans Saints,80,OPEN,
-New York Giants,90,OPEN,
+New England Patriots,105,OPEN,
+New Orleans Saints,75,OPEN,
+New York Giants,85,OPEN,
 New York Jets,40,SOLD,chrisreg1977
-Philadelphia Eagles,80,OPEN,
-Pittsburgh Steelers,60,OPEN,
+Philadelphia Eagles,75,OPEN,
+Pittsburgh Steelers,55,OPEN,
 San Francisco 49ers,82,SOLD,chrisbol18022
-Seattle Seahawks,90,OPEN,
+Seattle Seahawks,85,OPEN,
 Tampa Bay Buccaneers,100,OPEN,
 Tennessee Titans,100,OPEN,
 Washington Commanders,70,OPEN,

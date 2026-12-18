@@ -1,44 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-FBS INDEPENDENT,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-SEC,,OPEN,
-CONF USA,,OPEN,
-MOUNTAIN WEST,,OPEN,
-ACC,,OPEN,
-AMERICAN,,OPEN,
-MAC + JACKSON ST,,OPEN,
-SUN BELT,,OPEN,
-PAC 12,,OPEN,
+Arizona Cardinals,7,SOLD,kylelass
+Atlanta Falcons,23,SOLD,sc00tertrash
+Baltimore Ravens,8,SOLD,brennanlg
+Buffalo Bills,23,SOLD,sc00tertrash
+Carolina Panthers,15,SOLD,gsutt5
+Chicago Bears,20,SOLD,brennanlg
+Cincinnati Bengals,12,SOLD,brennanlg
+Cleveland Browns,27,SOLD,glennlow
+Dallas Cowboys,30,SOLD,choppinbreaks
+Denver Broncos,9,SOLD,sc00tertrash
+Detroit Lions,26,SOLD,glennlow
+Green Bay Packers,26,SOLD,gsutt5
+Houston Texans,26,SOLD,sc00tertrash
+Indianapolis Colts,17,SOLD,sc00tertrash
+Jacksonville Jaguars,28,SOLD,choppinbreaks
+Kansas City Chiefs,28,SOLD,sc00tertrash
+Las Vegas Raiders,28,SOLD,choppinbreaks
+Los Angeles Chargers,17,SOLD,sc00tertrash
+Miami Dolphins,21,SOLD,gsutt5
+Minnesota Vikings,20,SOLD,sc00tertrash
+New England Patriots,26,SOLD,sc00tertrash
+New Orleans Saints,32,SOLD,sc00tertrash
+New York Giants,25,SOLD,sc00tertrash
+New York Jets,36,SOLD,gsutt5
+Philadelphia Eagles,10,SOLD,brennanlg
+Pittsburgh Steelers,30,SOLD,sc00tertrash
+San Francisco 49ers,27,SOLD,ripping101breaks
+Seattle Seahawks,16,SOLD,brennanlg
+Tampa Bay Buccaneers,10,SOLD,kylelass
+Tennessee Titans,23,SOLD,sc00tertrash
+Washington Commanders,20,SOLD,sc00tertrash
+FBS INDEPENDENT,22,SOLD,kronmaz
+BIG 10,11,SOLD,choppinbreaks
+BIG 12,26,SOLD,sc00tertrash
+SEC,60,SOLD,gsutt5
+CONF USA,22,SOLD,nitepsych
+MOUNTAIN WEST,13,SOLD,rossboy456
+AMERICAN,6,SOLD,brennanlg
+MAC + JACKSON ST,20,SOLD,kronmaz
+SUN BELT,8,SOLD,mac_chev
+PAC 12,6,SOLD,rossboy456
+"Los Angeles Rams, ACC",56,SOLD,choppinbreaks

@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-misc,,OPEN,
+Arizona Cardinals,9,SOLD,dtruitt
+Atlanta Falcons,21,SOLD,duanebeach
+Baltimore Ravens,56,SOLD,duanebeach
+Buffalo Bills,93,SOLD,duanebeach
+Carolina Panthers,69,SOLD,jagreenjr
+Chicago Bears,74,SOLD,6capper
+Cincinnati Bengals,75,SOLD,nosoupforyou7
+Cleveland Browns,86,SOLD,atownboi808
+Dallas Cowboys,94,SOLD,chranch1437
+Denver Broncos,68,SOLD,maximumgirth
+Detroit Lions,84,SOLD,atownboi808
+Green Bay Packers,99,SOLD,nosoupforyou7
+Houston Texans,76,SOLD,atownboi808
+Indianapolis Colts,19,SOLD,duanebeach
+Jacksonville Jaguars,18,SOLD,dtruitt
+Kansas City Chiefs,95,SOLD,jagreenjr
+Las Vegas Raiders,20,SOLD,duanebeach
+Los Angeles Chargers,45,SOLD,calmer_than_you_are
+Los Angeles Rams,95,SOLD,atownboi808
+Miami Dolphins,12,SOLD,dtruitt
+Minnesota Vikings,88,SOLD,ezmonkee012
+New England Patriots,66,SOLD,maximumgirth
+New Orleans Saints,7,SOLD,casey2313
+New York Giants,89,SOLD,6capper
+New York Jets,84,SOLD,jagreenjr
+Philadelphia Eagles,79,SOLD,atownboi808
+Pittsburgh Steelers,68,SOLD,calmer_than_you_are
+San Francisco 49ers,131,SOLD,nosoupforyou7
+Seattle Seahawks,92,SOLD,6capper
+Tampa Bay Buccaneers,75,SOLD,nosoupforyou7
+Tennessee Titans,18,SOLD,theunit77
+Washington Commanders,21,SOLD,6capper
+misc,82,SOLD,ezmonkee012
+#5,91,SOLD,chranch1437
+#8,91,SOLD,chranch1437
+#12,82,SOLD,atownboi808
+#21,66,SOLD,maximumgirth
+#24,49,SOLD,calmer_than_you_are
+#31,17,SOLD,6capper
