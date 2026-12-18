@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Jacksonville Jaguars,22,SOLD,datoonsta
+Cleveland Browns,23,SOLD,datoonsta
+New Orleans Saints,25,SOLD,lincoln2023
+Seattle Seahawks,27,SOLD,lincoln2023
+Dallas Cowboys,27,SOLD,lincoln2023
+Los Angeles Rams,30,SOLD,lincoln2023
+Detroit Lions,22,SOLD,christophermcc59015
+Washington Commanders,24,SOLD,christophermcc59015
+Miami Dolphins,24,SOLD,lincoln2023
+Cincinnati Bengals,26,SOLD,christophermcc59015
+Baltimore Ravens,24,SOLD,turretedpizza
+Indianapolis Colts,27,SOLD,turretedpizza
+Las Vegas Raiders,25,SOLD,lincoln2023
+Tampa Bay Buccaneers,25,SOLD,christophermcc59015
+Minnesota Vikings,1,SOLD,turretedpizza
+Pittsburgh Steelers,23,SOLD,turretedpizza
+Los Angeles Chargers,21,SOLD,christophermcc59015
+New England Patriots,19,SOLD,christophermcc59015
+Buffalo Bills,16,SOLD,lincoln2023
+Denver Broncos,24,SOLD,koolaide5
+Philadelphia Eagles,23,SOLD,lincoln2023
+Carolina Panthers,30,SOLD,jkellytucker73
+San Francisco 49ers,32,SOLD,jkellytucker73
+Tennessee Titans,31,SOLD,jkellytucker73
+Chicago Bears,26,SOLD,jkellytucker73
+Atlanta Falcons,23,SOLD,lincoln2023
+Kansas City Chiefs,24,SOLD,lincoln2023
+New York Giants,25,SOLD,koolaide5
+Arizona Cardinals,23,SOLD,turretedpizza
+Houston Texans,23,SOLD,peterdraggin96
+Green Bay Packers,17,SOLD,lincoln2023
+New York Jets,14,SOLD,lincoln2023
+MISC,24,SOLD,koolaide5

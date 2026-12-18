@@ -1,44 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-USA,,OPEN,
-SUN BELT,,OPEN,
-MTN WEST,,OPEN,
-MAC + JAC,,OPEN,
-INDEPENDENT,,OPEN,
-AMERICAN,,OPEN,
-PAC 12,,OPEN,
-BIG 12,,OPEN,
-BIG 10,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
+Kansas City Chiefs,9,SOLD,plumaged
+Detroit Lions,8,SOLD,bingaring
+Arizona Cardinals,6,SOLD,beercitytradingcards
+INDEPENDENT,5,SOLD,plumaged
+Los Angeles Rams,4,SOLD,beercitytradingcards
+New England Patriots,3,SOLD,beercitytradingcards
+MTN WEST,8,SOLD,ncstater
+SUN BELT,5,SOLD,ncstater
+USA,8,SOLD,plumaged
+Baltimore Ravens,6,SOLD,nvisionsnapa1
+Buffalo Bills,4,SOLD,plumaged
+Tradeback,8,SOLD,morvid22
+New York Giants,8,SOLD,morvid22
+Miami Dolphins,13,SOLD,rookiemoney
+BIG 10,6,SOLD,plumaged
+Cleveland Browns,12,SOLD,ncstater
+Dallas Cowboys,11,SOLD,ncstater
+PAC 12,14,SOLD,morvid22
+Pittsburgh Steelers,11,SOLD,morvid22
+New Orleans Saints,12,SOLD,ncstater
+Minnesota Vikings,12,SOLD,ncstater
+Chicago Bears,10,SOLD,ncstater
+AMERICAN,12,SOLD,ncstater
+Philadelphia Eagles,14,SOLD,morvid22
+Carolina Panthers,10,SOLD,bingaring
+SEC,10,SOLD,ncstater
+Jacksonville Jaguars,4,SOLD,ncstater
+Los Angeles Chargers,10,SOLD,ncstater
+Atlanta Falcons,9,SOLD,morvid22
+Las Vegas Raiders,11,SOLD,ncstater
+San Francisco 49ers,11,SOLD,ncstater
+Tampa Bay Buccaneers,11,SOLD,ncstater
+Green Bay Packers,11,SOLD,ncstater
+Tennessee Titans,15,SOLD,tbrooks61023
+Cincinnati Bengals,16,SOLD,ncstater
+New York Jets,20,SOLD,ncstater
+BIG 12,19,SOLD,tgunzo
+ACC,19,SOLD,ncstater
+Houston Texans,14,SOLD,tgunzo
+MAC + JAC,10,SOLD,tbrooks61023
+Denver Broncos,8,SOLD,tgunzo
+Indianapolis Colts,7.65,SOLD,tgunzo
+Washington Commanders,4.25,SOLD,tgunzo
+Seattle Seahawks,8,SOLD,tbrooks61023

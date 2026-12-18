@@ -1,11 +1,11 @@
 spot,price,state,buyer
 #1,30,SOLD,otownmamma
-Denver Broncos,32,SOLD,otownmamma
+#2,32,SOLD,otownmamma
 New York Jets,36,SOLD,otownmamma
 New England Patriots,30,SOLD,otownmamma
 Los Angeles Rams,29,SOLD,nadesico
 New York Giants,29,SOLD,chasingpaper74
-#7,31,SOLD,otownmamma
+Los Angeles Chargers,31,SOLD,otownmamma
 Minnesota Vikings,32,SOLD,jurgz
 #9,32,SOLD,jurgz
 Buffalo Bills,35,SOLD,otownmamma
@@ -17,4 +17,25 @@ Chicago Bears,32,SOLD,619vintageonig
 Indianapolis Colts,30,SOLD,otownmamma
 Carolina Panthers,30,SOLD,otownmamma
 Detroit Lions,30,SOLD,otownmamma
-#19,1,OPEN,
+#19,32,SOLD,kristoffer1990
+Baltimore Ravens,30,SOLD,otownmamma
+San Francisco 49ers,27,SOLD,otownmamma
+Seattle Seahawks,3,SOLD,otownmamma
+Cincinnati Bengals,30,SOLD,zaydolo333
+Las Vegas Raiders,34,SOLD,rickymoorecpa
+Green Bay Packers,33,SOLD,riperyan
+Jacksonville Jaguars,34,SOLD,rickymoorecpa
+Denver Broncos,30,SOLD,otownmamma
+Tennessee Titans,30,SOLD,otownmamma
+Atlanta Falcons,30,SOLD,otownmamma
+Arizona Cardinals,30,SOLD,otownmamma
+#31,20,SOLD,otownmamma
+Dallas Cowboys,22,SOLD,otownmamma
+Miami Dolphins,34,SOLD,rickymoorecpa
+Tampa Bay Buccaneers,18,SOLD,otownmamma
+Philadelphia Eagles,20,SOLD,otownmamma
+#36,10,SOLD,otownmamma
+Houston Texans,10,SOLD,zaydolo333
+Cleveland Browns,3,SOLD,zaydolo333
+Washington Commanders,8,SOLD,zaydolo333
+New Orleans Saints,8,SOLD,otownmamma

@@ -2,7 +2,7 @@ spot,price,state,buyer
 Arizona Cardinals,34,OPEN,
 Atlanta Falcons,11,OPEN,
 Baltimore Ravens,20,OPEN,
-Buffalo Bills,28,OPEN,
+Buffalo Bills,28,SOLD,grma1989
 Carolina Panthers,13,OPEN,
 Chicago Bears,45,OPEN,
 Cincinnati Bengals,13,OPEN,
@@ -14,7 +14,7 @@ Green Bay Packers,13,OPEN,
 Houston Texans,11,OPEN,
 Indianapolis Colts,13,OPEN,
 Jacksonville Jaguars,13,OPEN,
-Kansas City Chiefs,25,OPEN,
+Kansas City Chiefs,25,SOLD,grma1989
 Las Vegas Raiders,73,OPEN,
 Los Angeles Chargers,13,OPEN,
 Los Angeles Rams,50,OPEN,
