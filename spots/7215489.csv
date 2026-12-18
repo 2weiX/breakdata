@@ -1,33 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Seattle Seahawks,32,SOLD,jmillysvault
+New York Giants,34,SOLD,francislum53510
+#3,36,SOLD,jmillysvault
+Los Angeles Chargers,32,SOLD,beanius
+San Francisco 49ers,36,SOLD,briandua58429
+New York Jets,34,SOLD,ishywashy
+Tennessee Titans,44,SOLD,jmillysvault
+Baltimore Ravens,48,SOLD,jmillysvault
+Buffalo Bills,36,SOLD,jongutter
+New England Patriots,30,SOLD,bosquez
+Las Vegas Raiders,34,SOLD,beanius
+Cleveland Browns,33,SOLD,francislum53510
+#13,33,SOLD,devulxo
+Green Bay Packers,32,SOLD,dpalms87
+Los Angeles Rams,42,SOLD,devulxo
+#16,34,SOLD,josee_vq37
+Arizona Cardinals,32,SOLD,josee_vq37
+Philadelphia Eagles,32,SOLD,kswetty6
+#19,34,SOLD,tokyo1921
+Tampa Bay Buccaneers,40,SOLD,fcrisante
+Cincinnati Bengals,34,SOLD,tokyo1921
+Kansas City Chiefs,40,SOLD,fcrisante
+Dallas Cowboys,30,SOLD,tokyo1921
+New Orleans Saints,36,SOLD,jmillysvault
+Denver Broncos,34,SOLD,fcrisante
+Jacksonville Jaguars,43,SOLD,fcrisante
+Pittsburgh Steelers,34,SOLD,rycork
+#28,37,SOLD,fcrisante
+Washington Commanders,42,SOLD,ryantook
+Indianapolis Colts,50,SOLD,ryantook
+Atlanta Falcons,42,SOLD,fcrisante
+Miami Dolphins,45,SOLD,ryantook
+Minnesota Vikings,73,SOLD,ryantook
+Detroit Lions,78,SOLD,jongutter
+Carolina Panthers,73,SOLD,ryantook
+Chicago Bears,180,SOLD,fcrisante
+Houston Texans,32,SOLD,ryantook

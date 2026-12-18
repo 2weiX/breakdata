@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals Full Team,50,OPEN,
+Arizona Cardinals Full Team,45,SOLD,uksammo
 Bijan Robinson ,30,OPEN,
 Michael Penix Jr,30,OPEN,
 Atlanta Falcons Others,25,OPEN,
@@ -23,14 +23,14 @@ Dak Prescott,25,OPEN,
 Denver Broncos Others,40,OPEN,
 Bo Nix,45,OPEN,
 Green Bay Packers Others,25,OPEN,
-Matthew Golden,35,OPEN,
+Matthew Golden,30,SOLD,rikigronk87
 Jordan Love,25,OPEN,
 Indianapolis Colts Others,35,OPEN,
 Anthony Richardson,25,OPEN,
 Tyler Warren,30,OPEN,
-Jacksonville Jaguars Others,35,OPEN,
+Jacksonville Jaguars Others,30,SOLD,rikigronk87
 Travis Hunter,35,OPEN,
-Trevor Lawrence,25,OPEN,
+Trevor Lawrence,21,SOLD,rikigronk87
 Kansas City Chiefs Others,25,OPEN,
 Patrick Mahomes II & Travis Kelce,75,OPEN,
 Las Vegas Raiders Others,35,OPEN,
@@ -42,9 +42,9 @@ Justin Herbert & Jim Harbaugh,25,OPEN,
 Los Angeles Rams Others,30,OPEN,
 Puka Nacua,40,OPEN,
 Matthew Stafford,20,OPEN,
-Minnesota Vikings Others,30,OPEN,
+Minnesota Vikings Others,24,SOLD,jasperbhamra
 JJ McCarthy,45,OPEN,
-Justin Jefferson,25,OPEN,
+Justin Jefferson,20,SOLD,jasperbhamra
 New England Patriots Others,40,OPEN,
 Drake Maye,45,OPEN,
 New Orleans Saints Others,35,OPEN,
@@ -66,4 +66,4 @@ Emeka Egbuka,25,OPEN,
 Tennessee Titans Others,35,OPEN,
 Cam Ward,60,OPEN,
 Washington Commanders ,35,OPEN,
-Jayden Daniels,35,OPEN,
+Jayden Daniels,30,SOLD,rikigronk87

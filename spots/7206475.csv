@@ -1,12 +1,10 @@
 spot,price,state,buyer
-AFC North,20,OPEN,
-AFC East,20,OPEN,
+AFC North,30,SOLD,loveslc
 AFC West,17.5,SOLD,brianlin51276
-AFC South,20,OPEN,
-NFC North,20,OPEN,
+NFC North,16,SOLD,loveslc
 NFC East,14,SOLD,brianlin51276
-NFC West,25,OPEN,
-NFC South,20,OPEN,
+NFC West,17.5,SOLD,brianlin51276
+NFC South,9.75,SOLD,loveslc
 NIL-1,14,SOLD,brianlin51276
 NIL-2,14,SOLD,brianlin51276
 NIL-3,14,SOLD,brianlin51276

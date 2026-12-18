@@ -1,9 +1,9 @@
 spot,price,state,buyer
 Atlanta Falcons,15,OPEN,
-Baltimore Ravens,15,OPEN,
+Baltimore Ravens,15,SOLD,rndstarstorm
 Buffalo Bills,25,OPEN,
-Cincinnati Bengals,25,OPEN,
-Cleveland Browns,15,OPEN,
+Cincinnati Bengals,25,SOLD,rndstarstorm
+Cleveland Browns,15,SOLD,rndstarstorm
 Detroit Lions,15,OPEN,
 Las Vegas Raiders,50,OPEN,
 Los Angeles Chargers,15,OPEN,
