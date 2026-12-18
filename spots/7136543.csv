@@ -1,7 +1,7 @@
 spot,price,state,buyer
-Akron,12,OPEN,
+Akron,2,SOLD,smarky31680
 Alabama,79,OPEN,
-Arizona,12,OPEN,
+Arizona,2,SOLD,207cardz
 Arizona State,59,OPEN,
 Arkansas,39,OPEN,
 Baylor,39,OPEN,
@@ -9,37 +9,32 @@ Boise State,49,OPEN,
 Boston College,19,OPEN,
 BYU,199,OPEN,
 California,125,OPEN,
-Charlotte,12,OPEN,
+Charlotte,2,SOLD,smarky31680
 Cincinnati,29,OPEN,
-Clemson,29,OPEN,
+Clemson,18,SOLD,steadydabbin803
 Colorado,25,OPEN,
 Delaware,39,OPEN,
-Florida Atlantic,12,OPEN,
+Florida Atlantic,2,SOLD,smarky31680
 Florida State,39,OPEN,
-Fresno State,12,OPEN,
 Georgia,99,OPEN,
 Georgia Tech,29,OPEN,
 Houston,49,OPEN,
 Illinois,49,OPEN,
 Indiana,139,OPEN,
-Iowa State,15,OPEN,
-Jackson State,12,OPEN,
+Iowa State,15,SOLD,coachcharrison
+Jackson State,2,SOLD,smarky31680
 Kansas,39,OPEN,
 Kansas State,35,SOLD,connorkcmo
 Louisiana,25,OPEN,
 LSU,169,OPEN,
-Marshall,12,OPEN,
+Marshall,2,SOLD,smarky31680
 Maryland,39,OPEN,
 Miami,249,OPEN,
 Michigan,249,OPEN,
 Michigan State,39,OPEN,
-Minnesota,12,OPEN,
+Minnesota,2,SOLD,smarky31680
 Missouri,39,OPEN,
-Navy,15,OPEN,
-NC State,12,OPEN,
-New Mexico,12,OPEN,
-Northwestern,39,OPEN,
-Notre Dame,369,OPEN,
+Notre Dame,300,SOLD,smarky31680
 Oklahoma,89,OPEN,
 Oklahoma State,349,OPEN,
 Ole Miss,89,OPEN,
@@ -50,7 +45,6 @@ Rutgers,49,OPEN,
 San Diego State,25,OPEN,
 SMU,39,OPEN,
 South Carolina,109,OPEN,
-Southern Miss,12,OPEN,
 TCU,25,OPEN,
 Tennessee,110,OPEN,
 Texas,389,OPEN,
@@ -59,23 +53,19 @@ Texas State,45,OPEN,
 Texas Tech,99,OPEN,
 UCF,25,OPEN,
 UCLA,35,OPEN,
-UConn,15,OPEN,
-UNLV,12,OPEN,
 USC,169,OPEN,
 Vanderbilt,69,OPEN,
-Virginia,12,OPEN,
 Wake Forest,125,OPEN,
 Washington,99,OPEN,
 West Virginia,29,OPEN,
-Western Kentucky,12,OPEN,
-Wyoming,12,OPEN,
+Wyoming,4,SOLD,csit3002
 Arizona Cardinals,110,OPEN,
 Baltimore Ravens,39,OPEN,
 Carolina Panthers,35,OPEN,
 Cleveland Browns,59,OPEN,
 Denver Broncos,59,OPEN,
 Detroit Lions,49,OPEN,
-Green Bay Packers,29,OPEN,
+Green Bay Packers,29,SOLD,xrayjro
 Jacksonville Jaguars,39,OPEN,
 Kansas City Chiefs,60,SOLD,connorkcmo
 Los Angeles Chargers,29,OPEN,
@@ -88,7 +78,7 @@ New Orleans Saints,59,OPEN,
 New York Giants,110,OPEN,
 New York Jets,99,OPEN,
 Philadelphia Eagles,59,OPEN,
-Pittsburgh Steelers,75,OPEN,
+Pittsburgh Steelers,45,SOLD,culessen
 San Francisco 49ers,79,OPEN,
 Tennessee Titans,99,OPEN,
 Washington Commanders,69,OPEN,
@@ -120,3 +110,4 @@ Indianapolis Colts,20,SOLD,1ofustreasurehunter
 Seattle Seahawks,39,SOLD,seanpainter24
 Tampa Bay Buccaneers,28,SOLD,grdnfan124
 Utah ,39,SOLD,grdnfan124
+"UNLV, UCONN, NC STATE, NEW MEXICO, SOUTHERN MISS, FRESNO STATE, NAVY, VIRGINIA, WESTERN KENTUCKY",26,SOLD,smarky31680

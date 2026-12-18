@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,42,SOLD,cunningslam
+Atlanta Falcons,42,SOLD,cunningslam
+Baltimore Ravens,49,SOLD,paulnew03664
+Buffalo Bills,68,SOLD,pansam2
+Carolina Panthers,78,SOLD,paulnew03664
+Chicago Bears,74,SOLD,king_kooopa
+Cincinnati Bengals,86,SOLD,paulnew03664
+Cleveland Browns,94,SOLD,rojo112233
+Dallas Cowboys,94,SOLD,barndog_67
+Denver Broncos,31,SOLD,mywifesaidno1
+Detroit Lions,68,SOLD,masch
+Green Bay Packers,105,SOLD,mywifesaidno1
+Houston Texans,47,SOLD,paulnew03664
+Indianapolis Colts,37,SOLD,bradhau52393
+Jacksonville Jaguars,40,SOLD,cunningslam
+Kansas City Chiefs,96,SOLD,gonzalesduane
+Las Vegas Raiders,105,SOLD,masch
+Los Angeles Chargers,94,SOLD,masch
+Los Angeles Rams,81,SOLD,barndog_67
+Miami Dolphins,32,SOLD,paulnew03664
+Minnesota Vikings,80,SOLD,quentin6
+New England Patriots,69,SOLD,king_kooopa
+New Orleans Saints,27,SOLD,bradhau52393
+New York Giants,73,SOLD,mywifesaidno1
+New York Jets,12,SOLD,acano21
+Philadelphia Eagles,93,SOLD,barndog_67
+Pittsburgh Steelers,75,SOLD,rubonka112
+San Francisco 49ers,78,SOLD,gonzalesduane
+Seattle Seahawks,76,SOLD,paulnew03664
+Tampa Bay Buccaneers,21,SOLD,cunningslam
+Tennessee Titans,93,SOLD,masch
+Washington Commanders,93,SOLD,lickhitty
+Miscellaneous,75,SOLD,king_kooopa
+#1,87,SOLD,barndog_67
+#12,81,SOLD,lickhitty
+#14,77,SOLD,paulnew03664
+#16,79,SOLD,paulnew03664
+#21,115,SOLD,mywifesaidno1
+#23,81,SOLD,mywifesaidno1
+#24,91,SOLD,gonzalesduane

@@ -1,34 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,70,SOLD,jessesmi26456
+Atlanta Falcons,91,SOLD,pbeezy126
+Baltimore Ravens,99,SOLD,king_kooopa
+Buffalo Bills,125,SOLD,mywifesaidno1
+Carolina Panthers,66,SOLD,pbeezy126
+Chicago Bears,91,SOLD,mywifesaidno1
+Cincinnati Bengals,67,SOLD,silverspo73333
+Cleveland Browns,103,SOLD,tnice1234
+Dallas Cowboys,97,SOLD,pbeezy126
+Denver Broncos,74,SOLD,king_kooopa
+Detroit Lions,120,SOLD,king_kooopa
+Green Bay Packers,90,SOLD,mywifesaidno1
+Houston Texans,60,SOLD,danpov17
+Indianapolis Colts,59,SOLD,king_kooopa
+Jacksonville Jaguars,89,SOLD,pbeezy126
+Kansas City Chiefs,130,SOLD,tracy2020
+Las Vegas Raiders,98,SOLD,mywifesaidno1
+Los Angeles Chargers,125,SOLD,king_kooopa
+Los Angeles Rams,78,SOLD,mywifesaidno1
+Miami Dolphins,95,SOLD,king_kooopa
+Minnesota Vikings,75,SOLD,tracy2020
+New England Patriots,130,SOLD,rubonka112
+New Orleans Saints,38,SOLD,chase_theory
+New York Giants,110,SOLD,tracy2020
+New York Jets,88,SOLD,pbeezy126
+Philadelphia Eagles,120,SOLD,williammil17907
+Pittsburgh Steelers,90,SOLD,mywifesaidno1
+San Francisco 49ers,134,SOLD,king_kooopa
+Seattle Seahawks,79,SOLD,mywifesaidno1
+Tampa Bay Buccaneers,70,SOLD,pbeezy126
+Tennessee Titans,105,SOLD,tshroll
+Washington Commanders,98,SOLD,pbeezy126
+Miscellaneous,77,SOLD,king_kooopa
+#1,115,SOLD,mywifesaidno1
+#2,120,SOLD,mywifesaidno1
+#4,130,SOLD,rubonka112
+#5,130,SOLD,king_kooopa
+#9,135,SOLD,king_kooopa
+#16,105,SOLD,king_kooopa
+#19,89,SOLD,king_kooopa
+#22,96,SOLD,mywifesaidno1
+#24,88,SOLD,ellbeau
+#28,63,SOLD,king_kooopa

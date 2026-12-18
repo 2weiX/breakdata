@@ -1,33 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Baltimore Ravens,9,SOLD,aldrach9
+Buffalo Bills,9,SOLD,aldrach9
+Carolina Panthers,6,SOLD,aldrach9
+Chicago Bears,9,SOLD,aldrach9
+Cleveland Browns,8,SOLD,gamehog1
+Dallas Cowboys,7,SOLD,aldrach9
+Denver Broncos,9,SOLD,aldrach9
+Detroit Lions,1,SOLD,gamehog1
+Green Bay Packers,9,SOLD,aldrach9
+Houston Texans,7,SOLD,aldrach9
+Indianapolis Colts,9,SOLD,aldrach9
+Jacksonville Jaguars,14,SOLD,aldrach9
+Kansas City Chiefs,5,SOLD,gamehog1
+Las Vegas Raiders,3,SOLD,gamehog1
+Los Angeles Chargers,5,SOLD,gamehog1
+Los Angeles Rams,8,SOLD,aldrach9
+Miami Dolphins,1,SOLD,gamehog1
+Minnesota Vikings,11,SOLD,aldrach9
+New England Patriots,1,SOLD,bama_2004
+New Orleans Saints,9,SOLD,aldrach9
+Pittsburgh Steelers,9,SOLD,aldrach9
+San Francisco 49ers,9,SOLD,aldrach9
+Seattle Seahawks,10,SOLD,aldrach9
+Tampa Bay Buccaneers,13,SOLD,aldrach9
+Washington Commanders,9,SOLD,aldrach9
+#26,1,OPEN,
