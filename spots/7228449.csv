@@ -1,33 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,36,SOLD,miketbb3
+Carolina Panthers,37,SOLD,bigapple
+Los Angeles Chargers,38,SOLD,bigapple
+Indianapolis Colts,29,SOLD,hibdon88
+Tampa Bay Buccaneers,37,SOLD,bigapple
+Philadelphia Eagles,36,SOLD,bigapple
+Los Angeles Rams,35,SOLD,hibdon88
+New York Giants,41,SOLD,domgutz3
+Cincinnati Bengals,43,SOLD,domgutz3
+New Orleans Saints,78,SOLD,bigapple
+Pittsburgh Steelers,17,SOLD,martin_bj85
+Houston Texans,23,SOLD,patricia628
+Jacksonville Jaguars,16,SOLD,martin_bj85
+Las Vegas Raiders,23,SOLD,patricia628
+Minnesota Vikings,23,SOLD,bigapple
+Green Bay Packers,25,SOLD,martin_bj85
+Buffalo Bills,24,SOLD,hibdon88
+Dallas Cowboys,25,SOLD,hibdon88
+Detroit Lions,28,SOLD,nitemare_hitz
+Seattle Seahawks,43,SOLD,hibdon88
+Chicago Bears,53,SOLD,bigapple
+"Kansas City Chiefs, San Francisco 49ers",65,SOLD,hibdon88
+"Denver Broncos, New England Patriots",85,SOLD,bigapple
+"Atlanta Falcons, Washington Commanders",91,SOLD,patricia628
+"Baltimore Ravens, Cleveland Browns, Miami Dolphins, New York Jets",104,SOLD,bigapple
+Tennessee Titans,175,SOLD,sting_cards

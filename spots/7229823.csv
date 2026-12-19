@@ -1,64 +1,78 @@
 spot,price,state,buyer
-Arizona Cardinals,20,SOLD,frankbuc43102
-Atlanta Falcons,15,SOLD,tintedberries
-Baltimore Ravens,18,SOLD,tgunzo
-Buffalo Bills,17,SOLD,jfab1017
 Carolina Panthers,23,SOLD,tintedberries
-Chicago Bears,16,SOLD,cw8798
-Cincinnati Bengals,20,SOLD,tintedberries
-Cleveland Browns,17,SOLD,tintedberries
-Dallas Cowboys,15,SOLD,chefstevecollects
-Denver Broncos,15,SOLD,kpotter1788
-Detroit Lions,20,SOLD,bbraun542
-Green Bay Packers,14,SOLD,krazam82
-Houston Texans,13.5,SOLD,kpotter1788
-Jacksonville Jaguars,17,SOLD,dolladimez
-Kansas City Chiefs,18,SOLD,tgunzo
-Las Vegas Raiders,21,SOLD,luckyturrducky
-Los Angeles Chargers,17,SOLD,lb84
-Los Angeles Rams,19,SOLD,rookiemoney
-Miami Dolphins,1,SOLD,bbraun542
-Minnesota Vikings,15,SOLD,cw8798
-New York Giants,16,SOLD,tepley
-New York Jets,13,SOLD,bbraun542
-Philadelphia Eagles,18,SOLD,ccaarrddsss
-Pittsburgh Steelers,18,SOLD,lo_bros_cards
-San Francisco 49ers,17,SOLD,cw8798
-Seattle Seahawks,18,SOLD,lo_bros_cards
-Tampa Bay Buccaneers,16,SOLD,tintedberries
-Tennessee Titans,16,SOLD,cw8798
-Washington Commanders,19,SOLD,rookiemoney
-Alabama Crimson Tide,16,SOLD,tintedberries
-Arizona State Sun Devils,19,SOLD,24wcaton
-Arkansas Razorbacks,22,SOLD,tintedberries
-BYU Cougars,28,SOLD,lo_bros_cards
-Cal Golden Bears,15,SOLD,tintedberries
-Clemson Tigers,15,SOLD,tintedberries
-Florida Gators,17,SOLD,kpotter1788
-Florida State Seminoles,15,SOLD,tintedberries
-Georgia Bulldogs,18,SOLD,cw8798
-Georgia Tech Yellow Jackets,16,SOLD,tintedberries
-Illinois Fighting Illini,19,SOLD,dolladimez
-Indiana Hoosiers,17,SOLD,lb84
-Kansas State Wildcats,19,SOLD,bbraun542
-Miami Hurricanes,16,SOLD,tintedberries
-Michigan Wolverines,19,SOLD,tgunzo
-Missouri Tigers,19,SOLD,lo_bros_cards
-Nebraska Cornhuskers,17,SOLD,tintedberries
-Notre Dame Fighting Irish,19,SOLD,cardiac_kimbo
-Ohio State Buckeyes,16,SOLD,frankbuc43102
-Oklahoma Sooners,20,SOLD,cw8798
-Oklahoma State Cowboys,22,SOLD,cw8798
-Ole Miss Rebels,17,SOLD,jfab1017
-Penn State Nittany Lions,20,SOLD,cw8798
-SMU Mustangs,18,SOLD,24wcaton
 South Carolina Gamecocks,25,SOLD,tintedberries
-Stanford Cardinal,13,SOLD,bbraun542
-Tennessee Volunteers,20,SOLD,lb84
-Texas Longhorns,17,SOLD,lb84
-Texas Tech Red Raiders,19,SOLD,dolladimez
+Detroit Lions,20,SOLD,bbraun542
+Cincinnati Bengals,20,SOLD,tintedberries
+Oklahoma Sooners,20,SOLD,cw8798
+Kansas State Wildcats,19,SOLD,bbraun542
+Miami Dolphins,1,SOLD,bbraun542
 High School/All Other NIL,19.55,SOLD,tgunzo
+Arkansas Razorbacks,22,SOLD,tintedberries
 Tradeback,15,SOLD,cw8798
+Cal Golden Bears,15,SOLD,tintedberries
+Oklahoma State Cowboys,22,SOLD,cw8798
+Arizona Cardinals,20,SOLD,frankbuc43102
+Alabama Crimson Tide,16,SOLD,tintedberries
 Tradeback,16,SOLD,cw8798
+Ohio State Buckeyes,16,SOLD,frankbuc43102
+Chicago Bears,16,SOLD,cw8798
+Dallas Cowboys,15,SOLD,chefstevecollects
+Atlanta Falcons,15,SOLD,tintedberries
+Clemson Tigers,15,SOLD,tintedberries
+Miami Hurricanes,16,SOLD,tintedberries
+San Francisco 49ers,17,SOLD,cw8798
+Tennessee Titans,16,SOLD,cw8798
+Cleveland Browns,17,SOLD,tintedberries
+Green Bay Packers,14,SOLD,krazam82
+Los Angeles Chargers,17,SOLD,lb84
+New York Jets,13,SOLD,bbraun542
+Arizona State Sun Devils,19,SOLD,24wcaton
+Illinois Fighting Illini,19,SOLD,dolladimez
+Jacksonville Jaguars,17,SOLD,dolladimez
+Georgia Bulldogs,18,SOLD,cw8798
+Michigan Wolverines,19,SOLD,tgunzo
+Texas Tech Red Raiders,19,SOLD,dolladimez
+Philadelphia Eagles,18,SOLD,ccaarrddsss
+Notre Dame Fighting Irish,19,SOLD,cardiac_kimbo
+Tennessee Volunteers,20,SOLD,lb84
+Georgia Tech Yellow Jackets,16,SOLD,tintedberries
+SMU Mustangs,18,SOLD,24wcaton
+Penn State Nittany Lions,20,SOLD,cw8798
+BYU Cougars,28,SOLD,lo_bros_cards
 Tradeback,29,SOLD,lo_bros_cards
-#63,1,OPEN,
+Nebraska Cornhuskers,17,SOLD,tintedberries
+Los Angeles Rams,19,SOLD,rookiemoney
+Washington Commanders,19,SOLD,rookiemoney
+Missouri Tigers,19,SOLD,lo_bros_cards
+Las Vegas Raiders,21,SOLD,luckyturrducky
+Indiana Hoosiers,17,SOLD,lb84
+New York Giants,16,SOLD,tepley
+Minnesota Vikings,15,SOLD,cw8798
+Stanford Cardinal,13,SOLD,bbraun542
+Kansas City Chiefs,18,SOLD,tgunzo
+Pittsburgh Steelers,18,SOLD,lo_bros_cards
+Florida State Seminoles,15,SOLD,tintedberries
+Houston Texans,13.5,SOLD,kpotter1788
+Texas Longhorns,17,SOLD,lb84
+Seattle Seahawks,18,SOLD,lo_bros_cards
+Ole Miss Rebels,17,SOLD,jfab1017
+Florida Gators,17,SOLD,kpotter1788
+Buffalo Bills,17,SOLD,jfab1017
+Baltimore Ravens,18,SOLD,tgunzo
+Denver Broncos,15,SOLD,kpotter1788
+Tampa Bay Buccaneers,16,SOLD,tintedberries
+New Orleans Saints,17,SOLD,cw8798
+North Carolina Tar Heels,16,SOLD,thejoeshowunsupervised
+Washington Huskies,15,SOLD,kpotter1788
+Houston Cougars,16,SOLD,lb84
+TCU Horned Frogs,15,SOLD,kpotter1788
+Pittsburgh Panthers,18,SOLD,dolladimez
+New England Patriots,18,SOLD,cw8798
+Indianapolis Colts,15,SOLD,kpotter1788
+Oregon Ducks,16,SOLD,luckyturrducky
+USC Trojans,11,SOLD,chefstevecollects
+Minnesota Golden Gophers,12,SOLD,cw8798
+Duke Blue Devils,12,SOLD,frankbuc43102
+LSU Tigers,9,SOLD,chefstevecollects
+Texas A&M Aggies,10,SOLD,jfab1017
+Michigan State Spartans,12,SOLD,tintedberries
