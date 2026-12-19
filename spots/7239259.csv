@@ -1,0 +1,25 @@
+spot,price,state,buyer
+CAL,1,SOLD,sheywae
+Tennessee Titans,1,SOLD,sheywae
+Jacksonville Jaguars,4,SOLD,cinch7
+Florida Gators,6,SOLD,cinch7
+Tampa Bay Buccaneers,5,SOLD,cinch7
+Baltimore Ravens,6,SOLD,cinch7
+Minnesota Vikings,1,SOLD,sheywae
+Texas,4,SOLD,markpoff37
+Detroit Lions,6,SOLD,kndcattleco
+All Other Colleges,7,SOLD,kndcattleco
+"BYU, Indiana",14,SOLD,kndcattleco
+Cincinnati Bengals,5,SOLD,markpoff37
+New England Patriots,5,SOLD,kndcattleco
+LSU,9,SOLD,kndcattleco
+Pittsburgh Steelers,10,SOLD,schmeatwagon
+"Kentucky, Vanderbilt",16,SOLD,flu_game12
+"Carolina Panthers, Dallas Cowboys",19,SOLD,flu_game12
+Arizona Cardinals,8,SOLD,schmeatwagon
+Las Vegas Raiders,8,SOLD,flu_game12
+New Orleans Saints,8,SOLD,flu_game12
+Los Angeles Rams,8,SOLD,flu_game12
+San Francisco 49ers,17,SOLD,flu_game12
+Oklahoma State,7,SOLD,schmeatwagon
+#24,1,OPEN,

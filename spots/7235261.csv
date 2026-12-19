@@ -1,3 +1,6 @@
 spot,price,state,buyer
-"NFC East, NFC West",65,SOLD,joe_on_your_toe420
-#2,1,OPEN,
+"AFC East, NFC East, NFC West, NFC South",65,SOLD,joe_on_your_toe420
+AFC South,35,SOLD,kylehoh
+NFC North,35,SOLD,neilsch22207
+AFC West,35,SOLD,neilsch22207
+AFC North,35,SOLD,kylehoh

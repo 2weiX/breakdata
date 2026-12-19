@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Arizona Cardinals,39,OPEN,
 Atlanta Falcons,13,SOLD,roland42004
 Baltimore Ravens,13,SOLD,kawara
 Buffalo Bills,31.2,SOLD,fabhup
@@ -21,18 +20,19 @@ Los Angeles Rams,39.9,SOLD,sc_ripz_and_flipz
 Miami Dolphins,10,SOLD,kappes22
 Minnesota Vikings,12,SOLD,oldmanoli
 New England Patriots,30,SOLD,sc_ripz_and_flipz
-New Orleans Saints,25,OPEN,
-New York Giants,37,OPEN,
 New York Jets,12,SOLD,bobbytail
 Philadelphia Eagles,25,SOLD,sc_ripz_and_flipz
 Pittsburgh Steelers,15,SOLD,alex889cards
 San Francisco 49ers,26,SOLD,sfniners
-Seattle Seahawks,29,OPEN,
 Tennessee Titans,21.6,SOLD,fabhup
 Washington Commanders,10.4,SOLD,desik991
 "G6: Notre Dame, UConn, Army, Navy",42,SOLD,bighoffes80
 "SEC – Southeastern Conference: Alabama, Auburn, Florida, Georgia, LSU, Oklahoma, Ole Miss, Texas, Tennessee, and more.",114,SOLD,mjjunior90
 "BIG TEN: Illinois, Indiana, Iowa, Michigan, Ohio State, Oregon, Penn State, UCLA, USC, Washington, and more.",75,SOLD,mjjunior90
 "PAC-12: Boise State, Colorado State, Fresno State, Oregon State, San Diego State, Texas State, Utah State, Washington State",18,SOLD,bighoffes80
-"ACC: Clemson, Florida State, Miami, SMU, Stanford, North Carolina, and more.",77,OPEN,
 "BIG 12: Arizona, Arizona State, Baylor, BYU, Colorado, TCU, Texas Tech, Utah, and more.",38,SOLD,bighoffes80
+Arizona Cardinals,17,SOLD,_donster_
+New Orleans Saints,15,SOLD,zonedfence
+New York Giants,29.6,SOLD,margt
+Seattle Seahawks,14,SOLD,zonedfence
+"ACC: Clemson, Florida State, Miami, SMU, Stanford, North Carolina, and more.",44,SOLD,oldmanoli

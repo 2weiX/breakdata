@@ -2,7 +2,6 @@ spot,price,state,buyer
 Arizona Cardinals,74,OPEN,
 Chicago Bears,62,OPEN,
 Dallas Cowboys,51,OPEN,
-Detroit Lions,33,OPEN,
 Las Vegas Raiders,108,OPEN,
 Los Angeles Chargers,39,OPEN,
 Los Angeles Rams,96,OPEN,
@@ -10,7 +9,8 @@ New Orleans Saints,45,OPEN,
 New York Giants,86,OPEN,
 New York Jets,39,SOLD,oldmanoli
 Philadelphia Eagles,39,OPEN,
-Pittsburgh Steelers,39,OPEN,
 Tampa Bay Buccaneers,45,SOLD,cardtellheff
 Tennessee Titans,51.3,SOLD,maxpr96
-Washington Commanders,29,OPEN,
+Detroit Lions,33,SOLD,mjjunior90
+Pittsburgh Steelers,31.2,SOLD,cardtellheff
+Washington Commanders,23.2,SOLD,seb0411
