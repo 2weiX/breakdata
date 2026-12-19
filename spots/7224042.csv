@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Akron,7,OPEN,
+Akron,1,SOLD,jbm33
 Alabama,35,OPEN,
 Arizona State,18,OPEN,
 Arkansas,20,OPEN,
@@ -54,7 +54,7 @@ TCU,12,OPEN,
 Tennessee,28,SOLD,famoussheamus
 Texas,80,OPEN,
 Texas A&M,25,OPEN,
-Texas State,7,OPEN,
+Texas State,1,SOLD,jbm33
 Texas Tech,18,SOLD,famoussheamus
 Tulsa,7,OPEN,
 UCF,7,OPEN,
@@ -65,8 +65,12 @@ Utah,10,OPEN,
 Virginia,10,OPEN,
 Virginia Tech,12,OPEN,
 Wake Forest,7,SOLD,jbm33
-Washington,20,OPEN,
+Washington,12,SOLD,famoussheamus
 West Virginia,12,OPEN,
 Western Michigan,1,SOLD,aye_deejay
 Wisconsin,7,OPEN,
 Wyoming,7,OPEN,
+Iowa,7,OPEN,
+Navy,1,SOLD,jbm33
+Boston College,5,OPEN,
+Fresno State,5,OPEN,

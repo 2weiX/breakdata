@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Alabama Crimson Tide/Arizona State Sun Devils,50,OPEN,
 Arizona Cardinals,31.5,SOLD,sayitaintsmo
-Atlanta Falcons,30,OPEN,
+Atlanta Falcons,21,SOLD,justinmor32467
 Baltimore Ravens,35,OPEN,
 Buffalo Bills,28,SOLD,sayitaintsmo
 BYU Cougars/Arkansas Razorbacks,75,OPEN,
@@ -9,13 +9,13 @@ Cal Golden Bears/Boston College Eagles/Florida Gators,35,OPEN,
 Carolina Panthers,40,OPEN,
 Chicago Bears,50,OPEN,
 Cincinnati Bengals,30,OPEN,
-Clemson Tigers/Auburn Tigers,25,OPEN,
+Clemson Tigers/Auburn Tigers,18,SOLD,famoussheamus
 Cleveland Browns,30,OPEN,
 Dallas Cowboys,75,OPEN,
 Denver Broncos,60,OPEN,
 Detroit Lions,100,OPEN,
 Duke Blue Devils/Florida State Seminoles/Houston Cougars,25,OPEN,
-Georgia Bulldogs/Colorado Buffaloes,50,OPEN,
+Georgia Bulldogs/Colorado Buffaloes,40,SOLD,20golden20g
 Green Bay Packers,25,OPEN,
 Houston Texans,20,OPEN,
 Indiana Hoosiers/Illinois Fighting Illini,60,OPEN,
@@ -44,7 +44,7 @@ Ole Miss Rebels,100,OPEN,
 Oregon Ducks,115,OPEN,
 Penn State Nittany Lions/Nebraska Cornhuskers/Virginia Cavaliers,20,SOLD,20golden20g
 Philadelphia Eagles,30,OPEN,
-Pittsburgh Steelers,30,OPEN,
+Pittsburgh Steelers,15,SOLD,jayyydawgvic
 San Francisco 49ers,30,SOLD,vegasjasoncards
 Seattle Seahawks,30,OPEN,
 South Carolina Gamecocks/NC State Wolfpack/Stanford Cardinal,50,OPEN,
@@ -55,4 +55,4 @@ Texas Longhorns,75,OPEN,
 Texas Tech Red Raiders/Kansas State Wildcats/TCU Horned Frogs,25,OPEN,
 USC Trojans/Washington Huskies,35,SOLD,joshuabib
 Washington Redskins,30,OPEN,
-Montana State Bob Cats/Rutgers Scarlet Knights/Tenessee Vols,25,OPEN,
+Montana State Bob Cats/Rutgers Scarlet Knights/Tenessee Vols,18,SOLD,famoussheamus

@@ -1,54 +1,34 @@
 spot,price,state,buyer
-Chiefs,,OPEN,
-Eagles,,OPEN,
-Bengals,,OPEN,
-Ravens,,OPEN,
-Jaguars,,OPEN,
-49ers,,OPEN,
-Bills,,OPEN,
-Rams,,OPEN,
-Cardinals,,OPEN,
-Buccaneers,,OPEN,
-Giants,,OPEN,
-Colts,,OPEN,
-Texans,,OPEN,
-Packers,,OPEN,
-Jets,,OPEN,
-Titans,,OPEN,
-Vikings,,OPEN,
-Dolphins,,OPEN,
-Patriots,,OPEN,
-Falcons,,OPEN,
-Chargers,,OPEN,
-Steelers,,OPEN,
-Commanders,,OPEN,
-Cowboys,,OPEN,
-Lions,,OPEN,
-Browns,,OPEN,
-Broncos,,OPEN,
-Bears,,OPEN,
-Panthers,,OPEN,
-SEC,,OPEN,
-Seahawks,,OPEN,
-Saints,,OPEN,
-Big Ten,,OPEN,
-Big 12,,OPEN,
-ACC,,OPEN,
-Pac-12,,OPEN,
-Notre Dame,,OPEN,
-Mountain West & American,,OPEN,
-All Other Conferences,,OPEN,
-LONDON HUMPHREYS /499,,OPEN,
-JUELZ GOFF /399,,OPEN,
-DANIEL KAELIN /499,,OPEN,
-KWAZI GILMER /299,,OPEN,
-JARON-KEAWE SAGAPOLUTELE /250 GEN NEXT,,OPEN,
-MASON MINI AUTO /499,,OPEN,
-GRACESON LITTLETON AUTO /150,,OPEN,
-ADAM MOHAMMED GREEN REPTILIAN /99,,OPEN,
-QUE'SEAN BROWN GOLD SHIMMER /50,,OPEN,
-BRADEN PEGAN /75,,OPEN,
-DJ VONNAHME /just got 250,,OPEN,
-CHASE HENDRICKS /275,,OPEN,
-RUEBEN BAIN JR. /499,,OPEN,
-MAX IHEANACHOR /399,,OPEN,
+Eagles,4,SOLD,diamondvaultcards
+Bengals,2.55,SOLD,krystaljean86
+49ers,4,SOLD,diamondvaultcards
+Rams,3.4,SOLD,caliraider
+Buccaneers,6,SOLD,diamondvaultcards
+Giants,5,SOLD,diamondvaultcards
+Colts,6,SOLD,diamondvaultcards
+Jets,8,SOLD,j_rizzle1
+Titans,4,SOLD,j_rizzle1
+Patriots,3,SOLD,reggie_ripz
+Steelers,3,SOLD,reggie_ripz
+Commanders,4,SOLD,artythebarber
+Lions,3,SOLD,reggie_ripz
+Browns,4,SOLD,j_rizzle1
+Broncos,8,SOLD,j_rizzle1
+Bears,3,SOLD,reggie_ripz
+Panthers,5,SOLD,chromiumwave
+SEC,4,SOLD,diamondvaultcards
+Big 12,6,SOLD,chromiumwave
+ACC,3,SOLD,diamondvaultcards
+Notre Dame,3,SOLD,reggie_ripz
+LONDON HUMPHREYS /499,4,SOLD,diamondvaultcards
+JARON-KEAWE SAGAPOLUTELE /250 GEN NEXT,5,SOLD,diamondvaultcards
+MASON MINI AUTO /499,4,SOLD,j_rizzle1
+GRACESON LITTLETON AUTO /150,6,SOLD,diamondvaultcards
+ADAM MOHAMMED GREEN REPTILIAN /99,7,SOLD,j_rizzle1
+QUE'SEAN BROWN GOLD SHIMMER /50,3,SOLD,diamondvaultcards
+BRADEN PEGAN /75,3,SOLD,reggie_ripz
+CHASE HENDRICKS /275,6,SOLD,j_rizzle1
+RUEBEN BAIN JR. /499,4,SOLD,diamondvaultcards
+MAX IHEANACHOR /399,3,SOLD,reggie_ripz
+#11,4,SOLD,j_rizzle1
+#33,1,OPEN,
