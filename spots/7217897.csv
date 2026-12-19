@@ -2,7 +2,6 @@ spot,price,state,buyer
 San Francisco 49ers,12,SOLD,tatumcards
 #3,12,OPEN,
 #4,12,OPEN,
-#5,12,OPEN,
 #6,12,OPEN,
 #7,12,OPEN,
 #8,12,OPEN,
@@ -15,12 +14,10 @@ Los Angeles Rams,12,SOLD,tusmarkus
 #15,12,OPEN,
 #16,12,OPEN,
 Baltimore Ravens,12,SOLD,jimmy12355
-#18,12,OPEN,
 #19,12,OPEN,
 #20,12,OPEN,
 Detroit Lions,12,SOLD,jimmy12355
 #22,12,OPEN,
-#23,12,OPEN,
 #24,12,OPEN,
 #25,12,OPEN,
 #26,12,OPEN,
@@ -29,5 +26,8 @@ Detroit Lions,12,SOLD,jimmy12355
 #29,12,OPEN,
 #30,12,OPEN,
 #31,12,OPEN,
-#32,12,OPEN,
 Cincinnati Bengals,12,SOLD,pohli81
+New York Jets,12,SOLD,danlos80
+Kansas City Chiefs,12,SOLD,danlos80
+Houston Texans,12,SOLD,danlos80
+Philadelphia Eagles,12,SOLD,danlos80

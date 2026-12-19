@@ -1,32 +1,25 @@
 spot,price,state,buyer
 Arizona Cardinals,15,SOLD,rndstarstorm
 Atlanta Falcons,30,SOLD,rndstarstorm
-Baltimore Ravens,15,OPEN,
 Buffalo Bills,28.05,SOLD,derrick_whitford_ew
-Carolina Panthers,12,OPEN,
 Chicago Bears,24,SOLD,dw2835
 Cincinnati Bengals,20,SOLD,rndstarstorm
-Cleveland Browns,16,OPEN,
-Dallas Cowboys,30,OPEN,
-Denver Broncos,30,OPEN,
+Dallas Cowboys,35,OPEN,
+Denver Broncos,35,OPEN,
 Detroit Lions/Seattle Seahawks/New England Patriots,95,SOLD,g_johnson19
-Green Bay Packers,10,OPEN,
-Houston Texans,15,OPEN,
-Indianapolis Colts,25,OPEN,
-Jacksonville Jaguars,16,OPEN,
-Kansas City Chiefs,16,OPEN,
 Las Vegas Raiders,32,OPEN,
-Los Angeles Chargers,22,OPEN,
 Los Angeles Rams,15,SOLD,rndstarstorm
-Miami Dolphins,25,OPEN,
 Minnesota Vikings,20,SOLD,rndstarstorm
 New Orleans Saints,36,OPEN,
-New York Giants,25,OPEN,
-New York Jets,12,OPEN,
-Philadelphia Eagles,15,OPEN,
+New York Giants,32,OPEN,
 Pittsburgh Steelers,30,OPEN,
 San Francisco 49ers,36,OPEN,
-Tampa Bay Buccaneers,18,OPEN,
-Tennessee Titans,16,OPEN,
 NIL,175,OPEN,
 commanders,20,SOLD,david_1978
+Baltimore Ravens/Carolina Panthers,28,OPEN,
+Cleveland Browns/Houston Texans,30,OPEN,
+Green Bay Packers/ Jacksonville Jaguars ,25,OPEN,
+Indianapolis Colts/Tennessee Titans,30,OPEN,
+Kansas City Chiefs / Philadelphia Eagles,30,OPEN,
+Los Angeles Chargers/New York Jets,30,OPEN,
+Miami Dolphins/Tampa Bay Buccaneers,40,OPEN,

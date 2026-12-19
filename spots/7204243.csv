@@ -1,13 +1,9 @@
 spot,price,state,buyer
 Carolina Panthers,14,SOLD,bighoffes80
-#2,14,OPEN,
-#3,14,OPEN,
-#4,14,OPEN,
 Atlanta Falcons,14,SOLD,bighoffes80
 Los Angeles Chargers,14,SOLD,bighoffes80
 Tampa Bay Buccaneers,14,SOLD,bighoffes80
 New England Patriots,14,SOLD,matthiasradakovits83
-#11,14,OPEN,
 Washington Commanders,14,SOLD,anfraheha
 Minnesota Vikings,14,SOLD,mightytim84
 Los Angeles Rams,14,SOLD,mightytim84
@@ -31,3 +27,7 @@ Philadelphia Eagles,14,SOLD,anfraheha
 Kansas City Chiefs,14,SOLD,deusmaximus
 Indianapolis Colts,14,SOLD,deusmaximus
 Cincinnati Bengals,14,SOLD,bighoffes80
+Jacksonville Jaguars,14,SOLD,oldmanoli
+Tennessee Titans,14,SOLD,oldmanoli
+New Orleans Saints,14,SOLD,holundermann
+Chicago Bears,14,SOLD,oldmanoli

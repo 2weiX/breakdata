@@ -1,33 +1,33 @@
 spot,price,state,buyer
-#1,8,SOLD,schaller_onlineshop
-#2,8,OPEN,
-#3,8,OPEN,
-#4,8,OPEN,
-#5,8,OPEN,
-#6,8,OPEN,
-#7,8,OPEN,
-#8,8,OPEN,
-#9,8,OPEN,
-#10,8,OPEN,
-#11,8,OPEN,
-#12,8,OPEN,
-#13,8,SOLD,ter_stenz1
-#14,8,OPEN,
-#15,8,OPEN,
-#16,8,OPEN,
-#17,8,OPEN,
-#18,8,OPEN,
-#19,8,OPEN,
-#20,8,OPEN,
-#21,8,OPEN,
-#22,8,OPEN,
-#23,8,OPEN,
-#24,8,OPEN,
-#25,8,OPEN,
-#26,8,OPEN,
-#27,8,OPEN,
-#28,8,OPEN,
-#29,8,OPEN,
-#30,8,OPEN,
-#31,8,OPEN,
-#32,8,OPEN,
+New Orleans Saints,8,SOLD,schaller_onlineshop
+Minnesota Vikings,8,SOLD,pohli81
+Dallas Cowboys,8,SOLD,pohli81
+San Francisco 49ers,7,SOLD,pohli81
+Los Angeles Chargers,7,SOLD,pohli81
+Washington Commanders,7,SOLD,darth_olli
+New England Patriots,7,SOLD,pohli81
+Houston Texans,7,SOLD,jonassch1328
+Green Bay Packers,7,SOLD,jonassch1328
+Buffalo Bills,6,SOLD,ter_stenz1
+Cincinnati Bengals,7,SOLD,darth_olli
+Atlanta Falcons,7,SOLD,darth_olli
+Miami Dolphins,8,SOLD,ter_stenz1
+Arizona Cardinals,7,SOLD,bighoffes80
+Seattle Seahawks,7,SOLD,pohli81
+Detroit Lions,7,SOLD,bighoffes80
+Chicago Bears,7,SOLD,pohli81
+Carolina Panthers,7,SOLD,bighoffes80
+New York Giants,7,SOLD,pohli81
+New York Jets,7,SOLD,bighoffes80
+Las Vegas Raiders,7,SOLD,pohli81
+Jacksonville Jaguars,7,SOLD,mamahet
+Los Angeles Rams,7,SOLD,pohli81
+Indianapolis Colts,7,SOLD,mamahet
+Pittsburgh Steelers,7,SOLD,pohli81
+Cleveland Browns,8,SOLD,pawo298
+Denver Broncos,8,SOLD,traenenherzchen
+Philadelphia Eagles,8,SOLD,danlos80
+Kansas City Chiefs,6,SOLD,danlos80
+Tampa Bay Buccaneers,8,SOLD,christophlau
+Baltimore Ravens,4,SOLD,danlos80
+Tennessee Titans,5,SOLD,danlos80

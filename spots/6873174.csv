@@ -1,8 +1,8 @@
 spot,price,state,buyer
 Arizona Cardinals,39,OPEN,
-Atlanta Falcons,13,OPEN,
+Atlanta Falcons,13,SOLD,roland42004
 Baltimore Ravens,13,SOLD,kawara
-Buffalo Bills,39,OPEN,
+Buffalo Bills,31.2,SOLD,fabhup
 Carolina Panthers,15,OPEN,
 Chicago Bears,32,OPEN,
 Cincinnati Bengals,25,OPEN,
@@ -15,7 +15,7 @@ Houston Texans,15,OPEN,
 Indianapolis Colts,10,OPEN,
 Jacksonville Jaguars,18,SOLD,oldmanoli
 Kansas City Chiefs,39,OPEN,
-Las Vegas Raiders,50,OPEN,
+Las Vegas Raiders,42.5,SOLD,oldmanoli
 Los Angeles Chargers,13,OPEN,
 Los Angeles Rams,42,OPEN,
 Miami Dolphins,15,OPEN,
@@ -29,10 +29,10 @@ Pittsburgh Steelers,15,SOLD,alex889cards
 San Francisco 49ers,32,OPEN,
 Seattle Seahawks,29,OPEN,
 Tampa Bay Buccaneers,39,OPEN,
-Tennessee Titans,27,OPEN,
+Tennessee Titans,21.6,SOLD,fabhup
 Washington Commanders,13,OPEN,
 "G6: Notre Dame, UConn, Army, Navy",42,OPEN,
-"SEC – Southeastern Conference: Alabama, Auburn, Florida, Georgia, LSU, Oklahoma, Ole Miss, Texas, Tennessee, and more.",114,OPEN,
+"SEC – Southeastern Conference: Alabama, Auburn, Florida, Georgia, LSU, Oklahoma, Ole Miss, Texas, Tennessee, and more.",114,SOLD,mjjunior90
 "BIG TEN: Illinois, Indiana, Iowa, Michigan, Ohio State, Oregon, Penn State, UCLA, USC, Washington, and more.",96,OPEN,
 "PAC-12: Boise State, Colorado State, Fresno State, Oregon State, San Diego State, Texas State, Utah State, Washington State",18,OPEN,
 "ACC: Clemson, Florida State, Miami, SMU, Stanford, North Carolina, and more.",77,OPEN,

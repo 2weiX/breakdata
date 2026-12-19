@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,22,OPEN,
-Atlanta Falcons,22,OPEN,
+Atlanta Falcons,19.8,SOLD,alexte
 Baltimore Ravens,45,SOLD,paninicollector
 Buffalo Bills,89,SOLD,bigg_steve
 Carolina Panthers,55,OPEN,
@@ -17,7 +17,7 @@ Jacksonville Jaguars,49,OPEN,
 Kansas City Chiefs,109,SOLD,cassiorene
 Las Vegas Raiders,99,SOLD,sdbs_cards
 Los Angeles Chargers,35,OPEN,
-Los Angeles Rams,35,OPEN,
+Los Angeles Rams,30,SOLD,rhein_rams_cards
 Miami Dolphins,25,OPEN,
 Minnesota Vikings,59,SOLD,karlos11
 New England Patriots,99,OPEN,
