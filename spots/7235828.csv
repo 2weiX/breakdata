@@ -1,34 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,83,SOLD,abriggsy
+Atlanta Falcons,107,SOLD,flood_prizmer
+Baltimore Ravens,89,SOLD,420izzyp608
+Buffalo Bills,93,SOLD,masch
+Carolina Panthers,27,SOLD,briggs40
+Chicago Bears,91,SOLD,jamescle79342
+Cincinnati Bengals,97,SOLD,jamescle79342
+Cleveland Browns,115,SOLD,sportcard_z
+Dallas Cowboys,94,SOLD,codycha94949
+Denver Broncos,89,SOLD,codycha94949
+Detroit Lions,112,SOLD,garsteveee
+Green Bay Packers,105,SOLD,ayobert3
+Houston Texans,78,SOLD,iluvoutdoors75
+Indianapolis Colts,90,SOLD,garsteveee
+Jacksonville Jaguars,90,SOLD,masch
+Kansas City Chiefs,98,SOLD,codycha94949
+Las Vegas Raiders,96,SOLD,tannermow
+Los Angeles Chargers,97,SOLD,sportcard_z
+Los Angeles Rams,97,SOLD,rojo112233
+Miami Dolphins,93,SOLD,codycha94949
+Minnesota Vikings,92,SOLD,420izzyp608
+New England Patriots,88,SOLD,joeyq22
+New Orleans Saints,91,SOLD,tannermow
+New York Giants,95,SOLD,dreezy33
+New York Jets,83,SOLD,mywifesaidno1
+Philadelphia Eagles,86,SOLD,garsteveee
+Pittsburgh Steelers,85,SOLD,flood_prizmer
+San Francisco 49ers,89,SOLD,420izzyp608
+Seattle Seahawks,84,SOLD,james99
+Tampa Bay Buccaneers,91,SOLD,mywifesaidno1
+Tennessee Titans,89,SOLD,jamescle79342
+Washington Commanders,81,SOLD,ayobert3
+Miscellaneous,86,SOLD,420izzyp608
+#1,85,SOLD,iluvoutdoors75
+#2,85,SOLD,joeyq22
+#10,80,SOLD,james99
+#13,91,SOLD,ayobert3
+#14,88,SOLD,flood_prizmer
+#15,99,SOLD,tannermow
+#22,80,SOLD,iluvoutdoors75
+#24,91,SOLD,flood_prizmer
+#29,83,SOLD,420izzyp608
+#30,89,SOLD,masch
+#32,83,SOLD,mywifesaidno1
+#34,95,SOLD,codycha94949
+#35,98,SOLD,mywifesaidno1

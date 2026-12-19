@@ -1,21 +1,15 @@
 spot,price,state,buyer
-#3,20,SOLD,altbs
 #4,20,OPEN,
-#5,20,SOLD,jackhbrice5
 #6,20,OPEN,
-#7,20,SOLD,chattmatt
 #8,20,OPEN,
 #9,20,OPEN,
 #10,20,OPEN,
-#11,20,SOLD,papashop123
-#12,20,OPEN,
 #13,20,OPEN,
 #14,20,OPEN,
 #15,20,OPEN,
 #16,20,OPEN,
 #17,20,OPEN,
 #18,20,OPEN,
-#19,20,SOLD,braf19
 #20,20,OPEN,
 #21,20,OPEN,
 #22,20,OPEN,
@@ -26,7 +20,6 @@ spot,price,state,buyer
 #27,20,OPEN,
 #28,20,OPEN,
 #29,20,OPEN,
-#30,20,SOLD,jackhbrice5
 #31,20,OPEN,
 #32,20,OPEN,
 #1 & #2,40,OPEN,

@@ -1,0 +1,33 @@
+spot,price,state,buyer
+Texas,94,OPEN,
+Michigan,86,OPEN,
+Notre Dame,74,OPEN,
+Miami,38,SOLD,916card_daddy
+Oregon,42,OPEN,
+Ohio State,27,SOLD,916card_daddy
+Oklahoma,38,OPEN,
+South Carolina,36,OPEN,
+LSU,24,OPEN,
+Tennessee,24,OPEN,
+Florida,22,OPEN,
+Texas A&M,22,OPEN,
+Ole Miss,20,OPEN,
+USC,16,SOLD,916card_daddy
+Alabama,20,OPEN,
+Georgia,18,SOLD,gobigredlotr93
+Arizona St.,14,OPEN,
+Auburn,15,OPEN,
+Baylor,15,OPEN,
+BYU,12,SOLD,koreyk901
+California,15,OPEN,
+Clemson,15,OPEN,
+Mississippi State,12,SOLD,cola_bombsquad
+Nebraska,12,SOLD,gobigredlotr93
+Oklahoma State,15,SOLD,wbb21
+Penn State,15,OPEN,
+Texas Tech,15,OPEN,
+"All Other SEC (Arkansas, Kentucky, Missouri, Vanderbilt)",16,SOLD,koreyk901
+"All Other Big Ten (Illinois, Iowa, Maryland, Michigan State, Minnesota, Northwestern, Purdue, Rutgers, UCLA, Washington, Wisconsin)",14.4,SOLD,916card_daddy
+"All Other Big 12 ( Arizona, Cincinnati, Colorado, Houston, Iowa State, Kansas, Kansas State, TCU, UCF, Utah, West Virginia)",14.4,SOLD,916card_daddy
+"All other ACC (Boston College, Florida State, Georgia Tech, Louisville, NC State, North Carolina, Pittsburgh, SMU, Stanford, Syracuse, Virginia, Virgina Tech, Wake Forest)",14.4,SOLD,koreyk901
+"All others ( Charlotte, Navy, Tulsa, Boise State, Fresno State, New Mexico, San Diego State, UNLV, Wyoming, Appalachian State, Louisiana, Marshall, Southern Mississippi, Texas State, Akron, Western Michigan, Deleware, Uconn)",12,SOLD,916card_daddy

@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,49,OPEN,
-Carolina Panthers,30,OPEN,
+Carolina Panthers,24,SOLD,emperor_cards
 Chicago Bears,58,OPEN,
 Dallas Cowboys,42,OPEN,
 Denver Broncos,46,OPEN,
@@ -9,7 +9,7 @@ Houston Texans,14,OPEN,
 Indianapolis Colts,24,OPEN,
 Las Vegas Raiders,88,SOLD,1pepe
 Los Angeles Chargers,19,OPEN,
-Los Angeles Rams,69,OPEN,
+Los Angeles Rams,59,SOLD,dantheman_90
 Miami Dolphins,32,OPEN,
 Minnesota Vikings,27,OPEN,
 New England Patriots,58,OPEN,

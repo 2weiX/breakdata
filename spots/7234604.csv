@@ -1,34 +1,26 @@
 spot,price,state,buyer
 Arizona Cardinals,23,OPEN,
-Atlanta Falcons,7,OPEN,
-Baltimore Ravens,9,OPEN,
+Baltimore Ravens,9,SOLD,walterdun67817
 Buffalo Bills,21,OPEN,
-Carolina Panthers,8,OPEN,
-Chicago Bears,21,OPEN,
+Chicago Bears,21,SOLD,pshels
 Cincinnati Bengals,13,OPEN,
 Cleveland Browns,10.5,SOLD,sportscard_singles
 Dallas Cowboys,10,OPEN,
 Denver Broncos,13,OPEN,
 Detroit Lions,10,SOLD,poliwrathforpresident
-Green Bay Packers,7,OPEN,
-Houston Texans,5,OPEN,
-Indianapolis Colts,6,OPEN,
-Jacksonville Jaguars,8,OPEN,
 Kansas City Chiefs,35,OPEN,
-Las Vegas Raiders,44,OPEN,
-Los Angeles Chargers,7,OPEN,
+Las Vegas Raiders,35.2,SOLD,rouwayne
 Los Angeles Rams,21,SOLD,bradlefave
 Miami Dolphins,4,SOLD,bpotsy
-Minnesota Vikings,9,OPEN,
 New England Patriots,28,OPEN,
 New Orleans Saints,12,OPEN,
 New York Giants,13.6,SOLD,hotrodwaters3
 New York Jets,11,OPEN,
-Philadelphia Eagles,10,OPEN,
+Philadelphia Eagles,10,SOLD,krisfrei232323
 Pittsburgh Steelers,11,OPEN,
 San Francisco 49ers,14,SOLD,darciswe
-Seattle Seahawks,16,OPEN,
+Seattle Seahawks,12,SOLD,cardbrazy
 Tampa Bay Buccaneers,15,OPEN,
-Tennessee Titans,16,OPEN,
+Tennessee Titans,12,SOLD,michaelt21
 Washington Commanders,10,OPEN,
-"ATL, BAL, CAR, GB, HOU, IND, JAC, LAC, MIN",66,OPEN,
+"ATL, BAL, CAR, GB, HOU, IND, JAC, LAC, MIN",66,SOLD,krisfrei232323

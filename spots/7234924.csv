@@ -1,151 +1,289 @@
 spot,price,state,buyer
-Tom Brady,,OPEN,
-Fernando Mendoza,,OPEN,
-Joe Burrow,,OPEN,
-Josh Allen,,OPEN,
-Drew Mestemaker,,OPEN,
-Caleb Williams,,OPEN,
-Bear Bachmeier,,OPEN,
-Cam Ward,,OPEN,
-Lamar Jackson,,OPEN,
-Carson Beck,,OPEN,
-Bo Nix,,OPEN,
-CJ Stroud,,OPEN,
-Jared Goff,,OPEN,
-Jaxson Dart,,OPEN,
-Jayden Maiava,,OPEN,
-Josh Hoover,,OPEN,
-Kenny Minchey,,OPEN,
-Matthew Stafford,,OPEN,
-Peyton Manning,,OPEN,
-Cade Klubnik,,OPEN,
-Caleb Downs,,OPEN,
-Carnell Tate,,OPEN,
-Christian McCaffrey,,OPEN,
-Jadarian Price,,OPEN,
-Jaxon Smith-Njigba,,OPEN,
-Jordyn Tyson,,OPEN,
-KC Concepcion,,OPEN,
-Makai Lemon,,OPEN,
-Puka Nacua,,OPEN,
-Tetairoa McMillan,,OPEN,
-Jermod McCoy / Jerome Bettis,,OPEN,
-Jerome Bettis Jr. / Jerome Myles,,OPEN,
-Jerry Jeudy / Jessie Armstead,,OPEN,
-Jett Thomalla / Jihaad Campbell,,OPEN,
-Jim Everett / Jim Harbaugh,,OPEN,
-Jim Kelly,,OPEN,
-Jim McMahon / Jim Zorn,,OPEN,
-Jimmy Graham / Jimmy Horn Jr.,,OPEN,
-Jimmy Smith / Joe Alt,,OPEN,
-Joe Anoa'I / Joe Flacco,,OPEN,
-Joe Greene / Joe Haden,,OPEN,
-Joe Jackson / Joe Milton III,,OPEN,
-Joe Montana,,OPEN,
-Joe Namath,,OPEN,
-Joe Theismann / Joe Thomas,,OPEN,
-Joe Thuney / Joey McGuire,,OPEN,
-John Elway,,OPEN,
-Joey Porter Jr. / John Henry Daley,,OPEN,
-John Jefferson / John Lynch,,OPEN,
-John Mateer,,OPEN,
-Johnny Manziel,,OPEN,
-John Riggins / Jonah Coleman,,OPEN,
-Jonathan Allen / Jonathan Mingo,,OPEN,
-Jonathan Ogden / Jonathan Stewart,,OPEN,
-Jonathan Taylor,,OPEN,
-Jordan Addison / Jordan Faison,,OPEN,
-Jordan Gant / Jordan Mailata,,OPEN,
-Jordan Marshall / Jordan Shipp,,OPEN,
-Jordan Whittington / Joseph Addai,,OPEN,
-Josh Cameron / Josh Downs,,OPEN,
-Josh Gordon / Josh Hines-Allen,,OPEN,
-Josh Jacobs,,OPEN,
-Joshua Karty / Joshua Moore,,OPEN,
-Josiah Trotter / Juelz Goff,,OPEN,
-Julian Sayin,,OPEN,
-Julio Jones,,OPEN,
-Julian Neal / Julius Peppers,,OPEN,
-Junior Colson / Justice Haynes,,OPEN,
-Justin Joly / Juwan Johnson,,OPEN,
-K'Lavon Chaisson / Kaden Shields-Dutton,,OPEN,
-Kaden Wetjen / Kaelan Chudzinski,,OPEN,
-Kaelon Black / Kaleb Johnson,,OPEN,
-Kam Chancellor / Kamari Lassiter,,OPEN,
-Kamario Taylor / Kamren Kinchens,,OPEN,
-Karl Mecklenburg / Katin Houser,,OPEN,
-Kayden McDonald / Kayshon Boutte,,OPEN,
-Keelon Russell / Kadyn Proctor,,OPEN,
-Kaytron Allen / Keenan Allen,,OPEN,
-Keenan McCardell / Keisean Henderson,,OPEN,
-Keith Abney II / Keldric Faulk,,OPEN,
-Kellen Winslow / Ken Norton,,OPEN,
-Kendrick Law / Kendrick Raphael,,OPEN,
-Kennedy Urlacher / Kenneth Gainwell,,OPEN,
-Kenneth Grant / Kenneth Walker III,,OPEN,
-Kenny Clark / Kenyon Sadiq,,OPEN,
-Keon Coleman / Kerry Collins,,OPEN,
-Kevin Durant / Kevin Dyson,,OPEN,
-Kevin Jennings / Kevin Riley,,OPEN,
-Kevin Winston Jr. / Keyjuan Brown,,OPEN,
-Keylan Rutledge / Keyshawn Johnson,,OPEN,
-Khalil Mack / Khalil Shakir,,OPEN,
-Khobie Martin / King Miller,,OPEN,
-Kirby Vorhees / Kirk Cousins,,OPEN,
-KJ Duff / KJ Jackson,,OPEN,
-KK Smith / Knowshon Moreno,,OPEN,
-Kobie Turner / Kool-Aid McKinstry,,OPEN,
-Kordell Stewart / Kris Jenkins,,OPEN,
-Kurt Warner,,OPEN,
-Kwazi Gilmer / Kyle Hamilton,,OPEN,
-Kyle Juszczyk / Kyle Monangai,,OPEN,
-Kyle Pitts Sr. / Kyle Williams,,OPEN,
-Kyler Murray,,OPEN,
-Kyren Williams / Kyri Shoels,,OPEN,
-LaDainian Tomlinson,,OPEN,
-Ladd McConkey / Laiatu Latu,,OPEN,
-Laremy Tunsil / Larry Centers,,OPEN,
-Larry Fitzgerald,,OPEN,
-Lawrence Taylor,,OPEN,
-Lawson Luckie / Le'Veon Bell,,OPEN,
-Lee Hunter / Leonard Fournette,,OPEN,
-Leonard Moore / LeRoy Butler,,OPEN,
-LeSean McCoy / London Fletcher,,OPEN,
-London Humphreys / Lotzeir Brooks,,OPEN,
-LT Overton / Lucky Sutton,,OPEN,
-Lukas Van Ness / Luke Kuechly,,OPEN,
-Luke McCaffrey / Luke Musgrave,,OPEN,
-Luke Schoonmaker / Lunch Winfield,,OPEN,
-Luther Burden III / Lynn Dickey,,OPEN,
-Lynn Swann / Mack Hollins,,OPEN,
-Madden Williams / Makhi Hughes,,OPEN,
-Malachi Fields / Malachi Hosley,,OPEN,
-Malachi Lawrence / Malcolm Smith,,OPEN,
-Malik Nabers,,OPEN,
-Malik Washington / Malik Willis,,OPEN,
-Mandrell Desir / Mansoor Delane,,OPEN,
-Marcel Reed,,OPEN,
-Marco Jones / Marcus Allen,,OPEN,
-Mario Craver / Mario Williams,,OPEN,
-Marist Liufau / Mark Andrews,,OPEN,
-Mark Bavaro / Mark Bowman,,OPEN,
-Mark Carrier / Mark Duper,,OPEN,
-Mark Fletcher Jr. / Mark Rypien,,OPEN,
-Marlin Klein / Marshall Faulk,,OPEN,
-Marvin Harrison Jr.,,OPEN,
-MarShawn Lloyd / Marvin Mims Jr.,,OPEN,
-Marvis Parrish / Mason Graham,,OPEN,
-Mason Heintschel / Mason Mini,,OPEN,
-Mason Taylor / Matt Hasselbeck,,OPEN,
-Matt Schaub / Matthew Golden,,OPEN,
-Maurice Jones-Drew / Max Iheanachor,,OPEN,
-Max Klare / Maxx Crosby,,OPEN,
-Mel Gray / Merton Hanks,,OPEN,
-Messiah Hampton / Micah Ford,,OPEN,
-Micah Parsons / Micahi Danzy,,OPEN,
-Michael Crabtree / Michael Irvin,,OPEN,
-Michael Penix Jr.,,OPEN,
-Michael Mayer / Michael Pittman Jr.,,OPEN,
-Michael Strahan / Michael Turner,,OPEN,
-Michael Vick,,OPEN,
-Michael Wilson / Mike Alstott,,OPEN,
+Tom Brady,13,SOLD,roberthueneke88
+Fernando Mendoza,16,SOLD,arcadiabreaker
+Joe Burrow,17,SOLD,toddytoddtodd
+Josh Allen,8,SOLD,bigchuckssportscards
+Drew Mestemaker,9,SOLD,arcadiabreaker
+Caleb Williams,15,SOLD,ausgri66743
+Bear Bachmeier,11,SOLD,austinrp97
+Cam Ward,9,SOLD,theconrad
+Lamar Jackson,6,SOLD,yoeleven11
+Carson Beck,13,SOLD,timmcommish
+Bo Nix,17,SOLD,kronmaz
+CJ Stroud,10,SOLD,austinrp97
+Jared Goff,7,SOLD,redneckgalone
+Jaxson Dart,8,SOLD,nitepsych
+Jayden Maiava,9,SOLD,ryezeek
+Josh Hoover,11,SOLD,valorvaultcollects
+Kenny Minchey,5,SOLD,ausgri66743
+Matthew Stafford,9,SOLD,missysassyladyluck
+Peyton Manning,8,SOLD,slaudog12
+Cade Klubnik,10,SOLD,qdbsports
+Caleb Downs,10,SOLD,bigfische
+Carnell Tate,9,SOLD,austinrp97
+Christian McCaffrey,18,SOLD,ryezeek
+Jadarian Price,11,SOLD,oprahwindfury83
+Jaxon Smith-Njigba,11,SOLD,missysassyladyluck
+Jordyn Tyson,10,SOLD,bigbam1515
+KC Concepcion,10,SOLD,nitepsych
+Makai Lemon,15,SOLD,lex131979
+Puka Nacua,9,SOLD,bigfische
+Tetairoa McMillan,8,SOLD,redneckgalone
+Jermod McCoy / Jerome Bettis,8,SOLD,natejord89
+Jerome Bettis Jr. / Jerome Myles,9,SOLD,jlcardz93
+Jerry Jeudy / Jessie Armstead,8,SOLD,northcoastcards231
+Jett Thomalla / Jihaad Campbell,11,SOLD,country_af
+Jim Everett / Jim Harbaugh,11,SOLD,austinrp97
+Jim Kelly,11,SOLD,missysassyladyluck
+Jim McMahon / Jim Zorn,15,SOLD,mcmoose574
+Jimmy Graham / Jimmy Horn Jr.,13,SOLD,lex131979
+Jimmy Smith / Joe Alt,10,SOLD,bigfische
+Joe Anoa'I / Joe Flacco,7,SOLD,austinsteblay3
+Joe Greene / Joe Haden,11,SOLD,toddytoddtodd
+Joe Jackson / Joe Milton III,16,SOLD,valorvaultcollects
+Joe Namath,13,SOLD,kronic_
+Joe Theismann / Joe Thomas,15,SOLD,slaudog12
+John Elway,11,SOLD,kronmaz
+Joey Porter Jr. / John Henry Daley,13,SOLD,danielpri58657
+John Jefferson / John Lynch,11,SOLD,michianamatt
+Johnny Manziel,7,SOLD,cmac0923
+John Riggins / Jonah Coleman,8,SOLD,valorvaultcollects
+Jonathan Allen / Jonathan Mingo,8,SOLD,austinsteblay3
+Jonathan Ogden / Jonathan Stewart,9,SOLD,austinsteblay3
+Jonathan Taylor,13,SOLD,bigchuckssportscards
+Jordan Addison / Jordan Faison,9,SOLD,frog63
+Jordan Gant / Jordan Mailata,9,SOLD,brandonpait9
+Jordan Marshall / Jordan Shipp,20,SOLD,pauliewalnutsgualtieri1
+Jordan Whittington / Joseph Addai,11,SOLD,valorvaultcollects
+Josh Cameron / Josh Downs,9,SOLD,austinsteblay3
+Josh Gordon / Josh Hines-Allen,9,SOLD,knowmarl
+Josh Jacobs,8,SOLD,dezdez20065
+Joshua Karty / Joshua Moore,10,SOLD,rgdeals12719
+Josiah Trotter / Juelz Goff,11,SOLD,frog63
+Julian Sayin,9,SOLD,frog63
+Julio Jones,8,SOLD,soccergrl8
+Junior Colson / Justice Haynes,11,SOLD,missysassyladyluck
+Justin Joly / Juwan Johnson,16,SOLD,steve91540
+K'Lavon Chaisson / Kaden Shields-Dutton,9,SOLD,pchap
+Kaden Wetjen / Kaelan Chudzinski,9,SOLD,austinsteblay3
+Kaelon Black / Kaleb Johnson,8,SOLD,missysassyladyluck
+Kam Chancellor / Kamari Lassiter,7,SOLD,ausgri66743
+Kamario Taylor / Kamren Kinchens,8,SOLD,swiperight2win
+Karl Mecklenburg / Katin Houser,17,SOLD,dabear65
+Kayden McDonald / Kayshon Boutte,11,SOLD,ausgri66743
+Keelon Russell / Kadyn Proctor,12,SOLD,oprahwindfury83
+Kaytron Allen / Keenan Allen,13,SOLD,austinrp97
+Keenan McCardell / Keisean Henderson,10,SOLD,austinsteblay3
+Keith Abney II / Keldric Faulk,7,SOLD,ryezeek
+Kellen Winslow / Ken Norton,8,SOLD,toddytoddtodd
+Kendrick Law / Kendrick Raphael,11,SOLD,bigfische
+Kennedy Urlacher / Kenneth Gainwell,8,SOLD,junebug509
+Kenneth Grant / Kenneth Walker III,9,SOLD,frog63
+Kenny Clark / Kenyon Sadiq,12,SOLD,ausgri66743
+Kevin Durant / Kevin Dyson,10,SOLD,valorvaultcollects
+Kevin Jennings / Kevin Riley,7,SOLD,timmer63028
+Kevin Winston Jr. / Keyjuan Brown,10,SOLD,steve91540
+Keylan Rutledge / Keyshawn Johnson,10,SOLD,roberthueneke88
+Khalil Mack / Khalil Shakir,7,SOLD,cjlink1925
+Khobie Martin / King Miller,13,SOLD,missysassyladyluck
+Kirby Vorhees / Kirk Cousins,9,SOLD,country_af
+KJ Duff / KJ Jackson,10,SOLD,steve91540
+KK Smith / Knowshon Moreno,9,SOLD,missysassyladyluck
+Kobie Turner / Kool-Aid McKinstry,9,SOLD,tjflo62112
+Kordell Stewart / Kris Jenkins,8,SOLD,swiperight2win
+Kurt Warner,10,SOLD,dabear65
+Kwazi Gilmer / Kyle Hamilton,13,SOLD,pchap
+Kyle Juszczyk / Kyle Monangai,13,SOLD,kronmaz
+Kyle Pitts Sr. / Kyle Williams,7,SOLD,valorvaultcollects
+Kyler Murray,9,SOLD,mattmccoyg25
+Kyren Williams / Kyri Shoels,8,SOLD,missysassyladyluck
+LaDainian Tomlinson,10,SOLD,knowmarl
+Ladd McConkey / Laiatu Latu,8,SOLD,bowwdown
+Laremy Tunsil / Larry Centers,11,SOLD,ausgri66743
+Larry Fitzgerald,12,SOLD,oprahwindfury83
+Lawrence Taylor,11,SOLD,toddytoddtodd
+Lawson Luckie / Le'Veon Bell,8,SOLD,luffygear85
+Lee Hunter / Leonard Fournette,8,SOLD,swiperight2win
+Leonard Moore / LeRoy Butler,13,SOLD,mcmoose574
+LeSean McCoy / London Fletcher,14,SOLD,missysassyladyluck
+London Humphreys / Lotzeir Brooks,8,SOLD,soccergrl8
+LT Overton / Lucky Sutton,8,SOLD,timmer63028
+Lukas Van Ness / Luke Kuechly,10,SOLD,austinsteblay3
+Luke McCaffrey / Luke Musgrave,6,SOLD,slaudog12
+Lynn Swann / Mack Hollins,10,SOLD,frog63
+Madden Williams / Makhi Hughes,9,SOLD,toddytoddtodd
+Malachi Fields / Malachi Hosley,6,SOLD,mattmccoyg25
+Malachi Lawrence / Malcolm Smith,9,SOLD,pchap
+Malik Nabers,1,SOLD,frog63
+Malik Washington / Malik Willis,7,SOLD,huthut_sportscards
+Mandrell Desir / Mansoor Delane,11,SOLD,bigfische
+Marcel Reed,10,SOLD,bentleybur60270
+Mario Craver / Mario Williams,5,SOLD,bigfische
+Marist Liufau / Mark Andrews,8,SOLD,timmer63028
+Mark Bavaro / Mark Bowman,10,SOLD,valorvaultcollects
+Mark Carrier / Mark Duper,13,SOLD,tjflo62112
+Mark Fletcher Jr. / Mark Rypien,15,SOLD,pauliewalnutsgualtieri1
+Marlin Klein / Marshall Faulk,16,SOLD,valorvaultcollects
+Marvin Harrison Jr.,11,SOLD,austinrp97
+MarShawn Lloyd / Marvin Mims Jr.,13,SOLD,nitepsych
+Marvis Parrish / Mason Graham,9,SOLD,soonerbred17
+Mason Heintschel / Mason Mini,11,SOLD,toddytoddtodd
+Mason Taylor / Matt Hasselbeck,11,SOLD,toddytoddtodd
+Matt Schaub / Matthew Golden,7,SOLD,missysassyladyluck
+Maurice Jones-Drew / Max Iheanachor,12,SOLD,kronmaz
+Max Klare / Maxx Crosby,10,SOLD,willieper68869
+Mel Gray / Merton Hanks,8,SOLD,bowwdown
+Messiah Hampton / Micah Ford,16,SOLD,kmartenson1982
+Micah Parsons / Micahi Danzy,15,SOLD,goobermcgoblin
+Michael Crabtree / Michael Irvin,8,SOLD,country_af
+Michael Penix Jr.,8,SOLD,austinsteblay3
+Michael Mayer / Michael Pittman Jr.,6,SOLD,huthut_sportscards
+Michael Strahan / Michael Turner,9,SOLD,country_af
+Michael Vick,10,SOLD,austinsteblay3
+Michael Wilson / Mike Alstott,14,SOLD,kronic_
+Pepper Johnson / Peter Warrick,9,SOLD,dezdez20065
+Sam Leavitt,5,SOLD,soccergrl8
+Spencer Fano / Spencer Rattler,8,SOLD,timmer63028
+Tony Pollard / Torry Holt,7,SOLD,dezdez20065
+Nik Bonitto / Nik McMillan,7,SOLD,soccergrl8
+Quenton Nelson / Quinn Meinerz,8,SOLD,kronmaz
+Nate Boerkircher / Nate Frazier,9,SOLD,kmartenson1982
+Tae Meadows / Talanoa Hufanga,13,SOLD,toddytoddtodd
+Yannick Smith / Yhonzae Pierre,15,SOLD,bigbam1515
+Reed Blankenship / Reggie Virgil,16,SOLD,kmartenson1982
+Ray Lewis,11,SOLD,kronmaz
+Vita Vea / Von Miller,9,SOLD,valorvaultcollects
+Walker Eget / Warren Sapp,11,SOLD,missysassyladyluck
+Tyler Shough / Tyler Warren,10,SOLD,missysassyladyluck
+Tony Boselli / Tony Dorsett,8,SOLD,kronmaz
+Zach Allen / Zach Charbonnet,9,SOLD,kronmaz
+Ndamukong Suh / Neil Smith,13,SOLD,toddytoddtodd
+#40,8,SOLD,senanbog
+Talyn Taylor / Tank Bigsby,10,SOLD,austinsteblay3
+Terrell Suggs / Terry McLaurin,9,SOLD,valorvaultcollects
+Sauce Gardner / Savion Williams,9,SOLD,kronmaz
+Rod Woodson / Roddy White,10,SOLD,qdbsports
+Will Anderson Jr. / Will Hammond,9,SOLD,kronmaz
+Rick Mirer / Rickey Jackson,9,SOLD,valorvaultcollects
+Troy Aikman,8,SOLD,camarner
+Que'Sean Brown / Quentin Johnston,8,SOLD,nitepsych
+Pierre Garcon / Quay Walker,9,SOLD,legendarysportsfinds
+Patrick Willis / Paul Krause,1,SOLD,austinsteblay3
+Sam Darnold,6,SOLD,valorvaultcollects
+T.J. Parker / T.J. Watt,9,SOLD,arcadiabreaker
+Simeon Rice / Sire Gaines,9,SOLD,austinsteblay3
+Pat Freiermuth / Pat Surtain II,10,SOLD,austinsteblay3
+Will Reichard / Will Shields,10,SOLD,rgdeals12719
+Steve Atwater / Steve Bartkowski,9,SOLD,rgdeals12719
+Tre Spivey / Tre Tucker,10,SOLD,arcadiabreaker
+Zay Flowers / Zion Young,11,SOLD,thesandlotcards
+Mike Evans / Mike Sainristil,12,SOLD,arcadiabreaker
+Trent Williams / TreVeyon Henderson,11,SOLD,cjlink1925
+Roy Green / Rueben Bain Jr.,10,SOLD,ryezeek
+Minkah Fitzpatrick / Monroe Freeling,11,SOLD,bowwdown
+T.J. Hockenson / T.J. Moore,10,SOLD,kronmaz
+Sammy Brown / Santana Moss,6,SOLD,bigfische
+Ted Hurst / Tedy Bruschi,9,SOLD,bigfische
+Tre Harris III / Tre Richardson,8,SOLD,austinsteblay3
+Rachaad White / Raghib Rocket Ismail,8,SOLD,northcoastcards231
+Mike Washington Jr. / Mikey Matthews,8,SOLD,northcoastcards231
+Will Shipley / William Perry,9,SOLD,bigbam1515
+Tony Romo,13,SOLD,austinsteblay3
+Milan Parris / Miles Austin,8,SOLD,swiperight2win
+Will Lee III / Will Levis,8,SOLD,timmer63028
+Shedeur Sanders,8,SOLD,swiperight2win
+Robert Spillane / Rocco Becht,9,SOLD,austinsteblay3
+Wes Chandler / Wesley Walker,8,SOLD,frog63
+Willie Roaf / Willis McGahee,8,SOLD,frog63
+Pat Tillman / Patrick Peterson,9,SOLD,frog63
+Sean McVay / Sean Taylor,9,SOLD,swiperight2win
+Omarion Miller / Oronde Gadsden,10,SOLD,frog63
+Tyson Turner / Uchenna Nwosu,10,SOLD,kronmaz
+Raleek Brown / Randy Gradishar,9,SOLD,frog63
+Re'Shaun Sanford / Re'Shaun Sanford II,10,SOLD,frog63
+RJ Harvey / Robert Smith,11,SOLD,frog63
+Tavien St. Clair / Taylen Green,7,SOLD,frog63
+Rocky Bleier / Rod Smith,8,SOLD,frog63
+Yamir Knight / Yancey Thigpen,8,SOLD,frog63
+Randy Moss,11,SOLD,pchap
+Vicari Swain / Victor Snow,10,SOLD,austinrp97
+Tyquan Thornton / Tyreek Hill,10,SOLD,pchap
+Travis Kelce,10,SOLD,valorvaultcollects
+Rob Gronkowski,14,SOLD,kronmaz
+Mike Singletary / Mike Vrabel,9,SOLD,pchap
+Waymond Jordan / Wayne Knight,9,SOLD,frog63
+Thurman Thomas / Tiger Bachmeier,10,SOLD,ausgri66743
+Tiki Barber / Tim Brown,10,SOLD,ausgri66743
+#150,10,SOLD,vzvb
+Vince Young / Vinny Testaverde,13,SOLD,roberthueneke88
+Russell Wilson,11,SOLD,pchap
+Randall Cunningham,10,SOLD,bigchuckssportscards
+Ricky Pearsall / Ricky Watters,13,SOLD,roberthueneke88
+Trevor Etienne / Trey Benson,11,SOLD,tjflo62112
+Roquan Smith / Roschon Johnson,13,SOLD,country_af
+Travis Hunter,15,SOLD,slaudog12
+Skyler Bell / Sonny Styles,14,SOLD,country_af
+Travon Walker / Tre Brown III,13,SOLD,pchap
+Quinn Ewers,12,SOLD,valorvaultcollects
+Tyrone Tracy Jr. / Tyson Bagent,14,SOLD,country_af
+Ryan Niblett / Ryan Shazier,9,SOLD,bigfische
+Rueben Owens II / Ryan Browne,11,SOLD,bigfische
+Tim Tebow / TJ Abrams,12,SOLD,country_af
+Steven Jackson / Sutton Smith,17,SOLD,timmcommish
+Tyjae Spears / Tyler Guyton,13,SOLD,country_af
+Na'eem Abdul-Rahim Gladding / Nakobe Dean,10,SOLD,bigfische
+Nick Bolton / Nick Bosa,13,SOLD,missysassyladyluck
+Tez Johnson / Theo Johnson,13,SOLD,ausgri66743
+Woody Marks / Wyatt Young,12,SOLD,northcoastcards231
+Steve Young,8,SOLD,ausgri66743
+Nick Emmanwori / Nick Foles,10,SOLD,ausgri66743
+Omar Cooper Jr. / Omarion Hampton,7,SOLD,ausgri66743
+Peter Woods / Phil Simms,8,SOLD,kronmaz
+Ricky Williams / Riley Leonard,8,SOLD,austinrp97
+Sam Madison / Sam Roush,13,SOLD,missysassyladyluck
+Rodney Fields Jr. / Rodney Tisdale Jr.,11,SOLD,pchap
+TJ Moore / Tommy Tremble,11,SOLD,rioeduardo91063
+Rome Odunze,15,SOLD,slaudog12
+Zach Thomas / Zachariah Branch,13,SOLD,goobermcgoblin
+Turbo Richard / Ty Law,13,SOLD,missysassyladyluck
+Nate Wiggins / Navorro Bowman,17,SOLD,the_men_in_tights
+Olamide Zaccheaus / Ollie Gordon II,13,SOLD,missysassyladyluck
+Parker Livingstone / Parker Washington,13,SOLD,oprahwindfury83
+Troy Polamalu / Tucker Kraft,14,SOLD,kronic_
+Paul Skenes / Payton Wilson,14,SOLD,kronic_
+Rashod Bateman / Ray Rice,14,SOLD,baylee_boy
+Walter Payton,12,SOLD,oprahwindfury83
+Xavier Watts / Xavier Worthy,11,SOLD,brandonpait9
+T'Vondre Sweat / Tacario Davis,7,SOLD,cjlink1925
+Terrell Anderson / Terrell Davis,11,SOLD,michianamatt
+Montez Sweat / Muhsin Muhammad,9,SOLD,oprahwindfury83
+Ron Jaworski / Ronde Barber,10,SOLD,missysassyladyluck
+Tory Blaylock / Travis Etienne Jr.,13,SOLD,michianamatt
+Tony Gonzalez / Tony Hill,11,SOLD,missysassyladyluck
+Ryan Wingo / Sam LaPorta,9,SOLD,missysassyladyluck
+Stephen Davis / Sterling Sharpe,15,SOLD,danielpri58657
+Terry Bradshaw,14,SOLD,danielpri58657
+Tee Higgins / Teitum Tuioti,16,SOLD,michianamatt
+Trinidad Chambliss / Troy Brown,11,SOLD,danielpri58657
+Warren Moon,18,SOLD,pauliewalnutsgualtieri1
+Ottis Anderson / Ozzie Newsome,3,SOLD,oprahwindfury83
+Steve Largent / Steve Smith Sr.,6,SOLD,oprahwindfury83
+Rashee Rice / Rashid Shaheed,6,SOLD,kronmaz
+Zahir Mathis / Zavion Thomas,7,SOLD,huthut_sportscards
+Scott Norwood / Scotty Fox Jr.,8,SOLD,oprahwindfury83
+Seth McGowan / Sidney Stewart,7,SOLD,91dugg
+Xavier Legette / Xavier McKinney,6,SOLD,yoeleven11
+Trent McDuffie / Trent Mosley,6,SOLD,bamco2005
+Willie McGinest / Willie Parker,7,SOLD,danielpri58657
+Quinnen Williams / Quinshon Judkins,6,SOLD,burnerraccountlol
+Richard Dent / Richard Sherman,8,SOLD,natejord89
+Nick Marsh / Nick Minicucci,6,SOLD,soonerbred17
+Trey Hendrickson / Trey McBride,7,SOLD,soonerbred17
+Nick Singleton / Nico Collins,8,SOLD,country_af
+Nolan James Jr. / Olaivavega Ioane,10,SOLD,stayboosted
+Roger Staubach,9,SOLD,country_af
+Terrance Carter Jr. / Terrance Ferguson,9,SOLD,soonerbred17
+Will Howard / Will Johnson,9,SOLD,country_af
+Taysom Hill / Ted Hendricks,9,SOLD,country_af
+Tua Tagovailoa,12,SOLD,michianamatt
+#288,1,OPEN,

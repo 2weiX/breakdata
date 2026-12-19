@@ -1,32 +1,19 @@
 spot,price,state,buyer
-Arizona Cardinals,10,OPEN,
-Atlanta Falcons,10,OPEN,
-Baltimore Ravens,10,OPEN,
-Buffalo Bills,15,OPEN,
+Baltimore Ravens,10,SOLD,bmore_os
+Buffalo Bills,10,SOLD,iozmic
 Carolina Panthers,10,SOLD,iozmic
 Chicago Bears,40,SOLD,iozmic
-Cincinnati Bengals,15,OPEN,
-Cleveland Browns,10,OPEN,
-Dallas Cowboys,10,OPEN,
-Denver Broncos,20,OPEN,
-Detroit Lions,10,OPEN,
-Green Bay Packers,15,OPEN,
-Houston Texans,10,OPEN,
-Indianapolis Colts,7,OPEN,
-Jacksonville Jaguars,10,OPEN,
-Kansas City Chiefs,15,OPEN,
+Cleveland Browns,10,SOLD,iozmic
 Las Vegas Raiders,20,SOLD,iozmic
-Los Angeles Chargers,10,OPEN,
-Los Angeles Rams,7,OPEN,
-Miami Dolphins,10,OPEN,
-Minnesota Vikings,20,OPEN,
-New England Patriots,10,OPEN,
-New Orleans Saints,7,OPEN,
-New York Giants,15,OPEN,
-New York Jets,10,OPEN,
-Philadelphia Eagles,15,OPEN,
-Pittsburgh Steelers,10,OPEN,
-San Francisco 49ers,15,OPEN,
-Seattle Seahawks,10,OPEN,
+New England Patriots,10,SOLD,iozmic
+Pittsburgh Steelers,10,SOLD,philmaz
 Tampa Bay Buccaneers,10,SOLD,kiaspg
-Washington Commanders,10,OPEN,
+dolphins and saints,10,SOLD,iozmic
+Vikings and Seahawks,20,SOLD,bmore_os
+bengals and cowboy,15,OPEN,
+chargers and rams LAx2,10,OPEN,
+texans and colts,11,OPEN,
+cards and falx,10,OPEN,
+PACKERS AND LIONS,10,OPEN,
+JAGS AND 49ERS,10,OPEN,
+BRONCHOS AND CHIEFS,20,OPEN,

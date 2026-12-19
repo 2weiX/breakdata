@@ -1,33 +1,12 @@
 spot,price,state,buyer
-Arizona Cardinals,3,OPEN,
-Atlanta Falcons,4,OPEN,
-Baltimore Ravens,5,OPEN,
-Buffalo Bills,8,OPEN,
-Carolina Panthers,3,OPEN,
-Chicago Bears,8,OPEN,
-Cincinnati Bengals,5,OPEN,
-Cleveland Browns,5,OPEN,
-Dallas Cowboys,5,OPEN,
-Denver Broncos,3,OPEN,
-Detroit Lions,5,OPEN,
-Green Bay Packers,4,OPEN,
-Houston Texans,3,OPEN,
-Indianapolis Colts,3,OPEN,
-Jacksonville Jaguars,5,OPEN,
-Kansas City Chiefs,9,OPEN,
-Las Vegas Raiders,9,OPEN,
-Los Angeles Chargers,5,OPEN,
-Los Angeles Rams,5,OPEN,
-Miami Dolphins,3,OPEN,
-Minnesota Vikings,4,OPEN,
-New England Patriots,7,OPEN,
-New Orleans Saints,6,OPEN,
-New York Giants,6,OPEN,
-New York Jets,4,OPEN,
-Philadelphia Eagles,5,OPEN,
-Pittsburgh Steelers,3,OPEN,
-San Francisco 49ers,6,OPEN,
-Seattle Seahawks,4,OPEN,
-Tampa Bay Buccaneers,7,OPEN,
-Tennessee Titans,3,OPEN,
-Washington Commanders,3,OPEN,
+Carolina Panthers,2.1,SOLD,rdr570
+Chicago Bears,8,SOLD,alexg1593
+Cincinnati Bengals,5,SOLD,alexg1593
+Cleveland Browns,5,SOLD,blashcardz
+Detroit Lions,5,SOLD,blashcardz
+Houston Texans,1,SOLD,alexg1593
+Kansas City Chiefs,9,SOLD,alexg1593
+Minnesota Vikings,4,SOLD,alexg1593
+Seattle Seahawks,1,SOLD,alexg1593
+Tampa Bay Buccaneers,5,SOLD,blashcardz
+Washington Commanders,2.1,SOLD,rdr570

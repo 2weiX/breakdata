@@ -1,5 +1,10 @@
 spot,price,state,buyer
 T,124,SOLD,shawnegan1975
+T,35,SOLD,credit_card_declined
+T,35,SOLD,credit_card_declined
+T,34,SOLD,credit_card_declined
+T,39,SOLD,credit_card_declined
+T,39,SOLD,credit_card_declined
 Pittsburgh Steelers,180,SOLD,alexbaseball89
 San Francisco 49ers,165,SOLD,shawnegan1975
 T,180,SOLD,alexbaseball89
@@ -29,4 +34,18 @@ T,40,SOLD,gooodyyy
 Buffalo Bills,48,SOLD,gooodyyy
 Miami Dolphins,42,SOLD,zspence33
 Arizona Cardinals,41,SOLD,zspence33
-#31,1,OPEN,
+Baltimore Ravens,13,SOLD,c333
+Carolina Panthers,30,SOLD,dennisrebecka
+Denver Broncos,48,SOLD,credit_card_declined
+Seattle Seahawks,35,SOLD,credit_card_declined
+Green Bay Packers,39,SOLD,credit_card_declined
+Detroit Lions,38,SOLD,credit_card_declined
+Las Vegas Raiders,22,SOLD,dennisrebecka
+Tampa Bay Buccaneers,13,SOLD,dennisrebecka
+Tennessee Titans,20,SOLD,shawnegan1975
+Washington Commanders,21,SOLD,dennisrebecka
+Indianapolis Colts,20,SOLD,dennisrebecka
+New Orleans Saints,21,SOLD,canes469
+Houston Texans,22,SOLD,otoom22
+Jacksonville Jaguars,22,SOLD,otoom22
+New York Jets,17,SOLD,yohhov

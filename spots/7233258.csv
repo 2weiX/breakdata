@@ -1,42 +1,55 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-KABOOM,,OPEN,
-DOWNTOWN,,OPEN,
-KABOOM,,OPEN,
-DOWNTOWN,,OPEN,
-KABOOM,,OPEN,
-DOWNTOWN,,OPEN,
-KABOOM,,OPEN,
-DOWNTOWN,,OPEN,
+Arizona Cardinals,24,SOLD,dstezzi44
+Atlanta Falcons,20,SOLD,sullymeboy
+Baltimore Ravens,17,SOLD,otoom22
+Buffalo Bills,69,SOLD,dstezzi44
+Carolina Panthers,23,SOLD,steamymotorboat
+Chicago Bears,120,SOLD,sullymeboy
+Cincinnati Bengals,112,SOLD,delidad3
+Cleveland Browns,176,SOLD,undisclosedinformation
+Dallas Cowboys,106,SOLD,scootdodoubleg
+Denver Broncos,78,SOLD,undisclosedinformation
+Detroit Lions,102,SOLD,interestedparty
+Green Bay Packers,295,SOLD,sullymeboy
+Houston Texans,217,SOLD,scootdodoubleg
+Indianapolis Colts,13,SOLD,otoom22
+Jacksonville Jaguars,218,SOLD,ryancro33395
+Kansas City Chiefs,235,SOLD,trav0119
+Las Vegas Raiders,25,SOLD,elmerab
+Los Angeles Chargers,235,SOLD,sullymeboy
+Los Angeles Rams,120,SOLD,undisclosedinformation
+Miami Dolphins,16,SOLD,dstezzi44
+Minnesota Vikings,121,SOLD,undisclosedinformation
+New England Patriots,111,SOLD,troymarcyes
+New Orleans Saints,22,SOLD,elmerab
+New York Giants,79,SOLD,scootdodoubleg
+New York Jets,100,SOLD,scootdodoubleg
+Philadelphia Eagles,85,SOLD,interestedparty
+Pittsburgh Steelers,93,SOLD,delidad3
+San Francisco 49ers,125,SOLD,undisclosedinformation
+Seattle Seahawks,94,SOLD,interestedparty
+Tampa Bay Buccaneers,22,SOLD,elmerab
+Tennessee Titans,16,SOLD,stephenbra41107
+Washington Commanders,102,SOLD,troymarcyes
+MISC,120,SOLD,undisclosedinformation
+KABOOM,255,SOLD,trav0119
+KABOOM,220,SOLD,ryancro33395
+KABOOM,205,SOLD,scootdodoubleg
+KABOOM,195,SOLD,bryog
+DOWNTOWN,210,SOLD,wildcats2686
+DOWNTOWN,115,SOLD,undisclosedinformation
+DOWNTOWN,85,SOLD,dstezzi44
+DOWNTOWN,60,SOLD,steamymotorboat
+T,180,SOLD,undisclosedinformation
+T,235,SOLD,sullymeboy
+T,320,SOLD,sullymeboy
+T,265,SOLD,trav0119
+T,215,SOLD,trav0119
+T,185,SOLD,undisclosedinformation
+T,204,SOLD,scootdodoubleg
+T,224,SOLD,scootdodoubleg
+T,213,SOLD,bryog
+T,78,SOLD,scootdodoubleg
+T,75,SOLD,interestedparty
+T,125,SOLD,sullymeboy
+T,66,SOLD,steamymotorboat
