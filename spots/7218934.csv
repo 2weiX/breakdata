@@ -1,34 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Cincinnati Bengals,125,SOLD,lickhitty
+New York Giants,116,SOLD,pbeezy126
+#3,115,SOLD,pbeezy126
+Dallas Cowboys,120,SOLD,pbeezy126
+New Orleans Saints,150,SOLD,josheva50547
+Baltimore Ravens,125,SOLD,josheva50547
+Buffalo Bills,116,SOLD,pbeezy126
+#8,115,SOLD,tracy2020
+#9,135,SOLD,pbeezy126
+Washington Commanders,1,SOLD,tracy2020
+Los Angeles Chargers,125,SOLD,tracy2020
+Pittsburgh Steelers,125,SOLD,pbeezy126
+Philadelphia Eagles,115,SOLD,tracy2020
+Indianapolis Colts,125,SOLD,rojo112233
+Minnesota Vikings,135,SOLD,tracy2020
+Los Angeles Rams,120,SOLD,rojo112233
+Seattle Seahawks,115,SOLD,tshroll
+Detroit Lions,105,SOLD,josheva50547
+Kansas City Chiefs,119,SOLD,claytoncrum47
+New York Jets,110,SOLD,claytoncrum47
+New England Patriots,78,SOLD,claytoncrum47
+San Francisco 49ers,88,SOLD,claytoncrum47
+Arizona Cardinals,82,SOLD,raymond14stone
+Chicago Bears,83,SOLD,mjskradski
+Cleveland Browns,63,SOLD,danpov17
+Las Vegas Raiders,59,SOLD,sharonhead
+Denver Broncos,41,SOLD,professorstank
+Green Bay Packers,60,SOLD,tracy2020
+Tennessee Titans,51,SOLD,rojo112233
+Atlanta Falcons,50,SOLD,tracy2020
+Jacksonville Jaguars,64,SOLD,bhoffman2007
+Carolina Panthers,65,SOLD,bhoffman2007
+Miscellaneous,67,SOLD,bhoffman2007
+#34,42,SOLD,reefrederick
+Tampa Bay Buccaneers,39,SOLD,rojo112233
+Miami Dolphins,32,SOLD,sharonhead
+Houston Texans,54,SOLD,cfam47

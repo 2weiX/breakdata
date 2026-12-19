@@ -2,7 +2,6 @@ spot,price,state,buyer
 Arizona Cardinals,9,SOLD,jeanphi212
 Atlanta Falcons,5,SOLD,sergethi
 Carolina Panthers,4,SOLD,sergethi
-Cincinnati Bengals,6,OPEN,
 Cleveland Browns,6,SOLD,hannilight
 Dallas Cowboys,4,SOLD,tintin9315
 Denver Broncos,6,SOLD,jeanphi212
@@ -12,15 +11,13 @@ Indianapolis Colts,4,SOLD,jeanphi212
 Jacksonville Jaguars,4,SOLD,sergethi
 Kansas City Chiefs,6,SOLD,sergethi
 Las Vegas Raiders,12,SOLD,kevinvg8
-Los Angeles Chargers,4,OPEN,
 Los Angeles Rams,6,SOLD,sergethi
 Miami Dolphins,4,SOLD,tazilic
 Minnesota Vikings,5,SOLD,thomas13la
-New Orleans Saints,7,OPEN,
+New Orleans Saints,2,SOLD,westeros
 New York Giants,7,SOLD,hannilight
-Philadelphia Eagles,6,OPEN,
+Philadelphia Eagles,3,SOLD,westeros
 San Francisco 49ers,6,SOLD,axehellson
 Seattle Seahawks,6,SOLD,sergethi
 Tampa Bay Buccaneers,6,SOLD,hannilight
-Tennessee Titans,6,OPEN,
 Washington Commanders,5,SOLD,jeanphi212

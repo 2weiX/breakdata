@@ -1,34 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+#1,107,SOLD,tannermow
+#2,107,SOLD,lickhitty
+Cleveland Browns,107,SOLD,tannermow
+Philadelphia Eagles,111,SOLD,lickhitty
+Pittsburgh Steelers,111,SOLD,lickhitty
+Kansas City Chiefs,121,SOLD,jdawggg22
+New England Patriots,111,SOLD,rossafella
+Dallas Cowboys,110,SOLD,jdawggg22
+#9,107,SOLD,tracy2020
+Atlanta Falcons,105,SOLD,tracy2020
+Denver Broncos,115,SOLD,masch
+Los Angeles Chargers,120,SOLD,masch
+Miscellaneous,105,SOLD,tracy2020
+Cincinnati Bengals,111,SOLD,jdawggg22
+Carolina Panthers,111,SOLD,jdawggg22
+New York Giants,120,SOLD,jdawggg22
+Los Angeles Rams,115,SOLD,tracy2020
+Baltimore Ravens,114,SOLD,masch
+#19,91,SOLD,rossafella
+Houston Texans,94,SOLD,rossafella
+Miami Dolphins,100,SOLD,jdawggg22
+Detroit Lions,96,SOLD,jdawggg22
+Washington Commanders,93,SOLD,astrosbats
+Jacksonville Jaguars,133,SOLD,jdawggg22
+Minnesota Vikings,106,SOLD,rossafella
+San Francisco 49ers,88,SOLD,astrosbats
+Chicago Bears,93,SOLD,saymike
+Green Bay Packers,74,SOLD,saymike
+New Orleans Saints,100,SOLD,jdawggg22
+Buffalo Bills,70,SOLD,rossafella
+Indianapolis Colts,38,SOLD,jdawggg22
+New York Jets,48,SOLD,saymike
+Las Vegas Raiders,54,SOLD,jdawggg22
+Tennessee Titans,44,SOLD,mjskradski
+Tampa Bay Buccaneers,44,SOLD,blakesbuys
+Arizona Cardinals,60,SOLD,blakesbuys
+Seattle Seahawks,59,SOLD,blakesbuys

@@ -1,0 +1,31 @@
+spot,price,state,buyer
+#1,135,SOLD,jtvnyc
+Chicago Bears,135,SOLD,jtvnyc
+Green Bay Packers,130,SOLD,patoc15119
+Buffalo Bills,135,SOLD,rcustodio13
+#5,135,SOLD,jtvnyc
+San Francisco 49ers,135,SOLD,rcustodio13
+#7,170,SOLD,sullymeboy
+#8,145,SOLD,sullymeboy
+Pittsburgh Steelers,170,SOLD,sullymeboy
+#10,160,SOLD,rcustodio13
+Denver Broncos,150,SOLD,pantayoyo13
+Cincinnati Bengals,135,SOLD,jtvnyc
+Cleveland Browns,145,SOLD,el_mon
+#14,150,SOLD,el_mon
+New England Patriots,130,SOLD,patoc15119
+Philadelphia Eagles,131,SOLD,pantayoyo13
+#17,131,SOLD,vegasmann
+#18,140,SOLD,vegasmann
+New York Giants,135,SOLD,vegasmann
+Detroit Lions,115,SOLD,vegasmann
+#21,140,SOLD,el_mon
+Kansas City Chiefs,140,SOLD,el_mon
+Minnesota Vikings,134,SOLD,drewgon14534
+MISC,120,SOLD,drewgon14534
+Seattle Seahawks,102,SOLD,drewgon14534
+New York Jets,80,SOLD,drewgon14534
+Dallas Cowboys,81.7,SOLD,jp22777
+Indianapolis Colts,1,SOLD,patoc15119
+Las Vegas Raiders,6,SOLD,olliemigcards
+#30,1,OPEN,

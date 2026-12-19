@@ -1,40 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,250,SOLD,huiska
-Baltimore Ravens,106,SOLD,yolo420swag
-Buffalo Bills,344,SOLD,chasingmonsters
-Chicago Bears,365,SOLD,snagy11
+#1,300,SOLD,chasingmonsters
+New England Patriots,310,SOLD,chasingmonsters
+Kansas City Chiefs,300,SOLD,chasingmonsters
 Cincinnati Bengals,340,SOLD,chasingmonsters
 Cleveland Browns,315,SOLD,chasingmonsters
-Dallas Cowboys,245,SOLD,huiska
-Denver Broncos,222,SOLD,heatseekerrr
-Detroit Lions,130,SOLD,brandonharbert
-Green Bay Packers,330,SOLD,chasingmonsters
-Houston Texans,50,SOLD,yolo420swag
-Indianapolis Colts,34,SOLD,brandonharbert
-Jacksonville Jaguars,19,SOLD,yolo420swag
-Kansas City Chiefs,300,SOLD,chasingmonsters
-Los Angeles Chargers,386,SOLD,chasingmonsters
-Los Angeles Rams,330,SOLD,snagy11
-Minnesota Vikings,346,SOLD,chasingmonsters
-New England Patriots,310,SOLD,chasingmonsters
 New York Giants,325,SOLD,chasingmonsters
-Philadelphia Eagles,196,SOLD,packheights
-Pittsburgh Steelers,53,SOLD,huiska
-San Francisco 49ers,236,SOLD,packheights
-Seattle Seahawks,21,SOLD,yolo420swag
-Tampa Bay Buccaneers,75,SOLD,yolo420swag
-Tennessee Titans,20,SOLD,yolo420swag
-Washington Commanders,250,SOLD,profittt
-MISC,95,SOLD,yolo420swag
-#1,300,SOLD,chasingmonsters
+Green Bay Packers,330,SOLD,chasingmonsters
+Minnesota Vikings,346,SOLD,chasingmonsters
+Buffalo Bills,344,SOLD,chasingmonsters
 #10,362,SOLD,chasingmonsters
 #11,340,SOLD,chasingmonsters
-#12,383,SOLD,snagy11
+#12,383,SOLD,flappy11
+Los Angeles Chargers,386,SOLD,chasingmonsters
+Chicago Bears,365,SOLD,flappy11
+Los Angeles Rams,330,SOLD,flappy11
+Washington Commanders,250,SOLD,profittt
 #17,180,SOLD,profittt
+Philadelphia Eagles,196,SOLD,packheights
 #19,200,SOLD,packheights
 #20,1,OPEN,
 #21,206,SOLD,packheights
+San Francisco 49ers,236,SOLD,packheights
 #23,310,SOLD,profittt
+Arizona Cardinals,250,SOLD,huiska
+Dallas Cowboys,245,SOLD,huiska
+Pittsburgh Steelers,53,SOLD,huiska
+Denver Broncos,222,SOLD,heatseekerrr
+Detroit Lions,130,SOLD,brandonharbert
+Baltimore Ravens,106,SOLD,yolo420swag
+MISC,95,SOLD,yolo420swag
+Tampa Bay Buccaneers,75,SOLD,yolo420swag
+Houston Texans,50,SOLD,yolo420swag
+Seattle Seahawks,21,SOLD,yolo420swag
+Jacksonville Jaguars,19,SOLD,yolo420swag
+Indianapolis Colts,34,SOLD,brandonharbert
+Tennessee Titans,20,SOLD,yolo420swag
 "Carolina Panthers, New York Jets",21,SOLD,bdjaye1
 "Las Vegas Raiders, New Orleans Saints",23,SOLD,bdjaye1
 "Atlanta Falcons, Miami Dolphins",45,SOLD,bdjaye1

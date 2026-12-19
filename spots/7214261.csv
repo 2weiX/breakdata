@@ -1,0 +1,11 @@
+spot,price,state,buyer
+Dallas Cowboys,10,SOLD,bradzballerz
+Green Bay Packers,10,SOLD,robjc
+Tennessee Titans,10,SOLD,robjc
+Los Angeles Rams,10,SOLD,lifecouldsuckthevetdoesnt
+New York Jets,10,SOLD,warrol
+New Orleans Saints,10,SOLD,warrol
+"Indianapolis Colts, Los Angeles Chargers",10,SOLD,warrol
+"Carolina Panthers, Washington Commanders",10,SOLD,warrol
+Arizona Cardinals,10,SOLD,warrol
+#10,1,OPEN,

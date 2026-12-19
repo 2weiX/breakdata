@@ -1,0 +1,12 @@
+spot,price,state,buyer
+Kansas City Chiefs,8,SOLD,okie_cardz
+New England Patriots,9.2,SOLD,bradcol19
+Cleveland Browns,10,SOLD,bradcol19
+Los Angeles Chargers,8,SOLD,bradcol19
+Buffalo Bills,10,SOLD,okie_cardz
+Arizona Cardinals,10,SOLD,bradcol19
+"Carolina Panthers, Cincinnati Bengals, Jacksonville Jaguars",26,SOLD,billielalag
+"Detroit Lions, Pittsburgh Steelers, Washington Commanders",23.92,SOLD,bradcol19
+"Denver Broncos, Green Bay Packers, Houston Texans, Indianapolis Colts, New York Giants, San Francisco 49ers, Seattle Seahawks",58,SOLD,billielalag
+Atlanta Falcons,10,SOLD,billielalag
+"New Orleans Saints, Philadelphia Eagles",18,SOLD,bradcol19
