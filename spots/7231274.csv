@@ -1,44 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-FBS INDEPENDENT,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-SEC,,OPEN,
-CONF USA,,OPEN,
-MOUNTAIN WEST,,OPEN,
-ACC,,OPEN,
-AMERICAN,,OPEN,
-MAC + JACKSON ST,,OPEN,
-SUN BELT,,OPEN,
-PAC 12,,OPEN,
+Buffalo Bills,21,SOLD,newwavejeff
+Cincinnati Bengals,21,SOLD,unpaidbill
+Cleveland Browns,18,SOLD,maj3sty17
+Denver Broncos,21,SOLD,billsmafia0103
+Houston Texans,21,SOLD,maj3sty17
+Indianapolis Colts,30,SOLD,newwavejeff
+Jacksonville Jaguars,20,SOLD,maj3sty17
+Minnesota Vikings,19,SOLD,maj3sty17
+New England Patriots,40,SOLD,rusd09562
+New York Giants,20,SOLD,maj3sty17
+Philadelphia Eagles,20,SOLD,unpaidbill
+Pittsburgh Steelers,21,SOLD,unpaidbill
+San Francisco 49ers,21,SOLD,unpaidbill
+Seattle Seahawks,23,SOLD,maj3sty17
+Tampa Bay Buccaneers,30,SOLD,newwavejeff
+Tennessee Titans,44,SOLD,jmfw1
+FBS INDEPENDENT,21,SOLD,rusd09562
+BIG 10,20,SOLD,rusd09562
+SEC,20,SOLD,cze2323
+MOUNTAIN WEST,21,SOLD,billsmafia0103
+#1,15,SOLD,maj3sty17
+#4,26,SOLD,uhnul
+#8,19,SOLD,rusd09562
+#24,1,OPEN,

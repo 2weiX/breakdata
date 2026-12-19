@@ -1,33 +1,33 @@
 spot,price,state,buyer
-#1,8,OPEN,
-#2,8,OPEN,
-#3,8,OPEN,
-#4,8,OPEN,
 Detroit Lions,8,SOLD,danlos80
-#6,8,OPEN,
-#7,8,OPEN,
-#8,8,OPEN,
 Tampa Bay Buccaneers,8,SOLD,tomek2407
-#10,8,OPEN,
-#11,8,OPEN,
-#12,8,OPEN,
 New Orleans Saints,8,SOLD,darth_olli
-Seattle Seahawks,8,SOLD,tomek2407
-#15,8,OPEN,
-#16,8,OPEN,
-#17,8,OPEN,
+Seattle Seahawks,8,SOLD,schlinn
 Cleveland Browns,8,SOLD,danlos80
 Los Angeles Rams,8,SOLD,tomek2407
-#20,8,OPEN,
-#21,8,OPEN,
-#22,8,OPEN,
 New York Giants,8,SOLD,danlos80
-#24,8,OPEN,
-#25,8,OPEN,
-#26,8,OPEN,
 Jacksonville Jaguars,8,SOLD,tomek2407
-#28,8,OPEN,
-#29,8,OPEN,
-#30,8,OPEN,
-#31,8,OPEN,
 Miami Dolphins,8,SOLD,danlos80
+Buffalo Bills,8,SOLD,schlinn
+New England Patriots,8,SOLD,jonassch1328
+Kansas City Chiefs,7,SOLD,nudla1210
+Arizona Cardinals,7,SOLD,schlinn
+Baltimore Ravens,7,SOLD,nudla1210
+Indianapolis Colts,8,SOLD,lucaschiffi
+Minnesota Vikings,7,SOLD,nudla1210
+Denver Broncos,7,SOLD,schlinn
+Cincinnati Bengals,8,SOLD,jonassch1328
+Pittsburgh Steelers,8,SOLD,tomek2407
+Green Bay Packers,7,SOLD,nudla1210
+Atlanta Falcons,7,SOLD,nudla1210
+Dallas Cowboys,7,SOLD,schlinn
+Los Angeles Chargers,7,SOLD,nudla1210
+Las Vegas Raiders,8,SOLD,schlinn
+New York Jets,7,SOLD,fateful_cards
+San Francisco 49ers,7,SOLD,tomek2407
+Chicago Bears,7,SOLD,schaller_onlineshop
+Washington Commanders,5,SOLD,schaller_onlineshop
+Carolina Panthers,5,SOLD,fateful_cards
+Tennessee Titans,5,SOLD,schaller_onlineshop
+Philadelphia Eagles,3,SOLD,fateful_cards
+Houston Texans,4,SOLD,fateful_cards

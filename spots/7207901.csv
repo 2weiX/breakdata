@@ -1,5 +1,5 @@
 spot,price,state,buyer
-#1,8,OPEN,
+#1,8,SOLD,schaller_onlineshop
 #2,8,OPEN,
 #3,8,OPEN,
 #4,8,OPEN,
@@ -11,7 +11,7 @@ spot,price,state,buyer
 #10,8,OPEN,
 #11,8,OPEN,
 #12,8,OPEN,
-#13,8,OPEN,
+#13,8,SOLD,ter_stenz1
 #14,8,OPEN,
 #15,8,OPEN,
 #16,8,OPEN,

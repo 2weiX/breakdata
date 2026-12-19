@@ -1,44 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-FBS INDEPENDENT,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-SEC,,OPEN,
-CONF USA,,OPEN,
-MOUNTAIN WEST,,OPEN,
-ACC,,OPEN,
-AMERICAN,,OPEN,
-MAC + JACKSON ST,,OPEN,
-SUN BELT,,OPEN,
-PAC 12,,OPEN,
+Arizona Cardinals,15,SOLD,rxclusives
+Atlanta Falcons,1,SOLD,jamesgar71500
+Baltimore Ravens,12,SOLD,rusd09562
+Buffalo Bills,13,SOLD,rusd09562
+Carolina Panthers,27,SOLD,vdeeozidelete
+Chicago Bears,17,SOLD,jamesgar71500
+Cincinnati Bengals,16,SOLD,vdeeozidelete
+Cleveland Browns,13,SOLD,jamesgar71500
+Dallas Cowboys,15,SOLD,cubsbearsdude1983
+Denver Broncos,1,SOLD,cubsbearsdude1983
+Detroit Lions,15,SOLD,jangel1231
+Green Bay Packers,11,SOLD,kinge17
+Houston Texans,10,SOLD,mommaj22
+Indianapolis Colts,11,SOLD,cubsbearsdude1983
+Jacksonville Jaguars,17,SOLD,unpaidbill
+Kansas City Chiefs,17,SOLD,rusd09562
+Las Vegas Raiders,16,SOLD,unpaidbill
+Los Angeles Chargers,13,SOLD,jamesgar71500
+Los Angeles Rams,14,SOLD,mommaj22
+Miami Dolphins,15,SOLD,rusd09562
+Minnesota Vikings,16,SOLD,billsmafia0103
+New England Patriots,15,SOLD,squirtle34
+New Orleans Saints,16,SOLD,unpaidbill
+New York Giants,14,SOLD,billsmafia0103
+New York Jets,14,SOLD,willkam34
+Philadelphia Eagles,13,SOLD,jamesgar71500
+Pittsburgh Steelers,14,SOLD,jamesgar71500
+San Francisco 49ers,19,SOLD,vdeeozidelete
+Seattle Seahawks,16,SOLD,jamesgar71500
+Tampa Bay Buccaneers,9,SOLD,rusd09562
+Tennessee Titans,19,SOLD,rusd09562
+Washington Commanders,13,SOLD,cubsbearsdude1983
+FBS INDEPENDENT,10,SOLD,rusd09562
+BIG 10,16,SOLD,rusd09562
+BIG 12,13,SOLD,rusd09562
+SEC,13,SOLD,rusd09562
+CONF USA,14,SOLD,cubsbearsdude1983
+MOUNTAIN WEST,14,SOLD,kinge17
+ACC,17,SOLD,rusd09562
+AMERICAN,11,SOLD,cubsbearsdude1983
+MAC + JACKSON ST,16,SOLD,unpaidbill
+SUN BELT,17,SOLD,jamesgar71500
+PAC 12,17,SOLD,mizer89
+#9,14,SOLD,rusd09562
+#14,13,SOLD,cubsbearsdude1983
