@@ -7,17 +7,14 @@ spot,price,state,buyer
 #6,8,OPEN,
 #7,8,OPEN,
 #8,8,OPEN,
-#9,8,OPEN,
 #10,8,OPEN,
 #11,8,OPEN,
 #12,8,OPEN,
-#13,8,OPEN,
 #14,8,OPEN,
 #15,8,OPEN,
 #16,8,OPEN,
 #17,8,OPEN,
 #18,8,OPEN,
-#19,8,OPEN,
 #20,8,OPEN,
 #21,8,OPEN,
 #22,8,OPEN,
@@ -25,9 +22,12 @@ spot,price,state,buyer
 #24,8,OPEN,
 #25,8,OPEN,
 #26,8,OPEN,
-#27,8,OPEN,
 #28,8,OPEN,
 #29,8,OPEN,
 #30,8,OPEN,
 #31,8,OPEN,
 #32,8,OPEN,
+Tampa Bay Buccaneers,8,SOLD,tomek2407
+New Orleans Saints,8,SOLD,darth_olli
+Los Angeles Rams,8,SOLD,tomek2407
+Jacksonville Jaguars,8,SOLD,tomek2407

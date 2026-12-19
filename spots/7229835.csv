@@ -1,6 +1,5 @@
 spot,price,state,buyer
 Buffalo Bills,9,SOLD,karlolsson
-New England Patriots,10,SOLD,gmuns96
 Houston Texans,12,SOLD,gmuns96
 New York Jets,13,SOLD,karlolsson
 Los Angeles Rams,15,SOLD,karlolsson
@@ -16,10 +15,21 @@ Washington Commanders,11,SOLD,cheeksandbalances
 Denver Broncos,11,SOLD,cheeksandbalances
 Minnesota Vikings,14,SOLD,trus6
 Seattle Seahawks,12,SOLD,cheeksandbalances
-#18,14,SOLD,justmuller2
-#19,12,SOLD,cheeksandbalances
 Miami Dolphins,11,SOLD,nickstu
 Jacksonville Jaguars,12,SOLD,nickstu
 Carolina Panthers,14,SOLD,nickstu
 Arizona Cardinals,9,SOLD,phillyxcheeseyn
-#24,1,OPEN,
+NEW ENGLAND,10,SOLD,gmuns96
+Philadelphia Eagles,14,SOLD,justmuller2
+Detroit Lions,12,SOLD,cheeksandbalances
+Cleveland Browns,10,SOLD,cheeksandbalances
+Cincinnati Bengals,9,SOLD,cheeksandbalances
+#26,12,SOLD,cheeksandbalances
+Pittsburgh Steelers,11,SOLD,jacobe8787
+Las Vegas Raiders,11,SOLD,jeremyf1026
+Tampa Bay Buccaneers,12,SOLD,junniasr
+Los Angeles Chargers,11,SOLD,jeremyf1026
+San Francisco 49ers,13,SOLD,phillyxcheeseyn
+Chicago Bears,11,SOLD,jeremyf1026
+Baltimore Ravens,7,SOLD,rdr570
+Atlanta Falcons,7,SOLD,rdr570

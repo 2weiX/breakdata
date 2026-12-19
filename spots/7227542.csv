@@ -1,34 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,15,SOLD,snapperhead
+Atlanta Falcons,101,SOLD,olliemigcards
+Baltimore Ravens,140,SOLD,sullymeboy
+Buffalo Bills,100,SOLD,ddddtol123
+Carolina Panthers,19,SOLD,tyroskardz
+Chicago Bears,116,SOLD,ellbeau
+Cincinnati Bengals,106,SOLD,ddddtol123
+Cleveland Browns,120,SOLD,sullymeboy
+Dallas Cowboys,210,SOLD,sullymeboy
+Denver Broncos,143,SOLD,olliemigcards
+Detroit Lions,97,SOLD,jksportkc
+Green Bay Packers,162,SOLD,jksportkc
+Houston Texans,141,SOLD,its4nkit
+Indianapolis Colts,128.25,SOLD,ellbeau
+Jacksonville Jaguars,108,SOLD,ddddtol123
+Kansas City Chiefs,100,SOLD,ddddtol123
+Las Vegas Raiders,105,SOLD,bigmcards
+Los Angeles Chargers,126,SOLD,bigmcards
+Los Angeles Rams,148,SOLD,its4nkit
+Miami Dolphins,99,SOLD,olliemigcards
+Minnesota Vikings,105,SOLD,ddddtol123
+New England Patriots,155,SOLD,jksportkc
+New Orleans Saints,16,SOLD,bigmcards
+New York Giants,116,SOLD,ddddtol123
+New York Jets,18,SOLD,dealbreaker71
+Philadelphia Eagles,76.95,SOLD,terminaltakes
+Pittsburgh Steelers,155,SOLD,olliemigcards
+San Francisco 49ers,101,SOLD,jksportkc
+Seattle Seahawks,13,SOLD,msegoviano
+Tampa Bay Buccaneers,133,SOLD,its4nkit
+Tennessee Titans,19,SOLD,tyroskardz
+Washington Commanders,120,SOLD,sullymeboy
+MISC,130,SOLD,its4nkit
+#1,124.62,SOLD,jksportkc
+#2,133.95,SOLD,jksportkc
+#10,136,SOLD,ellbeau
+#11,133,SOLD,its4nkit
+#13,140,SOLD,olliemigcards
+#14,133,SOLD,its4nkit
+#21,102,SOLD,olliemigcards
+#26,105,SOLD,bigmcards
+#29,98,SOLD,sullymeboy
+#30,105,SOLD,sullymeboy
+#31,123,SOLD,sullymeboy
+#34,97,SOLD,bigmcards
+#36,109,SOLD,gregsteeee

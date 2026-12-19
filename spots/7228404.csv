@@ -1,33 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,27,SOLD,keegs2178
+Atlanta Falcons,38,SOLD,fisterer12619
+Buffalo Bills,68,SOLD,thejuice0954
+Carolina Panthers,137,SOLD,fisterer12619
+Chicago Bears,102,SOLD,fisterer12619
+Cleveland Browns,58,SOLD,thejuice0954
+Dallas Cowboys,63,SOLD,thejuice0954
+Denver Broncos,28,SOLD,saintnickb
+Green Bay Packers,33,SOLD,keegs2178
+Houston Texans,34,SOLD,fisterer12619
+Indianapolis Colts,26,SOLD,fisterer12619
+Jacksonville Jaguars,33,SOLD,saintnickb
+Kansas City Chiefs,33,SOLD,miketbb3
+Los Angeles Chargers,35,SOLD,saintnickb
+Los Angeles Rams,34,SOLD,cfam47
+Miami Dolphins,36,SOLD,miketbb3
+Minnesota Vikings,30,SOLD,mjb_222
+New England Patriots,37,SOLD,keegs2178
+New Orleans Saints,7,SOLD,nmsasquatch
+New York Giants,37,SOLD,fisterer12619
+Pittsburgh Steelers,47,SOLD,fisterer12619
+Seattle Seahawks,30,SOLD,cfam47
+Tampa Bay Buccaneers,68,SOLD,fisterer12619
+Tennessee Titans,50,SOLD,thejuice0954
+"Baltimore Ravens, Las Vegas Raiders",69,SOLD,fisterer12619
+"Cincinnati Bengals, Detroit Lions, New York Jets, Philadelphia Eagles, San Francisco 49ers, Washington Commanders",90,SOLD,fisterer12619

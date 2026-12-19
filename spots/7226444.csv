@@ -1,9 +1,17 @@
 spot,price,state,buyer
-Detroit Lions,11,SOLD,frankie_smokes
 "Buffalo Bills, Denver Broncos, Green Bay Packers, Jacksonville Jaguars, Tampa Bay Buccaneers",68,SOLD,queesh44
 "Dallas Cowboys, Kansas City Chiefs, New England Patriots, New York Jets, Philadelphia Eagles",61.2,SOLD,queesh44
 #4,13,SOLD,frankie_smokes
 "Baltimore Ravens, Cincinnati Bengals, Las Vegas Raiders, New York Giants, Pittsburgh Steelers",61.2,SOLD,queesh44
 New Orleans Saints,13,SOLD,chrismcg35300
 Houston Texans,15,SOLD,chrismcg35300
-#8,1,OPEN,
+"Detroit Lions, Minnesota Vikings",11,SOLD,frankie_smokes
+Carolina Panthers,13,SOLD,mrb420breaks
+San Francisco 49ers,13,SOLD,mrb420breaks
+Chicago Bears,13,SOLD,hey_eh_ron
+Miami Dolphins,13,SOLD,mrb420breaks
+Tennessee Titans,11,SOLD,queesh44
+Cleveland Browns,11.7,SOLD,jperlz84
+Los Angeles Rams,17,SOLD,queesh44
+"Seattle Seahawks, Washington Commanders",23,SOLD,supa808
+"Arizona Cardinals, Atlanta Falcons, Indianapolis Colts, Los Angeles Chargers",39,SOLD,queesh44

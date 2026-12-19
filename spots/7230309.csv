@@ -1,5 +1,18 @@
 spot,price,state,buyer
-Jacksonville Jaguars,5,SOLD,brabs81
-Los Angeles Chargers,5,SOLD,brabs81
-Philadelphia Eagles,5,SOLD,brabs81
-#4,1,OPEN,
+Las Vegas Raiders,5,SOLD,brabs81
+Kansas City Chiefs,5,SOLD,brabs81
+#3,5,SOLD,brabs81
+Chicago Bears,10,SOLD,leviebb
+San Francisco 49ers,10,SOLD,kmebb5
+Cincinnati Bengals,10,SOLD,kmebb5
+"New England Patriots, Tampa Bay Buccaneers",13,SOLD,boogeyman808
+"Buffalo Bills, Tennessee Titans",13,SOLD,boogeyman808
+"Cleveland Browns, Detroit Lions",13,SOLD,boogeyman808
+"Minnesota Vikings, Washington Commanders",13,SOLD,boogeyman808
+"Dallas Cowboys, Denver Broncos, Jacksonville Jaguars, Los Angeles Rams",22,SOLD,boogeyman808
+New York Giants,7,SOLD,snooprock420
+Miami Dolphins,7,SOLD,snooprock420
+"Baltimore Ravens, Seattle Seahawks",17,SOLD,snooprock420
+Green Bay Packers,7,SOLD,snooprock420
+Arizona Cardinals,5,SOLD,leviebb
+#17,1,OPEN,

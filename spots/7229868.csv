@@ -1,34 +1,52 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,63,SOLD,jospla96361
+Atlanta Falcons,380,SOLD,jospla96361
+Baltimore Ravens,279,SOLD,jospla96361
+Buffalo Bills,900,SOLD,jkirish1
+Carolina Panthers,270,SOLD,jospla96361
+Chicago Bears,980,SOLD,y_top
+Cincinnati Bengals,790,SOLD,y_top
+Cleveland Browns,930,SOLD,y_top
+Dallas Cowboys,1000,SOLD,y_top
+Denver Broncos,890,SOLD,gsco43
+Detroit Lions,439,SOLD,jospla96361
+Green Bay Packers,478,SOLD,jospla96361
+Houston Texans,346,SOLD,jospla96361
+Indianapolis Colts,57,SOLD,jospla96361
+Jacksonville Jaguars,53,SOLD,jospla96361
+Kansas City Chiefs,816,SOLD,y_top
+Las Vegas Raiders,51,SOLD,jospla96361
+Los Angeles Chargers,1070,SOLD,y_top
+Los Angeles Rams,710,SOLD,sonny3495
+Miami Dolphins,58,SOLD,jospla96361
+Minnesota Vikings,235,SOLD,jospla96361
+New England Patriots,900,SOLD,jkirish1
+New Orleans Saints,41,SOLD,jospla96361
+New York Giants,370,SOLD,sonny3495
+New York Jets,490,SOLD,jospla96361
+Philadelphia Eagles,610,SOLD,jospla96361
+Pittsburgh Steelers,910,SOLD,jkirish1
+San Francisco 49ers,591,SOLD,jospla96361
+Seattle Seahawks,250,SOLD,jospla96361
+Tampa Bay Buccaneers,451,SOLD,sonny3495
+Tennessee Titans,68,SOLD,jospla96361
+Washington Commanders,59,SOLD,jospla96361
+MISC,700,SOLD,sonny3495
+#1,725,SOLD,y_top
+#2,780,SOLD,y_top
+#10,1010,SOLD,y_top
+#11,920,SOLD,jkirish1
+#12,1000,SOLD,y_top
+#13,930,SOLD,jkirish1
+#14,915,SOLD,jkirish1
+#16,940,SOLD,jkirish1
+#17,960,SOLD,jkirish1
+#19,610,SOLD,sonny3495
+#20,920,SOLD,sonny3495
+#26,488,SOLD,gsco43
+#28,695,SOLD,jeffdaone
+#30,591,SOLD,sonny3495
+#34,343,SOLD,sonny3495
+#37,365,SOLD,sonny3495
+#42,84,SOLD,jospla96361
+#45,51,SOLD,jospla96361

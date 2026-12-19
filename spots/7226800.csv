@@ -1,38 +1,19 @@
 spot,price,state,buyer
-Seattle Seahawks,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Chicago Bears,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Tennessee Titans,,OPEN,
-Carolina Panthers,,OPEN,
-Los Angeles Chargers,,OPEN,
-Atlanta Falcons,,OPEN,
-Detroit Lions,,OPEN,
-Arizona Cardinals,,OPEN,
-Indianapolis Colts,,OPEN,
-Houston Texans,,OPEN,
-SEC (All Teams),,OPEN,
-Kansas City Chiefs,,OPEN,
-Washington Commanders,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Buffalo Bills,,OPEN,
-ACC (All Teams),,OPEN,
-Philadelphia Eagles,,OPEN,
-Big 12 (All Teams),,OPEN,
-Miami Dolphins,,OPEN,
-Baltimore Ravens,,OPEN,
-Las Vegas Raiders,,OPEN,
-Big 10 (All Teams),,OPEN,
-Notre Dame & Small Conferences,,OPEN,
-New York Giants,,OPEN,
-New Orleans Saints,,OPEN,
-Denver Broncos,,OPEN,
-Cincinnati Bengals,,OPEN,
-Green Bay Packers,,OPEN,
-Los Angeles Rams,,OPEN,
-New York Jets,,OPEN,
-Pittsburgh Steelers,,OPEN,
-New England Patriots,,OPEN,
-Minnesota Vikings,,OPEN,
-San Francisco 49ers,,OPEN,
+Chicago Bears,30,SOLD,feedme74457
+Kansas City Chiefs,20,SOLD,miked418
+Washington Commanders,13,SOLD,cojo_collects
+ACC (All Teams),25,SOLD,miked418
+Big 12 (All Teams),25,SOLD,spankz7797
+Miami Dolphins,13.5,SOLD,cojo_collects
+Baltimore Ravens,50,SOLD,chrisb33
+New York Giants,26,SOLD,chrisb33
+New Orleans Saints,21,SOLD,cojo_collects
+New York Jets,20,SOLD,chrisb33
+Pittsburgh Steelers,58,SOLD,chrisb33
+"Dallas Cowboys, SEC (All Teams), Philadelphia Eagles, Cincinnati Bengals",115,SOLD,chrisb33
+"Tennessee Titans, Carolina Panthers, Los Angeles Chargers, New England Patriots",100,SOLD,chrisb33
+"Buffalo Bills, Big 10 (All Teams), Green Bay Packers, Los Angeles Rams",100,SOLD,chrisb33
+"Seattle Seahawks, Cleveland Browns, Denver Broncos, San Francisco 49ers",100,SOLD,chrisb33
+"Jacksonville Jaguars, Arizona Cardinals, Indianapolis Colts, Minnesota Vikings",100,SOLD,chrisb33
+"Atlanta Falcons, Detroit Lions, Tampa Bay Buccaneers, Las Vegas Raiders",100,SOLD,chrisb33
+"Houston Texans, Notre Dame & Small Conferences",53,SOLD,cojo_collects

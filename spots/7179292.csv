@@ -1,11 +1,11 @@
 spot,price,state,buyer
-Arizona Cardinals,60,OPEN,
+Arizona Cardinals,30,SOLD,khalil919
 Atlanta Falcons,16,SOLD,khalil919
 Baltimore Ravens,11,SOLD,jimmyfenner
 Buffalo Bills,32,SOLD,716kardkid
 Carolina Panthers,10,SOLD,716kardkid
-Chicago Bears,50,OPEN,
-Cincinnati Bengals,50,OPEN,
+Chicago Bears,25,SOLD,erikrod8816
+Cincinnati Bengals,25,SOLD,khalil919
 Cleveland Browns,23,SOLD,khalil919
 Dallas Cowboys,23,SOLD,erikrod8816
 Denver Broncos,21,SOLD,khalil919
@@ -15,14 +15,13 @@ Houston Texans,10,SOLD,716kardkid
 Indianapolis Colts,10,SOLD,716kardkid
 Jacksonville Jaguars,21,SOLD,khalil919
 Kansas City Chiefs,30,SOLD,keithm48
-Las Vegas Raiders,90,OPEN,
 Los Angeles Chargers,20,SOLD,khalil919
 Los Angeles Rams,38.5,SOLD,erikrod8816
 Miami Dolphins,16,SOLD,khalil919
 Minnesota Vikings,20,SOLD,khalil919
 New England Patriots,30,SOLD,erikrod8816
 New Orleans Saints,24,SOLD,erikrod8816
-New York Giants,50,OPEN,
+New York Giants,25,SOLD,khalil919
 New York Jets,12,SOLD,716kardkid
 Philadelphia Eagles,23,SOLD,khalil919
 Pittsburgh Steelers,20,SOLD,khalil919

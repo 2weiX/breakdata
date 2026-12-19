@@ -1,34 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,5,OPEN,
-Atlanta Falcons,5,OPEN,
-Baltimore Ravens,5,OPEN,
+Arizona Cardinals,3,SOLD,ripping_with_clouds
+Atlanta Falcons,2,SOLD,ripping_with_clouds
+Baltimore Ravens,1,SOLD,givvy_goblinn67
 Buffalo Bills,3,SOLD,terminator2
-Carolina Panthers,6,OPEN,
+Carolina Panthers,3,SOLD,givvy_goblinn67
 Chicago Bears,3,SOLD,dylano54189
 Cincinnati Bengals,2,SOLD,dylano54189
-Cleveland Browns,6,OPEN,
-Dallas Cowboys,7,OPEN,
-Denver Broncos,5,OPEN,
-Detroit Lions,5,OPEN,
+Cleveland Browns,4,SOLD,ripping_with_clouds
+Detroit Lions,3,SOLD,uripz
 Green Bay Packers,5,SOLD,connorscardzz2
-Houston Texans,5,OPEN,
-Indianapolis Colts,4,OPEN,
-Jacksonville Jaguars,5,OPEN,
-Kansas City Chiefs,7,OPEN,
+Houston Texans,2,SOLD,uripz
+Indianapolis Colts,2.8,SOLD,ripping_with_clouds
+Jacksonville Jaguars,3,SOLD,givvy_gremlin67
+Kansas City Chiefs,4,SOLD,uripz
 Las Vegas Raiders,6,SOLD,connorscardzz2
-Los Angeles Chargers,6,OPEN,
-Los Angeles Rams,7,OPEN,
-Miami Dolphins,5,OPEN,
-Minnesota Vikings,5,OPEN,
+Los Angeles Chargers,4,SOLD,southslide85
+Los Angeles Rams,4,SOLD,southslide85
 New England Patriots,1,SOLD,dylano54189
-New Orleans Saints,5,OPEN,
+New Orleans Saints,3,SOLD,givvy_goblinn67
 New York Giants,2,SOLD,terminator2
-Philadelphia Eagles,5,OPEN,
-Pittsburgh Steelers,5,OPEN,
-San Francisco 49ers,6,OPEN,
-Seattle Seahawks,6,OPEN,
-Tampa Bay Buccaneers,5,OPEN,
+Philadelphia Eagles,1,SOLD,givvy_goblinn67
+Pittsburgh Steelers,5,SOLD,jdrudd2
+San Francisco 49ers,4,SOLD,ownerown94604
+Seattle Seahawks,4,SOLD,uripz
+Tampa Bay Buccaneers,3,SOLD,givvy_goblinn67
 Tennessee Titans,2,SOLD,connorscardzz2
 Washington Commanders,3,SOLD,terminator2
-NIL (A-L),15,OPEN,
+NIL (A-L),10,SOLD,southslide85
 NIL(M-Z),15,OPEN,
+Cowboys Dolphins Vikings,8,SOLD,ripping_with_clouds
