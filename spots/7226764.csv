@@ -1,0 +1,55 @@
+spot,price,state,buyer
+#1,39,SOLD,cali001
+p4,26,SOLD,thateffinguy42
+New York Giants,33,SOLD,cali001
+#4,34,SOLD,cali001
+New England Patriots,32,SOLD,thateffinguy42
+Minnesota Vikings,34,SOLD,thateffinguy42
+Miami Dolphins,37,SOLD,thateffinguy42
+p6,41,SOLD,thateffinguy42
+Las Vegas Raiders,26,SOLD,cali001
+p3,34,SOLD,alldayhitz
+Tennessee Titans,31,SOLD,cali001
+Los Angeles Rams,23,SOLD,thateffinguy42
+#13,34,SOLD,thateffinguy42
+p1,32,SOLD,thateffinguy42
+San Francisco 49ers,25,SOLD,thateffinguy42
+#16,25,SOLD,thateffinguy42
+Washington Commanders,25,SOLD,thateffinguy42
+Chicago Bears,29,SOLD,thateffinguy42
+#19,30,SOLD,waynegriffey99
+Baltimore Ravens,30,SOLD,waynegriffey99
+Buffalo Bills,34,SOLD,waynegriffey99
+#22,32,SOLD,thateffinguy42
+Cleveland Browns,29,SOLD,gregfle80890
+#24,29,SOLD,thateffinguy42
+#25,32,SOLD,thateffinguy42
+#26,37,SOLD,thateffinguy42
+Tampa Bay Buccaneers,36,SOLD,waynegriffey99
+New Orleans Saints,34,SOLD,thateffinguy42
+Arizona Cardinals,28,SOLD,jacemiel
+#30,31,SOLD,waynegriffey99
+Kansas City Chiefs,31,SOLD,cali001
+#32,30,SOLD,thateffinguy42
+Green Bay Packers,30,SOLD,waynegriffey99
+#34,28,SOLD,thateffinguy42
+#35,28,SOLD,thateffinguy42
+New York Jets,28,SOLD,gregfle80890
+#37,28,SOLD,thateffinguy42
+#38,27,SOLD,thateffinguy42
+p5,35,SOLD,waynegriffey99
+#40,27,SOLD,thateffinguy42
+Houston Texans,27,SOLD,redlegsalllday
+p2,30,SOLD,waynegriffey99
+Dallas Cowboys,30,SOLD,redlegsalllday
+Los Angeles Chargers,24,SOLD,painterblake
+Pittsburgh Steelers,24,SOLD,painterblake
+Cincinnati Bengals,17,SOLD,redlegsalllday
+Denver Broncos,17,SOLD,gregfle80890
+Detroit Lions,10,SOLD,jacemiel
+Seattle Seahawks,10,SOLD,gregfle80890
+Philadelphia Eagles,11,SOLD,painterblake
+Jacksonville Jaguars,13,SOLD,painterblake
+Atlanta Falcons,16,SOLD,jacemiel
+Carolina Panthers,15,SOLD,painterblake
+Indianapolis Colts,10,SOLD,jacemiel

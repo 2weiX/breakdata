@@ -1,0 +1,37 @@
+spot,price,state,buyer
+Cleveland Browns,280,SOLD,nick__bro
+#2,295,SOLD,nick__bro
+Cincinnati Bengals,293,SOLD,nick__bro
+Minnesota Vikings,305,SOLD,texazmadesoulja
+Philadelphia Eagles,344,SOLD,nick__bro
+San Francisco 49ers,375,SOLD,brucefun
+Kansas City Chiefs,370,SOLD,kruboy9
+Buffalo Bills,315,SOLD,brucefun
+Green Bay Packers,495,SOLD,nick__bro
+#10,330,SOLD,kruboy9
+#11,370,SOLD,brucefun
+New England Patriots,316,SOLD,cam_b
+Los Angeles Chargers,445,SOLD,meykel67
+Atlanta Falcons,305,SOLD,texazmadesoulja
+Pittsburgh Steelers,304,SOLD,brucefun
+Tampa Bay Buccaneers,365,SOLD,rcrcr
+Miami Dolphins,475,SOLD,rcrcr
+Washington Commanders,375,SOLD,rcrcr
+New York Giants,500,SOLD,texazmadesoulja
+#20,415,SOLD,brucefun
+Dallas Cowboys,460,SOLD,brucefun
+Jacksonville Jaguars,500,SOLD,rcrcr
+Denver Broncos,500,SOLD,brucefun
+New York Jets,480,SOLD,cam_b
+Chicago Bears,590,SOLD,cam_b
+Baltimore Ravens,520,SOLD,kruboy9
+Los Angeles Rams,331,SOLD,cam_b
+Detroit Lions,394,SOLD,rcrcr
+Indianapolis Colts,344,SOLD,rcrcr
+Las Vegas Raiders,378,SOLD,rcrcr
+Tennessee Titans,304,SOLD,rcrcr
+Carolina Panthers,335,SOLD,rcrcr
+Seattle Seahawks,345,SOLD,rcrcr
+New Orleans Saints,344,SOLD,rcrcr
+"Arizona Cardinals, Houston Texans",350,SOLD,rcrcr
+MISC,730,SOLD,brucefun

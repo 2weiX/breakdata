@@ -2,17 +2,47 @@ spot,price,state,buyer
 Dallas Cowboys,205,SOLD,jsbrown7
 Cincinnati Bengals,200,SOLD,undisclosedinformation
 San Francisco 49ers,210,SOLD,undisclosedinformation
-#4,200,SOLD,undisclosedinformation
 Cleveland Browns,219,SOLD,undisclosedinformation
 New York Giants,166,SOLD,undisclosedinformation
-#7,170,SOLD,undisclosedinformation
-#8,185,SOLD,undisclosedinformation
-Washington Commanders,180,SOLD,caseyask
-#10,185,SOLD,jwalk12
 MISC,195,SOLD,undisclosedinformation
 Buffalo Bills,200,SOLD,undisclosedinformation
-#13,195,SOLD,caseyask
-#14,186,SOLD,flandersnj32
-Green Bay Packers,200,SOLD,flandersnj32
 Los Angeles Rams,100,SOLD,missouririvercardco
-#17,1,OPEN,
+T,200,SOLD,undisclosedinformation
+T,170,SOLD,undisclosedinformation
+T,185,SOLD,undisclosedinformation
+T,180,SOLD,caseyask
+T,195,SOLD,caseyask
+T,186,SOLD,flandersnj32
+T,200,SOLD,flandersnj32
+Kansas City Chiefs,189,SOLD,caseyask
+Tampa Bay Buccaneers,135,SOLD,flandersnj32
+Baltimore Ravens,135,SOLD,dstezzi44
+Philadelphia Eagles,144,SOLD,flandersnj32
+T,151,SOLD,ryanhan41096
+Pittsburgh Steelers,155,SOLD,caseyask
+T,125,SOLD,ryanhan41096
+T,215,SOLD,dstezzi44
+Detroit Lions,215,SOLD,caseyask
+T,133,SOLD,ryanhan41096
+Denver Broncos,135,SOLD,wildcats2686
+T,160,SOLD,wildcats2686
+Las Vegas Raiders,143,SOLD,wildcats2686
+New England Patriots,170,SOLD,caseyask
+T,147,SOLD,wildcats2686
+Minnesota Vikings,121,SOLD,ryanhan41096
+Chicago Bears,120,SOLD,dstezzi44
+Houston Texans,38,SOLD,peterupinyou85
+Atlanta Falcons,97,SOLD,wildcats2686
+Seattle Seahawks,75,SOLD,steamymotorboat
+Tennessee Titans,60,SOLD,peterupinyou85
+Los Angeles Chargers,64,SOLD,flandersnj32
+T,66,SOLD,flandersnj32
+Miami Dolphins,20,SOLD,bryog
+Arizona Cardinals,27,SOLD,peterupinyou85
+Green Bay Packers,30,SOLD,peterupinyou85
+New York Jets,14,SOLD,bryog
+Jacksonville Jaguars,28,SOLD,dstezzi44
+New Orleans Saints,25,SOLD,bryog
+Carolina Panthers,29,SOLD,ryanhan41096
+Indianapolis Colts,37,SOLD,ryanhan41096
+Washington Commanders,53,SOLD,ryanhan41096

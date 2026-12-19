@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Arizona Cardinals,11,OPEN,
 Atlanta Falcons,5,SOLD,aumakua
 Baltimore Ravens,10,SOLD,kingjambacards
 Buffalo Bills,13,SOLD,jupiter_joe
@@ -17,7 +16,6 @@ Jacksonville Jaguars,6,SOLD,vegasrob23
 Kansas City Chiefs,12,SOLD,jupiter_joe
 Las Vegas Raiders,20,SOLD,dammitdave561
 Los Angeles Chargers,3,SOLD,son_of_biggie
-Los Angeles Rams,12,OPEN,
 Miami Dolphins,5,SOLD,dammitdave561
 Minnesota Vikings,5,SOLD,jfkradio
 New England Patriots,12,SOLD,burntripz
@@ -31,3 +29,5 @@ Seattle Seahawks,9,SOLD,larrymink85
 Tampa Bay Buccaneers,6,SOLD,josephros41032
 Tennessee Titans,10,SOLD,thepackshack
 Washington Commanders,8,SOLD,aumakua
+Arizona Cardinals,11,SOLD,jasondun64826
+Los Angeles Rams,10,SOLD,son_of_biggie

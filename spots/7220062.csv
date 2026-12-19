@@ -1,34 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Pittsburgh Steelers,419,SOLD,bnel555
+Chicago Bears,310,SOLD,adubbs28
+Los Angeles Rams,275,SOLD,ileftwilsonontheisland
+Washington Commanders,310,SOLD,undisclosedinformation
+MISC,360,SOLD,ileftwilsonontheisland
+#6,430,SOLD,ileftwilsonontheisland
+Los Angeles Chargers,304,SOLD,undisclosedinformation
+San Francisco 49ers,210,SOLD,_slick
+Dallas Cowboys,410,SOLD,thriftymerchant
+New England Patriots,395,SOLD,thriftymerchant
+#11,220,SOLD,_slick
+New York Giants,440,SOLD,thriftymerchant
+Kansas City Chiefs,226,SOLD,ileftwilsonontheisland
+Tampa Bay Buccaneers,265,SOLD,thriftymerchant
+Philadelphia Eagles,160,SOLD,bnel555
+"Atlanta Falcons, Las Vegas Raiders",199,SOLD,claytonlil09023
+Baltimore Ravens,225,SOLD,thriftymerchant
+#18,205,SOLD,thriftymerchant
+Cincinnati Bengals,214,SOLD,lw8_39
+Green Bay Packers,239,SOLD,shaquilleaneel
+Carolina Panthers,232,SOLD,shaquilleaneel
+Buffalo Bills,210,SOLD,shaquilleaneel
+Minnesota Vikings,220,SOLD,shaquilleaneel
+Seattle Seahawks,240,SOLD,ileftwilsonontheisland
+Denver Broncos,366,SOLD,ileftwilsonontheisland
+#26,191,SOLD,shaquilleaneel
+Cleveland Browns,261,SOLD,ileftwilsonontheisland
+#28,273,SOLD,ileftwilsonontheisland
+#29,280,SOLD,ileftwilsonontheisland
+#30,240,SOLD,ileftwilsonontheisland
+Tennessee Titans,84,SOLD,claytonlil09023
+"Houston Texans, Jacksonville Jaguars",69,SOLD,stayboosted
+"Indianapolis Colts, Miami Dolphins, New York Jets",64,SOLD,scottkauf
+"Arizona Cardinals, Detroit Lions, New Orleans Saints",88,SOLD,scottkauf

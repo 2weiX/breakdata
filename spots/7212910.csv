@@ -4,7 +4,6 @@ spot,price,state,buyer
 #3,30,OPEN,
 #5,30,OPEN,
 #6,30,OPEN,
-#7,30,OPEN,
 #8,30,OPEN,
 #9,30,OPEN,
 #10,30,OPEN,
@@ -17,3 +16,4 @@ spot,price,state,buyer
 #18,30,OPEN,
 #4,30,SOLD,dgn_tat2gary
 #19,30,SOLD,ddavis41
+#7,30,SOLD,masonnich03

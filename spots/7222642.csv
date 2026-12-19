@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Chicago Bears,1020,SOLD,cromags
+Misc.,960,SOLD,cromags
+Pittsburgh Steelers,990,SOLD,cromags
+Washington Commanders,1090,SOLD,cromags
+Cincinnati Bengals,1140,SOLD,tysonfuj
+San Francisco 49ers,1200,SOLD,tysonfuj
+Los Angeles Chargers,1090,SOLD,cromags
+#8,1160,SOLD,cromags
+#9,1128,SOLD,cromags
+New York Giants,1189,SOLD,tysonfuj
+New England Patriots,1095,SOLD,porch622
+Cleveland Browns,965,SOLD,tysonfuj
+#13,1010,SOLD,tysonfuj
+Dallas Cowboys,960,SOLD,justin24
+#15,780,SOLD,tysonfuj
+#16,830,SOLD,tysonfuj
+Buffalo Bills,750,SOLD,casualcollect_
+Detroit Lions,830,SOLD,waltchimney
+Kansas City Chiefs,850,SOLD,waltchimney
+Los Angeles Rams,580,SOLD,porch622
+#21,610,SOLD,porch622
+Philadelphia Eagles,280,SOLD,sean5257
+Denver Broncos,595,SOLD,miketigs54
+#24,480,SOLD,miketigs54
+Tampa Bay Buccaneers,405,SOLD,mvbcollections
+Seattle Seahawks,450,SOLD,mvbcollections
+Jacksonville Jaguars,450,SOLD,mvbcollections
+Indianapolis Colts,580,SOLD,mvbcollections
+Green Bay Packers,554,SOLD,johncec41293
+Tennessee Titans,620,SOLD,mvbcollections
+#31,600,SOLD,tysonfuj
+#32,635,SOLD,tysonfuj
+Minnesota Vikings,78,SOLD,johncec41293
+"Baltimore Ravens, Houston Texans, New York Jets, Las Vegas Raiders",175,SOLD,matthewkru21153
+Carolina Panthers,1,SOLD,matthewkru21153
+New Orleans Saints,1,SOLD,matthewkru21153
+Miami Dolphins,1,SOLD,matthewkru21153
+"Arizona Cardinals, Atlanta Falcons",51,SOLD,mvbcollections
+#39,43,SOLD,mvbcollections

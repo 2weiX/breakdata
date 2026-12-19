@@ -1,0 +1,34 @@
+spot,price,state,buyer
+Arizona Cardinals,5,OPEN,
+Atlanta Falcons,5,OPEN,
+Baltimore Ravens,5,OPEN,
+Buffalo Bills,3,SOLD,terminator2
+Carolina Panthers,6,OPEN,
+Chicago Bears,3,SOLD,dylano54189
+Cincinnati Bengals,2,SOLD,dylano54189
+Cleveland Browns,6,OPEN,
+Dallas Cowboys,7,OPEN,
+Denver Broncos,5,OPEN,
+Detroit Lions,5,OPEN,
+Green Bay Packers,5,SOLD,connorscardzz2
+Houston Texans,5,OPEN,
+Indianapolis Colts,4,OPEN,
+Jacksonville Jaguars,5,OPEN,
+Kansas City Chiefs,7,OPEN,
+Las Vegas Raiders,6,SOLD,connorscardzz2
+Los Angeles Chargers,6,OPEN,
+Los Angeles Rams,7,OPEN,
+Miami Dolphins,5,OPEN,
+Minnesota Vikings,5,OPEN,
+New England Patriots,1,SOLD,dylano54189
+New Orleans Saints,5,OPEN,
+New York Giants,2,SOLD,terminator2
+Philadelphia Eagles,5,OPEN,
+Pittsburgh Steelers,5,OPEN,
+San Francisco 49ers,6,OPEN,
+Seattle Seahawks,6,OPEN,
+Tampa Bay Buccaneers,5,OPEN,
+Tennessee Titans,2,SOLD,connorscardzz2
+Washington Commanders,3,SOLD,terminator2
+NIL (A-L),15,OPEN,
+NIL(M-Z),15,OPEN,

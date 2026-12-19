@@ -1,38 +1,19 @@
 spot,price,state,buyer
-Arizona Cardinals,35,OPEN,
-Atlanta Falcons,19,OPEN,
-Baltimore Ravens,12,OPEN,
 Buffalo Bills,10,SOLD,eter15
-Carolina Panthers,9,OPEN,
 Chicago Bears,19.2,SOLD,dak0506
-Cincinnati Bengals,10,OPEN,
-Cleveland Browns,9,OPEN,
-Dallas Cowboys,30,OPEN,
-Denver Broncos,39,OPEN,
-Detroit Lions,38,OPEN,
 Green Bay Packers,12,SOLD,mikerav
-Houston Texans,9,OPEN,
-Indianapolis Colts,10,OPEN,
-Jacksonville Jaguars,9,OPEN,
-Kansas City Chiefs,10,OPEN,
-Las Vegas Raiders,21,OPEN,
-Los Angeles Chargers,10,OPEN,
-Los Angeles Rams,21,OPEN,
 Miami Dolphins,10,SOLD,blueprintvintage
-Minnesota Vikings,10,OPEN,
 New England Patriots,28,SOLD,eter15
-New Orleans Saints,20,OPEN,
 New York Giants,14,SOLD,turk22
-New York Jets,9,OPEN,
-Philadelphia Eagles,14,OPEN,
-Pittsburgh Steelers,26,OPEN,
-San Francisco 49ers,24,OPEN,
-Seattle Seahawks,8,OPEN,
-Tampa Bay Buccaneers,9,OPEN,
-Tennessee Titans,9,OPEN,
-Washington Commanders,20,OPEN,
 SEC,49,SOLD,johnnyla4627
-BIG 10,52,OPEN,
-ACC,22,OPEN,
-BIG 12,19,OPEN,
-INDEPENDENT & ALL OTHERS,16,OPEN,
+Atlanta Falcons,19,SOLD,elicro52997
+Cincinnati Bengals,10,SOLD,elicro52997
+Dallas Cowboys,26,SOLD,mrluigie
+Jacksonville Jaguars,9,SOLD,jax933
+Los Angeles Chargers,10,SOLD,elicro52997
+New York Jets,9,SOLD,ericmcg121165
+San Francisco 49ers,22,SOLD,elicro52997
+BIG 10,42,SOLD,ericmcg121165
+ACC,19,SOLD,elicro52997
+BIG 12,19,SOLD,ericmcg121165
+INDEPENDENT & ALL OTHERS,16,SOLD,mikerav

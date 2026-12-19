@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Pittsburgh Steelers,48.45,SOLD,vectorbreaks
+Tampa Bay Buccaneers,54,SOLD,terminaltakes
+#3,62,SOLD,terminaltakes
+Washington Commanders,64,SOLD,grillinator86
+Cincinnati Bengals,65,SOLD,grillinator86
+Chicago Bears,63,SOLD,uniquefinds314
+Baltimore Ravens,68,SOLD,uniquefinds314
+#8,74,SOLD,jtvnyc
+Los Angeles Rams,76,SOLD,jtvnyc
+Green Bay Packers,70,SOLD,pantayoyo13
+#11,69,SOLD,jtvnyc
+Buffalo Bills,68,SOLD,pantayoyo13
+#13,62,SOLD,uniquefinds314
+New England Patriots,68,SOLD,uniquefinds314
+Philadelphia Eagles,68,SOLD,pantayoyo13
+Minnesota Vikings,69,SOLD,uniquefinds314
+Detroit Lions,69,SOLD,fetter678
+New Orleans Saints,69,SOLD,fetter678
+MISC,69,SOLD,uniquefinds314
+Kansas City Chiefs,65.55,SOLD,fetter678
+Arizona Cardinals,64,SOLD,tkirk12
+#22,69,SOLD,gpabon27
+Las Vegas Raiders,71,SOLD,gpabon27
+Los Angeles Chargers,65,SOLD,tkirk12
+New York Giants,66,SOLD,tkirk12
+#26,62,SOLD,jp22777
+#27,68,SOLD,gpabon27
+Dallas Cowboys,69,SOLD,jp22777
+Jacksonville Jaguars,59,SOLD,gpabon27
+Houston Texans,66,SOLD,nic87
+San Francisco 49ers,67,SOLD,nic87
+Denver Broncos,78,SOLD,nic87
+Cleveland Browns,70,SOLD,gpabon27
+#34,65,SOLD,nic87
+Atlanta Falcons,21,SOLD,nic87
+Indianapolis Colts,11,SOLD,hemmathew
+Seattle Seahawks,8,SOLD,hemmathew
+Miami Dolphins,4,SOLD,jeddyn
+"Carolina Panthers, New York Jets, Tennessee Titans",11,SOLD,nic87

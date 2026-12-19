@@ -1,42 +1,55 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-GOAT,,OPEN,
-GOAT,,OPEN,
-GOAT,,OPEN,
-GOAT,,OPEN,
+GOAT,165,SOLD,calmer_than_you_are
+New York Giants,210,SOLD,flandersnj32
+DOWNTOWN,211,SOLD,calmer_than_you_are
+Kansas City Chiefs,205,SOLD,flandersnj32
+New England Patriots,195,SOLD,everythinginsurance
+T,211,SOLD,flandersnj32
+GOAT,225,SOLD,flandersnj32
+Green Bay Packers,190,SOLD,caseyask
+DOWNTOWN,200,SOLD,everythinginsurance
+Cleveland Browns,175,SOLD,caseyask
+T,165,SOLD,calmer_than_you_are
+Minnesota Vikings,135,SOLD,scootdodoubleg
+T,140,SOLD,caseyask
+T,155,SOLD,caseyask
+DOWNTOWN,165,SOLD,caseyask
+Cincinnati Bengals,140,SOLD,cardrushsoicety
+T,146,SOLD,caseyask
+MISC,151,SOLD,caseyask
+Chicago Bears,126,SOLD,scootdodoubleg
+T,125,SOLD,scootdodoubleg
+T,123,SOLD,scootdodoubleg
+DOWNTOWN,131,SOLD,scootdodoubleg
+Detroit Lions,120,SOLD,scootdodoubleg
+Dallas Cowboys,135,SOLD,scootdodoubleg
+Los Angeles Rams,145,SOLD,scootdodoubleg
+Pittsburgh Steelers,140,SOLD,caseyask
+San Francisco 49ers,125,SOLD,scootdodoubleg
+T,145,SOLD,caseyask
+GOAT,105,SOLD,caseyask
+Buffalo Bills,76,SOLD,interestedparty
+Los Angeles Chargers,117,SOLD,scootdodoubleg
+T,81,SOLD,caseyask
+Baltimore Ravens,84,SOLD,caseyask
+T,79,SOLD,flandersnj32
+T,83,SOLD,flandersnj32
+Philadelphia Eagles,82,SOLD,flandersnj32
+Tampa Bay Buccaneers,86,SOLD,flandersnj32
+Atlanta Falcons,82,SOLD,codygro1922
+Jacksonville Jaguars,91,SOLD,caseyask
+T,96,SOLD,codygro1922
+T,101,SOLD,cisners_onlysams
+Denver Broncos,99,SOLD,flandersnj32
+Houston Texans,98,SOLD,flandersnj32
+GOAT,101,SOLD,cisners_onlysams
+New Orleans Saints,23,SOLD,codygro1922
+Washington Commanders,17,SOLD,steamymotorboat
+Seattle Seahawks,21,SOLD,steamymotorboat
+Las Vegas Raiders,19,SOLD,codygro1922
+Carolina Panthers,21,SOLD,caseyask
+Arizona Cardinals,16,SOLD,steamymotorboat
+Tennessee Titans,10,SOLD,guardsfan87
+New York Jets,3,SOLD,guardsfan87
+Miami Dolphins,5,SOLD,dank4132
+Indianapolis Colts,6,SOLD,brbloomy

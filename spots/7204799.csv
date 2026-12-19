@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,19.8,SOLD,bigg_steve
 Atlanta Falcons,19.8,SOLD,bigg_steve
-Baltimore Ravens,45,OPEN,
 Buffalo Bills,89,SOLD,goldcreek_sportcards_by_linne
 Carolina Panthers,55,OPEN,
 Chicago Bears,83,SOLD,bjwormuth
@@ -31,3 +30,4 @@ Seattle Seahawks,39,SOLD,bigg_steve
 Tampa Bay Buccaneers,129,OPEN,
 Tennessee Titans,119,OPEN,
 Washington Commanders,37.05,SOLD,cedricboxbreak
+Baltimore Ravens,45,SOLD,paninicollector

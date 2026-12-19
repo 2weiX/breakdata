@@ -3,7 +3,6 @@ spot,price,state,buyer
 #2,10,OPEN,
 #3,10,OPEN,
 #4,10,OPEN,
-#5,10,OPEN,
 #6,10,OPEN,
 #7,10,OPEN,
 #8,10,OPEN,
@@ -15,7 +14,6 @@ spot,price,state,buyer
 #14,10,OPEN,
 #15,10,OPEN,
 #16,10,OPEN,
-#17,10,OPEN,
 #18,10,OPEN,
 #19,10,OPEN,
 #20,10,OPEN,
@@ -31,3 +29,5 @@ spot,price,state,buyer
 #30,10,OPEN,
 #31,10,OPEN,
 #32,10,OPEN,
+#5,10,SOLD,jimmy12355
+#17,10,SOLD,jimmy12355

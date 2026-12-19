@@ -1,29 +1,21 @@
 spot,price,state,buyer
-Atlanta Falcons,20,OPEN,
-Baltimore Ravens,35,OPEN,
 Carolina Panthers,20,SOLD,sirslabs
 Chicago Bears,45,SOLD,weshart7994
-Cincinnati Bengals,50,OPEN,
-Cleveland Browns,30,OPEN,
-Dallas Cowboys,30,OPEN,
-Denver Broncos,30,OPEN,
 Detroit Lions,20,SOLD,tdub1991
-Green Bay Packers,30,OPEN,
-Houston Texans,20,OPEN,
-Indianapolis Colts,20,OPEN,
-Jacksonville Jaguars,30,OPEN,
-Kansas City Chiefs,55,OPEN,
 Las Vegas Raiders,80,SOLD,jasetee
-Los Angeles Chargers,25,OPEN,
 Los Angeles Rams,20,SOLD,tdub1991
-Miami Dolphins,25,OPEN,
-Minnesota Vikings,30,OPEN,
-New England Patriots,45,OPEN,
 New York Jets,1,SOLD,trishac6127
-Pittsburgh Steelers,20,OPEN,
 San Francisco 49ers,40,SOLD,svmartinez408
-Seattle Seahawks,40,OPEN,
 "Tampa Bay Buccaneers, Titans, Bills",100,SOLD,sirslabs
-Washington Commanders,30,OPEN,
-Arizona Cardinals,40,OPEN,
 "Philadelphia Eagles, Giants, Saints ",60,SOLD,svmartinez408
+Arizona Cardinals,28,SOLD,jasetee
+"Atlanta Falcons, Packers, Cowboys",40,SOLD,jasetee
+"Baltimore Ravens, Texans, Colts, Jags, Chargers, Dolphins, Steelers",70,SOLD,jasetee
+Cincinnati Bengals,25,SOLD,hawkalugia412
+Cleveland Browns,18,SOLD,jasetee
+Denver Broncos,21,SOLD,thegiver
+Kansas City Chiefs,38,SOLD,jgriff15
+Minnesota Vikings,18,SOLD,thegiver
+New England Patriots,25,SOLD,thegiver
+Seattle Seahawks,30,SOLD,hawkalugia412
+Washington Commanders,18,SOLD,svmartinez408

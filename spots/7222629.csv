@@ -1,34 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Baltimore Ravens,701,SOLD,cromags
+#2,800,SOLD,cromags
+Green Bay Packers,820,SOLD,undisclosedinformation
+Cincinnati Bengals,860,SOLD,undisclosedinformation
+San Francisco 49ers,823,SOLD,porch622
+Kansas City Chiefs,815,SOLD,undisclosedinformation
+Los Angeles Chargers,820,SOLD,undisclosedinformation
+#8,806,SOLD,undisclosedinformation
+#9,700,SOLD,undisclosedinformation
+Buffalo Bills,700,SOLD,justin24
+Houston Texans,716,SOLD,miketigs54
+Dallas Cowboys,726,SOLD,miketigs54
+Chicago Bears,710,SOLD,miketigs54
+Pittsburgh Steelers,660,SOLD,miketigs54
+Denver Broncos,680,SOLD,fthatwheel
+Misc.,611,SOLD,justin24
+Los Angeles Rams,609,SOLD,justin24
+Jacksonville Jaguars,125,SOLD,justin24
+#19,480,SOLD,fthatwheel
+#20,330,SOLD,undisclosedinformation
+#21,350,SOLD,miketigs54
+Detroit Lions,236,SOLD,_c_k_
+New England Patriots,390,SOLD,justin24
+#24,451,SOLD,justin24
+Cleveland Browns,341,SOLD,porch622
+Tampa Bay Buccaneers,202,SOLD,_c_k_
+Minnesota Vikings,217,SOLD,_c_k_
+#28,225,SOLD,_c_k_
+#29,235,SOLD,_c_k_
+"Carolina Panthers, Indianapolis Colts, Washington Commanders",47,SOLD,sean5257
+New York Giants,680,SOLD,sean5257
+Philadelphia Eagles,53,SOLD,sean5257
+"New York Jets, Seattle Seahawks",61,SOLD,coreymar56457
+Atlanta Falcons,15,SOLD,sean5257
+"Miami Dolphins, Las Vegas Raiders",10,SOLD,tateryater1565
+Tennessee Titans,2,SOLD,sean5257
+"Arizona Cardinals, New Orleans Saints",6,SOLD,tateryater1565

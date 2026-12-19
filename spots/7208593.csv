@@ -1,32 +1,18 @@
 spot,price,state,buyer
-Atlanta Falcons,5,OPEN,
-Baltimore Ravens,6,OPEN,
-Carolina Panthers,6,OPEN,
-Dallas Cowboys,8,OPEN,
-Denver Broncos,8,OPEN,
 Detroit Lions,5.6,SOLD,czajka77
-Green Bay Packers,6,OPEN,
-Houston Texans,5,OPEN,
-Indianapolis Colts,5,OPEN,
-Jacksonville Jaguars,7,OPEN,
 Kansas City Chiefs,10,SOLD,redkingdom01
 Las Vegas Raiders,18,SOLD,showershitttter
-Los Angeles Chargers,5,OPEN,
-Miami Dolphins,5,OPEN,
-Minnesota Vikings,7,OPEN,
 New England Patriots,9,SOLD,nopantslachance
-New Orleans Saints,8,OPEN,
-New York Giants,7,OPEN,
-New York Jets,8,OPEN,
-Philadelphia Eagles,7,OPEN,
-Pittsburgh Steelers,7,OPEN,
 San Francisco 49ers,10.2,SOLD,guerrero07871
-Seattle Seahawks,7,OPEN,
-Tampa Bay Buccaneers,7,OPEN,
 "Washington Commanders, Rams",16,SOLD,brickmwiggybreaks
 Bengels,7,SOLD,discrftbuzzz10
-Cleveland Browns,7,OPEN,
-Arizona Cardinals,7,OPEN,
-Titans,7,OPEN,
-Chicago Bears,18,OPEN,
 Buffalo Bills,15,SOLD,czajka77
+"Atlanta Falcons, Jaguars, Jets, Steelers",10,SOLD,ehhhhdee720
+"Baltimore Ravens, Cowboys, Broncos, Titans",20,SOLD,brolo25
+"Carolina Panthers, Seahawks, Chargers",15,SOLD,brolo25
+Green Bay Packers,6,SOLD,elcoqui72
+"Houston Texans, Browns, Bears",17,SOLD,johnnythebarber77
+"Indianapolis Colts, Giants, Eagles",18,SOLD,johnnythebarber77
+Miami Dolphins,5,SOLD,elcoqui72
+"Minnesota Vikings, Buccs, Cardinals",15,SOLD,brolo25
+New Orleans Saints,6.4,SOLD,elcoqui72

@@ -1,0 +1,13 @@
+spot,price,state,buyer
+#1,150,SOLD,xzrips
+#2,155,SOLD,xzrips
+#3,157,SOLD,xzrips
+Philadelphia Eagles,175,SOLD,king_kooopa
+Dallas Cowboys,160,SOLD,xzrips
+Jacksonville Jaguars,165,SOLD,gavintux
+Chicago Bears,185,SOLD,gavintux
+Green Bay Packers,1,SOLD,tshroll
+Buffalo Bills,160,SOLD,xzrips
+Baltimore Ravens,152,SOLD,xzrips
+#11,175,SOLD,xzrips
+#12,1,OPEN,

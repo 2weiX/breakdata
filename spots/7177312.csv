@@ -1,26 +1,19 @@
 spot,price,state,buyer
 Atlanta Hawks,25,SOLD,jordancelticsfan
 Boston Celtics,45,SOLD,jordancelticsfan
-Brooklyn Nets,65,OPEN,
-Chicago Bulls,115,OPEN,
-Cleveland Cavaliers,50,OPEN,
 Dallas Mavericks,56,SOLD,keithkei02934
-Detroit Pistons,25,OPEN,
-Houston Rockets,40,OPEN,
-Indiana Pacers,25,OPEN,
-LA Clippers,45,OPEN,
 Memphis Grizzlies,100,SOLD,tipofthesipsports
-Milwaukee Bucks,40,OPEN,
-New Orleans Pelicans,15,OPEN,
 New York Knicks,35,SOLD,bonannomatt927
 Oklahoma City Thunder,32,SOLD,keithkei02934
-Orlando Magic,25,OPEN,
 Philadelphia Sixers,20,SOLD,vaderjay1491
-Phoenix Suns,25,OPEN,
-Portland Trail Blazers,25,OPEN,
 Sacramento Kings,60,SOLD,keithkei02934
-Toronto Raptors,25,OPEN,
-Utah Jazz,115,OPEN,
-Washington Wizards,130,OPEN,
 Hornets / Heat / Nuggets / Timberwolves,125,SOLD,tipofthesipsports
 Warriors / Spurs / Lakers,225,SOLD,rockymountainfancave
+Bulls / Wizards / Jazz,275,SOLD,tipofthesipsports
+Bucks / Rockets,40,SOLD,antlac86
+Pelicans / Pacers / Pistons,50,SOLD,jordancelticsfan
+Orlando Magic,10,SOLD,tipofthesipsports
+Phoenix Suns,10,SOLD,antlac86
+Portland Trail Blazers,5,SOLD,jordancelticsfan
+Toronto Raptors,7,SOLD,tipofthesipsports
+Close,50,SOLD,lastteammojo

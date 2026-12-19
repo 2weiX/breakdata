@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Dallas Cowboys,484,SOLD,porch622
+Los Angeles Rams,525,SOLD,thriftymerchant
+Cincinnati Bengals,505,SOLD,baddestkneesbears
+Cleveland Browns,525,SOLD,baddestkneesbears
+Pittsburgh Steelers,545,SOLD,baddestkneesbears
+Las Vegas Raiders,528,SOLD,dadsbankdaughtersvault
+Chicago Bears,539,SOLD,dadsbankdaughtersvault
+#8,500,SOLD,baddestkneesbears
+Green Bay Packers,500,SOLD,porch622
+Los Angeles Chargers,539,SOLD,porch622
+#11,509,SOLD,baddestkneesbears
+Indianapolis Colts,443,SOLD,porch622
+Carolina Panthers,385,SOLD,justin24
+San Francisco 49ers,404,SOLD,justin24
+Philadelphia Eagles,299,SOLD,king_kooopa
+Baltimore Ravens,334,SOLD,king_kooopa
+Misc.,310,SOLD,thriftymerchant
+Jacksonville Jaguars,390,SOLD,king_kooopa
+Detroit Lions,364,SOLD,thriftymerchant
+Buffalo Bills,375,SOLD,thriftymerchant
+#21,395,SOLD,porch622
+Denver Broncos,429,SOLD,thriftymerchant
+Tampa Bay Buccaneers,410,SOLD,tysonfuj
+Tennessee Titans,460,SOLD,tysonfuj
+#25,435,SOLD,thriftymerchant
+New York Giants,440,SOLD,tysonfuj
+#27,450,SOLD,tysonfuj
+Houston Texans,384,SOLD,king_kooopa
+#29,385,SOLD,porch622
+#30,390,SOLD,king_kooopa
+#31,370,SOLD,thriftymerchant
+#32,555,SOLD,thriftymerchant
+#33,384,SOLD,tysonfuj
+New England Patriots,400,SOLD,mvbcollections
+Minnesota Vikings,360,SOLD,mvbcollections
+Washington Commanders,355,SOLD,mvbcollections
+#37,550,SOLD,thriftymerchant
+#38,450,SOLD,thriftymerchant
+#39,200,SOLD,porch622
+Miami Dolphins,490,SOLD,mvbcollections
+New Orleans Saints,630,SOLD,mvbcollections
+Atlanta Falcons,685,SOLD,mvbcollections
+Kansas City Chiefs,1270,SOLD,casualcollect_
+#44,73,SOLD,king_kooopa
+"Arizona Cardinals, New York Jets, Seattle Seahawks",82,SOLD,mvbcollections

@@ -1,0 +1,26 @@
+spot,price,state,buyer
+Arizona Cardinals,40,SOLD,cdub131
+Seattle Seahawks,40,SOLD,hvacmatt
+Jacksonville Jaguars,22,SOLD,halfbreakd
+Buffalo Bills,20,SOLD,crusty69
+New York Jets,20,SOLD,halfbreakd
+Green Bay Packers,20,SOLD,crusty69
+Tennessee Titans,23,SOLD,hvacmatt
+Miami Dolphins,21,SOLD,cdub131
+Chicago Bears,21,SOLD,cdub131
+New York Giants,20,SOLD,cdub131
+Kansas City Chiefs,24,SOLD,cdub131
+San Francisco 49ers,26,SOLD,cdub131
+Los Angeles Chargers,20,SOLD,cdub131
+Los Angeles Rams,20,SOLD,crusty69
+Cleveland Browns,22,SOLD,cdub131
+Cincinnati Bengals,27,SOLD,adambre42822
+Detroit Lions,20,SOLD,halfbreakd
+New England Patriots,24,SOLD,brobreaks
+Dallas Cowboys,52,SOLD,adambre42822
+Baltimore Ravens,40,SOLD,hvacmatt
+Pittsburgh Steelers,40,SOLD,hvacmatt
+Las Vegas Raiders,64,SOLD,adambre42822
+"Denver Broncos, Houston Texans, New Orleans Saints",20,SOLD,hvacmatt
+"Atlanta Falcons, Carolina Panthers, Tampa Bay Buccaneers, Washington Commanders",22,SOLD,hvacmatt
+"Indianapolis Colts, Minnesota Vikings, Philadelphia Eagles",120,SOLD,hvacmatt

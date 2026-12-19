@@ -1,33 +1,36 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Kansas City Chiefs,7,SOLD,lssp2303
+Denver Broncos,6,SOLD,kyle_alex00
+New York Giants,6,SOLD,lssp2303
+Pittsburgh Steelers,6,SOLD,kyle_alex00
+Jacksonville Jaguars,9,SOLD,lssp2303
+New Orleans Saints,3,SOLD,rocknroller888
+Detroit Lions,7,SOLD,kyle_alex00
+Los Angeles Chargers,6,SOLD,lssp2303
+Washington Commanders,10,SOLD,rocknroller888
+#10,6,SOLD,rocknroller888
+Houston Texans,6,SOLD,lssp2303
+#12,7,SOLD,kyle_alex00
+San Francisco 49ers,9,SOLD,rocknroller888
+Dallas Cowboys,6,SOLD,rocknroller888
+Cleveland Browns,7,SOLD,lssp2303
+Chicago Bears,6,SOLD,rocknroller888
+Las Vegas Raiders,10,SOLD,lssp2303
+Cincinnati Bengals,6,SOLD,lssp2303
+New England Patriots,1,SOLD,rocknroller888
+Indianapolis Colts,6,SOLD,kyle_alex00
+Los Angeles Rams,9,SOLD,kyle_alex00
+Seattle Seahawks,1,SOLD,rocknroller888
+Tampa Bay Buccaneers,5,SOLD,rocknroller888
+Philadelphia Eagles,6,SOLD,jecec
+Green Bay Packers,5,SOLD,rocknroller888
+#26,5,SOLD,rocknroller888
+Baltimore Ravens,5,SOLD,rocknroller888
+Carolina Panthers,6,SOLD,lssp2303
+Minnesota Vikings,5,SOLD,rocknroller888
+New York Jets,6,SOLD,rocknroller888
+Miami Dolphins,7,SOLD,lssp2303
+Atlanta Falcons,6,SOLD,antfre
+Tennessee Titans,7,SOLD,antfre
+Arizona Cardinals,6,SOLD,antfre
+Buffalo Bills,10,SOLD,antfre

@@ -1,0 +1,45 @@
+spot,price,state,buyer
+#1,0,SOLD,y_top
+#2,150,SOLD,y_top
+Minnesota Vikings,185,SOLD,y_top
+Los Angeles Rams,195,SOLD,y_top
+NIL,165,SOLD,y_top
+Pittsburgh Steelers,170,SOLD,y_top
+#7,55,SOLD,el_mon
+New England Patriots,75,SOLD,el_mon
+#9,145,SOLD,jeffreyjohn2323
+San Francisco 49ers,172,SOLD,jeffreyjohn2323
+#11,145,SOLD,zainshe40714
+Washington Commanders,141,SOLD,jaf_sports
+Cleveland Browns,156,SOLD,jeffreyjohn2323
+#14,142,SOLD,bear21kjl
+#15,190,SOLD,y_top
+Buffalo Bills,180,SOLD,jeffreyjohn2323
+Dallas Cowboys,191,SOLD,bear21kjl
+#18,210,SOLD,bear21kjl
+Carolina Panthers,200,SOLD,bountyhouse
+#20,225,SOLD,bountyhouse
+#21,200,SOLD,jeffreyjohn2323
+Los Angeles Chargers,200,SOLD,zainshe40714
+#23,190,SOLD,jeffreyjohn2323
+Denver Broncos,181,SOLD,jeffreyjohn2323
+Kaboom,181,SOLD,bear21kjl
+Cincinnati Bengals,160,SOLD,mikebww13
+Indianapolis Colts,137,SOLD,bear21kjl
+Houston Texans,155,SOLD,jeffreyjohn2323
+Atlanta Falcons,147,SOLD,the_b_smitty
+#30,155,SOLD,jeffreyjohn2323
+Green Bay Packers,156,SOLD,bear21kjl
+Las Vegas Raiders,134,SOLD,bear21kjl
+New York Giants,139,SOLD,the_b_smitty
+Baltimore Ravens,113,SOLD,y_top
+Philadelphia Eagles,111,SOLD,marbrent
+Detroit Lions,126,SOLD,marbrent
+Kansas City Chiefs,154,SOLD,marbrent
+Seattle Seahawks,94,SOLD,marbrent
+#39,109,SOLD,marbrent
+Chicago Bears,111,SOLD,jeffreyjohn2323
+"New York Jets, Tampa Bay Buccaneers",48,SOLD,marbrent
+"Arizona Cardinals, Miami Dolphins",17,SOLD,marbrent
+Tennessee Titans,53,SOLD,marbrent
+"Jacksonville Jaguars, New Orleans Saints",67,SOLD,marbrent
