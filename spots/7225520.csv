@@ -1,33 +1,33 @@
 spot,price,state,buyer
-#1,75,SOLD,ms_weber
-#2,75,SOLD,eastonthecardseller
-#3,75,SOLD,15vanjos
-#4,65,SOLD,yumz
-#5,75,SOLD,lydsch
-#6,75,SOLD,karlyn832
-#8,70,SOLD,xevial
-#9,70,SOLD,squallie
-#10,70,SOLD,jasonberken
-#11,65,SOLD,gramboni54
-#12,65,SOLD,tannersmi80586
-#13,75,SOLD,xevial
-#14,75,OPEN,
-#15,75,OPEN,
-#16,75,OPEN,
-#17,75,SOLD,hank228
-#18,75,SOLD,jasonberken
-#19,75,OPEN,
-#20,75,OPEN,
-#21,75,SOLD,ms_weber
-#22,75,SOLD,karlyn832
-#25,50,SOLD,karlyn832
-#26,75,OPEN,
-#27,75,OPEN,
-#28,75,OPEN,
-#29,75,OPEN,
-#30,75,OPEN,
-#31,75,SOLD,gramboni54
-#32,75,SOLD,douglas_07
-#7,75,SOLD,sullsmky
-#23,75,SOLD,yumz
-#24,75,SOLD,wolocw
+Denver Broncos,75,SOLD,ms_weber
+Detroit Lions,75,SOLD,eastonthecardseller
+New Orleans Saints,75,SOLD,15vanjos
+New England Patriots,65,SOLD,yumz
+Atlanta Falcons,75,SOLD,lydsch
+Tampa Bay Buccaneers,75,SOLD,karlyn832
+Washington Commanders,75,SOLD,sullsmky
+Dallas Cowboys,70,SOLD,xevial
+Miami Dolphins,70,SOLD,squallie
+Pittsburgh Steelers,70,SOLD,jasonberken
+Las Vegas Raiders,65,SOLD,gramboni54
+Chicago Bears,65,SOLD,tannersmi80586
+Minnesota Vikings,75,SOLD,xevial
+Los Angeles Chargers,75,SOLD,alnurse22
+Carolina Panthers,75,SOLD,jasonberken
+Houston Texans,75,SOLD,benjoz21
+Philadelphia Eagles,75,SOLD,hank228
+Cleveland Browns,75,SOLD,jasonberken
+Jacksonville Jaguars,75,SOLD,gramboni54
+Green Bay Packers,75,SOLD,15vanjos
+Seattle Seahawks,75,SOLD,ms_weber
+Kansas City Chiefs,75,SOLD,karlyn832
+Baltimore Ravens,75,SOLD,yumz
+Arizona Cardinals,75,SOLD,wolocw
+Los Angeles Rams,50,SOLD,karlyn832
+Tennessee Titans,70,SOLD,hank228
+New York Giants,65,SOLD,benjoz21
+Buffalo Bills,75,SOLD,jasonberken
+New York Jets,75,SOLD,gramboni54
+San Francisco 49ers,75,SOLD,gramboni54
+Indianapolis Colts,75,SOLD,gramboni54
+Cincinnati Bengals,75,SOLD,douglas_07

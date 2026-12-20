@@ -1,72 +1,52 @@
 spot,price,state,buyer
-Akron,6,OPEN,
+Akron,1,SOLD,gracar47460
 Alabama,10.4,SOLD,va_wildman
-Arizona,8,OPEN,
 "Arizona State, Wisconsin, Wyoming",20,SOLD,paulie716
-Arkansas,8,OPEN,
-Auburn,7,OPEN,
-Baylor,6,OPEN,
-Boise State,6,OPEN,
-Boston College,6,OPEN,
-BYU,26,OPEN,
-California,15,OPEN,
-Cincinnati,6,OPEN,
-Clemson,9,OPEN,
-Colorado,7,OPEN,
-Delaware,6,OPEN,
-Duke,6,OPEN,
+Arkansas,4,SOLD,robroach33
+Boise State,2,SOLD,willybumbumtha3rd
+Boston College,0,SOLD,gracar47460
+BYU,20,SOLD,dw2835
+Cincinnati,2,SOLD,brianlane35
+Colorado,2,SOLD,chtinaz74
+Delaware,2,SOLD,brianlane35
+Duke,2,SOLD,jake1992champions
 Florida,9,SOLD,dreadsmokesweed
-Florida State,8,OPEN,
-Fresno State,6,OPEN,
+Fresno State,2,SOLD,jamcous1986
 Georgia,11.2,SOLD,va_wildman
-Houston,7,OPEN,
-Illinois,6,OPEN,
+Houston,3,SOLD,chtinaz74
+Illinois,1,SOLD,jake1992champions
 Iowa,6.4,SOLD,scottyd830
-Iowa State,7,OPEN,
-Kansas,8,OPEN,
-Kansas State,7,OPEN,
-Kentucky,9,OPEN,
-Louisville,7,OPEN,
-LSU,13,OPEN,
-Maryland,7,OPEN,
-Michigan,19,OPEN,
-Michigan State,8,OPEN,
-Minnesota,6,OPEN,
-Mississippi State,18,OPEN,
-Missouri,7,OPEN,
-NC State,6,OPEN,
-New Mexico,6,OPEN,
-Northwestern,6,OPEN,
+Louisville,3,SOLD,gracar47460
+Maryland,3,SOLD,chtinaz74
+Michigan State,4,SOLD,chrismcg35300
+Minnesota,2,SOLD,gracar47460
+Mississippi State,14,SOLD,jaxsondartisgoat
+NC State,2,SOLD,lostluck
+New Mexico,2,SOLD,brianlane35
+Northwestern,3,SOLD,lifeofcorp100
 "Notre Dame in all 3 breaks, Wake in Wed and Mon, Louisiana ULL, Western Kentucky, and Nebraska in all 3 breaks",145,SOLD,dw2835
 Ohio State,18,SOLD,dreadsmokesweed
-Oklahoma,10,OPEN,
 "Oklahoma State, Miami, Texas",85,SOLD,dreadsmokesweed
-Ole Miss,11,OPEN,
-Oregon,15,OPEN,
-Penn State,8,OPEN,
-Purdue,7,OPEN,
-Rutgers,12,OPEN,
-San Diego State,6,OPEN,
-SMU,6,OPEN,
-South Carolina,15,OPEN,
-Stanford,6,OPEN,
-Syracuse,6,OPEN,
-TCU,7,OPEN,
-Tennessee,12,OPEN,
-Texas A&M,17,OPEN,
-Texas State,7,OPEN,
-Texas Tech,9,OPEN,
-Tulsa,6,OPEN,
-UCF,6,OPEN,
-UCLA,6,OPEN,
-UConn,6,OPEN,
-UNC,6,OPEN,
-UNLV,6,OPEN,
-USC,15,OPEN,
-Vanderbilt,11,OPEN,
-Virginia,6,OPEN,
-Washington,17,OPEN,
-West Virginia,6,OPEN,
-Western Michigan,6,OPEN,
-WSU,6,OPEN,
+Ole Miss,9,SOLD,dreadsmokesweed
+Oregon,12.5,SOLD,va_wildman
+Penn State,3.5,SOLD,paulie716
+Purdue,4,SOLD,robroach33
+San Diego State,2,SOLD,brianlane35
+SMU,2,SOLD,va_wildman
+South Carolina,15,SOLD,racecarsncards
+Texas A&M,14,SOLD,robroach33
+Texas State,2,SOLD,gracar47460
+Tulsa,1,SOLD,gracar47460
+UCF,6,SOLD,gracar47460
+UConn,2,SOLD,gracar47460
+UNLV,3,SOLD,bdties37
+West Virginia,3,SOLD,chtinaz74
+Western Michigan,2,SOLD,lostluck
 High School Spot,18,SOLD,dreadsmokesweed
+"Arizona, florida st, vandy, rutgers",30,SOLD,chrismcg35300
+"Auburn, Baylor, Clemson",18,SOLD,irishfan1122
+"California, Kentucky, Oklahoma",28,SOLD,irishfan1122
+"Iowa State, Missouri",9,SOLD,va_wildman
+"Kansas, Kansas St",12,SOLD,robroach33
+"LSU, syracuse, stanford, ucla, unc, usc, wsu, virginia, texas tech, tcu",57,SOLD,dw2835
+"Tennessee, Michigan, Washington",33,SOLD,dw2835

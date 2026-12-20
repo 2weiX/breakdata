@@ -1,34 +1,63 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+Buffalo Bills,785,SOLD,alexcrna
+Chicago Bears,155,SOLD,alexcrna
+Dallas Cowboys,1380,SOLD,jaypro1269
+Kansas City Chiefs,560,SOLD,alexcrna
+Los Angeles Chargers,251,SOLD,derdel78099
+New England Patriots,300,SOLD,alexcrna
+New York Giants,321,SOLD,cmn421
+#1,1201,SOLD,revanhermiz
+#2,2051,SOLD,gmilesbackup
+Goat 1,660,SOLD,marcusbir75048
+#4,2010,SOLD,marcusbir75048
+#5,1790,SOLD,petercro32
+#7,631,SOLD,revanhermiz
+#8,1551,SOLD,gmilesbackup
+#9,1551,SOLD,gmilesbackup
+#10,835,SOLD,revanhermiz
+#11,1301,SOLD,revanhermiz
+#12,1346,SOLD,gmilesbackup
+#13,1091,SOLD,todoubledcards
+Goat 3,1301,SOLD,revanhermiz
+#15,1301,SOLD,revanhermiz
+Goat 8,1351,SOLD,todoubledcards
+#17,1360,SOLD,revanhermiz
+#18,340,SOLD,jaypro1269
+Goat 10,330,SOLD,jaypro1269
+Goat 5,1370,SOLD,jaypro1269
+Goat 9,1440,SOLD,jaypro1269
+#23,1330,SOLD,jaypro1269
+Goat 6,1350,SOLD,jaypro1269
+#25,1380,SOLD,jaypro1269
+#26,330,SOLD,jaypro1269
+#27,1300,SOLD,gmilesbackup
+#28,540,SOLD,organichotsauce
+#29,1160,SOLD,gmilesbackup
+Goat 4,420,SOLD,jkirish1
+#31,910,SOLD,organichotsauce
+#32,0,SOLD,bellaharper471
+#34,1060,SOLD,jaypro1269
+#36,830,SOLD,jaypro1269
+#37,106,SOLD,alexcrna
+#38,770,SOLD,gmilesbackup
+#39,795,SOLD,jaypro1269
+#40,0,SOLD,derdel78099
+#41,221,SOLD,derdel78099
+#44,250,SOLD,derdel78099
+#45,250,SOLD,derdel78099
+#46,225,SOLD,alexcrna
+#47,215,SOLD,alexcrna
+#48,190,SOLD,alexcrna
+#49,155,SOLD,alexcrna
+#50,155,SOLD,raylikescards394
+#51,175,SOLD,raylikescards394
+#52,175,SOLD,sm3232
+#53,145,SOLD,jamesdean217
+#54,145,SOLD,raylikescards394
+#55,150,SOLD,alexcrna
+#56,195,SOLD,organichotsauce
+#57,121,SOLD,organichotsauce
+#58,166,SOLD,raylikescards394
+#59,185,SOLD,sm3232
+#60,220,SOLD,alexcrna
+#62,94,SOLD,sm3232

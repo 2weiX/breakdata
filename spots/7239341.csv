@@ -1,27 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,48,OPEN,
 Atlanta Falcons,25.6,SOLD,steph1918
 Baltimore Ravens,45,OPEN,
 Buffalo Bills,48,OPEN,
 Carolina Panthers,28,SOLD,coleuswizard
 Chicago Bears,34,SOLD,jawsh18
 Cincinnati Bengals,48,OPEN,
-Cleveland Browns,45,OPEN,
-Dallas Cowboys,48,OPEN,
+Cleveland Browns,31.5,SOLD,clekardzkyle
+Dallas Cowboys,30,SOLD,fatcowcards
 Denver Broncos,36,SOLD,fatcowcards
-Detroit Lions,42,OPEN,
 Green Bay Packers,45,OPEN,
 Houston Texans,35,OPEN,
 Indianapolis Colts,42,OPEN,
 Jacksonville Jaguars,45,OPEN,
 Kansas City Chiefs,52,SOLD,smitman74
-Las Vegas Raiders,85,OPEN,
 Los Angeles Chargers,38,OPEN,
 Los Angeles Rams,52,OPEN,
 Miami Dolphins,38,OPEN,
 Minnesota Vikings,42,OPEN,
 New England Patriots,39,SOLD,ameratraders
-New Orleans Saints,45,OPEN,
 New York Giants,48,OPEN,
 New York Jets,38,OPEN,
 Philadelphia Eagles,38,OPEN,
@@ -30,6 +26,6 @@ San Francisco 49ers,48,SOLD,jawsh18
 Seattle Seahawks,42,OPEN,
 Tampa Bay Buccaneers,38,SOLD,ameratraders
 Tennessee Titans,48,OPEN,
-Washington Commanders,38,OPEN,
-NIL Spot #1(Donruss Hobby) All College Teams,150,OPEN,
-NIL Spot #2 (Absolute Hobby) All College Teams,150,OPEN,
+NIL Spot #1(Donruss Hobby) All College Teams,150,SOLD,steph1918
+Detroit Lions & Saints,67,SOLD,billgate333
+NIL Spot #2 (Absolute Hobby) All College Teams & Raiders,210,SOLD,mitch_patta_tat

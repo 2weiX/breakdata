@@ -1,0 +1,28 @@
+spot,price,state,buyer
+Atlanta Falcons/Georgia/Georgia Tech,40,SOLD,yooperslabs
+Baltimore Ravens/Maryland/Delaware/Virginia,35,OPEN,
+Carolina Panthers/North Carolina/NC State/Charlotte/WF,40,OPEN,
+Chicago Bears/Illinois/Notre Dame/Northwestern ,45,SOLD,yooperslabs
+Cincinnati Bengals/Cincy/Kentucky/Louisville,45,OPEN,
+Cleveland Browns/Ohio State/Western Michigan,45,SOLD,yooperslabs
+Denver Broncos/Colorado/Colorado State/Wyoming/Utah,45,SOLD,yooperslabs
+Detroit Lions/MIchigan/Michigan State/Auburn,40,OPEN,
+Green Bay Packers/Wisconsin/Nebraska/Sanford,40,SOLD,yooperslabs
+Houston Texans/Houston/Texas A&M/Texas State/High School,40,OPEN,
+Indianapolis Colts/Indiana/Purdue/Arkansas,45,SOLD,yooperslabs
+Jacksonville Jaguars/Florida/Florida State/UCF,45,OPEN,
+Kansas City Chiefs/Kansas/Kansas State/MIssouri,45,OPEN,
+Las Vegas Raiders/UNLV/Boise State/BYU,45,SOLD,yooperslabs
+Los Angeles Chargers/UCLA/San Diego State/Fresno State,40,OPEN,
+Los Angeles Rams/USC/Tulsa/Western Kentucky,45,SOLD,yooperslabs
+Miami Dolphins/Miami/FAU/Snowman,45,SOLD,yooperslabs
+Minnesota Vikings/Iowa/Iowa State/Minnesota,35,SOLD,deahls_and_steals
+New Orleans Saints/LSU/Louisiana/Southern Miss,40,SOLD,woodyripz
+New York Giants/Rutgers/Duke/Oklahoma State,45,SOLD,yooperslabs
+New York Jets/WVU/Marshall/Santa Claus,35,OPEN,
+Philadelphia Eagles/Penn State/VA Tech,35,OPEN,
+San Francisco 49ers/Cal/Stanford/Oklahoma,45,SOLD,yooperslabs
+Seattle Seahawks/Washington/Washington State/Oregon/Montana State,40,SOLD,yooperslabs
+Tampa Bay Buccaneers/Clemson/South Carolina,45,OPEN,
+Tennessee Titans/Tennessee/Vandy/Ole Miss,45,OPEN,
+Washington Commanders/Baylor/Texas Tech,35,SOLD,yooperslabs

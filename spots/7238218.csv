@@ -1,33 +1,23 @@
 spot,price,state,buyer
-#1,15,OPEN,
-#2,15,OPEN,
-#3,15,OPEN,
-#4,15,SOLD,jaketay71043
-#5,15,OPEN,
-#6,15,OPEN,
-#7,15,OPEN,
-#8,15,SOLD,krausshaussofcards
-#9,15,SOLD,magilla9
-#10,15,OPEN,
-#11,15,OPEN,
-#12,15,SOLD,r3con3d
-#13,15,OPEN,
-#14,15,OPEN,
-#15,15,OPEN,
-#16,15,SOLD,krabbykoiripz
-#17,15,OPEN,
-#18,15,OPEN,
-#19,15,SOLD,krausshaussofcards
-#20,15,SOLD,jaketay71043
-#21,15,SOLD,r3con3d
-#22,15,OPEN,
-#23,15,OPEN,
-#24,15,SOLD,jaketay71043
-#25,15,OPEN,
-#26,15,OPEN,
-#27,15,OPEN,
-#28,15,OPEN,
-#29,15,SOLD,r3con3d
-#30,15,OPEN,
-#31,15,OPEN,
-#32,15,SOLD,allstardynasty
+Carolina Panthers,15,SOLD,60543john
+Houston Texans,15,SOLD,60543john
+Baltimore Ravens,15,SOLD,bigdaddyyyjohn
+Jacksonville Jaguars,15,SOLD,jaketay71043
+New England Patriots,15,SOLD,60543john
+Detroit Lions,15,SOLD,krausshaussofcards
+Los Angeles Chargers,15,SOLD,krausshaussofcards
+Green Bay Packers,15,SOLD,magilla9
+Tampa Bay Buccaneers,15,SOLD,60543john
+Atlanta Falcons,15,SOLD,r3con3d
+Las Vegas Raiders,15,SOLD,krausshaussofcards
+New York Giants,9,SOLD,krabbykoiripz
+Arizona Cardinals,9,SOLD,krabbykoiripz
+"Buffalo Bills, Miami Dolphins",15,SOLD,krabbykoiripz
+Cincinnati Bengals,9,SOLD,krausshaussofcards
+"Chicago Bears, New York Jets",9,SOLD,krausshaussofcards
+Cleveland Browns,15,SOLD,krausshaussofcards
+"Kansas City Chiefs, San Francisco 49ers",15,SOLD,jaketay71043
+Los Angeles Rams,15,SOLD,r3con3d
+Denver Broncos,15,SOLD,jaketay71043
+Washington Commanders,15,SOLD,r3con3d
+New Orleans Saints,15,SOLD,allstardynasty

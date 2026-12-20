@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Washington Huskies,30,OPEN,
 Arizona State Sun Devils,15,OPEN,
-Alabama Crimson Tide,40,OPEN,
+Alabama Crimson Tide,32,SOLD,breakingglad7
 Kansas Jayhawks,20,OPEN,
 Oklahoma Soonser,40,OPEN,
 Kansas State Wildcats,20,OPEN,
@@ -24,7 +24,7 @@ South Carolina Gamecocks,15,SOLD,jbm33
 Clemson Tigers,25,OPEN,
 Ole Miss Rebels,40,OPEN,
 Rutgers Scarlet Knights,18,OPEN,
-Texas A&M,18,OPEN,
+Texas A&M,14.4,SOLD,madcap158
 USC Trojans,40,OPEN,
 UCF Knights,20,OPEN,
 Wake Forest,50,OPEN,
@@ -39,4 +39,4 @@ Florida Gators,28,SOLD,madcap158
 Pittsburgh Panthers,16,SOLD,armyvet_11b
 REST OF NIL + HIGH SCHOOL,60,OPEN,
 Iowa Hawkeyes,21,SOLD,doctor_cards
-"LSU Tigers, Michigan Wolverines, and Texas Tech",105,OPEN,
+"LSU Tigers, Michigan Wolverines, and Texas Tech",105,SOLD,highsteaks

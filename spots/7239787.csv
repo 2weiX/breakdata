@@ -1,35 +1,35 @@
 spot,price,state,buyer
 Arizona Cardinals,12,OPEN,
 Atlanta Falcons,8,OPEN,
-Baltimore Ravens,8,OPEN,
-Buffalo Bills,9,OPEN,
+Baltimore Ravens,6.4,SOLD,principalbreaks
+Buffalo Bills,8,SOLD,toontowncardshop
 Carolina Panthers,8,OPEN,
-Chicago Bears,10,OPEN,
+Chicago Bears,8,SOLD,principalbreaks
 Cincinnati Bengals,9,OPEN,
 Cleveland Browns,6.8,SOLD,blashcardz
 Dallas Cowboys,6,SOLD,th3beard
-Denver Broncos,8,OPEN,
+Denver Broncos,6.4,SOLD,principalbreaks
 Detroit Lions,6.4,SOLD,tdub1991
-Green Bay Packers,8,OPEN,
+Green Bay Packers,8,SOLD,scrouch666
 Houston Texans,5.6,SOLD,sreagan
 Indianapolis Colts,8,SOLD,eloe1975
 Jacksonville Jaguars,8,OPEN,
 Kansas City Chiefs,14,OPEN,
 Las Vegas Raiders,18,OPEN,
 Los Angeles Chargers,6,OPEN,
-Los Angeles Rams,7,OPEN,
+Los Angeles Rams,5,SOLD,flipj90
 Miami Dolphins,7,OPEN,
-Minnesota Vikings,7,OPEN,
+Minnesota Vikings,7,SOLD,miljosh30218
 New England Patriots,9.6,SOLD,nopantslachance
 New Orleans Saints,10,OPEN,
 New York Giants,9,SOLD,flipj90
-New York Jets,8,OPEN,
-Philadelphia Eagles,8,OPEN,
+New York Jets,9,OPEN,
+Philadelphia Eagles,6,SOLD,justinmor32467
 Pittsburgh Steelers,8,OPEN,
-San Francisco 49ers,10,OPEN,
+San Francisco 49ers,10,SOLD,jgoyette82
 Seattle Seahawks,6,OPEN,
 Tampa Bay Buccaneers,9,OPEN,
-Tennessee Titans,15,OPEN,
+Tennessee Titans,12,SOLD,dtruitt
 Washington Commanders,6,OPEN,
 Notre Dame,12,OPEN,
 Oklahoma Sooners,5,OPEN,
@@ -44,7 +44,7 @@ BIG 10,12,OPEN,
 PAC 12,9,OPEN,
 ACC,9,OPEN,
 BIG 12,7,SOLD,th3beard
-Alabama Crimson Tide,6,OPEN,
-ALL Remaining NIL MAC Sun Belt Mountain West AAC CUSA,9,OPEN,
+Alabama Crimson Tide,4.8,SOLD,dtruitt
+ALL Remaining NIL MAC Sun Belt Mountain West AAC CUSA,7.2,SOLD,dtruitt
 Oklahoma State Cowboys,6,OPEN,
 Snowman/ Santa Downtown Uptown,8,OPEN,

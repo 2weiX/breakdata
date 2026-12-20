@@ -1,19 +1,19 @@
 spot,price,state,buyer
-#1,25,SOLD,masonnich03
 #2,30,OPEN,
-#3,30,OPEN,
-#5,30,OPEN,
 #6,30,OPEN,
 #8,30,OPEN,
 #9,30,OPEN,
 #10,30,OPEN,
 #11,30,OPEN,
 #12,30,OPEN,
-#13,30,OPEN,
 #14,30,OPEN,
 #15,30,OPEN,
 #16,30,OPEN,
 #18,30,OPEN,
-#4,30,SOLD,dgn_tat2gary
-#19,30,SOLD,ddavis41
-#7,30,SOLD,masonnich03
+MASCOT,25,SOLD,masonnich03
+OKLAHOMA STATE,3,SOLD,masonnich03
+MIAMI,30,SOLD,dgn_tat2gary
+STADIUMS,30,SOLD,masonnich03
+MICHIGAN,30,SOLD,masonnich03
+R OTHERS,1,SOLD,masonnich03
+K+L+Y OTHERS,30,SOLD,ddavis41

@@ -1,38 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-ACC,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-SEC,,OPEN,
-ALL OTHER NIL,,OPEN,
+Arizona Cardinals,10,SOLD,biglexman
+Atlanta Falcons,3,SOLD,biglexman
+Baltimore Ravens,5,SOLD,kiserdontmiss
+Buffalo Bills,11,SOLD,biglexman
+Carolina Panthers,12,SOLD,biglexman
+Chicago Bears,10,SOLD,applesportscards
+Cincinnati Bengals,11,SOLD,cqtarter
+Cleveland Browns,11,SOLD,dkfish1
+Dallas Cowboys,10,SOLD,cqtarter
+Denver Broncos,12,SOLD,biglexman
+Detroit Lions,11,SOLD,biglexman
+Green Bay Packers,4,SOLD,cardrips99
+Houston Texans,4,SOLD,cardrips99
+Indianapolis Colts,17,SOLD,applesportscards
+Jacksonville Jaguars,13,SOLD,cqtarter
+Kansas City Chiefs,10,SOLD,biglexman
+Las Vegas Raiders,9,SOLD,biglexman
+Los Angeles Chargers,15,SOLD,applesportscards
+Los Angeles Rams,1,SOLD,biglexman
+Miami Dolphins,13,SOLD,biglexman
+Minnesota Vikings,15,SOLD,clayjos
+New England Patriots,5,SOLD,cardrips99
+New Orleans Saints,13,SOLD,clayjos
+New York Giants,9,SOLD,biglexman
+New York Jets,9,SOLD,cardrips99
+Philadelphia Eagles,6,SOLD,cardrips99
+Pittsburgh Steelers,5,SOLD,biglexman
+San Francisco 49ers,8,SOLD,biglexman
+Seattle Seahawks,10,SOLD,biglexman
+Tampa Bay Buccaneers,13,SOLD,cardrips99
+Tennessee Titans,10,SOLD,cqtarter
+Washington Commanders,9,SOLD,cardrips99
+ACC,11,SOLD,squirrel_dog
+BIG 10,13,SOLD,kiserdontmiss
+BIG 12,13,SOLD,dkfish1
+SEC,10,SOLD,kiserdontmiss
+ALL OTHER NIL,7,SOLD,cqtarter
+#32,11,SOLD,downtownmans

@@ -8,10 +8,10 @@ Carolina Panthers,49,OPEN,
 Chicago Bears,179,OPEN,
 Cincinnati Bengals,99,OPEN,
 Dallas Cowboys,99,OPEN,
-Denver Broncos,75.65,SOLD,gradeacollections
+Denver Broncos,89,OPEN,
 Detroit Lions,79,OPEN,
 Green Bay Packers,49,OPEN,
-Houston Texans,30,SOLD,kdoan24
+Houston Texans,39,OPEN,
 Indianapolis Colts,39,OPEN,
 Jacksonville Jaguars,39,OPEN,
 Kansas City Chiefs,179,OPEN,
@@ -27,3 +27,5 @@ Pittsburgh Steelers,79,OPEN,
 Seattle Seahawks,89,OPEN,
 Tampa Bay Buccaneers,89,OPEN,
 Washington Commanders,79,OPEN,
+#8,89,SOLD,gradeacollections
+#11,39,SOLD,kdoan24

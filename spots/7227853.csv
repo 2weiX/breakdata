@@ -1,33 +1,33 @@
 spot,price,state,buyer
 Arizona Cardinals,38,OPEN,
-Atlanta Falcons,9,OPEN,
-Baltimore Ravens,17,OPEN,
+Atlanta Falcons,4,SOLD,principalbreaks
+Baltimore Ravens,12,SOLD,principalbreaks
 Buffalo Bills,24,SOLD,upstateny87
 Carolina Panthers,11,SOLD,punknc215
 Chicago Bears,12,SOLD,toontowncardshop
 Cincinnati Bengals,17,SOLD,toontowncardshop
-Cleveland Browns,17,OPEN,
+Cleveland Browns,10,SOLD,principalbreaks
 Dallas Cowboys,26,OPEN,
 Denver Broncos,26,OPEN,
 Detroit Lions,12,SOLD,magicstormcards
-Green Bay Packers,13,OPEN,
-Houston Texans,9,OPEN,
+Green Bay Packers,13,SOLD,wilkie40
+Houston Texans,4,SOLD,principalbreaks
 Indianapolis Colts,8,SOLD,jsmittycards
-Jacksonville Jaguars,13,OPEN,
+Jacksonville Jaguars,8,SOLD,toontowncardshop
 Kansas City Chiefs,20,SOLD,bobcat2106
 Las Vegas Raiders,55,OPEN,
-Los Angeles Chargers,13,OPEN,
+Los Angeles Chargers,13,SOLD,banks61
 Los Angeles Rams,34,OPEN,
-Miami Dolphins,11,OPEN,
-Minnesota Vikings,11,OPEN,
-New England Patriots,24,OPEN,
+Miami Dolphins,5,SOLD,principalbreaks
+Minnesota Vikings,7,SOLD,toontowncardshop
+New England Patriots,15,SOLD,principalbreaks
 New Orleans Saints,20,OPEN,
-New York Giants,26,OPEN,
+New York Giants,15,SOLD,principalbreaks
 New York Jets,17,SOLD,jsmittycards
 Philadelphia Eagles,20,OPEN,
 Pittsburgh Steelers,10,SOLD,jsmittycards
 San Francisco 49ers,13,SOLD,magicstormcards
 Seattle Seahawks,24,OPEN,
-Tampa Bay Buccaneers,17,OPEN,
-Tennessee Titans,26,OPEN,
-Washington Commanders,17,OPEN,
+Tampa Bay Buccaneers,17,SOLD,banks61
+Tennessee Titans,20,SOLD,principalbreaks
+Washington Commanders,9,SOLD,principalbreaks

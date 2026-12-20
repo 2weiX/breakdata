@@ -1,9 +1,9 @@
 spot,price,state,buyer
-#1,52,SOLD,phillyfreak93
-#2,52,SOLD,phillyfreak93
-#3,52,SOLD,heavy131711
-#4,52,OPEN,
-#5,52,OPEN,
-#6,52,OPEN,
-#7,52,SOLD,heavy131711
-#8,52,OPEN,
+NFC East,52,SOLD,phillyfreak93
+NFC North,52,SOLD,phillyfreak93
+AFC South,52,SOLD,heavy131711
+AFC North,50,SOLD,phillyfreak93
+NFC West,50,SOLD,phillyfreak93
+NFC South,50,SOLD,phillyfreak93
+AFC East,52,SOLD,heavy131711
+AFC West,50,SOLD,phillyfreak93
