@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Arizona Cardinals,21,SOLD,tampa_greg
 Atlanta Falcons,15,OPEN,
-Baltimore Ravens,17,OPEN,
+Baltimore Ravens,15,SOLD,ms_35
 Buffalo Bills,21,OPEN,
 Carolina Panthers,15,OPEN,
 Chicago Bears,24,SOLD,cardozo_cards
@@ -16,18 +16,18 @@ Indianapolis Colts,14,OPEN,
 Jacksonville Jaguars,13,SOLD,florianper05379
 Kansas City Chiefs,24,SOLD,pohli81
 Las Vegas Raiders,34,SOLD,tampa_greg
-Los Angeles Chargers,14,OPEN,
+Los Angeles Chargers,14,SOLD,tampa_greg
 Los Angeles Rams,26,SOLD,tampa_greg
 Miami Dolphins,13,OPEN,
 Minnesota Vikings,13,OPEN,
 New England Patriots,19,OPEN,
 New Orleans Saints,17,OPEN,
 New York Giants,19,SOLD,js5cards
-New York Jets,17,OPEN,
-Philadelphia Eagles,18,OPEN,
+New York Jets,15,SOLD,andy_rip_it
+Philadelphia Eagles,16,SOLD,andy_rip_it
 Pittsburgh Steelers,17,SOLD,dehac23
 San Francisco 49ers,22,SOLD,tampa_greg
 Seattle Seahawks,16,SOLD,tampa_greg
-Tampa Bay Buccaneers,17,OPEN,
+Tampa Bay Buccaneers,17,SOLD,juulian1506
 Tennessee Titans,19,OPEN,
 Washington Commanders,17,OPEN,

@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,57,SOLD,scw2step
+Atlanta Falcons,150,SOLD,tireman928
+Baltimore Ravens,110,SOLD,mnsportsguys23
+Buffalo Bills,96,SOLD,mnsportsguys23
+Carolina Panthers,53,SOLD,gianlucatruff
+Chicago Bears,88,SOLD,kmurph2708
+Cincinnati Bengals,119,SOLD,kmurph2708
+Cleveland Browns,64,SOLD,wes_714
+Dallas Cowboys,70,SOLD,kmurph2708
+Denver Broncos,140,SOLD,kmurph2708
+Detroit Lions,72,SOLD,kmurph2708
+Green Bay Packers,73,SOLD,wes_714
+Houston Texans,83,SOLD,kmurph2708
+Indianapolis Colts,56,SOLD,wes_714
+Jacksonville Jaguars,120,SOLD,mnsportsguys23
+Kansas City Chiefs,145,SOLD,mnsportsguys23
+Las Vegas Raiders,88,SOLD,mnsportsguys23
+Los Angeles Chargers,122.5,SOLD,mnsportsguys23
+Los Angeles Rams,151.9,SOLD,mnsportsguys23
+Miami Dolphins,118,SOLD,mnsportsguys23
+Minnesota Vikings,145,SOLD,mnsportsguys23
+New England Patriots,107,SOLD,tireman928
+New Orleans Saints,37,SOLD,scw2step
+New York Giants,98,SOLD,mnsportsguys23
+New York Jets,69,SOLD,kmurph2708
+Philadelphia Eagles,136,SOLD,mnsportsguys23
+Pittsburgh Steelers,108,SOLD,mnsportsguys23
+San Francisco 49ers,82,SOLD,tireman928
+Seattle Seahawks,106,SOLD,mnsportsguys23
+Tampa Bay Buccaneers,91,SOLD,mnsportsguys23
+Tennessee Titans,105,SOLD,tennesseetommy
+Washington Commanders,88,SOLD,tireman928
+#16,135,SOLD,tireman928

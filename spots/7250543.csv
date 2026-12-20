@@ -1,0 +1,20 @@
+spot,price,state,buyer
+Arizona Cardinals,2,SOLD,jdelibero
+New Orleans Saints,4,SOLD,jdelibero
+San Francisco 49ers,6,SOLD,jdelibero
+Las Vegas Raiders,8,SOLD,lucidlizard
+Green Bay Packers,4,SOLD,lucidlizard
+Tampa Bay Buccaneers,4,SOLD,lucidlizard
+Jacksonville Jaguars,4,SOLD,lucidlizard
+Chicago Bears,4,SOLD,jdelibero
+Los Angeles Rams,3,SOLD,lucidlizard
+"Kansas City Chiefs, New York Jets",6,SOLD,jdelibero
+"Buffalo Bills, Denver Broncos, Minnesota Vikings",11,SOLD,da_rock85
+"Cleveland Browns, New England Patriots",6,SOLD,da_rock85
+"Detroit Lions, Philadelphia Eagles",4,SOLD,da_rock85
+"Pittsburgh Steelers, Tennessee Titans",4,SOLD,da_rock85
+Carolina Panthers,3,SOLD,da_rock85
+Washington Commanders,3,SOLD,da_rock85
+"Houston Texans, New York Giants",6,SOLD,da_rock85
+"Cincinnati Bengals, Seattle Seahawks",7,SOLD,da_rock85
+#19,1,OPEN,

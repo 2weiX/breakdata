@@ -1,37 +1,13 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Michigan,10,SOLD,cj5113
+Ole Miss,10,SOLD,cj5113
+Florida,9,SOLD,pgarza0910
+USC,10,SOLD,generationalheat
+Oklahoma,8,SOLD,cj5113
+LSU,10,SOLD,generationalheat
+Clemson / NC State / Wake Forest / Charlotte,9,SOLD,generationalheat
+Penn State / Rutgers / Maryland / Delaware,11,SOLD,cj5113
+Nebraska / Iowa / Iowa State / Minnesota,10,SOLD,generationalheat
+Arizona State / Arizona / Houston / Texas State,9,SOLD,generationalheat
+Texas Tech / TCU / SMU / Tulsa,10,SOLD,generationalheat
+Pittsburgh / West Virginia / Syracuse / UConn,4,SOLD,generationalheat

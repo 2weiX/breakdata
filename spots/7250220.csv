@@ -1,0 +1,43 @@
+spot,price,state,buyer
+"Alabama, Akron, Appalachian St",49,OPEN,
+"Arizona State, Colorado",39,OPEN,
+"Arkansas, Navy",20,SOLD,death23
+"Baylor, Virginia Tech",44,OPEN,
+"Boston College, Boise State",37,OPEN,
+"California, Cincinnati",57,OPEN,
+"Clemson, Auburn",49,OPEN,
+Florida,89,OPEN,
+"Florida State, Delaware",44,OPEN,
+"Georgia, Wyoming",59,OPEN,
+"Houston, Iowa",19,SOLD,flawlesswallace
+"Indiana, Georgia Tech",49,OPEN,
+"Kansas, Louisiana",35,OPEN,
+"Kansas State, Minnesota",35,OPEN,
+"Louisville, Charlotte",39,OPEN,
+Maryland,64,OPEN,
+"Miami, LSU",125,SOLD,ryangil64462
+Michigan,89,OPEN,
+"Nebraska, New Mexico",49,OPEN,
+"Northwestern, North Carolina",49,OPEN,
+Notre Dame ,70,SOLD,nicholasber34651
+Ohio State ,74,OPEN,
+Oklahoma ,79,OPEN,
+Oklahoma State ,99,OPEN,
+"Ole Miss, Penn State",59,OPEN,
+"Oregon, NC State, BYU, Fresno st",100,SOLD,nicholasber34651
+"Pittsburgh, Purdue",49,OPEN,
+"Rutgers, Michigan State",49,OPEN,
+"San Diego State, Missouri",29,OPEN,
+"SMU, Texas State",21,OPEN,
+South Carolina,69,OPEN,
+"Stanford, Syracuse, Southern Mississippi",29,OPEN,
+"TCU, UCLA",39,OPEN,
+Tennessee,42,OPEN,
+Texas,99,OPEN,
+"Texas A&M, Tulsa",79,OPEN,
+"Texas Tech, UNLV",74,OPEN,
+"UCF, Uconn",1,SOLD,sirripsalotbabygotpacks
+USC,89,OPEN,
+"Utah, Vanderbilt",52,OPEN,
+"Wake Forest, West Virginia",20,SOLD,sirripsalotbabygotpacks
+"Washington, Virginia",39,OPEN,

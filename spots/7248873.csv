@@ -1,34 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,25,SOLD,sullymeboy
+Atlanta Falcons,78,SOLD,steamymotorboat
+Baltimore Ravens,84,SOLD,sullymeboy
+Buffalo Bills,56,SOLD,cstoney27
+Carolina Panthers,40,SOLD,mrdeweyyy
+Chicago Bears,40,SOLD,bglenn1522
+Cincinnati Bengals,80,SOLD,bigjohn1204
+Cleveland Browns,176,SOLD,bigjohn1204
+Dallas Cowboys,110,SOLD,buzzy_sports
+Denver Broncos,44,SOLD,cstoney27
+Detroit Lions,85,SOLD,buzzy_sports
+Green Bay Packers,46,SOLD,sullymeboy
+Houston Texans,39,SOLD,cstoney27
+Indianapolis Colts,27,SOLD,weijulia09976
+Jacksonville Jaguars,42,SOLD,sullymeboy
+Kansas City Chiefs,170,SOLD,bigjohn1204
+Las Vegas Raiders,74,SOLD,edlben1
+Los Angeles Chargers,180,SOLD,steamymotorboat
+Los Angeles Rams,110,SOLD,bglenn1522
+Miami Dolphins,26,SOLD,mrdeweyyy
+Minnesota Vikings,86,SOLD,bigjohn1204
+New England Patriots,103,SOLD,sullymeboy
+New Orleans Saints,40,SOLD,weijulia09976
+New York Giants,84,SOLD,buzzy_sports
+New York Jets,40,SOLD,sullymeboy
+Philadelphia Eagles,83,SOLD,steamymotorboat
+Pittsburgh Steelers,73,SOLD,edlben1
+San Francisco 49ers,115,SOLD,bigjohn1204
+Seattle Seahawks,102,SOLD,bglenn1522
+Tampa Bay Buccaneers,23,SOLD,mrdeweyyy
+Tennessee Titans,35,SOLD,buzzy_sports
+Washington Commanders,95,SOLD,mrdeweyyy
+MISC,88,SOLD,buzzy_sports
+T,180,SOLD,bigjohn1204
+T,105,SOLD,buzzy_sports
+T,5,SOLD,bigjohn1204
+T,83,SOLD,steamymotorboat
+T,71,SOLD,steamymotorboat
+T,41,SOLD,bglenn1522
+T,41,SOLD,bglenn1522
+T,72,SOLD,steamymotorboat
+T,45,SOLD,cstoney27
+T,53,SOLD,sullymeboy

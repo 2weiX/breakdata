@@ -1,24 +1,24 @@
 spot,price,state,buyer
-Arizona Cardinals,6,OPEN,
+Arizona Cardinals,5.4,SOLD,aicofsorrow413
 Atlanta Falcons,6,OPEN,
 Baltimore Ravens,6,OPEN,
 Buffalo Bills,7,SOLD,zackmcmufin
-Carolina Panthers,5,OPEN,
-Chicago Bears,8,OPEN,
+Carolina Panthers,5,SOLD,chavezthagreat
+Chicago Bears,8,SOLD,dj_raider
 Cincinnati Bengals,5,OPEN,
 Cleveland Browns,5,OPEN,
 Dallas Cowboys,7,OPEN,
 Denver Broncos,7,OPEN,
 Detroit Lions,6,OPEN,
-Green Bay Packers,6,OPEN,
+Green Bay Packers,6,SOLD,aicofsorrow413
 Houston Texans,3,OPEN,
 Indianapolis Colts,5,OPEN,
 Jacksonville Jaguars,5,OPEN,
-Kansas City Chiefs,6,OPEN,
+Kansas City Chiefs,6,SOLD,mx5gt
 Las Vegas Raiders,6,SOLD,ictraiders
 Los Angeles Chargers,6,OPEN,
 Los Angeles Rams,7,OPEN,
-Miami Dolphins,7,OPEN,
+Miami Dolphins,7,SOLD,armyguyripz
 Minnesota Vikings,6,OPEN,
 New England Patriots,6,SOLD,frankcos5483
 New Orleans Saints,5,OPEN,
@@ -38,12 +38,12 @@ MLB Rays,5,OPEN,
 MLB Blujays,5,OPEN,
 MLB Astros,5,OPEN,
 MLB Angels,5,OPEN,
-MLB A's,6,OPEN,
+MLB A's,6,SOLD,aicofsorrow413
 MLB Marriners,5,OPEN,
 MLB Ranger,5,OPEN,
-MLB White Sox,6,OPEN,
+MLB White Sox,6,SOLD,dj_raider
 MLB Guardians ,5,OPEN,
-MLB Tigers,6,OPEN,
+MLB Tigers,6,SOLD,armyguyripz
 MLB Royals,6,SOLD,ictraiders
 MLB Twins,5,OPEN,
 MLB Braves,6,OPEN,
@@ -53,15 +53,15 @@ MLB Phillies,5,OPEN,
 MLB Nationals ,5,OPEN,
 MLB Diamondbacks,5,OPEN,
 MLB Rockies,5,OPEN,
-MLB Dodgers,6,OPEN,
+MLB Dodgers,6,SOLD,ictraiders
 MLB Padres,5,OPEN,
 MLB Giants,5,OPEN,
 MLB Reds,6,OPEN,
-MLB Cubs,6,OPEN,
+MLB Cubs,6,SOLD,dj_raider
 MLB Brewers,6,SOLD,zackmcmufin
 MLB Pirates,5,OPEN,
 MLB Cardinals,5,SOLD,ictraiders
 SEC,12,OPEN,
-Big 10 ,12,OPEN,
+Big 10 ,12,SOLD,armyguyripz
 ACC,10,OPEN,
 ND/Big 12/Other,10,SOLD,aem8219

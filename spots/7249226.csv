@@ -1,47 +1,50 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-ALABAMA,,OPEN,
-GEORGIA,,OPEN,
-NOTRE DAME,,OPEN,
-OHIO ST.,,OPEN,
-OREGON,,OPEN,
-OLE MISS,,OPEN,
-USC,,OPEN,
-MIICHIGAN,,OPEN,
-INDIANA,,OPEN,
-MIAMI,,OPEN,
-BYU,,OPEN,
-NEBRASKA,,OPEN,
-TEXAS,,OPEN,
-HIGHSCHOOL,,OPEN,
+Arizona Cardinals,22,SOLD,grodies
+Atlanta Falcons,10,SOLD,cowboys17
+Baltimore Ravens,15,SOLD,mikeymike282
+Buffalo Bills,16,SOLD,mikeymike282
+Carolina Panthers,13,SOLD,chiefbd
+Chicago Bears,10,SOLD,kevinrzo67853
+Cincinnati Bengals,10,SOLD,olddirtyblaster
+Cleveland Browns,23,SOLD,grodies
+Dallas Cowboys,11,SOLD,grodies
+Denver Broncos,13,SOLD,grodies
+Detroit Lions,17,SOLD,grodies
+Green Bay Packers,10,SOLD,grodies
+Houston Texans,10,SOLD,grodies
+Indianapolis Colts,14,SOLD,bundith
+Jacksonville Jaguars,11,SOLD,tsteis
+Kansas City Chiefs,14,SOLD,mikeymike282
+Las Vegas Raiders,13,SOLD,chiefbd
+Los Angeles Chargers,10,SOLD,grodies
+Los Angeles Rams,10,SOLD,cowboys17
+Miami Dolphins,12,SOLD,bundith
+Minnesota Vikings,10,SOLD,kevinrzo67853
+New England Patriots,14,SOLD,mikeymike282
+New Orleans Saints,10,SOLD,cowboys17
+New York Giants,11,SOLD,kevinrzo67853
+New York Jets,15,SOLD,cowboys17
+Philadelphia Eagles,15,SOLD,mikeymike282
+Pittsburgh Steelers,19,SOLD,grodies
+San Francisco 49ers,17,SOLD,mikeymike282
+Seattle Seahawks,15,SOLD,mikeymike282
+Tampa Bay Buccaneers,13,SOLD,grodies
+Tennessee Titans,15,SOLD,mikeymike282
+Washington Commanders,11,SOLD,grodies
+ALABAMA,10,SOLD,grodies
+GEORGIA,12,SOLD,kevinrzo67853
+NOTRE DAME,18,SOLD,mikeymike282
+OHIO ST.,10,SOLD,kevinrzo67853
+OREGON,10,SOLD,mikeymike282
+OLE MISS,14,SOLD,cowboys17
+USC,10,SOLD,chiefbd
+MIICHIGAN,10,SOLD,grodies
+INDIANA,11,SOLD,cowboys17
+MIAMI,10,SOLD,cowboys17
+BYU,10,SOLD,grodies
+NEBRASKA,13,SOLD,mikeymike282
+TEXAS,10,SOLD,chiefbd
+#16,10,SOLD,kevinrzo67853
+#22,15,SOLD,kevinrzo67853
+#36,17,SOLD,cowboys17
+"HIGHSCHOOL, REST OF NIL",32,SOLD,cowboys17

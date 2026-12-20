@@ -1,0 +1,31 @@
+spot,price,state,buyer
+Denver Broncos,10,SOLD,okie_cardz
+New York Giants,10,SOLD,billielalag
+Kansas City Chiefs,8,SOLD,billielalag
+Las Vegas Raiders,10,SOLD,billielalag
+Chicago Bears,8,SOLD,billielalag
+New Orleans Saints,8,SOLD,okie_cardz
+San Francisco 49ers,8,SOLD,billielalag
+Minnesota Vikings,9,SOLD,wardenoym
+New England Patriots,9,SOLD,wardenoym
+Arizona Cardinals,8,SOLD,billielalag
+Jacksonville Jaguars,8,SOLD,billielalag
+New York Jets,8,SOLD,wardenoym
+Houston Texans,8,SOLD,wardenoym
+Los Angeles Rams,8,SOLD,wardenoym
+Detroit Lions,8,SOLD,wardenoym
+Cleveland Browns,8,SOLD,billielalag
+Miami Dolphins,8,SOLD,billielalag
+Dallas Cowboys,8,SOLD,billielalag
+Washington Commanders,8,SOLD,billielalag
+Buffalo Bills,10,SOLD,bradcol19
+Seattle Seahawks,8,SOLD,wardenoym
+Philadelphia Eagles,9,SOLD,bradcol19
+Cincinnati Bengals,10,SOLD,bradcol19
+Tennessee Titans,9,SOLD,bradcol19
+Carolina Panthers,8,SOLD,wardenoym
+Green Bay Packers,4,SOLD,okie_cardz
+Atlanta Falcons,4,SOLD,bradcol19
+"Indianapolis Colts, Pittsburgh Steelers",7,SOLD,okie_cardz
+"Baltimore Ravens, Los Angeles Chargers",7,SOLD,bradcol19
+Tampa Bay Buccaneers,4,SOLD,gumbo_no_okra

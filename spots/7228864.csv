@@ -1,27 +1,22 @@
 spot,price,state,buyer
-Arizona Cardinals,40,OPEN,
-Atlanta Falcons,15,OPEN,
-Baltimore Ravens,25,OPEN,
+Atlanta Falcons,15,SOLD,boone1981
+Baltimore Ravens,25,SOLD,boone1981
 Buffalo Bills,36,SOLD,jersify
 Carolina Panthers,16,SOLD,frankisthetank
-Chicago Bears,45,OPEN,
 Cleveland Browns,30,SOLD,albirdie
-Denver Broncos,25,OPEN,
-Green Bay Packers,25,OPEN,
-Kansas City Chiefs,50,OPEN,
+Denver Broncos,25,SOLD,boone1981
+Green Bay Packers,25,SOLD,boone1981
 Las Vegas Raiders,75,SOLD,flexxdaripper
-Los Angeles Chargers,20,OPEN,
 Los Angeles Rams,21,SOLD,2sonscards
 Miami Dolphins,16,SOLD,frankisthetank
-Minnesota Vikings,25,OPEN,
-New England Patriots,35,OPEN,
-New Orleans Saints,30,OPEN,
-New York Giants,35,OPEN,
-New York Jets,25,OPEN,
+New England Patriots,30,SOLD,worobel
+New York Jets,15,SOLD,colangelo250r
 Philadelphia Eagles/Colts/Jags,65,SOLD,dangullberry
 Pittsburgh Steelers,16,SOLD,biscuitz23
-Seattle Seahawks,25,OPEN,
-Tennessee Titans,45,OPEN,
-Washington Commanders,25,OPEN,
+Seattle Seahawks,17.5,SOLD,dakopenpaks
+Washington Commanders,25,SOLD,boone1981
 Cowboys Bengals 49ers ,90,SOLD,smalls74
 Lions and Texans,40,SOLD,markd_cards
+New Orleans Saints/Giants/Cardinals,85,SOLD,boone1981
+Vikings/Titans,50,SOLD,dakopenpaks
+Bears Chargers Chiefs ,85,SOLD,dakopenpaks
