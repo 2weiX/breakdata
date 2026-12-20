@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,75,SOLD,dman2525
+Atlanta Falcons,70,SOLD,bhoffman2007
+Baltimore Ravens,94,SOLD,bigjohn1204
+Buffalo Bills,78,SOLD,william27261
+Carolina Panthers,81,SOLD,barndog_67
+Chicago Bears,96,SOLD,piltchamberlain5656
+Cincinnati Bengals,78,SOLD,sportcard_z
+Cleveland Browns,67,SOLD,mytsharp21
+Dallas Cowboys,44,SOLD,mytsharp21
+Denver Broncos,91,SOLD,piltchamberlain5656
+Detroit Lions,89,SOLD,bigjohn1204
+Green Bay Packers,87,SOLD,barndog_67
+Houston Texans,69,SOLD,bhoffman2007
+Indianapolis Colts,24,SOLD,kingdsal
+Jacksonville Jaguars,82,SOLD,lucky9871
+Kansas City Chiefs,93,SOLD,tomscuz00
+Las Vegas Raiders,77,SOLD,edlben1
+Los Angeles Chargers,111,SOLD,sportcard_z
+Los Angeles Rams,155,SOLD,jimdandy400
+Miami Dolphins,13,SOLD,tomscuz00
+Minnesota Vikings,73,SOLD,djmooremoney
+New England Patriots,90,SOLD,lucky9871
+New Orleans Saints,27,SOLD,mytsharp21
+New York Giants,91,SOLD,bhoffman2007
+New York Jets,35,SOLD,lucky9871
+Philadelphia Eagles,91,SOLD,lucky9871
+Pittsburgh Steelers,60,SOLD,dman2525
+San Francisco 49ers,93,SOLD,lucky9871
+Seattle Seahawks,71,SOLD,william27261
+Tampa Bay Buccaneers,79,SOLD,bhoffman2007
+Tennessee Titans,91,SOLD,piltchamberlain5656
+Washington Commanders,81,SOLD,tomscuz00
+Miscellaneous,41,SOLD,william27261
+#4,78,SOLD,barndog_67
+#6,96,SOLD,piltchamberlain5656
+#7,81,SOLD,barndog_67
+#11,76,SOLD,piltchamberlain5656
+#12,37,SOLD,sportcard_z
+#19,90,SOLD,lucky9871
+#22,94,SOLD,tomscuz00

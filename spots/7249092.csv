@@ -1,37 +1,34 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Michigan,14,SOLD,wrigleybear
+Texas,25,SOLD,dmagee
+Notre Dame,17,SOLD,wrigleybear
+Miami,11,SOLD,tmadden801
+Oregon,22,SOLD,tmadden801
+Tennessee,13,SOLD,cj5113
+Texas A&M,15,SOLD,wrigleybear
+Florida,26,SOLD,cj5113
+Ohio State,26,SOLD,cj5113
+USC,10,SOLD,tillycardz
+Alabama,11,SOLD,wrigleybear
+BYU,14,SOLD,tmadden801
+LSU,14,SOLD,dmagee
+Georgia,10,SOLD,wrigleybear
+Florida State / UCF / Southern Miss,13,SOLD,wrigleybear
+Indiana / Purdue / Northwestern / Illinois,19,SOLD,tmadden801
+Nebraska / Iowa / Iowa State / Minnesota,9,SOLD,cj5113
+Wisconsin / Michigan State / Kansas / Kansas State,24,SOLD,lobolob51507
+Colorado / Utah / Wyoming / New Mexico,8,SOLD,cj5113
+California / Stanford / UCLA / San Diego State,17,SOLD,wrigleybear
+Arizona State / Arizona / Houston / Texas State,9,SOLD,tillycardz
+Texas Tech / TCU / SMU / Tulsa,10,SOLD,tillycardz
+Baylor / Cincinnati,9,SOLD,cj5113
+Pittsburgh / West Virginia / Syracuse / UConn,11,SOLD,wrigleybear
+Boston College / Virginia Tech / Virginia / North Carolina,11,SOLD,cj5113
+Louisville / Kentucky / Marshall / Akron,11,SOLD,lobolob51507
+Vanderbilt / Mississippi State / Missouri / Louisiana,16,SOLD,cj5113
+Navy / Appalachian State / Georgia Tech / Western Michigan,17,SOLD,cj5113
+Auburn / Arkansas,8,SOLD,cj5113
+"Oklahoma State, Penn State / Rutgers / Maryland / Delaware, Washington / Boise State / UNLV / Fresno State",10,SOLD,cj5113
+Tradeback,14,SOLD,tmadden801
+"Ole Miss, South Carolina",25,SOLD,wrigleybear
+"Oklahoma, Clemson / NC State / Wake Forest / Charlotte",1,SOLD,tomdev

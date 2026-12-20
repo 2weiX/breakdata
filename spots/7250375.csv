@@ -14,4 +14,89 @@ spot,price,state,buyer
 18 DEN RJ Harvey / A.Estime / D.Vele,2,SOLD,dabear65
 17 GB Matthew Golden / J.Lofton / C.Watson,2,SOLD,dabear65
 46 ARI Marvin Harrison Jr. / J.Sweat / T.Benson / W.Nolen,2,SOLD,dabear65
-#16,1,OPEN,
+78 NYJ Garrett Wilson / B.Allen / M.Taylor / J.Sherwood / J.Johnson* / A.Cisco*,2,SOLD,dabear65
+90 NO Alvin Kamara / D.Neal / C.Jordan / T.Mathieu / J.Sanker* / D.Stallworth*,2,SOLD,choochlv
+62 ARI Kyler Murray/T.McBride/L.Fitzgerald/W.Johnson/B.Baker/M.Wilson/J.Conner/C.Tune*/D.Dierdorf*,2,SOLD,choochlv
+10 NE TreVeyon Henderson / R.Stevenson / A.Hooper,5,SOLD,elchendocards
+41 SF Brock Purdy / J.Jennings / M.Williams / D.Lenoir,6,SOLD,elchendocards
+80 DET Calvin Johnson / A.Hutchinson / J.Williams / B.Sanders^,5,SOLD,choochlv
+03 CLE Shedeur Sanders / J.Jeudy / J.Owusu-Koramoah,5,SOLD,collector1204
+88 LAR Davante Adams / K.Williams / J.Hunter / J.Bettis / S.Jackson / E.Forbes* / C.Paul*,5,SOLD,collector1204
+45 NYG Malik Nabers / O.Beckham / R.Wilson / J.Burt*,5,SOLD,o_v_f___918___o_v_f
+65 KC Xavier Worthy/I.Pacheco/J.Royals/W.Moon/D.Bowe/T.McDuffie/M.Brown/A.Gillotte*/L.Chenal*,5,SOLD,collector1204
+82 CAR Bryce Young / J.Coker / X.Legette / D.Brown / J.Sanders* / C.Jackson* / L.Ransom*,3,SOLD,choochlv
+61 TB Bucky Irving / M.Evans / V.Vea / L.Blount / B.Johnson / Y.Diaby* / J.Camarda*,2,SOLD,choochlv
+22 BUF Josh Allen / D.Knox / C.Benford,3,SOLD,bc102683
+37 SF Christian McCaffrey / A.Collins / S.Spurrier,4,SOLD,bc102683
+81 GB Josh Jacobs/J.Reed/C.Woodson/T.Kraft/K.King*/B.Sorrell*/D.Wyatt*/J.Morgan*/L.Dickey*,3,SOLD,collector1204
+94 PIT DK Metcalf / K.Johnson / J.Warren / K.Stewart / R.Wilson* / D.Washington* / C.Heyward*,3,SOLD,bc102683
+02 TEN Cam Ward / L.Sneed / K.Winston,3,SOLD,choochlv
+16 CHI Luther Burden III / D.Moore / K.Monangai / J.Johnson,8,SOLD,choochlv
+93 PIT T.J. Watt / H.Ward / D.Harmon / C.Lake / J.Sawyer* / R.Bleier*,2,SOLD,bc102683
+01 NYG Jaxson Dart / T.Johnson / T.Nubin / M.Mbow*,2,SOLD,bc102683
+92 SEA Sam Darnold/K.Walker/C.Kupp/Chancellor/Emmanwori/E.Arroyo/K.McIntosh*/D.Hall*/Z.Alexander*,2,SOLD,bc102683
+21 KC Patrick Mahomes II / J.Stenerud / J.Simmons,2,SOLD,bc102683
+70 MIA Tua Tagovailoa / Q.Ewers / J.Waddle / J.Smith / C.Chambers / J.Brooks / K.Grant,2,SOLD,bc102683
+#39,2,SOLD,geejaygee
+43 IND Jonathan Taylor / Z.Franklin / D.Giddens / K.Paye,1,SOLD,choochlv
+83 CAR Chuba Hubbard / T.Etienne / R.Ismail / K.Johnson / N.Scourton* / J.Horn*,1,SOLD,bc102683
+53 WAS Sean Taylor / J.Theismann / B.Wagner / M.Lattimore / T.Amos,2,SOLD,bc102683
+84 NE Christian Gonzalez / W.Campbell / W.Welker / M.Vrabel / K.Boutte*,2,SOLD,bc102683
+13 SEA Jalen Milroe / D.Krieg / L.Williams / D.Martinez,2,SOLD,bc102683
+54 CIN Tee Higgins / C.Brown / T.Brooks / S.Stewart / T.Hendrickson / M.Murphy*,2,SOLD,bc102683
+66 IND Marshall Faulk / A.Richardson / R.Leonard / M.Pittman / D.Freeney / A.Pierce / G.Stewart*,2,SOLD,choochlv
+89 BAL Ray Lewis/Z.Flowers/T.Suggs/M.Andrews/M.Starks/P.Ricard*/D.Leary*/R.Rosengarten*,2,SOLD,bc102683
+91 NO Chris Olave / S.Rattler / R.Shaheed / J.Shockey / J.Horn / D.Stutsman*,2,SOLD,bc102683
+23 NE Drake Maye / H.Henry / A.Gibson,2,SOLD,bc102683
+100 MIN Brett Favre / A.Jones / T.Hockenson / T.Felton / R.Moss^,2,SOLD,bc102683
+25 WAS Jayden Daniels / Z.Ertz / J.Conerly,2,SOLD,collector1204
+28 DEN Bo Nix / C.Morton / E.Engram,2,SOLD,kevk100
+32 PHI Saquon Barkley / Z.Baun / J.Campbell,2,SOLD,kevk100
+98 TEN Tony Pollard/T.Spears/G.Helm/K.Mullings/A.Manning/C.Dishman/M.Rozier/P.Skoronski*,2,SOLD,kevk100
+68 DAL Micah Parsons / G.Pickens / D.Ezeiruaku / S.Revel / D.Clark* / C.Beebe* / A.Cornelius*,3,SOLD,4faithful9ers1989
+38 DAL CeeDee Lamb / J.Ferguson / P.Mafah,3,SOLD,4faithful9ers1989
+77 JAX Trevor Lawrence/B.Thomas/B.Tuten/T.Etienne/Fournette/J.Hines-Allen/Holt/Bigsby/J.Jefferson*,2,SOLD,kevk100
+33 DET Jahmyr Gibbs / D.Montgomery / K.Joseph,2,SOLD,4faithful9ers1989
+96 HOU Nico Collins/W.Marks/J.Noel/J.Mixon/E.Reed/C.Kirk/E.Moulds/C.Harris*/B.Jordan*,2,SOLD,4faithful9ers1989
+27 CIN Joe Burrow / M.Gesicki / G.Stone,2,SOLD,4faithful9ers1989
+39 ATL Bijan Robinson / G.Riggs / R.McCloud,2,SOLD,xxheyitzzmeexx
+29 PHI Jalen Hurts / R.Jaworski / E.Allen,2,SOLD,4faithful9ers1989
+52 SF Nick Bosa / R.Pearsall / J.Garcia / J.Watkins / K.Rourke / J.Montana^,2,SOLD,xxheyitzzmeexx
+74 ATL Michael Penix Jr. / J.Pearce / K.Elliss / Y.Koo / C.Phillips*,2,SOLD,xxheyitzzmeexx
+56 DEN Tim Tebow / T.Dorsett / J.Barron / S.Jones*,2,SOLD,xxheyitzzmeexx
+12 CLE Quinshon Judkins / J.Ford / E.Byner,2,SOLD,xxheyitzzmeexx
+47 DET Jared Goff / S.LaPorta / I.TeSlaa,3,SOLD,johnnyyow
+15 CHI Colston Loveland / C.Kmet / L.Briggs / T.Edmunds,3,SOLD,johnnyyow
+49 DAL Dak Prescott / K.Turpin / T.Booker / D.Bland,2,SOLD,johnnyyow
+35 CIN Ja'Marr Chase / C.Pickens / T.Houshmandzadeh,2,SOLD,johnnyyow
+11 LAC Omarion Hampton / K.Vidal / N.Harris,3,SOLD,xxheyitzzmeexx
+09 TB Emeka Egbuka / C.Otton / A.Winfield,2,SOLD,johnnyyow
+59 CLE Dillon Gabriel / H.Fannin / D.Sampson / D.Njoku,2,SOLD,johnnyyow
+75 ATL Drake London / J.Walker / K.Pitts / D.Hester,2,SOLD,xxheyitzzmeexx
+79 NYJ Breece Hall / Q.Williams / A.Membou / A.Thomas / W.Chrebet / Z.Evans* / J.Davis*,2,SOLD,johnnyyow
+42 DET Amon-Ra St. Brown / T.Williams / G.Tate,2,SOLD,johnnyyow
+06 JAX Travis Hunter / A.Armstead / B.Strange,2,SOLD,4faithful9ers1989
+34 MIN Justin Jefferson / A.Van Ginkel / D.Casper,2,SOLD,xxheyitzzmeexx
+58 CLE Myles Garrett / M.Graham / C.Schwesinger / D.Ward / C.Matthews / O.Newsome / J.Cohen*,2,SOLD,kevk100
+05 LV Ashton Jeanty / C.Wilkins / J.Meyers / D.Thornton,2,SOLD,xxheyitzzmeexx
+95 HOU C.J. Stroud/J.Higgins/C.Stover/K.Fairbairn/D.Hunter/G.Mertz/X.Hutchinson*/J.Scruggs*,2,SOLD,4faithful9ers1989
+04 NO Tyler Shough / K.Miller / K.Banks,3,SOLD,gregleo111
+67 WAS Terry McLaurin / D.Samuel / B.Robinson / A.Ekeler / J.Lane,2,SOLD,gregleo111
+20 NYG Abdul Carter / B.Burns / J.Sehorn / E.Dorsey*,2,SOLD,gregleo111
+99 MIN J.J. McCarthy / J.Addison / D.Jackson / I.Pace / T.Batty* / W.Reichard^,2,SOLD,gregleo111
+48 GB Jordan Love / B.McManus / S.Williams / X.McKinney,2,SOLD,gregleo111
+19 PIT Will Howard / P.Freiermuth / C.Boswell,2,SOLD,gregleo111
+31 BAL Derrick Henry / R.Williams / N.Madubuike,3,SOLD,gregleo111
+76 NYJ Justin Fields / K.O'Brien / A.Smith / A.Glenn / B.Cook* / B.McGregor*,3,SOLD,dixontv
+87 LAR Matthew Stafford / J.Verse / T.Ferguson / V.Ferragamo / S.Bennett* / S.Avila*,5,SOLD,lesliec615
+97 TEN Calvin Ridley / E.Ayomanor / C.Dike / T.Sweat / J.Simmons / X.Restrepo*,2,SOLD,bc102683
+69 DAL Troy Aikman / J.Blue / J.Williams / R.White / E.Smith^ / J.Mingo*,2,SOLD,bc102683
+26 BAL Lamar Jackson / K.Van Noy / R.Bateman,2,SOLD,kevk100
+86 LV Maxx Crosby/J.Bech/G.Smith/E.Dickerson/R.Gannon/W.Sapp/M.Dotson*/C.Grant*/Z.White*,5,SOLD,lesliec615
+55 BUF Jim Kelly / K.Coleman / K.Shakir / G.Rousseau / F.Gore / M.Hairston / S.Van Pran* / R.Davis*,2,SOLD,lesliec615
+60 TB Baker Mayfield / C.Godwin / T.Johnson / L.Hall* / D.Walker*,3,SOLD,lesliec615
+44 LV Brock Bowers / T.Tucker / D.Carlson / C.Miller,3,SOLD,lesliec615
+57 DEN Patrick Surtain II / C.Sutton / P.Bryant / N.Bonitto,2,SOLD,lesliec615
+72 PHI A.J. Brown / D.Goedert / A.Mukuba / J.Wilson* / C.Latu* / N.Smith*,2,SOLD,lesliec615
+14 IND Tyler Warren / A.Mitchell / J.Tuimoloau,2,SOLD,lesliec615
+73 PHI DeVonta Smith / C.DeJean / K.McCord / D.Jackson / A.Powell-Ryland* / W.Shipley*,2,SOLD,lesliec615

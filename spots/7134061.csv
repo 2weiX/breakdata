@@ -1,6 +1,6 @@
 spot,price,state,buyer
-#1,9,OPEN,
-#2,9,OPEN,
+#1,8,SOLD,deusmaximus
+#2,8,SOLD,deusmaximus
 #3,9,OPEN,
 #4,9,OPEN,
 #5,9,OPEN,
@@ -25,7 +25,7 @@ spot,price,state,buyer
 #24,9,OPEN,
 #25,9,OPEN,
 #26,9,SOLD,fussballmann
-#27,9,OPEN,
+#27,9,SOLD,traenenherzchen
 #28,9,OPEN,
 #29,9,OPEN,
 #30,9,OPEN,
