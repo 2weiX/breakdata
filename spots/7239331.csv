@@ -1,37 +1,37 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Michigan,5,SOLD,marzac501
+Texas,6,SOLD,marzac501
+Notre Dame,6,SOLD,robfar17191
+Miami,5,SOLD,marzac501
+Oregon,7,SOLD,poedaniel
+Tennessee,7,SOLD,marzac501
+Ole Miss,8,SOLD,score_more
+Oklahoma State,11,SOLD,mattkuh57859
+Texas A&M,8,SOLD,budd12869
+Florida,7,SOLD,score_more
+Ohio State,9,SOLD,tex_breaks
+USC,7,SOLD,score_more
+Alabama,8,SOLD,michaelsto69093
+Oklahoma,5,SOLD,marzac501
+BYU,6,SOLD,score_more
+South Carolina,8,SOLD,marzac501
+LSU,7,SOLD,marzac501
+Georgia,5,SOLD,marzac501
+Clemson / NC State / Wake Forest / Charlotte,6,SOLD,marzac501
+Florida State / UCF / Southern Miss,6,SOLD,score_more
+Penn State / Rutgers / Maryland / Delaware,6,SOLD,marzac501
+Indiana / Purdue / Northwestern / Illinois,6,SOLD,robfar17191
+Nebraska / Iowa / Iowa State / Minnesota,6,SOLD,gregorygra
+Wisconsin / Michigan State / Kansas / Kansas State,8,SOLD,robfar17191
+Colorado / Utah / Wyoming / New Mexico,6,SOLD,sikex310
+Washington / Boise State / UNLV / Fresno State,8,SOLD,robfar17191
+California / Stanford / UCLA / San Diego State,6,SOLD,kt2gt01
+Arizona State / Arizona / Houston / Texas State,8,SOLD,sikex310
+Texas Tech / TCU / SMU / Tulsa,6,SOLD,loso2117
+Baylor / Cincinnati,7,SOLD,sikex310
+Pittsburgh / West Virginia / Syracuse / UConn,9,SOLD,kt2gt01
+Boston College / Virginia Tech / Virginia / North Carolina,6,SOLD,score_more
+Louisville / Kentucky / Marshall / Akron,7,SOLD,gregorygra
+Vanderbilt / Mississippi State / Missouri / Louisiana,7,SOLD,marzac501
+Navy / Appalachian State / Georgia Tech / Western Michigan,7,SOLD,sikex310
+Auburn / Arkansas,6,SOLD,score_more

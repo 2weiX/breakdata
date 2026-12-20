@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,30,OPEN,
-Atlanta Falcons,15,OPEN,
-Buffalo Bills,30,OPEN,
+Arizona Cardinals,24,OPEN,
+Buffalo Bills,26,SOLD,crombie81
 Carolina Panthers,15,SOLD,markmcd82987
-Chicago Bears,28,OPEN,
-Cincinnati Bengals,23,OPEN,
-Cleveland Browns,25,OPEN,
-Dallas Cowboys,20,OPEN,
-Denver Broncos,17,OPEN,
-Detroit Lions,17,OPEN,
+Chicago Bears,23,SOLD,crombie81
+Cincinnati Bengals,28.5,SOLD,craighar63378
+Cleveland Browns,15,SOLD,simonbar55185
+Dallas Cowboys,16,OPEN,
+Denver Broncos,7,SOLD,streetfighterii
+Detroit Lions,11.2,SOLD,wilfindlay
 Green Bay Packers,10,OPEN,
-Indianapolis Colts,14,OPEN,
-Jacksonville Jaguars,18,OPEN,
-Los Angeles Rams,30,OPEN,
-Miami Dolphins,12,OPEN,
+Jacksonville Jaguars,8,SOLD,rocketjessie
+Los Angeles Rams,20,OPEN,
+Miami Dolphins,4,SOLD,crombie81
 Minnesota Vikings,15,SOLD,jasperbhamra
-New England Patriots,45,OPEN,
-New York Jets,16,OPEN,
-Pittsburgh Steelers,16,OPEN,
-Seattle Seahawks,25,OPEN,
-Tennessee Titans,22,OPEN,
-Washington Commanders,16,OPEN,
+New England Patriots,10,SOLD,crombie81
+New York Jets,7.6,SOLD,simonbar55185
+Pittsburgh Steelers,5,SOLD,crombie81
+Seattle Seahawks,21,SOLD,crombie81
+Tennessee Titans,16,SOLD,wilfindlay
+Washington Commanders,10,OPEN,
 Baltimore Ravens,13,SOLD,craighar63378
 Houston Texans,6,SOLD,jamessquires34
-Kansas City Chiefs,35,OPEN,
-Las Vegas Raiders,50,OPEN,
-Los Angeles Chargers,12,OPEN,
+Kansas City Chiefs,35,SOLD,crombie81
+Las Vegas Raiders,35,SOLD,crombie81
 New Orleans Saints,15,OPEN,
 New York Giants,16,SOLD,jjb1803
 Philadelphia Eagles,16,SOLD,jamessquires34
 San Francisco 49ers,15,SOLD,specs_14
-Tampa Bay Buccaneers,16,OPEN,
+Tampa Bay Buccaneers,10,SOLD,crombie81

@@ -1,11 +1,11 @@
 spot,price,state,buyer
-#1,15,OPEN,
-USC 6,15,SOLD,kpkv
-#3,15,OPEN,
-#4,15,OPEN,
-#5,15,OPEN,
-#7,15,OPEN,
-#9,15,OPEN,
-#10,15,OPEN,
-USC 8,15,SOLD,jordanto999
-USC 9,15,SOLD,tommypar03434
+USC 6,15,SOLD,tommypar03434
+USC 8,12,SOLD,codybro07668
+USC 9,12,SOLD,tuckfreyer
+USC 0,15,SOLD,kpkv
+USC 3,12,SOLD,madmac1981
+USC 7,10,SOLD,tuckfreyer
+USC 2,5,SOLD,madmac1981
+USC 5,15,SOLD,jordanto999
+USC 4,10,SOLD,codybro07668
+USC 1,10,SOLD,smarky31680

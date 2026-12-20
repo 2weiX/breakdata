@@ -1,33 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,9,SOLD,eduardosal41588
+Cincinnati Bengals,9,SOLD,ryanbre72060
+Denver Broncos,9,SOLD,ryanbre72060
+Detroit Lions,8,SOLD,mystic_maeve
+Indianapolis Colts,3,SOLD,houser95
+Kansas City Chiefs,10,SOLD,houser95
+Los Angeles Chargers,9,SOLD,williamcom69388
+Los Angeles Rams,10,SOLD,houser95
+Miami Dolphins,9,SOLD,houser95
+Minnesota Vikings,10,SOLD,williamcom69388
+New England Patriots,9,SOLD,eduardosal41588
+New Orleans Saints,9,SOLD,williamcom69388
+New York Giants,9,SOLD,williamcom69388
+Pittsburgh Steelers,9,SOLD,houser95
+Seattle Seahawks,6,SOLD,ryanbre72060
+Tampa Bay Buccaneers,7,SOLD,mystic_maeve
+Tennessee Titans,8,SOLD,mystic_maeve
+Washington Commanders,6,SOLD,houser95
+"Buffalo Bills, Green Bay Packers, Las Vegas Raiders",32,SOLD,delrosariomar
+"Cleveland Browns, Dallas Cowboys, Philadelphia Eagles",32,SOLD,williamcom69388
+gave to eli,20,SOLD,delrosariomar
+"Atlanta Falcons, Houston Texans, San Francisco 49ers",9,SOLD,elijohnson112
+"Chicago Bears, Jacksonville Jaguars",18,SOLD,delrosariomar
+"Baltimore Ravens, Carolina Panthers, New York Jets",9.9,SOLD,houser95

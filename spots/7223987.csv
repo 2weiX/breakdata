@@ -1,50 +1,54 @@
 spot,price,state,buyer
-"Arizona Cardinals (Anime, Spotlights, Crystallized, Etched)",,OPEN,
-Atlanta Falcons (Spotlights),,OPEN,
-Baltimore Ravens (Anime),,OPEN,
-"Buffalo Bills (Anime, GPK, Spotlights, Crystallized, Etched)",,OPEN,
-Carolina Panthers (Timeless Touch),,OPEN,
-"Chicago Bears (Anime, Spotlights, Crystallized)",,OPEN,
-"Cincinnati Bengals (Anime, GPK, Crystallized, Etched)",,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys (Spotlights),,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions (Etched),,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars (Etched),,OPEN,
-"Kansas City Chiefs (Anime, GPK, Spotlights, Crystallized, Etched)",,OPEN,
-"Las Vegas Raiders (Anime, GPK, Spotlights, Crystallized, Etched)",,OPEN,
-Los Angeles Chargers (Etched),,OPEN,
-"Los Angeles Rams (Anime, Crystallized, Etched)",,OPEN,
-Miami Dolphins,,OPEN,
-"Minnesota Vikings (Anime, Crystallized, Etched)",,OPEN,
-"New England Patriots (Anime, GPK, Spotlights, Etched)",,OPEN,
-"New Orleans Saints (Anime, Spotlights, Crystallized, Etched)",,OPEN,
-"New York Giants (GPK, Spotlights, Crystallized, Etched)",,OPEN,
-"New York Jets (Spotlights, Crystallized)",,OPEN,
-Philadelphia Eagles,,OPEN,
-"Pittsburgh Steelers (Spotlights, Crystallized)",,OPEN,
-"San Francisco 49ers (Anime, Crystallized)",,OPEN,
-Seattle Seahawks (Spotlights),,OPEN,
-"Tampa Bay Buccaneers (Anime, GPK, Spotlights)",,OPEN,
-"Tennessee Titans (Anime x2, GPK x2, Spotlights, Etched)",,OPEN,
-Washington Commanders,,OPEN,
-Akron | Alabama | Arizona | Arizona St | Arkansas | Auburn,,OPEN,
-Baylor | Boise St | Boston College | BYU,,OPEN,
-California | Charlotte | Cincinnati | Clemson | Colorado,,OPEN,
-Delaware | Duke | Florida | Florida Atlantic | Florida St | Fresno St,,OPEN,
-Georgia | Georgia Tech | Houston,,OPEN,
-Illinois | Indiana | Iowa | Iowa St,,OPEN,
-Jackson St | Kansas | Kansas St | Kentucky,,OPEN,
-Louisiana | Louisville | LSU,,OPEN,
-Marshall | Maryland | Miami | Michigan | Michigan St | Minnesota | Mississippi St | Missouri,,OPEN,
-NC State | Nebraska | New Mexico | North Carolina | Notre Dame,,OPEN,
-Ohio State | Oklahoma | Oklahoma St | Ole Miss | Oregon,,OPEN,
-Penn St | Purdue | Pittsburgh,,OPEN,
-Rutgers | SD State | SMU | South Carolina | Stanford | Syracuse,,OPEN,
-TCU | Tennessee | Texas | Texas A&M | Texas St | Texas Tech | Tulsa,,OPEN,
-UCF | UCLA | Uconn | UNLV | USC | Utah,,OPEN,
-Vanderbilt | Virginia | Virginia Tech,,OPEN,
-Wake Forest | Washington | West Virginia | Western Kentucky | Western Michigan | Wisconsin | WSU | Wyoming,,OPEN,
+"Arizona Cardinals (Anime, Spotlights, Crystallized, Etched)",5,SOLD,dwyanewayne
+Atlanta Falcons (Spotlights),4,SOLD,dwyanewayne
+Baltimore Ravens (Anime),11,SOLD,kevinrzo67853
+"Buffalo Bills (Anime, GPK, Spotlights, Crystallized, Etched)",4,SOLD,atx_breaks_heath
+Carolina Panthers (Timeless Touch),8,SOLD,nathankit110614
+"Chicago Bears (Anime, Spotlights, Crystallized)",7,SOLD,jayc781
+"Cincinnati Bengals (Anime, GPK, Crystallized, Etched)",8,SOLD,geoffreypac
+Cleveland Browns,2.85,SOLD,atx_breaks_heath
+Dallas Cowboys (Spotlights),4,SOLD,atx_breaks_heath
+Denver Broncos,6,SOLD,chrisdat20
+Detroit Lions (Etched),7,SOLD,atx_breaks_heath
+Green Bay Packers,13,SOLD,mbobbys
+Houston Texans,5,SOLD,mufjam
+Indianapolis Colts,7,SOLD,jayc781
+Jacksonville Jaguars (Etched),4,SOLD,atx_breaks_heath
+"Kansas City Chiefs (Anime, GPK, Spotlights, Crystallized, Etched)",12,SOLD,nathankit110614
+"Las Vegas Raiders (Anime, GPK, Spotlights, Crystallized, Etched)",27,SOLD,atx_breaks_heath
+Los Angeles Chargers (Etched),7,SOLD,olas81
+"Los Angeles Rams (Anime, Crystallized, Etched)",5,SOLD,nathankit110614
+Miami Dolphins,5.7,SOLD,michaelbee40173
+"Minnesota Vikings (Anime, Crystallized, Etched)",6,SOLD,jayc781
+"New England Patriots (Anime, GPK, Spotlights, Etched)",6,SOLD,chrisdat20
+"New Orleans Saints (Anime, Spotlights, Crystallized, Etched)",11,SOLD,tvermote
+"New York Giants (GPK, Spotlights, Crystallized, Etched)",5,SOLD,atx_breaks_heath
+"New York Jets (Spotlights, Crystallized)",5,SOLD,atx_breaks_heath
+Philadelphia Eagles,5,SOLD,jasoncla48082
+"Pittsburgh Steelers (Spotlights, Crystallized)",6,SOLD,geoffreypac
+"San Francisco 49ers (Anime, Crystallized)",5,SOLD,bcbucks1984
+Seattle Seahawks (Spotlights),8,SOLD,kevinrzo67853
+"Tampa Bay Buccaneers (Anime, GPK, Spotlights)",8,SOLD,nathankit110614
+"Tennessee Titans (Anime x2, GPK x2, Spotlights, Etched)",6,SOLD,k1ngjayd
+Washington Commanders,5,SOLD,atx_breaks_heath
+Akron | Alabama | Arizona | Arizona St | Arkansas | Auburn,8,SOLD,nathankit110614
+Baylor | Boise St | Boston College | BYU,8,SOLD,atx_breaks_heath
+California | Charlotte | Cincinnati | Clemson | Colorado,4,SOLD,atx_breaks_heath
+Delaware | Duke | Florida | Florida Atlantic | Florida St | Fresno St,16,SOLD,the_savage_ripper22
+Georgia | Georgia Tech | Houston,6,SOLD,williampro97584
+Illinois | Indiana | Iowa | Iowa St,7,SOLD,nathankit110614
+Jackson St | Kansas | Kansas St | Kentucky,5,SOLD,geoffreypac
+Louisiana | Louisville | LSU,5,SOLD,olas81
+Marshall | Maryland | Miami | Michigan | Michigan St | Minnesota | Mississippi St | Missouri,11,SOLD,maynard_card_vault
+NC State | Nebraska | New Mexico | North Carolina | Notre Dame,8,SOLD,jasoncla48082
+Ohio State | Oklahoma | Oklahoma St | Ole Miss | Oregon,11,SOLD,mbobbys
+Penn St | Purdue | Pittsburgh,17,SOLD,mbobbys
+Rutgers | SD State | SMU | South Carolina | Stanford | Syracuse,1,SOLD,atx_breaks_heath
+TCU | Tennessee | Texas | Texas A&M | Texas St | Texas Tech | Tulsa,4,SOLD,dwyanewayne
+UCF | UCLA | Uconn | UNLV | USC | Utah,4,SOLD,sigma67_master_willy_boy
+Vanderbilt | Virginia | Virginia Tech,7,SOLD,atx_breaks_heath
+Wake Forest | Washington | West Virginia | Western Kentucky | Western Michigan | Wisconsin | WSU | Wyoming,7,SOLD,atx_breaks_heath
+#2,2,SOLD,atx_breaks_heath
+#13,5,SOLD,atx_breaks_heath
+#23,6,SOLD,atx_breaks_heath
+#40,4,SOLD,dwyanewayne

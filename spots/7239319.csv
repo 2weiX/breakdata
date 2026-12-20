@@ -1,37 +1,32 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Michigan,8,SOLD,martinmil57972
+Texas,7,SOLD,martinmil57972
+Miami,7,SOLD,juliandeter
+Tennessee,8,SOLD,shanet1832
+Ole Miss,5,SOLD,martinmil57972
+Oklahoma State,5,SOLD,shanet1832
+Texas A&M,7,SOLD,juliandeter
+Florida,8,SOLD,nickboe42975
+Ohio State,7,SOLD,juliandeter
+USC,8,SOLD,jkoziczkowski
+Alabama,5,SOLD,juliandeter
+Oklahoma,7,SOLD,riggs70301
+BYU,8,SOLD,jkoziczkowski
+South Carolina,7,SOLD,shanet1832
+LSU,8,SOLD,nickboe42975
+Florida State / UCF / Southern Miss,12,SOLD,vlvthammer
+Penn State / Rutgers / Maryland / Delaware,6,SOLD,martinmil57972
+Colorado / Utah / Wyoming / New Mexico,7,SOLD,martinmil57972
+California / Stanford / UCLA / San Diego State,6,SOLD,martinmil57972
+Arizona State / Arizona / Houston / Texas State,5,SOLD,shanet1832
+Texas Tech / TCU / SMU / Tulsa,8,SOLD,shanet1832
+Pittsburgh / West Virginia / Syracuse / UConn,5,SOLD,martinmil57972
+Boston College / Virginia Tech / Virginia / North Carolina,5,SOLD,juliandeter
+Louisville / Kentucky / Marshall / Akron,6,SOLD,brsiskandon817
+Navy / Appalachian State / Georgia Tech / Western Michigan,8,SOLD,juliandeter
+Auburn / Arkansas,7,SOLD,brsiskandon817
+"Notre Dame, Wisconsin / Michigan State / Kansas / Kansas State",11,SOLD,vlvthammer
+"Georgia, Washington / Boise State / UNLV / Fresno State",12,SOLD,vlvthammer
+"Nebraska / Iowa / Iowa State / Minnesota, Baylor / Cincinnati",10,SOLD,vlvthammer
+"Clemson / NC State / Wake Forest / Charlotte, Indiana / Purdue / Northwestern / Illinois",15,SOLD,mikehoncho2113
+"Oregon, Vanderbilt / Mississippi State / Missouri / Louisiana",11,SOLD,brsiskandon817
