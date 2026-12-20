@@ -1,54 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Indianapolis Colts,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Rams,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Ohio State,,OPEN,
-Oregon,,OPEN,
-Texas,,OPEN,
-Michigan,,OPEN,
-Alabama,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Texas A&M,,OPEN,
-Georgia,,OPEN,
-Ole Miss,,OPEN,
-Indiana,,OPEN,
-BYU,,OPEN,
-ACC Others,,OPEN,
-SEC Others,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Denver Broncos,,OPEN,
-Oklahoma State,,OPEN,
-Cincinnati Bengals,,OPEN,
-Houston Texans,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Minnesota Vikings,,OPEN,
-USC,,OPEN,
-Dallas Cowboys,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Miami Dolphins,,OPEN,
-Los Angeles Chargers,,OPEN,
-Big 12 Others,,OPEN,
-ALL OTHER + HIGH SCHOOL,,OPEN,
-Oklahoma,,OPEN,
-Cleveland Browns,,OPEN,
-San Francisco 49ers,,OPEN,
-Big Ten Others,,OPEN,
-LSU,,OPEN,
+Atlanta Falcons,32,SOLD,industrybreakers
+Buffalo Bills,24,SOLD,jperl21
+Green Bay Packers,30,SOLD,jperl21
+Indianapolis Colts,31,SOLD,hawaiianislandcollections
+Las Vegas Raiders,36,SOLD,rob6587
+New England Patriots,30,SOLD,dylripspacks
+Philadelphia Eagles,29,SOLD,jperl21
+Pittsburgh Steelers,32,SOLD,olemanripper
+Seattle Seahawks,24,SOLD,hawaiianislandcollections
+Washington Commanders,32,SOLD,clarkeb3
+Ohio State,36,SOLD,rob6587
+Oregon,28,SOLD,jperl21
+Texas,26,SOLD,olemanripper
+Michigan,25,SOLD,jperl21
+Alabama,23,SOLD,jperl21
+Notre Dame,26,SOLD,rob6587
+Texas A&M,32,SOLD,industrybreakers
+Georgia,23,SOLD,olemanripper
+BYU,18,SOLD,jaynubz
+ACC Others,23,SOLD,kidcatty
+Jacksonville Jaguars,31,SOLD,hesdeez
+Denver Broncos,16,SOLD,mbmoore44
+Houston Texans,22,SOLD,michaeltso
+Minnesota Vikings,28,SOLD,mbmoore44
+Dallas Cowboys,20,SOLD,rob6587
+Big 12 Others,30,SOLD,olemanripper
+ALL OTHER + HIGH SCHOOL,25,SOLD,jperl21
+San Francisco 49ers,37,SOLD,hawaiianislandcollections
+Big Ten Others,19,SOLD,michaeltso
+#1,20,SOLD,rob6587
+#2,21,SOLD,rob6587
+#6,33,SOLD,industrybreakers
+#7,32,SOLD,industrybreakers
+#8,31,SOLD,hawaiianislandcollections
+#16,23,SOLD,rob6587
+#21,26,SOLD,rob6587
+#24,25,SOLD,rob6587
+#25,21,SOLD,rob6587
+#26,24,SOLD,hawaiianislandcollections

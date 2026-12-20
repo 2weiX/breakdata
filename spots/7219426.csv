@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,25,OPEN,
+Arizona Cardinals,21,SOLD,tampa_greg
 Atlanta Falcons,15,OPEN,
 Baltimore Ravens,17,OPEN,
 Buffalo Bills,21,OPEN,
@@ -8,7 +8,7 @@ Chicago Bears,24,SOLD,cardozo_cards
 Cincinnati Bengals,22,OPEN,
 Cleveland Browns,19,OPEN,
 Dallas Cowboys,17,OPEN,
-Denver Broncos,21,OPEN,
+Denver Broncos,19,SOLD,tampa_greg
 Detroit Lions,19,SOLD,cardozo_cards
 Green Bay Packers,15,SOLD,sascha_biegemann
 Houston Texans,14,OPEN,
@@ -25,9 +25,9 @@ New Orleans Saints,17,OPEN,
 New York Giants,19,SOLD,js5cards
 New York Jets,17,OPEN,
 Philadelphia Eagles,18,OPEN,
-Pittsburgh Steelers,17,OPEN,
+Pittsburgh Steelers,17,SOLD,dehac23
 San Francisco 49ers,22,SOLD,tampa_greg
-Seattle Seahawks,18,OPEN,
+Seattle Seahawks,16,SOLD,tampa_greg
 Tampa Bay Buccaneers,17,OPEN,
 Tennessee Titans,19,OPEN,
 Washington Commanders,17,OPEN,

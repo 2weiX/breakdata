@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Detroit Lions,32,SOLD,mshook09
 Los Angeles Rams,32,SOLD,mshook09
-Jacksonville Jaguars,30,SOLD,jonfred0828
+Jacksonville Jaguars,32,SOLD,steelzbiz8
 Miami,32,SOLD,smackin247
 New York Giants,33,SOLD,mshook09
 San Francisco 49ers,33,SOLD,mshook09
@@ -11,7 +11,7 @@ Arizona Cardinals,35,SOLD,austin30714
 BYU,33,SOLD,mshook09
 Minnesota Vikings,33,SOLD,deuce4460
 Pittsburgh Steelers,31,SOLD,jonfred0828
-Washington Commanders,26,SOLD,soonerbred17
+Washington Commanders,60,SOLD,axhopper
 Carolina Panthers,49,SOLD,smackin247
 New York Jets,32,SOLD,jarrethking82
 Oklahoma,46,SOLD,mshook09
@@ -22,4 +22,37 @@ Philadelphia Eagles,32,SOLD,mshook09
 Texas,33,SOLD,mshook09
 Michigan,33,SOLD,mshook09
 ACC Others,33,SOLD,mshook09
-#24,1,OPEN,
+#3,30,SOLD,jonfred0828
+#13,26,SOLD,soonerbred17
+Buffalo Bills,38,SOLD,smackin247
+Denver Broncos,33,SOLD,soonerbred17
+Oklahoma State,39,SOLD,mshook09
+Cleveland Browns,34,SOLD,mshook09
+SEC Others,34,SOLD,jonfred0828
+Ole Miss,7,SOLD,soonerbred17
+Texas A&M,30,SOLD,mshook09
+New England Patriots,38,SOLD,mshook09
+Kansas City Chiefs,34,SOLD,smackin247
+Las Vegas Raiders,30,SOLD,smackin247
+LSU,34,SOLD,soonerbred17
+USC,34,SOLD,remarsagu
+Indiana,19,SOLD,mshook09
+Houston Texans,32,SOLD,mshook09
+Tennessee Titans,35,SOLD,mshook09
+#39,37,SOLD,smackin247
+Big Ten Others,29,SOLD,mshook09
+Tampa Bay Buccaneers,39,SOLD,smackin247
+Miami Dolphins,37,SOLD,steelzbiz8
+Alabama,44,SOLD,smackin247
+Ohio State,41,SOLD,mshook09
+"Atlanta Falcons, Indianapolis Colts",42,SOLD,steelzbiz8
+#46,23,SOLD,soonerbred17
+#47,41,SOLD,smackin247
+Seattle Seahawks,30,SOLD,steelzbiz8
+Georgia,36,SOLD,smackin247
+Baltimore Ravens,32,SOLD,smackin247
+Green Bay Packers,32,SOLD,steelzbiz8
+Notre Dame,38,SOLD,smackin247
+Los Angeles Chargers,19,SOLD,steelzbiz8
+New Orleans Saints,21,SOLD,steelzbiz8
+Cincinnati Bengals,27,SOLD,axhopper

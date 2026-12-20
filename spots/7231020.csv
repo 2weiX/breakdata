@@ -1,12 +1,8 @@
 spot,price,state,buyer
-Arizona Cardinals,28,OPEN,
 Atlanta Falcons,1,SOLD,ryanstaines
 Baltimore Ravens,18,SOLD,peoplebelive
 Buffalo Bills,35,SOLD,hcz84
 Carolina Panthers,8,SOLD,stedman1990
-Cincinnati Bengals,38,OPEN,
-Cleveland Browns,25,OPEN,
-Denver Broncos,20,OPEN,
 Detroit Lions,32,SOLD,kprater46
 Green Bay Packers,4,SOLD,homerunpulls
 Houston Texans,4,SOLD,grannyman
@@ -18,8 +14,6 @@ Los Angeles Chargers,2,SOLD,homerunpulls
 Los Angeles Rams,13,SOLD,2sonscards
 Miami Dolphins,2,SOLD,juniormart_papa
 Minnesota Vikings,7,SOLD,1justme
-New England Patriots,35,OPEN,
-New Orleans Saints,20,OPEN,
 New York Giants,7,SOLD,homerunpulls
 New York Jets,5,SOLD,juniormart_papa
 Pittsburgh Steelers,3,SOLD,juniormart_papa

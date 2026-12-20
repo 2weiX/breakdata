@@ -1,44 +1,49 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-FBS INDEPENDENT,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-SEC,,OPEN,
-CONF USA,,OPEN,
-MOUNTAIN WEST,,OPEN,
-ACC,,OPEN,
-AMERICAN,,OPEN,
-MAC + JACKSON ST,,OPEN,
-SUN BELT,,OPEN,
-PAC 12,,OPEN,
+Arizona Cardinals,15,SOLD,bc_andres
+Atlanta Falcons,15,SOLD,onemanwolfpack1
+Baltimore Ravens,15,SOLD,mbram97
+Buffalo Bills,17,SOLD,choppinbreaks
+Carolina Panthers,20,SOLD,mrbabs0907
+Chicago Bears,20,SOLD,onemanwolfpack1
+Cincinnati Bengals,17,SOLD,benton324
+Cleveland Browns,13,SOLD,travisbur43903
+Dallas Cowboys,12,SOLD,bc_andres
+Denver Broncos,21,SOLD,onemanwolfpack1
+Green Bay Packers,23,SOLD,cruznedc
+Houston Texans,15,SOLD,mrbabs0907
+Indianapolis Colts,10,SOLD,onemanwolfpack1
+Jacksonville Jaguars,21,SOLD,cruznedc
+Las Vegas Raiders,5,SOLD,choppinbreaks
+Los Angeles Chargers,16,SOLD,generationalheat
+Los Angeles Rams,21,SOLD,onemanwolfpack1
+Miami Dolphins,19,SOLD,quietb253
+Minnesota Vikings,23,SOLD,mrbabs0907
+New England Patriots,15,SOLD,choppinbreaks
+New Orleans Saints,16,SOLD,generationalheat
+New York Giants,19,SOLD,benton324
+New York Jets,14,SOLD,hopshi808
+Philadelphia Eagles,21,SOLD,choppinbreaks
+Pittsburgh Steelers,32,SOLD,benton324
+San Francisco 49ers,14,SOLD,mrbabs0907
+Seattle Seahawks,17,SOLD,mrbabs0907
+Tampa Bay Buccaneers,21,SOLD,mrbabs0907
+Tennessee Titans,22,SOLD,cruznedc
+Washington Commanders,21,SOLD,mrbabs0907
+FBS INDEPENDENT,18,SOLD,benton324
+BIG 10,19,SOLD,onemanwolfpack1
+BIG 12,6,SOLD,angelo318
+SEC,20,SOLD,benton324
+CONF USA,15,SOLD,bc_andres
+MOUNTAIN WEST,16,SOLD,justinmcc96393
+ACC,22,SOLD,cruznedc
+AMERICAN,15,SOLD,mrbabs0907
+MAC + JACKSON ST,19,SOLD,onemanwolfpack1
+SUN BELT,16,SOLD,onemanwolfpack1
+PAC 12,13,SOLD,onemanwolfpack1
+#10,12,SOLD,mrbabs0907
+#11,22,SOLD,choppinbreaks
+"Detroit Lions, Kansas City Chiefs",20,SOLD,benton324
+#14,19,SOLD,mrbabs0907
+#19,16,SOLD,onemanwolfpack1
+#29,22,SOLD,mrbabs0907
+#36,1,SOLD,benton324

@@ -1,37 +1,38 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Michigan,14,SOLD,dylripspacks
+Texas,9,SOLD,ripemalllegacy
+Notre Dame,6,SOLD,michaeltso
+Miami,14,SOLD,ripemalllegacy
+Oregon,7,SOLD,ripemalllegacy
+Tennessee,10,SOLD,dylripspacks
+Ole Miss,11,SOLD,ripemalllegacy
+Oklahoma State,12,SOLD,ripemalllegacy
+Texas A&M,11,SOLD,dylripspacks
+Florida,6,SOLD,jdrudd2
+Ohio State,6,SOLD,landynthib
+USC,13,SOLD,dylripspacks
+Alabama,12,SOLD,michaeltso
+Oklahoma,8,SOLD,michaeltso
+BYU,10,SOLD,ripemalllegacy
+South Carolina,20,SOLD,ripemalllegacy
+LSU,11,SOLD,ripemalllegacy
+Georgia,7,SOLD,ripemalllegacy
+Clemson / NC State / Wake Forest / Charlotte,8,SOLD,landynthib
+Florida State / UCF / Southern Miss,7,SOLD,landynthib
+Penn State / Rutgers / Maryland / Delaware,4,SOLD,michaeltso
+Indiana / Purdue / Northwestern / Illinois,6,SOLD,michaeltso
+Nebraska / Iowa / Iowa State / Minnesota,8,SOLD,dwdiego
+Wisconsin / Michigan State / Kansas / Kansas State,11,SOLD,ripemalllegacy
+Colorado / Utah / Wyoming / New Mexico,10,SOLD,braxgray03
+Washington / Boise State / UNLV / Fresno State,12,SOLD,landynthib
+California / Stanford / UCLA / San Diego State,9,SOLD,landynthib
+Arizona State / Arizona / Houston / Texas State,6,SOLD,landynthib
+Texas Tech / TCU / SMU / Tulsa,8,SOLD,braxgray03
+Baylor / Cincinnati,10,SOLD,ripemalllegacy
+Pittsburgh / West Virginia / Syracuse / UConn,10,SOLD,dylripspacks
+Boston College / Virginia Tech / Virginia / North Carolina,1,SOLD,brayani12
+Louisville / Kentucky / Marshall / Akron,6,SOLD,chasindaheat111
+Vanderbilt / Mississippi State / Missouri / Louisiana,11,SOLD,dylripspacks
+Navy / Appalachian State / Georgia Tech / Western Michigan,14,SOLD,dylripspacks
+Auburn / Arkansas,3,SOLD,michaeltso
+Tradeback,10,SOLD,ripemalllegacy
