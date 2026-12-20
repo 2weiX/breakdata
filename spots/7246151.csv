@@ -1,40 +1,67 @@
 spot,price,state,buyer
-Atlanta Falcons,32,SOLD,industrybreakers
-Buffalo Bills,24,SOLD,jperl21
-Green Bay Packers,30,SOLD,jperl21
-Indianapolis Colts,31,SOLD,hawaiianislandcollections
-Las Vegas Raiders,36,SOLD,rob6587
-New England Patriots,30,SOLD,dylripspacks
-Philadelphia Eagles,29,SOLD,jperl21
-Pittsburgh Steelers,32,SOLD,olemanripper
-Seattle Seahawks,24,SOLD,hawaiianislandcollections
-Washington Commanders,32,SOLD,clarkeb3
-Ohio State,36,SOLD,rob6587
-Oregon,28,SOLD,jperl21
-Texas,26,SOLD,olemanripper
-Michigan,25,SOLD,jperl21
-Alabama,23,SOLD,jperl21
-Notre Dame,26,SOLD,rob6587
-Texas A&M,32,SOLD,industrybreakers
-Georgia,23,SOLD,olemanripper
-BYU,18,SOLD,jaynubz
-ACC Others,23,SOLD,kidcatty
-Jacksonville Jaguars,31,SOLD,hesdeez
-Denver Broncos,16,SOLD,mbmoore44
-Houston Texans,22,SOLD,michaeltso
-Minnesota Vikings,28,SOLD,mbmoore44
-Dallas Cowboys,20,SOLD,rob6587
-Big 12 Others,30,SOLD,olemanripper
-ALL OTHER + HIGH SCHOOL,25,SOLD,jperl21
-San Francisco 49ers,37,SOLD,hawaiianislandcollections
-Big Ten Others,19,SOLD,michaeltso
 #1,20,SOLD,rob6587
 #2,21,SOLD,rob6587
+Ohio State,36,SOLD,rob6587
+Big 12 Others,30,SOLD,olemanripper
+Texas A&M,32,SOLD,industrybreakers
 #6,33,SOLD,industrybreakers
 #7,32,SOLD,industrybreakers
 #8,31,SOLD,hawaiianislandcollections
+Atlanta Falcons,32,SOLD,industrybreakers
+San Francisco 49ers,37,SOLD,hawaiianislandcollections
+New England Patriots,30,SOLD,dylripspacks
+Jacksonville Jaguars,31,SOLD,hesdeez
+Las Vegas Raiders,36,SOLD,rob6587
+Denver Broncos,16,SOLD,mbmoore44
+Minnesota Vikings,28,SOLD,mbmoore44
 #16,23,SOLD,rob6587
+BYU,18,SOLD,jaynubz
+Georgia,23,SOLD,olemanripper
+Dallas Cowboys,20,SOLD,rob6587
+Big Ten Others,19,SOLD,michaeltso
 #21,26,SOLD,rob6587
+Pittsburgh Steelers,32,SOLD,olemanripper
+Indianapolis Colts,31,SOLD,hawaiianislandcollections
 #24,25,SOLD,rob6587
 #25,21,SOLD,rob6587
 #26,24,SOLD,hawaiianislandcollections
+Houston Texans,22,SOLD,michaeltso
+Notre Dame,26,SOLD,rob6587
+ACC Others,23,SOLD,kidcatty
+Seattle Seahawks,24,SOLD,hawaiianislandcollections
+Texas,26,SOLD,olemanripper
+Buffalo Bills,24,SOLD,jperl21
+Michigan,25,SOLD,jperl21
+Green Bay Packers,30,SOLD,jperl21
+Philadelphia Eagles,29,SOLD,jperl21
+#36,25,SOLD,jperl21
+Oregon,28,SOLD,jperl21
+Alabama,23,SOLD,jperl21
+Oklahoma State,32,SOLD,clarkeb3
+#40,29,SOLD,mbmoore44
+Carolina Panthers,23,SOLD,leejon01502
+USC,27,SOLD,jaynubz
+#43,26,SOLD,mbmoore44
+Los Angeles Rams,23,SOLD,jperl21
+New York Jets,41,SOLD,jperl21
+Oklahoma,27,SOLD,the_big_3_cards
+LSU,26,SOLD,mbmoore44
+Indiana,30,SOLD,clarkeb3
+Chicago Bears,23,SOLD,rob6587
+Kansas City Chiefs,24,SOLD,leejon01502
+New York Giants,24,SOLD,jperl21
+Baltimore Ravens,33,SOLD,jperl21
+Ole Miss,26,SOLD,acecaughtemall
+Los Angeles Chargers,31,SOLD,clarkeb3
+Tampa Bay Buccaneers,34,SOLD,clarkeb3
+Detroit Lions,32,SOLD,the_big_3_cards
+New Orleans Saints,48,SOLD,the_big_3_cards
+Cleveland Browns,59,SOLD,codycollins2024
+ALL OTHER + HIGH SCHOOL,50,SOLD,codycollins2024
+Miami Dolphins,56,SOLD,codycollins2024
+Cincinnati Bengals,44,SOLD,codycollins2024
+Tennessee Titans,62,SOLD,codycollins2024
+Arizona Cardinals,74,SOLD,jperl21
+Miami,85,SOLD,the_big_3_cards
+SEC Others,82,SOLD,acecaughtemall
+Washington Commanders,31,SOLD,jperl21

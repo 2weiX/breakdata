@@ -1,6 +1,6 @@
 spot,price,state,buyer
 #1,27,SOLD,brockd43
-Philadelphia Eagles,42,SOLD,brockd43
+#2,42,SOLD,brockd43
 New England Patriots,35,SOLD,jvtugs
 Los Angeles Rams,31,SOLD,normee33
 #5,43,SOLD,brockd43
@@ -14,9 +14,34 @@ Buffalo Bills,31,SOLD,domnation20677
 #13,36,SOLD,brockd43
 Kansas City Chiefs,62,SOLD,brockd43
 Tennessee Titans,36,SOLD,pristinepaks
-New York Jets,36,SOLD,pristinepaks
+#16,36,SOLD,pristinepaks
 Arizona Cardinals,40,SOLD,brockd43
-Los Angeles Chargers,38,SOLD,domnation20677
+#18,38,SOLD,domnation20677
 Denver Broncos,43,SOLD,brockd43
 Indianapolis Colts,32,SOLD,hassan12sole
-#21,1,OPEN,
+Tampa Bay Buccaneers,42,SOLD,domnation20677
+Las Vegas Raiders,33,SOLD,pristinepaks
+Baltimore Ravens,43,SOLD,domnation20677
+#24,15,SOLD,brockd43
+Dallas Cowboys,14,SOLD,brockd43
+Seattle Seahawks,39,SOLD,domnation20677
+Atlanta Falcons,36,SOLD,rippen4you
+#28,41,SOLD,brockd43
+Cleveland Browns,34,SOLD,domnation20677
+Washington Commanders,42,SOLD,domnation20677
+New York Giants,28,SOLD,brockd43
+#32,30,SOLD,domnation20677
+Philadelphia Eagles,23,SOLD,mbmoore44
+#34,34,SOLD,domnation20677
+Detroit Lions,25,SOLD,brockd43
+#36,38,SOLD,brockd43
+New Orleans Saints,32,SOLD,domnation20677
+Pittsburgh Steelers,34,SOLD,domnation20677
+Minnesota Vikings,35,SOLD,domnation20677
+Green Bay Packers,32,SOLD,domnation20677
+Miami Dolphins,34,SOLD,domnation20677
+Jacksonville Jaguars,36,SOLD,brockd43
+Los Angeles Chargers,27,SOLD,domnation20677
+Houston Texans,31,SOLD,domnation20677
+Carolina Panthers,30,SOLD,brockd43
+New York Jets,23,SOLD,mbmoore44
