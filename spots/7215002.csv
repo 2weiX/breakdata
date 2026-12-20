@@ -1,5 +1,6 @@
 spot,price,state,buyer
 Washington Huskies,25,OPEN,
+Ohio State Buckeyes,18,SOLD,jhuck02
 Arizona State Sun Devils,12,OPEN,
 Alabama Crimson Tide,32,SOLD,breakingglad7
 Kansas Jayhawks,16,OPEN,
@@ -8,6 +9,7 @@ Kansas State Wildcats,16,OPEN,
 Florida State Seminoles,15,OPEN,
 Indiana Hoosiers,45,OPEN,
 Iowa State Cyclones,15,OPEN,
+Notre Dame Fighting Irish,44,SOLD,armyvet_11b
 Tennessee Volunteers,40,OPEN,
 Kentucky Wildcats,18.5,SOLD,tommypar03434
 BYU Cougars,45,OPEN,
@@ -19,24 +21,21 @@ Organ Ducks,25,SOLD,tommypar03434
 Texas Longhorns,40,SOLD,gripitnripitbreaks
 Illinois Fighting Illini,14,SOLD,wheezylungs8691
 Mississippi State Bulldogs,15,SOLD,jbm33
+Nebraska Cornhuskers,12,SOLD,chappy68
 West Virginia,12,OPEN,
 South Carolina Gamecocks,15,SOLD,jbm33
+"LSU Tigers, Michigan Wolverines, and Texas Tech",105,SOLD,highsteaks
 Clemson Tigers,21,OPEN,
+Florida Gators,28,SOLD,madcap158
 Ole Miss Rebels,35,OPEN,
+Pittsburgh Panthers,16,SOLD,armyvet_11b
 Rutgers Scarlet Knights,14,OPEN,
 Texas A&M,14.4,SOLD,madcap158
 USC Trojans,30,OPEN,
 UCF Knights,16,OPEN,
 Wake Forest,44,OPEN,
 Standford,18,OPEN,
-Michigan State Spartans,18,OPEN,
+Michigan State Spartans,12.6,SOLD,cstewart24
 Wisconsin Badgers,25,OPEN,
 UCLA Bruins,25,OPEN,
-Ohio State Buckeyes,18,SOLD,jhuck02
-Notre Dame Fighting Irish,44,SOLD,armyvet_11b
-Nebraska Cornhuskers,12,SOLD,chappy68
-Florida Gators,28,SOLD,madcap158
-Pittsburgh Panthers,16,SOLD,armyvet_11b
-REST OF NIL + HIGH SCHOOL,44,OPEN,
 Iowa Hawkeyes,21,SOLD,doctor_cards
-"LSU Tigers, Michigan Wolverines, and Texas Tech",105,SOLD,highsteaks

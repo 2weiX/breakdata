@@ -1,5 +1,5 @@
 spot,price,state,buyer
-New Orleans Saints,9,SOLD,spents
+Houston Texans,9,SOLD,spents
 New York Giants,13,SOLD,cindymike1968
 Kansas City Chiefs,6,SOLD,spents
 #4,8,SOLD,cindymike1968
@@ -10,7 +10,7 @@ Green Bay Packers,11,SOLD,juiced_breaks
 Pittsburgh Steelers,13,SOLD,jkillz84
 Seattle Seahawks,17,SOLD,bsurratt
 Detroit Lions,10,SOLD,bsurratt
-Houston Texans,10,SOLD,juiced_breaks
+#12,10,SOLD,juiced_breaks
 New England Patriots,18,SOLD,cindymike1968
 Arizona Cardinals,13,SOLD,cindymike1968
 #15,13,SOLD,bsurratt
@@ -21,4 +21,19 @@ Tampa Bay Buccaneers,14,SOLD,bsurratt
 Los Angeles Rams,17,SOLD,hopper1971
 #21,13,SOLD,hopper1971
 Chicago Bears,3,SOLD,bsurratt
-#23,1,OPEN,
+Miami Dolphins,10,SOLD,deriklars
+Carolina Panthers,14,SOLD,spents
+Washington Commanders,9,SOLD,deriklars
+Cleveland Browns,7,SOLD,juiced_breaks
+Dallas Cowboys,6,SOLD,deriklars
+New Orleans Saints,7,SOLD,juiced_breaks
+New York Jets,9,SOLD,hv__breakers
+Philadelphia Eagles,5,SOLD,mlfitzy
+Atlanta Falcons,8,SOLD,mlfitzy
+Buffalo Bills,9,SOLD,bsurratt
+Indianapolis Colts,6,SOLD,ercmerc1
+Jacksonville Jaguars,6,SOLD,ercmerc1
+Denver Broncos,7,SOLD,ercmerc1
+#36,5,SOLD,spents
+Los Angeles Chargers,6,SOLD,deriklars
+"Baltimore Ravens, Minnesota Vikings",10,SOLD,ercmerc1

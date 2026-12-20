@@ -1,11 +1,11 @@
 spot,price,state,buyer
 Arizona Cardinals,23,SOLD,bsurratt
-Atlanta Falcons,10,OPEN,
+Atlanta Falcons n jaguars,25,SOLD,sillynova
 Baltimore Ravens,10,SOLD,deloreanb
 Buffalo Bills,40,SOLD,billsmafia93_1
 Carolina Panthers,10,SOLD,deloreanb
 Chicago Bears,20,SOLD,sjpeschke
-Cincinnati Bengals,35,OPEN,
+Cincinnati Bengals,31.5,SOLD,ram8766
 Cleveland Browns,15,SOLD,mattram79385
 Dallas Cowboys,20,SOLD,bk36
 Denver Broncos,20,SOLD,tac3954
@@ -13,19 +13,18 @@ Detroit Lions,20,SOLD,mattram79385
 Green Bay Packers,15,SOLD,curdzz
 Houston Texans,10,SOLD,stellez88
 Indianapolis Colts,10,SOLD,tac3954
-Jacksonville Jaguars,15,OPEN,
 Las Vegas Raiders,55,SOLD,huskerviking
-Los Angeles Chargers,10,OPEN,
+Los Angeles Chargers,10,SOLD,keithm48
 Los Angeles Rams,25,SOLD,2sonscards
-Miami Dolphins,10,OPEN,
-Minnesota Vikings,15,OPEN,
-New Orleans Saints,15,OPEN,
-New York Jets,15,OPEN,
+Miami Dolphins,10,SOLD,bsurratt
+Minnesota Vikings,15,SOLD,keithm48
+New England Patriots n chiefs,60,SOLD,bsurratt
+New Orleans Saints,15,SOLD,keithm48
+New York Jets,10.8,SOLD,zacharywil51371
 Philadelphia Eagles,15,SOLD,bsurratt
-Pittsburgh Steelers,20,OPEN,
+Pittsburgh Steelers,20,SOLD,keithm48
 San Francisco 49ers,50,SOLD,chipinitatu
 Seattle Seahawks,20,SOLD,billsmafia93_1
-Tampa Bay Buccaneers,25,OPEN,
+Tampa Bay Buccaneers,25,SOLD,ram8766
 Tennessee Titans,23,SOLD,chipinitatu
 Washington Commanders,15,SOLD,tac3954
-New England Patriots n chiefs,60,SOLD,bsurratt

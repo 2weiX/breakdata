@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,4,OPEN,
-Atlanta Falcons,4,OPEN,
-Baltimore Ravens,4,OPEN,
-Buffalo Bills,5,OPEN,
-Carolina Panthers,4,OPEN,
+Arizona Cardinals,4,SOLD,tpsbmp93821
+Atlanta Falcons,2,SOLD,barabas34
+Baltimore Ravens,2,SOLD,bokeeh
+Buffalo Bills,3,SOLD,craden1181
+Carolina Panthers,2,SOLD,carbau79
 Chicago Bears,7,SOLD,bighoffes80
-Cincinnati Bengals,4,OPEN,
-Cleveland Browns,4,OPEN,
+Cincinnati Bengals,1,SOLD,craden1181
+Cleveland Browns,2,SOLD,armibi
 Dallas Cowboys,4,SOLD,jaekelinho
-Denver Broncos,7,OPEN,
+Denver Broncos,5,SOLD,konradkarsch
 Detroit Lions,4,SOLD,barabas34
-Green Bay Packers,4,OPEN,
-Houston Texans,4,OPEN,
-Indianapolis Colts,4,OPEN,
-Jacksonville Jaguars,5,OPEN,
+Green Bay Packers,4,SOLD,martin_nfl_fan
+Houston Texans,1,SOLD,miguellissabon
+Indianapolis Colts,1,SOLD,konradkarsch
+Jacksonville Jaguars,4,SOLD,quentintraupe
 Kansas City Chiefs,5,SOLD,schaller_onlineshop
 Las Vegas Raiders,5,SOLD,craden1181
-Los Angeles Chargers,4,OPEN,
-Los Angeles Rams,4,OPEN,
+Los Angeles Chargers,1,SOLD,miguellissabon
+Los Angeles Rams,4,SOLD,barabas34
 Miami Dolphins,4,SOLD,enragefrandi
 Minnesota Vikings,4,SOLD,barabas34
 New England Patriots,7,SOLD,miguellissabon
 New Orleans Saints,4,SOLD,craden1181
-New York Giants,4,OPEN,
-New York Jets,4,OPEN,
+New York Giants,3,SOLD,konradkarsch
+New York Jets,4,SOLD,sahnemann1892
 Philadelphia Eagles,4,SOLD,miguellissabon
 Pittsburgh Steelers,4,SOLD,bokeeh
 San Francisco 49ers,5,SOLD,rayleigh_j_b
 Seattle Seahawks,4,SOLD,snowplex
-Tampa Bay Buccaneers,5,OPEN,
-Tennessee Titans,4,OPEN,
-Washington Commanders,6,OPEN,
+Tampa Bay Buccaneers,4,SOLD,bastisupertramp
+Tennessee Titans,2,SOLD,armibi
+Washington Commanders,4,SOLD,ecki91

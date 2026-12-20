@@ -1,34 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+#1,100,SOLD,tomscuz00
+Las Vegas Raiders,116,SOLD,tomscuz00
+Seattle Seahawks,114,SOLD,spyc21
+Tennessee Titans,116,SOLD,bhoffman2007
+Jacksonville Jaguars,115,SOLD,spyc21
+Minnesota Vikings,140,SOLD,spyc21
+Miscellaneous,160,SOLD,jy_younggunz
+#8,115,SOLD,pbeezy126
+Los Angeles Chargers,124,SOLD,jy_younggunz
+Buffalo Bills,130,SOLD,jy_younggunz
+New York Giants,130,SOLD,jy_younggunz
+San Francisco 49ers,126,SOLD,spyc21
+Carolina Panthers,125,SOLD,pbeezy126
+Los Angeles Rams,124,SOLD,pbeezy126
+#15,126,SOLD,jy_younggunz
+Dallas Cowboys,125,SOLD,jy_younggunz
+Cleveland Browns,125,SOLD,pbeezy126
+Washington Commanders,116,SOLD,tshroll
+Cincinnati Bengals,122,SOLD,jy_younggunz
+Chicago Bears,101,SOLD,bhoffman2007
+#21,101,SOLD,jy_younggunz
+Detroit Lions,79,SOLD,spyc21
+Philadelphia Eagles,105,SOLD,mnsportsguys23
+New Orleans Saints,120,SOLD,mnsportsguys23
+Indianapolis Colts,117,SOLD,mnsportsguys23
+Pittsburgh Steelers,120,SOLD,mnsportsguys23
+New York Jets,97,SOLD,mnsportsguys23
+Atlanta Falcons,123,SOLD,mnsportsguys23
+Baltimore Ravens,123,SOLD,jy_younggunz
+Arizona Cardinals,101,SOLD,pbeezy126
+Green Bay Packers,110,SOLD,jfrancis44
+New England Patriots,101,SOLD,pbeezy126
+Tampa Bay Buccaneers,95,SOLD,masch
+Denver Broncos,100,SOLD,silverspo73333
+Kansas City Chiefs,114,SOLD,jy_younggunz
+Miami Dolphins,40,SOLD,masch
+Houston Texans,61,SOLD,jy_younggunz

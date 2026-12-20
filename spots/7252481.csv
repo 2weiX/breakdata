@@ -1,44 +1,52 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-FBS INDEPENDENT,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-SEC,,OPEN,
-CONF USA,,OPEN,
-MOUNTAIN WEST,,OPEN,
-ACC,,OPEN,
-AMERICAN,,OPEN,
-MAC + JACKSON ST,,OPEN,
-SUN BELT,,OPEN,
-PAC 12,,OPEN,
+#1,6,SOLD,leoncal55085
+#2,7,SOLD,jb1963
+ACC,7,SOLD,jb1963
+Chicago Bears,18,SOLD,leoncal55085
+Seattle Seahawks,6,SOLD,factoryfiction95
+Los Angeles Rams,7,SOLD,tflemin6
+#7,8,SOLD,leoncal55085
+Houston Texans,14,SOLD,wrigleybear
+#9,9,SOLD,dietzelscardstop
+New Orleans Saints,9,SOLD,arizonafats
+Denver Broncos,10,SOLD,dietzelscardstop
+Jacksonville Jaguars,10,SOLD,leoncal55085
+San Francisco 49ers,11,SOLD,arizonafats
+Pittsburgh Steelers,11,SOLD,arizonafats
+Detroit Lions,13,SOLD,tflemin6
+#16,12,SOLD,dietzelscardstop
+Buffalo Bills,15,SOLD,factoryfiction95
+Minnesota Vikings,10,SOLD,ashlones2
+New England Patriots,10,SOLD,dietzelscardstop
+BIG 10,11,SOLD,yearoutt
+MOUNTAIN WEST,13,SOLD,yearoutt
+Kansas City Chiefs,13,SOLD,wrigleybear
+Los Angeles Chargers,14,SOLD,wrigleybear
+Miami Dolphins,14,SOLD,wrigleybear
+New York Giants,14,SOLD,jtab21830
+Las Vegas Raiders,12,SOLD,yearoutt
+#27,12,SOLD,jtab21830
+#28,13,SOLD,calebdanielhubert
+Tampa Bay Buccaneers,14,SOLD,calebdanielhubert
+Indianapolis Colts,15,SOLD,yearoutt
+Carolina Panthers,19,SOLD,calebdanielhubert
+Tennessee Titans,16,SOLD,calebdanielhubert
+Atlanta Falcons,16,SOLD,calebdanielhubert
+Cleveland Browns,15,SOLD,dietzelscardstop
+Green Bay Packers,16,SOLD,calebdanielhubert
+BIG 12,23,SOLD,calebdanielhubert
+#37,14,SOLD,jtab21830
+AMERICAN,14,SOLD,dietzelscardstop
+Philadelphia Eagles,14,SOLD,jtab21830
+Arizona Cardinals,13,SOLD,jtab21830
+Dallas Cowboys,13,SOLD,tflemin6
+PAC 12,13,SOLD,cubsbearsdude1983
+Baltimore Ravens,13,SOLD,cubsbearsdude1983
+New York Jets,17,SOLD,cubsbearsdude1983
+SEC,18,SOLD,bmac9278
+SUN BELT,16,SOLD,calebdanielhubert
+MAC + JACKSON ST,18,SOLD,calebdanielhubert
+Washington Commanders,19,SOLD,yearoutt
+CONF USA,21,SOLD,calebdanielhubert
+Cincinnati Bengals,26,SOLD,calebdanielhubert
+FBS INDEPENDENT,27,SOLD,jtab21830

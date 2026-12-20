@@ -29,12 +29,12 @@ T,88,SOLD,vindawg23
 Baltimore Ravens,78,SOLD,credit_card_declined
 Chicago Bears,83,SOLD,jrube2
 Philadelphia Eagles,89,SOLD,bjpokesports
-Miami Dolphins,80,SOLD,ishysantoyo
+T,80,SOLD,ishysantoyo
 T,81,SOLD,credit_card_declined
 Buffalo Bills,88,SOLD,paulgar92242
 Detroit Lions,90,SOLD,paulgar92242
 T,88,SOLD,paulgar92242
-Denver Broncos,92,SOLD,paulgar92242
+T,92,SOLD,paulgar92242
 T,96,SOLD,paulgar92242
 Pittsburgh Steelers,123,SOLD,paulgar92242
 T,155,SOLD,paulgar92242
@@ -48,4 +48,20 @@ Green Bay Packers,125,SOLD,wjscione10
 New York Giants,125,SOLD,paulgar92242
 T,145,SOLD,paulgar92242
 Cincinnati Bengals,150,SOLD,paulgar92242
-#50,1,OPEN,
+San Francisco 49ers,99,SOLD,ishysantoyo
+Houston Texans,164,SOLD,kingdsal
+SHOVEL 2,104,SOLD,paulgar92242
+Indianapolis Colts,60,SOLD,paulgar92242
+Washington Commanders,60,SOLD,kingdsal
+Jacksonville Jaguars,60,SOLD,paulgar92242
+Tampa Bay Buccaneers,64,SOLD,paulgar92242
+Atlanta Falcons,67,SOLD,paulgar92242
+Dallas Cowboys,63,SOLD,paulgar92242
+Denver Broncos,45,SOLD,ishysantoyo
+Las Vegas Raiders,16,SOLD,vindawg23
+New York Jets,17,SOLD,paulgar92242
+Arizona Cardinals,22,SOLD,paulgar92242
+Carolina Panthers,19,SOLD,paulgar92242
+New Orleans Saints,13,SOLD,paulgar92242
+Seattle Seahawks,17,SOLD,paulgar92242
+"Miami Dolphins, Tennessee Titans",33,SOLD,vindawg23

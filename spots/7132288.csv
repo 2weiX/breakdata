@@ -4,7 +4,7 @@ spot,price,state,buyer
 "All Other Big 12 (Arizona, Cincinnati, Colorado)",24,OPEN,
 "All Other Pac 12 (Fresno State, SDSU, Texas St.)",30,OPEN,
 "All Others (Akron, App State, Delaware, Louisiana, Marshall, Navy, New Mexico, Southern Miss, Tulsa, UCONN, UNLV, W. Michigan, Wyoming)",76,OPEN,
-Alabama,40,OPEN,
+Alabama,35,SOLD,keepelevated
 Arizona State,40,OPEN,
 Arkansas,30,OPEN,
 Baylor,30,OPEN,
