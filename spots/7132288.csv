@@ -3,18 +3,18 @@ spot,price,state,buyer
 "All Other Big 10 (MN, Purdue)",20,OPEN,
 "All Other Big 12 (Arizona, Cincinnati, Colorado)",24,OPEN,
 "All Other Pac 12 (Fresno State, SDSU, Texas St.)",30,OPEN,
-"All Others (Akron, App State, Delaware, Louisiana, Marshall, Navy, New Mexico, Southern Miss, Tulsa, UCONN, UNLV, W. Michigan, Wyoming)",76,OPEN,
+"All Others (Akron, App State, Delaware, Louisiana, Marshall, Navy, New Mexico, Southern Miss, Tulsa, UCONN, UNLV, W. Michigan, Wyoming)",66,SOLD,sargecards84
 Alabama,35,SOLD,keepelevated
 Arizona State,40,OPEN,
 Arkansas,30,OPEN,
 Baylor,30,OPEN,
-Boise State,36,OPEN,
+Boise State,28.8,SOLD,jetcollects
 Boston College,20,OPEN,
 BYU,130,SOLD,mxpjoke8
 California,150,OPEN,
 Clemson,13,SOLD,wooand
 Florida,196,OPEN,
-Florida State,20,OPEN,
+Florida State,16,SOLD,bullgator15
 Georgia,42.5,SOLD,evanbav
 Houston,10,OPEN,
 Illinois,30,OPEN,
@@ -55,7 +55,7 @@ USC,130,SOLD,sargecards84
 Utah,50,OPEN,
 Vanderbilt,60,OPEN,
 Virginia & Virginia Tech,16,OPEN,
-Wake Forest,80,OPEN,
+Wake Forest,69,SOLD,sargecards84
 Washington,90,OPEN,
 West Virginia,26,OPEN,
 Wisconsin,10,OPEN,
