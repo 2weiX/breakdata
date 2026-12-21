@@ -1,0 +1,43 @@
+spot,price,state,buyer
+#1,21,SOLD,hufjeff
+Jacksonville Jaguars,40,SOLD,hufjeff
+Dallas Cowboys,27,SOLD,hufjeff
+GM-R,27,SOLD,hufjeff
+Chicago Bears,27,SOLD,hufjeff
+#6,27,SOLD,hufjeff
+Denver Broncos,27,SOLD,hufjeff
+Los Angeles Rams,26,SOLD,markmoo12598
+Philadelphia Eagles,30,SOLD,hufjeff
+Pittsburgh Steelers,31,SOLD,hufjeff
+New England Patriots,30,SOLD,hufjeff
+Minnesota Vikings,24,SOLD,hufjeff
+#13,27,SOLD,hufjeff
+New York Giants,31,SOLD,hufjeff
+Kansas City Chiefs,27,SOLD,hufjeff
+Detroit Lions,23,SOLD,hufjeff
+Buffalo Bills,27,SOLD,rfeist
+Tennessee Titans,25,SOLD,rfeist
+Arizona Cardinals,26,SOLD,rfeist
+#20,15,SOLD,hufjeff
+Green Bay Packers,26,SOLD,markmoo12598
+MISC,23,SOLD,hufjeff
+#23,19,SOLD,hufjeff
+Los Angeles Chargers,19,SOLD,hufjeff
+#25,22,SOLD,hufjeff
+Las Vegas Raiders,19,SOLD,hufjeff
+Carolina Panthers,21,SOLD,hufjeff
+#28,36,SOLD,tyroz04
+San Francisco 49ers,33,SOLD,tyroz04
+Washington Commanders,28,SOLD,tyroz04
+Houston Texans,32,SOLD,rfeist
+Cincinnati Bengals,27,SOLD,hufjeff
+New Orleans Saints,25,SOLD,hufjeff
+Indianapolis Colts,27,SOLD,rfeist
+Tampa Bay Buccaneers,27,SOLD,hufjeff
+Baltimore Ravens,39,SOLD,rfeist
+New York Jets,41,SOLD,hufjeff
+GM-L,46,SOLD,hufjeff
+Miami Dolphins,12,SOLD,rfeist
+Seattle Seahawks,16,SOLD,rfeist
+Atlanta Falcons,20,SOLD,rfeist
+Cleveland Browns,21,SOLD,rfeist

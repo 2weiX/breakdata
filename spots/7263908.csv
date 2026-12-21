@@ -1,43 +1,56 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-WHOEY #1,,OPEN,
-WHOEY #2,,OPEN,
-WHOEY #3,,OPEN,
-WHOEY #4,,OPEN,
-WHOEY #5,,OPEN,
-WHOEY #6,,OPEN,
-WHOEY #7,,OPEN,
-WHOEY #8,,OPEN,
-🧦STOCKING STUFFER🧦,,OPEN,
+Arizona Cardinals,36,SOLD,steamymotorboat
+Atlanta Falcons,185,SOLD,dstezzi44
+Baltimore Ravens,15,SOLD,bryog
+Buffalo Bills,41,SOLD,phill_mianis
+Carolina Panthers,42,SOLD,steamymotorboat
+Chicago Bears,175,SOLD,phill_mianis
+Cincinnati Bengals,155,SOLD,phill_mianis
+Cleveland Browns,190,SOLD,bigjohn1204
+Dallas Cowboys,205,SOLD,undisclosedinformation
+Denver Broncos,175,SOLD,bigjohn1204
+Detroit Lions,210,SOLD,bigjohn1204
+Green Bay Packers,102,SOLD,adampim
+Houston Texans,19,SOLD,steamymotorboat
+Indianapolis Colts,11,SOLD,steamymotorboat
+Jacksonville Jaguars,102,SOLD,dupbrent
+Kansas City Chiefs,200,SOLD,bigjohn1204
+Las Vegas Raiders,46,SOLD,steamymotorboat
+Los Angeles Chargers,20,SOLD,weijulia09976
+Los Angeles Rams,215,SOLD,undisclosedinformation
+Miami Dolphins,41,SOLD,steamymotorboat
+Minnesota Vikings,200,SOLD,bigjohn1204
+New England Patriots,190,SOLD,bigjohn1204
+New Orleans Saints,11,SOLD,initiativewon
+New York Giants,166,SOLD,phill_mianis
+New York Jets,2,SOLD,phill_mianis
+Philadelphia Eagles,44,SOLD,sielog
+Pittsburgh Steelers,181,SOLD,bigjohn1204
+San Francisco 49ers,150,SOLD,dupbrent
+Seattle Seahawks,30,SOLD,steamymotorboat
+Tampa Bay Buccaneers,44,SOLD,steamymotorboat
+Tennessee Titans,41,SOLD,phill_mianis
+Washington Commanders,14,SOLD,phill_mianis
+MISC,195,SOLD,undisclosedinformation
+WHOEY #1,176,SOLD,adampim
+WHOEY #2,200,SOLD,bigjohn1204
+WHOEY #3,102,SOLD,dupbrent
+WHOEY #4,206,SOLD,bigjohn1204
+WHOEY #5,2,SOLD,weijulia09976
+WHOEY #6,141,SOLD,dupbrent
+WHOEY #7,210,SOLD,calmer_than_you_are
+WHOEY #8,202,SOLD,calmer_than_you_are
+🧦STOCKING STUFFER🧦,206,SOLD,dupbrent
+T,190,SOLD,bigjohn1204
+T,177,SOLD,phill_mianis
+T,175,SOLD,calmer_than_you_are
+T,186,SOLD,calmer_than_you_are
+T,211,SOLD,calmer_than_you_are
+T,195,SOLD,bigjohn1204
+T,195,SOLD,bigjohn1204
+#25,190,SOLD,dstezzi44
+T,200,SOLD,undisclosedinformation
+T,200,SOLD,adampim
+T,190,SOLD,phill_mianis
+T,155,SOLD,bigjohn1204
+T,150,SOLD,dupbrent

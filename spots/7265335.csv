@@ -1,34 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,10,SOLD,ovcee
+Atlanta Falcons,123,SOLD,hibbs41
+Baltimore Ravens,56,SOLD,bnel555
+Buffalo Bills,113,SOLD,bailey_breaks
+Carolina Panthers,9,SOLD,joshfet60527
+Chicago Bears,176,SOLD,buzzy_sports
+Cincinnati Bengals,110,SOLD,bailey_breaks
+Cleveland Browns,105,SOLD,bailey_breaks
+Dallas Cowboys,240,SOLD,nj_kardz5252
+Denver Broncos,170,SOLD,fthatwheel
+Detroit Lions,211,SOLD,openthebeaches
+Green Bay Packers,193,SOLD,openthebeaches
+Houston Texans,13,SOLD,ovcee
+Kansas City Chiefs,180,SOLD,fthatwheel
+Las Vegas Raiders,63,SOLD,hibbs41
+Los Angeles Chargers,186,SOLD,undisclosedinformation
+Los Angeles Rams,175,SOLD,bnel555
+Minnesota Vikings,201,SOLD,undisclosedinformation
+New England Patriots,180,SOLD,bnel555
+New Orleans Saints,50,SOLD,ovcee
+New York Giants,190,SOLD,jfo18041
+New York Jets,240,SOLD,jfo18041
+Philadelphia Eagles,226,SOLD,nj_kardz5252
+Pittsburgh Steelers,132,SOLD,ovcee
+San Francisco 49ers,119,SOLD,bnel555
+Seattle Seahawks,9,SOLD,hibbs41
+Tampa Bay Buccaneers,190,SOLD,bnel555
+Tennessee Titans,9,SOLD,joshfet60527
+Washington Commanders,63,SOLD,hibbs41
+MISC,80,SOLD,ovcee
+#4,180,SOLD,undisclosedinformation
+#12,146,SOLD,fthatwheel
+#17,185,SOLD,openthebeaches
+#18,154,SOLD,jfo18041
+#19,211,SOLD,jfo18041
+#22,160,SOLD,bnel555
+#23,73,SOLD,bnel555
+#24,102,SOLD,bnel555
+#25,98,SOLD,openthebeaches
+#32,59,SOLD,bailey_breaks
+#36,54,SOLD,bailey_breaks
+#39,8,SOLD,hibbs41
+"Indianapolis Colts, Jacksonville Jaguars, Miami Dolphins",34,SOLD,ovcee

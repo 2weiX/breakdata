@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,14,SOLD,brendann_stahl
+Atlanta Falcons,95,SOLD,brady11181
+Baltimore Ravens,88,SOLD,chranch1437
+Buffalo Bills,92,SOLD,mrfunkocardz
+Carolina Panthers,145,SOLD,mrfunkocardz
+Chicago Bears,95,SOLD,mrfunkocardz
+Cincinnati Bengals,88,SOLD,6capper
+Cleveland Browns,105,SOLD,mrfunkocardz
+Dallas Cowboys,130,SOLD,mrfunkocardz
+Denver Broncos,100,SOLD,duanebeach
+Detroit Lions,40,SOLD,taters45
+Green Bay Packers,92,SOLD,chranch1437
+Houston Texans,23,SOLD,chranch1437
+Indianapolis Colts,25,SOLD,duanebeach
+Jacksonville Jaguars,21,SOLD,chranch1437
+Kansas City Chiefs,130,SOLD,6capper
+Las Vegas Raiders,21,SOLD,chranch1437
+Los Angeles Chargers,131,SOLD,mrfunkocardz
+Los Angeles Rams,290,SOLD,calebsportscards
+Miami Dolphins,107,SOLD,mrfunkocardz
+Minnesota Vikings,76,SOLD,duanebeach
+New England Patriots,84,SOLD,6capper
+New Orleans Saints,16,SOLD,rewskeee23
+New York Giants,99,SOLD,brian33935
+New York Jets,25,SOLD,chranch1437
+Philadelphia Eagles,98,SOLD,mrfunkocardz
+Pittsburgh Steelers,92,SOLD,chranch1437
+San Francisco 49ers,105,SOLD,6capper
+Seattle Seahawks,13,SOLD,bagelscards2
+Tampa Bay Buccaneers,61,SOLD,calebsportscards
+Tennessee Titans,96,SOLD,mrfunkocardz
+Washington Commanders,98,SOLD,6capper
+MISC,90,SOLD,chranch1437
+#2,91,SOLD,mrfunkocardz
+#8,84,SOLD,6capper
+#9,94,SOLD,6capper
+#10,84,SOLD,duanebeach
+#12,87,SOLD,mrfunkocardz
+#13,93,SOLD,6capper
+#16,140,SOLD,mrfunkocardz
+#22,94,SOLD,mrfunkocardz
+#23,78,SOLD,chranch1437
+#25,80,SOLD,chranch1437
+#26,92,SOLD,chranch1437
