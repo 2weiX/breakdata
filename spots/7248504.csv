@@ -4,7 +4,6 @@ Atlanta Falcons,28,OPEN,
 Baltimore Ravens,36,OPEN,
 Buffalo Bills,60,OPEN,
 Carolina Panthers,30,OPEN,
-Chicago Bears,45,SOLD,em23x5
 Cincinnati Bengals,46,OPEN,
 Cleveland Browns,50,OPEN,
 Dallas Cowboys,40,OPEN,
@@ -18,7 +17,6 @@ Kansas City Chiefs,80,OPEN,
 Las Vegas Raiders,110,OPEN,
 Los Angeles Chargers,30,OPEN,
 Los Angeles Rams,60,OPEN,
-Miami Dolphins,19.2,SOLD,jamesnev14725
 Minnesota Vikings,32,OPEN,
 New England Patriots,90,OPEN,
 New Orleans Saints,44,OPEN,
@@ -26,8 +24,13 @@ New York Giants,46,OPEN,
 New York Jets,32,OPEN,
 Philadelphia Eagles,40,OPEN,
 Pittsburgh Steelers,32,OPEN,
-San Francisco 49ers,37.8,SOLD,pandemiccardzuk
 Seattle Seahawks,50,OPEN,
 Tampa Bay Buccaneers,44,OPEN,
 Tennessee Titans,44,OPEN,
-Washington Commanders,24,SOLD,djbbq
+#6,56,SOLD,em23x5
+#20,24,SOLD,jamesnev14725
+#28,54,SOLD,pandemiccardzuk
+Miami Dolphins,24,OPEN,
+San Francisco 49ers,54,OPEN,
+Washington Commanders,32,OPEN,
+Chicago Bears,56,OPEN,
