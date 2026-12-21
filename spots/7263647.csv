@@ -1,33 +1,34 @@
 spot,price,state,buyer
 Arizona Cardinals,275,OPEN,
 Atlanta Falcons,80,OPEN,
-Baltimore Ravens,130,OPEN,
+Baltimore Ravens,120,SOLD,jconn2279
 Buffalo Bills,300,OPEN,
-Carolina Panthers,130,OPEN,
-Chicago Bears,300,OPEN,
+Carolina Panthers,120,SOLD,jespri45013
+Chicago Bears,280,SOLD,mackdaddy640
 Cincinnati Bengals,230,OPEN,
 Cleveland Browns,200,OPEN,
 Dallas Cowboys,225,OPEN,
 Denver Broncos,230,OPEN,
 Detroit Lions,160,SOLD,chrissch61027
-Green Bay Packers,70,OPEN,
+Green Bay Packers,70,SOLD,mackdaddy640
 Houston Texans,70,OPEN,
 Indianapolis Colts,85,OPEN,
 Jacksonville Jaguars,90,OPEN,
-Kansas City Chiefs,260,OPEN,
+Kansas City Chiefs,229,SOLD,scully2013
 Las Vegas Raiders,600,OPEN,
-Los Angeles Chargers,75,OPEN,
+Los Angeles Chargers,75,SOLD,jespri45013
 Los Angeles Rams,280,OPEN,
 Miami Dolphins,85,OPEN,
-Minnesota Vikings,130,OPEN,
+Minnesota Vikings,110.5,SOLD,pie252525
 New England Patriots,360,OPEN,
 New Orleans Saints,200,OPEN,
-New York Giants,250,OPEN,
+New York Giants,215,SOLD,notorreyous
 New York Jets,200,OPEN,
 Philadelphia Eagles,200,OPEN,
 Pittsburgh Steelers,190,OPEN,
 San Francisco 49ers,260,OPEN,
-Seattle Seahawks,180,OPEN,
+Seattle Seahawks,160,SOLD,jespri45013
 Tampa Bay Buccaneers,225,OPEN,
 Tennessee Titans,250,OPEN,
-Washington Commanders,180,OPEN,
+Washington Commanders,155,SOLD,jespri45013
+Houston Texans,70,SOLD,famousfish1986

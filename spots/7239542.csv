@@ -1,34 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals/Phoenix Suns/Diamondbacks - HEAT,,OPEN,
-Atlanta Falcons/Hawks/Braves - HEAT,,OPEN,
-Baltimore Ravens/Sacramento Kings/Orioles - HEAT,,OPEN,
-Buffalo Bills/Toronto Raptors/Blue Jays - HEAT,,OPEN,
-Carolina Panthers/Charlotte Hornets - HEAT,,OPEN,
-Chicago Bears/Bulls/Cubs - HEAT,,OPEN,
-Cincinnati Bengals/Reds - HEAT,,OPEN,
-Cleveland Browns/Cavaliers/Guardians - HEAT,,OPEN,
-Dallas Cowboys/Mavericks/Texas Rangers - HEAT,,OPEN,
-Denver Broncos/Nuggets/Colorado Rockies - HEAT,,OPEN,
-Detroit Lions/Pistons/Tigers - HEAT,,OPEN,
-Green Bay Packers/Milwaukee Bucks/Brewers - HEAT,,OPEN,
-Houston Texans/Rockets/Astros - HEAT,,OPEN,
-Indianapolis Colts/Indiana Pacers/Chicago White Sox - HEAT,,OPEN,
-Jacksonville Jaguars/San Diego Padres - HEAT,,OPEN,
-Kansas City Chiefs/Oklahoma City Thunder/Royals - HEAT,,OPEN,
-Las Vegas Raiders/Utah Jazz/Oakland A's  -HEAT,,OPEN,
-Los Angeles Chargers/Clippers/Dodgers - HEAT,,OPEN,
-Los Angeles Rams/Lakers/Angels - HEAT,,OPEN,
-Miami Dolphins/Heat/Marlins - HEAT,,OPEN,
-Minnesota Vikings/Timberwolves/Twins - HEAT,,OPEN,
-New England Patriots/Boston Celtics/Red Sox - HEAT,,OPEN,
-New Orleans Saints/Pelicans - HEAT,,OPEN,
-New York Giants/Knicks/Yankees - HEAT,,OPEN,
-New York Jets/Nets/Mets - HEAT,,OPEN,
-Philadelphia Eagles/76ers/Phillies - HEAT,,OPEN,
-Pittsburgh Steelers/San Antonio Spurs/Pirates - HEAT,,OPEN,
-San Francisco 49ers/Golden State Warriors/Giants - HEAT,,OPEN,
-Seattle Seahawks/Portland Trailblazers/Mariners - HEAT,,OPEN,
-Tampa Bay Buccaneers/Orlando Magic/Rays - HEAT,,OPEN,
-Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals - HEAT,,OPEN,
-Washington Commanders/Wizards/Nationals - HEAT,,OPEN,
-MISC - HEAT,,OPEN,
+Arizona Cardinals/Phoenix Suns/Diamondbacks - HEAT,22,SOLD,jdubb41
+Atlanta Falcons/Hawks/Braves - HEAT,16,SOLD,marnic89632
+Baltimore Ravens/Sacramento Kings/Orioles - HEAT,34,SOLD,kaleb1030
+Buffalo Bills/Toronto Raptors/Blue Jays - HEAT,190,SOLD,zfent0301
+Carolina Panthers/Charlotte Hornets - HEAT,9,SOLD,kaleb1030
+Chicago Bears/Bulls/Cubs - HEAT,190,SOLD,taylormaness
+Cincinnati Bengals/Reds - HEAT,180,SOLD,taylormaness
+Cleveland Browns/Cavaliers/Guardians - HEAT,224,SOLD,mikebww13
+Dallas Cowboys/Mavericks/Texas Rangers - HEAT,180,SOLD,credit_card_declined
+Denver Broncos/Nuggets/Colorado Rockies - HEAT,180,SOLD,credit_card_declined
+Detroit Lions/Pistons/Tigers - HEAT,180,SOLD,codykylo
+Green Bay Packers/Milwaukee Bucks/Brewers - HEAT,185,SOLD,mikebww13
+Houston Texans/Rockets/Astros - HEAT,11,SOLD,jup1317
+Indianapolis Colts/Indiana Pacers/Chicago White Sox - HEAT,15,SOLD,jup1317
+Jacksonville Jaguars/San Diego Padres - HEAT,185,SOLD,marnic89632
+Kansas City Chiefs/Oklahoma City Thunder/Royals - HEAT,225,SOLD,taylormaness
+Las Vegas Raiders/Utah Jazz/Oakland A's  -HEAT,150,SOLD,jsellzcards
+Los Angeles Chargers/Clippers/Dodgers - HEAT,250,SOLD,dj_jay_keez
+Los Angeles Rams/Lakers/Angels - HEAT,155,SOLD,jsellzcards
+Miami Dolphins/Heat/Marlins - HEAT,13,SOLD,codykylo
+Minnesota Vikings/Timberwolves/Twins - HEAT,180,SOLD,credit_card_declined
+New England Patriots/Boston Celtics/Red Sox - HEAT,175,SOLD,codykylo
+New Orleans Saints/Pelicans - HEAT,10,SOLD,taco647383
+New York Giants/Knicks/Yankees - HEAT,194,SOLD,taylormaness
+New York Jets/Nets/Mets - HEAT,11,SOLD,taco647383
+Philadelphia Eagles/76ers/Phillies - HEAT,195,SOLD,zfent0301
+Pittsburgh Steelers/San Antonio Spurs/Pirates - HEAT,194,SOLD,miracleseats
+San Francisco 49ers/Golden State Warriors/Giants - HEAT,167,SOLD,jsellzcards
+Seattle Seahawks/Portland Trailblazers/Mariners - HEAT,23,SOLD,jsellzcards
+Tampa Bay Buccaneers/Orlando Magic/Rays - HEAT,185,SOLD,mikebww13
+Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals - HEAT,165,SOLD,jsellzcards
+Washington Commanders/Wizards/Nationals - HEAT,11,SOLD,kaleb1030
+MISC - HEAT,220,SOLD,mikebww13
+#6,185,SOLD,mikebww13
+#9,185,SOLD,zfent0301
+#12,185,SOLD,credit_card_declined
+#17,190,SOLD,taylormaness
+#20,185,SOLD,taylormaness
+#21,180,SOLD,taylormaness
+#23,150,SOLD,taylormaness
+#24,185,SOLD,codykylo
+#26,182,SOLD,credit_card_declined
+#28,135,SOLD,credit_card_declined
+#30,150,SOLD,jsellzcards
+#34,39,SOLD,kaleb1030
+#42,20,SOLD,jsellzcards

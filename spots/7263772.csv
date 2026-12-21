@@ -1,39 +1,60 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-🧦STOCKING STUFFER🧦,,OPEN,
+Arizona Cardinals,135,SOLD,steamymotorboat
+Atlanta Falcons,29,SOLD,jb1963
+Baltimore Ravens,96,SOLD,dupbrent
+Buffalo Bills,120,SOLD,undisclosedinformation
+Carolina Panthers,59,SOLD,dupbrent
+Chicago Bears,91,SOLD,cwhee23
+Cincinnati Bengals,135,SOLD,undisclosedinformation
+Cleveland Browns,98,SOLD,undisclosedinformation
+Dallas Cowboys,91,SOLD,dupbrent
+Denver Broncos,58,SOLD,otoom22
+Detroit Lions,135,SOLD,undisclosedinformation
+Green Bay Packers,13,SOLD,jacobz2736
+Houston Texans,77,SOLD,ryancro33395
+Indianapolis Colts,21,SOLD,steamymotorboat
+Jacksonville Jaguars,6,SOLD,dropndimes
+Kansas City Chiefs,134,SOLD,spyy134
+Las Vegas Raiders,23,SOLD,danm033080
+Los Angeles Chargers,139,SOLD,joseperk
+Los Angeles Rams,116,SOLD,dupbrent
+Miami Dolphins,23,SOLD,steamymotorboat
+Minnesota Vikings,145,SOLD,steamymotorboat
+New England Patriots,135,SOLD,joseperk
+New Orleans Saints,20,SOLD,steamymotorboat
+New York Giants,149,SOLD,aldog714
+New York Jets,21,SOLD,otoom22
+Philadelphia Eagles,88,SOLD,dupbrent
+Pittsburgh Steelers,126,SOLD,brando7110
+San Francisco 49ers,137,SOLD,aldog714
+Seattle Seahawks,30,SOLD,weijulia09976
+Tampa Bay Buccaneers,12,SOLD,peterupinyou85
+Tennessee Titans,23,SOLD,weijulia09976
+Washington Commanders,22,SOLD,steamymotorboat
+MISC,145,SOLD,undisclosedinformation
+DOWNTOWN,150,SOLD,steamymotorboat
+DOWNTOWN,145,SOLD,undisclosedinformation
+DOWNTOWN,160,SOLD,weijulia09976
+DOWNTOWN,49,SOLD,dupbrent
+🧦STOCKING STUFFER🧦,120,SOLD,cwhee23
+T,133,SOLD,aldog714
+T,143,SOLD,undisclosedinformation
+T,165,SOLD,undisclosedinformation
+T,128,SOLD,undisclosedinformation
+T,140,SOLD,undisclosedinformation
+T,160,SOLD,undisclosedinformation
+T,121,SOLD,spyy134
+T,145,SOLD,joseperk
+T,125,SOLD,cwhee23
+T,97,SOLD,dupbrent
+T,94,SOLD,dupbrent
+T,92,SOLD,dupbrent
+T,94,SOLD,steamymotorboat
+T,99,SOLD,steamymotorboat
+T,106,SOLD,cwhee23
+T,105,SOLD,cwhee23
+T,82,SOLD,ryancro33395
+T,72,SOLD,dupbrent
+T,65,SOLD,steamymotorboat
+T,55,SOLD,dupbrent
+T,64,SOLD,otoom22

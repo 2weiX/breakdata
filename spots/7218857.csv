@@ -1,33 +1,25 @@
 spot,price,state,buyer
-Las Vegas Raiders,249,OPEN,
-Kansas City Chiefs,169,OPEN,
-New England Patriots,149,OPEN,
-Los Angeles Rams,139,OPEN,
+Las Vegas Raiders,199.2,SOLD,alb0911
+Kansas City Chiefs,135.2,SOLD,alb0911
 San Francisco 49ers,129,SOLD,svmartinez408
-Chicago Bears,119,OPEN,
-Arizona Cardinals,109,OPEN,
-Tampa Bay Buccaneers,99,OPEN,
-Buffalo Bills,99,OPEN,
-Seattle Seahawks,89,OPEN,
-Cincinnati Bengals,89,OPEN,
-Tennessee Titans,79,OPEN,
-Denver Broncos,79,OPEN,
-Dallas Cowboys,69,OPEN,
-Detroit Lions,69,OPEN,
-Cleveland Browns,69,OPEN,
-New York Giants,59,OPEN,
-Philadelphia Eagles,59,OPEN,
-Pittsburgh Steelers,59,OPEN,
-Washington Commanders,59,OPEN,
-New Orleans Saints,59,OPEN,
-Baltimore Ravens,59,OPEN,
-Minnesota Vikings,49,OPEN,
-New York Jets,49,OPEN,
-Carolina Panthers,49,OPEN,
-Green Bay Packers,39,OPEN,
-Miami Dolphins,39,OPEN,
-Houston Texans,39,OPEN,
-Jacksonville Jaguars,29,OPEN,
-Los Angeles Chargers,29,OPEN,
-Indianapolis Colts,29,OPEN,
-Atlanta Falcons,24,OPEN,
+Chicago Bears,95.2,SOLD,alb0911
+Arizona Cardinals,76.3,SOLD,clayballs5
+Tampa Bay Buccaneers,79.2,SOLD,alb0911
+Buffalo Bills,79.2,SOLD,alb0911
+Seattle Seahawks,63,SOLD,kevlnha
+Cincinnati Bengals,71.2,SOLD,alb0911
+Tennessee Titans,59,SOLD,jbryanwhite
+Dallas Cowboys,46,SOLD,gablub
+New York Giants,47.2,SOLD,alb0911
+Philadelphia Eagles,30,SOLD,gablub
+Pittsburgh Steelers,45,SOLD,jackstaniielscards
+Washington Commanders,45,SOLD,shermtheripper
+Baltimore Ravens,32,SOLD,gablub
+Green Bay Packers,30,SOLD,thacaslan
+Houston Texans,13,SOLD,gablub
+Los Angeles Chargers,23.2,SOLD,clayballs5
+Atlanta Falcons,30,SOLD,alb0911
+Los Angeles Rams/ Dolphins,120,SOLD,bonusbeers
+"BRONCOS, LIONS, BROWNS",150,SOLD,alb0911
+New Orleans Saints/ Panthers/ Jets,100,SOLD,alb0911
+Minnesota Vikings/ Colts,70,SOLD,savagewrestlingcollectibles
