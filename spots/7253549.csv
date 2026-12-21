@@ -1,34 +1,49 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,11,SOLD,jesgar29487
+Atlanta Falcons,135,SOLD,stovejobs
+Baltimore Ravens,140,SOLD,pocket_protector
+Buffalo Bills,131,SOLD,jksportkc
+Carolina Panthers,110,SOLD,magicman4192
+Chicago Bears,340,SOLD,magicman4192
+Cincinnati Bengals,105,SOLD,pocket_protector
+Cleveland Browns,132,SOLD,rcustodio13
+Dallas Cowboys,133,SOLD,fthatwheel
+Denver Broncos,115,SOLD,rob_goose
+Detroit Lions,109.25,SOLD,cardshark2k
+Green Bay Packers,125,SOLD,meykel67
+Houston Texans,7,SOLD,cardshark2k
+Indianapolis Colts,118,SOLD,lyricaldreidel44
+Jacksonville Jaguars,135,SOLD,patoc15119
+Kansas City Chiefs,135,SOLD,meykel67
+Las Vegas Raiders,116,SOLD,magicman4192
+Los Angeles Chargers,145,SOLD,rob_goose
+Los Angeles Rams,152,SOLD,sullymeboy
+Miami Dolphins,7,SOLD,magicman4192
+Minnesota Vikings,134,SOLD,rob_goose
+New England Patriots,140,SOLD,stovejobs
+New Orleans Saints,11,SOLD,jesgar29487
+New York Giants,125,SOLD,patoc15119
+New York Jets,5,SOLD,cardshark2k
+Philadelphia Eagles,145,SOLD,rob_goose
+Pittsburgh Steelers,150,SOLD,patoc15119
+San Francisco 49ers,145,SOLD,jksportkc
+Seattle Seahawks,105,SOLD,meykel67
+Tampa Bay Buccaneers,130,SOLD,nlindstrom84
+Tennessee Titans,9,SOLD,jesgar29487
+Washington Commanders,130,SOLD,meykel67
+MISC,145,SOLD,sullymeboy
+#1,130,SOLD,meykel67
+#3,135,SOLD,meykel67
+#6,143,SOLD,sullymeboy
+#8,150,SOLD,sullymeboy
+#15,135,SOLD,rcustodio13
+#16,141,SOLD,rob_goose
+#21,130,SOLD,jksportkc
+#24,141,SOLD,jksportkc
+#27,126,SOLD,magicman4192
+#28,94,SOLD,meykel67
+#30,104,SOLD,pocket_protector
+#33,100,SOLD,cardshark2k
+#35,89,SOLD,meykel67
+#36,96,SOLD,lyricaldreidel44
+#39,125,SOLD,patoc15119

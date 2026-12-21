@@ -1,38 +1,38 @@
 spot,price,state,buyer
-"Alabama, Akron, Appalachian St",39,OPEN,
-"Arizona State, Colorado",27,OPEN,
+"Alabama, Akron, Appalachian St",30,SOLD,gavins03
+"Arizona State, Colorado",27,SOLD,madcap158
 "Arkansas, Navy",20,SOLD,death23
-"Baylor, Virginia Tech",37,OPEN,
-"Boston College, Boise State",28,OPEN,
-"California, Cincinnati",44,OPEN,
-"Clemson, Auburn",32,OPEN,
+"Baylor, Virginia Tech",19,OPEN,
+"Boston College, Boise State",15,OPEN,
+"California, Cincinnati",20,SOLD,semmanuele
+"Clemson, Auburn",22.4,SOLD,mrbaseball101
 Florida,79,OPEN,
-"Florida State, Delaware",29,OPEN,
-"Georgia, Wyoming",41,OPEN,
+"Florida State, Delaware",16,OPEN,
+"Georgia, Wyoming",28,OPEN,
 "Houston, Iowa",19,SOLD,flawlesswallace
-"Indiana, Georgia Tech",46,OPEN,
-"Kansas, Louisiana",29,OPEN,
-"Kansas State, Minnesota",27,OPEN,
-"Louisville, Charlotte",24,OPEN,
-Maryland,38,OPEN,
+"Indiana, Georgia Tech",33,OPEN,
+"Kansas, Louisiana",16,OPEN,
+"Kansas State, Minnesota",15,OPEN,
+"Louisville, Charlotte",17,OPEN,
+Maryland,19,OPEN,
 "Miami, LSU",125,SOLD,ryangil64462
-Michigan,84,OPEN,
-"Nebraska, New Mexico",42,OPEN,
+Michigan,67,SOLD,linkin21
+"Nebraska, New Mexico",24,OPEN,
 "Northwestern, North Carolina",30,SOLD,dougbart64
 Notre Dame ,70,SOLD,nicholasber34651
 Ohio State ,59,OPEN,
 Oklahoma ,72,OPEN,
-Oklahoma State ,99,OPEN,
-"Ole Miss, Penn State",48,OPEN,
+Oklahoma State ,80,SOLD,harleyguy1285
+"Ole Miss, Penn State",34,OPEN,
 "Oregon, NC State, BYU, Fresno st",100,SOLD,nicholasber34651
-"Pittsburgh, Purdue",32,OPEN,
-"Rutgers, Michigan State",39,OPEN,
+"Pittsburgh, Purdue",19,OPEN,
+"Rutgers, Michigan State",21,OPEN,
 "San Diego State, Missouri",19,OPEN,
-"SMU, Texas State",14,OPEN,
+"SMU, Texas State",1,SOLD,linkin21
 South Carolina,59,OPEN,
-"Stanford, Syracuse, Southern Mississippi",24,OPEN,
-"TCU, UCLA",33,OPEN,
-Tennessee,39,OPEN,
+"Stanford, Syracuse, Southern Mississippi",10,OPEN,
+"TCU, UCLA",17,OPEN,
+Tennessee,19,OPEN,
 Texas,70,SOLD,nicholasber34651
 "Texas A&M, Tulsa",49,OPEN,
 "Texas Tech, UNLV",59,OPEN,
@@ -40,4 +40,4 @@ Texas,70,SOLD,nicholasber34651
 USC,89,OPEN,
 "Utah, Vanderbilt",28,SOLD,kragarrett29257
 "Wake Forest, West Virginia",20,SOLD,sirripsalotbabygotpacks
-"Washington, Virginia",35,OPEN,
+"Washington, Virginia",18,OPEN,

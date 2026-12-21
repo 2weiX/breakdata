@@ -1,36 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals*,,OPEN,
-Atlanta Falcons*,,OPEN,
-Baltimore Ravens*,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys*,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions*,,OPEN,
-Green Bay Packers*,,OPEN,
-Houston Texans*,,OPEN,
-Indianapolis Colts*,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs*,,OPEN,
-Las Vegas Raiders*,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams*,,OPEN,
-Miami Dolphins*,,OPEN,
-Minnesota Vikings*,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers*,,OPEN,
-San Francisco 49ers*,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers*,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-GOLD HIT!,,OPEN,
-GOLD HIT!,,OPEN,
-GOLD HIT!,,OPEN,
+Atlanta Falcons*,18,SOLD,tonytbone317
+Baltimore Ravens*,21,SOLD,billytoomey
+Buffalo Bills,21,SOLD,geezer42
+Carolina Panthers,21,SOLD,bigpush55
+Cleveland Browns,20,SOLD,glennleb
+Dallas Cowboys*,19,SOLD,geezer42
+Denver Broncos,22,SOLD,glennleb
+Detroit Lions*,16,SOLD,bigpush55
+Green Bay Packers*,21,SOLD,glennleb
+Houston Texans*,20,SOLD,hayestoomey
+Indianapolis Colts*,22,SOLD,glennleb
+Kansas City Chiefs*,17,SOLD,tmcnevin15
+Los Angeles Chargers,23,SOLD,mdegma
+Los Angeles Rams*,25,SOLD,glennleb
+Miami Dolphins*,17,SOLD,bigpush55
+Minnesota Vikings*,20,SOLD,glennleb
+New England Patriots,18,SOLD,bigpush55
+New Orleans Saints,20,SOLD,glennleb
+New York Giants,20,SOLD,bigpush55
+New York Jets,21,SOLD,billytoomey
+Philadelphia Eagles,20,SOLD,glennleb
+San Francisco 49ers*,20,SOLD,glennleb
+Seattle Seahawks,19,SOLD,geezer42
+Tampa Bay Buccaneers*,32,SOLD,glennleb
+Tennessee Titans,22,SOLD,bigpush55
+Washington Commanders,8,SOLD,jasonbed80295
+GOLD HIT!,16,SOLD,tonytbone317
+GOLD HIT!,22,SOLD,glennleb
+GOLD HIT!,22,SOLD,glennleb
+Las Vegas Raiders,17,SOLD,lawthe
+#11,18,SOLD,glennleb
+"Cincinnati Bengals, Jacksonville Jaguars",50,SOLD,mdegma
+Arizona Cardinals,23,SOLD,hayestoomey
+"Chicago Bears, Pittsburgh Steelers",57,SOLD,glennleb
+#23,21,SOLD,glennleb
+MISC,20,SOLD,tmcnevin15

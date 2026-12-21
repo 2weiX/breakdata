@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,50,OPEN,
-Atlanta Falcons,18,OPEN,
-Baltimore Ravens,35,OPEN,
-Buffalo Bills,44,OPEN,
+Arizona Cardinals,25,SOLD,_beer_budget_
+Atlanta Falcons,4,SOLD,jacwil37282
+Baltimore Ravens,15,SOLD,jacwil37282
+Buffalo Bills,24,SOLD,gingerbrorips
 Carolina Panthers,18,SOLD,higgs_1324
-Chicago Bears,35,OPEN,
-Cincinnati Bengals,60,OPEN,
-Cleveland Browns,28,OPEN,
-Dallas Cowboys,35,OPEN,
-Denver Broncos,25,OPEN,
-Detroit Lions,38,OPEN,
-Green Bay Packers,25,OPEN,
-Houston Texans,22,OPEN,
-Indianapolis Colts,12,OPEN,
-Jacksonville Jaguars,25,OPEN,
-Kansas City Chiefs,60,OPEN,
-Las Vegas Raiders,80,OPEN,
-Los Angeles Chargers,22,OPEN,
-Los Angeles Rams,44,OPEN,
-Miami Dolphins,15,OPEN,
-Minnesota Vikings,28,OPEN,
-New England Patriots,44,OPEN,
-New Orleans Saints,30,OPEN,
-New York Giants,35,OPEN,
-New York Jets,30,OPEN,
-Philadelphia Eagles,30,OPEN,
-Pittsburgh Steelers,22,OPEN,
+Chicago Bears,20,SOLD,jacwil37282
+Cincinnati Bengals,20,SOLD,higgs_1324
+Cleveland Browns,16,SOLD,_beer_budget_
+Dallas Cowboys,15,SOLD,gingerbrorips
+Denver Broncos,13,SOLD,_beer_budget_
+Detroit Lions,32.3,SOLD,lostinthesauce_777
+Green Bay Packers,12,SOLD,higgs_1324
+Houston Texans,5,SOLD,jacwil37282
+Indianapolis Colts,6,SOLD,pick75
+Jacksonville Jaguars,10,SOLD,higgs_1324
+Kansas City Chiefs,48,SOLD,petermic99328
+Las Vegas Raiders,56,SOLD,zeniecards
+Los Angeles Chargers,1,SOLD,jacwil37282
+Los Angeles Rams,26,SOLD,zeniecards
+Miami Dolphins,5,SOLD,gavla1996
+Minnesota Vikings,14,SOLD,jacwil37282
+New England Patriots,25,SOLD,gingerbrorips
+New Orleans Saints,10,SOLD,gingerbrorips
+New York Giants,28,SOLD,petermic99328
+New York Jets,12,SOLD,_beer_budget_
+Philadelphia Eagles,10,SOLD,jacwil37282
+Pittsburgh Steelers,13,SOLD,spdrcrx
 San Francisco 49ers,72,SOLD,darciswe
-Seattle Seahawks,35,OPEN,
-Tampa Bay Buccaneers,35,OPEN,
-Tennessee Titans,50,OPEN,
-Washington Commanders,28,OPEN,
+Seattle Seahawks,15,SOLD,gingerbrorips
+Tampa Bay Buccaneers,15,SOLD,petermic99328
+Tennessee Titans,23,SOLD,_beer_budget_
+Washington Commanders,12,SOLD,_beer_budget_

@@ -1,36 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Blue Box,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Blue Box,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Blue Box,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Carolina Panthers,,OPEN,
-Seattle Seahawks,,OPEN,
-Indianapolis Colts,,OPEN,
+Arizona Cardinals,8,SOLD,queen_cards1230
+Atlanta Falcons,8,SOLD,neeleyjl
+Baltimore Ravens,7,SOLD,busterdean22
+Buffalo Bills,8,SOLD,eztrangd
+Blue Box,10,SOLD,queen_cards1230
+Chicago Bears,8,SOLD,eztrangd
+Cincinnati Bengals,12,SOLD,eztrangd
+Cleveland Browns,12,SOLD,eztrangd
+Dallas Cowboys,7,SOLD,901_tnt
+Denver Broncos,10,SOLD,eztrangd
+Detroit Lions,5,SOLD,colez_cardz
+Green Bay Packers,9,SOLD,colez_cardz
+Houston Texans,5,SOLD,eztrangd
+Blue Box,10,SOLD,queen_cards1230
+Jacksonville Jaguars,5,SOLD,colez_cardz
+Kansas City Chiefs,6,SOLD,trentrob14670
+Las Vegas Raiders,6,SOLD,pressurepacksdepot
+Los Angeles Chargers,7,SOLD,jessensei
+Los Angeles Rams,8,SOLD,eztrangd
+Miami Dolphins,7,SOLD,colez_cardz
+Minnesota Vikings,7,SOLD,jimdur67110
+New England Patriots,8,SOLD,jessensei
+New Orleans Saints,7,SOLD,901_tnt
+New York Jets,8,SOLD,colez_cardz
+Philadelphia Eagles,9,SOLD,colez_cardz
+Pittsburgh Steelers,9,SOLD,arizonaripz
+San Francisco 49ers,7,SOLD,neeleyjl
+Blue Box,11,SOLD,colez_cardz
+Tampa Bay Buccaneers,15,SOLD,michaellow33232
+Tennessee Titans,10,SOLD,colez_cardz
+Washington Commanders,11,SOLD,busterdean22
+Carolina Panthers,9,SOLD,jordanlov
+Seattle Seahawks,5,SOLD,arizonaripz
+Indianapolis Colts,10,SOLD,neeleyjl
+#5,8,SOLD,eztrangd
+#7,13,SOLD,901_tnt
+#13,8,SOLD,901_tnt
+NY,5,SOLD,neeleyjl

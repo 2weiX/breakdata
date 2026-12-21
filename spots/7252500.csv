@@ -1,44 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-FBS INDEPENDENT,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-SEC,,OPEN,
-CONF USA,,OPEN,
-MOUNTAIN WEST,,OPEN,
-ACC,,OPEN,
-AMERICAN,,OPEN,
-MAC + JACKSON ST,,OPEN,
-SUN BELT,,OPEN,
-PAC 12,,OPEN,
+Arizona Cardinals,19,SOLD,jayarod
+Atlanta Falcons,19,SOLD,bmac9278
+Baltimore Ravens,17,SOLD,dougd128
+Buffalo Bills,19,SOLD,dougd128
+Carolina Panthers,18,SOLD,plastered2850
+Chicago Bears,18,SOLD,calebdanielhubert
+Cincinnati Bengals,16,SOLD,calebdanielhubert
+Cleveland Browns,15,SOLD,hidden_college47
+Dallas Cowboys,18,SOLD,dougd128
+Denver Broncos,17,SOLD,nbern99
+Detroit Lions,14,SOLD,jayarod
+Green Bay Packers,16,SOLD,jeandav1424
+Houston Texans,19,SOLD,kmacdaddy8
+Indianapolis Colts,18,SOLD,hidden_college47
+Jacksonville Jaguars,17,SOLD,calebdanielhubert
+Kansas City Chiefs,20,SOLD,plastered2850
+Las Vegas Raiders,19,SOLD,calebdanielhubert
+Los Angeles Chargers,22,SOLD,rosyrebel
+Los Angeles Rams,17,SOLD,dougd128
+Miami Dolphins,17,SOLD,plastered2850
+Minnesota Vikings,15,SOLD,stevousa6
+New England Patriots,22,SOLD,nbern99
+New Orleans Saints,19,SOLD,jayarod
+New York Giants,16,SOLD,hidden_college47
+New York Jets,22,SOLD,nbern99
+Philadelphia Eagles,19,SOLD,plastered2850
+Pittsburgh Steelers,19,SOLD,jeandav1424
+San Francisco 49ers,20,SOLD,jeandav1424
+Seattle Seahawks,18,SOLD,jayarod
+Tampa Bay Buccaneers,17,SOLD,calebdanielhubert
+Tennessee Titans,22,SOLD,jayarod
+Washington Commanders,16,SOLD,dougd128
+FBS INDEPENDENT,17,SOLD,kmacdaddy8
+BIG 10,17,SOLD,rosyrebel
+BIG 12,17,SOLD,dougd128
+SEC,17,SOLD,celebrinionly
+CONF USA,17,SOLD,celebrinionly
+MOUNTAIN WEST,18,SOLD,kmacdaddy8
+ACC,18,SOLD,kmacdaddy8
+AMERICAN,19,SOLD,plastered2850
+MAC + JACKSON ST,17,SOLD,rosyrebel
+SUN BELT,18,SOLD,hidden_college47
+PAC 12,19,SOLD,kmacdaddy8
+#5,16,SOLD,calebdanielhubert
+#8,17,SOLD,jayarod
+#44,22,SOLD,hidden_college47
+#45,19,SOLD,dougd128

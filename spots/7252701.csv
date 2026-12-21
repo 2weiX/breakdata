@@ -1,34 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,27,SOLD,nfcardcorner
+Atlanta Falcons,26,SOLD,bailey1013
+Baltimore Ravens,117,SOLD,jwalk12
+Buffalo Bills,150,SOLD,flandersnj32
+Carolina Panthers,176,SOLD,sullymeboy
+Cincinnati Bengals,145,SOLD,captainchunkss
+Cleveland Browns,152,SOLD,nfcardcorner
+Dallas Cowboys,110,SOLD,bailey1013
+Denver Broncos,108,SOLD,captainchunkss
+Detroit Lions,73,SOLD,nfcardcorner
+Green Bay Packers,55,SOLD,nfcardcorner
+Houston Texans,206,SOLD,phill_mianis
+Indianapolis Colts,39,SOLD,steamymotorboat
+Jacksonville Jaguars,101,SOLD,calmer_than_you_are
+Kansas City Chiefs,190,SOLD,calmer_than_you_are
+Las Vegas Raiders,115,SOLD,nfcardcorner
+Los Angeles Chargers,120,SOLD,delidad3
+Los Angeles Rams,145,SOLD,flandersnj32
+Miami Dolphins,39,SOLD,redsniper1976
+Minnesota Vikings,220,SOLD,flandersnj32
+New England Patriots,131,SOLD,calmer_than_you_are
+New Orleans Saints,42,SOLD,bailey1013
+New York Giants,160,SOLD,phill_mianis
+New York Jets,165,SOLD,nfcardcorner
+Philadelphia Eagles,161,SOLD,sullymeboy
+San Francisco 49ers,206,SOLD,phill_mianis
+Seattle Seahawks,100,SOLD,haydenredd
+Tampa Bay Buccaneers,140,SOLD,tylerc3234
+Tennessee Titans,140,SOLD,bailey1013
+Washington Commanders,43,SOLD,redsniper1976
+MISC,71,SOLD,bailey1013
+T,211,SOLD,flandersnj32
+T,146,SOLD,tylerc3234
+T,165,SOLD,sullymeboy
+"Chicago Bears, Pittsburgh Steelers",395,SOLD,tylerc3234
+T,100,SOLD,calmer_than_you_are
+T,151,SOLD,delidad3
+T,151,SOLD,delidad3
+T,110,SOLD,phill_mianis
+T,135,SOLD,captainchunkss
+T,147,SOLD,flandersnj32
+T,106,SOLD,haydenredd
+T,88,SOLD,bailey1013

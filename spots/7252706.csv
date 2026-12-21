@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,165,SOLD,kingnothing_84
+Atlanta Falcons,180,SOLD,brettlau
+Baltimore Ravens,200,SOLD,tylerc3234
+Buffalo Bills,185,SOLD,tylerc3234
+Carolina Panthers,145,SOLD,tylerc3234
+Chicago Bears,181,SOLD,cisners_onlysams
+Cincinnati Bengals,215,SOLD,cisners_onlysams
+Cleveland Browns,220,SOLD,cisners_onlysams
+Dallas Cowboys,231,SOLD,brettlau
+Detroit Lions,166,SOLD,brocklam
+Green Bay Packers,141,SOLD,tylerc3234
+Jacksonville Jaguars,170,SOLD,kingnothing_84
+Kansas City Chiefs,206,SOLD,flandersnj32
+Las Vegas Raiders,195,SOLD,captainchunkss
+Los Angeles Chargers,225,SOLD,captainchunkss
+Los Angeles Rams,220,SOLD,tylerc3234
+Miami Dolphins,120,SOLD,cisners_onlysams
+Minnesota Vikings,201,SOLD,tylerc3234
+New England Patriots,155,SOLD,nfcardcorner
+New Orleans Saints,190,SOLD,kingnothing_84
+New York Giants,195,SOLD,cisners_onlysams
+New York Jets,195,SOLD,cisners_onlysams
+Philadelphia Eagles,180,SOLD,interestedparty
+Pittsburgh Steelers,180,SOLD,flandersnj32
+San Francisco 49ers,200,SOLD,tylerc3234
+Seattle Seahawks,231,SOLD,phill_mianis
+Tampa Bay Buccaneers,120,SOLD,tylerc3234
+Tennessee Titans,145,SOLD,tylerc3234
+Washington Commanders,165,SOLD,captainchunkss
+T,210,SOLD,cisners_onlysams
+"Denver Broncos, Houston Texans",200,SOLD,tylerc3234
+T,150,SOLD,phill_mianis
+T,156,SOLD,interestedparty
+T,117,SOLD,tylerc3234
+T,540,SOLD,tylerc3234
+T,170,SOLD,captainchunkss
+T,160,SOLD,captainchunkss
+T,165,SOLD,phill_mianis
+T,176,SOLD,captainchunkss
+"Indianapolis Colts, MISC",205,SOLD,blessdd

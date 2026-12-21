@@ -1,36 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals*,,OPEN,
-Atlanta Falcons*,,OPEN,
-Baltimore Ravens*,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys*,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions*,,OPEN,
-Green Bay Packers*,,OPEN,
-Houston Texans*,,OPEN,
-Indianapolis Colts*,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs*,,OPEN,
-Las Vegas Raiders*,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams*,,OPEN,
-Miami Dolphins*,,OPEN,
-Minnesota Vikings*,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers*,,OPEN,
-San Francisco 49ers*,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers*,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-GOLD HIT!,,OPEN,
-MICRO MOSAIC!,,OPEN,
-GOLD HIT!,,OPEN,
+Atlanta Falcons*,22,SOLD,jasonbed80295
+Baltimore Ravens*,16,SOLD,spetony331
+Buffalo Bills,14,SOLD,mdegma
+Carolina Panthers,7,SOLD,spetony331
+Chicago Bears,17,SOLD,spetony331
+Cincinnati Bengals,16,SOLD,jdpem
+Cleveland Browns,17,SOLD,davdavid91552
+Dallas Cowboys*,21,SOLD,spetony331
+Denver Broncos,23,SOLD,redlegsalllday
+Detroit Lions*,15,SOLD,spetony331
+Green Bay Packers*,17,SOLD,cbledz
+Houston Texans*,21,SOLD,apexhits1
+Indianapolis Colts*,21,SOLD,redlegsalllday
+Jacksonville Jaguars,17,SOLD,spetony331
+Los Angeles Chargers,16,SOLD,mdegma
+Los Angeles Rams*,25,SOLD,jurgz
+Miami Dolphins*,25,SOLD,mdegma
+Minnesota Vikings*,18,SOLD,davdavid91552
+New England Patriots,19,SOLD,spetony331
+New Orleans Saints,20,SOLD,datdude52
+New York Jets,19,SOLD,taymay07705
+Philadelphia Eagles,19,SOLD,jasonbed80295
+San Francisco 49ers*,21,SOLD,mdegma
+Seattle Seahawks,21,SOLD,jurgz
+Tampa Bay Buccaneers*,27,SOLD,jurgz
+Tennessee Titans,12,SOLD,camcav
+Washington Commanders,10,SOLD,bigpush55
+GOLD HIT!,20,SOLD,jurgz
+MICRO MOSAIC!,21,SOLD,jasonbed80295
+GOLD HIT!,23,SOLD,cbledz
+Pittsburgh Steelers,17,SOLD,spetony331
+#6,19,SOLD,spetony331
+#7,20,SOLD,jurgz
+#8,23,SOLD,jurgz
+#19,21,SOLD,cbledz
+#21,22,SOLD,jurgz
+"Kansas City Chiefs*, New York Giants",38,SOLD,mdegma
+#26,21,SOLD,jasonbed80295
+Arizona Cardinals,16,SOLD,davdavid91552
+Las Vegas Raiders,19,SOLD,davdavid91552
+MISC,25,SOLD,apexhits1

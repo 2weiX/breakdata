@@ -1,36 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals*,,OPEN,
-Atlanta Falcons*,,OPEN,
-Baltimore Ravens*,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys*,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions*,,OPEN,
-Green Bay Packers*,,OPEN,
-Houston Texans*,,OPEN,
-Indianapolis Colts*,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs*,,OPEN,
-Las Vegas Raiders*,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams*,,OPEN,
-Miami Dolphins*,,OPEN,
-Minnesota Vikings*,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers*,,OPEN,
-San Francisco 49ers*,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers*,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-GOLD HIT!,,OPEN,
-GOLD HIT!,,OPEN,
-GOLD HIT!,,OPEN,
+Atlanta Falcons*,16,SOLD,thatsjakescard
+Baltimore Ravens*,19,SOLD,travis_pontes
+Buffalo Bills,12,SOLD,sublimevilc
+Carolina Panthers,19,SOLD,2glowrider
+Chicago Bears,20,SOLD,kyle_is_wild
+Cincinnati Bengals,18,SOLD,oregansports69
+Cleveland Browns,20,SOLD,cardboardsnatcha
+Dallas Cowboys*,23,SOLD,2glowrider
+Denver Broncos,24,SOLD,travis_pontes
+Detroit Lions*,28,SOLD,ryanfra49600
+Green Bay Packers*,19,SOLD,kyle_is_wild
+Houston Texans*,22,SOLD,jasonbed80295
+Indianapolis Colts*,17,SOLD,oregansports69
+Jacksonville Jaguars,16,SOLD,cardboardsnatcha
+Kansas City Chiefs*,16,SOLD,lawthe
+Los Angeles Chargers,17,SOLD,oregansports69
+Los Angeles Rams*,16,SOLD,mayedaycards
+Miami Dolphins*,16,SOLD,kzcollectibles1
+Minnesota Vikings*,40,SOLD,2glowrider
+New England Patriots,27,SOLD,mayedaycards
+New Orleans Saints,16,SOLD,painterblake
+New York Giants,20,SOLD,2glowrider
+New York Jets,13,SOLD,2glowrider
+Philadelphia Eagles,17,SOLD,2glowrider
+Pittsburgh Steelers*,21,SOLD,sublimevilc
+San Francisco 49ers*,18,SOLD,2glowrider
+Seattle Seahawks,21,SOLD,2glowrider
+Tampa Bay Buccaneers*,15,SOLD,lawthe
+Tennessee Titans,15,SOLD,jasonbed80295
+Washington Commanders,17,SOLD,ryanfra49600
+GOLD HIT!,16,SOLD,mayedaycards
+GOLD HIT!,23,SOLD,thatsjakescard
+GOLD HIT!,21,SOLD,2glowrider
+#5,16,SOLD,kyle_is_wild
+Las Vegas Raiders,18,SOLD,cardboardsnatcha
+#9,19,SOLD,kyle_is_wild
+#18,16,SOLD,sublimevilc
+#19,22,SOLD,sublimevilc
+Arizona Cardinals,16,SOLD,sublimevilc
+MISC,22,SOLD,sublimevilc

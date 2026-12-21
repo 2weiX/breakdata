@@ -1,11 +1,11 @@
 spot,price,state,buyer
-AFC East,,OPEN,
-AFC North,,OPEN,
-AFC South,,OPEN,
-AFC West,,OPEN,
-NFC East,,OPEN,
-NFC North,,OPEN,
-NFC South,,OPEN,
-NFC West,,OPEN,
-Jordan/Kobe,,OPEN,
-MISCELANEOUS,,OPEN,
+AFC East,15,SOLD,transparent_cards
+AFC North,14,SOLD,transparent_cards
+AFC South,12,SOLD,916kid
+AFC West,15,SOLD,gman2375
+NFC East,16,SOLD,916kid
+NFC North,15,SOLD,ryanfra49600
+NFC South,17,SOLD,ryanfra49600
+NFC West,16,SOLD,transparent_cards
+Jordan/Kobe,17,SOLD,ryanfra49600
+MISCELANEOUS,18,SOLD,transparent_cards

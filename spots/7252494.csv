@@ -1,8 +1,7 @@
 spot,price,state,buyer
-BIG 10,18,SOLD,calebdanielhubert
 Pittsburgh Steelers,16,SOLD,labelle22
 Kansas City Chiefs,17,SOLD,calebdanielhubert
-Carolina Panthers,16,SOLD,rosyrebel
+Carolina Panthers,10,SOLD,ken_shoemaker
 New England Patriots,29,SOLD,calebdanielhubert
 Tampa Bay Buccaneers,17,SOLD,thecolinjones4
 Cincinnati Bengals,15,SOLD,thecolinjones4
@@ -11,4 +10,36 @@ Cleveland Browns,15,SOLD,rosyrebel
 Indianapolis Colts,15,SOLD,grantlin56878
 Chicago Bears,23,SOLD,grantlin56878
 Arizona Cardinals,16,SOLD,calebdanielhubert
-#13,1,OPEN,
+"Green Bay Packers, BIG 10",18,SOLD,calebdanielhubert
+Las Vegas Raiders,16,SOLD,rosyrebel
+New York Giants,18,SOLD,labelle22
+Miami Dolphins,19,SOLD,nlenz2433
+Jacksonville Jaguars,28,SOLD,calebdanielhubert
+Los Angeles Chargers,29,SOLD,calebdanielhubert
+BIG 12,16,SOLD,thecolinjones4
+Buffalo Bills,17,SOLD,calebdanielhubert
+Minnesota Vikings,19,SOLD,stevousa6
+San Francisco 49ers,18,SOLD,calebdanielhubert
+FBS INDEPENDENT,16,SOLD,rosyrebel
+Atlanta Falcons,1,SOLD,thecolinjones4
+MOUNTAIN WEST,16,SOLD,stevousa6
+Dallas Cowboys,16,SOLD,calebdanielhubert
+Seattle Seahawks,15,SOLD,ken_shoemaker
+Washington Commanders,18,SOLD,labelle22
+Detroit Lions,32,SOLD,labelle22
+Denver Broncos,15,SOLD,calebdanielhubert
+#29,17,SOLD,rosyrebel
+#30,16,SOLD,dougd128
+New York Jets,15,SOLD,dougd128
+SEC,17,SOLD,rosyrebel
+ACC,15,SOLD,dougd128
+Baltimore Ravens,15,SOLD,dougd128
+Los Angeles Rams,15,SOLD,jasonpat99958
+SUN BELT,10,SOLD,dougd128
+PAC 12,12,SOLD,ken_shoemaker
+MAC + JACKSON ST,16,SOLD,calebdanielhubert
+Tennessee Titans,15,SOLD,dougd128
+AMERICAN,11,SOLD,calebdanielhubert
+Houston Texans,16,SOLD,calebdanielhubert
+Philadelphia Eagles,1,SOLD,dougd128
+CONF USA,21,SOLD,calebdanielhubert

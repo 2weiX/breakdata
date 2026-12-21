@@ -1,38 +1,61 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
+Arizona Cardinals,103,SOLD,heynowsports
+Atlanta Falcons,71,SOLD,sweensween6
+Baltimore Ravens,86,SOLD,codygro1922
+Buffalo Bills,95,SOLD,caseyask
+Carolina Panthers,101,SOLD,tylerc3234
+Chicago Bears,201,SOLD,sullymeboy
+Cincinnati Bengals,86,SOLD,nfcardcorner
+Cleveland Browns,0,SOLD,caseyask
+Dallas Cowboys,151,SOLD,sullymeboy
+Denver Broncos,72,SOLD,sweensween6
+Detroit Lions,112,SOLD,weijulia09976
+Green Bay Packers,93,SOLD,sweensween6
+Houston Texans,32,SOLD,ramswin1
+Indianapolis Colts,34,SOLD,nfcardcorner
+Jacksonville Jaguars,49,SOLD,rluce1023
+Kansas City Chiefs,135,SOLD,sweensween6
+Las Vegas Raiders,35,SOLD,nfcardcorner
+Los Angeles Chargers,136,SOLD,cardford
+Los Angeles Rams,150,SOLD,phill_mianis
+Miami Dolphins,42,SOLD,domcot87
+Minnesota Vikings,186,SOLD,sullymeboy
+New England Patriots,146,SOLD,delidad3
+New Orleans Saints,40,SOLD,nfcardcorner
+New York Giants,100,SOLD,cardford
+New York Jets,40,SOLD,phill_mianis
+Philadelphia Eagles,68,SOLD,jordanmas1130
+Pittsburgh Steelers,171,SOLD,sullymeboy
+San Francisco 49ers,130,SOLD,delidad3
+Seattle Seahawks,73,SOLD,ramswin1
+Tampa Bay Buccaneers,95,SOLD,rluce1023
+Tennessee Titans,25,SOLD,phill_mianis
+Washington Commanders,109,SOLD,tomscuz00
+MISC,116,SOLD,phill_mianis
+DOWNTOWN,195,SOLD,caseyask
+DOWNTOWN,161,SOLD,sweensween6
+DOWNTOWN,140,SOLD,weijulia09976
+DOWNTOWN,105,SOLD,phill_mianis
+T,140,SOLD,sullymeboy
+T,140,SOLD,sullymeboy
+T,193,SOLD,sullymeboy
+T,195,SOLD,sullymeboy
+T,190,SOLD,caseyask
+T,148,SOLD,delidad3
+T,77.35,SOLD,cardford
+T,149,SOLD,sullymeboy
+T,169,SOLD,sullymeboy
+T,0,SOLD,caseyask
+T,120,SOLD,tylerc3234
+T,91,SOLD,sweensween6
+T,94,SOLD,caseyask
+T,78,SOLD,ramswin1
+T,80,SOLD,sweensween6
+T,83,SOLD,weijulia09976
+T,105,SOLD,tomscuz00
+T,100,SOLD,weijulia09976
+T,99,SOLD,phill_mianis
+T,90,SOLD,rluce1023
+T,83,SOLD,weijulia09976
+T,94,SOLD,rluce1023
+T,96,SOLD,phill_mianis
