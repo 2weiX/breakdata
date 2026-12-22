@@ -2,7 +2,6 @@ spot,price,state,buyer
 #1,9,OPEN,
 #2,9,OPEN,
 #3,9,OPEN,
-#4,9,OPEN,
 #5,9,OPEN,
 #6,9,OPEN,
 #7,9,OPEN,
@@ -23,7 +22,6 @@ spot,price,state,buyer
 #22,9,OPEN,
 #23,9,OPEN,
 #24,9,OPEN,
-#25,9,OPEN,
 #26,9,OPEN,
 #27,9,OPEN,
 #28,9,OPEN,
@@ -31,3 +29,5 @@ spot,price,state,buyer
 #30,9,OPEN,
 #31,9,OPEN,
 #32,9,OPEN,
+#4,9,SOLD,makrele2000
+#25,9,SOLD,makrele2000

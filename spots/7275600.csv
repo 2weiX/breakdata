@@ -1,33 +1,22 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Philadelphia Eagles,9,SOLD,ghostbuster11582
+Miami Dolphins,9,SOLD,ratana1344
+Cincinnati Bengals,9,SOLD,ghostbuster11582
+Denver Broncos,11,SOLD,ratana1344
+Las Vegas Raiders,11,SOLD,jduncan24
+Arizona Cardinals,11,SOLD,jbouchie
+San Francisco 49ers,17,SOLD,glea44
+Los Angeles Rams,16,SOLD,glea44
+"Carolina Panthers, Tennessee Titans",22,SOLD,jduncan24
+Washington Commanders,13,SOLD,ghostbuster11582
+Atlanta Falcons,12,SOLD,jbouchie
+Pittsburgh Steelers,11,SOLD,ghostbuster11582
+"Detroit Lions, Houston Texans",20,SOLD,ratana1344
+"Baltimore Ravens, Minnesota Vikings",25,SOLD,glea44
+"Chicago Bears, Dallas Cowboys",24,SOLD,jarrodrshort1978
+"Cleveland Browns, Seattle Seahawks",25,SOLD,ghostbuster11582
+"New England Patriots, New York Giants",27,SOLD,erich1974
+"Los Angeles Chargers, Tampa Bay Buccaneers",30,SOLD,ratana1344
+"Buffalo Bills, Green Bay Packers",29,SOLD,erich1974
+"New Orleans Saints, New York Jets",29,SOLD,jbouchie
+"Indianapolis Colts, Jacksonville Jaguars, Kansas City Chiefs",34,SOLD,tchammy91

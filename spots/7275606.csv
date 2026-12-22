@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Cleveland Browns,15,SOLD,da1time
+"Baltimore Ravens, Los Angeles Rams, New York Jets",8,SOLD,erich1974
+Minnesota Vikings,11,SOLD,erich1974
+Cincinnati Bengals,11,SOLD,erich1974
+New Orleans Saints,11,SOLD,erich1974
+Arizona Cardinals,11,SOLD,erich1974
+Detroit Lions,12,SOLD,erich1974
+Green Bay Packers,12,SOLD,erich1974
+Denver Broncos,12,SOLD,erich1974
+Buffalo Bills,12,SOLD,erich1974
+Kansas City Chiefs,10,SOLD,erich1974
+Atlanta Falcons,12,SOLD,erich1974
+Carolina Panthers,10,SOLD,erich1974
+Las Vegas Raiders,11,SOLD,erich1974
+New York Giants,11,SOLD,erich1974
+Philadelphia Eagles,12,SOLD,erich1974
+Indianapolis Colts,12,SOLD,erich1974
+Dallas Cowboys,13,SOLD,erich1974
+Tennessee Titans,13,SOLD,tommyhow
+Tampa Bay Buccaneers,13,SOLD,erich1974
+Seattle Seahawks,13,SOLD,erich1974
+Miami Dolphins,14,SOLD,erich1974
+Chicago Bears,14,SOLD,erich1974
+Pittsburgh Steelers,15,SOLD,erich1974
+San Francisco 49ers,15,SOLD,erich1974
+Washington Commanders,16,SOLD,erich1974
+New England Patriots,16,SOLD,erich1974
+"Jacksonville Jaguars, Los Angeles Chargers",14,SOLD,trent67743468
+Houston Texans,18,SOLD,erich1974
