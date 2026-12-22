@@ -1,29 +1,16 @@
 spot,price,state,buyer
-Arizona Cardinals,12,OPEN,
 Atlanta Falcons,6,OPEN,
 Baltimore Ravens,8,SOLD,kawara
 Buffalo Bills,9,SOLD,stampede_cards
-Chicago Bears,10,OPEN,
-Cincinnati Bengals,8,OPEN,
-Cleveland Browns,8,OPEN,
-Dallas Cowboys,8,OPEN,
-Denver Broncos,8,OPEN,
-Detroit Lions,10,OPEN,
 Green Bay Packers,7,OPEN,
 Houston Texans,5,OPEN,
-Indianapolis Colts,5,OPEN,
 Jacksonville Jaguars,6,OPEN,
 Kansas City Chiefs,14,SOLD,chrisrlz
-Las Vegas Raiders,28,OPEN,
 Los Angeles Chargers,5,OPEN,
-Los Angeles Rams,15,OPEN,
-New Orleans Saints,10,OPEN,
 New York Jets,10,OPEN,
 Philadelphia Eagles,10,OPEN,
 San Francisco 49ers,12,SOLD,marcmontana77
 Seattle Seahawks,12,OPEN,
-Tampa Bay Buccaneers,8,OPEN,
-Washington Commanders,8,OPEN,
 Carolina Panthers,5,SOLD,fkoglu
 Miami Dolphins,8,SOLD,barabas34
 Minnesota Vikings,8,SOLD,barabas34
@@ -31,3 +18,15 @@ New England Patriots,12,SOLD,csabapigler
 New York Giants,12,SOLD,jimmy7216
 Pittsburgh Steelers,8,SOLD,bokeeh
 Tennessee Titans,10,SOLD,makrele2000
+Cardinals + Colts,13,SOLD,tiwanakutv
+Chicago Bears,10,SOLD,kondi_tcs
+Cincinnati Bengals,6.4,SOLD,stampede_cards
+Cleveland Browns,6.4,SOLD,kondi_tcs
+Dallas Cowboys,7,SOLD,murmel74
+Denver Broncos,6.8,SOLD,nokturas
+Detroit Lions,10,SOLD,jimmy7216
+Las Vegas Raiders,25,SOLD,kondi_tcs
+Los Angeles Rams,15,SOLD,kondi_tcs
+New Orleans Saints,8.5,SOLD,csabapigler
+Tampa Bay Buccaneers,6.8,SOLD,murmel74
+Washington Commanders,6.4,SOLD,fabian_93

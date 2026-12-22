@@ -1,0 +1,38 @@
+spot,price,state,buyer
+#1,3,SOLD,sonia3210
+San Francisco 49ers,5,SOLD,sonia3210
+Washington Commanders,3,SOLD,benking77_82
+Philadelphia Eagles,5,SOLD,higher32
+SELECT BLASTER,9,SOLD,robertcan54
+Detroit Lions,11,SOLD,robertcan54
+Green Bay Packers,11,SOLD,robertcan54
+Los Angeles Rams,12,SOLD,robertcan54
+New England Patriots,11,SOLD,strawhatbanditant
+SELECT BLASTER,10,SOLD,robertcan54
+Cleveland Browns,11,SOLD,robertcan54
+Atlanta Falcons,16,SOLD,gusbarry
+Minnesota Vikings,10,SOLD,robertcan54
+Seattle Seahawks,10,SOLD,strawhatbanditant
+Baltimore Ravens,13,SOLD,strawhatbanditant
+New York Jets,8,SOLD,gusbarry
+Arizona Cardinals,8,SOLD,robertcan54
+New Orleans Saints,9,SOLD,strawhatbanditant
+SELECT BLASTER,10,SOLD,dabear65
+Tennessee Titans,13,SOLD,dabear65
+#21,15,SOLD,raiderkev7
+SELECT BLASTER,14,SOLD,strawhatbanditant
+Cincinnati Bengals,10,SOLD,b_kos
+Denver Broncos,8,SOLD,b_kos
+Buffalo Bills,11,SOLD,b_kos
+Las Vegas Raiders,11,SOLD,jkeller622
+Dallas Cowboys,9,SOLD,strawhatbanditant
+Pittsburgh Steelers,8,SOLD,compeck0612
+Indianapolis Colts,8,SOLD,strawhatbanditant
+Miami Dolphins,9,SOLD,strawhatbanditant
+Jacksonville Jaguars,8,SOLD,mal1094
+New York Giants,9,SOLD,mal1094
+Los Angeles Chargers,9,SOLD,compeck0612
+Tampa Bay Buccaneers,8,SOLD,sonia3210
+Carolina Panthers,7,SOLD,strawhatbanditant
+Chicago Bears,7,SOLD,mal1094
+Houston Texans,6,SOLD,mal1094

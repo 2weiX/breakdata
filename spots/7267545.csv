@@ -1,47 +1,48 @@
 spot,price,state,buyer
 Arizona Cardinals,25,SOLD,jwhitt1979
-Atlanta Falcons,15,OPEN,
-Baltimore Ravens,20,OPEN,
-Buffalo Bills,20,OPEN,
 Carolina Panthers,8,SOLD,jwoods1969
-Chicago Bears,25,OPEN,
-Cincinnati Bengals,10,OPEN,
-Cleveland Browns,10,OPEN,
 Dallas Cowboys,50,SOLD,mitzi912
-Denver Broncos,20,OPEN,
-Detroit Lions,50,OPEN,
-Green Bay Packers,30,OPEN,
-Houston Texans,10,OPEN,
-Indianapolis Colts,25,OPEN,
 Kansas City Chiefs,15,SOLD,mitzi912
 Las Vegas Raiders,20,SOLD,mitzi912
-Los Angeles Chargers,20,OPEN,
-Los Angeles Rams,20,OPEN,
-Miami Dolphins,10,OPEN,
-Minnesota Vikings,40,OPEN,
-New England Patriots,40,OPEN,
-New Orleans Saints,20,OPEN,
 New York Giants,20,SOLD,mitzi912
-New York Jets,10,OPEN,
-Philadelphia Eagles,10,OPEN,
-Pittsburgh Steelers,30,OPEN,
-San Francisco 49ers,25,OPEN,
-Seattle Seahawks,10,OPEN,
 Tampa Bay Buccaneers,20,SOLD,jwhitt1979
-Tennessee Titans,15,OPEN,
-Washington Commanders,10,OPEN,
-Alabama,20,OPEN,
-Georgia Bulldogs,30,OPEN,
-Kentucky,10,OPEN,
-LSU,20,OPEN,
-Ole Miss ,30,OPEN,
-Texas,15,OPEN,
 "All other SEC (Arkansas,Missou,Oklahoma,SC",15,SOLD,mitzi912
-BYU,10,OPEN,
 Ohio State,26,SOLD,stephenang30023
-Oregon,20,OPEN,
-USC,20,OPEN,
-Indiana,10,OPEN,
 Big 12 (not BYU),15,SOLD,jwoods1969
-Michigan,20,OPEN,
 Jacksonville Jaguars,10,SOLD,saj221974
+Atlanta Falcons,12,SOLD,larsonscardvault
+Buffalo Bills,20,SOLD,maiken92
+Chicago Bears,25,SOLD,wgil14
+Cincinnati Bengals,6,SOLD,67412169guppy
+Cleveland Browns,10,SOLD,brian34358
+Denver Broncos,14,SOLD,4k_cardzz
+Detroit Lions,30,SOLD,uptruebreed
+Green Bay Packers,15,SOLD,willb79
+Houston Texans,5,SOLD,willb79
+Indianapolis Colts,25,SOLD,rarecandycardz1
+Los Angeles Chargers,8,SOLD,maiken92
+Rams and Ravens,30,SOLD,diesel_sports_cards
+Miami Dolphins,7,SOLD,jwoods1969
+Minnesota Vikings,28,SOLD,4k_cardzz
+New England Patriots,18,SOLD,uptruebreed
+New Orleans Saints,14,SOLD,4k_cardzz
+New York Jets,10,SOLD,brian34358
+Philadelphia Eagles,10,SOLD,larsonscardvault
+Pittsburgh Steelers,15,SOLD,uptruebreed
+San Francisco 49ers,18,SOLD,4k_cardzz
+Seattle Seahawks,2,SOLD,wgil14
+Tennessee Titans,11,SOLD,4k_cardzz
+Washington Commanders,10,SOLD,brian34358
+Alabama,20,SOLD,rarecandycardz1
+Kentucky,7,SOLD,brandonbor13631
+LSU,14,SOLD,maiken92
+Ole Miss ,21,SOLD,brandonbor13631
+Texas,11,SOLD,stephenang30023
+BYU,10,SOLD,brandonbor13631
+Oregon,16,SOLD,uptruebreed
+USC,14,SOLD,brandonbor13631
+Indiana,1,SOLD,ubcnmeballin
+Michigan,16,SOLD,uptruebreed
+Notre Dame,16,SOLD,jamon8886
+Bengals,4,SOLD,jayart27642
+ACC all teams,20,SOLD,brandonbor13631

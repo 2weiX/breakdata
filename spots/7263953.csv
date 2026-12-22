@@ -2,7 +2,6 @@ spot,price,state,buyer
 Arizona Cardinals,7,OPEN,
 Atlanta Falcons,2,OPEN,
 Baltimore Ravens,4,OPEN,
-Buffalo Bills,5,OPEN,
 Cincinnati Bengals,6,OPEN,
 Cleveland Browns,4,OPEN,
 Dallas Cowboys,4,OPEN,
@@ -31,3 +30,4 @@ Washington Commanders,3,OPEN,
 Carolina Panthers,2,SOLD,fkoglu
 Chicago Bears,4,SOLD,fkoglu
 Tennessee Titans,3,SOLD,fkoglu
+Buffalo Bills,5,SOLD,marvderhalunke

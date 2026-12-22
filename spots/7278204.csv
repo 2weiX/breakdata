@@ -1,31 +1,28 @@
 spot,price,state,buyer
-Atlanta Hawks,,OPEN,
-Boston Celtics,,OPEN,
-Brooklyn Nets,,OPEN,
-Charlotte Hornets,,OPEN,
-Chicago Bulls,,OPEN,
-Cleveland Cavaliers,,OPEN,
-Dallas Mavericks,,OPEN,
-Denver Nuggets,,OPEN,
-Detroit Pistons,,OPEN,
-Golden State Warriors,,OPEN,
-Houston Rockets,,OPEN,
-Indiana Pacers,,OPEN,
-Los Angeles Clippers,,OPEN,
-Los Angeles Lakers,,OPEN,
-Memphis Grizzlies,,OPEN,
-Miami Heat,,OPEN,
-Milwaukee Bucks,,OPEN,
-Minnesota Timberwolves,,OPEN,
-New Orleans Pelicans,,OPEN,
-New York Knicks,,OPEN,
-Oklahoma City Thunder,,OPEN,
-Orlando Magic,,OPEN,
-Philadelphia 76ers,,OPEN,
-Phoenix Suns,,OPEN,
-Portland Trail Blazers,,OPEN,
-Sacramento Kings,,OPEN,
-San Antonio Spurs,,OPEN,
-Toronto Raptors,,OPEN,
-Utah Jazz,,OPEN,
-Washington Wizards,,OPEN,
+Boston Celtics,16,SOLD,beom_lucky
+New York Knicks,16,SOLD,beom_lucky
+Oklahoma City Thunder,12,SOLD,beom_lucky
+Orlando Magic,15,SOLD,beom_lucky
+Miami Heat,18,SOLD,beom_lucky
+Utah Jazz,18,SOLD,beom_lucky
+Denver Nuggets,21,SOLD,blck_n_yellow
+Phoenix Suns,16,SOLD,dopecardsinc
+Chicago Bulls,18,SOLD,bensok62115
+Washington Wizards,15,SOLD,blck_n_yellow
+Los Angeles Lakers,17,SOLD,blck_n_yellow
+Golden State Warriors,14,SOLD,gerryo
+Houston Rockets,18,SOLD,blck_n_yellow
+Atlanta Hawks,14,SOLD,beom_lucky
+Brooklyn Nets,16,SOLD,phannihilate
+Memphis Grizzlies,15,SOLD,spacymacs
+"Detroit Pistons, Philadelphia 76ers",32,SOLD,bensok62115
+Toronto Raptors,12,SOLD,spacymacs
+Indiana Pacers,11,SOLD,spacymacs
+San Antonio Spurs,12,SOLD,blck_n_yellow
+Milwaukee Bucks,11,SOLD,bensok62115
+Dallas Mavericks,20,SOLD,phannihilate
+Minnesota Timberwolves,8,SOLD,phannihilate
+New Orleans Pelicans,12,SOLD,officer_farva
+Sacramento Kings,22,SOLD,officer_farva
+"Charlotte Hornets, Los Angeles Clippers, Portland Trail Blazers",20,SOLD,jmr2397
+Cleveland Cavaliers,16,SOLD,jmr2397

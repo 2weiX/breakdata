@@ -1,33 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+"Indianapolis Colts, New England Patriots",15,SOLD,lightingace
+"Cleveland Browns, Green Bay Packers",15,SOLD,mojo_rips_breaks
+"Philadelphia Eagles, Tennessee Titans",14,SOLD,gregorygra
+"Dallas Cowboys, Seattle Seahawks",14,SOLD,chuckapp
+"Carolina Panthers, Miami Dolphins",13,SOLD,squirrelboy44
+"Chicago Bears, Jacksonville Jaguars",13,SOLD,mojo_rips_breaks
+"Buffalo Bills, Pittsburgh Steelers",14,SOLD,gregorygra
+"Baltimore Ravens, Washington Commanders",13,SOLD,chuckapp
+"Denver Broncos, New Orleans Saints",12,SOLD,squirrelboy44
+"Atlanta Falcons, New York Giants",10,SOLD,jduncan24
+Los Angeles Chargers,4,SOLD,mcktravis
+Arizona Cardinals,5,SOLD,mcktravis
+Las Vegas Raiders,7,SOLD,cncsiu
+Houston Texans,4,SOLD,squirrelboy44
+Kansas City Chiefs,5,SOLD,erich1974
+Los Angeles Rams,5,SOLD,erich1974
+Cincinnati Bengals,8,SOLD,erich1974
+Minnesota Vikings,7,SOLD,erich1974
+San Francisco 49ers,7,SOLD,erich1974
+New York Jets,8,SOLD,erich1974
+Tampa Bay Buccaneers,6,SOLD,erich1974
+Detroit Lions,27,SOLD,cncsiu

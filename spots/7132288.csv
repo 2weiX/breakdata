@@ -1,8 +1,6 @@
 spot,price,state,buyer
 "All Other ACC (Charlotte, GA Tech, NC State, UNC, Syracuse)",15,SOLD,wooand
 "All Other Big 10 (MN, Purdue)",20,SOLD,ddavis41
-"All Other Big 12 (Arizona, Cincinnati, Colorado)",24,OPEN,
-"All Other Pac 12 (Fresno State, SDSU, Texas St.)",30,OPEN,
 "All Others (Akron, App State, Delaware, Louisiana, Marshall, Navy, New Mexico, Southern Miss, Tulsa, UCONN, UNLV, W. Michigan, Wyoming)",66,SOLD,sargecards84
 Alabama,35,SOLD,keepelevated
 Arizona State,32,SOLD,sargecards84
@@ -59,3 +57,5 @@ Wisconsin,8.5,SOLD,sargecards84
 "Iowa, Iowa St.",18,SOLD,shipripz
 Michigan State,8,SOLD,gatorraid319
 Kansas State,12,SOLD,chrislee2026
+"All Other Big 12 (Arizona, Cincinnati, Colorado)",21,SOLD,tommygeo29351
+"All Other Pac 12 (Fresno State, SDSU, Texas St.)",24,SOLD,chrislee2026
