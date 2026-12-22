@@ -1,8 +1,8 @@
 spot,price,state,buyer
 Baltimore Ravens,93,SOLD,fiskeeee
 Cincinnati Bengals,77,SOLD,matthewpit56262
-#3,81,SOLD,fiskeeee
-#4,78,SOLD,fiskeeee
+T,81,SOLD,fiskeeee
+T,78,SOLD,fiskeeee
 CHASER 12,92,SOLD,fiskeeee
 Chicago Bears,88,SOLD,matthewpit56262
 CHASER 3,85,SOLD,fiskeeee
@@ -10,29 +10,29 @@ CHASER 4,88,SOLD,matthewpit56262
 CHASER 5,87,SOLD,fiskeeee
 CHASER 7,82,SOLD,matthewpit56262
 Buffalo Bills,61,SOLD,matthewpit56262
-#12,35,SOLD,matthewpit56262
+T,35,SOLD,matthewpit56262
 Kansas City Chiefs,63,SOLD,matthewpit56262
 CHASER 6,62,SOLD,beebosports
 BOX 7,74,SOLD,fiskeeee
-#16,99,SOLD,fiskeeee
-#17,95,SOLD,matthewpit56262
+T,99,SOLD,fiskeeee
+T,95,SOLD,matthewpit56262
 BOX 11,105,SOLD,fiskeeee
 BOX 10,78,SOLD,matthewpit56262
 CHASER 11,67,SOLD,matthewpit56262
-#21,42,SOLD,fiskeeee
-#22,62,SOLD,fiskeeee
+T,42,SOLD,fiskeeee
+T,62,SOLD,fiskeeee
 CHASER 8,66,SOLD,matthewpit56262
 Los Angeles Rams,59,SOLD,fiskeeee
-#25,53,SOLD,matthewpit56262
+T,53,SOLD,matthewpit56262
 Pittsburgh Steelers,63,SOLD,fiskeeee
 BOX 6,64,SOLD,fiskeeee
 BOX 3,66,SOLD,matthewpit56262
 BOX 5,59,SOLD,fiskeeee
 CHASER 2,20,SOLD,matthewpit56262
 Carolina Panthers,50,SOLD,matthewpit56262
-#32,46,SOLD,matthewpit56262
+T,46,SOLD,matthewpit56262
 Houston Texans,45,SOLD,mushi37333
-#34,62,SOLD,fiskeeee
+T,62,SOLD,fiskeeee
 BOX 9,63,SOLD,matthewpit56262
 CHASER 9,58,SOLD,saapatrick
 BOX 2,53,SOLD,fiskeeee
@@ -41,11 +41,17 @@ BOX 4,53,SOLD,saapatrick
 CHASER 1,60,SOLD,rordoggage
 Cleveland Browns,45,SOLD,fiskeeee
 CHASER 10,39,SOLD,rordoggage
-#43,50,SOLD,frenchiemydawg
+T,50,SOLD,frenchiemydawg
 BOX 8,49,SOLD,frenchiemydawg
-#45,71,SOLD,frenchiemydawg
+T,71,SOLD,frenchiemydawg
 BOX 1,30,SOLD,saapatrick
 Seattle Seahawks,31,SOLD,rordoggage
 Los Angeles Chargers,39,SOLD,rordoggage
 Tampa Bay Buccaneers,31,SOLD,ryangab24449
-#50,1,OPEN,
+New England Patriots,38,SOLD,tsauka98
+Denver Broncos,30,SOLD,ryangab24449
+Miami Dolphins,26,SOLD,rordoggage
+Washington Commanders,26,SOLD,rordoggage
+New Orleans Saints,19,SOLD,rordoggage
+Indianapolis Colts,22,SOLD,rordoggage
+New York Jets,34,SOLD,rordoggage
