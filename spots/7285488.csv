@@ -1,5 +1,47 @@
 spot,price,state,buyer
-Jacksonville Jaguars,26,SOLD,cklittleton
+Jacksonville Jaguars,8,SOLD,spill_the_cards
 #2,28,SOLD,cklittleton
 New York Giants,28,SOLD,cklittleton
-#4,1,OPEN,
+#1,26,SOLD,cklittleton
+New England Patriots,16,SOLD,spill_the_cards
+Los Angeles Rams,16,SOLD,nquesadilla
+Chicago Bears,19,SOLD,rob2003
+Detroit Lions,24,SOLD,spill_the_cards
+#8,16,SOLD,mikef0789
+Minnesota Vikings,23,SOLD,mikef0789
+Green Bay Packers,25,SOLD,spill_the_cards
+#11,18,SOLD,aintnowaybro
+#12,19,SOLD,aintnowaybro
+Dallas Cowboys,21,SOLD,aintnowaybro
+Los Angeles Chargers,28,SOLD,chittybreak
+#15,24,SOLD,cklittleton
+Las Vegas Raiders,22,SOLD,aintnowaybro
+Denver Broncos,17,SOLD,wolf_of_norton_st
+Buffalo Bills,22,SOLD,mikef0789
+MISC,17,SOLD,cklittleton
+Cleveland Browns,22,SOLD,cklittleton
+#21,19,SOLD,solebed95
+Philadelphia Eagles,31,SOLD,solebed95
+Tampa Bay Buccaneers,26,SOLD,solebed95
+#24,33,SOLD,solebed95
+#25,19,SOLD,rhekm_cards
+Washington Commanders,25,SOLD,rhekm_cards
+Kansas City Chiefs,24,SOLD,rhekm_cards
+#28,25,SOLD,mrdingo
+San Francisco 49ers,28,SOLD,rhekm_cards
+Cincinnati Bengals,22,SOLD,mrdingo
+Pittsburgh Steelers,17,SOLD,jc13669
+#32,10,SOLD,solebed95
+Houston Texans,13,SOLD,jesse00
+#34,16,SOLD,mrdingo
+Carolina Panthers,11,SOLD,mrdingo
+Atlanta Falcons,19,SOLD,solebed95
+#37,10,SOLD,mrdingo
+#38,10,SOLD,spill_the_cards
+New Orleans Saints,8,SOLD,mrdingo
+Arizona Cardinals,8,SOLD,mrdingo
+New York Jets,10,SOLD,wolf_of_norton_st
+Baltimore Ravens,10,SOLD,wolf_of_norton_st
+TITANS,10,SOLD,wolf_of_norton_st
+Indianapolis Colts,8,SOLD,wolf_of_norton_st
+Miami Dolphins,7,SOLD,davdavid91552

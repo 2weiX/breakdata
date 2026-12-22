@@ -1,33 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,36,SOLD,saintnickb
+Atlanta Falcons,16,SOLD,maxsmash
+Baltimore Ravens,53,SOLD,saintnickb
+Buffalo Bills,16,SOLD,dannyp51
+Carolina Panthers,69,SOLD,saintnickb
+Chicago Bears,40,SOLD,dannyp51
+Cincinnati Bengals,24,SOLD,canes469
+Dallas Cowboys,34,SOLD,miketbb3
+Denver Broncos,32,SOLD,canes469
+Detroit Lions,34,SOLD,canes469
+Green Bay Packers,20,SOLD,dannyp51
+Houston Texans,19,SOLD,dannyp51
+Indianapolis Colts,14,SOLD,dannyp51
+Jacksonville Jaguars,16,SOLD,dannyp51
+Kansas City Chiefs,45,SOLD,relaxplz
+Los Angeles Chargers,19,SOLD,canes469
+Miami Dolphins,27,SOLD,miketbb3
+Minnesota Vikings,43,SOLD,canes469
+New York Giants,42,SOLD,canes469
+New York Jets,33,SOLD,canes469
+Philadelphia Eagles,18,SOLD,dannyp51
+Pittsburgh Steelers,22,SOLD,senskerips
+Seattle Seahawks,32,SOLD,dannyp51
+Tampa Bay Buccaneers,42,SOLD,saintnickb
+Tennessee Titans,18,SOLD,dannyp51
+Washington Commanders,30,SOLD,martymar89504
+"Cleveland Browns, Las Vegas Raiders",16,SOLD,canes469
+"Los Angeles Rams, New England Patriots",38,SOLD,canes469
+"New Orleans Saints, San Francisco 49ers",26,SOLD,canes469
+#30,3,SOLD,martymar89504

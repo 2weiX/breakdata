@@ -1,72 +1,60 @@
 spot,price,state,buyer
 Alabama,95,SOLD,ranga_rips
 Arizona State,55.2,SOLD,tommygeo29351
-Arkansas,39,OPEN,
-Auburn,69,OPEN,
-Baylor,29,OPEN,
-BYU,199,OPEN,
-California,129,OPEN,
-Cincinnati,19,OPEN,
-Clemson,69,OPEN,
+Arkansas,19,SOLD,keepelevated
+Auburn,49,SOLD,clroos12
+BYU,159.2,SOLD,georgeaja44605
+Cincinnati,10,SOLD,tommygeo29351
+Clemson,55,SOLD,nakona52
 Colorado,16.15,SOLD,everything_nestalgia
 Delaware,19,SOLD,ju1ior
-Florida,99,OPEN,
-Florida State,69,OPEN,
+Florida,80,SOLD,rustid
+Florida State,45,SOLD,marvinator216
 Georgia,116.1,SOLD,rickyken
 Georgia Tech,19,SOLD,fleebagg
 Houston,31.2,SOLD,carstoncro
-Illinois,34,OPEN,
+Illinois,19,SOLD,nakona52
 Indiana,95,SOLD,keepelevated
-Iowa State,19,OPEN,
-Kansas,35,OPEN,
-Kansas State,39,OPEN,
-Kentucky,52,OPEN,
-LSU,89,OPEN,
-Miami (FL),299,OPEN,
-Michigan,179,OPEN,
-Mississippi State,149,OPEN,
-Missouri,69,OPEN,
-Nebraska,69,OPEN,
+Iowa State,10,SOLD,everything_nestalgia
+Kansas,19,SOLD,keepelevated
+Kansas State,22,SOLD,patrickchr
+Miami (FL),249,SOLD,handcuffs
+Missouri,43,SOLD,marvinator216
+Nebraska,39,SOLD,smellysausagecards
 Notre Dame,249,SOLD,mxpjoke8
 Ohio State,155,SOLD,kritessportscards
 Oklahoma,60,SOLD,kobelyon
-Oklahoma State,259,OPEN,
+Oklahoma State,220,SOLD,rustid
 Ole Miss,129,SOLD,clroos12
-Oregon,129,OPEN,
 Penn State,15.25,SOLD,dennisl4601
-Pittsburgh,89,OPEN,
 Purdue,28,SOLD,tuckfreyer
-Rutgers,59,OPEN,
-SMU,29,OPEN,
-South Carolina,79,OPEN,
+Rutgers,45,SOLD,ghostcollectz
+SMU,20,SOLD,handcuffs
+South Carolina,65,SOLD,crozs_breakz
 Stanford,39.2,SOLD,mattyrd9
 Syracuse,16.8,SOLD,bceagle515
-TCU,39,OPEN,
-Tennessee,99,OPEN,
+TCU,19,SOLD,thebyrdman
+Tennessee,75,SOLD,sloth3074
 Texas,199.2,SOLD,toddkul56
-Texas A&M,99,OPEN,
 Texas State,14,SOLD,trash_pickup
 Texas Tech,55.2,SOLD,carstoncro
-UCF,29,OPEN,
-UCLA,24,OPEN,
-UConn,14,OPEN,
+UConn,7,SOLD,dennisl4601
 USC,99,SOLD,austinscards87
-Utah,49,OPEN,
-Vanderbilt,49,OPEN,
-Virginia,18,OPEN,
+Utah,35,SOLD,thebyrdman
+Vanderbilt,29,SOLD,clroos12
+Virginia,10,SOLD,mattyrd9
 Virginia Tech,23.2,SOLD,beej_15
 Wake Forest,49,SOLD,fleebagg
-Washington,69,OPEN,
 Washington State,12,SOLD,blawke
-West Virginia,22,OPEN,
-Western Kentucky,15,OPEN,
-Wisconsin,39,OPEN,
 Wyoming,49,SOLD,clroos12
 Big Ten Combo,25,SOLD,amballer4
 Pac-12 Combo,27.3,SOLD,tommygeo29351
-Other Combo,55,OPEN,
+Other Combo,42,SOLD,ghostcollectz
 IMMAC ONLY | Receivers (WR & TE) Combo,49,SOLD,beej_15
 IMMAC ONLY | Defense Combo,39.2,SOLD,toddkul56
 IMMAC ONLY | Quarterbacks Combo,23.2,SOLD,toddkul56
 *BEEJs Requested Combo* - ACC Combo | Jax. St. | La. Tech | Marshall | Miaim(OH) | RB/Kicker Combo | UNC,145,SOLD,beej_15
 *FFBOB* - Louisiana | Michigan State,36,SOLD,ffbob14
+*DRAIGAN* - Tulsa,15,SOLD,draigan
+**MXP* - Kentucky | Oregon | Pitt | UCLA,210,SOLD,mxpjoke8
+*TRASH* - Baylor | UCF | WVU | WKU,50,SOLD,trash_pickup

@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Atlanta Falcons,90,SOLD,zameloball
+Baltimore Ravens,76,SOLD,cw9c
+Buffalo Bills,115,SOLD,norcalcardco
+Carolina Panthers,105,SOLD,pbeezy126
+Chicago Bears,98,SOLD,pbeezy126
+Cincinnati Bengals,101,SOLD,pbeezy126
+Cleveland Browns,91,SOLD,pbeezy126
+Dallas Cowboys,145,SOLD,lickhitty
+Detroit Lions,128,SOLD,jeremyfun53937
+Green Bay Packers,100,SOLD,pbeezy126
+Houston Texans,105,SOLD,jeremyfun53937
+Indianapolis Colts,45,SOLD,jeremyfun53937
+Jacksonville Jaguars,99,SOLD,scottrob99
+Kansas City Chiefs,114,SOLD,yunghan55
+Las Vegas Raiders,101,SOLD,jason97732
+Los Angeles Chargers,88,SOLD,tshroll
+Los Angeles Rams,118,SOLD,yunghan55
+Miami Dolphins,111,SOLD,norcalcardco
+Minnesota Vikings,92,SOLD,scottrob99
+New England Patriots,80,SOLD,yunghan55
+New Orleans Saints,130,SOLD,silverspo73333
+New York Giants,113,SOLD,jeremyfun53937
+New York Jets,53,SOLD,jeremyfun53937
+Philadelphia Eagles,91,SOLD,420izzyp608
+Pittsburgh Steelers,105,SOLD,420izzyp608
+San Francisco 49ers,110,SOLD,pbeezy126
+Seattle Seahawks,100,SOLD,pbeezy126
+Tampa Bay Buccaneers,48,SOLD,jeremyfun53937
+Washington Commanders,105,SOLD,jason97732
+Miscellaneous,91,SOLD,pbeezy126
+#3,94,SOLD,pbeezy126
+#13,105,SOLD,lickhitty
+#17,105,SOLD,zameloball
+#22,101,SOLD,yunghan55
+#24,112,SOLD,jason97732
+#26,105,SOLD,420izzyp608
+#28,113,SOLD,jeremyfun53937
+#32,120,SOLD,jeremyfun53937
+#33,115,SOLD,jason97732
+#35,125,SOLD,jeremyfun53937
+#41,1,OPEN,

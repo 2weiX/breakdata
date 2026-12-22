@@ -1,11 +1,11 @@
 spot,price,state,buyer
-Arizona Cardinals,35,OPEN,
+Arizona Cardinals,30,OPEN,
 Atlanta Falcons,15,OPEN,
-Baltimore Ravens,20,OPEN,
-Buffalo Bills,35,OPEN,
-Carolina Panthers,20,OPEN,
+Baltimore Ravens,15,OPEN,
+Buffalo Bills,25,SOLD,johnnythebarber77
+Carolina Panthers,15,OPEN,
 Chicago Bears,28,SOLD,abearsfan23
-Cincinnati Bengals,35,OPEN,
+Cincinnati Bengals,30,OPEN,
 Cleveland Browns,18,SOLD,big_zs_cards
 Dallas Cowboys,20,OPEN,
 Detroit Lions,20,OPEN,
@@ -13,20 +13,20 @@ Green Bay Packers,19,SOLD,big_zs_cards
 Houston Texans,15,OPEN,
 Indianapolis Colts,15,OPEN,
 Jacksonville Jaguars,15,OPEN,
-Kansas City Chiefs,35,OPEN,
-Las Vegas Raiders,50,OPEN,
-Los Angeles Chargers,15,OPEN,
-Los Angeles Rams,35,OPEN,
-Miami Dolphins,15,OPEN,
+Kansas City Chiefs,30,OPEN,
+Las Vegas Raiders,35,SOLD,johnnythebarber77
+Los Angeles Chargers,12,OPEN,
+Los Angeles Rams,30,OPEN,
+Miami Dolphins,12,OPEN,
 Minnesota Vikings,15,OPEN,
 New England Patriots,30,OPEN,
 New Orleans Saints,20,OPEN,
-New York Giants,30,OPEN,
-New York Jets,15,OPEN,
+New York Giants,25,OPEN,
+New York Jets,12,OPEN,
 Philadelphia Eagles,15,OPEN,
-Pittsburgh Steelers,20,OPEN,
+Pittsburgh Steelers,15,OPEN,
 San Francisco 49ers,20,SOLD,bangarangandrew
 Seattle Seahawks,15,OPEN,
-Tampa Bay Buccaneers,20,OPEN,
+Tampa Bay Buccaneers,16,SOLD,frankbre78
 Tennessee Titans,14.25,SOLD,big_zs_cards
 Washington Commanders,15,OPEN,

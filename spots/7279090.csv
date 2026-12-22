@@ -1,33 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Atlanta Falcons,27,SOLD,relaxplz
+Baltimore Ravens,27,SOLD,chino18025
+Buffalo Bills,27,SOLD,chino18025
+Carolina Panthers,26,SOLD,canes469
+Chicago Bears,30,SOLD,senskerips
+Cleveland Browns,26,SOLD,bronco901
+Dallas Cowboys,21,SOLD,relaxplz
+Denver Broncos,7,SOLD,canes469
+Green Bay Packers,28,SOLD,senskerips
+Houston Texans,27,SOLD,chino18025
+Indianapolis Colts,5,SOLD,chino18025
+Jacksonville Jaguars,40,SOLD,chino18025
+Kansas City Chiefs,26,SOLD,chino18025
+Las Vegas Raiders,22,SOLD,senskerips
+Los Angeles Chargers,28,SOLD,senskerips
+Miami Dolphins,22,SOLD,chino18025
+New Orleans Saints,57,SOLD,chino18025
+New York Jets,50,SOLD,chino18025
+Philadelphia Eagles,14,SOLD,chino18025
+Pittsburgh Steelers,11,SOLD,robcroteau924
+San Francisco 49ers,29,SOLD,senskerips
+Seattle Seahawks,31,SOLD,dannyp51
+Tampa Bay Buccaneers,31,SOLD,chino18025
+Tennessee Titans,21,SOLD,senskerips
+Washington Commanders,19,SOLD,chino18025
+"Minnesota Vikings, New England Patriots",42,SOLD,chino18025
+"Arizona Cardinals, New York Giants",47,SOLD,chino18025
