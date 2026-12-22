@@ -1,10 +1,38 @@
 spot,price,state,buyer
 Buffalo Bills,154,SOLD,beeks219
-Carolina Panthers,144,SOLD,credit_card_declined
-Miami Dolphins,180,SOLD,ghoem5
 New England Patriots,185,SOLD,mahcarter
 New York Giants,268,SOLD,fthatwheel
 Pittsburgh Steelers,205,SOLD,ghoem5
 San Francisco 49ers,230,SOLD,dennispas1997
 #1,275,SOLD,martynewsman17
-#9,1,OPEN,
+#5,144,SOLD,credit_card_declined
+Tennessee Titans,180,SOLD,ghoem5
+Los Angeles Chargers,254,SOLD,ghoem5
+Cleveland Browns,175,SOLD,beeks219
+Dallas Cowboys,195,SOLD,lutherburden
+Green Bay Packers,257,SOLD,lutherburden
+Detroit Lions,300,SOLD,lutherburden
+Washington Commanders,282,SOLD,farheezy
+Philadelphia Eagles,311,SOLD,fthatwheel
+Houston Texans,420,SOLD,lutherburden
+Indianapolis Colts,370,SOLD,bailey_breaks
+Chicago Bears,351,SOLD,farheezy
+#19,285,SOLD,lutherburden
+Las Vegas Raiders,285,SOLD,jfo18041
+#21,345,SOLD,farheezy
+#22,285,SOLD,lutherburden
+#23,275,SOLD,lutherburden
+#24,300,SOLD,jfo18041
+MISC,240,SOLD,credit_card_declined
+Kansas City Chiefs,245,SOLD,credit_card_declined
+Seattle Seahawks,166,SOLD,flandizzle
+Tampa Bay Buccaneers,205,SOLD,rpadron15
+#29,230,SOLD,celo3199
+Los Angeles Rams,255,SOLD,celo3199
+Minnesota Vikings,91,SOLD,rpadron15
+"Atlanta Falcons, Carolina Panthers",21,SOLD,bnel555
+"Jacksonville Jaguars, New York Jets",23,SOLD,andersrb87
+"Arizona Cardinals, Miami Dolphins, New Orleans Saints",27,SOLD,dbru22
+Denver Broncos,70,SOLD,anotherone149
+Baltimore Ravens,140,SOLD,pokeybreaks
+Cincinnati Bengals,231,SOLD,realigntcg

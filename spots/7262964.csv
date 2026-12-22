@@ -1,19 +1,16 @@
 spot,price,state,buyer
-Arizona Cardinals,36,OPEN,
 Atlanta Falcons,17,SOLD,disney_broke
 Baltimore Ravens,20,SOLD,disney_broke
 Buffalo Bills,36.55,SOLD,leelov20984
 Carolina Panthers,15,SOLD,miamiboxbreaks
-Chicago Bears,40,OPEN,
+Chicago Bears,33,SOLD,theo18744
 Cincinnati Bengals,29.75,SOLD,that_banger_is_mine
 Cleveland Browns,17,SOLD,blashcardz
 Dallas Cowboys & New York Jets,40,SOLD,princesssam789
-Denver Broncos,24,OPEN,
+Denver Broncos,24,SOLD,theo18744
 Detroit Lions,18.4,SOLD,disney_broke
 Green Bay Packers,24,SOLD,disney_broke
 Houston Texans,14,SOLD,jibblesbreaks
-Indianapolis Colts,20,OPEN,
-Jacksonville Jaguars,29,OPEN,
 Kansas City Chiefs,35,SOLD,browtine
 Las Vegas Raiders,49,SOLD,cadeham77275
 Los Angeles Chargers,14,SOLD,cadeham77275
@@ -22,10 +19,10 @@ Miami Dolphins,11.2,SOLD,miamiboxbreaks
 Minnesota Vikings,16,SOLD,leelov20984
 New Orleans Saints,26,SOLD,cadeham77275
 New York Giants,26,SOLD,brushgoblin
-Philadelphia Eagles,29,OPEN,
 San Francisco 49ers,36,SOLD,last_pack_loso
 Seattle Seahawks,24,SOLD,dexgo
-Tampa Bay Buccaneers,23,OPEN,
 Tennessee Titans,20,SOLD,cadeham77275
 Washington Commanders,19,SOLD,cadeham77275
 Pittsburgh Steelers & New England Patriots,53,SOLD,booobooo_steelah
+"Arizona Cardinals, Jacksonville Jaguars & Philadelphia Eagles",70,SOLD,leelov20984
+Indianapolis Colts & Tampa Bay Buccaneers,40,SOLD,dexgo

@@ -1,7 +1,5 @@
 spot,price,state,buyer
-Washington Huskies,17,OPEN,
 Ohio State Buckeyes,18,SOLD,jhuck02
-Arizona State Sun Devils,8,OPEN,
 Alabama Crimson Tide,32,SOLD,breakingglad7
 Kansas Jayhawks,12,OPEN,
 Oklahoma Soonser,25,SOLD,armyvet_11b
@@ -32,10 +30,11 @@ Pittsburgh Panthers,16,SOLD,armyvet_11b
 Rutgers Scarlet Knights,10,OPEN,
 Texas A&M,14.4,SOLD,madcap158
 USC Trojans,20,SOLD,hunterp12
-UCF Knights,12,OPEN,
+UCF Knights,12,SOLD,madcap158
 Wake Forest,39,OPEN,
 Standford,14,OPEN,
 Michigan State Spartans,12.6,SOLD,cstewart24
 Wisconsin Badgers,21,OPEN,
 UCLA Bruins,25,OPEN,
 Iowa Hawkeyes,21,SOLD,doctor_cards
+Washington Huskies and Arizona State Sun Devils ,15,SOLD,hunterp12

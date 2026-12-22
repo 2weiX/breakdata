@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Arizona Cardinals,9,OPEN,
 Atlanta Falcons,5,OPEN,
 Baltimore Ravens,7,OPEN,
 Buffalo Bills,9,SOLD,czajka77
@@ -7,7 +6,6 @@ Carolina Panthers,6,OPEN,
 Chicago Bears,8,SOLD,czajka77
 Cincinnati Bengals,5.95,SOLD,czajka77
 Cleveland Browns,8,OPEN,
-Denver Broncos,6,OPEN,
 Detroit Lions,8,SOLD,outta_nowhere_cards
 Green Bay Packers,6,OPEN,
 Houston Texans,5,OPEN,
@@ -16,9 +14,6 @@ Jacksonville Jaguars,7,OPEN,
 Kansas City Chiefs,10,SOLD,squeals
 Las Vegas Raiders,9.1,SOLD,granitestatetradingcards
 Los Angeles Chargers,5,OPEN,
-Los Angeles Rams,7,OPEN,
-Minnesota Vikings,7,OPEN,
-New England Patriots,11,OPEN,
 New Orleans Saints,8,OPEN,
 New York Giants,9,OPEN,
 New York Jets,10,OPEN,
@@ -28,3 +23,4 @@ San Francisco 49ers,12,SOLD,czajka77
 Tennessee Titans,6.3,SOLD,granitestatetradingcards
 Washington Commanders,9,OPEN,
 "Dallas Cowboys, Dolphins, Bucs, Seahawks",20,SOLD,outta_nowhere_cards
+"New England Patriots, Vikings, Rams, Cards, Broncos",30,SOLD,brolo25

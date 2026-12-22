@@ -5,9 +5,7 @@ spot,price,state,buyer
 #4,19,OPEN,
 #5,19,OPEN,
 #6,19,OPEN,
-#8,19,SOLD,beddo361
 #9,19,OPEN,
-#13,19,SOLD,harderthanhell
 #15,19,OPEN,
 #16,19,OPEN,
 #17,19,OPEN,
@@ -16,7 +14,6 @@ spot,price,state,buyer
 #20,19,OPEN,
 #21,19,OPEN,
 #22,19,SOLD,roughberlin
-#23,19,SOLD,emkay38
 #24,19,OPEN,
 #25,19,OPEN,
 #26,19,OPEN,
@@ -26,4 +23,4 @@ spot,price,state,buyer
 #31,19,OPEN,
 #32,19,OPEN,
 #12,19,SOLD,jonassch1328
-#28,16.15,SOLD,beddo361
+#26,19,SOLD,beddo361

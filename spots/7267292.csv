@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,8,SOLD,ginga3
+Atlanta Falcons,9,SOLD,alexander29565
+Baltimore Ravens,8,SOLD,onasty0
+Carolina Panthers,7,SOLD,tisonb123
+Chicago Bears,11,SOLD,hbhb41787
+Dallas Cowboys,10,SOLD,jtack135
+Denver Broncos,9,SOLD,hbhb41787
+Detroit Lions,11,SOLD,howardmcg
+Green Bay Packers,6,SOLD,carsonrei81577
+Houston Texans,12,SOLD,ginga3
+Indianapolis Colts,9,SOLD,pdawg2299
+Jacksonville Jaguars,8,SOLD,tyzmintcards
+Kansas City Chiefs,8,SOLD,kevinlee88
+Las Vegas Raiders,8,SOLD,kevinlee88
+Los Angeles Chargers,10,SOLD,barnett63801
+Los Angeles Rams,6,SOLD,onasty0
+Miami Dolphins,10,SOLD,onasty0
+New York Jets,8,SOLD,jtack135
+Pittsburgh Steelers,7,SOLD,coodru
+San Francisco 49ers,10,SOLD,mattyheeg123
+Seattle Seahawks,9,SOLD,nicholas208
+Tampa Bay Buccaneers,7,SOLD,hbhb41787
+Tennessee Titans,11,SOLD,howardmcg
+Washington Commanders,10,SOLD,ginga3
+"Buffalo Bills, Cleveland Browns",25,SOLD,bradly214
+"New Orleans Saints, New York Giants",25,SOLD,bradly214
+#19,14,SOLD,pdawg2299
+"Cincinnati Bengals, New England Patriots",25,SOLD,bradly214
+"Minnesota Vikings, Philadelphia Eagles",16,SOLD,tyzmintcards

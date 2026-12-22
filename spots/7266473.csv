@@ -1,19 +1,19 @@
 spot,price,state,buyer
 Arizona Cardinals,1,SOLD,craighar63378
-Atlanta Falcons,1,OPEN,
+Atlanta Falcons,1,SOLD,nyburnley123
 Baltimore Ravens,1,SOLD,craighar63378
 Buffalo Bills,1,SOLD,kiranhol
-Carolina Panthers,1,OPEN,
+Carolina Panthers,1,SOLD,chrisall52881
 Chicago Bears,1,SOLD,em23x5
 Cincinnati Bengals,1,SOLD,craighar63378
 Cleveland Browns,1,SOLD,kiranhol
 Dallas Cowboys,2,SOLD,em23x5
 Denver Broncos,1,SOLD,em23x5
 Detroit Lions,1,SOLD,craighar63378
-Green Bay Packers,1,OPEN,
-Houston Texans,1,OPEN,
+Green Bay Packers,2,SOLD,em23x5
+Houston Texans,1,SOLD,colinjon88
 Indianapolis Colts,1,SOLD,chrisall52881
-Jacksonville Jaguars,1,OPEN,
+Jacksonville Jaguars,2,SOLD,andrewchi93001
 Kansas City Chiefs,2,SOLD,dyfanjon
 Las Vegas Raiders,3,SOLD,craighar63378
 Los Angeles Chargers,1,SOLD,nyburnley123
@@ -21,18 +21,18 @@ Los Angeles Rams,1,SOLD,em23x5
 Miami Dolphins,1,SOLD,kiranhol
 Minnesota Vikings,1,SOLD,colinjon88
 New England Patriots,1,SOLD,em23x5
-New Orleans Saints,1,OPEN,
+New Orleans Saints,1,SOLD,chrisall52881
 New York Giants,1,SOLD,nyburnley123
-New York Jets,1,OPEN,
+New York Jets,1,SOLD,theurmo22
 Philadelphia Eagles,2,SOLD,andrewchi93001
-Pittsburgh Steelers,1,OPEN,
+Pittsburgh Steelers,1,SOLD,hafchris
 San Francisco 49ers,1,SOLD,craighar63378
-Seattle Seahawks,1,OPEN,
-Tampa Bay Buccaneers,1,OPEN,
-Tennessee Titans,1,OPEN,
-Washington Commanders,1,OPEN,
-SEC,1,OPEN,
-Big Ten,1,OPEN,
-ACC,1,OPEN,
-Big 12,1,OPEN,
-Notre Dame/Montana State/High School,1,OPEN,
+Seattle Seahawks,1,SOLD,kiranhol
+Tampa Bay Buccaneers,2,SOLD,chrisall52881
+Tennessee Titans,2,SOLD,theurmo22
+Washington Commanders,2,SOLD,theurmo22
+SEC,10,SOLD,sammysam26074
+Big Ten,6,SOLD,theurmo22
+ACC,4,SOLD,theurmo22
+Big 12,5,SOLD,theurmo22
+Notre Dame/Montana State/High School,5,SOLD,craighar63378

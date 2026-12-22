@@ -1,33 +1,31 @@
 spot,price,state,buyer
-#1,8,SOLD,deusmaximus
-#2,8,SOLD,deusmaximus
-#3,9,SOLD,kingheik92
-#4,9,OPEN,
-#5,9,SOLD,maurices5
-#6,9,SOLD,fussballmann
-#7,9,SOLD,lucaschiffi
-#8,9,SOLD,kingjulian810
-#9,9,SOLD,oliversfarsa
-#10,9,SOLD,tobigr19
-#11,9,SOLD,craden1181
-#12,9,SOLD,_rickrips_
-#13,9,OPEN,
-#14,9,SOLD,jonassch1328
-#15,9,OPEN,
-#16,9,SOLD,tpsbmp93821
-#17,9,OPEN,
-#18,9,SOLD,kingjulian810
-#19,9,OPEN,
-#20,9,OPEN,
-#21,9,OPEN,
-#22,9,OPEN,
-#23,9,OPEN,
-#24,9,OPEN,
-#25,9,OPEN,
-#26,9,SOLD,fussballmann
-#27,9,SOLD,traenenherzchen
-#28,9,OPEN,
-#29,9,OPEN,
-#30,9,OPEN,
-#31,9,OPEN,
-#32,9,OPEN,
+Cleveland Browns,8,SOLD,deusmaximus
+Seattle Seahawks,8,SOLD,deusmaximus
+Kansas City Chiefs,9,SOLD,kingheik92
+"Cincinnati Bengals, Jacksonville Jaguars, Los Angeles Chargers",20,SOLD,tusmarkus
+New York Giants,9,SOLD,maurices5
+Washington Commanders,9,SOLD,fussballmann
+Las Vegas Raiders,9,SOLD,lucaschiffi
+New York Jets,9,SOLD,kingjulian810
+Minnesota Vikings,9,SOLD,oliversfarsa
+Atlanta Falcons,9,SOLD,tobigr19
+New Orleans Saints,9,SOLD,craden1181
+Miami Dolphins,9,SOLD,_rickrips_
+Denver Broncos,9,SOLD,jonassch1328
+Los Angeles Rams,9,SOLD,tpsbmp93821
+Dallas Cowboys,8,SOLD,manwe79
+Green Bay Packers,9,SOLD,kingjulian810
+Tennessee Titans,6,SOLD,oliversfarsa
+San Francisco 49ers,8,SOLD,flex157
+Indianapolis Colts,4,SOLD,7eventv
+Chicago Bears,9,SOLD,flex157
+Houston Texans,4,SOLD,7eventv
+Arizona Cardinals,4,SOLD,tpsbmp93821
+Detroit Lions,5,SOLD,barabas34
+New England Patriots,9,SOLD,fussballmann
+Carolina Panthers,9,SOLD,traenenherzchen
+Philadelphia Eagles,6,SOLD,danields85
+Buffalo Bills,7,SOLD,labadarios1
+Tampa Bay Buccaneers,5,SOLD,labadarios1
+Baltimore Ravens,5,SOLD,oliversfarsa
+Pittsburgh Steelers,4,SOLD,flex157
