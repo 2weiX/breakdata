@@ -1,33 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,71,SOLD,lvdsportscards
+Atlanta Falcons,32,SOLD,goatmanstan98
+Baltimore Ravens,29,SOLD,brandonrav81025
+Carolina Panthers,26,SOLD,austinh710
+Cleveland Browns,30,SOLD,brandonrav81025
+Denver Broncos,32,SOLD,lvdsportscards
+Detroit Lions,30,SOLD,goatmanstan98
+Green Bay Packers,35,SOLD,deerhunter420
+Houston Texans,43,SOLD,dustinrager92
+Indianapolis Colts,28,SOLD,austinh710
+Kansas City Chiefs,31,SOLD,josh_kessler88
+Las Vegas Raiders,38,SOLD,brandonrav81025
+Los Angeles Rams,22,SOLD,josh_kessler88
+Miami Dolphins,21,SOLD,ginodig
+Minnesota Vikings,66,SOLD,catalyst_hits
+New York Giants,22,SOLD,ilmarine0311
+Philadelphia Eagles,23,SOLD,josh_kessler88
+Tampa Bay Buccaneers,21,SOLD,goatmanstan98
+Tennessee Titans,58,SOLD,ginodig
+Washington Commanders,22,SOLD,dustinrager92
+Tradeback,26,SOLD,josh_kessler88
+"New Orleans Saints, Pittsburgh Steelers",101,SOLD,catalyst_hits
+"Dallas Cowboys, Jacksonville Jaguars",112,SOLD,catalyst_hits
+"Cincinnati Bengals, New England Patriots, Seattle Seahawks",189,SOLD,brandonrav81025
+"Buffalo Bills, Chicago Bears, Los Angeles Chargers, New York Jets, San Francisco 49ers",285,SOLD,ginodig

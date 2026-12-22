@@ -1,34 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers*,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos*,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans*,,OPEN,
-Indianapolis Colts*,,OPEN,
-Jacksonville Jaguars*,,OPEN,
-Kansas City Chiefs*,,OPEN,
-Las Vegas Raiders*,,OPEN,
-Los Angeles Chargers*,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints*,,OPEN,
-New York Giants*,,OPEN,
-New York Jets*,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC*,,OPEN,
+Arizona Cardinals,8,SOLD,arizonaripzbackup
+Atlanta Falcons,6,SOLD,arizonaripzbackup
+Baltimore Ravens,5,SOLD,arizonaripzbackup
+Buffalo Bills,6,SOLD,arizonaripzbackup
+Carolina Panthers*,8,SOLD,ryanwil79326
+Chicago Bears,7,SOLD,arizonaripzbackup
+Cleveland Browns,6,SOLD,arizonaripzbackup
+Dallas Cowboys,6,SOLD,markhes28942
+Denver Broncos*,6,SOLD,mv_collectables122
+Detroit Lions,8,SOLD,camcav
+Green Bay Packers,10,SOLD,camcav
+Houston Texans*,5,SOLD,ryanwil79326
+Indianapolis Colts*,13,SOLD,domenicofot
+Jacksonville Jaguars*,8,SOLD,markhes28942
+Las Vegas Raiders*,9,SOLD,bravesfan5150
+Los Angeles Chargers*,8,SOLD,painterblake
+Los Angeles Rams,1,SOLD,7thstring
+Minnesota Vikings,7,SOLD,mv_collectables122
+New England Patriots,5,SOLD,arizonaripzbackup
+New Orleans Saints*,9,SOLD,domenicofot
+New York Giants*,6,SOLD,ryanwil79326
+Pittsburgh Steelers,4,SOLD,ryanwil79326
+San Francisco 49ers,6,SOLD,mv_collectables122
+Seattle Seahawks,11,SOLD,painterblake
+Tampa Bay Buccaneers,12,SOLD,camcav
+Washington Commanders,6,SOLD,arizonaripzbackup
+MISC*,6,SOLD,abnormal_sender
+#6,1,SOLD,mv_collectables122
+Kansas City Chiefs,7,SOLD,arizonaripzbackup
+New York Jets,9,SOLD,bravesfan5150
+"Miami Dolphins, Philadelphia Eagles",1,SOLD,liamdol79320
+"Cincinnati Bengals, Tennessee Titans",7,SOLD,liamdol79320

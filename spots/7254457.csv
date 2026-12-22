@@ -1,22 +1,8 @@
 spot,price,state,buyer
-#2,8,OPEN,
-#3,8,OPEN,
-#6,8,OPEN,
-#14,8,OPEN,
-#16,8,OPEN,
-#17,8,OPEN,
-#19,8,OPEN,
-#20,8,OPEN,
-#23,8,OPEN,
-#24,8,OPEN,
-#25,8,OPEN,
-#27,8,OPEN,
-#28,8,OPEN,
-#31,8,OPEN,
 Los Angeles Chargers,8,SOLD,alexistsi
 San Francisco 49ers,8,SOLD,purpurn
 New Orleans Saints,8,SOLD,alexistsi
-Miami Dolphins,8,SOLD,bokeeh
+Miami Dolphins,8,SOLD,aquaorangecollector_1
 Baltimore Ravens,8,SOLD,bokeeh
 Jacksonville Jaguars,8,SOLD,jagdfalke
 Atlanta Falcons,8,SOLD,purpurn
@@ -29,5 +15,19 @@ Arizona Cardinals,8,SOLD,jagdfalke
 Tampa Bay Buccaneers,8,SOLD,valentino2104
 Detroit Lions,8,SOLD,alexistsi
 Washington Commanders,8,SOLD,jagdfalke
-New York Jets,8,SOLD,aquaorangecollector_1
+New York Jets,8,SOLD,bokeeh
 Indianapolis Colts,8,SOLD,alexistsi
+Seattle Seahawks,8,SOLD,grathies_cardcollector
+Los Angeles Rams,8,SOLD,buzzufo
+Chicago Bears,8,SOLD,grathies_cardcollector
+New York Giants,8,SOLD,rayleigh_j_b
+Philadelphia Eagles,8,SOLD,grathies_cardcollector
+Tennessee Titans,8,SOLD,barabas34
+Cleveland Browns,8,SOLD,jagdfalke
+Las Vegas Raiders,8,SOLD,bokeeh
+Denver Broncos,8,SOLD,grathies_cardcollector
+Buffalo Bills,8,SOLD,alexte
+Minnesota Vikings,8,SOLD,simonpr
+Carolina Panthers,8,SOLD,buzzufo
+Houston Texans,8,SOLD,aquaorangecollector_1
+New England Patriots,8,SOLD,buzzufo

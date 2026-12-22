@@ -1,0 +1,26 @@
+spot,price,state,buyer
+Baltimore Ravens,14,OPEN,
+Buffalo Bills,20,OPEN,
+Chicago Bears,15,OPEN,
+Cincinnati Bengals,18,OPEN,
+Cleveland Browns,10,SOLD,lgrav40
+Denver Broncos,15,OPEN,
+Detroit Lions,14,OPEN,
+Green Bay Packers,8,SOLD,thatsdeafguy
+Indianapolis Colts,10,OPEN,
+Jacksonville Jaguars,12,OPEN,
+Kansas City Chiefs,18,OPEN,
+Los Angeles Chargers,10,OPEN,
+Miami Dolphins,10,OPEN,
+Minnesota Vikings,12,OPEN,
+New England Patriots,15,OPEN,
+New Orleans Saints,12,OPEN,
+New York Giants,15,OPEN,
+New York Jets,12,OPEN,
+Philadelphia Eagles,10,OPEN,
+Pittsburgh Steelers,12,OPEN,
+Seattle Seahawks,11,SOLD,lgrav40
+Big 10,20,SOLD,thatsdeafguy
+ACC,25,OPEN,
+SEC,25,OPEN,
+Norte Dame/All other NIL,25,OPEN,
