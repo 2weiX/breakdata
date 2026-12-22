@@ -1,16 +1,8 @@
 spot,price,state,buyer
-Atlanta Falcons,6,OPEN,
 Baltimore Ravens,8,SOLD,kawara
 Buffalo Bills,9,SOLD,stampede_cards
-Green Bay Packers,7,OPEN,
-Houston Texans,5,OPEN,
-Jacksonville Jaguars,6,OPEN,
 Kansas City Chiefs,14,SOLD,chrisrlz
-Los Angeles Chargers,5,OPEN,
-New York Jets,10,OPEN,
-Philadelphia Eagles,10,OPEN,
 San Francisco 49ers,12,SOLD,marcmontana77
-Seattle Seahawks,12,OPEN,
 Carolina Panthers,5,SOLD,fkoglu
 Miami Dolphins,8,SOLD,barabas34
 Minnesota Vikings,8,SOLD,barabas34
@@ -30,3 +22,9 @@ Los Angeles Rams,15,SOLD,kondi_tcs
 New Orleans Saints,8.5,SOLD,csabapigler
 Tampa Bay Buccaneers,6.8,SOLD,murmel74
 Washington Commanders,6.4,SOLD,fabian_93
+Atlanta Falcons,3,SOLD,kevin2209
+Green Bay Packers,6,SOLD,mellow94
+Texans + Jaguars,9,SOLD,rayleigh_j_b
+Los Angeles Chargers,4,SOLD,murmel74
+New York Jets,8,SOLD,kondi_tcs
+Philadelphia Eagles,8,SOLD,kondi_tcs

@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,15,OPEN,
-Atlanta Falcons,4,OPEN,
-Baltimore Ravens,6,OPEN,
 Carolina Panthers,3,SOLD,reuhausen
 Cincinnati Bengals,5,SOLD,mattelk49257
-Cleveland Browns,10,OPEN,
 Dallas Cowboys,8,SOLD,sith_collects
 Denver Broncos,6,SOLD,sat170
-Detroit Lions,6,OPEN,
 Green Bay Packers,2.5,SOLD,chrisbel26156
 Houston Texans,3,SOLD,sith_collects
-Indianapolis Colts,3,OPEN,
 Jacksonville Jaguars,2.1,SOLD,streetfighterii
 Kansas City Chiefs,6,SOLD,aglaf
-Los Angeles Chargers,3,OPEN,
-Miami Dolphins,6,OPEN,
 Minnesota Vikings,3,SOLD,barrymci03989
 New England Patriots,8,SOLD,cracra45050
-New Orleans Saints,6,OPEN,
-New York Giants,9,OPEN,
 New York Jets,7,SOLD,barrymci03989
 Philadelphia Eagles,4.2,SOLD,aglaf
-Pittsburgh Steelers,6,OPEN,
 Seattle Seahawks,5,SOLD,chrisbel26156
-Tampa Bay Buccaneers,7,OPEN,
-Tennessee Titans,9,OPEN,
 Washington Commanders,8,SOLD,cracra45050
 Buffalo Bills,8,SOLD,callumdav22654
 Chicago Bears,12,SOLD,chrisbou23658
 Las Vegas Raiders,16,SOLD,mitchellrowe
 Los Angeles Rams,8,SOLD,callumdav22654
 San Francisco 49ers,9,SOLD,largesam
+Arizona Cardinals,9,SOLD,callumdav22654
+Atlanta Falcons,3,SOLD,largesam
+Baltimore Ravens,4,SOLD,largesam
+Cleveland Browns,5,SOLD,largesam
+Detroit Lions,4,SOLD,largesam
+Indianapolis Colts,2,SOLD,reuhausen
+Los Angeles Chargers,1,SOLD,reuhausen
+Miami Dolphins,3,SOLD,largesam
+New Orleans Saints,4,SOLD,largesam
+New York Giants,6.5,SOLD,largesam
+Pittsburgh Steelers,1,SOLD,reuhausen
+Tampa Bay Buccaneers,4,SOLD,callumdav22654
+Tennessee Titans,6,SOLD,largesam

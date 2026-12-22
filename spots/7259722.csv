@@ -1,27 +1,16 @@
 spot,price,state,buyer
 Arizona Cardinals,58,OPEN,
-Atlanta Falcons,23,OPEN,
 Baltimore Ravens,38,OPEN,
-Buffalo Bills,60,OPEN,
-Carolina Panthers,28,OPEN,
-Chicago Bears,60,OPEN,
 Cincinnati Bengals,49,OPEN,
-Cleveland Browns,33,OPEN,
 Dallas Cowboys,40,OPEN,
-Houston Texans,22,OPEN,
-Indianapolis Colts,22,OPEN,
 Jacksonville Jaguars,32,OPEN,
 Kansas City Chiefs,60,OPEN,
-Los Angeles Chargers,26,OPEN,
 Los Angeles Rams,50,OPEN,
-Miami Dolphins,25,OPEN,
 Minnesota Vikings,40,OPEN,
 New England Patriots,55,OPEN,
 New Orleans Saints,40,OPEN,
 New York Giants,50,OPEN,
-New York Jets,40,OPEN,
 Philadelphia Eagles,40,OPEN,
-Pittsburgh Steelers,30,OPEN,
 San Francisco 49ers,54,SOLD,xhitman
 Seattle Seahawks,42,OPEN,
 Tampa Bay Buccaneers,50,OPEN,
@@ -31,3 +20,14 @@ Las Vegas Raiders,95,SOLD,kamiro92
 Denver Broncos,25,SOLD,alejandroram2188
 Detroit Lions,30,SOLD,matrixcardshow
 Green Bay Packers,40,SOLD,alejandroram2188
+Atlanta Falcons,7,SOLD,gingerbrorips
+Buffalo Bills,42,SOLD,firemedic770
+Carolina Panthers,12,SOLD,gingerbrorips
+Chicago Bears,38,SOLD,dw2835
+Cleveland Browns,23.5,SOLD,sportscard_singles
+Houston Texans,16,SOLD,teamhall
+Indianapolis Colts,8,SOLD,gingerbrorips
+Los Angeles Chargers,13,SOLD,gingerbrorips
+Miami Dolphins,12,SOLD,gingerbrorips
+New York Jets,25,SOLD,gingerbrorips
+Pittsburgh Steelers,30,SOLD,vasilinabel

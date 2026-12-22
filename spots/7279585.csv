@@ -1,36 +1,20 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-SELECT BLASTER,,OPEN,
-SELECT BLASTER,,OPEN,
-SELECT BLASTER,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-SELECT BLASTER,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
+Cincinnati Bengals,9,SOLD,jd3363
+#2,7,SOLD,higher32
+Las Vegas Raiders,7,SOLD,compeck0612
+Tennessee Titans,6,SOLD,jd3363
+Detroit Lions,8,SOLD,higher32
+Los Angeles Rams,5,SOLD,higher32
+Jacksonville Jaguars,8,SOLD,compeck0612
+SELECT BLASTER,7,SOLD,primeseeker
+Indianapolis Colts,6,SOLD,primeseeker
+Denver Broncos,8,SOLD,j2th3c
+SELECT BLASTER,7,SOLD,j2th3c
+Tampa Bay Buccaneers,9,SOLD,compeck0612
+#13,9,SOLD,sonia3210
+New England Patriots,9,SOLD,sonia3210
+San Francisco 49ers,6,SOLD,compeck0612
+Pittsburgh Steelers,9,SOLD,compeck0612
+Buffalo Bills,7,SOLD,sonia3210
+Atlanta Falcons,9,SOLD,compeck0612
+#19,6,SOLD,compeck0612

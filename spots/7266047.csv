@@ -1,10 +1,7 @@
 spot,price,state,buyer
-Atlanta Falcons,16,OPEN,
 Buffalo Bills,36,SOLD,deusmaximus
 Carolina Panthers,18,SOLD,udowarrior
 Chicago Bears,45,SOLD,bjwormuth
-Denver Broncos,29,OPEN,
-Green Bay Packers,18,OPEN,
 Houston Texans,15,OPEN,
 Indianapolis Colts,18,OPEN,
 Kansas City Chiefs,55,SOLD,chrisrlz
@@ -31,3 +28,6 @@ Detroit Lions,24,SOLD,pedrocollects99
 Las Vegas Raiders,69,SOLD,tak3r180
 Los Angeles Rams,45,SOLD,matthias_d
 New York Giants,32,SOLD,js5cards
+Atlanta Falcons,16,SOLD,bokeeh
+Denver Broncos,29,SOLD,mrmcclane09
+Green Bay Packers,18,SOLD,phil368
