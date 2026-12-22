@@ -1,53 +1,55 @@
 spot,price,state,buyer
-Oregon / Marshall / Washington State / UCF / Delaware / Northwestern,,OPEN,
-California / Missouri / Virginia / TCU / Jackson State / FAU,,OPEN,
-Texas / Texas Tech / Utah / Minnesota / Duke / Arizona,,OPEN,
-Washington / Alabama / Wake Forest / UCLA / North Carolina / Purdue,,OPEN,
-South Carolina / Florida / Stanford / Kansas / Boise State/ UNLV,,OPEN,
-Oklahoma State / Penn State / Boston College / Iowa / Tennessee / Tulsa,,OPEN,
-USC / Clemson / LSU / Kansas State / Wisconsin / Iowa State,,OPEN,
-Texas A&M / Florida State / Pittsburgh / Houston/ UCONN,,OPEN,
-Mississippi State / Georgia / Maryland / Georgia Tech / Baylor /SDSU,,OPEN,
-Ole Miss / Arkansas / NC State / Louisville / Rutgers / Texas State,,OPEN,
-Indiana / Vanderbilt / Michigan State / Illinois / Syracuse / Louisiana,,OPEN,
-Kentucky / Oklahoma / Auburn / Arizona State / Virginia Tech / Western Michigan,,OPEN,
-Miami / Cincinnati / Nebraska / Wyoming / SMU / Fresno State,,OPEN,
-BYU / Michigan / Ohio State / Colorado / West Virginia / Southern Miss,,OPEN,
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-RAIDERS,,OPEN,
-BLASTER,,OPEN,
-HOLIDAY BLASTER,,OPEN,
-BLASTER,,OPEN,
-HOLIDAY BLASTER,,OPEN,
-BLUE BLASTER,,OPEN,
-BLUE BLASTER,,OPEN,
+Oregon / Marshall / Washington State / UCF / Delaware / Northwestern,6,SOLD,kloveonin2
+California / Missouri / Virginia / TCU / Jackson State / FAU,9,SOLD,bostonsausage
+Texas / Texas Tech / Utah / Minnesota / Duke / Arizona,8,SOLD,torchristen
+Washington / Alabama / Wake Forest / UCLA / North Carolina / Purdue,7,SOLD,skibuff67
+South Carolina / Florida / Stanford / Kansas / Boise State/ UNLV,9,SOLD,stayboosted
+Oklahoma State / Penn State / Boston College / Iowa / Tennessee / Tulsa,9,SOLD,torchristen
+USC / Clemson / LSU / Kansas State / Wisconsin / Iowa State,7,SOLD,phillipg
+Texas A&M / Florida State / Pittsburgh / Houston/ UCONN,7,SOLD,travistheturtle20
+Mississippi State / Georgia / Maryland / Georgia Tech / Baylor /SDSU,8,SOLD,bradrul
+Ole Miss / Arkansas / NC State / Louisville / Rutgers / Texas State,9,SOLD,bradrul
+Indiana / Vanderbilt / Michigan State / Illinois / Syracuse / Louisiana,7,SOLD,horseflybites
+Kentucky / Oklahoma / Auburn / Arizona State / Virginia Tech / Western Michigan,6,SOLD,travistheturtle20
+Miami / Cincinnati / Nebraska / Wyoming / SMU / Fresno State,7,SOLD,hotfudgesunde
+BYU / Michigan / Ohio State / Colorado / West Virginia / Southern Miss,8,SOLD,hotfudgesunde
+Arizona Cardinals,8,SOLD,bauersfeld
+Atlanta Falcons,7,SOLD,stayboosted
+Baltimore Ravens,7,SOLD,kloveonin2
+Buffalo Bills,6,SOLD,bostonsausage
+Carolina Panthers,6,SOLD,phillipg
+Chicago Bears,7,SOLD,hotfudgesunde
+Cincinnati Bengals,9,SOLD,torchristen
+Cleveland Browns,10,SOLD,stayboosted
+Dallas Cowboys,8,SOLD,torchristen
+Denver Broncos,8,SOLD,kloveonin2
+Detroit Lions,6,SOLD,bostonsausage
+Green Bay Packers,6,SOLD,kloveonin2
+Houston Texans,7,SOLD,bradrul
+Indianapolis Colts,8,SOLD,crowdpleaserrips
+Jacksonville Jaguars,13,SOLD,stayboosted
+Kansas City Chiefs,6,SOLD,hotfudgesunde
+Los Angeles Chargers,8,SOLD,travistheturtle20
+Los Angeles Rams,8,SOLD,bostonsausage
+Miami Dolphins,8,SOLD,vonphilster
+Minnesota Vikings,7,SOLD,hotfudgesunde
+New England Patriots,8,SOLD,hotfudgesunde
+New Orleans Saints,8,SOLD,stayboosted
+New York Giants,7,SOLD,hotfudgesunde
+New York Jets,9,SOLD,stayboosted
+Philadelphia Eagles,9,SOLD,matthewrivers66
+Pittsburgh Steelers,7,SOLD,hotfudgesunde
+San Francisco 49ers,6,SOLD,stayboosted
+Seattle Seahawks,7,SOLD,crowdpleaserrips
+Tampa Bay Buccaneers,7,SOLD,crowdpleaserrips
+Tennessee Titans,5,SOLD,stayboosted
+Washington Commanders,4,SOLD,horseflybites
+RAIDERS,8,SOLD,hotfudgesunde
+BLASTER,8,SOLD,phillipg
+HOLIDAY BLASTER,7,SOLD,hotfudgesunde
+BLASTER,9,SOLD,torchristen
+HOLIDAY BLASTER,8,SOLD,jawdog
+BLUE BLASTER,11,SOLD,hotfudgesunde
+BLUE BLASTER,8,SOLD,bradrul
+#4,11,SOLD,landonkilly
+NOTRE DAME + REST,12,SOLD,horseflybites

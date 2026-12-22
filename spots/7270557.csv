@@ -1,12 +1,10 @@
 spot,price,state,buyer
 #1,225,SOLD,jasonfle32670
 Pittsburgh Steelers,15,SOLD,jcarroll57
-#3,200,SOLD,troymarcyes
 New York Giants,183,SOLD,troymarcyes
 STOCKING STUFFER,163,SOLD,endzonechasers
 Houston Texans,155,SOLD,jackwig06412
 GOAT,193,SOLD,jackwig06412
-#8,163,SOLD,endzonechasers
 GOAT,166,SOLD,troymarcyes
 Los Angeles Rams,175,SOLD,thunder_boomer
 MISC,171,SOLD,thunder_boomer
@@ -16,14 +14,47 @@ DOWNTOWN,181,SOLD,jaxpav
 GOAT,188,SOLD,sullymeboy
 New England Patriots,166,SOLD,endzonechasers
 Washington Commanders,166,SOLD,sullymeboy
-#18,173,SOLD,sullymeboy
 Kansas City Chiefs,181,SOLD,sullymeboy
 DOWNTOWN,166,SOLD,endzonechasers
-#21,146,SOLD,thunder_boomer
 Green Bay Packers,156,SOLD,endzonechasers
-#23,139,SOLD,spyy134
-#24,151,SOLD,spyy134
 Philadelphia Eagles,136,SOLD,endzonechasers
 Los Angeles Chargers,131,SOLD,spyy134
 DOWNTOWN,49,SOLD,sweensween6
-#28,1,OPEN,
+T,200,SOLD,troymarcyes
+T,163,SOLD,endzonechasers
+T,173,SOLD,sullymeboy
+T,146,SOLD,thunder_boomer
+T,139,SOLD,spyy134
+T,151,SOLD,spyy134
+T,124,SOLD,endzonechasers
+T,120,SOLD,beezythatguy515
+Denver Broncos,117,SOLD,beezythatguy515
+Carolina Panthers,125,SOLD,wildcats2686
+T,137,SOLD,wildcats2686
+Dallas Cowboys,105,SOLD,beezythatguy515
+T,130,SOLD,wildcats2686
+T,133,SOLD,sweensween6
+T,163,SOLD,wildcats2686
+Detroit Lions,150,SOLD,sweensween6
+T,114,SOLD,beezythatguy515
+T,111,SOLD,wildcats2686
+DOWTNOWN,140,SOLD,wildcats2686
+Seattle Seahawks,75,SOLD,steamymotorboat
+Baltimore Ravens,83,SOLD,andersrb87
+Cincinnati Bengals,91,SOLD,wildcats2686
+Jacksonville Jaguars,92,SOLD,adampim
+San Francisco 49ers,97,SOLD,brocklam
+T,83,SOLD,adampim
+Miami Dolphins,85,SOLD,steamymotorboat
+GOAT,75,SOLD,steamymotorboat
+Minnesota Vikings,39,SOLD,steamymotorboat
+T,21,SOLD,adampim
+Tampa Bay Buccaneers,38,SOLD,jordansmi47891
+Buffalo Bills,34,SOLD,steamymotorboat
+Arizona Cardinals,19,SOLD,jordansmi47891
+New Orleans Saints,21,SOLD,steamymotorboat
+Indianapolis Colts,16,SOLD,initiativewon
+Tennessee Titans,19,SOLD,jaxpav
+New York Jets,21,SOLD,jaxpav
+Las Vegas Raiders,29,SOLD,mikehar45658
+Atlanta Falcons,21,SOLD,endzonechasers

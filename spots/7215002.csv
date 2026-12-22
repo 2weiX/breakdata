@@ -1,12 +1,10 @@
 spot,price,state,buyer
 Ohio State Buckeyes,18,SOLD,jhuck02
 Alabama Crimson Tide,32,SOLD,breakingglad7
-Kansas Jayhawks,12,OPEN,
 Oklahoma Soonser,25,SOLD,armyvet_11b
 Kansas State Wildcats,12,OPEN,
 Florida State Seminoles,14,OPEN,
 Indiana Hoosiers,40,OPEN,
-Iowa State Cyclones,11,OPEN,
 Notre Dame Fighting Irish,44,SOLD,armyvet_11b
 Tennessee Volunteers,35,OPEN,
 Kentucky Wildcats,18.5,SOLD,tommypar03434
@@ -20,21 +18,18 @@ Texas Longhorns,40,SOLD,gripitnripitbreaks
 Illinois Fighting Illini,14,SOLD,wheezylungs8691
 Mississippi State Bulldogs,15,SOLD,jbm33
 Nebraska Cornhuskers,12,SOLD,chappy68
-West Virginia,8,OPEN,
 South Carolina Gamecocks,15,SOLD,jbm33
 "LSU Tigers, Michigan Wolverines, and Texas Tech",105,SOLD,highsteaks
 Clemson Tigers,17,OPEN,
 Florida Gators,28,SOLD,madcap158
-Ole Miss Rebels,30,OPEN,
 Pittsburgh Panthers,16,SOLD,armyvet_11b
-Rutgers Scarlet Knights,10,OPEN,
 Texas A&M,14.4,SOLD,madcap158
 USC Trojans,20,SOLD,hunterp12
 UCF Knights,12,SOLD,madcap158
 Wake Forest,39,OPEN,
-Standford,14,OPEN,
 Michigan State Spartans,12.6,SOLD,cstewart24
-Wisconsin Badgers,21,OPEN,
-UCLA Bruins,25,OPEN,
 Iowa Hawkeyes,21,SOLD,doctor_cards
 Washington Huskies and Arizona State Sun Devils ,15,SOLD,hunterp12
+Kansas Jayhawks and Standford,16,SOLD,trentonmcg41220
+Rutgers Scarlet Knights and West Virginia ,10,SOLD,hunterp12
+Wisconsin Badgers and Iowa State Cyclones,19,SOLD,doctor_cards

@@ -1,11 +1,11 @@
 spot,price,state,buyer
 "All Other ACC (Charlotte, GA Tech, NC State, UNC, Syracuse)",15,SOLD,wooand
-"All Other Big 10 (MN, Purdue)",20,OPEN,
+"All Other Big 10 (MN, Purdue)",20,SOLD,ddavis41
 "All Other Big 12 (Arizona, Cincinnati, Colorado)",24,OPEN,
 "All Other Pac 12 (Fresno State, SDSU, Texas St.)",30,OPEN,
 "All Others (Akron, App State, Delaware, Louisiana, Marshall, Navy, New Mexico, Southern Miss, Tulsa, UCONN, UNLV, W. Michigan, Wyoming)",66,SOLD,sargecards84
 Alabama,35,SOLD,keepelevated
-Arizona State,40,OPEN,
+Arizona State,32,SOLD,sargecards84
 Arkansas,30,OPEN,
 Baylor,30,OPEN,
 Boise State,28.8,SOLD,jetcollects
@@ -33,16 +33,16 @@ Nebraska,74,SOLD,sargecards84
 Northwestern,22,SOLD,dougbart64
 Notre Dame ,289,SOLD,mxpjoke8
 Ohio State,82,SOLD,mxpjoke8
-Oklahoma,66,OPEN,
+Oklahoma,56.1,SOLD,sargecards84
 Oklahoma State,326,OPEN,
 Ole Miss,68,SOLD,sargecards84
 Oregon,79,SOLD,sargecards84
-Penn State,10,OPEN,
+Penn State,10,SOLD,andrewp5212
 Pittsburgh,30,SOLD,mxpjoke8
 Rutgers,60,OPEN,
-SMU,10,OPEN,
+SMU,8,SOLD,everything_nestalgia
 South Carolina,65,SOLD,dilpel
-Stanford,10,OPEN,
+Stanford,8.5,SOLD,sargecards84
 TCU,20.8,SOLD,everything_nestalgia
 Tennessee,76,OPEN,
 Texas A&M,66,OPEN,
@@ -50,12 +50,12 @@ Texas Tech,46,SOLD,wooand
 UCF,26,OPEN,
 UCLA,36,OPEN,
 USC,130,SOLD,sargecards84
-Utah,50,OPEN,
+Utah,40,SOLD,keepelevated
 Vanderbilt,60,OPEN,
-Virginia & Virginia Tech,16,OPEN,
+Virginia & Virginia Tech,13,SOLD,ryrob4
 Wake Forest,69,SOLD,sargecards84
 Washington,90,OPEN,
 West Virginia,20.8,SOLD,everything_nestalgia
-Wisconsin,10,OPEN,
+Wisconsin,8.5,SOLD,sargecards84
 "Iowa, Iowa St.",18,SOLD,shipripz
 Michigan State,8,SOLD,gatorraid319

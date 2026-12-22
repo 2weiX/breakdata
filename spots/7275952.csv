@@ -1,0 +1,9 @@
+spot,price,state,buyer
+"Atlanta Falcons, Carolina Panthers, New Orleans Saints, Tampa Bay Buccaneers",285,SOLD,rcrcr
+"Houston Texans, Indianapolis Colts, Jacksonville Jaguars, Tennessee Titans",285,SOLD,nick__bro
+"Dallas Cowboys, New York Giants, Philadelphia Eagles, Washington Commanders",285,SOLD,rcrcr
+"Buffalo Bills, Miami Dolphins, New England Patriots, New York Jets",370,SOLD,nick__bro
+"Baltimore Ravens, Cincinnati Bengals, Cleveland Browns, Pittsburgh Steelers",435,SOLD,rcrcr
+"Arizona Cardinals, Los Angeles Rams, San Francisco 49ers, Seattle Seahawks",465,SOLD,rcrcr
+"Chicago Bears, Denver Broncos, Detroit Lions, Green Bay Packers, Kansas City Chiefs, Las Vegas Raiders, Los Angeles Chargers, Minnesota Vikings",755,SOLD,rcrcr
+NIL,610,SOLD,nick__bro

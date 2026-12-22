@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Atlanta Falcons,610,SOLD,oyvey82
+Baltimore Ravens,280,SOLD,sean5257
+Buffalo Bills,720,SOLD,oyvey82
+Carolina Panthers,26,SOLD,shedhunter
+Chicago Bears,520,SOLD,porch622
+Cincinnati Bengals,495,SOLD,redmambarips_alllorge
+Cleveland Browns,610,SOLD,porch622
+Dallas Cowboys,720,SOLD,oyvey82
+Denver Broncos,605,SOLD,oyvey82
+Detroit Lions,310,SOLD,sean5257
+Green Bay Packers,535,SOLD,redmambarips_alllorge
+Kansas City Chiefs,625,SOLD,casualcollect_
+Misc.,275,SOLD,sean5257
+Los Angeles Chargers,560,SOLD,joe420co
+Los Angeles Rams,380,SOLD,ddddtol123
+Minnesota Vikings,265,SOLD,sean5257
+New England Patriots,728,SOLD,oyvey82
+New York Giants,605,SOLD,oyvey82
+Philadelphia Eagles,570,SOLD,porch622
+Pittsburgh Steelers,700,SOLD,casualcollect_
+San Francisco 49ers,365,SOLD,ddddtol123
+Seattle Seahawks,380,SOLD,redmambarips_alllorge
+Tampa Bay Buccaneers,136,SOLD,sean5257
+Tennessee Titans,620,SOLD,joe420co
+Las Vegas Raiders,310,SOLD,sean5257
+#6,670,SOLD,casualcollect_
+#16,500,SOLD,oyvey82
+#17,530,SOLD,oyvey82
+#19,645,SOLD,oyvey82
+#20,410,SOLD,oyvey82
+#21,435,SOLD,redmambarips_alllorge
+#23,250,SOLD,porch622
+#24,390,SOLD,redmambarips_alllorge
+#26,408,SOLD,porch622
+#28,510,SOLD,oyvey82
+#33,340,SOLD,oyvey82
+#34,320,SOLD,porch622
+#35,305,SOLD,oyvey82
+#38,56,SOLD,sean5257
+"Houston Texans, Indianapolis Colts, Washington Commanders",23,SOLD,shedhunter
+"Miami Dolphins, New Orleans Saints, New York Jets",37,SOLD,collector50
+"Arizona Cardinals, Jacksonville Jaguars",16,SOLD,shedhunter

@@ -1,0 +1,32 @@
+spot,price,state,buyer
+Cleveland Browns,42,SOLD,nick__bro
+San Francisco 49ers,74,SOLD,nick__bro
+Detroit Lions,94,SOLD,nick__bro
+Los Angeles Rams,78,SOLD,cam_b
+Cincinnati Bengals,88,SOLD,nick__bro
+Chicago Bears,111,SOLD,nick__bro
+"Dallas Cowboys, Kansas City Chiefs",195,SOLD,nick__bro
+Las Vegas Raiders,92,SOLD,cam_b
+Philadelphia Eagles,101,SOLD,nick__bro
+Los Angeles Chargers,92,SOLD,cam_b
+Jacksonville Jaguars,83,SOLD,mmcrae2323
+Green Bay Packers,91,SOLD,nick__bro
+Baltimore Ravens,91,SOLD,drewgon14534
+"Denver Broncos, Pittsburgh Steelers",125,SOLD,nick__bro
+Buffalo Bills,105,SOLD,drewgon14534
+New England Patriots,94,SOLD,cam_b
+#17,68,SOLD,drewgon14534
+New York Giants,72,SOLD,drewgon14534
+"Tampa Bay Buccaneers, Tennessee Titans",49,SOLD,cam_b
+Minnesota Vikings,73,SOLD,d_meltz
+Carolina Panthers,77,SOLD,nick__bro
+Indianapolis Colts,78,SOLD,bridg3
+Seattle Seahawks,73,SOLD,lokura81
+Washington Commanders,69,SOLD,bridg3
+Houston Texans,61,SOLD,cam_b
+Miami Dolphins,54,SOLD,lokura81
+New Orleans Saints,75,SOLD,nick__bro
+Atlanta Falcons,51,SOLD,bridg3
+Arizona Cardinals,40,SOLD,bridg3
+New York Jets,29,SOLD,drewgon14534
+MISC,165,SOLD,drewgon14534

@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Baltimore Ravens,210,SOLD,mvbcollections
+Buffalo Bills,458,SOLD,joe420co
+Carolina Panthers,295,SOLD,cooperdejawn
+Chicago Bears,448,SOLD,dadsbankdaughtersvault
+Cincinnati Bengals,295,SOLD,joe420co
+Cleveland Browns,290,SOLD,parzay
+Dallas Cowboys,461,SOLD,casualcollect_
+Denver Broncos,305,SOLD,jdp44jags
+Detroit Lions,400,SOLD,porch622
+Green Bay Packers,375,SOLD,porch622
+Indianapolis Colts,330,SOLD,krippin42
+Kansas City Chiefs,315,SOLD,questcardz
+Misc.,380,SOLD,cooperdejawn
+Los Angeles Chargers,275,SOLD,jdp44jags
+Los Angeles Rams,488,SOLD,porch622
+Minnesota Vikings,260,SOLD,jay2141
+New England Patriots,442,SOLD,dadsbankdaughtersvault
+New York Giants,419,SOLD,dadsbankdaughtersvault
+Philadelphia Eagles,150,SOLD,mvbcollections
+Pittsburgh Steelers,429,SOLD,dadsbankdaughtersvault
+San Francisco 49ers,670,SOLD,redmambarips_alllorge
+Seattle Seahawks,370,SOLD,alexbaseball89
+Tennessee Titans,265,SOLD,jdp44jags
+Washington Commanders,205,SOLD,klinezac
+#8,509,SOLD,dadsbankdaughtersvault
+#11,385,SOLD,porch622
+#12,315,SOLD,dadsbankdaughtersvault
+#13,290,SOLD,porch622
+#15,300,SOLD,parzay
+#17,302,SOLD,dadsbankdaughtersvault
+#18,315,SOLD,dadsbankdaughtersvault
+#21,320,SOLD,porch622
+#22,320,SOLD,alexbaseball89
+#24,290,SOLD,klinezac
+#27,340,SOLD,questcardz
+#28,330,SOLD,cooperdejawn
+#34,277,SOLD,jdp44jags
+#35,145,SOLD,porch622
+"Atlanta Falcons, Tampa Bay Buccaneers",18,SOLD,jakewen11979
+"Houston Texans, Las Vegas Raiders",18,SOLD,jacards91
+"Jacksonville Jaguars, New York Jets",18,SOLD,robinwad01448
+"Arizona Cardinals, Miami Dolphins, New Orleans Saints",10,SOLD,johnkev57828
