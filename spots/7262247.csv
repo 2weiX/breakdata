@@ -1,16 +1,9 @@
 spot,price,state,buyer
 Arizona Cardinals,119,OPEN,
 Atlanta Falcons,25,OPEN,
-Baltimore Ravens,25,OPEN,
-Buffalo Bills,75,OPEN,
-Carolina Panthers,25,OPEN,
 Chicago Bears,50,OPEN,
 Cincinnati Bengals,38,OPEN,
-Cleveland Browns,56,OPEN,
 Dallas Cowboys,56,OPEN,
-Denver Broncos,38,OPEN,
-Detroit Lions,25,OPEN,
-Green Bay Packers,19,OPEN,
 Houston Texans,19,OPEN,
 Indianapolis Colts,19,OPEN,
 Jacksonville Jaguars,19,OPEN,
@@ -19,15 +12,22 @@ Las Vegas Raiders,125,OPEN,
 Los Angeles Chargers,25,OPEN,
 Los Angeles Rams,87,OPEN,
 Miami Dolphins,31,OPEN,
-Minnesota Vikings,25,OPEN,
 New England Patriots,112,OPEN,
 New Orleans Saints,56,OPEN,
 New York Giants,94,OPEN,
-New York Jets,44,OPEN,
 Philadelphia Eagles,75,OPEN,
 Pittsburgh Steelers,50,OPEN,
-Tampa Bay Buccaneers,37,OPEN,
-Tennessee Titans,62,OPEN,
 Washington Commanders,50,OPEN,
 San Francisco 49ers,45,SOLD,boonadawg
 Seattle Seahawks,40,SOLD,franticsearch
+Baltimore Ravens,20,SOLD,saucebass
+Buffalo Bills,63.75,SOLD,boonadawg
+Carolina Panthers,21,SOLD,saucebass
+Cleveland Browns,44.8,SOLD,moodforevva
+Denver Broncos,30,SOLD,baseballboy0896
+Detroit Lions,20,SOLD,seventensg
+Green Bay Packers,19,SOLD,thespudfathercards
+Minnesota Vikings,20,SOLD,bvg1310
+New York Jets,35.2,SOLD,rlk08
+Tampa Bay Buccaneers,29.6,SOLD,seventensg
+Tennessee Titans,49.6,SOLD,mdubs_tradingcards

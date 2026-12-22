@@ -1,33 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Green Bay Packers,27,SOLD,dutchdyk
+Seattle Seahawks,30,SOLD,allamericanthrifts
+New York Giants,27,SOLD,bsurratt
+Houston Texans,30,SOLD,allamericanthrifts
+Jacksonville Jaguars,30,SOLD,allamericanthrifts
+Buffalo Bills,34,SOLD,armoney16
+New England Patriots,34,SOLD,allamericanthrifts
+Denver Broncos,32,SOLD,ilovehamtaro
+Cincinnati Bengals,36,SOLD,jewymart
+#10,34,SOLD,allamericanthrifts
+Atlanta Falcons,39,SOLD,curtisesh
+SURGE!!!,49,SOLD,curtisesh
+Indianapolis Colts,48,SOLD,curtisesh
+Las Vegas Raiders,51,SOLD,curtisesh
+Chicago Bears,38,SOLD,curtisesh
+#16,32,SOLD,jewymart
+Philadelphia Eagles,35,SOLD,jewymart
+Carolina Panthers,36,SOLD,ilovehamtaro
+Pittsburgh Steelers,37,SOLD,dutchdyk
+Arizona Cardinals,40,SOLD,jewymart
+Los Angeles Chargers,37,SOLD,ilovehamtaro
+VORTEX!!!!!!!,43,SOLD,ilovehamtaro
+Dallas Cowboys,44,SOLD,bsurratt
+Baltimore Ravens,43,SOLD,jewymart
+Los Angeles Rams,33,SOLD,ilovehamtaro
+TEMP!!!!,35,SOLD,jewymart
+Detroit Lions,26,SOLD,ilovehamtaro
+New York Jets,30,SOLD,jewymart
+Tennessee Titans,34,SOLD,bsurratt
+#30,30,SOLD,armoney16
+Kansas City Chiefs,31,SOLD,armoney16
+Washington Commanders,30,SOLD,allamericanthrifts
+Cleveland Browns,24,SOLD,coltong16
+#34,19,SOLD,ilovehamtaro
+Miami Dolphins,22,SOLD,allamericanthrifts
+Tampa Bay Buccaneers,27,SOLD,kingboosubaru
+New Orleans Saints,27,SOLD,kingboosubaru
+Minnesota Vikings,41,SOLD,kingboosubaru
+San Francisco 49ers,39,SOLD,kingboosubaru
+MMISC,65,SOLD,kingboosubaru

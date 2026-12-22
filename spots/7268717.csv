@@ -3,7 +3,6 @@ spot,price,state,buyer
 #2,15,OPEN,
 #3,15,OPEN,
 #4,15,OPEN,
-#5,15,OPEN,
 #6,15,OPEN,
 #7,15,OPEN,
 #8,15,OPEN,
@@ -11,7 +10,6 @@ spot,price,state,buyer
 #10,15,OPEN,
 #11,15,OPEN,
 #12,15,OPEN,
-#13,15,OPEN,
 #14,15,OPEN,
 #15,15,OPEN,
 #16,15,OPEN,
@@ -31,3 +29,5 @@ spot,price,state,buyer
 #30,15,OPEN,
 #31,15,OPEN,
 #32,15,OPEN,
+#5,15,SOLD,valentino2104
+#13,15,SOLD,barabas34

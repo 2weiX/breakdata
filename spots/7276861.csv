@@ -2,7 +2,6 @@ spot,price,state,buyer
 Atlanta Falcons,37,SOLD,prod_jeff
 MISC,37,SOLD,prod_jeff
 Cleveland Browns,31,SOLD,pachitoh
-Chicago Bears,36,SOLD,unko2blind
 Cincinnati Bengals,38,SOLD,buddha_breakz
 Seattle Seahawks,1,SOLD,buddha_breakz
 Los Angeles Chargers,125,SOLD,jarrett1982
@@ -11,4 +10,28 @@ Arizona Cardinals,67,SOLD,jarrett1982
 Los Angeles Rams,53,SOLD,trevorhansen35
 Tampa Bay Buccaneers,47,SOLD,jarrett1982
 Buffalo Bills,46,SOLD,jarrett1982
-#13,1,OPEN,
+New York Giants,36,SOLD,unko2blind
+#13,37,SOLD,unko2blind
+Detroit Lions,46,SOLD,buddha_breakz
+Tennessee Titans,30,SOLD,jarrett1982
+Jacksonville Jaguars,31,SOLD,buddha_breakz
+Denver Broncos,30,SOLD,jarrett1982
+Pittsburgh Steelers,38,SOLD,zanderpavao
+New England Patriots,42,SOLD,prod_jeff
+Carolina Panthers,41,SOLD,buddha_breakz
+Minnesota Vikings,38,SOLD,buddha_breakz
+Washington Commanders,35,SOLD,unko2blind
+Chicago Bears,35,SOLD,buddha_breakz
+Dallas Cowboys,35,SOLD,johnjohnnnn
+#25,45,SOLD,johnjohnnnn
+Miami Dolphins,47,SOLD,johnjohnnnn
+Baltimore Ravens,38,SOLD,buddha_breakz
+New York Jets,35,SOLD,jarrett1982
+Philadelphia Eagles,35,SOLD,jarrett1982
+Indianapolis Colts,39,SOLD,unko2blind
+New Orleans Saints,53,SOLD,jarrett1982
+#32,49,SOLD,ecollins66
+Houston Texans,49,SOLD,calhoun5757
+San Francisco 49ers,65,SOLD,theb34rd
+Las Vegas Raiders,78,SOLD,unko2blind
+Green Bay Packers,83,SOLD,zanderpavao
