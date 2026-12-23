@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,105,SOLD,michaelgri73841
+Atlanta Falcons,120,SOLD,bmack312
+Baltimore Ravens,92,SOLD,nickgallengallery
+Buffalo Bills,150,SOLD,michaelgri73841
+Carolina Panthers,48,SOLD,csponable
+Chicago Bears,227,SOLD,vegasmann
+Cincinnati Bengals,160,SOLD,vegasmann
+Cleveland Browns,171,SOLD,vectorbreaks
+Dallas Cowboys,190,SOLD,xrpdill
+Denver Broncos,145,SOLD,divebarcards
+Detroit Lions,74,SOLD,claydry
+Green Bay Packers,125,SOLD,bmack312
+Houston Texans,38,SOLD,canes469
+Indianapolis Colts,166,SOLD,nickgallengallery
+Jacksonville Jaguars,43,SOLD,bmack312
+Kansas City Chiefs,74,SOLD,divebarcards
+Las Vegas Raiders,40,SOLD,divebarcards
+Los Angeles Chargers,149,SOLD,vegasmann
+Los Angeles Rams,172,SOLD,vegasmann
+Miami Dolphins,105,SOLD,bmack312
+Minnesota Vikings,130,SOLD,jonand81600
+New England Patriots,110,SOLD,divebarcards
+New York Giants,140,SOLD,ilklegend
+Philadelphia Eagles,195,SOLD,vegasmann
+Pittsburgh Steelers,204,SOLD,vegasmann
+San Francisco 49ers,142,SOLD,divebarcards
+Seattle Seahawks,134,SOLD,bmack312
+Tampa Bay Buccaneers,130,SOLD,vegasmann
+Tennessee Titans,88,SOLD,bmack312
+Washington Commanders,106,SOLD,michaelgri73841
+Miscellaneous,170,SOLD,xrpdill
+4,71,SOLD,vegasmann
+7,165,SOLD,vegasmann
+12,145,SOLD,vegasmann
+14,182,SOLD,vegasmann
+19,125,SOLD,bmack312
+20,130,SOLD,divebarcards
+21,145,SOLD,divebarcards
+24,145,SOLD,michaelgri73841
+26,102,SOLD,divebarcards
+30,135,SOLD,michaelgri73841
+31,125,SOLD,michaelgri73841
+32,94,SOLD,divebarcards
+#36,94,SOLD,michaelgri73841
+"New Orleans Saints, New York Jets",36,SOLD,csponable

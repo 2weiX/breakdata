@@ -11,7 +11,7 @@ ARI - Trey McBride (AU: 1),4,SOLD,joekoole
 ARI - Tyler Allgeier (AU: 1),5,OPEN,
 ATL - A.J. Terrell Jr.,5,OPEN,
 "ATL - Avieon Terrell (RC, AU: 1)",5,OPEN,
-ATL - Bijan Robinson (Case Hit: Ground Control / Homefield / Pure Focus / Warp Speed),7,OPEN,
+ATL - Bijan Robinson (Case Hit: Ground Control / Homefield / Pure Focus / Warp Speed),7,SOLD,texmex3
 ATL - Drake London (SSP: Design Variation),5,OPEN,
 ATL - Harold Perkins Jr. (RC),5,OPEN,
 ATL - Kyle Pitts Sr.,5,OPEN,
@@ -23,7 +23,7 @@ ATL - Tua Tagovailoa (AU: 1),5,OPEN,
 "BAL - Elijah Sarratt (RC, AU: 3, Case Hit: No Ceiling, SSP: Polaroid Auto)",22,OPEN,
 "BAL - Ja'Kobi Lane (RC, AU: 3, Case Hit: No Ceiling, SSP: Polaroid Auto)",22,OPEN,
 BAL - Kyle Hamilton (AU: 2),22,OPEN,
-"BAL - Lamar Jackson (Case Hit: Beam Team / Ground Control / Pure Focus / Warp Speed, SSP: Design Variation)",20,OPEN,
+"BAL - Lamar Jackson (Case Hit: Beam Team / Ground Control / Pure Focus / Warp Speed, SSP: Design Variation)",20,SOLD,texmex3
 BAL - Rashod Bateman (AU: 2),22,OPEN,
 BAL - Ray Lewis (AU: 1),22,OPEN,
 BAL - Trey Hendrickson (AU: 1),22,OPEN,
@@ -33,34 +33,24 @@ BUF - Dalton Kincaid,7,OPEN,
 "BUF - Davison Igbinosun (RC, AU: 1)",7,OPEN,
 BUF - Dawson Knox (AU: 2),7,OPEN,
 BUF - DJ Moore (AU: 2),7,OPEN,
-"BUF - James Cook (AU: 3, Case Hit: Warp Speed)",5,OPEN,
 "BUF - Josh Allen (AU: 2, Case Hit: Beam Team / Ground Control / Homefield / Pure Focus, SSP: Design Variation)",60,SOLD,upstateny87
 BUF - Keon Coleman (AU: 1),7,OPEN,
 BUF - Khalil Shakir (AU: 1),7,OPEN,
 BUF - O'Cyrus Torrence,7,OPEN,
 BUF - Ray Davis (AU: 1),7,OPEN,
-"BUF - Skyler Bell (RC, AU: 3, Case Hit: No Ceiling, SSP: Polaroid Auto)",5,OPEN,
 BUF - T.J. Parker (RC),7,OPEN,
 "CAR - Bryce Young (AU: 4, SSP: Design Variation)",7,SOLD,upstateny87
 "CAR - Chris Brazzell II (RC, AU: 3, Case Hit: No Ceiling, SSP: Polaroid Auto)",3.5,SOLD,crazygs
-CAR - Chuba Hubbard (AU: 1),5,OPEN,
-CAR - Ja'Tavion Sanders (AU: 2),5,OPEN,
-CAR - Jalen Coker,5,OPEN,
-CAR - Muhsin Muhammad (AU: 1),5,OPEN,
-CAR - Rico Dowdle (AU: 1),5,OPEN,
-CAR - Steve Smith (AU: 1),5,OPEN,
 "CAR - Tetairoa McMillan (AU: 5, Case Hit: Warp Speed, SSP: Design Variation)",10,SOLD,sprockets_2
-CAR - Xavier Legette (AU: 1),5,OPEN,
-CHI - Cole Kmet (AU: 1),5,OPEN,
+CHI - Cole Kmet (AU: 1),5,SOLD,samoaho
 CHI - Colston Loveland (AU: 3),5.6,SOLD,ownerown94604
-CHI - D'Andre Swift (AU: 2),5,OPEN,
+CHI - D'Andre Swift (AU: 2),5,SOLD,samoaho
 "CHI - Dillon Thieneman (RC, AU: 1)",5,SOLD,upstateny87
-CHI - Kyle Monangai (AU: 6),7,OPEN,
-"CHI - Luther Burden III (AU: 3, Case Hit: Warp Speed, SSP: Design Variation)",20,OPEN,
-"CHI - Miller Moss (RC, AU: 1)",5,OPEN,
-CHI - Montez Sweat (AU: 1),5,OPEN,
-CHI - Rome Odunze (AU: 3),7,OPEN,
-"CHI - Zavion Thomas (RC, AU: 4, Case Hit: No Ceiling, SSP: Design Variation / Polaroid Auto)",5,OPEN,
+CHI - Kyle Monangai (AU: 6),7,SOLD,samoaho
+"CHI - Miller Moss (RC, AU: 1)",5,SOLD,samoaho
+CHI - Montez Sweat (AU: 1),5,SOLD,samoaho
+CHI - Rome Odunze (AU: 3),7,SOLD,samoaho
+"CHI - Zavion Thomas (RC, AU: 4, Case Hit: No Ceiling, SSP: Design Variation / Polaroid Auto)",4,SOLD,dtruitt
 CIN - Andrei Iosivas (AU: 1),5,OPEN,
 CIN - Boomer Esiason (AU: 1),5,OPEN,
 "CIN - Cashius Howell (RC, AU: 1)",5,OPEN,
@@ -83,26 +73,20 @@ CLE - Isaiah Bond (AU: 2),20,OPEN,
 CLE - Jared Verse (AU: 1),20,OPEN,
 CLE - Jerry Jeudy (AU: 1),10,OPEN,
 "CLE - Joe Royer (RC, AU: 1)",10,OPEN,
-"CLE - KC Concepcion (RC, AU: 5, Case Hit: Homefield / No Ceiling / Warp Speed, SSP: Design Variation / Polaroid Auto)",30,OPEN,
+"CLE - KC Concepcion (RC, AU: 5, Case Hit: Homefield / No Ceiling / Warp Speed, SSP: Design Variation / Polaroid Auto)",24,SOLD,dtruitt
 CLE - Ozzie Newsome (AU: 1),10,OPEN,
 "CLE - Quinshon Judkins (AU: 3, Case Hit: Warp Speed)",7,OPEN,
 CLE - Shedeur Sanders,7,SOLD,riderich
 "CLE - Spencer Fano (RC, AU: 1)",10,OPEN,
 "CLE - Taylen Green (RC, AU: 2, Case Hit: No Ceiling, SSP: Polaroid Auto)",5,OPEN,
-DAL - Brandon Aubrey (AU: 1),10,OPEN,
-"DAL - Caleb Downs (RC, AU: 5, Case Hit: Beam Team / No Ceiling, SSP: Design Variation / Polaroid Auto)",24,OPEN,
-DAL - CeeDee Lamb (Case Hit: Pure Focus / Warp Speed),10,OPEN,
-DAL - Dak Prescott (SSP: Design Variation),10,OPEN,
+"DAL - Caleb Downs (RC, AU: 5, Case Hit: Beam Team / No Ceiling, SSP: Design Variation / Polaroid Auto)",12,SOLD,joekoole
 DAL - Danny White (AU: 1),10,OPEN,
 DAL - Dez Bryant (AU: 1),10,OPEN,
 DAL - George Pickens (AU: 3),5,OPEN,
 DAL - Jake Ferguson,10,OPEN,
 DAL - Javonte Williams (AU: 2),10,OPEN,
 DAL - Luke Schoonmaker (AU: 1),10,OPEN,
-"DAL - Malachi Lawrence (RC, AU: 1)",10,OPEN,
-DAL - Michael Irvin (Case Hit: Ring Leaders),10,OPEN,
 DAL - Quinnen Williams (AU: 1),10,OPEN,
-"DEN - Bo Nix (AU: 6, Case Hit: Pure Focus, SSP: Design Variation)",40,OPEN,
 DEN - Courtland Sutton (AU: 1),5,OPEN,
 "DEN - Jaylen Waddle (AU: 3, Case Hit: Warp Speed)",5,OPEN,
 DEN - John Elway (Case Hit: Ring Leaders),5,OPEN,
@@ -121,7 +105,6 @@ DET - Aidan Hutchinson (AU: 1),5,OPEN,
 "DET - Derrick Moore (RC, AU: 1)",5,OPEN,
 DET - Isaac TeSlaa,5,OPEN,
 DET - Isiah Pacheco (AU: 1),5,OPEN,
-"DET - Jahmyr Gibbs (AU: 2, Case Hit: Ground Control / Pure Focus / Warp Speed)",50,OPEN,
 DET - Jameson Williams (AU: 1),5,OPEN,
 "DET - Jared Goff (AU: 3, SSP: Design Variation)",5,OPEN,
 "DET - Keith Abney II (RC, AU: 1)",5,OPEN,
@@ -133,10 +116,7 @@ GB - Brett Favre (Case Hit: Ring Leaders),5,OPEN,
 GB - Christian Watson,5,OPEN,
 "GB - Dani Dennis-Sutton (RC, AU: 1)",5,OPEN,
 GB - Jayden Reed (AU: 2),5,OPEN,
-GB - Jordan Love,7,OPEN,
 GB - Josh Jacobs (AU: 1),5,OPEN,
-GB - Matthew Golden (AU: 1),7,OPEN,
-GB - Micah Parsons (AU: 1),5,OPEN,
 GB - Tucker Kraft,5,OPEN,
 HOU - CJ Stroud,5,SOLD,riderich
 HOU - David Montgomery,5,OPEN,
@@ -144,7 +124,6 @@ HOU - Derek Stingley Jr. (AU: 1),5,OPEN,
 HOU - Jayden Higgins (AU: 1),3.5,SOLD,riderich
 "HOU - Kayden McDonald (RC, AU: 1)",5,OPEN,
 HOU - Kayshon Boutte (AU: 1),5,OPEN,
-HOU - Nico Collins (AU: 1),5,OPEN,
 HOU - Tank Dell (AU: 1),5,OPEN,
 HOU - Will Anderson Jr.,5,OPEN,
 HOU - Woody Marks (AU: 1),5,OPEN,
@@ -173,7 +152,6 @@ KC - Chris Jones,5,OPEN,
 "KC - Garrett Nussmeier (RC, AU: 5, Case Hit: No Ceiling, SSP: Design Variation / Polaroid Auto)",30,OPEN,
 KC - George Karlaftis,5,OPEN,
 KC - Kenneth Walker III,5,OPEN,
-"KC - Patrick Mahomes II (Case Hit: Beam Team / Homefield / Pure Focus / Ring Leaders, SSP: Design Variation)",50,OPEN,
 "KC - Peter Woods (RC, AU: 1)",5,OPEN,
 "KC - R Mason Thomas (RC, AU: 1)",5,OPEN,
 KC - Rashee Rice (AU: 2),5,OPEN,
@@ -194,8 +172,8 @@ LAR - Blake Corum (AU: 2),7,OPEN,
 LAR - Davante Adams (AU: 1),7,OPEN,
 LAR - Kyren Williams (AU: 3),7,OPEN,
 LAR - Marshall Faulk (Case Hit: Ring Leaders),7,OPEN,
-LAR - Matthew Stafford (Case Hit: Beam Team / Pure Focus / Ring Leaders),7,OPEN,
-"LAR - Max Klare (RC, AU: 2, Case Hit: No Ceiling, SSP: Polaroid Auto)",7,OPEN,
+LAR - Matthew Stafford (Case Hit: Beam Team / Pure Focus / Ring Leaders),5.6,SOLD,dtruitt
+"LAR - Max Klare (RC, AU: 2, Case Hit: No Ceiling, SSP: Polaroid Auto)",5.6,SOLD,dtruitt
 "LAR - Myles Garrett (AU: 1, Case Hit: Homefield / Pure Focus)",4,SOLD,d9gtp72nhp
 LAR - Puka Nacua (AU: 2),7,OPEN,
 LAR - Quentin Lake (AU: 1),7,OPEN,
@@ -268,9 +246,9 @@ NYJ - Breece Hall,5,OPEN,
 "NYJ - David Bailey (RC, AU: 2, Case Hit: No Ceiling, SSP: Polaroid Auto)",5,SOLD,joekoole
 NYJ - Garrett Wilson (AU: 2),5,OPEN,
 NYJ - Geno Smith (AU: 1),5,OPEN,
-"NYJ - Kenyon Sadiq (RC, AU: 4, Case Hit: Warp Speed, SSP: Design Variation)",10,OPEN,
+"NYJ - Kenyon Sadiq (RC, AU: 4, Case Hit: Warp Speed, SSP: Design Variation)",10,SOLD,dtruitt
 NYJ - Mason Taylor,5,OPEN,
-"NYJ - Omar Cooper Jr. (RC, AU: 4, Case Hit: No Ceiling, SSP: Design Variation / Polaroid Auto)",10,OPEN,
+"NYJ - Omar Cooper Jr. (RC, AU: 4, Case Hit: No Ceiling, SSP: Design Variation / Polaroid Auto)",8,SOLD,dtruitt
 PHI - Brian Dawkins (AU: 1),4,SOLD,d9gtp72nhp
 "PHI - Cole Payton (RC, AU: 3, Case Hit: No Ceiling, SSP: Polaroid Auto)",5,SOLD,riderich
 PHI - Cooper DeJean (AU: 1),5,OPEN,
@@ -296,14 +274,9 @@ PIT - Michael Pittman Jr.,5,OPEN,
 PIT - Patrick Queen (AU: 1),5,OPEN,
 PIT - T.J. Watt,5,OPEN,
 SEA - Brian Bosworth (AU: 1),3.5,SOLD,blango
-"SEA - Bud Clark (RC, AU: 1)",5,OPEN,
 "SEA - Jadarian Price (RC, AU: 4, Case Hit: No Ceiling, SSP: Design Variation / Polaroid Auto)",3.5,SOLD,crazygs
-SEA - Nick Emmanwori,5,OPEN,
-SEA - Rashid Shaheed (AU: 1),5,OPEN,
 "SEA - Sam Darnold (AU: 3, Case Hit: Ring Leaders)",3.5,SOLD,blango
-SEA - Zach Charbonnet,5,OPEN,
 SF - Brian Robinson Jr.,10,OPEN,
-SF - Brock Purdy (AU: 1),30,OPEN,
 "SF - Christian McCaffrey (Case Hit: Ground Control / Homefield / Warp Speed, SSP: Design Variation)",7,SOLD,upstateny87
 "SF - De'Zhaun Stribling (RC, AU: 3, Case Hit: No Ceiling, SSP: Design Variation / Polaroid Auto)",8,SOLD,cardcamp
 SF - Deebo Samuel Sr. (AU: 1),10,OPEN,
@@ -315,27 +288,23 @@ SF - Mike Evans (AU: 1),10,OPEN,
 SF - Nick Bosa (AU: 1),10,OPEN,
 SF - Ricky Pearsall (AU: 1),10,OPEN,
 "SF - Romello Height (RC, AU: 1)",10,OPEN,
-TB - Baker Mayfield (Case Hit: Beam Team / Homefield),7,OPEN,
-TB - Bucky Irving (AU: 2),7,OPEN,
-TB - Emeka Egbuka (AU: 5),10,OPEN,
+TB - Emeka Egbuka (AU: 5),5,SOLD,bigjoshua775
 TB - Jalen McMillan (AU: 2),7,OPEN,
 "TB - Rueben Bain Jr. (RC, AU: 2)",7,OPEN,
-"TB - Ted Hurst (RC, AU: 3, Case Hit: No Ceiling, SSP: Polaroid Auto)",7,OPEN,
+"TB - Ted Hurst (RC, AU: 3, Case Hit: No Ceiling, SSP: Polaroid Auto)",5.6,SOLD,dtruitt
 TB - Tez Johnson (AU: 2),7,OPEN,
 TB - Tom Brady (Case Hit: Ring Leaders),75,OPEN,
 "TEN - Anthony Hill Jr. (RC, AU: 1)",5,OPEN,
 TEN - Calvin Ridley (AU: 2),5,OPEN,
-"TEN - Cam Ward (AU: 6, Case Hit: Beam Team / Homefield / Pure Focus, SSP: Design Variation)",40,OPEN,
 "TEN - Chimere Dike (AU: 2, Case Hit: Warp Speed)",5,OPEN,
 "TEN - Keldric Faulk (RC, AU: 1)",5,OPEN,
 "TEN - Nick Singleton (RC, AU: 5, Case Hit: No Ceiling, SSP: Design Variation / Polaroid Auto)",5.6,SOLD,d9gtp72nhp
 TEN - Tony Pollard,5,OPEN,
 TEN - Tyjae Spears (AU: 1),5,OPEN,
 TEN - Wan'Dale Robinson (AU: 2),5,OPEN,
-"WAS - Antonio Williams (RC, AU: 3, Case Hit: No Ceiling, SSP: Design Variation / Polaroid Auto)",5,OPEN,
+"WAS - Antonio Williams (RC, AU: 3, Case Hit: No Ceiling, SSP: Design Variation / Polaroid Auto)",4,SOLD,dtruitt
 "WAS - Athan Kaliakmanis (RC, AU: 1)",5,OPEN,
 WAS - Jacory Croskey-Merritt (AU: 2),5,OPEN,
-"WAS - Jayden Daniels (AU: 4, Case Hit: Ground Control / Pure Focus, SSP: Design Variation)",40,OPEN,
 "WAS - Kaytron Allen (RC, AU: 1)",5,OPEN,
 WAS - Rachaad White (AU: 1),5,OPEN,
 WAS - Ricky Sanders (AU: 1),5,OPEN,
@@ -346,3 +315,9 @@ BUNDLE: Miller + Lance + Sawyer + Singleton,20,SOLD,upstateny87
 additional p[ayment bos,15,SOLD,daoakmonster
 "LV - Fernando Mendoza (RC, AU: 6, Case Hit: Beam Team / Homefield / No Ceiling / Pure Focus, SSP: Design Variation / Polaroid Auto)",140,OPEN,
 BUNDLE BREAK #2: KC Charles + KC Delane,7,SOLD,bharris816
+"BUNDLE FOR B2: SEATTLE PLAYERS -- BUD CLARK, NICK EMMANWORI, RASHID SHAEED, ZACH CHARBONNET",10,SOLD,blango
+BUNDLE BREAK #2: GB Love + GB Golden + GB Parsons + BUF Cook + BUF Bell + TB Mayfield + HOU Collins,20,SOLD,crazygs
+BUNDLE BREAK #2: CHI Burden + DET Gibbs + KC Mahomes,60,SOLD,winterlands1978
+BUNDLE BREAK #2 PANTHERS PLAYERS: Hubbard + Sanders + Coker + Muhammad + Dowdle + Smith + Legette,11,SOLD,coachleazer
+BUNDLE BREAK #2: SF Purdy + TB Irving,18,SOLD,bigjoshua775
+BUNDLE BREAK #2 COWBOYS PLAYERS: Aubrey + Lamb + Prescott + Lawrence + Irvin,20,SOLD,coachleazer

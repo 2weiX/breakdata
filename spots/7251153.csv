@@ -1,19 +1,18 @@
 spot,price,state,buyer
 Arizona Cardinals,180,OPEN,
 Baltimore Ravens,300,SOLD,jbennett1021
-Carolina Panthers,275,OPEN,
+Carolina Panthers,250,OPEN,
 Chicago Bears,375,SOLD,jbennett1021
 Cleveland Browns,270,SOLD,clevelandcayce
 Dallas Cowboys,325,SOLD,schuboxcards
-Indianapolis Colts,250,OPEN,
-Jacksonville Jaguars,150,OPEN,
-Minnesota Vikings,450,OPEN,
+Indianapolis Colts,220,OPEN,
+Jacksonville Jaguars,150,SOLD,frankcapoi3
 New York Giants,450,SOLD,drew2111
 New York Jets,75,SOLD,herewegoj
-Philadelphia Eagles,550,OPEN,
-Pittsburgh Steelers,280,OPEN,
-Tennessee Titans,500,OPEN,
+Philadelphia Eagles,500,OPEN,
+Pittsburgh Steelers,260,OPEN,
+Tennessee Titans,475,OPEN,
 Seattle Seahawks/Houston Texans,1,SOLD,ryandav00113
 Las Vegas Raiders/COMMANDERS,440,SOLD,frankcapoi3
-Los Angeles Chargers,550,OPEN,
-Miami Dolphins,250,OPEN,
+Los Angeles Chargers,475,OPEN,
+Miami Dolphins,210,OPEN,

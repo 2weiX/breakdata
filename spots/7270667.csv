@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,1,OPEN,
-Atlanta Falcons,1,OPEN,
-Baltimore Ravens,1,OPEN,
-Buffalo Bills,1,OPEN,
-Carolina Panthers,1,OPEN,
-Chicago Bears,1,OPEN,
-Cincinnati Bengals,1,OPEN,
-Cleveland Browns,1,OPEN,
-Dallas Cowboys,1,OPEN,
-Denver Broncos,1,OPEN,
-Detroit Lions,1,OPEN,
-Green Bay Packers,1,OPEN,
-Houston Texans,1,OPEN,
-Indianapolis Colts,1,OPEN,
-Jacksonville Jaguars,1,OPEN,
-Kansas City Chiefs,1,OPEN,
-Las Vegas Raiders,1,OPEN,
-Los Angeles Chargers,1,OPEN,
-Los Angeles Rams,1,OPEN,
-Miami Dolphins,1,OPEN,
-Minnesota Vikings,1,OPEN,
-New England Patriots,1,OPEN,
-New Orleans Saints,1,OPEN,
-New York Giants,1,OPEN,
-New York Jets,1,OPEN,
-Philadelphia Eagles,1,OPEN,
-Pittsburgh Steelers,1,OPEN,
-San Francisco 49ers,1,OPEN,
-Seattle Seahawks,1,OPEN,
-Tampa Bay Buccaneers,1,OPEN,
-Tennessee Titans,1,OPEN,
-Washington Commanders,1,OPEN,
+Arizona Cardinals,8,SOLD,boxbreakcorner
+Atlanta Falcons,2,SOLD,flo84
+Baltimore Ravens,3,SOLD,kevin2209
+Buffalo Bills,8,SOLD,toniisanchez
+Carolina Panthers,4,SOLD,pantherspride59
+Chicago Bears,6,SOLD,torius82
+Cincinnati Bengals,6,SOLD,cptchris
+Cleveland Browns,7,SOLD,torius82
+Dallas Cowboys,1,SOLD,buzzufo
+Denver Broncos,5,SOLD,kevin2209
+Detroit Lions,8,SOLD,janrei01690
+Green Bay Packers,3,SOLD,flo84
+Houston Texans,2,SOLD,flo84
+Indianapolis Colts,4,SOLD,collectorio
+Jacksonville Jaguars,3,SOLD,kevin2209
+Kansas City Chiefs,17,SOLD,pohli81
+Las Vegas Raiders,22,SOLD,a_wolf25
+Los Angeles Chargers,3,SOLD,flo84
+Los Angeles Rams,15,SOLD,adamgarai
+Miami Dolphins,5,SOLD,xxobb_blondiexx
+Minnesota Vikings,4,SOLD,adamgarai
+New England Patriots,10,SOLD,buzzufo
+New Orleans Saints,4,SOLD,flo84
+New York Giants,10,SOLD,ter_stenz1
+New York Jets,5,SOLD,adriano33
+Philadelphia Eagles,2,SOLD,jamac24
+Pittsburgh Steelers,10,SOLD,soenke23
+San Francisco 49ers,7,SOLD,marcmontana77
+Seattle Seahawks,8,SOLD,cem1o
+Tampa Bay Buccaneers,7,SOLD,ter_stenz1
+Tennessee Titans,11,SOLD,cptchris
+Washington Commanders,5,SOLD,collectorio

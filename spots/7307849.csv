@@ -1,5 +1,4 @@
 spot,price,state,buyer
-#1,310,SOLD,louiie_
 Minnesota Vikings,310,SOLD,strbanger
 Pittsburgh Steelers,340,SOLD,louiie_
 Dallas Cowboys,350,SOLD,louiie_
@@ -7,18 +6,35 @@ Philadelphia Eagles,340,SOLD,strbanger
 Cincinnati Bengals,285,SOLD,ghoem5
 New England Patriots,355,SOLD,ghoem5
 Green Bay Packers,380,SOLD,ghoem5
-#9,395,SOLD,ghoem5
 Los Angeles Chargers,500,SOLD,dg1982
 Detroit Lions,475,SOLD,dg1982
-#12,410,SOLD,ghoem5
 New York Jets,410,SOLD,dg1982
-#14,410,SOLD,ghoem5
 Chicago Bears,400,SOLD,strbanger
 #16,415,SOLD,strbanger
-#17,320,SOLD,hd_breakz
 Denver Broncos,255,SOLD,hd_breakz
 Indianapolis Colts,355,SOLD,lebroke_james_2
 #20,311,SOLD,hd_breakz
-#21,460,SOLD,el_mon
 San Francisco 49ers,430,SOLD,el_mon
-#23,1,OPEN,
+Las Vegas Raiders,310,SOLD,louiie_
+New Orleans Saints,395,SOLD,ghoem5
+Atlanta Falcons,410,SOLD,ghoem5
+Kansas City Chiefs,410,SOLD,ghoem5
+Houston Texans,320,SOLD,hd_breakz
+Cleveland Browns,460,SOLD,el_mon
+New York Giants,330,SOLD,el_mon
+Carolina Panthers,361,SOLD,el_mon
+Los Angeles Rams,311,SOLD,el_mon
+Baltimore Ravens,400,SOLD,el_mon
+Washington Commanders,290,SOLD,el_mon
+Buffalo Bills,350,SOLD,el_mon
+MISC,310,SOLD,el_mon
+Seattle Seahawks,340,SOLD,el_mon
+Tampa Bay Buccaneers,340,SOLD,el_mon
+Jacksonville Jaguars,215,SOLD,el_mon
+#33,155,SOLD,el_mon
+#34,220,SOLD,hd_breakz
+Tennessee Titans,310,SOLD,louiie_
+#36,195,SOLD,el_mon
+"Arizona Cardinals, Miami Dolphins",335,SOLD,erich1974
+#38,580,SOLD,ghoem5
+#39,830,SOLD,ghoem5

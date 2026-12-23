@@ -1,37 +1,63 @@
 spot,price,state,buyer
-Arizona Cardinals/Phoenix Suns/Diamondbacks - HEAT,,OPEN,
-Atlanta Falcons/Hawks/Braves - HEAT,,OPEN,
-Baltimore Ravens/Sacramento Kings/Orioles - HEAT,,OPEN,
-Buffalo Bills/Toronto Raptors/Blue Jays - HEAT,,OPEN,
-Carolina Panthers/Charlotte Hornets - HEAT,,OPEN,
-Chicago Bears/Bulls/Cubs - HEAT,,OPEN,
-Cincinnati Bengals/Reds - HEAT,,OPEN,
-Cleveland Browns/Cavaliers/Guardians - HEAT,,OPEN,
-Dallas Cowboys/Mavericks/Texas Rangers - HEAT,,OPEN,
-Denver Broncos/Nuggets/Colorado Rockies - HEAT,,OPEN,
-Detroit Lions/Pistons/Tigers - HEAT,,OPEN,
-Green Bay Packers/Milwaukee Bucks/Brewers - HEAT,,OPEN,
-Houston Texans/Rockets/Astros - HEAT,,OPEN,
-Indianapolis Colts/Indiana Pacers/Chicago White Sox - HEAT,,OPEN,
-Jacksonville Jaguars/San Diego Padres - HEAT,,OPEN,
-Kansas City Chiefs/Oklahoma City Thunder/Royals - HEAT,,OPEN,
-Las Vegas Raiders/Utah Jazz/Oakland A's  -HEAT,,OPEN,
-Los Angeles Chargers/Clippers/Dodgers - HEAT,,OPEN,
-Los Angeles Rams/Lakers/Angels - HEAT,,OPEN,
-Miami Dolphins/Heat/Marlins - HEAT,,OPEN,
-Minnesota Vikings/Timberwolves/Twins - HEAT,,OPEN,
-New England Patriots/Boston Celtics/Red Sox - HEAT,,OPEN,
-New Orleans Saints/Pelicans - HEAT,,OPEN,
-New York Giants/Knicks/Yankees - HEAT,,OPEN,
-New York Jets/Nets/Mets - HEAT,,OPEN,
-Philadelphia Eagles/76ers/Phillies - HEAT,,OPEN,
-Pittsburgh Steelers/San Antonio Spurs/Pirates - HEAT,,OPEN,
-San Francisco 49ers/Golden State Warriors/Giants - HEAT,,OPEN,
-Seattle Seahawks/Portland Trailblazers/Mariners - HEAT,,OPEN,
-Tampa Bay Buccaneers/Orlando Magic/Rays - HEAT,,OPEN,
-Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals - HEAT,,OPEN,
-Washington Commanders/Wizards/Nationals - HEAT,,OPEN,
-MISC,,OPEN,
-BOX,,OPEN,
-BOX,,OPEN,
-BOX,,OPEN,
+Arizona Cardinals/Phoenix Suns/Diamondbacks - HEAT,31,SOLD,davski209
+Atlanta Falcons/Hawks/Braves - HEAT,44,SOLD,gp7lfg
+Baltimore Ravens/Sacramento Kings/Orioles - HEAT,310,SOLD,brandonflexx
+Buffalo Bills/Toronto Raptors/Blue Jays - HEAT,1729,SOLD,jkirish1
+Carolina Panthers/Charlotte Hornets - HEAT,72,SOLD,brandonflexx
+Chicago Bears/Bulls/Cubs - HEAT,1860,SOLD,bumbaclot227
+Cincinnati Bengals/Reds - HEAT,1865,SOLD,bumbaclot227
+Cleveland Browns/Cavaliers/Guardians - HEAT,1635,SOLD,bumbaclot227
+Dallas Cowboys/Mavericks/Texas Rangers - HEAT,1830,SOLD,jkirish1
+Denver Broncos/Nuggets/Colorado Rockies - HEAT,820,SOLD,kank1997
+Detroit Lions/Pistons/Tigers - HEAT,536,SOLD,kank1997
+Green Bay Packers/Milwaukee Bucks/Brewers - HEAT,1570,SOLD,ckh33
+Houston Texans/Rockets/Astros - HEAT,53,SOLD,maindrain
+Indianapolis Colts/Indiana Pacers/Chicago White Sox - HEAT,32,SOLD,bigyetti
+Jacksonville Jaguars/San Diego Padres - HEAT,36,SOLD,brandonflexx
+Kansas City Chiefs/Oklahoma City Thunder/Royals - HEAT,2010,SOLD,miketigs54
+Las Vegas Raiders/Utah Jazz/Oakland A's  -HEAT,30,SOLD,rawnslabs
+Los Angeles Chargers/Clippers/Dodgers - HEAT,989.25,SOLD,jkirish1
+Los Angeles Rams/Lakers/Angels - HEAT,869,SOLD,cromags
+Miami Dolphins/Heat/Marlins - HEAT,39,SOLD,gp7lfg
+Minnesota Vikings/Timberwolves/Twins - HEAT,1459,SOLD,ckh33
+New England Patriots/Boston Celtics/Red Sox - HEAT,3900,SOLD,kipshobbyshop
+New Orleans Saints/Pelicans - HEAT,39,SOLD,bostonripper3
+New York Giants/Knicks/Yankees - HEAT,1900,SOLD,geokei
+New York Jets/Nets/Mets - HEAT,32,SOLD,rawnslabs
+Philadelphia Eagles/76ers/Phillies - HEAT,565,SOLD,cromags
+Pittsburgh Steelers/San Antonio Spurs/Pirates - HEAT,1688,SOLD,miketigs54
+San Francisco 49ers/Golden State Warriors/Giants - HEAT,1705,SOLD,miketigs54
+Seattle Seahawks/Portland Trailblazers/Mariners - HEAT,2010,SOLD,ckh33
+Tampa Bay Buccaneers/Orlando Magic/Rays - HEAT,265,SOLD,kipshobbyshop
+Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals - HEAT,39,SOLD,chrispeaker89
+Washington Commanders/Wizards/Nationals - HEAT,1200,SOLD,ckh33
+MISC,1840,SOLD,ckh33
+BOX,1930,SOLD,ckh33
+#1,2200,SOLD,jkirish1
+box,1705,SOLD,jkirish1
+#5,1785,SOLD,bumbaclot227
+#8,1890,SOLD,bumbaclot227
+#9,1940,SOLD,jkirish1
+#11,1800,SOLD,jkirish1
+#12,1841,SOLD,miketigs54
+#14,1719,SOLD,jkirish1
+#16,1797,SOLD,geokei
+#18,1940,SOLD,miketigs54
+#19,1820,SOLD,jkirish1
+#20,1819,SOLD,jkirish1
+#21,1809,SOLD,jkirish1
+#23,1770,SOLD,jkirish1
+#24,1665,SOLD,bumbaclot227
+#25,2065,SOLD,ckh33
+#32,1519,SOLD,bumbaclot227
+#33,1700,SOLD,ckh33
+#34,1630,SOLD,jkirish1
+#35,1615,SOLD,ckh33
+#36,1270,SOLD,kank1997
+#39,865,SOLD,kank1997
+#41,494,SOLD,kank1997
+#42,529,SOLD,kank1997
+#43,545,SOLD,cromags
+#46,509,SOLD,cromags
+#47,465,SOLD,kank1997
+#48,499,SOLD,kank1997

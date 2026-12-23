@@ -1,40 +1,81 @@
 spot,price,state,buyer
-Chaser 1🔥,,OPEN,
-Chaser 2🔥,,OPEN,
-Chaser 3🔥,,OPEN,
-Chaser 4🔥,,OPEN,
-Chaser 5🔥,,OPEN,
-Chaser 6🔥,,OPEN,
-Chaser 7🔥,,OPEN,
-Chaser 8🔥,,OPEN,
-Chaser 9🔥,,OPEN,
-Chaser 10🔥,,OPEN,
-Chaser 11🔥,,OPEN,
-Chaser 12🔥,,OPEN,
-Chaser 13🔥,,OPEN,
-PANTHERS,,OPEN,
-BENGALS,,OPEN,
-COWBOYS,,OPEN,
-LIONS,,OPEN,
-TEXANS,,OPEN,
-COLTS,,OPEN,
-RAIDERS,,OPEN,
-RAMS,,OPEN,
-DOLPHINS,,OPEN,
-VIKINGS,,OPEN,
-PATRIOTS,,OPEN,
-SAINTS,,OPEN,
-JETS,,OPEN,
-EAGLES,,OPEN,
-49ERS,,OPEN,
-SEAHAWKS,,OPEN,
-BUCCANEERS,,OPEN,
-COMMANDERS,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-ACC,,OPEN,
-BIG 10,,OPEN,
-INDEPENDENT,,OPEN,
-BIG SKY,,OPEN,
-HIGH SCHOOL,,OPEN,
-SANTA / SNOWMAN,,OPEN,
+Chaser 1🔥,25,SOLD,vcheck
+Chaser 2🔥,9,SOLD,hawaiian_86
+Chaser 3🔥,15,SOLD,pi_314159
+Chaser 4🔥,23,SOLD,vcheck
+Chaser 5🔥,12,SOLD,ritualbz
+Chaser 6🔥,12,SOLD,vcheck
+Chaser 7🔥,14,SOLD,pi_314159
+Chaser 8🔥,8,SOLD,hawaiian_86
+Chaser 9🔥,8,SOLD,hawaiian_86
+Chaser 10🔥,9,SOLD,hawaiian_86
+Chaser 11🔥,14,SOLD,bdeegs
+Chaser 12🔥,9,SOLD,ethaneth81817
+Chaser 13🔥,15,SOLD,ritualbz
+PANTHERS,17,SOLD,mjhill99
+BENGALS,16,SOLD,mjhill99
+COWBOYS,8,SOLD,ritualbz
+LIONS,9,SOLD,jessricmai
+TEXANS,11,SOLD,sabinagonz
+COLTS,6,SOLD,hawaiian_86
+RAIDERS,15,SOLD,bdeegs
+RAMS,12,SOLD,coinhuntlive
+DOLPHINS,7,SOLD,homemadeg00se
+VIKINGS,22,SOLD,mjhill99
+PATRIOTS,8,SOLD,kope808
+SAINTS,18,SOLD,parkssalmonpar67968
+JETS,9,SOLD,hawaiian_86
+EAGLES,9,SOLD,pi_314159
+49ERS,3,SOLD,kope808
+SEAHAWKS,7,SOLD,homemadeg00se
+BUCCANEERS,10,SOLD,ethaneth81817
+COMMANDERS,8,SOLD,kikosdad
+SEC,35,SOLD,mjhill99
+BIG 12,18,SOLD,mjhill99
+ACC,60,SOLD,jessricmai
+BIG 10,19,SOLD,homemadeg00se
+INDEPENDENT,31,SOLD,mjhill99
+BIG SKY,14,SOLD,parkssalmonpar67968
+HIGH SCHOOL,24,SOLD,mjhill99
+SANTA / SNOWMAN,27,SOLD,mjhill99
+#1,16,SOLD,jawdog
+#4,5,SOLD,pi_314159
+#7,19,SOLD,ritualbz
+#9,12,SOLD,ritualbz
+#10,12,SOLD,ritualbz
+#11,22,SOLD,vcheck
+#13,14,SOLD,ritualbz
+#14,24,SOLD,ritualbz
+#15,14,SOLD,bdeegs
+#17,13,SOLD,pi_314159
+#18,15,SOLD,pi_314159
+#19,15,SOLD,bdeegs
+#22,15,SOLD,vcheck
+#24,9,SOLD,pi_314159
+#26,8,SOLD,kikosdad
+#27,9,SOLD,kikosdad
+#29,11,SOLD,hawaiian_86
+#30,11,SOLD,hawaiian_86
+#32,12,SOLD,ritualbz
+#33,13,SOLD,hawaiian_86
+#34,12,SOLD,ritualbz
+#37,7,SOLD,ritualbz
+#39,8,SOLD,hawaiian_86
+#41,6,SOLD,hawaiian_86
+#42,9,SOLD,hawaiian_86
+#45,6,SOLD,ethaneth81817
+#46,8,SOLD,hawaiian_86
+#47,7,SOLD,hawaiian_86
+#48,10,SOLD,hawaiian_86
+#49,10,SOLD,kope808
+#50,10,SOLD,ethaneth81817
+#51,10,SOLD,hawaiian_86
+#53,8,SOLD,kope808
+#55,10,SOLD,kope808
+#56,8,SOLD,hawaiian_86
+#57,9,SOLD,hawaiian_86
+#58,1,SOLD,kope808
+#63,9,SOLD,homemadeg00se
+#64,8,SOLD,homemadeg00se
+#66,17,SOLD,mjhill99
+#67,14,SOLD,mjhill99

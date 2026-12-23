@@ -1,34 +1,51 @@
 spot,price,state,buyer
-Arizona Cardinals/Phoenix Suns/Diamondbacks -  BLIZZARD,,OPEN,
-Atlanta Falcons/Hawks/Braves -  BLIZZARD,,OPEN,
-Baltimore Ravens/Sacramento Kings/Orioles -  BLIZZARD,,OPEN,
-Buffalo Bills/Toronto Raptors/Blue Jays -  BLIZZARD,,OPEN,
-Carolina Panthers/Charlotte Hornets -  BLIZZARD,,OPEN,
-Chicago Bears/Bulls/Cubs -  BLIZZARD,,OPEN,
-Cincinnati Bengals/Reds -  BLIZZARD,,OPEN,
-Cleveland Browns/Cavaliers/Guardians -  BLIZZARD,,OPEN,
-Dallas Cowboys/Mavericks/Texas Rangers -  BLIZZARD,,OPEN,
-Denver Broncos/Nuggets/Colorado Rockies -  BLIZZARD,,OPEN,
-Detroit Lions/Pistons/Tigers -  BLIZZARD,,OPEN,
-Green Bay Packers/Milwaukee Bucks/Brewers -  BLIZZARD,,OPEN,
-Houston Texans/Rockets/Astros-  BLIZZARD,,OPEN,
-Indianapolis Colts/Indiana Pacers/Chicago White Sox -  BLIZZARD,,OPEN,
-Jacksonville Jaguars/San Diego Padres -  BLIZZARD,,OPEN,
-Kansas City Chiefs/Oklahoma City Thunder/Royals - BLIZZARD,,OPEN,
-Las Vegas Raiders/Utah Jazz/Oakland A's  -  BLIZZARD,,OPEN,
-Los Angeles Chargers/Clippers/Dodgers -  BLIZZARD,,OPEN,
-Los Angeles Rams/Lakers/Angels -  BLIZZARD,,OPEN,
-Miami Dolphins/Heat/Marlins - BLIZZARD,,OPEN,
-Minnesota Vikings/Timberwolves/Twins -  BLIZZARD,,OPEN,
-New England Patriots/Boston Celtics/Red Sox -  BLIZZARD,,OPEN,
-New Orleans Saints/Pelicans-  BLIZZARD,,OPEN,
-New York Giants/Knicks/Yankees -   BLIZZARD,,OPEN,
-New York Jets/Nets/Mets -  BLIZZARD,,OPEN,
-Philadelphia Eagles/76ers/Phillies -  BLIZZARD,,OPEN,
-Pittsburgh Steelers/San Antonio Spurs/Pirates -  BLIZZARD,,OPEN,
-San Francisco 49ers/Golden State Warriors/Giants -  BLIZZARD,,OPEN,
-Seattle Seahawks/Portland Trailblazers/Mariners -  BLIZZARD,,OPEN,
-Tampa Bay Buccaneers/Orlando Magic/Rays -  BLIZZARD,,OPEN,
-Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals -  BLIZZARD,,OPEN,
-Washington Commanders/Wizards/Nationals -  BLIZZARD,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons/Hawks/Braves -  BLIZZARD,400,SOLD,abcjesse123
+Baltimore Ravens/Sacramento Kings/Orioles -  BLIZZARD,360,SOLD,sean5257
+Buffalo Bills/Toronto Raptors/Blue Jays -  BLIZZARD,585,SOLD,abcjesse123
+Carolina Panthers/Charlotte Hornets -  BLIZZARD,21,SOLD,djpackz408
+Chicago Bears/Bulls/Cubs -  BLIZZARD,430,SOLD,kank1997
+Cincinnati Bengals/Reds -  BLIZZARD,609,SOLD,abcjesse123
+Cleveland Browns/Cavaliers/Guardians -  BLIZZARD,655,SOLD,kank1997
+Dallas Cowboys/Mavericks/Texas Rangers -  BLIZZARD,619,SOLD,rjf15
+Denver Broncos/Nuggets/Colorado Rockies -  BLIZZARD,350,SOLD,abcjesse123
+Detroit Lions/Pistons/Tigers -  BLIZZARD,270,SOLD,kank1997
+Green Bay Packers/Milwaukee Bucks/Brewers -  BLIZZARD,560,SOLD,kank1997
+Houston Texans/Rockets/Astros-  BLIZZARD,17,SOLD,sean5257
+Jacksonville Jaguars/San Diego Padres -  BLIZZARD,26,SOLD,dg850
+Kansas City Chiefs/Oklahoma City Thunder/Royals - BLIZZARD,565,SOLD,abcjesse123
+Las Vegas Raiders/Utah Jazz/Oakland A's  -  BLIZZARD,32,SOLD,eddieleb
+Los Angeles Chargers/Clippers/Dodgers -  BLIZZARD,709,SOLD,abcjesse123
+Los Angeles Rams/Lakers/Angels -  BLIZZARD,800,SOLD,rjf15
+Minnesota Vikings/Timberwolves/Twins -  BLIZZARD,410,SOLD,abcjesse123
+New England Patriots/Boston Celtics/Red Sox -  BLIZZARD,765,SOLD,hutch501stlegion
+New York Giants/Knicks/Yankees -   BLIZZARD,709,SOLD,abcjesse123
+New York Jets/Nets/Mets -  BLIZZARD,419,SOLD,rjf15
+Philadelphia Eagles/76ers/Phillies -  BLIZZARD,510,SOLD,jeffleezy
+Pittsburgh Steelers/San Antonio Spurs/Pirates -  BLIZZARD,789,SOLD,rjf15
+San Francisco 49ers/Golden State Warriors/Giants -  BLIZZARD,585,SOLD,abcjesse123
+Seattle Seahawks/Portland Trailblazers/Mariners -  BLIZZARD,40,SOLD,tanktheboerboel
+Tampa Bay Buccaneers/Orlando Magic/Rays -  BLIZZARD,400,SOLD,sean5257
+Tennessee Titans/Memphis Grizzlies/ St Louis Cardinals -  BLIZZARD,410,SOLD,dravis8
+Washington Commanders/Wizards/Nationals -  BLIZZARD,1,SOLD,sean5257
+MISC,611,SOLD,abcjesse123
+#12,645,SOLD,rjf15
+#13,629,SOLD,abcjesse123
+#14,430,SOLD,abcjesse123
+#15,509,SOLD,abcjesse123
+#16,535,SOLD,abcjesse123
+#17,580,SOLD,kank1997
+#19,585,SOLD,kank1997
+#22,520,SOLD,jeffleezy
+#23,310,SOLD,kank1997
+#25,300,SOLD,kank1997
+#27,270,SOLD,kank1997
+#28,390,SOLD,abcjesse123
+#30,399,SOLD,kank1997
+#32,400,SOLD,abcjesse123
+#33,255,SOLD,sean5257
+#36,360,SOLD,sean5257
+#38,420,SOLD,sean5257
+#39,440,SOLD,abcjesse123
+#41,400,SOLD,sean5257
+#42,429,SOLD,abcjesse123
+"Arizona Cardinals/Phoenix Suns/Diamondbacks -  BLIZZARD, Indianapolis Colts/Indiana Pacers/Chicago White Sox -  BLIZZARD, Miami Dolphins/Heat/Marlins - BLIZZARD, New Orleans Saints/Pelicans-  BLIZZARD",36,SOLD,sergioman75424

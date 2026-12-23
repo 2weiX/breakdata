@@ -1,23 +1,14 @@
 spot,price,state,buyer
 Arizona Cardinals/Arizona/ASU/New Mexico,45,SOLD,veterans_breaks
-Atlanta Falcons/Georgia/Georgia Tech,40,OPEN,
-Baltimore Ravens/Maryland/Delaware/Virginia,40,OPEN,
-Carolina Panthers/North Carolina/NC State/Charlotte/WF,40,OPEN,
 Chicago Bears/Illinois/Notre Dame/Northwestern ,44.1,SOLD,dw2835
 Cincinnati Bengals/Cincy/Kentucky/Louisville,40,SOLD,linsanityrips
 Cleveland Browns/Ohio State/Western Michigan,45,SOLD,bmancehand
-Denver Broncos/Colorado/Colorado State/Wyoming/Utah,45,OPEN,
 Detroit Lions/MIchigan/Michigan State/Auburn,40,SOLD,scruffix
 Green Bay Packers/Wisconsin/Nebraska/Sanford,40,SOLD,scruffix
-Houston Texans/Houston/Texas A&M/Texas State/High School,40,OPEN,
 Las Vegas Raiders/UNLV/Boise State/BYU,45,SOLD,yooperslabs
-Los Angeles Chargers/UCLA/San Diego State/Fresno State,40,OPEN,
-Los Angeles Rams/USC/Tulsa/Western Kentucky,45,OPEN,
-Minnesota Vikings/Iowa/Iowa State/Minnesota,35,OPEN,
-New England Patriots/UConn/Boston College,40,OPEN,
+New England Patriots/UConn/Boston College,40,SOLD,scruffix
 New York Giants/Rutgers/Duke/Oklahoma State,50,SOLD,yooperslabs
-Philadelphia Eagles/Penn State/VA Tech,35,OPEN,
-Pittsburgh Steelers/Pitt/Alabama/MIss State,45,OPEN,
+Philadelphia Eagles/Penn State/VA Tech,35,SOLD,scruffix
 San Francisco 49ers/Cal/Stanford/Oklahoma,45,SOLD,sodano33
 Seattle Seahawks/Washington/Washington State/Oregon/Montana State,45,SOLD,bmancehand
 Washington Commanders/Baylor/Texas Tech,35,SOLD,sodano33

@@ -1,6 +1,5 @@
 spot,price,state,buyer
 Denver Broncos,155,SOLD,initiativewon
-Las Vegas Raiders,215,SOLD,initiativewon
 Buffalo Bills,200,SOLD,bamadenwin
 Baltimore Ravens,223,SOLD,vegasmann
 Dallas Cowboys,190,SOLD,vegasmann
@@ -17,7 +16,6 @@ Minnesota Vikings,245,SOLD,areich824
 MISC,216,SOLD,bamadenwin
 #17,220,SOLD,bamadenwin
 #18,200,SOLD,initiativewon
-Tennessee Titans,278,SOLD,bamadenwin
 #20,289,SOLD,tdb0822blue
 Pittsburgh Steelers,280,SOLD,tdb0822blue
 #22,175,SOLD,rommeyk
@@ -26,4 +24,21 @@ Kansas City Chiefs,255,SOLD,bamadenwin
 Atlanta Falcons,188,SOLD,rommeyk
 New York Giants,245,SOLD,bamadenwin
 Detroit Lions,165,SOLD,areich824
-#28,1,OPEN,
+#2,215,SOLD,initiativewon
+New England Patriots,278,SOLD,bamadenwin
+Cleveland Browns,215,SOLD,bamadenwin
+#29,144,SOLD,initiativewon
+Miami Dolphins,90,SOLD,pol6972
+#31,178,SOLD,bamadenwin
+Carolina Panthers,119,SOLD,openthebeaches
+#33,195,SOLD,bamadenwin
+Houston Texans,194,SOLD,bamadenwin
+New York Jets,174,SOLD,areich824
+Washington Commanders,220,SOLD,tdb0822blue
+Chicago Bears,250,SOLD,areich824
+"Las Vegas Raiders, Tampa Bay Buccaneers",115,SOLD,rommeyk
+"Indianapolis Colts, Jacksonville Jaguars",135,SOLD,expressdealzzz
+"Seattle Seahawks, Tennessee Titans",140,SOLD,bamadenwin
+Philadelphia Eagles,175,SOLD,mitchelcou
+Los Angeles Rams,215,SOLD,mitchelcou
+"Arizona Cardinals, New Orleans Saints",31,SOLD,expressdealzzz
