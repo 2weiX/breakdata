@@ -1,151 +1,101 @@
 spot,price,state,buyer
-Arizona Cardinals Field,,OPEN,
-Atlanta Falcons Field,,OPEN,
-Baltimore Ravens Field,,OPEN,
-Buffalo Bills Field,,OPEN,
-Carolina Panthers Field,,OPEN,
-Chicago Bears Field,,OPEN,
-Cincinnati Bengals Field,,OPEN,
-Cleveland Browns Field,,OPEN,
-Dallas Cowboys Field,,OPEN,
-Denver Broncos Field,,OPEN,
-Detroit Lions Field,,OPEN,
-Green Bay Packers Field,,OPEN,
-Houston Texans Field,,OPEN,
-Indianapolis Colts Field,,OPEN,
-Jacksonville Jaguars Field,,OPEN,
-Kansas City Chiefs Field,,OPEN,
-Las Vegas Raiders Field,,OPEN,
-Los Angeles Chargers Field,,OPEN,
-Los Angeles Rams Field,,OPEN,
-Miami Dolphins Field,,OPEN,
-Minnesota Vikings Field,,OPEN,
-New England Patriots Field,,OPEN,
-New Orleans Saints Field,,OPEN,
-New York Giants Field,,OPEN,
-New York Jets Field,,OPEN,
-Philadelphia Eagles Field,,OPEN,
-Pittsburgh Steelers Field,,OPEN,
-San Francisco 49ers Field,,OPEN,
-Seattle Seahawks Field,,OPEN,
-Tampa Bay Buccaneers Field,,OPEN,
-Tennessee Titans Field,,OPEN,
-Washington Commanders Field,,OPEN,
-Carson Beck,,OPEN,
-Jeremiyah Love,,OPEN,
-Trey Mcbride,,OPEN,
-Bijan Robinson,,OPEN,
-Drake London,,OPEN,
-Kyle Pitts,,OPEN,
-Derrick Henry,,OPEN,
-Lamar Jackson,,OPEN,
-Zay Flowers,,OPEN,
-Josh Allen,,OPEN,
-James Cook,,OPEN,
-Khalil Shakir,,OPEN,
-Bryce Young,,OPEN,
-Chuba Hubbard,,OPEN,
-Tetairoa McMillan,,OPEN,
-Chris Brazzel II,,OPEN,
-Caleb Williams,,OPEN,
-Luther Burden III,,OPEN,
-Colston Loveland,,OPEN,
-Joe Burrow,,OPEN,
-Ja'Marr Chase,,OPEN,
-Chase Brown,,OPEN,
-Shedeur Sanders,,OPEN,
-Denzel Boston,,OPEN,
-KC Concepcion,,OPEN,
-Quinshon Judkins,,OPEN,
-Dak Prescott,,OPEN,
-CeeDee Lamb,,OPEN,
-Caleb Downs,,OPEN,
-Bo Nix,,OPEN,
-RJ Harvey,,OPEN,
-Jaylen Waddle,,OPEN,
-Jared Goff,,OPEN,
-Amon-Ra St Brown,,OPEN,
-Jahmyr Gibbs,,OPEN,
-Sam Laporta,,OPEN,
-Jordan Love,,OPEN,
-Josh Jacobs,,OPEN,
-Mathew Golden,,OPEN,
-Micah Parsons,,OPEN,
-Nico Collins,,OPEN,
-CJ Stroud,,OPEN,
-Will Anderson Jr,,OPEN,
-Jonathan Taylor,,OPEN,
-Tyler Warren,,OPEN,
-AJ Haulcy,,OPEN,
-Trevor Lawrence,,OPEN,
-Travis Hunter,,OPEN,
-Brian Thomas Jr,,OPEN,
-Patrick Mahomes II,,OPEN,
-Xavier Worthy,,OPEN,
-Kenneth Walker III,,OPEN,
-Travis Kelce,,OPEN,
-Emmett Johnson,,OPEN,
-Fernando Mendoza,,OPEN,
-Ashton Jeanty,,OPEN,
-Brock Bowers,,OPEN,
-Maxx Crosby,,OPEN,
-Justin Herbert,,OPEN,
-Ladd McConkey,,OPEN,
-Mathew Stafford,,OPEN,
-Ty Simpson,,OPEN,
-Puka Nacua,,OPEN,
-Davante Adams,,OPEN,
-Devon Achane,,OPEN,
-Caleb Douglas,,OPEN,
-Jacob Rodriguez,,OPEN,
-Chris Bell,,OPEN,
-Kyler Murray,,OPEN,
-Justin Jefferson,,OPEN,
-Caleb Banks,,OPEN,
-Tom Brady,,OPEN,
-Drake Maye,,OPEN,
-Kyle Willaims,,OPEN,
-TreVeyon Henderson,,OPEN,
-Tyler Shough,,OPEN,
-Chris Olave,,OPEN,
-Jordan Tyson,,OPEN,
-Travis Etienne Jr,,OPEN,
-Jaxson Dart,,OPEN,
-Arvell Reese,,OPEN,
-Cam Skattebo,,OPEN,
-Malik Nabers,,OPEN,
-Breece Hall,,OPEN,
-Garrett Wilson,,OPEN,
-Mason Taylor,,OPEN,
-Cade Klubnik,,OPEN,
-Kenyon Sadiq,,OPEN,
-Eli Stowers,,OPEN,
-Makai Lemon,,OPEN,
-Jalen Hurts,,OPEN,
-Saquon Barkley,,OPEN,
-Devonta Smith,,OPEN,
-Aaron Rodgers,,OPEN,
-Jaylen Warren,,OPEN,
-Drew Allar,,OPEN,
-Germie Bernard,,OPEN,
-Brock Purdy,,OPEN,
-Christian McCaffrey,,OPEN,
-Kaelon Black,,OPEN,
-Mike Evans,,OPEN,
-George Kittle,,OPEN,
-Jerry Rice,,OPEN,
-Fred Warner,,OPEN,
-Sam Darnold,,OPEN,
-Jaxon Smith-Njigba,,OPEN,
-Jadarian Price,,OPEN,
-Cooper Kupp,,OPEN,
-Baker Mayfield,,OPEN,
-Bucky Irving,,OPEN,
-Emeka Egbuka,,OPEN,
-Chris Godwin,,OPEN,
-Rueben Bain Jr,,OPEN,
-Carnell Tate,,OPEN,
-Cam Ward,,OPEN,
-Calvin Ridley,,OPEN,
-Elic Ayomanor,,OPEN,
-Jayden Daniels,,OPEN,
+Buffalo Bills Field,2,SOLD,charlesmar2333
+Cincinnati Bengals Field,1,SOLD,gglass15
+Denver Broncos Field,3,SOLD,charlesmar2333
+Detroit Lions Field,2,SOLD,charlesmar2333
+Green Bay Packers Field,2,SOLD,blue_rose82
+Jacksonville Jaguars Field,3,SOLD,blue_rose82
+Las Vegas Raiders Field,2,SOLD,charlesmar2333
+Los Angeles Chargers Field,1,SOLD,charlesmar2333
+Miami Dolphins Field,1,SOLD,charlesmar2333
+New England Patriots Field,2,SOLD,blue_rose82
+New Orleans Saints Field,4,SOLD,ameratraders
+New York Jets Field,3,SOLD,charlesmar2333
+Philadelphia Eagles Field,1,SOLD,charlesmar2333
+Pittsburgh Steelers Field,3,SOLD,heathbar2323
+San Francisco 49ers Field,3,SOLD,charlesmar2333
+Washington Commanders Field,1,SOLD,charlesmar2333
+Trey Mcbride,5,SOLD,ameratraders
+Kyle Pitts,1,SOLD,carriebar36118
+Derrick Henry,1,SOLD,carriebar36118
+Lamar Jackson,4,SOLD,ameratraders
+Josh Allen,1,SOLD,charlesmar2333
+James Cook,2,SOLD,blue_rose82
+Khalil Shakir,4,SOLD,ameratraders
+Bryce Young,1,SOLD,charlesmar2333
+Tetairoa McMillan,4,SOLD,ameratraders
+Caleb Williams,4,SOLD,ameratraders
+Luther Burden III,1,SOLD,charlesmar2333
+Colston Loveland,3,SOLD,charlesmar2333
+Ja'Marr Chase,2,SOLD,charlesmar2333
+Denzel Boston,3,SOLD,blue_rose82
+KC Concepcion,2,SOLD,charlesmar2333
+Quinshon Judkins,1,SOLD,charlesmar2333
+Bo Nix,3,SOLD,charlesmar2333
+RJ Harvey,1,SOLD,charlesmar2333
+Jared Goff,3,SOLD,charlesmar2333
+Josh Jacobs,2,SOLD,charlesmar2333
+Nico Collins,4,SOLD,ameratraders
+CJ Stroud,2,SOLD,charlesmar2333
+Will Anderson Jr,2,SOLD,charlesmar2333
+Travis Hunter,3,SOLD,heathbar2323
+Patrick Mahomes II,1,SOLD,charlesmar2333
+Xavier Worthy,1,SOLD,charlesmar2333
+Travis Kelce,2,SOLD,heathbar2323
+Emmett Johnson,1,SOLD,shoppin_rabbit
+Fernando Mendoza,2,SOLD,heathbar2323
+Ashton Jeanty,1,SOLD,charlesmar2333
+Maxx Crosby,1,SOLD,charlesmar2333
+Justin Herbert,1,SOLD,charlesmar2333
+Ty Simpson,2,SOLD,heathbar2323
+Puka Nacua,1,SOLD,heathbar2323
+Davante Adams,5,SOLD,ameratraders
+Caleb Douglas,1,SOLD,heathbar2323
+Jacob Rodriguez,3,SOLD,ameratraders
+Kyler Murray,1,SOLD,charlesmar2333
+Tom Brady,3,SOLD,gglass15
+Drake Maye,2,SOLD,charlesmar2333
+Kyle Willaims,1,SOLD,charlesmar2333
+Tyler Shough,3,SOLD,carriebar36118
+Chris Olave,1,SOLD,shoppin_rabbit
+Travis Etienne Jr,2,SOLD,heathbar2323
+Cam Skattebo,2,SOLD,charlesmar2333
+Eli Stowers,1,SOLD,shoppin_rabbit
+Makai Lemon,1,SOLD,charlesmar2333
+Drew Allar,6,SOLD,heathbar2323
+Germie Bernard,1,SOLD,blue_rose82
+Brock Purdy,35,SOLD,jbremerjr
+Christian McCaffrey,2,SOLD,charlesmar2333
+Mike Evans,2,SOLD,heathbar2323
+Fred Warner,2,SOLD,heathbar2323
+Jaxon Smith-Njigba,3,SOLD,ameratraders
+Cooper Kupp,2,SOLD,heathbar2323
+Baker Mayfield,2,SOLD,carriebar36118
+Rueben Bain Jr,2,SOLD,blue_rose82
+Carnell Tate,1,SOLD,blue_rose82
+Jayden Daniels,1,SOLD,blue_rose82
+John Riggins,1,SOLD,charlesmar2333
+Ray Lewis,1,SOLD,charlesmar2333
+Kurt Warner,1,SOLD,charlesmar2333
+Frank Gore,2,SOLD,gglass15
+Carson Schwesinger,2,SOLD,charlesmar2333
+Eric Allen,2,SOLD,charlesmar2333
+Bernie Kosar,2,SOLD,heathbar2323
+Thurman Thomas,2,SOLD,heathbar2323
+Peyton Manning,3,SOLD,heathbar2323
+Michael Vick,2,SOLD,blue_rose82
+Antonio Gates,2,SOLD,heathbar2323
+Eric Dickerson,1,SOLD,charlesmar2333
+Antonio Willaims,4,SOLD,ameratraders
+DeMarco Murray,4,SOLD,charlesmar2333
+Myles Garrett,2,SOLD,charlesmar2333
+Kam Chancellor,3,SOLD,charlesmar2333
+Bo Jackson,2,SOLD,charlesmar2333
+Andre Johnson,1,SOLD,charlesmar2333
+Tony Gonzalez,1,SOLD,charlesmar2333
+Warren Sapp,1,SOLD,carriebar36118
+Randy Moss,1,SOLD,heathbar2323
+Maurice Jones Drew,1,SOLD,shoppin_rabbit
+Terry Mclaurin,1,SOLD,gglass15
+Joe Thomas,1,SOLD,shoppin_rabbit
+#100,1,OPEN,

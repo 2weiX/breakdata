@@ -1,33 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Atlanta Falcons,6,SOLD,baconbreak
+Baltimore Ravens,6,SOLD,matthewbos43069
+Cincinnati Bengals,6,SOLD,wrigleybear
+Dallas Cowboys,7,SOLD,doublej25
+Denver Broncos,7,SOLD,doobs318
+Detroit Lions,16,SOLD,wrigleybear
+Houston Texans,6,SOLD,fredm9353
+Indianapolis Colts,11,SOLD,wrigleybear
+Jacksonville Jaguars,9,SOLD,wrigleybear
+Las Vegas Raiders,5,SOLD,fredm9353
+Los Angeles Chargers,19,SOLD,wrigleybear
+Miami Dolphins,6,SOLD,fredm9353
+Minnesota Vikings,9,SOLD,doobs318
+New England Patriots,5,SOLD,fredm9353
+New York Giants,7,SOLD,doublej25
+New York Jets,5,SOLD,fredm9353
+Philadelphia Eagles,7,SOLD,doobs318
+Pittsburgh Steelers,10,SOLD,baconbreak
+San Francisco 49ers,3,SOLD,fredm9353
+Seattle Seahawks,10,SOLD,wrigleybear
+Tennessee Titans,7,SOLD,baconbreak
+"Carolina Panthers, Tampa Bay Buccaneers",17,SOLD,baconbreak
+"Chicago Bears, Green Bay Packers",16,SOLD,doublej25
+"Arizona Cardinals, Cleveland Browns, Washington Commanders",6,SOLD,wrigleybear
+"Buffalo Bills, New Orleans Saints",17,SOLD,wrigleybear
+"Kansas City Chiefs, Los Angeles Rams",19,SOLD,wrigleybear

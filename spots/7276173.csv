@@ -1,24 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,25,OPEN,
-Atlanta Falcons,14,OPEN,
-Buffalo Bills,35,OPEN,
+Arizona Cardinals,16,SOLD,bmancehand
+Atlanta Falcons,8,SOLD,spartan_king_cards
 Chicago Bears,20,SOLD,the_doff
 Cleveland Browns,12.8,SOLD,sportscard_singles
-Dallas Cowboys,20,OPEN,
-Denver Broncos,17,OPEN,
+Denver Broncos,13.6,SOLD,mags_n_slabs
 Green Bay Packers and Minnesota Vikings ,25,SOLD,mexchex
-Houston Texans,8,OPEN,
-Indianapolis Colts,14,OPEN,
-Jacksonville Jaguars,17,OPEN,
+Houston Texans,4,SOLD,mags_n_slabs
+Indianapolis Colts,9,SOLD,mags_n_slabs
+Jacksonville Jaguars,10,SOLD,bmancehand
 Kansas City Chiefs,25,SOLD,gmo5984
 Las Vegas Raiders,50,SOLD,mags_n_slabs
 Los Angeles Rams,15.4,SOLD,kamiro92
-New Orleans Saints,20,OPEN,
+New Orleans Saints,20,SOLD,bmancehand
 New York Jets,12,SOLD,vatorade
-Philadelphia Eagles,17,OPEN,
+Philadelphia Eagles,10,SOLD,spartan_king_cards
 Pittsburgh Steelers,12,SOLD,vatorade
 San Francisco 49ers,40,SOLD,gmo5984
 Seattle Seahawks,12.8,SOLD,sssmokincards
 Tampa Bay Buccaneers,12.6,SOLD,cpdogg99
 Washington Commanders,10,SOLD,db3737
 "Carolina Panthers, New York Giants, and titans ",50,SOLD,mags_n_slabs
+Buffalo Bills and cowboys ,45,SOLD,db3737

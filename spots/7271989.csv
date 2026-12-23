@@ -1,11 +1,12 @@
 spot,price,state,buyer
-SPOT 1,,OPEN,
-SPOT 2,,OPEN,
-SPOT 3,,OPEN,
-SPOT 4,,OPEN,
-SPOT 5,,OPEN,
-SPOT 6,,OPEN,
-SPOT 7,,OPEN,
-SPOT 8,,OPEN,
-SPOT 9,,OPEN,
-SPOT 11,,OPEN,
+SPOT 1,7,SOLD,doghouse_breaks
+SPOT 2,15,SOLD,bheim412
+SPOT 3,6,SOLD,doghouse_breaks
+SPOT 4,15,SOLD,tfizzy14
+SPOT 5,12,SOLD,will_break_it
+SPOT 6,15,SOLD,tfizzy14
+SPOT 7,12,SOLD,will_break_it
+SPOT 8,11,SOLD,will_break_it
+SPOT 9,15,SOLD,tfizzy14
+SPOT 11,15,SOLD,lwatson7373
+#6,15,SOLD,rhale415

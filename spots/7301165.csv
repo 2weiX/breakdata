@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,21,SOLD,jamarcus
+Atlanta Falcons,22,SOLD,teddytkad
+Baltimore Ravens,21,SOLD,13groundhog
+Buffalo Bills,23,SOLD,teddytkad
+Carolina Panthers,22,SOLD,eazyecollectz
+Chicago Bears,20,SOLD,teddytkad
+Cincinnati Bengals,11,SOLD,mbf12342000
+Cleveland Browns,20,SOLD,pete7079
+Dallas Cowboys,23,SOLD,teddytkad
+Denver Broncos,24,SOLD,13groundhog
+Detroit Lions,23,SOLD,mbf12342000
+Green Bay Packers,23,SOLD,cardsofperu
+Houston Texans,22,SOLD,teddytkad
+Indianapolis Colts,23,SOLD,teddytkad
+Jacksonville Jaguars,20,SOLD,eazyecollectz
+Kansas City Chiefs,29,SOLD,teddytkad
+Las Vegas Raiders,23,SOLD,millyvault
+Los Angeles Chargers,22,SOLD,cardsofperu
+Los Angeles Rams,24,SOLD,eazyecollectz
+Miami Dolphins,21,SOLD,jamarcus
+Minnesota Vikings,26,SOLD,eazyecollectz
+New England Patriots,21,SOLD,mbf12342000
+New Orleans Saints,22,SOLD,millyvault
+New York Giants,20,SOLD,mbf12342000
+New York Jets,22,SOLD,eazyecollectz
+Philadelphia Eagles,23,SOLD,rece_t6
+Pittsburgh Steelers,25,SOLD,pete7079
+San Francisco 49ers,25,SOLD,pete7079
+Seattle Seahawks,26,SOLD,rece_t6
+Tampa Bay Buccaneers,23,SOLD,rece_t6
+Tennessee Titans,22,SOLD,mbf12342000
+Washington Commanders,22,SOLD,mbf12342000
+MISC,21,SOLD,rece_t6
+#8,23,SOLD,teddytkad
+#23,20,SOLD,teddytkad
+#26,21,SOLD,pete7079

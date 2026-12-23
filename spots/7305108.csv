@@ -1,33 +1,21 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Atlanta Falcons,9,SOLD,billielalag
+Baltimore Ravens,7,SOLD,okie_cardz
+Buffalo Bills,9,SOLD,etaylor76
+Cincinnati Bengals,9,SOLD,billielalag
+Dallas Cowboys,9,SOLD,hornsfan247
+Denver Broncos,8,SOLD,billielalag
+Detroit Lions,10,SOLD,okie_cardz
+Houston Texans,7,SOLD,billielalag
+Los Angeles Rams,8,SOLD,billielalag
+Miami Dolphins,7,SOLD,hornsfan247
+New York Giants,9,SOLD,billielalag
+New York Jets,7,SOLD,hornsfan247
+Philadelphia Eagles,7,SOLD,okie_cardz
+Pittsburgh Steelers,1,SOLD,etaylor76
+Tampa Bay Buccaneers,9,SOLD,hornsfan247
+Tennessee Titans,7,SOLD,etaylor76
+"Kansas City Chiefs, Los Angeles Chargers",17,SOLD,okie_cardz
+"Chicago Bears, Jacksonville Jaguars, Las Vegas Raiders, Minnesota Vikings, New Orleans Saints, Washington Commanders",36,SOLD,billielalag
+"Arizona Cardinals, Cleveland Browns, Green Bay Packers, San Francisco 49ers",20,SOLD,billielalag
+"Carolina Panthers, Indianapolis Colts, New England Patriots, Seattle Seahawks",30,SOLD,billielalag

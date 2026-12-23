@@ -1,0 +1,20 @@
+spot,price,state,buyer
+Chicago Bears,5,SOLD,wiscobuyer
+Green Bay Packers,5,SOLD,griffeyman24
+Cleveland Browns,5,SOLD,griffeyman24
+New Orleans Saints,5,SOLD,wiscobuyer
+Kansas City Chiefs,5,SOLD,griffeyman24
+Miami Dolphins,5,SOLD,wiscobuyer
+Philadelphia Eagles,5,SOLD,griffeyman24
+Baltimore Ravens,5,SOLD,griffeyman24
+New York Giants,5,SOLD,wiscobuyer
+New York Jets,5,SOLD,wiscobuyer
+Denver Broncos,5,SOLD,griffeyman24
+Los Angeles Chargers,5,SOLD,wiscobuyer
+"Houston Texans, Indianapolis Colts, San Francisco 49ers, Tampa Bay Buccaneers",20,SOLD,wiscobuyer
+"Carolina Panthers, Las Vegas Raiders, Minnesota Vikings, Tennessee Titans",20,SOLD,griffeyman24
+Washington Commanders,3,SOLD,griffeyman24
+Arizona Cardinals,3,SOLD,wiscobuyer
+New England Patriots,6,SOLD,griffeyman24
+Cincinnati Bengals,6,SOLD,wiscobuyer
+#19,1,OPEN,

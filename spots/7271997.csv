@@ -1,11 +1,11 @@
 spot,price,state,buyer
-SPOT 1,,OPEN,
-SPOT 2,,OPEN,
-SPOT 3,,OPEN,
-SPOT 4,,OPEN,
-SPOT 5,,OPEN,
-SPOT 6,,OPEN,
-SPOT 7,,OPEN,
-SPOT 8,,OPEN,
-SPOT 9,,OPEN,
-SPOT 11,,OPEN,
+SPOT 1,13,SOLD,will_break_it
+SPOT 2,15,SOLD,kevber18365
+SPOT 3,11,SOLD,yourwineguy
+SPOT 4,15,SOLD,borgie86
+SPOT 5,13,SOLD,rogerbogema
+SPOT 6,14,SOLD,bheim412
+SPOT 7,13,SOLD,slaterk5
+SPOT 8,14,SOLD,topheavybrakz
+SPOT 9,19,SOLD,will_break_it
+SPOT 11,11,SOLD,kevber18365

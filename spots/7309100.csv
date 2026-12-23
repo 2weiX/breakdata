@@ -1,0 +1,29 @@
+spot,price,state,buyer
+Denver Broncos,155,SOLD,initiativewon
+Las Vegas Raiders,215,SOLD,initiativewon
+Buffalo Bills,200,SOLD,bamadenwin
+Baltimore Ravens,223,SOLD,vegasmann
+Dallas Cowboys,190,SOLD,vegasmann
+#6,215,SOLD,vegasmann
+San Francisco 49ers,180,SOLD,bamadenwin
+#8,210,SOLD,initiativewon
+Green Bay Packers,289,SOLD,bountyhouse
+#10,236,SOLD,vegasmann
+Cincinnati Bengals,289,SOLD,bountyhouse
+Los Angeles Chargers,174,SOLD,tdb0822blue
+#13,301,SOLD,bountyhouse
+Minnesota Vikings,245,SOLD,areich824
+#15,280,SOLD,tdb0822blue
+MISC,216,SOLD,bamadenwin
+#17,220,SOLD,bamadenwin
+#18,200,SOLD,initiativewon
+Tennessee Titans,278,SOLD,bamadenwin
+#20,289,SOLD,tdb0822blue
+Pittsburgh Steelers,280,SOLD,tdb0822blue
+#22,175,SOLD,rommeyk
+Kansas City Chiefs,255,SOLD,bamadenwin
+#24,183,SOLD,areich824
+Atlanta Falcons,188,SOLD,rommeyk
+New York Giants,245,SOLD,bamadenwin
+Detroit Lions,165,SOLD,areich824
+#28,1,OPEN,

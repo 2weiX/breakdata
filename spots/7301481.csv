@@ -1,33 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Atlanta Falcons,5,SOLD,msilvia89
+Buffalo Bills,8,SOLD,msilvia89
+Carolina Panthers,4,SOLD,msilvia89
+Chicago Bears,8,SOLD,msilvia89
+Cincinnati Bengals,3,SOLD,msilvia89
+Jacksonville Jaguars,7,SOLD,goggsgarage
+Los Angeles Chargers,10,SOLD,msilvia89
+Los Angeles Rams,8,SOLD,msilvia89
+New England Patriots,11,SOLD,msilvia89
+New York Giants,8,SOLD,msilvia89
+New York Jets,10,SOLD,msilvia89
+Philadelphia Eagles,7,SOLD,msilvia89
+San Francisco 49ers,5,SOLD,msilvia89
+Tampa Bay Buccaneers,7,SOLD,blueisblind
+Tennessee Titans,3,SOLD,blueisblind
+"New Orleans Saints, Pittsburgh Steelers",24,SOLD,zdub_ripz
+"Green Bay Packers, Miami Dolphins, Seattle Seahawks",30,SOLD,zdub_ripz
+"Baltimore Ravens, Washington Commanders",20,SOLD,walterdun67817
+"Arizona Cardinals, Indianapolis Colts",17,SOLD,goggsgarage
+"Dallas Cowboys, Houston Texans, Kansas City Chiefs",8,SOLD,svmartinez408
+"Denver Broncos, Detroit Lions, Minnesota Vikings",23,SOLD,svmartinez408
+"Cleveland Browns, Las Vegas Raiders",23,SOLD,glea44

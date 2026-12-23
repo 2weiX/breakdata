@@ -1,33 +1,15 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,8,SOLD,tvermote
+Chicago Bears,56,SOLD,randomgurl4545
+Cincinnati Bengals,9,SOLD,randomgurl4545
+Washington Commanders,8,SOLD,tvermote
+"Baltimore Ravens, San Francisco 49ers",15,SOLD,ballzachs
+"Indianapolis Colts, New England Patriots",16,SOLD,meansilverback
+"Green Bay Packers, Tampa Bay Buccaneers",17,SOLD,ballzachs
+"Buffalo Bills, Miami Dolphins",17,SOLD,owegene
+"Atlanta Falcons, Carolina Panthers, Cleveland Browns",26,SOLD,trcollectibles
+"Kansas City Chiefs, New York Giants, Pittsburgh Steelers",26,SOLD,owegene
+"Dallas Cowboys, Detroit Lions, Minnesota Vikings",34,SOLD,bargain_slabs
+"Las Vegas Raiders, Los Angeles Chargers, Philadelphia Eagles, Seattle Seahawks",32,SOLD,davjos87652
+"Denver Broncos, Houston Texans, New York Jets",25,SOLD,bargain_slabs
+"Jacksonville Jaguars, Los Angeles Rams, New Orleans Saints, Tennessee Titans",9,SOLD,randomgurl4545

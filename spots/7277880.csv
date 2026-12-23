@@ -1,31 +1,30 @@
 spot,price,state,buyer
 Arizona Cardinals,40,OPEN,
 Atlanta Falcons,11,OPEN,
-Baltimore Ravens,15,OPEN,
+Baltimore Ravens,12,SOLD,aricanorton
 Carolina Panthers,14,OPEN,
 Dallas Cowboys,12,SOLD,willb79
-Denver Broncos,18,OPEN,
-Detroit Lions,20,OPEN,
+Detroit Lions,14,SOLD,hankrh
 Green Bay Packers,12,SOLD,willb79
-Houston Texans,9,OPEN,
-Indianapolis Colts,7,OPEN,
+Houston Texans,1,SOLD,ziggy5542
+Indianapolis Colts,7,SOLD,aricanorton
 Jacksonville Jaguars,12,OPEN,
-Kansas City Chiefs,20,OPEN,
+Kansas City Chiefs,15,SOLD,hankrh
 Los Angeles Chargers,9,OPEN,
 Los Angeles Rams,14,OPEN,
 Miami Dolphins,9,OPEN,
 Minnesota Vikings,14,SOLD,michellewal58000
-New England Patriots,16,OPEN,
-New Orleans Saints,8,OPEN,
+New Orleans Saints,6,SOLD,hankrh
 New York Giants,24,OPEN,
 New York Jets,15,OPEN,
 Philadelphia Eagles,12,OPEN,
-Pittsburgh Steelers,15,OPEN,
-San Francisco 49ers,28,OPEN,
+Pittsburgh Steelers,10,SOLD,jeremyken78
+San Francisco 49ers,22,SOLD,sreilly99
 Seattle Seahawks,7.7,SOLD,sreilly99
-Tampa Bay Buccaneers,7,OPEN,
-Tennessee Titans,20,OPEN,
+Tampa Bay Buccaneers,5,SOLD,hankrh
+Tennessee Titans,14,SOLD,jeremyken78
 Washington Commanders,16,OPEN,
 Buffalo Bills,15.2,SOLD,firemedic770
 Chicago Bears,24,SOLD,jeremyken78
 Las Vegas Raiders,28,SOLD,willb79
+New England Patriots and broncos,26,SOLD,jeremyken78

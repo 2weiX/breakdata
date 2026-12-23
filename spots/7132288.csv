@@ -4,10 +4,10 @@ spot,price,state,buyer
 "All Others (Akron, App State, Delaware, Louisiana, Marshall, Navy, New Mexico, Southern Miss, Tulsa, UCONN, UNLV, W. Michigan, Wyoming)",66,SOLD,sargecards84
 Alabama,35,SOLD,keepelevated
 Arizona State,32,SOLD,sargecards84
-Arkansas,30,OPEN,
-Baylor,30,OPEN,
+Arkansas,21,SOLD,tommygeo29351
+Baylor,20,SOLD,jeremyk202020
 Boise State,28.8,SOLD,jetcollects
-Boston College,20,OPEN,
+Boston College,14,SOLD,tommygeo29351
 BYU,130,SOLD,mxpjoke8
 California,105,SOLD,soniacitronglazer2
 Clemson,13,SOLD,wooand
@@ -15,17 +15,14 @@ Florida,196,OPEN,
 Florida State,16,SOLD,bullgator15
 Georgia,42.5,SOLD,evanbav
 Houston,7,SOLD,gatorraid319
-Illinois,30,OPEN,
+Illinois,21,SOLD,tommygeo29351
 Indiana,50,SOLD,wooand
-Kansas,36,OPEN,
 Kentucky,37,SOLD,ryrob4
-Louisville,40,OPEN,
+Louisville,30,SOLD,tommygeo29351
 LSU,176,OPEN,
-Maryland,30,OPEN,
-Miami,250,OPEN,
-Michigan,260,OPEN,
+Miami,130,SOLD,keepelevated
+Michigan,160,SOLD,dougbart64
 Mississippi State,176,SOLD,sargecards84
-Missouri,40,OPEN,
 Nebraska,74,SOLD,sargecards84
 Northwestern,22,SOLD,dougbart64
 Notre Dame ,289,SOLD,mxpjoke8
@@ -41,11 +38,11 @@ SMU,8,SOLD,everything_nestalgia
 South Carolina,65,SOLD,dilpel
 Stanford,8.5,SOLD,sargecards84
 TCU,20.8,SOLD,everything_nestalgia
-Tennessee,76,OPEN,
-Texas A&M,66,OPEN,
+Tennessee,47,SOLD,caryfire
+Texas A&M,48,SOLD,tommygeo29351
 Texas Tech,46,SOLD,wooand
-UCF,26,OPEN,
-UCLA,36,OPEN,
+UCF,16,SOLD,keepelevated
+UCLA,25.3,SOLD,tommygeo29351
 USC,130,SOLD,sargecards84
 Utah,40,SOLD,keepelevated
 Vanderbilt,48,SOLD,kragarrett29257
@@ -59,3 +56,5 @@ Michigan State,8,SOLD,gatorraid319
 Kansas State,12,SOLD,chrislee2026
 "All Other Big 12 (Arizona, Cincinnati, Colorado)",21,SOLD,tommygeo29351
 "All Other Pac 12 (Fresno State, SDSU, Texas St.)",24,SOLD,chrislee2026
+Texas,250,SOLD,dougbart64
+"missouri, maryland, kansas",40,SOLD,tommygeo29351

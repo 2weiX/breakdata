@@ -1,34 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-CHASER 8,,OPEN,
-Atlanta Falcons,,OPEN,
-CHASER 4,,OPEN,
-Carolina Panthers,,OPEN,
-CHASER 6,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-CHASER 2,,OPEN,
-Detroit Lions,,OPEN,
-Houston Texans,,OPEN,
-CHASER 9,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 3,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-CHASER 5,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 1,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-CHASER 7,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Tennessee Titans,,OPEN,
-CHASER 10,,OPEN,
+CHASER 8,7,SOLD,erekleb
+CHASER 4,13,SOLD,toomuchbeer17
+Carolina Panthers,23,SOLD,peterrab53119
+CHASER 6,21,SOLD,jnguye13
+Cincinnati Bengals,11,SOLD,bryceg22
+CHASER 2,11,SOLD,peterrab53119
+Houston Texans,14,SOLD,bryceg22
+CHASER 9,14,SOLD,toomuchbeer17
+CHASER 3,11,SOLD,jnguye13
+Los Angeles Chargers,9,SOLD,bryceg22
+Los Angeles Rams,15,SOLD,toomuchbeer17
+Miami Dolphins,8,SOLD,bryceg22
+Minnesota Vikings,21,SOLD,chimpdoesnotpullout
+CHASER 5,12,SOLD,uknoit
+New Orleans Saints,21,SOLD,chimpdoesnotpullout
+CHASER 1,14,SOLD,peterrab53119
+New York Jets,20,SOLD,bryceg22
+CHASER 7,14,SOLD,bryceg22
+San Francisco 49ers,15,SOLD,toomuchbeer17
+Tampa Bay Buccaneers,20,SOLD,jnguye13
+Pittsburgh Steelers,10,SOLD,jnguye13
+Tennessee Titans,22,SOLD,timswe58190
+CHASER 10,13,SOLD,olivia10
+"Arizona Cardinals, Atlanta Falcons, Cleveland Browns, Dallas Cowboys, Detroit Lions, Indianapolis Colts, Jacksonville Jaguars, Kansas City Chiefs, Philadelphia Eagles, Seattle Seahawks",10,SOLD,jnguye13

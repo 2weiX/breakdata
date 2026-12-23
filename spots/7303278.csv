@@ -1,34 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-CHASER 8,,OPEN,
-Atlanta Falcons,,OPEN,
-CHASER 4,,OPEN,
-Carolina Panthers,,OPEN,
-CHASER 6,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-CHASER 2,,OPEN,
-Detroit Lions,,OPEN,
-Houston Texans,,OPEN,
-CHASER 9,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 3,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-CHASER 5,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 1,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-CHASER 7,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Tennessee Titans,,OPEN,
-CHASER 10,,OPEN,
+Arizona Cardinals,29,SOLD,nickyb0531
+CHASER 8,25,SOLD,nickyb0531
+Atlanta Falcons,25,SOLD,nickyb0531
+CHASER 4,24,SOLD,nickyb0531
+Carolina Panthers,23,SOLD,nickyb0531
+CHASER 6,18,SOLD,jnguyen216
+Cincinnati Bengals,23,SOLD,jamtoft
+Cleveland Browns,24,SOLD,giajos46
+CHASER 2,24,SOLD,xitvp55
+CHASER 9,20,SOLD,jamtoft
+Kansas City Chiefs,23,SOLD,jamtoft
+CHASER 3,26,SOLD,dannyp51
+Los Angeles Chargers,23,SOLD,jamtoft
+CHASER 5,26,SOLD,giajos46
+New Orleans Saints,29,SOLD,giajos46
+CHASER 1,39,SOLD,giajos46
+Philadelphia Eagles,24,SOLD,giajos46
+CHASER 7,23,SOLD,jnguyen216
+San Francisco 49ers,26,SOLD,giajos46
+Seattle Seahawks,24,SOLD,giajos46
+Tampa Bay Buccaneers,23,SOLD,jnguyen216
+Pittsburgh Steelers,24,SOLD,jamtoft
+Tennessee Titans,27,SOLD,nickyb0531
+CHASER 10,32,SOLD,giajos46
+"Dallas Cowboys, Detroit Lions, Houston Texans, Indianapolis Colts, Jacksonville Jaguars, Los Angeles Rams, Miami Dolphins, Minnesota Vikings, New York Jets",4,SOLD,gregr1993

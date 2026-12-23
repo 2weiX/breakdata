@@ -1,28 +1,22 @@
 spot,price,state,buyer
-Atlanta Falcons,10,OPEN,
 Buffalo Bills,20,SOLD,matthewmcc86281
-Carolina Panthers,15,OPEN,
+Carolina Panthers,15,SOLD,sirdanksalot81
 Chicago Bears,15,SOLD,bostonjo33
 Cincinnati Bengals,15,SOLD,matthewmcc86281
 Cleveland Browns,15,SOLD,jerry4m
-Denver Broncos,15,OPEN,
-Green Bay Packers,15,OPEN,
-Houston Texans,10,OPEN,
-Indianapolis Colts,10,OPEN,
-Jacksonville Jaguars,15,OPEN,
+Denver Broncos,15,SOLD,dmartinez_singles
+Indianapolis Colts,10,SOLD,angel80nitto
 Las Vegas Raiders,40,SOLD,mags_n_slabs
-Los Angeles Chargers,10,OPEN,
+Los Angeles Chargers,10,SOLD,bostonjo33
 Los Angeles Rams,15,SOLD,bostonjo33
-Miami Dolphins,15,OPEN,
+Miami Dolphins,12,SOLD,jerry4m
 Minnesota Vikings,15,SOLD,sirdanksalot81
-New Orleans Saints,15,OPEN,
-New York Giants,15,OPEN,
-New York Jets,12,OPEN,
-Pittsburgh Steelers,12,OPEN,
 San Francisco 49ers,20,SOLD,mudville_sports_cards
 Seattle Seahawks,15,SOLD,jamesshe10726
 Tampa Bay Buccaneers,12,SOLD,mudville_sports_cards
-Washington Commanders,12,OPEN,
 "CARDINALS, CHIEFS",34,SOLD,kingfelix77
 "COWBOYS, PATRIOTS, TITANS",40,SOLD,kingfelix77
 "LIONS, EAGLES, RAVENS",37,SOLD,jamesshe10726
+"GIANTS, PACKERS",23,SOLD,mags_n_slabs
+"COMMANDERS, JETS, TEXANS, FALCONS",35,SOLD,angel80nitto
+"JAGUARS, SAINTS, STEELERS",35,SOLD,irnmike04

@@ -1,11 +1,11 @@
 spot,price,state,buyer
-SPOT 1,,OPEN,
-SPOT 2,,OPEN,
-SPOT 3,,OPEN,
-SPOT 4,,OPEN,
-SPOT 5,,OPEN,
-SPOT 6,,OPEN,
-SPOT 7,,OPEN,
-SPOT 8,,OPEN,
-SPOT 9,,OPEN,
-SPOT 11,,OPEN,
+SPOT 1,14,SOLD,slaterk5
+SPOT 2,14,SOLD,will_break_it
+SPOT 3,16,SOLD,carusocards
+SPOT 4,15,SOLD,gspeed108
+SPOT 5,11,SOLD,tfizzy14
+SPOT 6,18,SOLD,rogerbogema
+SPOT 7,17,SOLD,cgoodwin65
+SPOT 8,14,SOLD,slaterk5
+SPOT 9,11,SOLD,carusocards
+SPOT 11,8,SOLD,gspeed108
