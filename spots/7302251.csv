@@ -2,7 +2,7 @@ spot,price,state,buyer
 Kansas City Chiefs,160,SOLD,prettytony_
 Pittsburgh Steelers,125,SOLD,prettytony_
 Green Bay Packers,136,SOLD,prettytony_
-Tampa Bay Buccaneers,134,SOLD,prettytony_
+Tampa Bay Buccaneers,21,SOLD,clo2310
 Carolina Panthers,115,SOLD,wedge79
 Arizona Cardinals,120,SOLD,realcarlosalcaraz
 MISC,165,SOLD,gawndy
@@ -11,9 +11,27 @@ Los Angeles Rams,130,SOLD,jtvnyc
 Cincinnati Bengals,131,SOLD,clo2310
 #11,201,SOLD,jtvnyc
 New York Giants,125,SOLD,clo2310
-#13,100,SOLD,prettytony_
 Denver Broncos,100,SOLD,kcwalters
 #15,102,SOLD,jyang0888
 Chicago Bears,116,SOLD,jyang0888
 #17,122,SOLD,jtvnyc
 #18,152,SOLD,meistersattic
+Miami Dolphins,134,SOLD,prettytony_
+Buffalo Bills,145,SOLD,meistersattic
+San Francisco 49ers,205,SOLD,texasfeelion
+Cleveland Browns,200,SOLD,jyang0888
+Philadelphia Eagles,146,SOLD,prettytony_
+#23,130,SOLD,jtvnyc
+#24,120,SOLD,prettytony_
+Las Vegas Raiders,125,SOLD,jtvnyc
+Los Angeles Chargers,186,SOLD,jtvnyc
+Baltimore Ravens,125,SOLD,prettytony_
+Dallas Cowboys,293,SOLD,jtvnyc
+New England Patriots,240,SOLD,jtvnyc
+Minnesota Vikings,98,SOLD,orangecat313
+Detroit Lions,44,SOLD,kpcard5
+#32,1,OPEN,
+Atlanta Falcons,21,SOLD,clo2310
+"New York Jets, Washington Commanders",32,SOLD,clo2310
+"Houston Texans, Tennessee Titans",37,SOLD,meistersattic
+"Indianapolis Colts, New Orleans Saints, Seattle Seahawks",26,SOLD,clo2310

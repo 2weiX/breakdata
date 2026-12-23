@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,25,OPEN,
 Atlanta Falcons,14,OPEN,
-Baltimore Ravens,18,OPEN,
 Buffalo Bills,35,OPEN,
 Chicago Bears,20,SOLD,the_doff
 Cleveland Browns,12.8,SOLD,sportscard_singles
@@ -21,5 +20,5 @@ Pittsburgh Steelers,12,SOLD,vatorade
 San Francisco 49ers,40,SOLD,gmo5984
 Seattle Seahawks,12.8,SOLD,sssmokincards
 Tampa Bay Buccaneers,12.6,SOLD,cpdogg99
-Washington Commanders,14,OPEN,
+Washington Commanders,10,SOLD,db3737
 "Carolina Panthers, New York Giants, and titans ",50,SOLD,mags_n_slabs

@@ -1,11 +1,38 @@
 spot,price,state,buyer
 Buffalo Bills,380,SOLD,mvbcollections
 Chicago Bears,266,SOLD,flandizzle
-Denver Broncos,225,SOLD,calmer_than_you_are
+Denver Broncos,195,SOLD,hoooorob
 Detroit Lions,284,SOLD,rpadron15
 Los Angeles Rams,246,SOLD,ezmonkee012
 San Francisco 49ers,265,SOLD,rpadron15
 Tampa Bay Buccaneers,290,SOLD,bnel555
 #1,215,SOLD,bnel555
 #3,225,SOLD,rpadron15
-#10,1,OPEN,
+#10,226,SOLD,calmer_than_you_are
+Cleveland Browns,225,SOLD,calmer_than_you_are
+New York Giants,220,SOLD,adubbs28
+Minnesota Vikings,265,SOLD,adubbs28
+Atlanta Falcons,266,SOLD,adubbs28
+#14,205,SOLD,adubbs28
+Philadelphia Eagles,285,SOLD,mvbcollections
+Dallas Cowboys,310,SOLD,mvbcollections
+#17,211,SOLD,hoooorob
+Houston Texans,225,SOLD,joshfalcone
+Green Bay Packers,216,SOLD,hoooorob
+New England Patriots,275,SOLD,joshfalcone
+Pittsburgh Steelers,195,SOLD,jonand81600
+Baltimore Ravens,155,SOLD,joshfalcone
+Kansas City Chiefs,145,SOLD,jonand81600
+Cincinnati Bengals,145,SOLD,farheezy
+Tennessee Titans,130,SOLD,mvbcollections
+Indianapolis Colts,251,SOLD,mvbcollections
+#28,140,SOLD,farheezy
+"New York Jets, Seattle Seahawks",111,SOLD,wolfe83
+Los Angeles Chargers,119,SOLD,mvbcollections
+Carolina Panthers,71,SOLD,milyishere11
+MISC,90,SOLD,milyishere11
+Las Vegas Raiders,26,SOLD,buzzy_sports
+Washington Commanders,27,SOLD,flandizzle
+Jacksonville Jaguars,8,SOLD,markmoo12598
+Arizona Cardinals,9,SOLD,zpgantt
+"Miami Dolphins, New Orleans Saints",11,SOLD,joshfet60527

@@ -1,34 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,25,SOLD,tigers406
+Atlanta Falcons,25,SOLD,moricefarmer
+Baltimore Ravens,18,SOLD,cardsofperu
+Carolina Panthers,18,SOLD,criticalchase
+Chicago Bears,24,SOLD,miketbb3
+Cincinnati Bengals,24,SOLD,moricefarmer
+Cleveland Browns,18,SOLD,teddytkad
+Dallas Cowboys,22,SOLD,criticalchase
+Denver Broncos,16,SOLD,millers6pack
+Detroit Lions,31,SOLD,andersrb87
+Green Bay Packers,17,SOLD,cardsofperu
+Houston Texans,26,SOLD,criticalchase
+Indianapolis Colts,21,SOLD,cardsofperu
+Jacksonville Jaguars,12,SOLD,cardsofperu
+Kansas City Chiefs,25,SOLD,therespoopinthere
+Las Vegas Raiders,16,SOLD,criticalchase
+Los Angeles Chargers,24,SOLD,miketbb3
+Los Angeles Rams,22,SOLD,miketbb3
+Miami Dolphins,26,SOLD,criticalchase
+Minnesota Vikings,22,SOLD,therespoopinthere
+New England Patriots,20,SOLD,jamarcus
+New Orleans Saints,19,SOLD,therespoopinthere
+New York Giants,26,SOLD,moricefarmer
+New York Jets,18,SOLD,millers6pack
+Philadelphia Eagles,18,SOLD,teddytkad
+Pittsburgh Steelers,19,SOLD,therespoopinthere
+San Francisco 49ers,27,SOLD,criticalchase
+Seattle Seahawks,24,SOLD,criticalchase
+Tampa Bay Buccaneers,19,SOLD,teddytkad
+Tennessee Titans,17,SOLD,cardsofperu
+Washington Commanders,14,SOLD,millers6pack
+MISC,19,SOLD,criticalchase
+#13,23,SOLD,cardsofperu
+#34,1,OPEN,

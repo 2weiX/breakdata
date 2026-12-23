@@ -1,43 +1,64 @@
 spot,price,state,buyer
 Los Angeles Chargers,231,SOLD,cisners_onlysams
 GOAT,246,SOLD,cisners_onlysams
-#3,230,SOLD,cisners_onlysams
 Los Angeles Rams,245,SOLD,cisners_onlysams
 Cincinnati Bengals,230,SOLD,cisners_onlysams
-#6,205,SOLD,bigjohn1204
 Chicago Bears,215,SOLD,bigjohn1204
 DOWNTOWN,196,SOLD,bigjohn1204
 MISC,186,SOLD,bigjohn1204
 San Francisco 49ers,20,SOLD,weijulia09976
 DOWNTOWN,191,SOLD,marbrent
-#12,165,SOLD,bigjohn1204
-#13,96,SOLD,weijulia09976
 New England Patriots,175,SOLD,marbrent
-#15,171,SOLD,calmer_than_you_are
 STOCKING STUFFER,181,SOLD,bigjohn1204
 Denver Broncos,168,SOLD,bigjohn1204
 DOWNTOWN,171,SOLD,calmer_than_you_are
 Washington Commanders,155,SOLD,generalfive1
-#20,175,SOLD,bigjohn1204
-#21,162,SOLD,bigjohn1204
 New York Giants,155,SOLD,marbrent
-#23,158,SOLD,marbrent
 Cleveland Browns,160,SOLD,bigcody1212
 Green Bay Packers,171,SOLD,bigjohn1204
-#26,153,SOLD,marbrent
-#27,166,SOLD,marbrent
-#28,165,SOLD,bigcody1212
-#29,175,SOLD,bigjohn1204
-#30,180,SOLD,marbrent
-Jacksonville Jaguars,176,SOLD,jaypro78
+Jacksonville Jaguars,46,SOLD,cisners_onlysams
 Baltimore Ravens,185,SOLD,marbrent
 Philadelphia Eagles,189,SOLD,bigcody1212
-#34,182,SOLD,jaypro78
-#35,175,SOLD,marbrent
 GOAT,189,SOLD,delidad3
 GOAT,161,SOLD,bigjohn1204
-Arizona Cardinals,113,SOLD,xmac15x
 Dallas Cowboys,170,SOLD,marbrent
 Detroit Lions,159,SOLD,jaypro78
-Tampa Bay Buccaneers,153,SOLD,generalfive1
-#42,1,OPEN,
+Tampa Bay Buccaneers,140,SOLD,bigjohn1204
+Miami Dolphins,230,SOLD,cisners_onlysams
+T,205,SOLD,bigjohn1204
+T,165,SOLD,bigjohn1204
+T,96,SOLD,weijulia09976
+T,171,SOLD,calmer_than_you_are
+T,175,SOLD,bigjohn1204
+T,162,SOLD,bigjohn1204
+T,158,SOLD,marbrent
+T,153,SOLD,marbrent
+T,166,SOLD,marbrent
+T,165,SOLD,bigcody1212
+T,175,SOLD,bigjohn1204
+T,180,SOLD,marbrent
+Seattle Seahawks,176,SOLD,jaypro78
+T,182,SOLD,jaypro78
+T,175,SOLD,marbrent
+Kansas City Chiefs,113,SOLD,xmac15x
+T,153,SOLD,generalfive1
+Buffalo Bills,85,SOLD,dupbrent
+T,170,SOLD,bigjohn1204
+GOAT,96,SOLD,dupbrent
+T,141,SOLD,xmac15x
+T,136,SOLD,jaypro78
+T,142,SOLD,dupbrent
+T,138,SOLD,xmac15x
+Minnesota Vikings,141,SOLD,xmac15x
+T,140,SOLD,xmac15x
+Las Vegas Raiders,140,SOLD,xmac15x
+Atlanta Falcons,115,SOLD,spyy134
+T,135,SOLD,xmac15x
+DOWNTOWN,134,SOLD,spyy134
+Houston Texans,33,SOLD,cisners_onlysams
+T,59,SOLD,cisners_onlysams
+Indianapolis Colts,53,SOLD,cisners_onlysams
+Pittsburgh Steelers,53,SOLD,xmac15x
+Tennessee Titans,14,SOLD,dupbrent
+"Carolina Panthers, New Orleans Saints",28,SOLD,xmac15x
+"Arizona Cardinals, New York Jets",21,SOLD,xmac15x

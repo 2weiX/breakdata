@@ -1,34 +1,36 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Baltimore Ravens,102,SOLD,vegasmann
+Buffalo Bills,110,SOLD,vegasmann
+Carolina Panthers,70,SOLD,patoc15119
+Chicago Bears,125,SOLD,vegasmann
+Cleveland Browns,98,SOLD,vegasmann
+Denver Broncos,100,SOLD,kingofcards1131
+Green Bay Packers,122,SOLD,kingofcards1131
+Jacksonville Jaguars,76,SOLD,sullymeboy
+Kansas City Chiefs,105,SOLD,patoc15119
+Las Vegas Raiders,100,SOLD,scw2step
+Los Angeles Chargers,105,SOLD,patoc15119
+Los Angeles Rams,111,SOLD,patoc15119
+Miami Dolphins,59,SOLD,kodakstakz
+Minnesota Vikings,91,SOLD,sullymeboy
+New England Patriots,98,SOLD,vegasmann
+New Orleans Saints,116,SOLD,jp22777
+New York Giants,126,SOLD,jp22777
+New York Jets,68,SOLD,newtothesport3
+Philadelphia Eagles,115,SOLD,patoc15119
+Pittsburgh Steelers,135,SOLD,el_mon
+San Francisco 49ers,110,SOLD,scw2step
+Seattle Seahawks,115,SOLD,el_mon
+Tampa Bay Buccaneers,110,SOLD,vegasmann
+Washington Commanders,83,SOLD,jp22777
+MISC,71,SOLD,patoc15119
+#1,121,SOLD,kingofcards1131
+#5,100,SOLD,scw2step
+#6,82,SOLD,patoc15119
+#9,115,SOLD,patoc15119
+#21,102,SOLD,vegasmann
+#22,50,SOLD,patoc15119
+#23,125,SOLD,vegasmann
+#25,122,SOLD,vegasmann
+#34,55,SOLD,kodakstakz
+#35,1,OPEN,
