@@ -1,31 +1,30 @@
 spot,price,state,buyer
 Arizona Cardinals / BEARS,75,SOLD,matrixvault
-Atlanta Falcons,24,OPEN,
-Baltimore Ravens,44,OPEN,
-Buffalo Bills,65,OPEN,
-Cincinnati Bengals,52,OPEN,
-Cleveland Browns,34,OPEN,
-Dallas Cowboys,42,OPEN,
+Atlanta Falcons,26,OPEN,
+Baltimore Ravens,47,OPEN,
+Buffalo Bills,70,OPEN,
+Cincinnati Bengals,41.6,SOLD,smooth07
+Cleveland Browns,27.2,SOLD,lionsmafia76
+Dallas Cowboys,45,OPEN,
 Denver Broncos,43,OPEN,
 Detroit Lions,30,SOLD,matrixcardshow
 Green Bay Packers,43,OPEN,
 Houston Texans,1,SOLD,matrixvault
 Indianapolis Colts,24,OPEN,
 Jacksonville Jaguars,32,OPEN,
-Kansas City Chiefs,64,OPEN,
+Kansas City Chiefs / New England Patriots,85,SOLD,darsac1
 Las Vegas Raiders,90,SOLD,matrixvault
-Los Angeles Chargers,23,OPEN,
-Los Angeles Rams,54,OPEN,
-Miami Dolphins,23,OPEN,
+Los Angeles Chargers,13,SOLD,kamiro92
+Los Angeles Rams / Miami Dolphins ,47,SOLD,kamiro92
 Minnesota Vikings,42,OPEN,
-New England Patriots,61,OPEN,
-New Orleans Saints,44,OPEN,
+New Orleans Saints,15,OPEN,
 New York Giants,54,OPEN,
-New York Jets,43,OPEN,
-Philadelphia Eagles,44,OPEN,
-Pittsburgh Steelers,34,OPEN,
+New York Jets,43,SOLD,lionsmafia76
+Philadelphia Eagles,46,OPEN,
+Pittsburgh Steelers,39,OPEN,
 San Francisco 49ers,65,SOLD,swoondog
-Seattle Seahawks,52,OPEN,
+Seattle Seahawks,60,OPEN,
 Tampa Bay Buccaneers,55,OPEN,
-Tennessee Titans,55,OPEN,
-Washington Commanders,33,OPEN,
+Tennessee Titans,30,SOLD,rayw20147
+Washington Commanders,20,SOLD,rayw20147
+Carolina Panthers,32,OPEN,

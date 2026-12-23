@@ -23,7 +23,7 @@ spot,price,state,buyer
 "James Cook , Buffalo Bills",1,SOLD,cheeksandbalances
 "Tucker Kraft , Green Bay Packers",2,SOLD,jiggy3434
 "Jaylen Waddle , Denver Broncos",5,SOLD,jep87
-#25,5,SOLD,shaynebull_23
+"Rueben Bain Jr. (RC) , Tampa Bay Buccaneers",5,SOLD,shaynebull_23
 "Eli Manning , New York Giants",5,SOLD,jep87
 "Harold Perkins Jr. (RC) , Atlanta Falcons",4,SOLD,jep87
 "Mike Vrabel , New England Patriots",3,SOLD,jep87
@@ -91,7 +91,7 @@ spot,price,state,buyer
 "Michael Penix Jr. , Atlanta Falcons",5,SOLD,harhus65545
 "Tre Tucker , Las Vegas Raiders",6,SOLD,harhus65545
 "Elijah Sarratt (RC) , Baltimore Ravens",8,SOLD,nshark
-#93,5,SOLD,shaynebull_23
+"Kyler Murray , Minnesota Vikings",5,SOLD,shaynebull_23
 "Kayden McDonald (RC) , Houston Texans",7,SOLD,harhus65545
 "Ja'Kobi Lane (RC) , Baltimore Ravens",1,SOLD,richjoh38133
 "Chris Johnson (RC) , Miami Dolphins",4,SOLD,nshark
@@ -123,4 +123,234 @@ spot,price,state,buyer
 "Jonnu Smith , Pittsburgh Steelers",3,SOLD,chicagoshqipe
 "Rhamondre Stevenson , New England Patriots",5,SOLD,nshark
 "Deion Burks (RC) , Indianapolis Colts",2,SOLD,nshark
-#125,1,OPEN,
+"De'Von Achane , Miami Dolphins",4,SOLD,jep87
+"Aaron Rodgers , Pittsburgh Steelers / Green Bay Packers",5,SOLD,harhus65545
+"Emeka Egbuka , Tampa Bay Buccaneers",4,SOLD,chicagoshqipe
+"Josh Allen , Buffalo Bills*****",4,SOLD,nshark
+"Caleb Banks (RC) , Minnesota Vikings",5,SOLD,chicagoshqipe
+"Treydan Stukes (RC) , Las Vegas Raiders",4,SOLD,chicagoshqipe
+"Josh Jacobs , Green Bay Packers",5,SOLD,jep87
+"Denzel Boston (RC) , Cleveland Browns*****",5,SOLD,nshark
+"Chase Brown , Cincinnati Bengals",6,SOLD,cadams1975
+"Nick Singleton (RC) , Tennessee Titans",5,SOLD,richjoh38133
+"Dalton Kincaid , Buffalo Bills",5,SOLD,nshark
+"Demond Claiborne (RC) , Minnesota Vikings",6,SOLD,sumtingwong89
+"Jeremiyah Love (RC) , Arizona Cardinals*****",8,SOLD,kirjosh
+"Peter Woods (RC) , Kansas City Chiefs",9,SOLD,sumtingwong89
+"Pat Bryant , Denver Broncos",7,SOLD,jep87
+"Cole Payton (RC) , Philadelphia Eagles",10,SOLD,cadams1975
+"Kendrick Law (RC) , Detroit Lions",11,SOLD,jep87
+"Danny White , Dallas Cowboys",6,SOLD,sumtingwong89
+"Tez Johnson , Tampa Bay Buccaneers",6,SOLD,sumtingwong89
+"Brock Bowers , Las Vegas Raiders*****",7,SOLD,nshark
+"Brandon Aubrey , Dallas Cowboys",6,SOLD,spanomano
+"CJ Daniels (RC) , Los Angeles Rams",11,SOLD,cadams1975
+"Bhayshul Tuten , Jacksonville Jaguars",12,SOLD,nshark
+"Abdul Carter , New York Giants",11,SOLD,richjoh38133
+"Derrick Henry , Baltimore Ravens*****",13,SOLD,jiggy3434
+"Sauce Gardner , Indianapolis Colts",10,SOLD,nshark
+"Tim Brown , Los Angeles Raiders",4,SOLD,spanomano
+"Joe Royer (RC) , Cleveland Browns",5,SOLD,jiggy3434
+"Jerry Jeudy , Cleveland Browns",2,SOLD,spanomano
+"Peyton Manning , Denver Broncos*****",2,SOLD,jiggy3434
+"Matthew Golden , Green Bay Packers",4,SOLD,spanomano
+"Malik Willis , Miami Dolphins",3,SOLD,kirjosh
+"Colston Loveland , Chicago Bears",5,SOLD,spanomano
+"Caleb Lomu (RC) , New England Patriots",4,SOLD,muttloz
+"Jacoby Brissett , Arizona Cardinals",5,SOLD,muttloz
+"Trey McBride , Arizona Cardinals*****",6,SOLD,muttloz
+"Caleb Williams , Chicago Bears*****",4,SOLD,spanomano
+"Tre' Harris III , Los Angeles Chargers",4,SOLD,richjoh38133
+"Khalil Mack , Los Angeles Chargers",4,SOLD,muttloz
+"Romeo Doubs , New England Patriots",5,SOLD,muttloz
+"Ricky Pearsall , San Francisco 49ers",6,SOLD,jep87
+"Drake Maye , New England Patriots*****",4,SOLD,randallarm51231
+"Cole Kmet , Chicago Bears",5,SOLD,ghutch78
+"Isaac TeSlaa , Detroit Lions",5,SOLD,ghutch78
+"Spencer Fano (RC) , Cleveland Browns",5,SOLD,ghutch78
+"Andrei Iosivas , Cincinnati Bengals",4,SOLD,randallarm51231
+"Quinnen Williams , Dallas Cowboys",6,SOLD,nshark
+"Malik Washington , Miami Dolphins",5,SOLD,ghutch78
+"Dont'e Thornton Jr. , Las Vegas Raiders",4,SOLD,ghutch78
+"Boomer Esiason , Cincinnati Bengals",4,SOLD,randallarm51231
+"Muhsin Muhammad , Carolina Panthers",4,SOLD,kirjosh
+"Ricky Sanders , Washington Redskins",5,SOLD,nshark
+"Dak Prescott , Dallas Cowboys*****",5,SOLD,jodietm23
+"Kyren Williams , Los Angeles Rams",6,SOLD,nshark
+"Rashod Bateman , Baltimore Ravens",5,SOLD,ghutch78
+"T.J. Watt , Pittsburgh Steelers",6,SOLD,jodietm23
+"Jacory Croskey-Merritt , Washington Commanders",5,SOLD,ghutch78
+"David Bailey (RC) , New York Jets",4,SOLD,randallarm51231
+"Blake Corum , Los Angeles Rams",5,SOLD,chicagoshqipe
+"Jaylen Warren , Pittsburgh Steelers",5,SOLD,nshark
+"Zach Charbonnet , Seattle Seahawks",5,SOLD,nshark
+"Kool-Aid McKinstry , New Orleans Saints",4,SOLD,jiggy3434
+"Oronde Gadsden , Los Angeles Chargers",5,SOLD,nshark
+"Cashius Howell (RC) , Cincinnati Bengals",5,SOLD,kirjosh
+"RJ Harvey , Denver Broncos",6,SOLD,ttshowbiz54
+"Bucky Irving , Tampa Bay Buccaneers",5,SOLD,chicagoshqipe
+"Jerry Rice , San Francisco 49ers",5,SOLD,ttshowbiz54
+"Tyler Shough , New Orleans Saints",2,SOLD,randallarm51231
+"Marvin Mims Jr. , Denver Broncos",5,SOLD,ttshowbiz54
+"Steve Smith , Carolina Panthers",4,SOLD,nshark
+"Lamar Jackson , Baltimore Ravens*****",5,SOLD,ttshowbiz54
+"Tyjae Spears , Tennessee Titans",5,SOLD,jep87
+"Davison Igbinosun (RC) , Buffalo Bills",4,SOLD,jiggy3434
+"Mansoor Delane (RC) , Kansas City Chiefs",4,SOLD,jep87
+"Puka Nacua , Los Angeles Rams*****",5,SOLD,ttshowbiz54
+"Trey Benson , Arizona Cardinals",4,SOLD,jep87
+"David Montgomery , Houston Texans",4,SOLD,chicagoshqipe
+"Reggie Virgil (RC) , Arizona Cardinals",5,SOLD,chicagoshqipe
+"Sonny Styles (RC) , Washington Commanders",4,SOLD,muttloz
+"Calvin Ridley , Tennessee Titans",6,SOLD,zmp4413
+"Ray Davis , Buffalo Bills",6,SOLD,ttshowbiz54
+"Ray Lewis , Baltimore Ravens",5,SOLD,chicagoshqipe
+"Maxx Crosby , Las Vegas Raiders",5,SOLD,stephedw16257
+"DK Metcalf , Pittsburgh Steelers",5,SOLD,chicagoshqipe
+"Mike Quick , Philadelphia Eagles",5,SOLD,chicagoshqipe
+"Andre Reed , Buffalo Bills",5,SOLD,jep87
+"Jahmyr Gibbs , Detroit Lions*****",4,SOLD,chicagoshqipe
+"Tom Brady , New England Patriots / Tampa Bay Buccaneers*****",6,SOLD,ttshowbiz54
+"Tee Higgins , Cincinnati Bengals",5,SOLD,stephedw16257
+"Malachi Lawrence (RC) , Dallas Cowboys",4,SOLD,chicagoshqipe
+"Marvin Harrison Jr. , Arizona Cardinals",4,SOLD,muttloz
+"Jadarian Price (RC) , Seattle Seahawks",4,SOLD,chicagoshqipe
+"Kadyn Proctor (RC) , Miami Dolphins",4,SOLD,chicagoshqipe
+"Ozzie Newsome , Cleveland Browns",5,SOLD,stephedw16257
+"D'Angelo Ponds (RC) , New York Jets",1,SOLD,chicagoshqipe
+"Deshaun Watson , Cleveland Browns",6,SOLD,nshark
+"Theo Johnson , New York Giants",4,SOLD,chicagoshqipe
+"Jack Ham , Pittsburgh Steelers",4,SOLD,jep87
+"Justin Jefferson , Minnesota Vikings*****",6,SOLD,jiggy3434
+"Woody Marks , Houston Texans",7,SOLD,nshark
+"Akheem Mesidor (RC) , Los Angeles Chargers",7,SOLD,nshark
+"Kaytron Allen (RC) , Washington Commanders",7,SOLD,nshark
+"Dani Dennis-Sutton (RC) , Green Bay Packers",5,SOLD,nshark
+"Rashid Shaheed , Seattle Seahawks",5,SOLD,stephedw16257
+"Jayden Higgins , Houston Texans",5,SOLD,jiggy3434
+"Ladd McConkey , Los Angeles Chargers",5,SOLD,nshark
+"Sam LaPorta , Detroit Lions",5,SOLD,nshark
+"Alvin Kamara , New Orleans Saints",5,SOLD,chicagoshqipe
+"Geno Smith , New York Jets",4,SOLD,stephedw16257
+"Christian Gonzalez , New England Patriots",4,SOLD,chicagoshqipe
+"J.J. McCarthy , Minnesota Vikings",5,SOLD,nshark
+"Micah Parsons , Green Bay Packers",5,SOLD,nshark
+"Tyler Allgeier , Arizona Cardinals",4,SOLD,chicagoshqipe
+"Talanoa Hufanga , Denver Broncos",4,SOLD,chicagoshqipe
+"Jordan Love , Green Bay Packers*****",11,SOLD,nshark
+"Kyle Hamilton , Baltimore Ravens",8,SOLD,stephedw16257
+"Davante Adams , Los Angeles Rams",5,SOLD,snakeriverslabs
+"Jalen Hurts , Philadelphia Eagles*****",5,SOLD,ttshowbiz54
+"KC Concepcion (RC) , Cleveland Browns*****",4,SOLD,shaynebull_23
+"Christian McCaffrey , San Francisco 49ers*****",3,SOLD,jiggy3434
+"Ollie Gordon II , Miami Dolphins",5,SOLD,ttshowbiz54
+"Romello Height (RC) , San Francisco 49ers",4,SOLD,snakeriverslabs
+"Caleb Douglas (RC) , Miami Dolphins",3,SOLD,nshark
+"Terrell Davis , Denver Broncos",4,SOLD,stephedw16257
+"Isaiah Likely , New York Giants",4,SOLD,nshark
+"Jam Miller (RC) , New England Patriots",4,SOLD,jiggy3434
+"Jack Bech , Las Vegas Raiders",3,SOLD,nshark
+"Bryce Lance (RC) , New Orleans Saints",5,SOLD,nshark
+"Xavier Worthy , Kansas City Chiefs",5,SOLD,marlar78942
+"Chris Jones , Kansas City Chiefs",3,SOLD,shaynebull_23
+"Tony Pollard , Tennessee Titans",5,SOLD,ttshowbiz54
+"Anthony Hill Jr. (RC) , Tennessee Titans",5,SOLD,daddyrek
+"Luke Schoonmaker , Dallas Cowboys",4,SOLD,jiggy3434
+"Bo Nix , Denver Broncos*****",5,SOLD,ghutch78
+"Cam Little , Jacksonville Jaguars",5,SOLD,howryan94689
+"Michael Pittman Jr. , Pittsburgh Steelers",6,SOLD,howryan94689
+"Ted Hurst (RC) , Tampa Bay Buccaneers",6,SOLD,cwhetzel_70
+"Travis Hunter , Jacksonville Jaguars",6,SOLD,justinpar85620
+"Ja'Marr Chase , Cincinnati Bengals*****",6,SOLD,shaynebull_23
+"Pat Surtain II , Denver Broncos",6,SOLD,howryan94689
+"Keldric Faulk (RC) , Tennessee Titans",6,SOLD,cwhetzel_70
+"Isiah Pacheco , Detroit Lions",7,SOLD,ttshowbiz54
+"George Kittle , San Francisco 49ers",6,SOLD,nshark
+"Brian Dawkins , Philadelphia Eagles",6,SOLD,kirjosh
+"De'Zhaun Stribling (RC) , San Francisco 49ers*****",6,SOLD,stephedw16257
+"Aidan Hutchinson , Detroit Lions",6,SOLD,howryan94689
+"Casey Kreiter , Arizona Cardinals",7,SOLD,ttshowbiz54
+"John Elway , Denver Broncos",6,SOLD,howryan94689
+"Montez Sweat , Chicago Bears",6,SOLD,stephedw16257
+"Cyrus Allen (RC) , Kansas City Chiefs",7,SOLD,ttshowbiz54
+"Bud Clark (RC) , Seattle Seahawks",7,SOLD,jep87
+"Chad Johnson , Cincinnati Bengals",7,SOLD,jiggy3434
+"George Karlaftis , Kansas City Chiefs",6,SOLD,howryan94689
+"Jalen McMillan , Tampa Bay Buccaneers",7,SOLD,nshark
+"Kayshon Boutte , Houston Texans",7,SOLD,howryan94689
+"Germie Bernard (RC) , Pittsburgh Steelers",6,SOLD,howryan94689
+"Rico Dowdle , Carolina Panthers",6,SOLD,cwhetzel_70
+"Quinn Ewers , Miami Dolphins",6,SOLD,kirjosh
+"Jake Ferguson , Dallas Cowboys",7,SOLD,howryan94689
+"Quentin Lake , Los Angeles Rams",7,SOLD,nshark
+"Kaden Wetjen (RC) , Pittsburgh Steelers",7,SOLD,cwhetzel_70
+"Taylen Green (RC) , Cleveland Browns",7,SOLD,missysassyladyluck
+"Will Anderson Jr. , Houston Texans",8,SOLD,kirjosh
+"Quinshon Judkins , Cleveland Browns",7,SOLD,nshark
+"Jonathan Taylor , Indianapolis Colts",9,SOLD,howryan94689
+"Xavier Legette , Carolina Panthers",8,SOLD,missysassyladyluck
+"Quentin Johnston , Los Angeles Chargers",9,SOLD,missysassyladyluck
+"Tank Dell , Houston Texans",9,SOLD,jep87
+"Athan Kaliakmanis (RC) , Washington Commanders",8,SOLD,missysassyladyluck
+"Chris Brazzell II (RC) , Carolina Panthers",9,SOLD,howryan94689
+"A.J. Haulcy (RC) , Indianapolis Colts",9,SOLD,missysassyladyluck
+"Amon-Ra St. Brown , Detroit Lions*****",9,SOLD,howryan94689
+"Luther Burden III , Chicago Bears",10,SOLD,howryan94689
+"Brenen Thompson (RC) , Los Angeles Chargers",6,SOLD,nshark
+"Michael Wilson , Arizona Cardinals",7,SOLD,stephedw16257
+"Chris Bell (RC) , Miami Dolphins",11,SOLD,howryan94689
+"Garrett Nussmeier (RC) , Kansas City Chiefs*****",9,SOLD,kirjosh
+"Quinyon Mitchell , Philadelphia Eagles",8,SOLD,nshark
+"Josh Cameron (RC) , Jacksonville Jaguars",10,SOLD,ttshowbiz54
+"Colton Hood (RC) , New York Giants",7,SOLD,nshark
+"Keith Abney II (RC) , Detroit Lions",9,SOLD,howryan94689
+"Caleb Downs (RC) , Dallas Cowboys*****",6,SOLD,jep87
+"Fernando Mendoza (RC) , Las Vegas Raiders*****",9,SOLD,howryan94689
+"Emmett Johnson (RC) , Kansas City Chiefs",2,SOLD,swatosh
+"Harold Fannin Jr. , Cleveland Browns",6,SOLD,missysassyladyluck
+"Matthew Stafford , Los Angeles Rams*****",5,SOLD,swatosh
+"Rob Gronkowski , New England Patriots",5,SOLD,ttshowbiz54
+"Derrick Moore (RC) , Detroit Lions",6,SOLD,swatosh
+"Jonah Coleman (RC) , Denver Broncos",4,SOLD,shaynebull_23
+"Dawson Knox , Buffalo Bills",5,SOLD,swatosh
+"Myles Garrett , Los Angeles Rams*****",5,SOLD,stephedw16257
+"Malachi Fields (RC) , New York Giants",2,SOLD,cheeksandbalances
+"Ricky Williams , New Orleans Saints",3,SOLD,cheeksandbalances
+"Antonio Gates , San Diego Chargers",4,SOLD,shaynebull_23
+"Braelon Allen , New York Jets",4,SOLD,cheeksandbalances
+"Skyler Bell (RC) , Buffalo Bills",4,SOLD,swatosh
+"Francis Mauigoa (RC) , New York Giants",5,SOLD,swatosh
+"Trey Hendrickson , Baltimore Ravens",4,SOLD,justinpar85620
+"Mike Washington Jr. (RC) , Las Vegas Raiders",4,SOLD,stephedw16257
+"Travon Walker , Jacksonville Jaguars",5,SOLD,justinpar85620
+"Evan McPherson , Cincinnati Bengals",6,SOLD,justinpar85620
+"CJ Stroud , Houston Texans*****",5,SOLD,shaynebull_23
+"R Mason Thomas (RC) , Kansas City Chiefs",5,SOLD,chicagoshqipe
+"George Pickens , Dallas Cowboys",6,SOLD,justinpar85620
+"Courtland Sutton , Denver Broncos",4,SOLD,chicagoshqipe
+"Sam Darnold , Seattle Seahawks",5,SOLD,shaynebull_23
+"Carson Schwesinger , Cleveland Browns",5,SOLD,cardfan71
+"A.J. Terrell Jr. , Atlanta Falcons",5,SOLD,chicagoshqipe
+"Chimere Dike , Tennessee Titans",6,SOLD,ghutch78
+"Brandon Cisse (RC) , Green Bay Packers",5,SOLD,chicagoshqipe
+"Mike Evans , San Francisco 49ers",5,SOLD,chicagoshqipe
+"Eli Stowers (RC) , Philadelphia Eagles",5,SOLD,cardfan71
+"Jared Verse , Cleveland Browns",5,SOLD,chicagoshqipe
+"Dexter Lawrence , Cincinnati Bengals",6,SOLD,chicagoshqipe
+"Cam Ward , Tennessee Titans",4,SOLD,shaynebull_23
+"Brian Thomas Jr. , Jacksonville Jaguars",6,SOLD,justinpar85620
+"Jamaal Charles , Kansas City Chiefs",5,SOLD,chicagoshqipe
+"Makai Lemon (RC) , Philadelphia Eagles*****",5,SOLD,chicagoshqipe
+"Adam Randall (RC) , Baltimore Ravens",4,SOLD,shaynebull_23
+"Jaylen Wright , Miami Dolphins",5,SOLD,chicagoshqipe
+"Joe Montana , San Francisco 49ers",5,SOLD,justinpar85620
+"Rashee Rice , Kansas City Chiefs",6,SOLD,justinpar85620
+"Daniel Jones , Indianapolis Colts",6,SOLD,justinpar85620
+"Cade Klubnik (RC) , New York Jets*****",7,SOLD,chicagoshqipe
+"Jared Goff , Detroit Lions",6,SOLD,justinpar85620
+"Jamal Haynes (RC) , Cincinnati Bengals",7,SOLD,justinpar85620
+"Jaxson Dart , New York Giants*****",8,SOLD,chicagoshqipe
+"Javonte Williams , Dallas Cowboys",9,SOLD,randallarm51231
+"Odell Beckham Jr. , New York Giants",7,SOLD,jep87
+"Zachariah Branch (RC) , Atlanta Falcons",4,SOLD,shaynebull_23
+"Chuba Hubbard , Carolina Panthers",5,SOLD,justinpar85620

@@ -1,31 +1,31 @@
 spot,price,state,buyer
-#1,5,SOLD,theoriginaljuan
-#2,1,SOLD,outcast74
-#3,5,OPEN,
-#4,5,OPEN,
-#5,5,OPEN,
-#6,5,SOLD,jonny_griff_6
-#7,5,SOLD,diamond220
-#8,1,SOLD,outcast74
-#9,6,OPEN,
-#10,5,OPEN,
-#11,5,SOLD,diamond220
-#12,5,OPEN,
-#13,5,SOLD,diamond220
-#14,5,OPEN,
-#15,5,OPEN,
-#16,5,OPEN,
-#17,5,OPEN,
-#18,1,SOLD,bakoecollectibles
-#19,5,OPEN,
-#20,5,SOLD,diamond220
-#21,5,SOLD,pete0821
-#22,5,SOLD,jonny_griff_6
-#23,5,OPEN,
-#24,5,SOLD,bakoecollectibles
-#25,5,OPEN,
-#26,5,OPEN,
-#27,5,OPEN,
-#28,5,OPEN,
-#29,5,OPEN,
-#30,1,SOLD,mrsteviejanowski
+Minnesota Twins,5,SOLD,theoriginaljuan
+Los Angeles Angels,1,SOLD,outcast74
+Philadelphia Phillies,3,SOLD,pete0821
+Detroit Tigers,3,SOLD,pete0821
+Houston Astros,3,SOLD,jonny_griff_6
+Los Angeles Dodgers,5,SOLD,jonny_griff_6
+Boston Red Sox,5,SOLD,diamond220
+San Diego Padres,1,SOLD,outcast74
+New York Yankees,3,SOLD,psquared27
+Miami Marlins,3,SOLD,psquared27
+Pittsburgh Pirates,5,SOLD,diamond220
+Cleveland Guardians,3,SOLD,psquared27
+Cincinnati Reds,5,SOLD,diamond220
+Tampa Bay Rays,3,SOLD,psquared27
+San Francisco Giants,5,SOLD,theoriginaljuan
+Chicago Cubs,1,SOLD,jonny_griff_6
+Chicago White Sox,3,SOLD,psquared27
+Arizona Diamondbacks,1,SOLD,bakoecollectibles
+St. Louis Cardinals,3,SOLD,diamond220
+Colorado Rockies,5,SOLD,diamond220
+Seattle Mariners,5,SOLD,pete0821
+Toronto Blue Jays,5,SOLD,jonny_griff_6
+Kansas City Royals,5,SOLD,psquared27
+Milwaukee Brewers,5,SOLD,bakoecollectibles
+Washington Nationals,3,SOLD,psquared27
+Oakland Athletics,3,SOLD,psquared27
+Atlanta Braves,5,SOLD,psquared27
+Texas Rangers,3,SOLD,psquared27
+New York Mets,3,SOLD,psquared27
+Baltimore Orioles,1,SOLD,mrsteviejanowski

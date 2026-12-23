@@ -1,0 +1,43 @@
+spot,price,state,buyer
+#1,32,SOLD,steelheaddan
+#2,34,SOLD,steelheaddan
+PIT Steelers + SA Spurs + PIT Pirates,32,SOLD,bigglezworth
+DEN Broncos + DEN Nuggets + CO Rockies,35,SOLD,steelheaddan
+#5,42,SOLD,bigglezworth
+LA Rams + LA Lakers + LA Angels,42,SOLD,bigglezworth
+TB Buccaneers + ORL Magic + TB Rays,44,SOLD,bigglezworth
+DAL Cowboys + DAL Mavericks + TX Rangers,30,SOLD,qm17
+#9,37,SOLD,steelheaddan
+MIN Vikings + MIN Timberwolves + MIN Twins,35,SOLD,lambchops79
+MIA Dolphins + MIA Heat + MIA Marlins,34,SOLD,natedawg925
+NE Patriots + BOS Celtics + BOS Red Sox,46,SOLD,bigglezworth
+PHI Eagles + PHI 76ers + PHI Phillies,32,SOLD,tvanch12
+#14,33,SOLD,1of1sports
+#15,32,SOLD,qm17
+CHI Bears + CHI Bulls + CHI Cubs,34,SOLD,1of1sports
+#17,30,SOLD,bigglezworth
+LA Chargers + LA Clippers + LA Dodgers,46,SOLD,steelheaddan
+#19,41,SOLD,tyb1659
+#20,34,SOLD,tyb1659
+#21,34,SOLD,tyb1659
+MISC,41,SOLD,tyb1659
+#23,31,SOLD,tyb1659
+BUF Bills + TOR Raptors + TOR Blue Jays,32,SOLD,tyb1659
+CIN Bengals + CIN Reds,29,SOLD,lambchops79
+NY Giants + NY Knicks + NY Yankees,23,SOLD,lambchops79
+ATL Falcons + ATL Hawks + ATL Braves,26,SOLD,lambchops79
+SF 49ers + GS Warriors + SF Giants,36,SOLD,lambchops79
+#29,20,SOLD,1of1sports
+DET Lions + DET Pistons + DET Tigers,24,SOLD,johtro34952
+GB Packers + MIL Bucks + MIL Brewers,37,SOLD,johtro34952
+CLE Browns + CLE Cavaliers + CLE Guardians,33,SOLD,johtro34952
+CAR Panthers + CHA Hornets,18,SOLD,1of1sports
+#34,1,SOLD,johtro34952
+BAL Ravens + SAC Kings + BAL Orioles,18,SOLD,leiscott32096
+KC Chiefs + OKC Thunder + KC Royals,11,SOLD,johtro34952
+WAS Commanders + WAS Wizards + WAS Nationals,3,SOLD,johtro34952
+JAX Jaguars + SD Padres,12,SOLD,lambchops79
+LV Raiders + UTA Jazz + OK Athletics,12,SOLD,pks_cards
+SEA Seahawks + POR Trail Blazers + SEA Mariners,12,SOLD,pks_cards
+"AZ Cardinals + PHX Suns + AZ Diamondbacks, IND Colts + IND Pacers + CHI White Sox, NY Jets + BK Nets + NY Mets, NO Saints + NO Pelicans, HOU Texans + HOU Rockets + HOU Astros, TEN Titans + MEM Grizzlies + STL Cardinals",12,SOLD,pks_cards
+#42,24,SOLD,pks_cards

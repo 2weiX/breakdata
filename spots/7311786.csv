@@ -1,33 +1,36 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Cincinnati Bengals,13,SOLD,top5breaks_c_rod
+Tradeback,13,SOLD,top5breaks_c_rod
+Dallas Cowboys,12,SOLD,andrew96097
+Buffalo Bills,11,SOLD,top5breaks_c_rod
+Tradeback,11,SOLD,top5breaks_c_rod
+Chicago Bears,12,SOLD,top5breaks_c_rod
+Philadelphia Eagles,11,SOLD,andrew96097
+Indianapolis Colts,11,SOLD,top5breaks_c_rod
+New Orleans Saints,13,SOLD,hollidaybreaks
+New England Patriots,11,SOLD,ikegood
+Kansas City Chiefs,11,SOLD,hollidaybreaks
+Los Angeles Rams,14,SOLD,top5breaks_c_rod
+Baltimore Ravens,13,SOLD,corbinhal78841
+Detroit Lions,14,SOLD,corbinhal78841
+Seattle Seahawks,16,SOLD,corbinhal78841
+Carolina Panthers,16,SOLD,andrew96097
+Tampa Bay Buccaneers,19,SOLD,corbinhal78841
+Tradeback,19,SOLD,corbinhal78841
+Cleveland Browns,17,SOLD,top5breaks_c_rod
+New York Jets,21,SOLD,corbinhal78841
+Denver Broncos,20,SOLD,mattyice4416
+Arizona Cardinals,19,SOLD,corbinhal78841
+Washington Commanders,19,SOLD,corbinhal78841
+Los Angeles Chargers,20,SOLD,shilohdog
+Las Vegas Raiders,27,SOLD,corbinhal78841
+San Francisco 49ers,18,SOLD,corbinhal78841
+Miami Dolphins,12,SOLD,andrew96097
+New York Giants,11,SOLD,shilohdog
+Green Bay Packers,10,SOLD,ikegood
+Atlanta Falcons,10,SOLD,prjacobsen86
+Houston Texans,11,SOLD,miknick
+Tennessee Titans,14,SOLD,mattyice4416
+Jacksonville Jaguars,10,SOLD,prjacobsen86
+Minnesota Vikings,10,SOLD,ikegood
+Pittsburgh Steelers,11,SOLD,top5breaks_c_rod

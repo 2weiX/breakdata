@@ -1,0 +1,37 @@
+spot,price,state,buyer
+Carolina Panthers,7,SOLD,b_kos
+Dallas Cowboys,9,SOLD,b_kos
+#3,7,SOLD,b_kos
+New York Giants,9,SOLD,b_kos
+Detroit Lions,9,SOLD,dinaberry
+Chicago Bears,13,SOLD,dinaberry
+New Orleans Saints,10,SOLD,eli68764
+Denver Broncos,10,SOLD,mr_sal_305
+Houston Texans,11,SOLD,mr_sal_305
+SELECT BLASTER,18,SOLD,mr_sal_305
+Jacksonville Jaguars,13,SOLD,brianben27145
+Las Vegas Raiders,13,SOLD,mr_sal_305
+SELECT BLASTER,14,SOLD,brianben27145
+Baltimore Ravens,15,SOLD,kyleher86621
+Pittsburgh Steelers,17,SOLD,mr_sal_305
+Buffalo Bills,9,SOLD,b_kos
+New England Patriots,11,SOLD,eli68764
+Cincinnati Bengals,10,SOLD,b_kos
+Washington Commanders,11,SOLD,brianben27145
+SELECT BLASTER,11,SOLD,dinaberry
+New York Jets,10,SOLD,brianben27145
+Atlanta Falcons,9,SOLD,b_kos
+Green Bay Packers,9,SOLD,b_kos
+Miami Dolphins,10,SOLD,christopher0905
+Seattle Seahawks,13,SOLD,mr_sal_305
+Tampa Bay Buccaneers,10,SOLD,christopher0905
+Arizona Cardinals,11,SOLD,compeck0612
+SELECT BLASTER,14,SOLD,kyleher86621
+Tennessee Titans,12,SOLD,christopher0905
+Los Angeles Chargers,10,SOLD,compeck0612
+Cleveland Browns,11,SOLD,hoskybronco
+Los Angeles Rams,12,SOLD,christopher0905
+Indianapolis Colts,9,SOLD,hoskybronco
+San Francisco 49ers,7,SOLD,brianben27145
+Philadelphia Eagles,8,SOLD,dinaberry
+Minnesota Vikings,5,SOLD,brianben27145

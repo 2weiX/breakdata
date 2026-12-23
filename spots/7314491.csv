@@ -1,0 +1,39 @@
+spot,price,state,buyer
+Las Vegas Raiders,8,SOLD,brianben27145
+New England Patriots,9,SOLD,bryanpri84470
+#3,8,SOLD,bryanpri84470
+SELECT BLASTER,8,SOLD,dinaberry
+Atlanta Falcons,8,SOLD,connorbul
+SELECT BLASTER,15,SOLD,connorbul
+Tampa Bay Buccaneers,5,SOLD,hoskybronco
+Tennessee Titans,9,SOLD,morando12
+Baltimore Ravens,8,SOLD,dinaberry
+New Orleans Saints,9,SOLD,dinaberry
+Denver Broncos,8,SOLD,joecas38759
+#12,9,SOLD,joecas38759
+Los Angeles Rams,9,SOLD,joecas38759
+Washington Commanders,9,SOLD,joecas38759
+Cincinnati Bengals,10,SOLD,joecas38759
+Detroit Lions,14,SOLD,joecas38759
+New York Giants,13,SOLD,hoskybronco
+Chicago Bears,14,SOLD,joecas38759
+Cleveland Browns,11,SOLD,joecas38759
+Philadelphia Eagles,11,SOLD,bryanpri84470
+Pittsburgh Steelers,12,SOLD,bryanpri84470
+Los Angeles Chargers,13,SOLD,bryanpri84470
+Carolina Panthers,13,SOLD,hoskybronco
+San Francisco 49ers,13,SOLD,joecas38759
+SELECT BLASTER,13,SOLD,brianben27145
+Green Bay Packers,13,SOLD,havenhav57205
+Buffalo Bills,14,SOLD,joecas38759
+Jacksonville Jaguars,11,SOLD,havenhav57205
+Arizona Cardinals,10,SOLD,perdue22
+Seattle Seahawks,13,SOLD,perdue22
+New York Jets,12,SOLD,perdue22
+Minnesota Vikings,15,SOLD,perdue22
+Indianapolis Colts,16,SOLD,strawhatbanditant
+#34,15,SOLD,bryanpri84470
+SELECT BLASTER,14,SOLD,pandamoney4638
+Dallas Cowboys,7,SOLD,chadtit
+Houston Texans,5,SOLD,strawhatbanditant
+Miami Dolphins,5,SOLD,higher32
