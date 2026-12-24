@@ -1,33 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,23,SOLD,blakebatags
+Atlanta Falcons,15,SOLD,adam_de
+Baltimore Ravens,14,SOLD,c_majik
+Buffalo Bills,23,SOLD,dbaumer4
+Carolina Panthers,15,SOLD,kylesch98756
+Chicago Bears,16,SOLD,skoticusmaximus
+Cincinnati Bengals,17,SOLD,jumpmanbob
+Cleveland Browns,15,SOLD,blakebatags
+Dallas Cowboys,16,SOLD,rioeduardo91063
+Denver Broncos,23,SOLD,hank_03333
+Detroit Lions,20,SOLD,ryanleo39872
+Green Bay Packers,9,SOLD,jumpmanbob
+Houston Texans,8,SOLD,kylesch98756
+Indianapolis Colts,20,SOLD,adam_de
+Jacksonville Jaguars,22,SOLD,hank_03333
+Kansas City Chiefs,16,SOLD,financiallypucked
+Las Vegas Raiders,20,SOLD,ausomecardz
+Los Angeles Chargers,17,SOLD,kylesch98756
+Los Angeles Rams,14,SOLD,kylesch98756
+Miami Dolphins,17,SOLD,elimanning4246
+Minnesota Vikings,21,SOLD,blakebatags
+New England Patriots,35,SOLD,dbaumer4
+New Orleans Saints,20,SOLD,blakebatags
+New York Giants,21,SOLD,blakebatags
+New York Jets,1,SOLD,jumpmanbob
+Philadelphia Eagles,19,SOLD,skoticusmaximus
+Pittsburgh Steelers,11,SOLD,adam_de
+San Francisco 49ers,25,SOLD,kylesch98756
+Seattle Seahawks,17,SOLD,c_majik
+Tampa Bay Buccaneers,23,SOLD,blakebatags
+Tennessee Titans,20,SOLD,skoticusmaximus
+Washington Commanders,14,SOLD,kylesch98756
+#3,19,SOLD,blakebatags
+#6,20,SOLD,dbaumer4
+#11,24,SOLD,hank_03333
+#14,16,SOLD,blakebatags
+#16,16,SOLD,skoticusmaximus
+#20,18,SOLD,blakebatags
+#28,2,SOLD,thomasmar39796
+#31,9,SOLD,logannudds
+#35,19,SOLD,stormrider812

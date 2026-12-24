@@ -1,34 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,65,SOLD,saymike
+Atlanta Falcons,69,SOLD,frenchiemydawg
+Baltimore Ravens,92,SOLD,tomscuz00
+Buffalo Bills,95,SOLD,tracy2020
+Carolina Panthers,125,SOLD,francisandfrancis
+Chicago Bears,125,SOLD,frenchiemydawg
+Cincinnati Bengals,113,SOLD,hucklebeee
+Cleveland Browns,120,SOLD,tracy2020
+Dallas Cowboys,108,SOLD,snowwwyskillz
+Denver Broncos,79,SOLD,bradhau52393
+Detroit Lions,125,SOLD,bigjohn1204
+Green Bay Packers,120,SOLD,tracy2020
+Houston Texans,64,SOLD,frenchiemydawg
+Indianapolis Colts,90,SOLD,tracy2020
+Jacksonville Jaguars,95,SOLD,wizzy11
+Kansas City Chiefs,125,SOLD,frenchiemydawg
+Las Vegas Raiders,81,SOLD,saymike
+Los Angeles Chargers,125,SOLD,hucklebeee
+Los Angeles Rams,105,SOLD,hucklebeee
+Miami Dolphins,107,SOLD,theaquaman2
+Minnesota Vikings,140,SOLD,saymike
+New England Patriots,113,SOLD,bigjohn1204
+New Orleans Saints,80,SOLD,420izzyp608
+New York Giants,115,SOLD,tracy2020
+New York Jets,135,SOLD,saymike
+Philadelphia Eagles,115,SOLD,wizzy11
+Pittsburgh Steelers,120,SOLD,bradhau52393
+San Francisco 49ers,125,SOLD,hucklebeee
+Seattle Seahawks,111,SOLD,bigjohn1204
+Tampa Bay Buccaneers,135,SOLD,bigjohn1204
+Tennessee Titans,57,SOLD,frenchiemydawg
+Washington Commanders,78,SOLD,tomscuz00
+Miscellaneous,140,SOLD,sharonhead
+#1,102,SOLD,bigjohn1204
+#2,98,SOLD,bigjohn1204
+#3,99,SOLD,wizzy11
+#4,101,SOLD,hucklebeee
+#7,115,SOLD,bigjohn1204
+#9,121,SOLD,hucklebeee
+#14,112,SOLD,hucklebeee
+#18,117,SOLD,tracy2020
+#19,115,SOLD,francisandfrancis
+#21,125,SOLD,francisandfrancis
+#24,125,SOLD,bigjohn1204
+#26,125,SOLD,bradhau52393
+#29,107,SOLD,frenchiemydawg
+#31,120,SOLD,frenchiemydawg

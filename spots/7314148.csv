@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,144,SOLD,unclbeny
+Atlanta Falcons,150,SOLD,silverspo73333
+Baltimore Ravens,78,SOLD,420izzyp608
+Buffalo Bills,130,SOLD,flood_prizmer
+Carolina Panthers,141,SOLD,cboyd8891
+Chicago Bears,147,SOLD,unclbeny
+Cincinnati Bengals,141,SOLD,pistoljoe
+Cleveland Browns,57,SOLD,tchicken
+Dallas Cowboys,144,SOLD,flood_prizmer
+Denver Broncos,45,SOLD,stonedavcards
+Detroit Lions,99,SOLD,cboyd8891
+Green Bay Packers,150,SOLD,mywifesaidno1
+Houston Texans,146,SOLD,pistoljoe
+Indianapolis Colts,50,SOLD,mywifesaidno1
+Jacksonville Jaguars,55,SOLD,tchicken
+Kansas City Chiefs,150,SOLD,mywifesaidno1
+Las Vegas Raiders,107,SOLD,nic87
+Los Angeles Chargers,91,SOLD,unclbeny
+Los Angeles Rams,142,SOLD,mywifesaidno1
+Miami Dolphins,144,SOLD,mywifesaidno1
+Minnesota Vikings,136,SOLD,cboyd8891
+New England Patriots,147,SOLD,nic87
+New Orleans Saints,34,SOLD,nic87
+New York Giants,150,SOLD,nic87
+New York Jets,67,SOLD,stonedavcards
+Philadelphia Eagles,144,SOLD,flood_prizmer
+Pittsburgh Steelers,125,SOLD,flood_prizmer
+San Francisco 49ers,135,SOLD,mywifesaidno1
+Seattle Seahawks,54,SOLD,hucklebeee
+Tampa Bay Buccaneers,36,SOLD,nic87
+Tennessee Titans,98,SOLD,unclbeny
+Washington Commanders,98,SOLD,mywifesaidno1
+Miscellaneous,145,SOLD,mywifesaidno1
+#4,142,SOLD,pistoljoe
+#11,145,SOLD,mywifesaidno1
+#14,135,SOLD,mywifesaidno1
+#15,135,SOLD,mywifesaidno1
+#21,135,SOLD,flood_prizmer

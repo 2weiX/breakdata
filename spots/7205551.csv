@@ -1,9 +1,9 @@
 spot,price,state,buyer
-#1,90,SOLD,nicnic25997
-#2,90,SOLD,jasonrodman28
-#3,90,OPEN,
-#4,90,OPEN,
-#5,90,OPEN,
-#6,90,OPEN,
-#7,90,SOLD,ethanbuenzow
-#8,90,SOLD,o_doyle_rulz
+NFC North,90,SOLD,nicnic25997
+NFC West,90,SOLD,jasonrodman28
+AFC South,90,SOLD,jasonrodman28
+NFC East,90,SOLD,jasonrodman28
+AFC North,90,SOLD,jasonrodman28
+NFC South,90,SOLD,jasonrodman28
+AFC West,90,SOLD,ethanbuenzow
+AFC East,90,SOLD,o_doyle_rulz

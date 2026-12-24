@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Atlanta Falcons,38,SOLD,jw9594
+Baltimore Ravens,380,SOLD,mvbcollections
+Buffalo Bills,335,SOLD,carthpathonly
+Carolina Panthers,310,SOLD,undisclosedinformation
+Chicago Bears,350,SOLD,undisclosedinformation
+Cincinnati Bengals,105,SOLD,johncec41293
+Cleveland Browns,340,SOLD,mvbcollections
+Dallas Cowboys,388,SOLD,dadsbankdaughtersvault
+Denver Broncos,318,SOLD,mvbcollections
+Detroit Lions,110,SOLD,mvbcollections
+Green Bay Packers,76,SOLD,mvbcollections
+Kansas City Chiefs,366,SOLD,mvbcollections
+Misc.,363,SOLD,shemit
+Los Angeles Chargers,376,SOLD,casualcollect_
+Los Angeles Rams,362,SOLD,dadsbankdaughtersvault
+Miami Dolphins,160,SOLD,johncec41293
+Minnesota Vikings,335,SOLD,casualcollect_
+New England Patriots,193,SOLD,johncec41293
+New York Giants,315,SOLD,shemit
+Philadelphia Eagles,115,SOLD,jacards91
+Pittsburgh Steelers,370,SOLD,shemit
+San Francisco 49ers,335,SOLD,dadsbankdaughtersvault
+Seattle Seahawks,300,SOLD,casualcollect_
+Tampa Bay Buccaneers,332,SOLD,dadsbankdaughtersvault
+Tennessee Titans,38,SOLD,jw9594
+Las Vegas Raiders,126,SOLD,shedhunter
+#9,388,SOLD,casualcollect_
+#11,300,SOLD,casualcollect_
+#12,354,SOLD,dadsbankdaughtersvault
+#16,365,SOLD,shemit
+#17,310,SOLD,shemit
+#26,132,SOLD,johncec41293
+"Arizona Cardinals, Houston Texans, New Orleans Saints",87,SOLD,mvbcollections
+#31,82,SOLD,mvbcollections
+"Indianapolis Colts, Jacksonville Jaguars, New York Jets, Washington Commanders",37,SOLD,jw9594
+#36,46,SOLD,mvbcollections

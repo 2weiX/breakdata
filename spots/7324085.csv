@@ -1,0 +1,16 @@
+spot,price,state,buyer
+Washington Commanders,7,SOLD,feltinoh
+Buffalo Bills,7,SOLD,feltinoh
+"New York Jets, Tennessee Titans",16,SOLD,rev_and_rip
+Las Vegas Raiders,22,SOLD,rev_and_rip
+Chicago Bears,22,SOLD,hijdfnein
+"Dallas Cowboys, Kansas City Chiefs",16,SOLD,feltinoh
+"Philadelphia Eagles, San Francisco 49ers",16,SOLD,hijdfnein
+"Cleveland Browns, New York Giants",16,SOLD,hijdfnein
+"Arizona Cardinals, Cincinnati Bengals",16,SOLD,hijdfnein
+Los Angeles Rams,1,SOLD,hijdfnein
+#11,6,SOLD,feltinoh
+Tampa Bay Buccaneers,6,SOLD,rev_and_rip
+Carolina Panthers,6,SOLD,rev_and_rip
+Indianapolis Colts,6,SOLD,rev_and_rip
+"Atlanta Falcons, Baltimore Ravens, Denver Broncos, Detroit Lions, Green Bay Packers, Houston Texans, Jacksonville Jaguars, Los Angeles Chargers, Miami Dolphins, Minnesota Vikings, New England Patriots, Pittsburgh Steelers, Seattle Seahawks",60,SOLD,hijdfnein

@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,1,OPEN,
-Atlanta Falcons,1,OPEN,
-Baltimore Ravens,1,OPEN,
-Buffalo Bills,1,OPEN,
-Carolina Panthers,1,OPEN,
-Chicago Bears,1,OPEN,
-Cincinnati Bengals,1,OPEN,
-Cleveland Browns,1,OPEN,
-Dallas Cowboys,1,OPEN,
-Denver Broncos,1,OPEN,
-Detroit Lions,1,OPEN,
-Green Bay Packers,1,OPEN,
-Houston Texans,1,OPEN,
-Indianapolis Colts,1,OPEN,
-Jacksonville Jaguars,1,OPEN,
-Kansas City Chiefs,1,OPEN,
-Las Vegas Raiders,1,OPEN,
-Los Angeles Chargers,1,OPEN,
-Los Angeles Rams,1,OPEN,
-Miami Dolphins,1,OPEN,
-Minnesota Vikings,1,OPEN,
-New England Patriots,1,OPEN,
-New Orleans Saints,1,OPEN,
-New York Giants,1,OPEN,
-New York Jets,1,OPEN,
-Philadelphia Eagles,1,OPEN,
-Pittsburgh Steelers,1,OPEN,
-San Francisco 49ers,1,OPEN,
-Seattle Seahawks,1,OPEN,
-Tampa Bay Buccaneers,1,OPEN,
-Tennessee Titans,1,OPEN,
-Washington Commanders,1,OPEN,
+Arizona Cardinals,5,SOLD,rippche
+Atlanta Falcons,2,SOLD,michaelkramer29
+Baltimore Ravens,2,SOLD,brnkyyy
+Buffalo Bills,2,SOLD,ernie474
+Carolina Panthers,2,SOLD,brnkyyy
+Chicago Bears,1,SOLD,manina46
+Cincinnati Bengals,3,SOLD,ernie474
+Cleveland Browns,2,SOLD,fibo1029
+Dallas Cowboys,4,SOLD,fibo1029
+Denver Broncos,3,SOLD,michaelkramer29
+Detroit Lions,11,SOLD,fibo1029
+Green Bay Packers,9,SOLD,skymax66822
+Houston Texans,7,SOLD,konradkarsch
+Indianapolis Colts,2,SOLD,manina46
+Jacksonville Jaguars,1,SOLD,manina46
+Kansas City Chiefs,13,SOLD,rippche
+Las Vegas Raiders,8,SOLD,rippche
+Los Angeles Chargers,3,SOLD,michaelkramer29
+Los Angeles Rams,4,SOLD,kevdie
+Miami Dolphins,2,SOLD,aquaorangecollector_1
+Minnesota Vikings,1,SOLD,brnkyyy
+New England Patriots,6,SOLD,rippche
+New Orleans Saints,1,SOLD,manina46
+New York Giants,7,SOLD,rippche
+New York Jets,2,SOLD,konradkarsch
+Philadelphia Eagles,2,SOLD,konradkarsch
+Pittsburgh Steelers,3,SOLD,manina46
+San Francisco 49ers,5,SOLD,ernie474
+Seattle Seahawks,3,SOLD,michaelkramer29
+Tampa Bay Buccaneers,3,SOLD,fibo1029
+Tennessee Titans,3,SOLD,rippche
+Washington Commanders,2,SOLD,skymax66822

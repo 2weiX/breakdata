@@ -1,44 +1,65 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-GOAT #1,,OPEN,
-GOAT #2,,OPEN,
-GOAT #3,,OPEN,
-GOAT #4,,OPEN,
-GOAT #5,,OPEN,
-GOAT #6,,OPEN,
-GOAT #7,,OPEN,
-GOAT #8,,OPEN,
-GOAT #9,,OPEN,
-GOAT #10,,OPEN,
-NIL,,OPEN,
+Baltimore Ravens,390,SOLD,heistcards
+Buffalo Bills,385,SOLD,jkirish1
+Carolina Panthers,411,SOLD,fisterer12619
+Chicago Bears,265,SOLD,harryfbaby10
+Cincinnati Bengals,420,SOLD,eddienew01548
+Cleveland Browns,210,SOLD,harryfbaby10
+Dallas Cowboys,350,SOLD,fisterer12619
+Denver Broncos,330,SOLD,gobluelions
+Green Bay Packers,100,SOLD,gobluelions
+Houston Texans,105,SOLD,gobluelions
+Kansas City Chiefs,505,SOLD,jkirish1
+Las Vegas Raiders,461,SOLD,virginiasportshobby
+Los Angeles Chargers,439,SOLD,endtony58436
+Los Angeles Rams,361,SOLD,eddienew01548
+Minnesota Vikings,375,SOLD,vegaslivinlee87
+New England Patriots,96,SOLD,harryfbaby10
+New York Giants,341,SOLD,fisterer12619
+Pittsburgh Steelers,260,SOLD,vegaslivinlee87
+San Francisco 49ers,355,SOLD,fisterer12619
+Washington Commanders,450,SOLD,hermes1427
+GOAT #1,281,SOLD,fisterer12619
+GOAT #2,430,SOLD,hermes1427
+GOAT #3,420,SOLD,jfo18041
+GOAT #4,401,SOLD,frankie_sigg
+GOAT #5,360,SOLD,harryfbaby10
+GOAT #6,145,SOLD,harryfbaby10
+GOAT #7,381,SOLD,vegaslivinlee87
+GOAT #8,290,SOLD,jkirish1
+GOAT #9,405,SOLD,chrisbol57989
+GOAT #10,240,SOLD,gobluelions
+#3,370,SOLD,jkirish1
+#4,314,SOLD,jkirish1
+#9,410,SOLD,endtony58436
+#10,400,SOLD,endtony58436
+#11,415,SOLD,fisterer12619
+#13,360,SOLD,jfo18041
+#14,429,SOLD,chrisbol57989
+#15,439,SOLD,fisterer12619
+#17,440,SOLD,hermes1427
+#19,420,SOLD,vegaslivinlee87
+#24,370,SOLD,vegaslivinlee87
+#25,330,SOLD,vegaslivinlee87
+#26,341,SOLD,harryfbaby10
+#27,350,SOLD,eddienew01548
+#29,381,SOLD,heistcards
+#31,340,SOLD,vegaslivinlee87
+#32,365,SOLD,vegaslivinlee87
+#37,401,SOLD,fisterer12619
+#39,441,SOLD,fisterer12619
+#40,470,SOLD,fisterer12619
+#41,45,SOLD,vegaslivinlee87
+#42,48,SOLD,fisterer12619
+#43,463,SOLD,frankie_sigg
+#44,445,SOLD,frankie_sigg
+#45,435,SOLD,frankie_sigg
+#47,440,SOLD,frankie_sigg
+#53,86,SOLD,gobluelions
+#58,24,SOLD,gobluelions
+"Arizona Cardinals, Seattle Seahawks",38,SOLD,dg50
+"Atlanta Falcons, Tennessee Titans",34,SOLD,dirsco
+"Detroit Lions, Philadelphia Eagles",36,SOLD,shapow22
+"Miami Dolphins, New York Jets",24,SOLD,drewscardcave
+"Jacksonville Jaguars, NIL",34,SOLD,usna2004
+"Indianapolis Colts, New Orleans Saints, Tampa Bay Buccaneers",67,SOLD,doughboy87

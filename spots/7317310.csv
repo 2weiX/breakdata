@@ -1,0 +1,55 @@
+spot,price,state,buyer
+#1,111,SOLD,rhodyhouseofhits
+Dallas Cowboys,117,SOLD,vegasmann
+#3,117,SOLD,vegasmann
+Los Angeles Rams,130,SOLD,vegasmann
+Green Bay Packers,131,SOLD,shaungil01242
+Atlanta Falcons,126,SOLD,rhodyhouseofhits
+MISC.,131,SOLD,rhodyhouseofhits
+#8,134,SOLD,shaungil01242
+BOX #1,125,SOLD,shaungil01242
+#10,111,SOLD,rhodyhouseofhits
+New York Giants,120,SOLD,rhodyhouseofhits
+#12,126,SOLD,kobij8
+Pittsburgh Steelers,127,SOLD,rhodyhouseofhits
+Chicago Bears,125,SOLD,kobij8
+Cincinnati Bengals,122,SOLD,kobij8
+#16,132,SOLD,jamescle79342
+Washington Commanders,133,SOLD,jamescle79342
+Buffalo Bills,137,SOLD,jamescle79342
+Los Angeles Chargers,131,SOLD,jamescle79342
+#20,131,SOLD,jamescle79342
+New England Patriots,143,SOLD,jamescle79342
+BOX #3,153,SOLD,kobij8
+#23,141,SOLD,jamescle79342
+#24,190,SOLD,kobij8
+San Francisco 49ers,141,SOLD,jamescle79342
+Denver Broncos,136,SOLD,jdoof27
+#27,160,SOLD,micruz
+BOX #4,143,SOLD,micruz
+BOX #2,125,SOLD,micruz
+#30,119,SOLD,micruz
+#31,100,SOLD,micruz
+Philadelphia Eagles,115,SOLD,micruz
+#33,104,SOLD,wegn0033
+#34,102,SOLD,tantan86904
+Detroit Lions,112,SOLD,micruz
+Seattle Seahawks,99,SOLD,tantan86904
+#37,117,SOLD,rhodyhouseofhits
+#38,91,SOLD,tantan86904
+#39,116,SOLD,micruz
+#40,109,SOLD,jdoof27
+#41,100,SOLD,jdoof27
+#42,99,SOLD,micruz
+Kansas City Chiefs,124,SOLD,casog28
+Jacksonville Jaguars,88,SOLD,lmoore7676
+Cleveland Browns,101,SOLD,casog28
+Minnesota Vikings,82,SOLD,wegn0033
+#47,1,SOLD,lmoore7676
+Baltimore Ravens,53,SOLD,kobij8
+Houston Texans,75,SOLD,kobij8
+Carolina Panthers,66,SOLD,lmoore7676
+#51,79,SOLD,casog28
+#52,44,SOLD,kobij8
+"Arizona Cardinals, Indianapolis Colts, Las Vegas Raiders, Miami Dolphins, New Orleans Saints, New York Jets, Tampa Bay Buccaneers, Tennessee Titans",200,SOLD,wegn0033
+#54,1,OPEN,

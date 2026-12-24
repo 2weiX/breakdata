@@ -1,41 +1,45 @@
 spot,price,state,buyer
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Los Angeles Chargers,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New York Jets,,OPEN,
-BANG!! CHASER 1,,OPEN,
-BANG!! CHASER 2,,OPEN,
-BANG!! CHASER 3,,OPEN,
-BANG!! CHASER 4,,OPEN,
-BANG!! CHASER 5,,OPEN,
-BANG!! CHASER 6,,OPEN,
-BANG!! CHASER 7,,OPEN,
-BANG!! CHASER 8,,OPEN,
-BANG!! CHASER 9,,OPEN,
-BANG!! CHASER 10,,OPEN,
-BANG!! CHASER 11,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Washington Commanders,,OPEN,
-ACC,,OPEN,
-BIG 12,,OPEN,
-BIG 10 - PREMIUM,,OPEN,
-BIG 10 - ALL OTHER,,OPEN,
-NOTRE DAME,,OPEN,
-SEC - PREMIUM,,OPEN,
-SEC - ALL OTHER,,OPEN,
-ALL OTHER COLLEGES,,OPEN,
+Atlanta Falcons,6,SOLD,rhinoeel
+Baltimore Ravens,7,SOLD,teensietcat
+Buffalo Bills,6,SOLD,teensietcat
+Carolina Panthers,6,SOLD,teensietcat
+Cincinnati Bengals,6,SOLD,martytruax
+Cleveland Browns,6,SOLD,martytruax
+Dallas Cowboys,7,SOLD,teensietcat
+Denver Broncos,6,SOLD,martytruax
+Detroit Lions,6,SOLD,martytruax
+Green Bay Packers,6,SOLD,buksteven
+Houston Texans,7,SOLD,patchybreaks
+Indianapolis Colts,6,SOLD,buksteven
+Jacksonville Jaguars,6,SOLD,patchybreaks
+Los Angeles Chargers,6,SOLD,patchybreaks
+Miami Dolphins,6,SOLD,patchybreaks
+Minnesota Vikings,6,SOLD,martytruax
+New York Jets,6,SOLD,koa2pdx
+BANG!! CHASER 1,6,SOLD,martytruax
+BANG!! CHASER 2,7,SOLD,teensietcat
+BANG!! CHASER 3,6,SOLD,buksteven
+BANG!! CHASER 4,6,SOLD,rhinoeel
+BANG!! CHASER 5,6,SOLD,koa2pdx
+BANG!! CHASER 6,6,SOLD,martytruax
+BANG!! CHASER 7,6,SOLD,martytruax
+BANG!! CHASER 8,6,SOLD,marlon4417
+BANG!! CHASER 9,6,SOLD,martytruax
+BANG!! CHASER 10,6,SOLD,teensietcat
+BANG!! CHASER 11,6,SOLD,webpulls
+San Francisco 49ers,6,SOLD,rhinoeel
+Seattle Seahawks,6,SOLD,martytruax
+Tampa Bay Buccaneers,6,SOLD,rhinoeel
+Washington Commanders,6,SOLD,koa2pdx
+ACC,6,SOLD,martytruax
+BIG 10 - PREMIUM,6,SOLD,webpulls
+BIG 10 - ALL OTHER,6,SOLD,teensietcat
+NOTRE DAME,6,SOLD,koa2pdx
+SEC - PREMIUM,7,SOLD,webpulls
+SEC - ALL OTHER,7,SOLD,patchybreaks
+TRADE,6,SOLD,rhinoeel
+TRADE,6,SOLD,rhinoeel
+TRADE,6,SOLD,rhinoeel
+TRADE,6,SOLD,rhinoeel
+TRADE,6,SOLD,marlon4417
+TRADE,6,SOLD,teensietcat

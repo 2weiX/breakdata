@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,16,SOLD,buzzy_sports
+Atlanta Falcons,154,SOLD,credit_card_declined
+Baltimore Ravens,205,SOLD,thriftymerchant
+Buffalo Bills,205,SOLD,thriftymerchant
+Carolina Panthers,220,SOLD,jerm419
+Chicago Bears,195,SOLD,farheezy
+Cincinnati Bengals,190,SOLD,thriftymerchant
+Cleveland Browns,250,SOLD,jerm419
+Dallas Cowboys,151,SOLD,cromags
+Denver Broncos,180,SOLD,ileftwilsonontheisland
+Detroit Lions,210,SOLD,thriftymerchant
+Green Bay Packers,210,SOLD,farheezy
+Houston Texans,215,SOLD,thriftymerchant
+Indianapolis Colts,14,SOLD,flandizzle
+Jacksonville Jaguars,13,SOLD,flandizzle
+Kansas City Chiefs,189,SOLD,bnel555
+Los Angeles Chargers,181,SOLD,bnel555
+Los Angeles Rams,211,SOLD,thriftymerchant
+Miami Dolphins,3,SOLD,buzzy_sports
+Minnesota Vikings,214,SOLD,cromags
+New England Patriots,197,SOLD,bfeld
+New York Giants,211,SOLD,credit_card_declined
+Philadelphia Eagles,200,SOLD,jonand81600
+Pittsburgh Steelers,205,SOLD,farheezy
+San Francisco 49ers,210,SOLD,ileftwilsonontheisland
+Tampa Bay Buccaneers,169,SOLD,bnel555
+Tennessee Titans,184,SOLD,ileftwilsonontheisland
+Washington Commanders,201,SOLD,ileftwilsonontheisland
+MISC,196,SOLD,undisclosedinformation
+#6,241,SOLD,botrosp1979
+#13,230,SOLD,undisclosedinformation
+#19,181,SOLD,thriftymerchant
+#20,194,SOLD,bnel555
+#23,143,SOLD,bnel555
+#25,203,SOLD,jonand81600
+#26,221,SOLD,thriftymerchant
+#28,225,SOLD,cromags
+#34,235,SOLD,ileftwilsonontheisland
+#35,232,SOLD,ileftwilsonontheisland
+"Las Vegas Raiders, New Orleans Saints",26,SOLD,buzzy_sports
+"New York Jets, Seattle Seahawks",3,SOLD,stayboosted

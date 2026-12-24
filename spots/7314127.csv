@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,41,SOLD,sharonhead
+Atlanta Falcons,83,SOLD,blakesbuys
+Baltimore Ravens,83,SOLD,sharonhead
+Buffalo Bills,115,SOLD,codycha94949
+Carolina Panthers,115,SOLD,tshroll
+Chicago Bears,116,SOLD,codycha94949
+Cincinnati Bengals,102,SOLD,lickhitty
+Cleveland Browns,84,SOLD,hucklebeee
+Dallas Cowboys,125,SOLD,thechroniccollector
+Denver Broncos,67,SOLD,lickhitty
+Detroit Lions,74,SOLD,captnmike88
+Green Bay Packers,73,SOLD,captnmike88
+Houston Texans,56,SOLD,stonedavcards
+Indianapolis Colts,70,SOLD,garsteveee
+Jacksonville Jaguars,87,SOLD,hucklebeee
+Kansas City Chiefs,111,SOLD,codycha94949
+Las Vegas Raiders,123,SOLD,hucklebeee
+Los Angeles Chargers,91,SOLD,codycha94949
+Los Angeles Rams,125,SOLD,lickhitty
+Miami Dolphins,94,SOLD,silverspo73333
+Minnesota Vikings,123,SOLD,lickhitty
+New England Patriots,94,SOLD,jesse00
+New Orleans Saints,36,SOLD,midwest_sportscards
+New York Giants,89,SOLD,jeffbilberry
+New York Jets,69,SOLD,blakesbuys
+Philadelphia Eagles,89,SOLD,jeffbilberry
+Pittsburgh Steelers,54,SOLD,garsteveee
+San Francisco 49ers,125,SOLD,thechroniccollector
+Seattle Seahawks,30,SOLD,sharonhead
+Tampa Bay Buccaneers,30,SOLD,sharonhead
+Tennessee Titans,46,SOLD,sharonhead
+Washington Commanders,89,SOLD,sharonhead
+Miscellaneous,110,SOLD,codycha94949
+#8,116,SOLD,lickhitty
+#10,120,SOLD,hucklebeee
+#12,120,SOLD,hucklebeee
+#13,123,SOLD,lickhitty
+#21,91,SOLD,jeffbilberry
+#24,94,SOLD,jesse00
+#27,94,SOLD,captnmike88
+#35,69,SOLD,stonedavcards

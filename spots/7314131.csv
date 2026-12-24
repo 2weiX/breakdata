@@ -1,34 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,43,SOLD,coacheaton
+Atlanta Falcons,47,SOLD,coacheaton
+Baltimore Ravens,140,SOLD,mywifesaidno1
+Buffalo Bills,105,SOLD,snowwwyskillz
+Carolina Panthers,90,SOLD,chuckhern361
+Chicago Bears,83,SOLD,unclbeny
+Cincinnati Bengals,135,SOLD,crispychrisp
+Cleveland Browns,130,SOLD,mywifesaidno1
+Dallas Cowboys,105,SOLD,snowwwyskillz
+Denver Broncos,100,SOLD,snowwwyskillz
+Detroit Lions,98,SOLD,mywifesaidno1
+Green Bay Packers,98,SOLD,unclbeny
+Houston Texans,89,SOLD,chuckhern361
+Indianapolis Colts,27,SOLD,stonedavcards
+Jacksonville Jaguars,100,SOLD,mywifesaidno1
+Kansas City Chiefs,116,SOLD,silverspo73333
+Las Vegas Raiders,90,SOLD,nic87
+Los Angeles Chargers,120,SOLD,mywifesaidno1
+Los Angeles Rams,100,SOLD,cboyd8891
+Miami Dolphins,105,SOLD,tshroll
+Minnesota Vikings,105,SOLD,flood_prizmer
+New England Patriots,104,SOLD,westonlee
+New Orleans Saints,87,SOLD,unclbeny
+New York Giants,94,SOLD,nic87
+New York Jets,98,SOLD,crispychrisp
+Philadelphia Eagles,91,SOLD,unclbeny
+Pittsburgh Steelers,120,SOLD,cboyd8891
+San Francisco 49ers,99,SOLD,nic87
+Seattle Seahawks,34,SOLD,noahrob1587
+Tampa Bay Buccaneers,106,SOLD,macwinz
+Tennessee Titans,37,SOLD,cboyd8891
+Washington Commanders,98,SOLD,nic87
+Miscellaneous,97,SOLD,unclbeny
+#6,135,SOLD,flood_prizmer
+#8,100,SOLD,mywifesaidno1
+#14,99,SOLD,cboyd8891
+#23,88,SOLD,nic87

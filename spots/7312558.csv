@@ -1,9 +1,42 @@
 spot,price,state,buyer
-Minnesota Vikings,505,SOLD,muleyfreak
+Minnesota Vikings,340,SOLD,muleyfreak
 San Francisco 49ers,500,SOLD,muleyfreak
 Los Angeles Chargers,480,SOLD,muleyfreak
 T,575,SOLD,muleyfreak
 New York Giants,445,SOLD,briesh81437
-Seattle Seahawks,545,SOLD,briesh81437
-Miami Dolphins,505,SOLD,muleyfreak
-#8,1,OPEN,
+Seattle Seahawks,335,SOLD,briesh81437
+T,505,SOLD,muleyfreak
+T,545,SOLD,briesh81437
+NIL,505,SOLD,muleyfreak
+Dallas Cowboys,410,SOLD,muleyfreak
+Pittsburgh Steelers,455,SOLD,briesh81437
+Cleveland Browns,425,SOLD,muleyfreak
+T,425,SOLD,muleyfreak
+Chicago Bears,210,SOLD,chranch1437
+Kansas City Chiefs,410,SOLD,briesh81437
+T,365,SOLD,chranch1437
+T,375,SOLD,chranch1437
+Buffalo Bills,365,SOLD,briesh81437
+Houston Texans,363,SOLD,miketigs54
+T,335,SOLD,miketigs54
+T,290,SOLD,muleyfreak
+T,300,SOLD,briesh81437
+Philadelphia Eagles,280,SOLD,muleyfreak
+T,280,SOLD,muleyfreak
+Los Angeles Rams,323,SOLD,briesh81437
+T,134,SOLD,muleyfreak
+Cincinnati Bengals,144,SOLD,muleyfreak
+Green Bay Packers,144,SOLD,muleyfreak
+T,299,SOLD,muleyfreak
+T,250,SOLD,muleyfreak
+Carolina Panthers,85,SOLD,chranch1437
+New England Patriots,920,SOLD,pokinets
+Denver Broncos,78,SOLD,muleyfreak
+Detroit Lions,460,SOLD,sullyhits
+Baltimore Ravens,0,SOLD,jerg43
+Tampa Bay Buccaneers,105,SOLD,sullyhits
+Las Vegas Raiders,0,SOLD,is27558
+Washington Commanders,32,SOLD,sullyhits
+"Jacksonville Jaguars, New York Jets",67,SOLD,sullyhits
+"Arizona Cardinals, Atlanta Falcons",72,SOLD,sullyhits
+"Indianapolis Colts, Miami Dolphins, New Orleans Saints, Tennessee Titans",174,SOLD,sullyhits

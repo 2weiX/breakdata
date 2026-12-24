@@ -1,0 +1,45 @@
+spot,price,state,buyer
+#1,25,SOLD,bivosports
+#2,32,SOLD,bivosports
+Cleveland Browns,29,SOLD,wsucoug55
+Pittsburgh Steelers,26,SOLD,wsucoug55
+Dallas Cowboys,24,SOLD,wsucoug55
+Washington Commanders,1,SOLD,bivosports
+Kansas City Chiefs,24,SOLD,buplate
+Green Bay Packers,24,SOLD,buplate
+#9,26,SOLD,buplate
+New York Giants,25,SOLD,wsucoug55
+Los Angeles Rams,26,SOLD,buplate
+#12,28,SOLD,wsucoug55
+New England Patriots,29,SOLD,buplate
+Carolina Panthers,27,SOLD,wsucoug55
+#15,27,SOLD,buplate
+Jacksonville Jaguars,27,SOLD,sleva21
+Chicago Bears,27,SOLD,buplate
+Los Angeles Chargers,32,SOLD,williambev25568
+Buffalo Bills,28,SOLD,bigshipper43
+Miami Dolphins,28,SOLD,bigshipper43
+#21,32,SOLD,bigshipper43
+Las Vegas Raiders,35,SOLD,bigshipper43
+Tennessee Titans,38,SOLD,squirt_turkey
+#24,41,SOLD,officialdevo
+#25,36,SOLD,squirt_turkey
+Baltimore Ravens,40,SOLD,williambev25568
+Seattle Seahawks,43,SOLD,mnsportsguys23
+Arizona Cardinals,37,SOLD,mnsportsguys23
+New York Jets,36,SOLD,mnsportsguys23
+Cincinnati Bengals,44,SOLD,mnsportsguys23
+Philadelphia Eagles,47,SOLD,mnsportsguys23
+MISC,47,SOLD,mnsportsguys23
+#33,47,SOLD,squirt_turkey
+#34,44,SOLD,williambev25568
+Detroit Lions,27,SOLD,officialdevo
+#36,31,SOLD,officialdevo
+San Francisco 49ers,16,SOLD,williambev25568
+Atlanta Falcons,14,SOLD,factorywaldo
+New Orleans Saints,15,SOLD,bivosports
+Tampa Bay Buccaneers,14.4,SOLD,byrdman6886
+Indianapolis Colts,15,SOLD,bivosports
+Minnesota Vikings,15,SOLD,bivosports
+Houston Texans,18,SOLD,officialdevo
+Denver Broncos,17,SOLD,bivosports

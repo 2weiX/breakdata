@@ -1,33 +1,36 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,47,SOLD,notoriousbad
+Atlanta Falcons,44,SOLD,ns1983
+Baltimore Ravens,99,SOLD,arallegra
+Buffalo Bills,37,SOLD,unclemike813
+Carolina Panthers,39,SOLD,uglyfinder
+Chicago Bears,49,SOLD,juicyj12
+Cincinnati Bengals,59,SOLD,interestedparty
+Cleveland Browns,48,SOLD,robbyd1410
+Dallas Cowboys,45,SOLD,kanerob13247
+Denver Broncos,32,SOLD,alfredito27
+Detroit Lions,45,SOLD,juicyj12
+Green Bay Packers,46,SOLD,unclemike813
+Houston Texans,41,SOLD,antscala1205
+Indianapolis Colts,46,SOLD,bluesteel61
+Jacksonville Jaguars,42,SOLD,john2123
+Kansas City Chiefs,57,SOLD,bluesteel61
+Las Vegas Raiders,49,SOLD,robbyd1410
+Los Angeles Chargers,48,SOLD,arallegra
+Los Angeles Rams,58,SOLD,arallegra
+Miami Dolphins,1,SOLD,bk_cards08
+Minnesota Vikings,31,SOLD,juicyj12
+New England Patriots,49,SOLD,arallegra
+New Orleans Saints,30,SOLD,unclemike813
+New York Giants,36,SOLD,john2123
+New York Jets,30,SOLD,moyalexander
+Philadelphia Eagles,47,SOLD,alfredito27
+Pittsburgh Steelers,40,SOLD,interestedparty
+San Francisco 49ers,38,SOLD,rommeyk
+Seattle Seahawks,23,SOLD,moyalexander
+Tampa Bay Buccaneers,26,SOLD,uglyfinder
+Tennessee Titans,45,SOLD,kanerob13247
+Washington Commanders,46,SOLD,alfredito27
+#18,38,SOLD,alfredito27
+#20,40,SOLD,interestedparty
+#34,36,SOLD,unclemike813

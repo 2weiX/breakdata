@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+Baltimore Ravens,151,SOLD,the_b_smitty
+Buffalo Bills,164,SOLD,dwightlav06
+Carolina Panthers,156,SOLD,dirsco
+Chicago Bears,210,SOLD,harryfbaby10
+Cincinnati Bengals,160,SOLD,dwightlav06
+Cleveland Browns,150,SOLD,oneputt4bird
+Dallas Cowboys,160,SOLD,heavycardz
+Denver Broncos,170,SOLD,drewscardcave
+Detroit Lions,215,SOLD,gobluelions
+Green Bay Packers,145,SOLD,heavycardz
+Houston Texans,137,SOLD,dwightlav06
+Indianapolis Colts,150,SOLD,harryfbaby10
+Jacksonville Jaguars,120,SOLD,dwightlav06
+Kansas City Chiefs,185,SOLD,dwightlav06
+Las Vegas Raiders,175,SOLD,terryben04049
+Los Angeles Chargers,160,SOLD,dwightlav06
+Los Angeles Rams,174,SOLD,dwightlav06
+Miami Dolphins,101,SOLD,the_b_smitty
+Minnesota Vikings,30,SOLD,daltondaf
+New England Patriots,50,SOLD,certfieddegenerate
+New Orleans Saints,41,SOLD,certfieddegenerate
+New York Giants,195,SOLD,harryfbaby10
+New York Jets,101,SOLD,the_b_smitty
+Philadelphia Eagles,155,SOLD,terryben04049
+Pittsburgh Steelers,175,SOLD,fisterer12619
+San Francisco 49ers,200,SOLD,oneputt4bird
+Seattle Seahawks,155,SOLD,pantayoyo13
+Tampa Bay Buccaneers,175,SOLD,terryben04049
+Tennessee Titans,205,SOLD,oneputt4bird
+Washington Commanders,160,SOLD,terryben04049
+NIL,160,SOLD,dwightlav06
+#11,55,SOLD,dwightlav06
+#16,170,SOLD,dwightlav06
+#17,50,SOLD,certfieddegenerate
+#18,170,SOLD,dwightlav06
+#19,155,SOLD,dwightlav06
+#24,95,SOLD,heavycardz
+#26,105,SOLD,heavycardz
+#30,141,SOLD,dwightlav06
+#34,155,SOLD,pantayoyo13
+"Arizona Cardinals, Atlanta Falcons",24,SOLD,dirsco

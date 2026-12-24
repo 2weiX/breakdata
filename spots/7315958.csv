@@ -25,7 +25,6 @@ Pittsburgh Steelers,32,SOLD,jamescro66500
 #24,27,SOLD,jamescro66500
 Buffalo Bills,30,SOLD,jamescro66500
 #26,23,SOLD,chrissch61027
-Arizona Cardinals,18,SOLD,chrisnelson0412
 #28,14,SOLD,jamescro66500
 Tennessee Titans,25,SOLD,chasingdreams247
 #30,23,SOLD,azwiss
@@ -35,4 +34,6 @@ Jacksonville Jaguars,23,SOLD,azwiss
 #34,25,SOLD,koolaide5
 Minnesota Vikings,28,SOLD,koolaide5
 Los Angeles Chargers,15,SOLD,azwiss
-#37,1,OPEN,
+"Arizona Cardinals, Carolina Panthers, New York Jets, Tampa Bay Buccaneers",18,SOLD,chrisnelson0412
+"Cleveland Browns, Detroit Lions, Green Bay Packers, Indianapolis Colts, Washington Commanders",125,SOLD,azwiss
+Miami Dolphins,75,SOLD,chrisnelson0412
