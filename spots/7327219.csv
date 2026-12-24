@@ -1,35 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-🧦STOCKING STUFFER🧦,,OPEN,
+Arizona Cardinals,145,SOLD,therealjoshlew
+Atlanta Falcons,174,SOLD,bigjohn1204
+Baltimore Ravens,115,SOLD,marbrent
+Buffalo Bills,102,SOLD,weijulia09976
+Carolina Panthers,175,SOLD,therealjoshlew
+Chicago Bears,169,SOLD,marbrent
+Cincinnati Bengals,146,SOLD,therealjoshlew
+Cleveland Browns,120,SOLD,heyroth355
+Dallas Cowboys,185,SOLD,bigjohn1204
+Denver Broncos,121,SOLD,cooperdejawn
+Detroit Lions,112,SOLD,jaypro78
+Green Bay Packers,175,SOLD,cooperdejawn
+Houston Texans,150,SOLD,sullymeboy
+Indianapolis Colts,99,SOLD,steamymotorboat
+Jacksonville Jaguars,157,SOLD,wildcats2686
+Kansas City Chiefs,179,SOLD,marbrent
+Las Vegas Raiders,146,SOLD,bigjohn1204
+Los Angeles Chargers,175,SOLD,tbrewer2
+Los Angeles Rams,169,SOLD,weijulia09976
+Miami Dolphins,105,SOLD,steamymotorboat
+Minnesota Vikings,175,SOLD,weijulia09976
+New England Patriots,166,SOLD,bigjohn1204
+New York Giants,185,SOLD,cooperdejawn
+Pittsburgh Steelers,165,SOLD,bigjohn1204
+San Francisco 49ers,131,SOLD,bigjohn1204
+Seattle Seahawks,170,SOLD,marbrent
+Tampa Bay Buccaneers,90,SOLD,heyroth355
+Tennessee Titans,130,SOLD,therealjoshlew
+Washington Commanders,130,SOLD,wildcats2686
+🧦STOCKING STUFFER🧦,164,SOLD,therealjoshlew
+T,148,SOLD,wildcats2686
+T,176,SOLD,tbrewer2
+T,186,SOLD,weijulia09976
+T,175,SOLD,cooperdejawn
+T,180,SOLD,cooperdejawn
+"New York Jets, Philadelphia Eagles",240,SOLD,heyroth355
+"New Orleans Saints, MISC",30,SOLD,dstezzi44
