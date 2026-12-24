@@ -1,0 +1,44 @@
+spot,price,state,buyer
+Detroit Lions,111,SOLD,scottpio
+Baltimore Ravens,106,SOLD,rob_goose
+Philadelphia Eagles,99.51,SOLD,rob_goose
+Chicago Bears,86,SOLD,rob_goose
+#5,74,SOLD,rob_goose
+Buffalo Bills,64,SOLD,scottpio
+Green Bay Packers,66,SOLD,weavyfam
+Cleveland Browns,64,SOLD,weavyfam
+#9,61,SOLD,jtvnyc
+Cincinnati Bengals,60,SOLD,jtvnyc
+#11,60,SOLD,skunkstreet
+Los Angeles Rams,78,SOLD,nic87
+Pittsburgh Steelers,77,SOLD,nic87
+#14,65,SOLD,jtvnyc
+#15,50,SOLD,skunkstreet
+#16,68,SOLD,ellbeau
+Minnesota Vikings,66,SOLD,ellbeau
+#18,59,SOLD,jtvnyc
+Dallas Cowboys,67,SOLD,jtvnyc
+Los Angeles Chargers,66,SOLD,jtvnyc
+New England Patriots,55,SOLD,skunkstreet
+MISC,45,SOLD,ellbeau
+Las Vegas Raiders,46,SOLD,andersrb87
+Denver Broncos,60,SOLD,jtvnyc
+Atlanta Falcons,47,SOLD,andersrb87
+San Francisco 49ers,58,SOLD,rob_goose
+New York Jets,42,SOLD,scottpio
+Jacksonville Jaguars,40,SOLD,huntingforhits
+New York Giants,44,SOLD,huntingforhits
+Houston Texans,58,SOLD,rob_goose
+Carolina Panthers,37,SOLD,cgoodwin65
+Tampa Bay Buccaneers,25,SOLD,huntingforhits
+Seattle Seahawks,30,SOLD,andersrb87
+Washington Commanders,37,SOLD,andersrb87
+New Orleans Saints,34,SOLD,wisdomrips
+Kansas City Chiefs,40,SOLD,wisdomrips
+#37,1,SOLD,huntingforhits
+#38,8,SOLD,andersrb87
+#39,6,SOLD,andersrb87
+Miami Dolphins,3,SOLD,lawthe
+Tennessee Titans,2,SOLD,wisdomrips
+Indianapolis Colts,3,SOLD,lawthe
+Arizona Cardinals,2,SOLD,smalltowngifts

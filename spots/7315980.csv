@@ -1,33 +1,13 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+San Francisco 49ers,20,SOLD,morganj0508
+Tampa Bay Buccaneers,16,SOLD,cojo_collects
+New Orleans Saints,15,SOLD,cojo_collects
+Kansas City Chiefs,17,SOLD,morganj0508
+Carolina Panthers,11,SOLD,cojo_collects
+Las Vegas Raiders,21,SOLD,cardzfodayz
+New York Jets,17,SOLD,morganj0508
+Washington Commanders,15,SOLD,cojo_collects
+Dallas Cowboys,16,SOLD,tmccann0722
+Baltimore Ravens,18,SOLD,uncleleonard23
+Atlanta Falcons,16,SOLD,foolycollects
+#12,1,OPEN,

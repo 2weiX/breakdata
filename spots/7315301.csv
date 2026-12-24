@@ -1,34 +1,36 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Denver Broncos,310,SOLD,bizzybe
+Washington Commanders,340,SOLD,acgenasis
+#3,381,SOLD,acgenasis
+Los Angeles Rams,386,SOLD,baseballcardkid28
+Kansas City Chiefs,316,SOLD,orangecat313
+Atlanta Falcons,340,SOLD,kerkyl
+Dallas Cowboys,340,SOLD,kerkyl
+Chicago Bears,360,SOLD,packheights
+Los Angeles Chargers,341,SOLD,packheights
+Cincinnati Bengals,378,SOLD,packheights
+Cleveland Browns,335,SOLD,packheights
+San Francisco 49ers,361,SOLD,packheights
+#15,255,SOLD,bizzybe
+#16,105,SOLD,bizzybe
+New York Giants,200,SOLD,bizzybe
+#18,140,SOLD,alex_w004
+Seattle Seahawks,165,SOLD,alex_w004
+New England Patriots,597,SOLD,packheights
+Pittsburgh Steelers,341,SOLD,masonriver
+Green Bay Packers,180,SOLD,millerbros
+Minnesota Vikings,194,SOLD,millerbros
+Buffalo Bills,181,SOLD,baseballcardkid28
+MISC,155,SOLD,alex_w004
+Philadelphia Eagles,130,SOLD,alex_w004
+Baltimore Ravens,115,SOLD,aldog714
+Detroit Lions,45,SOLD,big_sportscards
+Las Vegas Raiders,34,SOLD,wedge79
+Tampa Bay Buccaneers,16,SOLD,masonriver
+Tennessee Titans,18,SOLD,miaelite
+Houston Texans,17,SOLD,chicentral2
+Jacksonville Jaguars,1,SOLD,pjmiller33
+New Orleans Saints,5,SOLD,alex_w004
+Carolina Panthers,5,SOLD,westonlee
+"Arizona Cardinals, Indianapolis Colts",16,SOLD,westonlee
+"Miami Dolphins, New York Jets",15,SOLD,alex_w004

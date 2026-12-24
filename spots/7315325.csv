@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,341,SOLD,orangecat313
+New England Patriots,351,SOLD,baseballcardkid28
+Pittsburgh Steelers,341,SOLD,orangecat313
+Los Angeles Rams,331,SOLD,baseballcardkid28
+Green Bay Packers,351,SOLD,chasingmonsters
+Chicago Bears,351,SOLD,chasingmonsters
+#7,351,SOLD,baseballcardkid28
+Baltimore Ravens,321,SOLD,orangecat313
+New York Giants,351,SOLD,baseballcardkid28
+MISC,351,SOLD,nikolasdec
+#11,371,SOLD,baseballcardkid28
+#12,370,SOLD,douglastho23515
+#13,391,SOLD,baseballcardkid28
+Buffalo Bills,400,SOLD,douglastho23515
+Cincinnati Bengals,370,SOLD,najj917
+#16,375,SOLD,packheights
+Cleveland Browns,351,SOLD,packheights
+#18,371,SOLD,packheights
+Los Angeles Chargers,371,SOLD,packheights
+#20,341,SOLD,packheights
+Kansas City Chiefs,335,SOLD,packheights
+Minnesota Vikings,355,SOLD,packheights
+#23,391,SOLD,orangecat313
+Houston Texans,390,SOLD,orangecat313
+Dallas Cowboys,257,SOLD,nikolasdec
+San Francisco 49ers,190,SOLD,nikolasdec
+Philadelphia Eagles,195,SOLD,hubbabubba13
+Detroit Lions,190,SOLD,hubbabubba13
+Denver Broncos,205,SOLD,hubbabubba13
+Tampa Bay Buccaneers,102,SOLD,hubbabubba13
+Las Vegas Raiders,48,SOLD,pimpav8r
+Seattle Seahawks,30,SOLD,pimpav8r
+Jacksonville Jaguars,36,SOLD,pimpav8r
+Carolina Panthers,34,SOLD,pimpav8r
+Washington Commanders,32,SOLD,alex_w004
+Atlanta Falcons,26,SOLD,alex_w004
+"Arizona Cardinals, Tennessee Titans",32,SOLD,alex_w004
+"Miami Dolphins, New Orleans Saints",7,SOLD,alex_w004
+"Indianapolis Colts, New York Jets",21,SOLD,alex_w004

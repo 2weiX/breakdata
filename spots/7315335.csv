@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,461,SOLD,packheights
+#2,471,SOLD,packheights
+Minnesota Vikings,430,SOLD,packheights
+#4,421,SOLD,packheights
+Cleveland Browns,470,SOLD,packheights
+Los Angeles Rams,481,SOLD,packheights
+Pittsburgh Steelers,481,SOLD,packheights
+Los Angeles Chargers,491,SOLD,packheights
+San Francisco 49ers,451,SOLD,packheights
+Cincinnati Bengals,421,SOLD,orangecat313
+#11,398,SOLD,cromags
+Chicago Bears,431,SOLD,packheights
+Atlanta Falcons,385,SOLD,kandkdubai
+Kansas City Chiefs,385,SOLD,nikolasdec
+Philadelphia Eagles,385,SOLD,kandkdubai
+New York Giants,440,SOLD,kandkdubai
+Jacksonville Jaguars,280,SOLD,rcarlson1983
+Baltimore Ravens,324,SOLD,rcarlson1983
+Houston Texans,322,SOLD,rcarlson1983
+#20,450,SOLD,kandkdubai
+#21,370,SOLD,primepullsyakima
+New England Patriots,284,SOLD,rcarlson1983
+Dallas Cowboys,175,SOLD,cromags
+Buffalo Bills,235,SOLD,case_or_skunk
+MISC,208,SOLD,409collectibles
+Denver Broncos,190,SOLD,409collectibles
+Green Bay Packers,205,SOLD,christmasday1
+Detroit Lions,225,SOLD,showtime159
+Seattle Seahawks,225,SOLD,rcarlson1983
+Tampa Bay Buccaneers,131,SOLD,409collectibles
+Washington Commanders,175,SOLD,rcarlson1983
+#33,1,OPEN,
+Las Vegas Raiders,8,SOLD,coopdacoop209
+#35,1,OPEN,
+Carolina Panthers,19,SOLD,holcomb6
+"Indianapolis Colts, Tennessee Titans",17,SOLD,leetyler10jayse7
+"New Orleans Saints, New York Jets",28,SOLD,409collectibles
+"Arizona Cardinals, Miami Dolphins",29,SOLD,mikegon07930
