@@ -1,33 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,8,SOLD,senskerips
+Atlanta Falcons,23,SOLD,senskerips
+Baltimore Ravens,14,SOLD,saintnickb
+Buffalo Bills,14,SOLD,jasonscottmcfarland
+Chicago Bears,3,SOLD,senskerips
+Cincinnati Bengals,3,SOLD,senskerips
+Dallas Cowboys,31,SOLD,jasonscottmcfarland
+Denver Broncos,16,SOLD,senskerips
+Detroit Lions,32,SOLD,jasonscottmcfarland
+Houston Texans,27,SOLD,senskerips
+Indianapolis Colts,34,SOLD,jasonscottmcfarland
+Jacksonville Jaguars,18,SOLD,jasonscottmcfarland
+Kansas City Chiefs,14,SOLD,senskerips
+Las Vegas Raiders,34,SOLD,jasonscottmcfarland
+Los Angeles Chargers,14,SOLD,senskerips
+Los Angeles Rams,3,SOLD,senskerips
+Minnesota Vikings,10,SOLD,senskerips
+New England Patriots,13,SOLD,jasonscottmcfarland
+New Orleans Saints,28,SOLD,senskerips
+New York Giants,27,SOLD,seansmooth1987
+San Francisco 49ers,24,SOLD,seansmooth1987
+Seattle Seahawks,5,SOLD,senskerips
+Tennessee Titans,17,SOLD,senskerips
+Washington Commanders,3,SOLD,senskerips
+"Cleveland Browns, Green Bay Packers",15,SOLD,senskerips
+"Carolina Panthers, Tampa Bay Buccaneers",7,SOLD,senskerips
