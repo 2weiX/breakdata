@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,282,SOLD,aj2388
+#2,310,SOLD,aj2388
+#3,300,SOLD,islesfan999_fullhouse
+#4,315,SOLD,islesfan999_fullhouse
+#5,280,SOLD,aj2388
+#6,290,SOLD,jsbrown7
+#7,300,SOLD,jsbrown7
+#8,286,SOLD,sambbb
+#9,291,SOLD,sambbb
+#10,290,SOLD,jkirish1
+#11,330,SOLD,jkirish1
+#12,330,SOLD,jkirish1
+#13,290,SOLD,lutherburden
+#14,330,SOLD,jkirish1
+#15,304,SOLD,lutherburden
+#16,330,SOLD,lutherburden
+#17,325,SOLD,jkirish1
+#18,350,SOLD,jkirish1
+#19,335,SOLD,jsbrown7
+#20,315,SOLD,lutherburden
+#21,320,SOLD,aj2388
+#22,260,SOLD,islesfan999_fullhouse
+#23,205,SOLD,lutherburden
+#24,115,SOLD,lutherburden
+#25,195,SOLD,psully0513
+#26,220,SOLD,psully0513
+#27,185,SOLD,chrispeaker89
+#28,210,SOLD,chrispeaker89
+#29,167,SOLD,maahc11
+#30,232,SOLD,darkace
+#31,200,SOLD,chrispeaker89
+#32,215,SOLD,el_mon
+#33,225,SOLD,chrispeaker89
+#34,260,SOLD,el_mon
+#35,210,SOLD,el_mon
+#36,72,SOLD,chrispeaker89
+#37,100,SOLD,chrispeaker89
+#38,74,SOLD,rhegley09
+#39,51,SOLD,chrispeaker89
+#40,51,SOLD,rhegley09

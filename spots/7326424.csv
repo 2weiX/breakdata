@@ -1,17 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,9,SOLD,dtruitt
-Chicago Bears,6,SOLD,crawel
-Cincinnati Bengals,5,SOLD,gtrdaddy
-Cleveland Browns,4,SOLD,msykm
-Denver Broncos,6,SOLD,gtrdaddy
-Green Bay Packers,6,SOLD,thruthepacks
-Indianapolis Colts,4,SOLD,koczak
 Jacksonville Jaguars,4,SOLD,ryejay
-Kansas City Chiefs,7,SOLD,bnd_cards
-Las Vegas Raiders,7,SOLD,crawel
-Los Angeles Rams,4,SOLD,thruthepacks
-Minnesota Vikings,6,SOLD,ryejay
 Pittsburgh Steelers,4,SOLD,ryejay
+Indianapolis Colts,4,SOLD,koczak
+Los Angeles Rams,4,SOLD,thruthepacks
+Cleveland Browns,4,SOLD,msykm
+Green Bay Packers,6,SOLD,thruthepacks
+Denver Broncos,6,SOLD,gtrdaddy
+Cincinnati Bengals,5,SOLD,gtrdaddy
 San Francisco 49ers,6,SOLD,ross_stechschulte
+Minnesota Vikings,6,SOLD,ryejay
+Las Vegas Raiders,7,SOLD,crawel
+Kansas City Chiefs,7,SOLD,bnd_cards
+Chicago Bears,6,SOLD,crawel
 Seattle Seahawks,9,SOLD,dtruitt
-#16,1,OPEN,
+Arizona Cardinals,9,SOLD,dtruitt
+New Orleans Saints,8,SOLD,pipe_layer
+New England Patriots,7,SOLD,thestufstore
+Baltimore Ravens,8,SOLD,busdriver18
+Tampa Bay Buccaneers,8,SOLD,busdriver18
+Detroit Lions,8,SOLD,pipe_layer
+Los Angeles Chargers,8,SOLD,alvinsportscards
+"New York Jets, Tennessee Titans",21,SOLD,alvinsportscards
+Philadelphia Eagles,7,SOLD,brucebonger
+Buffalo Bills,8,SOLD,brucebonger
+Miami Dolphins,8,SOLD,brucebonger
+Carolina Panthers,8,SOLD,brucebonger
+New York Giants,9,SOLD,crawel
+Dallas Cowboys,8,SOLD,brucebonger
+Atlanta Falcons,5,SOLD,codered1111
+Washington Commanders,6,SOLD,codered1111
+Houston Texans,4,SOLD,codered1111

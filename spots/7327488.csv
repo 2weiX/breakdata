@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Baltimore Ravens,8,SOLD,rockcityrippers
+Denver Broncos,7,SOLD,merchgrouppros
+Chicago Bears,7,SOLD,merchgrouppros
+Tampa Bay Buccaneers,9,SOLD,rockcityrippers
+Buffalo Bills,9,SOLD,merchgrouppros
+Jacksonville Jaguars,10,SOLD,cardnurse78
+Minnesota Vikings,8,SOLD,merchgrouppros
+New York Jets,10,SOLD,1justme
+Arizona Cardinals,12,SOLD,1justme
+Dallas Cowboys,1,SOLD,cardnurse78
+Carolina Panthers,7,SOLD,cardnurse78
+Las Vegas Raiders,1,SOLD,cardnurse78
+Tennessee Titans,7,SOLD,cardnurse78
+Atlanta Falcons,8,SOLD,jongill0603
+New England Patriots,8,SOLD,jongill0603
+Los Angeles Rams,8,SOLD,rockcityrippers
+Kansas City Chiefs,8,SOLD,rockcityrippers
+Cincinnati Bengals,6,SOLD,cardnurse78
+Miami Dolphins,6,SOLD,merchgrouppros
+Cleveland Browns,5,SOLD,cardnurse78
+Philadelphia Eagles,5,SOLD,cardnurse78
+Pittsburgh Steelers,5,SOLD,cardnurse78
+New York Giants,6,SOLD,merchgrouppros
+San Francisco 49ers,1,SOLD,cardnurse78
+Seattle Seahawks,5,SOLD,cardnurse78
+New Orleans Saints,4,SOLD,cardnurse78
+Washington Commanders,4,SOLD,cardnurse78
+Indianapolis Colts,1,SOLD,cardnurse78
+Los Angeles Chargers,4,SOLD,cardnurse78
+Detroit Lions,4,SOLD,jongill0603
+Green Bay Packers,3,SOLD,cardnurse78
+#32,1,OPEN,

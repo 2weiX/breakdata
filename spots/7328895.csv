@@ -1,0 +1,33 @@
+spot,price,state,buyer
+#1,35,SOLD,sgray93
+Atlanta Falcons,37,SOLD,treecare
+Cleveland Browns,41,SOLD,sgray93
+#4,44,SOLD,seado23
+Minnesota Vikings,46,SOLD,seado23
+Dallas Cowboys,45,SOLD,papo24
+Cincinnati Bengals,47,SOLD,sgray93
+New England Patriots,47,SOLD,sgray93
+San Francisco 49ers,46,SOLD,mkeni
+Washington Commanders,46,SOLD,papo24
+Arizona Cardinals,46,SOLD,papo24
+Jacksonville Jaguars,46,SOLD,mkeni
+Las Vegas Raiders,46,SOLD,chris5175
+Kansas City Chiefs,43,SOLD,papo24
+#15,45,SOLD,papo24
+New York Jets,44,SOLD,papo24
+New Orleans Saints,43,SOLD,papo24
+Philadelphia Eagles,43,SOLD,papo24
+Denver Broncos,41,SOLD,papo24
+"Carolina Panthers, Chicago Bears",160,SOLD,scalliwagcards
+"Buffalo Bills, New York Giants",120,SOLD,whoacamjones
+"Tampa Bay Buccaneers, Tennessee Titans",91,SOLD,chris5175
+Los Angeles Chargers,36,SOLD,whoacamjones
+Los Angeles Rams,38,SOLD,whoacamjones
+Baltimore Ravens,32,SOLD,ralstino
+Indianapolis Colts,33,SOLD,mickstumbleinn
+Detroit Lions,39,SOLD,scalliwagcards
+Seattle Seahawks,39,SOLD,chris5175
+Miami Dolphins,34,SOLD,nathansplacee
+Pittsburgh Steelers,1,SOLD,chris5175
+Houston Texans,26,SOLD,whoacamjones
+Green Bay Packers,26,SOLD,nathansplacee

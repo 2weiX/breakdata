@@ -1,0 +1,42 @@
+spot,price,state,buyer
+#1,7,SOLD,michaelsweet69
+#2,9,SOLD,paul02999
+SELECT BLASTER,9,SOLD,hoskybronco
+SELECT BLASTER,9,SOLD,michaelsweet69
+New York Giants,9,SOLD,dmvdreamers
+#6,11,SOLD,meyers41
+New York Jets,10,SOLD,paul02999
+Tennessee Titans,10,SOLD,meyers41
+Green Bay Packers,9,SOLD,paul02999
+New Orleans Saints,10,SOLD,michaelsweet69
+Buffalo Bills,8,SOLD,paul02999
+Los Angeles Chargers,14,SOLD,meyers41
+#13,9,SOLD,michaelsweet69
+Cincinnati Bengals,6,SOLD,paul02999
+#15,9,SOLD,aavart
+#16,20,SOLD,jdblack2121
+Arizona Cardinals,15,SOLD,brianben27145
+Denver Broncos,15,SOLD,jdblack2121
+Indianapolis Colts,15,SOLD,aavart
+Atlanta Falcons,13,SOLD,jdblack2121
+Chicago Bears,13,SOLD,jdblack2121
+Jacksonville Jaguars,11,SOLD,jdblack2121
+Baltimore Ravens,13,SOLD,brianben27145
+Las Vegas Raiders,17,SOLD,jdblack2121
+Tampa Bay Buccaneers,13,SOLD,michaelsweet69
+Detroit Lions,13,SOLD,jdblack2121
+SELECT BLASTER,14,SOLD,jimjoe92
+Seattle Seahawks,14,SOLD,jimjoe92
+Carolina Panthers,14,SOLD,jdblack2121
+Miami Dolphins,13,SOLD,jdblack2121
+Philadelphia Eagles,12,SOLD,meyers41
+Minnesota Vikings,14,SOLD,jdblack2121
+San Francisco 49ers,14,SOLD,jdblack2121
+Cleveland Browns,12,SOLD,meyers41
+SELECT BLASTER,11,SOLD,paul02999
+Los Angeles Rams,9,SOLD,michaelsweet69
+Dallas Cowboys,9,SOLD,billyb27
+New England Patriots,11,SOLD,evanderson1
+Pittsburgh Steelers,1,SOLD,paul02999
+Houston Texans,5,SOLD,jdblack2121
+Washington Commanders,3,SOLD,jdblack2121
