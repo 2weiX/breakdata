@@ -35,7 +35,6 @@ Omar Cooper Jr.,39,OPEN,
 Tetairoa McMillan,39,OPEN,
 Bijan Robinson,29,OPEN,
 Bryce Young,29,OPEN,
-Colston Loveland,20,SOLD,samoaho
 De'Von Achane,29,OPEN,
 Derrick Henry,29,OPEN,
 Germie Bernard,29,OPEN,
@@ -98,7 +97,6 @@ Jared Verse,5,OPEN,
 Jerry Jeudy,5,OPEN,
 Joe Royer,5,OPEN,
 Ozzie Newsome,5,OPEN,
-Shedeur Sanders,4,SOLD,wirndine
 Spencer Fano,5,OPEN,
 Bucky Irving,5,OPEN,
 Jalen McMillan,5,OPEN,
@@ -117,6 +115,7 @@ Brian Robinson Jr.,5,OPEN,
 De'Zhaun Stribling,5,SOLD,cooperdelewis
 Deebo Samuel Sr.,5,OPEN,
 George Kittle,5,OPEN,
+#131,3.5,SOLD,billiumz
 Mike Evans,5,OPEN,
 Ricky Pearsall,5,OPEN,
 Romello Height,5,OPEN,
@@ -138,7 +137,9 @@ Trent McDuffie,5,OPEN,
 A.J. Brown,5,OPEN,
 Behren Morton,5,OPEN,
 Brandon Aubrey,5,OPEN,
+#155,3.5,SOLD,billiumz
 Caleb Lomu,5,OPEN,
+#157,5,SOLD,thecaptmorgan
 Chris Bell,5,OPEN,
 Chris Johnson,5,OPEN,
 Christian Gonzalez,5,OPEN,
@@ -245,7 +246,6 @@ Jakobi Meyers,3,OPEN,
 Jalen Coker,3,OPEN,
 Jayden Reed,3,OPEN,
 Jermod McCoy,3,OPEN,
-Josh Cameron,3,SOLD,hopbrent
 Josh Jacobs,3,OPEN,
 Kool-Aid McKinstry,3,OPEN,
 Kyle Pitts Sr.,3,OPEN,
@@ -308,6 +308,3 @@ Jonnu Smith,3,OPEN,
 Michael Pittman Jr.,3,OPEN,
 Patrick Queen,3,OPEN,
 T.J. Watt,3,OPEN,
-#131,3.5,SOLD,billiumz
-#155,3.5,SOLD,billiumz
-#157,5,SOLD,thecaptmorgan

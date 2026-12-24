@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Arizona Cardinals,25,OPEN,
 Atlanta Falcons,9,OPEN,
-Baltimore Ravens,15,OPEN,
+Baltimore Ravens,10,SOLD,krizzcards
 Buffalo Bills,21,OPEN,
 Carolina Panthers,9,SOLD,krizzcards
 Chicago Bears,21,OPEN,
@@ -26,8 +26,8 @@ New York Giants,18,OPEN,
 New York Jets,12,SOLD,krizzcards
 Philadelphia Eagles,18,OPEN,
 Pittsburgh Steelers,18,OPEN,
+San Francisco 49ers,18,SOLD,tusmarkus
 Seattle Seahawks,18,OPEN,
 Tampa Bay Buccaneers,15,OPEN,
 Tennessee Titans,21,OPEN,
 Washington Commanders,15,OPEN,
-San Francisco 49ers,18,SOLD,tusmarkus

@@ -1,33 +1,33 @@
 spot,price,state,buyer
 Arizona Cardinals,30,OPEN,
 Atlanta Falcons,10,OPEN,
-Baltimore Ravens,10,OPEN,
+Baltimore Ravens,8,SOLD,deerkiller1970
 Buffalo Bills,20,OPEN,
 Carolina Panthers,10,SOLD,shecov
-Chicago Bears,20,OPEN,
+Chicago Bears,16,SOLD,dj_raider
 Cincinnati Bengals,15,OPEN,
-Cleveland Browns,15,OPEN,
-Dallas Cowboys,10,OPEN,
-Denver Broncos,10,OPEN,
-Detroit Lions,10,OPEN,
+Cleveland Browns,12,SOLD,jimjones918
+Dallas Cowboys,10,SOLD,shecov
+Denver Broncos,10,SOLD,mattleg20015
+Detroit Lions,10,SOLD,mardel12
 Green Bay Packers,10,OPEN,
-Houston Texans,5,OPEN,
-Indianapolis Colts,5,OPEN,
-Jacksonville Jaguars,5,OPEN,
+Houston Texans,5,SOLD,deerkiller1970
+Indianapolis Colts,5,SOLD,j_sole
+Jacksonville Jaguars,5,SOLD,2bjamn
 Kansas City Chiefs,20,OPEN,
-Las Vegas Raiders,30,OPEN,
-Los Angeles Chargers,5,OPEN,
+Las Vegas Raiders,30,SOLD,mardel12
+Los Angeles Chargers,5,SOLD,deerkiller1970
 Los Angeles Rams,25,OPEN,
-Miami Dolphins,5,OPEN,
-Minnesota Vikings,10,OPEN,
-New England Patriots,20,OPEN,
-New Orleans Saints,15,OPEN,
+Miami Dolphins,5,SOLD,deerkiller1970
+Minnesota Vikings,7.5,SOLD,dj_raider
+New England Patriots,20,SOLD,shecov
+New Orleans Saints,12,SOLD,jimjones918
 New York Giants,20,OPEN,
-New York Jets,5,OPEN,
+New York Jets,5,SOLD,mardel12
 Philadelphia Eagles,10,OPEN,
-Pittsburgh Steelers,10,OPEN,
+Pittsburgh Steelers,10,SOLD,rltute
 San Francisco 49ers,20,OPEN,
 Seattle Seahawks,10,OPEN,
 Tampa Bay Buccaneers,10,SOLD,shecov
-Tennessee Titans,20,OPEN,
+Tennessee Titans,17,SOLD,rice87
 Washington Commanders,10,OPEN,
