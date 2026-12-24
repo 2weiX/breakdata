@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,30,SOLD,pack13
+Atlanta Falcons,28,SOLD,cnrcards215
+Baltimore Ravens,32,SOLD,chazosen
+Buffalo Bills,26,SOLD,dbaumer4
+Carolina Panthers,24,SOLD,tbonenyc
+Chicago Bears,26,SOLD,jrawleigh
+Cincinnati Bengals,28,SOLD,luketur04164
+Cleveland Browns,30,SOLD,wesleyr43
+Dallas Cowboys,27,SOLD,nickydirk
+Denver Broncos,26,SOLD,austin981
+Detroit Lions,27,SOLD,austin981
+Green Bay Packers,22,SOLD,austin981
+Houston Texans,27,SOLD,austin981
+Indianapolis Colts,27,SOLD,wesleyr43
+Jacksonville Jaguars,26,SOLD,senbri
+Kansas City Chiefs,25,SOLD,cnrcards215
+Las Vegas Raiders,27,SOLD,jrawleigh
+Los Angeles Chargers,24,SOLD,tbonenyc
+Los Angeles Rams,30,SOLD,imarealninjah
+Miami Dolphins,22,SOLD,austin981
+Minnesota Vikings,26,SOLD,jrawleigh
+New England Patriots,25,SOLD,austin981
+New Orleans Saints,42,SOLD,rbrown100
+New York Giants,40,SOLD,senbri
+New York Jets,26,SOLD,austin981
+Philadelphia Eagles,42,SOLD,senbri
+Pittsburgh Steelers,37,SOLD,nicholaslou88696
+San Francisco 49ers,38,SOLD,senbri
+Seattle Seahawks,30,SOLD,luketur04164
+Tampa Bay Buccaneers,40,SOLD,senbri
+Tennessee Titans,49,SOLD,rippen4you
+Washington Commanders,28,SOLD,jrawleigh
+#11,30,SOLD,thegoat809

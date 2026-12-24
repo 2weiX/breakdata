@@ -1,6 +1,6 @@
 spot,price,state,buyer
-Arizona Cardinals,219,OPEN,
-Atlanta Falcons,89,OPEN,
+Arizona Cardinals,200,SOLD,collectiballers
+Atlanta Falcons,87,SOLD,st__nick
 Baltimore Ravens,179,OPEN,
 Carolina Panthers,199,OPEN,
 Chicago Bears,389,OPEN,
@@ -10,14 +10,14 @@ Dallas Cowboys,199,OPEN,
 Denver Broncos,239,OPEN,
 Detroit Lions,209,OPEN,
 Green Bay Packers,149,OPEN,
-Houston Texans,99,OPEN,
-Indianapolis Colts,109,OPEN,
-Jacksonville Jaguars,119,OPEN,
+Houston Texans,76,SOLD,winterlands1978
+Indianapolis Colts,45,SOLD,inreverseterry
+Jacksonville Jaguars,47,SOLD,winterlands1978
 Los Angeles Chargers,99,SOLD,vortexsportscards
 Los Angeles Rams,279,OPEN,
 Miami Dolphins,169,OPEN,
 Minnesota Vikings,149,OPEN,
-New Orleans Saints,179,OPEN,
+New Orleans Saints,72,SOLD,razzo
 New York Giants,279,OPEN,
 New York Jets,209,OPEN,
 Philadelphia Eagles,189,SOLD,vortexsportscards

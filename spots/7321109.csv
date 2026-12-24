@@ -2,7 +2,6 @@ spot,price,state,buyer
 Kansas City Chiefs,17,SOLD,snake8707
 New England Patriots,20,SOLD,francislum53510
 Las Vegas Raiders,15,SOLD,rbrown100
-#4,19,SOLD,stuartler
 Cleveland Browns,27,SOLD,stuartler
 Philadelphia Eagles,27,SOLD,stuartler
 Houston Texans,23,SOLD,stuartler
@@ -27,4 +26,9 @@ New Orleans Saints,26,SOLD,rbrown100
 Los Angeles Chargers,21,SOLD,arvcardpro
 Jacksonville Jaguars,11,SOLD,maj3sty17
 Chicago Bears,22,SOLD,spart63
-#29,1,OPEN,
+TRADE,19,SOLD,stuartler
+Green Bay Packers,15,SOLD,wcmax
+Baltimore Ravens,10,SOLD,wcmax
+Minnesota Vikings,9,SOLD,mason31
+Indianapolis Colts,6,SOLD,theamishbreaker
+Miami Dolphins,4,SOLD,elitebreakcards

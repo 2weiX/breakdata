@@ -2,7 +2,6 @@ spot,price,state,buyer
 Fernando Mendoza,299,OPEN,
 Ty Simpson,175,OPEN,
 Jeremiyah Love,125,OPEN,
-Caleb Williams,100,SOLD,thetherington
 Carnell Tate,109,OPEN,
 Drake Maye,109,OPEN,
 Jaxson Dart,109,OPEN,
@@ -12,11 +11,8 @@ Cam Ward,89,OPEN,
 Carson Beck,89,OPEN,
 Drew Allar,89,OPEN,
 Jayden Daniels,89,OPEN,
-Patrick Mahomes II,89,SOLD,pacwarz
 Sonny Styles,79,OPEN,
-Tom Brady,53,SOLD,thecandyman007
 Ashton Jeanty,65,OPEN,
-Brock Purdy,65,SOLD,pacwarz
 Garrett Nussmeier,65,OPEN,
 Joe Burrow,65,OPEN,
 Jordyn Tyson,65,OPEN,
@@ -25,9 +21,7 @@ KC Concepcion,65,OPEN,
 Makai Lemon,65,OPEN,
 Trevor Lawrence,65,OPEN,
 Cade Klubnik,55,OPEN,
-Caleb Downs,38.5,SOLD,thecandyman007
 Ja'Marr Chase,55,OPEN,
-Jahmyr Gibbs,40,SOLD,barry4484
 Jalen Hurts,55,OPEN,
 Justin Herbert,55,OPEN,
 Amon-Ra St. Brown,39,OPEN,
@@ -79,7 +73,6 @@ Barry Sanders,19,OPEN,
 Chris Brazzell II,19,OPEN,
 CJ Stroud,19,OPEN,
 Cole Payton,19,OPEN,
-Jerry Rice,13.5,SOLD,thecandyman007
 Joe Montana,19,OPEN,
 Jonah Coleman,19,SOLD,ghostcollectz
 Malachi Fields,19,OPEN,
@@ -123,10 +116,8 @@ Woody Marks,5,OPEN,
 Brian Robinson Jr.,5,OPEN,
 De'Zhaun Stribling,5,SOLD,cooperdelewis
 Deebo Samuel Sr.,5,OPEN,
-Fred Warner,3.5,SOLD,p1ay4keepzz
 George Kittle,5,OPEN,
 Mike Evans,5,OPEN,
-Nick Bosa,3.5,SOLD,p1ay4keepzz
 Ricky Pearsall,5,OPEN,
 Romello Height,5,OPEN,
 Akheem Mesidor,5,OPEN,
@@ -136,7 +127,6 @@ Brenen Thompson,5,OPEN,
 CJ Daniels,5,OPEN,
 Davante Adams,5,OPEN,
 Khalil Mack,5,OPEN,
-Kyren Williams,5,SOLD,glea44
 Ladd McConkey,5,OPEN,
 Marshall Faulk,5,OPEN,
 Max Klare,5,OPEN,
@@ -149,7 +139,6 @@ A.J. Brown,5,OPEN,
 Behren Morton,5,OPEN,
 Brandon Aubrey,5,OPEN,
 Caleb Lomu,5,OPEN,
-CeeDee Lamb,5,SOLD,thecaptmorgan
 Chris Bell,5,OPEN,
 Chris Johnson,5,OPEN,
 Christian Gonzalez,5,OPEN,
@@ -168,7 +157,6 @@ Luke Schoonmaker,5,OPEN,
 Malachi Lawrence,5,OPEN,
 Malik Washington,5,OPEN,
 Malik Willis,5,OPEN,
-Michael Irvin,3.5,SOLD,thecandyman007
 Mike Vrabel,5,OPEN,
 Ollie Gordon II,5,OPEN,
 Quinn Ewers,5,OPEN,
@@ -225,10 +213,8 @@ Alec Pierce,4,OPEN,
 CJ Allen,4,OPEN,
 Daniel Jones,4,OPEN,
 Deion Burks,4,OPEN,
-Derrick Moore,4,SOLD,ldshockii
 Isaac TeSlaa,4,OPEN,
 Isiah Pacheco,4,OPEN,
-Jameson Williams,4,SOLD,barry4484
 Josh Downs,4,OPEN,
 Keith Abney II,4,OPEN,
 Kendrick Law,4,OPEN,
@@ -270,7 +256,6 @@ Parker Washington,7,OPEN,
 Ricky Williams,3,OPEN,
 Rico Dowdle,3,OPEN,
 Steve Smith,3,OPEN,
-Tim Brown,3,SOLD,glea44
 Travis Etienne Jr.,3,OPEN,
 Travon Walker,3,OPEN,
 Tre Harris III,3,OPEN,
@@ -296,7 +281,6 @@ Chad Johnson,3,OPEN,
 Chase Brown,3,OPEN,
 Chris Jones,3,OPEN,
 Colbie Young,3,OPEN,
-Courtland Sutton,3,SOLD,ttea38753
 Cyrus Allen,3,OPEN,
 Dexter Lawrence,3,OPEN,
 Evan McPherson,3,OPEN,
@@ -304,16 +288,13 @@ George Karlaftis,3,OPEN,
 Jamaal Charles,3,OPEN,
 Jamal Haynes,3,OPEN,
 Jaylen Waddle,3,SOLD,ghostcollectz
-John Elway,3,SOLD,ttea38753
 Marvin Mims Jr.,3,OPEN,
 Pat Bryant,3,OPEN,
-Pat Surtain II,3,SOLD,ttea38753
 Peter Woods,3,OPEN,
 Peyton Manning,10,OPEN,
 R Mason Thomas,3,OPEN,
 Talanoa Hufanga,3,OPEN,
 Tee Higgins,3,OPEN,
-Terrell Davis,3,SOLD,ttea38753
 Travis Kelce,3,OPEN,
 Troy Franklin,3,OPEN,
 Xavier Worthy,3,OPEN,
@@ -329,3 +310,4 @@ Patrick Queen,3,OPEN,
 T.J. Watt,3,OPEN,
 #131,3.5,SOLD,billiumz
 #155,3.5,SOLD,billiumz
+#157,5,SOLD,thecaptmorgan
