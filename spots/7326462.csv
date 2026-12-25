@@ -1,72 +1,54 @@
 spot,price,state,buyer
-Alabama Crimson Tide,,OPEN,
-Arizona Cardinals,,OPEN,
-Arkansas Razorbacks,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-BYU Cougars,,OPEN,
-Cal Golden Bears,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Clemson Tigers,,OPEN,
-Cleveland browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Duke Blue Devils,,OPEN,
-Florida Gators,,OPEN,
-Florida State Seminoles,,OPEN,
-Georgia tech yellowjackets,,OPEN,
-Georgia Bulldogs,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Cougars,,OPEN,
-High school -Jayden Wade,,OPEN,
-Houston Texans,,OPEN,
-Indiana Hoosiers,,OPEN,
-Illinois Illini,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Los Angeles Raiders,,OPEN,
-Los Angeles Rams + St louis Rams,,OPEN,
-LSU Tigers,,OPEN,
-Miami Dolphins,,OPEN,
-Miami Hurricanes,,OPEN,
-Michigan State Spartans,,OPEN,
-Michigan Wolverines,,OPEN,
-Minnesota Golden Gophers,,OPEN,
-Minnesota Vikings,,OPEN,
-Missouri Tigers,,OPEN,
-Nebraska Cornhuskers,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Notre Dame Fighting Irish,,OPEN,
-Ohio State Buckeyes,,OPEN,
-Oklahoma Sooners,,OPEN,
-Oklahoma State Cowboys,,OPEN,
-Ole Miss Rebels,,OPEN,
-Oregon Ducks,,OPEN,
-Penn State Nittany Lions,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pitt Panthers,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Diego Chargers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-SMU Mustangs,,OPEN,
-South Carolina Gamecocks,,OPEN,
-Stanford Cardinal,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennesse Vols,,OPEN,
-Tennessee Titans,,OPEN,
-Texas A&M Aggies,,OPEN,
-Texas Longhorns,,OPEN,
-Texas Tech Red Raiders,,OPEN,
-UNC Tarheels,,OPEN,
-USC Trojans,,OPEN,
-Wasington Huskies,,OPEN,
-Washington Redskins,,OPEN,
+Missouri Tigers,18,SOLD,unique_sports
+Cincinnati Bengals,20,SOLD,primtyme_sports_cards
+SMU Mustangs,17,SOLD,bromosbreaks
+New York Giants,16,SOLD,rem1974
+Washington Redskins,1,SOLD,troutbum74
+Houston Cougars,17,SOLD,primtyme_sports_cards
+Tennessee Titans,11,SOLD,freshcoastcards1
+Los Angeles Raiders,18,SOLD,primtyme_sports_cards
+Penn State Nittany Lions,22,SOLD,kmac638
+New Orleans Saints,16,SOLD,kmac638
+Baltimore Ravens,21,SOLD,kmac638
+Texas Longhorns,22,SOLD,jcscards07
+Cleveland browns,22,SOLD,kmac638
+UNC Tarheels,21,SOLD,jcscards07
+South Carolina Gamecocks,22,SOLD,sssmokincards
+Clemson Tigers,26,SOLD,brianmil87369
+Alabama Crimson Tide,21,SOLD,sssmokincards
+Stanford Cardinal,23,SOLD,brianmil87369
+Minnesota Golden Gophers,26,SOLD,jcasella16
+Georgia tech yellowjackets,34,SOLD,jcasella16
+Kansas City Chiefs,46,SOLD,bcostanza67
+Buffalo Bills,24,SOLD,jcasella16
+Illinois Illini,31,SOLD,jcasella16
+Chicago Bears,35,SOLD,mr_incedibles420
+Houston Texans,17,SOLD,jcscards07
+Texas Tech Red Raiders,19,SOLD,jcscards07
+Dallas Cowboys,19,SOLD,manjagger
+Pittsburgh Steelers,25,SOLD,slabvision
+Miami Dolphins,14,SOLD,donaldbowden333
+Indiana Hoosiers,16,SOLD,markalanmanny21
+San Diego Chargers,18,SOLD,donaldbowden333
+LSU Tigers,27,SOLD,markalanmanny21
+Cal Golden Bears,20,SOLD,jcasella16
+Georgia Bulldogs,19,SOLD,jcasella16
+Michigan State Spartans,28,SOLD,markalanmanny21
+Detroit Lions,19,SOLD,brianmil87369
+Green Bay Packers,20,SOLD,slabvision
+Jacksonville Jaguars,31,SOLD,jbc170
+Florida State Seminoles,20,SOLD,markalanmanny21
+Ohio State Buckeyes,30,SOLD,markalanmanny21
+Miami Hurricanes,25,SOLD,freshcoastcards1
+New York Jets,21,SOLD,ryantheshrimp
+Arizona Cardinals,28,SOLD,waxgems2023
+#44,32,SOLD,chasmar43430
+San Francisco 49ers,25,SOLD,ryantheshrimp
+Notre Dame Fighting Irish,26,SOLD,waxgems2023
+Philadelphia Eagles,34,SOLD,bcostanza67
+Carolina Panthers,28,SOLD,markafterdark
+Los Angeles Rams + St louis Rams,35,SOLD,markafterdark
+Oklahoma Sooners,27,SOLD,epic3slabz91
+High school -Jayden Wade,28,SOLD,mikesbreaksfb
+Pitt Panthers,21,SOLD,msilvia89
+Oklahoma State Cowboys,34,SOLD,msilvia89

@@ -1,33 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+New England Patriots,25,SOLD,winkleman_dinkles
+Los Angeles Chargers,24,SOLD,marlon04
+Buffalo Bills,33,SOLD,tylersam90770
+Tradeback,25,SOLD,whitebread1600
+Green Bay Packers,22,SOLD,winkleman_dinkles
+Seattle Seahawks,26,SOLD,marlon04
+"Denver Broncos, San Francisco 49ers",47,SOLD,winkleman_dinkles
+Jacksonville Jaguars,25,SOLD,whitebread1600
+Cincinnati Bengals,24,SOLD,winkleman_dinkles
+Atlanta Falcons,30,SOLD,tylersam90770
+Dallas Cowboys,24,SOLD,marlon04
+Pittsburgh Steelers,33,SOLD,marlon04
+Tampa Bay Buccaneers,26,SOLD,whitebread1600
+Kansas City Chiefs,24,SOLD,chuckapp
+Arizona Cardinals,23,SOLD,jason824
+Las Vegas Raiders,27,SOLD,jason824
+New Orleans Saints,22,SOLD,whitebread1600
+Detroit Lions,19,SOLD,chuckapp
+Tradeback,19,SOLD,whitebread1600
+Minnesota Vikings,15,SOLD,chuckapp
+Houston Texans,26,SOLD,tonyhen
+Cleveland Browns,26,SOLD,whitebread1600
+Chicago Bears,19,SOLD,tonyhen
+Philadelphia Eagles,18,SOLD,whitebread1600
+New York Jets,17,SOLD,chuckapp
+Miami Dolphins,19,SOLD,mircar88293
+Tennessee Titans,19,SOLD,winkleman_dinkles
+New York Giants,25,SOLD,winkleman_dinkles
+Los Angeles Rams,22,SOLD,winkleman_dinkles
+Indianapolis Colts,16,SOLD,chuckapp
+Baltimore Ravens,16,SOLD,chuckapp
+Washington Commanders,13,SOLD,gamehog1
+#33,19,SOLD,downtownmans
+Carolina Panthers,9,SOLD,gamehog1

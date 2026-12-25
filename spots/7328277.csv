@@ -1,24 +1,24 @@
 spot,price,state,buyer
 "ARI — Trey Benson, Casey Kreiter, Jacoby Brissett, Tyler Allgeier",10,OPEN,
 ARI — Trey McBride,19,OPEN,
-ARI — Marvin Harrison Jr.,10,OPEN,
-ARI — Michael Wilson,9,OPEN,
-ARI — Carson Beck RC,49,OPEN,
+ARI — Marvin Harrison Jr.,1,SOLD,postage_stamp_malone
+ARI — Michael Wilson,4,SOLD,postage_stamp_malone
+ARI — Carson Beck RC,36,SOLD,patedog68
 ARI — Jeremiyah Love RC,99,OPEN,
 ARI — Reggie Virgil RC,25,OPEN,
 ATL — Drake London,15,OPEN,
 ATL — Bijan Robinson,39,OPEN,
-"ATL — Kyle Pitts Sr., Tua Tagovailoa, A.J. Terrell Jr.",10,OPEN,
-ATL — Michael Penix Jr.,10,OPEN,
-ATL — Avieon Terrell RC,8,OPEN,
-ATL — Zachariah Branch RC,25,OPEN,
-ATL — Harold Perkins Jr. RC,5,OPEN,
+"ATL — Kyle Pitts Sr., Tua Tagovailoa, A.J. Terrell Jr.",1,SOLD,postage_stamp_malone
+ATL — Michael Penix Jr.,1,SOLD,postage_stamp_malone
+ATL — Avieon Terrell RC,1,SOLD,mc_ripss
+ATL — Zachariah Branch RC,16,SOLD,mc_ripss
+ATL — Harold Perkins Jr. RC,1,SOLD,dustemall41
 BAL — Derrick Henry,29,OPEN,
-BAL — Lamar Jackson,45,OPEN,
+BAL — Lamar Jackson,32,SOLD,mpressme
 BAL — Zay Flowers,19,OPEN,
-BAL — Kyle Hamilton,9,OPEN,
+BAL — Kyle Hamilton,1,SOLD,postage_stamp_malone
 "BAL — Trey Hendrickson, Adam Randall RC",14,OPEN,
-BAL — Rashod Bateman,9,OPEN,
+BAL — Rashod Bateman,1,SOLD,postage_stamp_malone
 BAL — Elijah Sarratt RC,16,OPEN,
 BAL — Ja'Kobi Lane RC,16,OPEN,
 BAL — Ray Lewis,20,OPEN,
@@ -26,40 +26,40 @@ BUF — Josh Allen,199,OPEN,
 BUF — James Cook,28,OPEN,
 BUF — Khalil Shakir,15,OPEN,
 "BUF — DJ Moore, Keon Coleman, Dalton Kincaid, T.J. Parker RC, O'Cyrus Torrence, Ray Davis",29,OPEN,
-BUF — Dawson Knox,10,OPEN,
-BUF — Davison Igbinosun RC,9,OPEN,
+BUF — Dawson Knox,1,SOLD,postage_stamp_malone
+BUF — Davison Igbinosun RC,1,SOLD,buzzy41
 BUF — Skyler Bell RC,29,OPEN,
-BUF — Andre Reed,5,OPEN,
+BUF — Andre Reed,1,SOLD,postage_stamp_malone
 CAR — Bryce Young,39,OPEN,
 CAR — Tetairoa McMillan,39,OPEN,
 CAR — Chuba Hubbard,15,OPEN,
 CAR — Xavier Legette,4,OPEN,
 "CAR — Jalen Coker, Ja'Tavion Sanders",13,OPEN,
 CAR — Chris Brazzell II RC,22,OPEN,
-CAR — Rico Dowdle,5,OPEN,
-CAR — Muhsin Muhammad,5,OPEN,
-CAR — Steve Smith,5,OPEN,
-CHI — Luther Burden III,25,OPEN,
+CAR — Rico Dowdle,1,SOLD,postage_stamp_malone
+CAR — Muhsin Muhammad,1,SOLD,postage_stamp_malone
+CAR — Steve Smith,1,SOLD,postage_stamp_malone
+CHI — Luther Burden III,15,SOLD,madmac1981
 CHI — Colston Loveland,29,OPEN,
 CHI — Caleb Williams,149,OPEN,
 CHI — Rome Odunze,25,OPEN,
-CHI — D'Andre Swift,9,OPEN,
+CHI — D'Andre Swift,2,SOLD,manzanita221
 CHI — Kyle Monangai,19,OPEN,
-CHI — Montez Sweat,5,OPEN,
-CHI — Miller Moss RC,5,OPEN,
+CHI — Montez Sweat,1,SOLD,dadscarddepo
+CHI — Miller Moss RC,1,SOLD,gonjoh76
 CHI — Dillon Thieneman RC,15,OPEN,
 CHI — Zavion Thomas RC,19,OPEN,
-CHI — Cole Kmet,5,OPEN,
+CHI — Cole Kmet,3,SOLD,jarettesmi
 CIN — Joe Burrow,125,OPEN,
 CIN — Ja'Marr Chase,69,OPEN,
 "CIN — Tee Higgins, Andrei Iosivas, Dexter Lawrence, Evan McPherson, Jamal Haynes RC",25,OPEN,
-CIN — Chase Brown,10,OPEN,
+CIN — Chase Brown,1,SOLD,postage_stamp_malone
 CIN — Cashius Howell RC,8,OPEN,
 CIN — Colbie Young RC,8,OPEN,
 CIN — Boomer Esiason,6,OPEN,
-CIN — Chad Johnson,6,OPEN,
+CIN — Chad Johnson,5.1,SOLD,postage_stamp_malone
 CLE — Quinshon Judkins,19,OPEN,
-CLE — Harold Fannin Jr.,5,OPEN,
+CLE — Harold Fannin Jr.,2,SOLD,jj45505
 CLE — Shedeur Sanders,35,OPEN,
 CLE — Isaiah Bond,10,OPEN,
 "CLE — Jared Verse, Deshaun Watson, Jerry Jeudy",10,OPEN,
@@ -72,16 +72,16 @@ CLE — Spencer Fano RC,8,OPEN,
 CLE — Taylen Green RC,19,OPEN,
 CLE — Dylan Sampson,5,OPEN,
 CLE — Ozzie Newsome,6,OPEN,
-DAL — Dak Prescott,35,OPEN,
-DAL — CeeDee Lamb,39,OPEN,
+DAL — Dak Prescott,19,SOLD,dadscarddepo
+DAL — CeeDee Lamb,25,SOLD,dadscarddepo
 DAL — George Pickens,19,OPEN,
-DAL — Javonte Williams,10,OPEN,
+DAL — Javonte Williams,7,SOLD,dustemall41
 "DAL — Brandon Aubrey, Quinnen Williams, Jake Ferguson, Danny White",19,OPEN,
-DAL — Caleb Downs RC,49,OPEN,
+DAL — Caleb Downs RC,39.2,SOLD,pewouchbangpow
 DAL — Malachi Lawrence RC,8,OPEN,
 DAL — Luke Schoonmaker,5,OPEN,
-DAL — Michael Irvin,4,OPEN,
-DAL — Dez Bryant,6,OPEN,
+DAL — Michael Irvin,3.2,SOLD,pewouchbangpow
+DAL — Dez Bryant,4.8,SOLD,pewouchbangpow
 DEN — RJ Harvey,10,OPEN,
 DEN — Bo Nix,79,OPEN,
 DEN — Jaylen Waddle,12,OPEN,
@@ -97,7 +97,7 @@ DEN — John Elway,8,OPEN,
 DEN — Terrell Davis,6,OPEN,
 DET — Amon-Ra St. Brown,39,OPEN,
 DET — Jared Goff,27,OPEN,
-DET — Jahmyr Gibbs,89,OPEN,
+DET — Jahmyr Gibbs,62.3,SOLD,manzanita221
 "DET — Isaac TeSlaa, Isiah Pacheco",15,OPEN,
 DET — Jameson Williams,9,OPEN,
 DET — Sam LaPorta,9,OPEN,
@@ -109,19 +109,19 @@ DET — Barry Sanders,25,OPEN,
 GB — Matthew Golden,29,OPEN,
 GB — Micah Parsons,14,OPEN,
 GB — Jordan Love,29,OPEN,
-GB — Josh Jacobs,5,OPEN,
+GB — Josh Jacobs,4,SOLD,tvermote
 "GB — Tucker Kraft, Christian Watson, Jayden Reed",19,OPEN,
-GB — Dani Dennis-Sutton RC,8,OPEN,
-GB — Brandon Cisse RC,8,OPEN,
+GB — Dani Dennis-Sutton RC,5.6,SOLD,tvermote
+GB — Brandon Cisse RC,5.6,SOLD,tvermote
 GB — Brett Favre,5,OPEN,
-HOU — Jayden Higgins,5,OPEN,
+HOU — Jayden Higgins,5,SOLD,snedds03
 HOU — CJ Stroud,39,OPEN,
 HOU — Nico Collins,15,OPEN,
 "HOU — David Montgomery, Will Anderson Jr., Kayshon Boutte",19,OPEN,
-HOU — Woody Marks,5,OPEN,
+HOU — Woody Marks,2,SOLD,svau
 HOU — Derek Stingley Jr.,5,OPEN,
 HOU — Kayden McDonald RC,8,OPEN,
-HOU — Tank Dell,5,OPEN,
+HOU — Tank Dell,1,SOLD,svau
 IND — Tyler Warren,29,OPEN,
 IND — Jonathan Taylor,39,OPEN,
 IND — Daniel Jones,5,OPEN,
@@ -169,7 +169,7 @@ LAC — Oronde Gadsden,7,OPEN,
 LAC — Akheem Mesidor RC,8,OPEN,
 LAC — Brenen Thompson RC,12,OPEN,
 LAC — Antonio Gates,6,OPEN,
-LAR — Matthew Stafford,19,OPEN,
+LAR — Matthew Stafford,19,SOLD,mpressme
 LAR — Myles Garrett,16,OPEN,
 LAR — Puka Nacua,49,OPEN,
 LAR — Davante Adams,13,OPEN,
@@ -224,10 +224,10 @@ NYG — Malik Nabers,25,OPEN,
 NYG — Theo Johnson,6,OPEN,
 NYG — Cam Skattebo,29,OPEN,
 NYG — Isaiah Likely,15,OPEN,
-NYG — Odell Beckham Jr.,6,OPEN,
+NYG — Odell Beckham Jr.,4.8,SOLD,postage_stamp_malone
 "NYG — Abdul Carter, Francis Mauigoa RC",15,OPEN,
 NYG — Arvell Reese RC,39,OPEN,
-NYG — Malachi Fields RC,19,OPEN,
+NYG — Malachi Fields RC,12,SOLD,mc_ripss
 NYG — Colton Hood RC,8,OPEN,
 NYG — Eli Manning,4,OPEN,
 NYG — Phil Simms,6,OPEN,
@@ -253,15 +253,15 @@ PHI — Mike Quick,6,OPEN,
 PIT — DK Metcalf,4,OPEN,
 PIT — Jaylen Warren,6,OPEN,
 "PIT — T.J. Watt, Michael Pittman Jr., Eli Heidenreich RC",19,OPEN,
-PIT — Aaron Rodgers,19,OPEN,
-PIT — Drew Allar RC,39,OPEN,
-PIT — Germie Bernard RC,29,OPEN,
+PIT — Aaron Rodgers,15.2,SOLD,jarettesmi
+PIT — Drew Allar RC,29,SOLD,britojovanny
+PIT — Germie Bernard RC,19,SOLD,postage_stamp_malone
 PIT — Kaden Wetjen RC,8,OPEN,
 PIT — Darnell Washington,4,OPEN,
 PIT — Jonnu Smith,6,OPEN,
 PIT — Patrick Queen,6,OPEN,
 PIT — Jack Sawyer,9,OPEN,
-PIT — Jack Ham,6,OPEN,
+PIT — Jack Ham,5.1,SOLD,postage_stamp_malone
 SF — Ricky Pearsall,10,OPEN,
 SF — George Kittle,19,OPEN,
 SF — Christian McCaffrey,31.2,SOLD,cardcamp
@@ -282,10 +282,10 @@ SEA — Rashid Shaheed,5,OPEN,
 "SEA — Zach Charbonnet, Nick Emmanwori",15,OPEN,
 SEA — Jadarian Price RC,29,OPEN,
 SEA — Bud Clark RC,5,OPEN,
-SEA — Brian Bosworth,5,OPEN,
+SEA — Brian Bosworth,4.25,SOLD,postage_stamp_malone
 TB — Bucky Irving,19,OPEN,
-TB — Emeka Egbuka,39,OPEN,
-TB — Baker Mayfield,19,OPEN,
+TB — Emeka Egbuka,27.3,SOLD,manzanita221
+TB — Baker Mayfield,19,SOLD,mpressme
 TB — Jalen McMillan,9,OPEN,
 TB — Tez Johnson,9,OPEN,
 TB — Ted Hurst RC,19,OPEN,
