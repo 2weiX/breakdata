@@ -1,34 +1,36 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,72,SOLD,flandizzle
+Atlanta Falcons,100,SOLD,buzzy_sports
+Baltimore Ravens,259,SOLD,drewgon14534
+Buffalo Bills,190,SOLD,flandizzle
+Carolina Panthers,39,SOLD,crazydad95
+Chicago Bears,251,SOLD,justin_tyme_cardz
+Cincinnati Bengals,184,SOLD,bnel555
+Cleveland Browns,200,SOLD,thriftymerchant
+Dallas Cowboys,220,SOLD,justin_tyme_cardz
+Denver Broncos,230,SOLD,thriftymerchant
+Detroit Lions,76,SOLD,jonand81600
+Green Bay Packers,193,SOLD,thriftymerchant
+Houston Texans,220,SOLD,mrt4jr
+Indianapolis Colts,53,SOLD,buzzy_sports
+Jacksonville Jaguars,175,SOLD,ileftwilsonontheisland
+Kansas City Chiefs,222,SOLD,credit_card_declined
+Las Vegas Raiders,81,SOLD,pepperssbc
+Los Angeles Rams,200,SOLD,bnel555
+Miami Dolphins,68,SOLD,ileftwilsonontheisland
+Minnesota Vikings,215,SOLD,ileftwilsonontheisland
+New England Patriots,196,SOLD,ileftwilsonontheisland
+New Orleans Saints,72,SOLD,crazydad95
+New York Giants,225,SOLD,credit_card_declined
+Philadelphia Eagles,195,SOLD,flandizzle
+Pittsburgh Steelers,260,SOLD,mrt4jr
+San Francisco 49ers,166,SOLD,flandizzle
+Seattle Seahawks,120,SOLD,ileftwilsonontheisland
+Washington Commanders,87,SOLD,flandizzle
+MISC,74,SOLD,ghoem5
+#3,195,SOLD,credit_card_declined
+"Los Angeles Chargers, Tennessee Titans",190,SOLD,buzzy_sports
+#12,239,SOLD,drewgon14534
+#21,205,SOLD,justin_tyme_cardz
+#25,72,SOLD,yorcohen81238
+"New York Jets, Tampa Bay Buccaneers",66,SOLD,crazydad95

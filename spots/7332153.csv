@@ -1,33 +1,21 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Atlanta Falcons,11,SOLD,cardboardprofit
+Chicago Bears,13,SOLD,cardboardprofit
+Cincinnati Bengals,7,SOLD,ztaylor480
+Las Vegas Raiders,7,SOLD,ztaylor480
+New England Patriots,12,SOLD,ztaylor480
+New Orleans Saints,9,SOLD,ztaylor480
+New York Giants,8,SOLD,overtimeri
+San Francisco 49ers,12,SOLD,ob_4_nd
+Tampa Bay Buccaneers,8,SOLD,cardboardprofit
+Tennessee Titans,1,SOLD,ztaylor480
+"Cleveland Browns, Pittsburgh Steelers",13,SOLD,mdotsmitty
+"Jacksonville Jaguars, Los Angeles Rams",10,SOLD,ztaylor480
+"Dallas Cowboys, Seattle Seahawks",10,SOLD,ob_4_nd
+"Baltimore Ravens, Miami Dolphins",10,SOLD,overtimeri
+"Buffalo Bills, Los Angeles Chargers",11,SOLD,mdotsmitty
+"Denver Broncos, Green Bay Packers",11,SOLD,ztaylor480
+"Arizona Cardinals, Indianapolis Colts",4,SOLD,ztaylor480
+"Kansas City Chiefs, Washington Commanders",5,SOLD,ztaylor480
+"Detroit Lions, Minnesota Vikings",7,SOLD,bohsuzanne
+"Carolina Panthers, New York Jets, Philadelphia Eagles",7,SOLD,mdotsmitty

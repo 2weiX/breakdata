@@ -1,36 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL/COLLEGE,,OPEN,
-MISC SPORTS,,OPEN,
-Entertainment,,OPEN,
+Arizona Cardinals,8,SOLD,bbanng52
+Atlanta Falcons,17,SOLD,jarrett1982
+Baltimore Ravens,9,SOLD,bbanng52
+Buffalo Bills,18,SOLD,bbanng52
+Carolina Panthers,11,SOLD,jarrett1982
+Chicago Bears,27,SOLD,jarrett1982
+Cincinnati Bengals,22,SOLD,jarrett1982
+Cleveland Browns,22,SOLD,jarrett1982
+Dallas Cowboys,20,SOLD,jarrett1982
+Denver Broncos,20,SOLD,jarrett1982
+Detroit Lions,20,SOLD,jarrett1982
+Green Bay Packers,21,SOLD,bbanng52
+Houston Texans,20,SOLD,jarrett1982
+Indianapolis Colts,23,SOLD,jarrett1982
+Jacksonville Jaguars,6,SOLD,jarrett1982
+Kansas City Chiefs,20,SOLD,bbanng52
+Las Vegas Raiders,6,SOLD,jarrett1982
+Los Angeles Chargers,24,SOLD,bbanng52
+Los Angeles Rams,13,SOLD,mickups11
+Miami Dolphins,17,SOLD,bbanng52
+Minnesota Vikings,31,SOLD,bbanng52
+New England Patriots,26,SOLD,bbanng52
+New York Giants,25,SOLD,jarrett1982
+New York Jets,18,SOLD,mickups11
+Philadelphia Eagles,20,SOLD,jarrett1982
+Pittsburgh Steelers,1,SOLD,jarrett1982
+San Francisco 49ers,22,SOLD,jarrett1982
+Seattle Seahawks,17,SOLD,jarrett1982
+Tampa Bay Buccaneers,23,SOLD,bbanng52
+Tennessee Titans,7,SOLD,mickups11
+Washington Commanders,21,SOLD,mickups11
+NIL/COLLEGE,21,SOLD,jarrett1982
+MISC SPORTS,17,SOLD,bbanng52
+trade,16,SOLD,jarrett1982
+trade,22,SOLD,mickups11
+trade,22,SOLD,jarrett1982
+trade,22,SOLD,jarrett1982
+trade,25,SOLD,mickups11
+trade,20,SOLD,bbanng52
+"New Orleans Saints, Entertainment",14,SOLD,bbanng52

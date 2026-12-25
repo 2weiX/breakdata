@@ -1,0 +1,45 @@
+spot,price,state,buyer
+#1,1,OPEN,
+#2,3416,SOLD,owinthehouse
+Dallas Cowboys,4400,SOLD,owinthehouse
+Los Angeles Rams,3705,SOLD,owinthehouse
+Los Angeles Chargers,4100,SOLD,owinthehouse
+#6,3900,SOLD,owinthehouse
+New York Giants,4000,SOLD,bdad
+San Francisco 49ers,4000,SOLD,owinthehouse
+#9,4300,SOLD,owinthehouse
+Kansas City Chiefs,4400,SOLD,sam_nubz
+#11,4438,SOLD,sam_nubz
+#12,5502,SOLD,owinthehouse
+Cleveland Browns,5250,SOLD,sam_nubz
+#14,4300,SOLD,sam_nubz
+Green Bay Packers,4250,SOLD,tilt580
+#16,4500,SOLD,sam_nubz
+#17,4350,SOLD,bdad
+Cincinnati Bengals,4600,SOLD,sam_nubz
+Minnesota Vikings,6230,SOLD,sam_nubz
+Philadelphia Eagles,5050,SOLD,owinthehouse
+#21,4530,SOLD,tilt580
+Buffalo Bills,4080,SOLD,bdad
+#23,5600,SOLD,sam_nubz
+#24,4350,SOLD,tilt580
+Atlanta Falcons,3001,SOLD,sam_nubz
+#26,4550,SOLD,jaypro1269
+New England Patriots,5750,SOLD,jaypro1269
+#28,3550,SOLD,jaypro1269
+Chicago Bears,4050,SOLD,sam_nubz
+Misc,1970,SOLD,jaypro1269
+Pittsburgh Steelers,2350,SOLD,tilt580
+Detroit Lions,470,SOLD,bdad
+Denver Broncos,260,SOLD,bdad
+Baltimore Ravens,898,SOLD,sam_nubz
+Tampa Bay Buccaneers,450,SOLD,robwolf5555
+Jacksonville Jaguars,265,SOLD,bdad
+Miami Dolphins,222,SOLD,stevekcards
+Houston Texans,65,SOLD,davidkol86802
+Washington Commanders,99,SOLD,magicman4192
+Indianapolis Colts,49,SOLD,magicman4192
+Las Vegas Raiders,68,SOLD,albyperez28
+"Carolina Panthers, New Orleans Saints",98,SOLD,robwolf5555
+Seattle Seahawks,115,SOLD,jeffbar83088
+"Arizona Cardinals, New York Jets, Tennessee Titans",209,SOLD,robwolf5555

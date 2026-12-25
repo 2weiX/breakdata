@@ -1,6 +1,5 @@
 spot,price,state,buyer
 Bears,38,SOLD,brobun
-#2,38,SOLD,brobun
 Panthers,19,SOLD,joshuac882
 Vikings,51,SOLD,brobun
 Jets,51,SOLD,vprel
@@ -14,7 +13,6 @@ Lions,43,SOLD,brobun
 Saints,50,SOLD,brobun
 Cowboys,25,SOLD,diamond_state_dimes
 Big 12,36,SOLD,reldavid
-#16,28,SOLD,lionsssden
 Falcons,46,SOLD,lionsssden
 Commanders,33,SOLD,sulziisback
 Seahawks,47,SOLD,brobun
@@ -25,4 +23,19 @@ Buccaneers,21,SOLD,jmsinclair
 Big Ten,38,SOLD,kylewal34940
 Raiders,42,SOLD,jmsinclair
 ACC,40,SOLD,colinflake2823
-#27,1,OPEN,
+T2,38,SOLD,brobun
+T1,28,SOLD,lionsssden
+T3,34,SOLD,mattyice4416
+Rams,40,SOLD,colinflake2823
+Steelers,34,SOLD,mattyice4416
+Giants,34,SOLD,shawncav84263
+Jaguars,45,SOLD,jaypipe90
+Patriots,40,SOLD,mattyice4416
+Browns,23,SOLD,powdercoater
+Chargers,23,SOLD,jaypipe90
+Ravens,26,SOLD,jaypipe90
+Bills,30,SOLD,bryandod63690
+Cardinals,27,SOLD,jaypipe90
+Texans,43,SOLD,mediner
+Titans,34,SOLD,jeredw
+Chiefs,58,SOLD,jeredw

@@ -1,0 +1,42 @@
+spot,price,state,buyer
+#1,570,SOLD,packheights
+#2,581,SOLD,packheights
+San Francisco 49ers,580,SOLD,packheights
+Buffalo Bills,600,SOLD,packheights
+New England Patriots,601,SOLD,packheights
+New York Giants,601,SOLD,packheights
+Detroit Lions,711,SOLD,365breaks
+Pittsburgh Steelers,731,SOLD,365breaks
+Los Angeles Chargers,651,SOLD,ileftwilsonontheisland
+#10,639,SOLD,packheights
+#11,711,SOLD,packheights
+#12,630,SOLD,365breaks
+Chicago Bears,609,SOLD,ileftwilsonontheisland
+#14,365,SOLD,ileftwilsonontheisland
+#15,463,SOLD,ileftwilsonontheisland
+#16,453,SOLD,ileftwilsonontheisland
+#17,455,SOLD,hgbreaks
+Green Bay Packers,515,SOLD,morganh2000
+Minnesota Vikings,508,SOLD,ileftwilsonontheisland
+Kansas City Chiefs,517,SOLD,hgbreaks
+#21,420,SOLD,morganh2000
+Cincinnati Bengals,245,SOLD,morganh2000
+Baltimore Ravens,355,SOLD,morganh2000
+Arizona Cardinals,260,SOLD,morganh2000
+Los Angeles Rams,1500,SOLD,pinnacle307
+Cleveland Browns,1571,SOLD,packheights
+Dallas Cowboys,1450,SOLD,pinnacle307
+"Philadelphia Eagles, MISC",750,SOLD,morganh2000
+Denver Broncos,64,SOLD,hgbreaks
+Tampa Bay Buccaneers,44,SOLD,peterbrigs80
+Washington Commanders,35,SOLD,thebigpoppa18
+Houston Texans,42,SOLD,hgbreaks
+Jacksonville Jaguars,31,SOLD,hgbreaks
+Miami Dolphins,43,SOLD,morganh2000
+Las Vegas Raiders,40,SOLD,downtimefishing
+Seattle Seahawks,38,SOLD,morganh2000
+Atlanta Falcons,38,SOLD,peterbrigs80
+Indianapolis Colts,40,SOLD,downtimefishing
+Tennessee Titans,39,SOLD,peterbrigs80
+New Orleans Saints,39,SOLD,morganh2000
+"Carolina Panthers, New York Jets",44,SOLD,thebigpoppa18

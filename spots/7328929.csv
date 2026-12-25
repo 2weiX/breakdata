@@ -1,36 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-SELECT BLASTER,,OPEN,
-SELECT BLASTER,,OPEN,
-SELECT BLASTER,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-SELECT BLASTER,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
+Arizona Cardinals,13,SOLD,jdblack2121
+SELECT BLASTER,12,SOLD,paul02999
+SELECT BLASTER,14,SOLD,billyb27
+SELECT BLASTER,13,SOLD,cake_breaker
+Carolina Panthers,10,SOLD,dinaberry
+Chicago Bears,14,SOLD,jdblack2121
+Cincinnati Bengals,11,SOLD,jdblack2121
+Cleveland Browns,11,SOLD,paul02999
+Dallas Cowboys,9,SOLD,dinaberry
+Denver Broncos,15,SOLD,cake_breaker
+Detroit Lions,17,SOLD,cake_breaker
+Green Bay Packers,13,SOLD,brianake88468
+Houston Texans,13,SOLD,paul02999
+Indianapolis Colts,3,SOLD,jimjoe92
+Jacksonville Jaguars,15,SOLD,billyb27
+SELECT BLASTER,15,SOLD,jdblack2121
+Las Vegas Raiders,21,SOLD,paul02999
+Los Angeles Chargers,13,SOLD,michaelsweet69
+Los Angeles Rams,15,SOLD,jdblack2121
+Miami Dolphins,11,SOLD,jimjoe92
+Minnesota Vikings,8,SOLD,paul02999
+New England Patriots,13,SOLD,jdblack2121
+New Orleans Saints,13,SOLD,jdblack2121
+New York Giants,13,SOLD,dinaberry
+New York Jets,7,SOLD,paul02999
+Philadelphia Eagles,12,SOLD,dinaberry
+Pittsburgh Steelers,13,SOLD,dinaberry
+San Francisco 49ers,10,SOLD,jdblack2121
+Seattle Seahawks,15,SOLD,billyb27
+Tampa Bay Buccaneers,15,SOLD,jdblack2121
+Tennessee Titans,16,SOLD,jdblack2121
+Washington Commanders,19,SOLD,jdblack2121
+Atlanta Falcons,11,SOLD,dinaberry
+Baltimore Ravens,13,SOLD,jdblack2121
+Buffalo Bills,13,SOLD,herbwil72508
+#3,11,SOLD,jdblack2121
+#7,13,SOLD,michaelsweet69

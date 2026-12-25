@@ -1,34 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,13,SOLD,bmacsportscards
+Atlanta Falcons,120,SOLD,sambbb
+Baltimore Ravens,205,SOLD,sambbb
+Buffalo Bills,630,SOLD,clin55
+Carolina Panthers,148,SOLD,nogo95
+Chicago Bears,660,SOLD,jbone321
+Cincinnati Bengals,400,SOLD,mikey_collects
+Cleveland Browns,638,SOLD,danboltz
+Dallas Cowboys,650,SOLD,jbone321
+Denver Broncos,660,SOLD,jbone321
+Detroit Lions,650,SOLD,senor7
+Green Bay Packers,690,SOLD,dylandyl06821
+Houston Texans,85,SOLD,jakest861
+Indianapolis Colts,72,SOLD,dravis8
+Jacksonville Jaguars,570,SOLD,aljcollectz
+Kansas City Chiefs,699,SOLD,robwolf5555
+Las Vegas Raiders,74,SOLD,bmacsportscards
+Los Angeles Chargers,605,SOLD,dylandyl06821
+Los Angeles Rams,410,SOLD,luckyjaf
+Miami Dolphins,630,SOLD,jjgorman12
+Minnesota Vikings,265,SOLD,luckyjaf
+New England Patriots,650,SOLD,jbone321
+New Orleans Saints,31,SOLD,nogo95
+New York Giants,655,SOLD,jbone321
+New York Jets,34,SOLD,nogo95
+Philadelphia Eagles,630,SOLD,senor7
+Pittsburgh Steelers,501.75,SOLD,thelongcards
+San Francisco 49ers,620,SOLD,jbone321
+Seattle Seahawks,135,SOLD,mikey_collects
+Tampa Bay Buccaneers,141,SOLD,jbone321
+Tennessee Titans,96,SOLD,jakest861
+Washington Commanders,570,SOLD,seirjzak
+MISC,440,SOLD,nogo95
+#2,638,SOLD,dylandyl06821
+#4,700,SOLD,robwolf5555
+#10,670,SOLD,senor7
+#12,465,SOLD,danboltz
+#19,620,SOLD,jbone321
+#20,580,SOLD,aljcollectz
+#21,360,SOLD,senor7
+#22,400,SOLD,senor7
+#25,465,SOLD,nogo95
+#29,490,SOLD,luckyjaf
+#31,390,SOLD,luckyjaf
+#32,260,SOLD,nogo95
+#34,305,SOLD,mikey_collects
+#35,230,SOLD,luckyjaf

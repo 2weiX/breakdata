@@ -1,36 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons*,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears*,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns*,,OPEN,
-Dallas Cowboys*,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions*,,OPEN,
-Green Bay Packers*,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs*,,OPEN,
-Las Vegas Raiders*,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams*,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings*,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants*,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers*,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans*,,OPEN,
-Washington Commanders,,OPEN,
-CASE HIT!,,OPEN,
-CASE HIT!,,OPEN,
-CASE HIT!,,OPEN,
+Arizona Cardinals,12,SOLD,heavycod
+Atlanta Falcons*,22,SOLD,jvtugs
+Baltimore Ravens,35,SOLD,travis_pontes
+Buffalo Bills,3,SOLD,travis_pontes
+Carolina Panthers,21,SOLD,jvtugs
+Chicago Bears*,21,SOLD,markhes28942
+Cincinnati Bengals,14,SOLD,heavycod
+Cleveland Browns*,26,SOLD,williamhar25395
+Dallas Cowboys*,22,SOLD,travis_pontes
+Denver Broncos,19,SOLD,bryfri511
+Detroit Lions*,14,SOLD,williamhar25395
+Green Bay Packers*,18,SOLD,bryfri511
+Houston Texans,11,SOLD,heavycod
+Indianapolis Colts,15,SOLD,camcav
+Jacksonville Jaguars,21,SOLD,bryfri511
+Kansas City Chiefs*,27,SOLD,travis_pontes
+Las Vegas Raiders*,22,SOLD,bryfri511
+Los Angeles Chargers,13,SOLD,rdsports555
+Los Angeles Rams*,15,SOLD,williamhar25395
+Miami Dolphins,18,SOLD,williamhar25395
+Minnesota Vikings*,14,SOLD,heavycod
+New England Patriots,10,SOLD,rdsports555
+New Orleans Saints,12,SOLD,heavycod
+New York Jets,17,SOLD,williamhar25395
+Philadelphia Eagles,12,SOLD,heavycod
+Pittsburgh Steelers*,18,SOLD,travis_pontes
+Seattle Seahawks,24,SOLD,rojo112233
+Tampa Bay Buccaneers,12,SOLD,heavycod
+Tennessee Titans*,18,SOLD,heavycod
+Washington Commanders,16,SOLD,jvtugs
+CASE HIT!,16,SOLD,travis_pontes
+CASE HIT!,21,SOLD,williamhar25395
+CASE HIT!,9,SOLD,markhes28942
+#17,19,SOLD,bryfri511
+"New York Giants*, San Francisco 49ers",38,SOLD,travis_pontes
+MISC,17,SOLD,markhes28942

@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,13,SOLD,yeenrico
+Atlanta Falcons,11,SOLD,cgp
+Baltimore Ravens,11,SOLD,christophebner08
+Buffalo Bills,16,SOLD,cgp
+Carolina Panthers,8,SOLD,christophebner08
+Chicago Bears,14,SOLD,christophebner08
+Cincinnati Bengals,16,SOLD,deano_z1
+Cleveland Browns,6,SOLD,branlaw19
+Dallas Cowboys,11,SOLD,cgp
+Denver Broncos,32,SOLD,cgp
+Detroit Lions,16,SOLD,cgp
+Green Bay Packers,13,SOLD,yeenrico
+Houston Texans,2,SOLD,eyelikecardz
+Indianapolis Colts,11,SOLD,yeenrico
+Jacksonville Jaguars,1,SOLD,branlaw19
+Kansas City Chiefs,12,SOLD,cgp
+Las Vegas Raiders,17,SOLD,cgp
+Los Angeles Chargers,20,SOLD,yeenrico
+Los Angeles Rams,13,SOLD,christophebner08
+Miami Dolphins,12,SOLD,branlaw19
+Minnesota Vikings,15,SOLD,yeenrico
+New England Patriots,14,SOLD,cgp
+New Orleans Saints,11,SOLD,mrt4jr
+New York Giants,17,SOLD,yeenrico
+New York Jets,6,SOLD,branlaw19
+Philadelphia Eagles,20,SOLD,cgp
+Pittsburgh Steelers,18,SOLD,yeenrico
+San Francisco 49ers,13,SOLD,cgp
+Seattle Seahawks,2,SOLD,buccaneerbubba
+Tampa Bay Buccaneers,12,SOLD,cgp
+Tennessee Titans,13,SOLD,yeenrico
+Washington Commanders,24,SOLD,yeenrico
+#7,7,SOLD,cgp
