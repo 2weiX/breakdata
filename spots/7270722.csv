@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,400,OPEN,
+Cardinals/Seahawks,550,SOLD,tannertat
 Atlanta Falcons,25,SOLD,hazput
 Baltimore Ravens,120,SOLD,jt305
 Buffalo Bills,320,SOLD,yankeedoc
@@ -24,7 +24,6 @@ New York Jets,125,SOLD,sweaty0121
 Philadelphia Eagles,115,SOLD,leftyplaysrighty
 Pittsburgh Steelers,105,SOLD,jt305
 San Francisco 49ers,220,SOLD,chadbec
-Seattle Seahawks,400,OPEN,
 Tampa Bay Buccaneers,80,SOLD,kamiro92
 Tennessee Titans,125,SOLD,ajb136
 Washington Commanders,110,SOLD,shermtheripper

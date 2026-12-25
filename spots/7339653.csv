@@ -1,13 +1,13 @@
 spot,price,state,buyer
 Baltimore Ravens,10,SOLD,hopper1971
 New York Giants,10,SOLD,hopper1971
-"Arizona Cardinals, New England Patriots",10,SOLD,hopper1971
+New England Patriots,10,SOLD,hopper1971
 Las Vegas Raiders,10,SOLD,dbrin2062
 San Francisco 49ers,10,SOLD,dbrin2062
 New Orleans Saints,10,SOLD,dbrin2062
 Seattle Seahawks,14,SOLD,dbrin2062
-Pittsburgh Steelers,14,SOLD,hopper1971
-"Cleveland Browns, Houston Texans",16,SOLD,dbrin2062
+Arizona Cardinals,14,SOLD,hopper1971
+Los Angeles Chargers,16,SOLD,dbrin2062
 "Green Bay Packers, Tampa Bay Buccaneers",17,SOLD,dbrin2062
 "Buffalo Bills, Tennessee Titans",16,SOLD,darsac1
 "Carolina Panthers, Dallas Cowboys, Washington Commanders",20,SOLD,darsac1
@@ -15,4 +15,11 @@ Pittsburgh Steelers,14,SOLD,hopper1971
 "Jacksonville Jaguars, Los Angeles Rams",10,SOLD,darsac1
 "Chicago Bears, Denver Broncos",10,SOLD,darsac1
 Kansas City Chiefs,10,SOLD,thedudeman85
-#17,1,OPEN,
+Detroit Lions,5,SOLD,darsac1
+Atlanta Falcons,5,SOLD,jersey_jones_sports
+Minnesota Vikings,5,SOLD,jersey_jones_sports
+Indianapolis Colts,6,SOLD,jersey_jones_sports
+"Cleveland Browns, Pittsburgh Steelers",4,SOLD,darsac1
+Philadelphia Eagles,17,SOLD,phrogs268
+Miami Dolphins,4,SOLD,caseycar89995
+Houston Texans,5,SOLD,caseycar89995

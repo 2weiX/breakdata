@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Detroit Lions,7,SOLD,draftedcollectibles
+Seattle Seahawks,7,SOLD,draftedcollectibles
 Arizona Cardinals,7,SOLD,plastered2850
 Indianapolis Colts,7,SOLD,plastered2850
 Atlanta Falcons,7,SOLD,plastered2850
@@ -15,4 +15,16 @@ Pittsburgh Steelers,7,SOLD,jdjesse
 Green Bay Packers,7,SOLD,wool43015
 Kansas City Chiefs,7,SOLD,wool43015
 Chicago Bears,7,SOLD,wool43015
-#17,1,OPEN,
+Washington Commanders,7,SOLD,legacy_breaks
+New Orleans Saints,7,SOLD,legacy_breaks
+Denver Broncos,7,SOLD,legacy_breaks
+Detroit Lions,7,SOLD,legacy_breaks
+Tampa Bay Buccaneers,7,SOLD,draftedcollectibles
+Minnesota Vikings,7,SOLD,wool43015
+Tennessee Titans,7,SOLD,wool43015
+Dallas Cowboys,7,SOLD,wool43015
+Cincinnati Bengals,5,SOLD,legacy_breaks
+Cleveland Browns,5,SOLD,wool43015
+Carolina Panthers,5,SOLD,legacy_breaks
+Los Angeles Rams,5,SOLD,legacy_breaks
+"New York Giants, Philadelphia Eagles",8,SOLD,wool43015

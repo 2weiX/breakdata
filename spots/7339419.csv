@@ -1,33 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Miami Dolphins,20,SOLD,hook13
+Baltimore Ravens,7,SOLD,hook13
+Washington Commanders,16,SOLD,jerry22
+New York Jets,16,SOLD,jerry22
+Denver Broncos,16,SOLD,nmsasquatch
+San Francisco 49ers,18,SOLD,doverave
+Kansas City Chiefs,19,SOLD,woodburning
+Seattle Seahawks,24,SOLD,jsandman89
+Philadelphia Eagles,22,SOLD,jsandman89
+New England Patriots,24,SOLD,jsandman89
+Green Bay Packers,21,SOLD,woodburning
+Tampa Bay Buccaneers,21,SOLD,jsandman89
+Cleveland Browns,19,SOLD,ryancro33395
+Cincinnati Bengals,15,SOLD,woodburning
+Carolina Panthers,18,SOLD,ryancro33395
+Atlanta Falcons,24,SOLD,ryancro33395
+Indianapolis Colts,29,SOLD,ryancro33395
+New York Giants,30,SOLD,ryancro33395
+Minnesota Vikings,32,SOLD,ryancro33395
+New Orleans Saints,14,SOLD,ryancro33395
+Arizona Cardinals,26,SOLD,ryancro33395
+Tennessee Titans,35,SOLD,ryancro33395
+"Detroit Lions, Los Angeles Rams, Pittsburgh Steelers",31,SOLD,ryancro33395
+#24,36,SOLD,ryancro33395
+Buffalo Bills,27,SOLD,peterrab53119
+Los Angeles Chargers,30,SOLD,efasa
+Chicago Bears,30,SOLD,peterrab53119
+Las Vegas Raiders,30,SOLD,efasa
+Jacksonville Jaguars,30,SOLD,peterrab53119
+Houston Texans,14,SOLD,efasa
+Dallas Cowboys,18,SOLD,peterrab53119
