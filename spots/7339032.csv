@@ -1,32 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,14,OPEN,
-Atlanta Falcons,8,OPEN,
-Baltimore Ravens,9,OPEN,
-Buffalo Bills,19,OPEN,
-Carolina Panthers,10,OPEN,
+Arizona Cardinals,14,SOLD,shecov
+Atlanta Falcons & Cleveland Browns,19,SOLD,heathrogers
+Baltimore Ravens,9,SOLD,jdrobis7
+Buffalo Bills,15.2,SOLD,snedds03
+Carolina Panthers,10,SOLD,jdrobis7
 Chicago Bears,13.6,SOLD,shecov
-Cincinnati Bengals,15,OPEN,
-Cleveland Browns,13,OPEN,
+Cincinnati Bengals,15,SOLD,rigolf2424
 Dallas Cowboys,13,SOLD,shecov
 Denver Broncos & Tennessee Titans,21,SOLD,dmcdowell12
 Detroit Lions,10,SOLD,skeeteronmyskeetthingy_yuh_420
 Green Bay Packers,9,SOLD,snedds03
 Houston Texans,7,SOLD,snedds03
-Indianapolis Colts,7,OPEN,
-Jacksonville Jaguars,11,OPEN,
+Indianapolis Colts,5.6,SOLD,jamolovesbillsfr
+Jacksonville Jaguars & New Orleans Saints,20,SOLD,heathrogers
 Kansas City Chiefs,12,SOLD,cardcamp
 Las Vegas Raiders,25,SOLD,shecov
-Los Angeles Chargers,7,OPEN,
-Los Angeles Rams,13,OPEN,
 Miami Dolphins,7,SOLD,shecov
 Minnesota Vikings,9,SOLD,salty916
 New England Patriots,16,SOLD,shecov
-New Orleans Saints,12,OPEN,
 New York Giants,12,SOLD,salty916
-New York Jets,11,OPEN,
-Philadelphia Eagles,13,OPEN,
+"Los Angeles Rams, Los Angeles Chargers, Philadelphia Eagles, Washington Commanders & New York Jets",48,SOLD,hashytag
 Pittsburgh Steelers,13,SOLD,shecov
 San Francisco 49ers,15.2,SOLD,doezit54
-Seattle Seahawks,13,OPEN,
+Seattle Seahawks,10.4,SOLD,donttellmyollady
 Tampa Bay Buccaneers,6.8,SOLD,shecov
-Washington Commanders,9,OPEN,

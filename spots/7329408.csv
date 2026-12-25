@@ -1,33 +1,25 @@
 spot,price,state,buyer
 Arizona Cardinals,30,SOLD,_dubau_
-Atlanta Falcons,18,OPEN,
-Baltimore Ravens,22,OPEN,
-Buffalo Bills,55,OPEN,
-Carolina Panthers,21,OPEN,
+Baltimore Ravens,17.6,SOLD,zachwolf77837
+Buffalo Bills,40,SOLD,brianwig1011
 Chicago Bears,38,SOLD,jawsh18
 Cincinnati Bengals,25,SOLD,brandonhil85809
-Cleveland Browns,34,OPEN,
 Dallas Cowboys,18,SOLD,jawsh18
-Denver Broncos,34,OPEN,
-Detroit Lions,22,OPEN,
+Denver Broncos,23.8,SOLD,kaden2003
 Green Bay Packers,18,SOLD,lexmo11
-Houston Texans,14,OPEN,
-Indianapolis Colts,14,OPEN,
 Jacksonville Jaguars,13.6,SOLD,2sonscards
-Kansas City Chiefs,91,OPEN,
-Las Vegas Raiders,106,OPEN,
-Los Angeles Chargers,17,OPEN,
+Kansas City Chiefs,60,SOLD,jawsh18
+Las Vegas Raiders,84.8,SOLD,ballgame94oh
 Los Angeles Rams,45,SOLD,2sonscards
 Miami Dolphins,12,SOLD,jawsh18
 Minnesota Vikings,16,SOLD,patwar91
-New England Patriots,78,OPEN,
-New Orleans Saints,34,OPEN,
+New England Patriots,62.4,SOLD,sreagan
 New York Giants,32,SOLD,jawsh18
-New York Jets,28,OPEN,
-Philadelphia Eagles,34,OPEN,
-Pittsburgh Steelers,25,OPEN,
 San Francisco 49ers,32,SOLD,jawsh18
-Seattle Seahawks,43,OPEN,
 Tampa Bay Buccaneers,37,SOLD,griff207
 Tennessee Titans,19,SOLD,jawsh18
 Washington Commanders,16,SOLD,jawsh18
+LIONS BROWNS,45,SOLD,ballgame94oh
+"Falcons, Texans, Colts, Chargers.",63,SOLD,ciaodown22
+"Panthers, Steelers, Eagles",80,SOLD,ciaodown22
+SAINTS JETS SEAHAWKS,105,SOLD,ciaodown22

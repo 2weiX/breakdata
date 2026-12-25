@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Indianapolis Colts,215,SOLD,joeyf1977
-Cleveland Browns,175,SOLD,therealchase
+#2,175,SOLD,therealchase
 Detroit Lions,210,SOLD,therealchase
 Washington Commanders,200,SOLD,therealchase
 New York Giants,235,SOLD,joeyf1977
@@ -14,4 +14,22 @@ Carolina Panthers,265,SOLD,therealchase
 Chicago Bears,232,SOLD,joeyf1977
 San Francisco 49ers,190,SOLD,therealchase
 Atlanta Falcons,225,SOLD,therealchase
-#16,1,OPEN,
+Pittsburgh Steelers,262,SOLD,spazaletto
+Philadelphia Eagles,278,SOLD,therealchase
+Denver Broncos,78,SOLD,therealchase
+Tampa Bay Buccaneers,167,SOLD,therealchase
+Baltimore Ravens,156,SOLD,therealchase
+Cincinnati Bengals,255,SOLD,therealchase
+Las Vegas Raiders,262,SOLD,therealchase
+Dallas Cowboys,210,SOLD,therealchase
+Miami Dolphins,198,SOLD,joeyf1977
+#25,205,SOLD,therealchase
+Tennessee Titans,193,SOLD,spazaletto
+Los Angeles Chargers,135,SOLD,therealchase
+Seattle Seahawks,135,SOLD,shopster3183
+Houston Texans,135,SOLD,joeyf1977
+New England Patriots,90,SOLD,spazaletto
+New York Jets,50,SOLD,marcngu
+Arizona Cardinals,123,SOLD,joeham61724
+Cleveland Browns,156,SOLD,joeyf1977
+New Orleans Saints,145,SOLD,shopster3183
