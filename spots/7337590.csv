@@ -1,4 +1,33 @@
 spot,price,state,buyer
 Los Angeles Rams,3,SOLD,espo_302
 Green Bay Packers,3,SOLD,mikekru
-#3,1,OPEN,
+"Buffalo Bills, Kansas City Chiefs",10,SOLD,mikekru
+Seattle Seahawks,3,SOLD,alanmon20816
+New Orleans Saints,3,SOLD,lwatson7373
+Baltimore Ravens,3,SOLD,lwatson7373
+Tennessee Titans,3,SOLD,howardmcg
+New York Giants,3,SOLD,howardmcg
+Denver Broncos,4,SOLD,howardmcg
+Carolina Panthers,3,SOLD,lwatson7373
+NIL,3,SOLD,howardmcg
+Los Angeles Chargers,4,SOLD,howardmcg
+Las Vegas Raiders,2,SOLD,howardmcg
+Minnesota Vikings,2,SOLD,lwatson7373
+San Francisco 49ers,2,SOLD,howardmcg
+Dallas Cowboys,2,SOLD,howardmcg
+Chicago Bears,3,SOLD,sreagan
+Washington Commanders,2,SOLD,sreagan
+Jacksonville Jaguars,2,SOLD,sreagan
+Arizona Cardinals,2,SOLD,lwatson7373
+Atlanta Falcons,2,SOLD,howardmcg
+Tampa Bay Buccaneers,2,SOLD,lwatson7373
+New York Jets,2,SOLD,howardmcg
+Cleveland Browns,2,SOLD,howardmcg
+Cincinnati Bengals,2,SOLD,howardmcg
+Philadelphia Eagles,2,SOLD,santon58139
+New England Patriots,2,SOLD,howardmcg
+Detroit Lions,2,SOLD,santon58139
+Houston Texans,2,SOLD,santon58139
+Pittsburgh Steelers,2,SOLD,lwatson7373
+Indianapolis Colts,2,SOLD,santon58139
+Miami Dolphins,2,SOLD,howardmcg

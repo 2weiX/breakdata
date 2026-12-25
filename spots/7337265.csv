@@ -1,33 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,15,SOLD,hmg_pulls
+Atlanta Falcons,13,SOLD,airdogma
+Baltimore Ravens,15,SOLD,hmg_pulls
+Buffalo Bills,1,SOLD,airdogma
+Carolina Panthers,17,SOLD,hmg_pulls
+Chicago Bears,11,SOLD,givemesomeheat
+Cincinnati Bengals,12,SOLD,hmg_pulls
+Cleveland Browns,15,SOLD,airdogma
+Dallas Cowboys,17,SOLD,givemesomeheat
+Denver Broncos,13,SOLD,drewhomes1
+Detroit Lions,18,SOLD,hmg_pulls
+Green Bay Packers,14,SOLD,randrcardsandmore
+Jacksonville Jaguars,15,SOLD,hmg_pulls
+Kansas City Chiefs,13,SOLD,airdogma
+Las Vegas Raiders,17,SOLD,givemesomeheat
+Los Angeles Rams,13,SOLD,givemesomeheat
+Miami Dolphins,11,SOLD,mikedcunning
+Minnesota Vikings,18,SOLD,hmg_pulls
+New England Patriots,10,SOLD,grommeck_collections
+New York Giants,15,SOLD,a1breakz
+New York Jets,15,SOLD,airdogma
+Philadelphia Eagles,13,SOLD,airdogma
+Pittsburgh Steelers,16,SOLD,randrcardsandmore
+San Francisco 49ers,20,SOLD,hmg_pulls
+Seattle Seahawks,16,SOLD,hmg_pulls
+Tampa Bay Buccaneers,16,SOLD,a1breakz
+Tennessee Titans,15,SOLD,hmg_pulls
+Washington Commanders,14,SOLD,kevo3423
+"Indianapolis Colts, New Orleans Saints",16,SOLD,hmg_pulls
+Chargers + Texans,10,SOLD,a1breakz

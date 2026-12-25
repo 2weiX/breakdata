@@ -1,33 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,24,SOLD,kupstar008
+Atlanta Falcons,18,SOLD,amandaham15831
+Baltimore Ravens,23,SOLD,justinappleby
+Buffalo Bills,23,SOLD,amandaham15831
+Carolina Panthers,20,SOLD,garciary92
+Chicago Bears,10,SOLD,amandaham15831
+Cleveland Browns,19,SOLD,needcash97
+Dallas Cowboys,26,SOLD,johnbogardus92
+Denver Broncos,27,SOLD,salomontinoco
+Detroit Lions,27,SOLD,johnbogardus92
+Green Bay Packers,30,SOLD,csumser
+Houston Texans,22,SOLD,csumser
+Indianapolis Colts,27,SOLD,lepden
+Jacksonville Jaguars,39,SOLD,justinappleby
+Kansas City Chiefs,21,SOLD,zachattack78
+Los Angeles Chargers,18,SOLD,kupstar008
+Los Angeles Rams,24,SOLD,csumser
+Minnesota Vikings,31,SOLD,nateswart11
+New England Patriots,20,SOLD,needcash97
+New Orleans Saints,22,SOLD,marcus9897
+Philadelphia Eagles,18,SOLD,mikeyford
+Pittsburgh Steelers,31,SOLD,nateswart11
+Seattle Seahawks,19,SOLD,needcash97
+Tampa Bay Buccaneers,26,SOLD,amandaham15831
+Tennessee Titans,22,SOLD,needcash97
+Washington Commanders,21,SOLD,amandaham15831
+"New York Giants, San Francisco 49ers",67,SOLD,johnbogardus92
+"Las Vegas Raiders, Miami Dolphins",52,SOLD,amandaham15831
+"Cincinnati Bengals, New York Jets",19,SOLD,justinappleby
+#20,21,SOLD,nateswart11
+#23,20,SOLD,mikeyford
