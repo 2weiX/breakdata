@@ -1,35 +1,18 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-❄️❄️CHASER🔟❄️❄️,,OPEN,
-Carolina Panthers,,OPEN,
-😸😸CHASER9️⃣😸😸,,OPEN,
-🎱🎱CHASER8️⃣🎱🎱,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-🎰🎰CHASER7️⃣🎰🎰,,OPEN,
-🍆🍆CHASER6️⃣🍆🍆,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-💎💎CHASER5️⃣💎💎,,OPEN,
-☃️🎫‼️SoP TICKET‼️🎫☃️,,OPEN,
-🐲🐲🐲CHASER3️⃣🐲🐲🐲,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-💦💦CHASER2️⃣💦💦,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-🖕🖕CHASER1️⃣🖕🖕,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-🍀🍀CHASER4️⃣🍀🍀,,OPEN,
-☃️🎫‼️SoP TICKET‼️🎫☃️,,OPEN,
+😸😸CHASER9️⃣😸😸,9,SOLD,markfromvaldezak
+"Carolina Panthers, Cleveland Browns, Miami Dolphins, Seattle Seahawks",51,SOLD,markfromvaldezak
+"Atlanta Falcons, ❄️❄️CHASER🔟❄️❄️, Green Bay Packers, ☃️🎫‼️SoP TICKET‼️🎫☃️",39,SOLD,markfromvaldezak
+Indianapolis Colts,17,SOLD,markfromvaldezak
+"🎱🎱CHASER8️⃣🎱🎱, Pittsburgh Steelers",21,SOLD,markfromvaldezak
+"Los Angeles Rams, New England Patriots",21,SOLD,markfromvaldezak
+"Dallas Cowboys, Tampa Bay Buccaneers",21,SOLD,markfromvaldezak
+Baltimore Ravens,15,SOLD,markfromvaldezak
+"Philadelphia Eagles, Washington Commanders",21,SOLD,markfromvaldezak
+"🍆🍆CHASER6️⃣🍆🍆, Houston Texans, ☃️🎫‼️SoP TICKET‼️🎫☃️, 🖕🖕CHASER1️⃣🖕🖕, 🍀🍀CHASER4️⃣🍀🍀",39,SOLD,markfromvaldezak
+💦💦CHASER2️⃣💦💦,11,SOLD,markfromvaldezak
+New Orleans Saints,1,SOLD,markfromvaldezak
+🐲🐲🐲CHASER3️⃣🐲🐲🐲,9,SOLD,markfromvaldezak
+"Los Angeles Chargers, Tennessee Titans",21,SOLD,markfromvaldezak
+"🎰🎰CHASER7️⃣🎰🎰, 💎💎CHASER5️⃣💎💎",17,SOLD,markfromvaldezak
+"Arizona Cardinals, New York Giants, New York Jets",50,SOLD,markfromvaldezak
+NIL + OTHERS IN DONRUSS,47,SOLD,markfromvaldezak

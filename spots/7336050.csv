@@ -1,34 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-CHASER 8,,OPEN,
-Atlanta Falcons,,OPEN,
-CHASER 4,,OPEN,
-Carolina Panthers,,OPEN,
-CHASER 6,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-CHASER 2,,OPEN,
-Detroit Lions,,OPEN,
-Houston Texans,,OPEN,
-CHASER 9,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 3,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-CHASER 5,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 1,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-CHASER 7,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Tennessee Titans,,OPEN,
-CHASER 10,,OPEN,
+CHASER 1,20,SOLD,jgrove89
+CHASER 6,25,SOLD,singlessity
+Dallas Cowboys,21,SOLD,rojo112233
+CHASER 10,22,SOLD,rojo112233
+CHASER 3,24,SOLD,ryanfol07277
+Minnesota Vikings,23,SOLD,ryanfol07277
+CHASER 9,24,SOLD,skarr1338
+Houston Texans,25,SOLD,skarr1338
+CHASER 8,23,SOLD,skarr1338
+Jacksonville Jaguars,23,SOLD,traviswil67367
+Cincinnati Bengals,20,SOLD,traviswil67367
+Pittsburgh Steelers,22,SOLD,johnsbrendan
+Arizona Cardinals,28,SOLD,kapena
+Los Angeles Chargers,29,SOLD,kapena
+Tennessee Titans,30,SOLD,saintnickb
+Cleveland Browns,28,SOLD,kapena
+Tampa Bay Buccaneers,31,SOLD,skarr1338
+Kansas City Chiefs,30,SOLD,saintnickb
+Carolina Panthers,31,SOLD,skarr1338
+Indianapolis Colts,32,SOLD,johnsbrendan
+New York Jets,34,SOLD,johnsbrendan
+New Orleans Saints,40,SOLD,kapena
+Los Angeles Rams,39,SOLD,skarr1338
+CHASER 7,42,SOLD,kapena
+CHASER 5,30,SOLD,traviswil67367
+CHASER 2,26,SOLD,skarr1338
+Seattle Seahawks,20,SOLD,traviswil67367
+Atlanta Falcons,23,SOLD,skarr1338
+Miami Dolphins,26,SOLD,jodra
+San Francisco 49ers,25,SOLD,traviswil67367
+CHASER 4,36,SOLD,jmjohnson15
+"Detroit Lions, Philadelphia Eagles",7,SOLD,jodra

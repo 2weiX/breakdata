@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Josh Allen,199,OPEN,
 Arizona Cardinals - No Love & Beck,29,OPEN,
 Arvell Reese,55,OPEN,
 Atlanta Falcons - Full Team,69,OPEN,
@@ -11,7 +10,6 @@ Buffalo Bills - No Allen,49,OPEN,
 Caleb Downs,49,OPEN,
 Caleb Williams,149,OPEN,
 Cam Ward,65,OPEN,
-Carnell Tate,149,OPEN,
 Carolina Panthers - No Young & McMillan,49,OPEN,
 Carson Beck,69,OPEN,
 Chicago Bears - No Williams,69,OPEN,
@@ -27,7 +25,6 @@ Detroit Lions,149,OPEN,
 Drake Maye,112.5,SOLD,buzzufo
 Drew Allar,75,OPEN,
 Fernando Mendoza,449,OPEN,
-Green Bay Packers - No Love,49,OPEN,
 Houston Texans - No Stroud,59,OPEN,
 Indianapolis Colts - No Manning,65,OPEN,
 Jacksonville Jaguars - No Lawrence,39,OPEN,
@@ -39,21 +36,17 @@ Jayden Daniels,75,OPEN,
 Jeremiyah Love,149,OPEN,
 Joe Burrow,149,OPEN,
 Jordan Love,45,OPEN,
-Jordyn Tyson,75,OPEN,
 Justin Herbert,49,OPEN,
 Justin Jefferson,79,OPEN,
 Kansas City Chiefs - No Mahomes,75,OPEN,
 Lamar Jackson,99,OPEN,
 Las Vegas Raiders - No Mendoza,49,OPEN,
 Los Angeles Chargers - No Herbert,49,OPEN,
-"Los Angeles Rams - No Stafford, Simpson & Garrett",49,OPEN,
 Makai Lemon,59,OPEN,
 Matthew Stafford,75,OPEN,
 Miami Dolphins,85,OPEN,
 Minnesota Vikings - No Jefferson,39,OPEN,
-Myles Garrett,49,OPEN,
 New England Patriots - No Brady & Maye,65,SOLD,buzzufo
-New Orleans Saints - No Tyson,75,OPEN,
 New York Giants - No Dart & Reese,49,OPEN,
 New York Jets - Full Team,149,OPEN,
 Patrick Mahomes II,220,SOLD,roughberlin
@@ -70,3 +63,10 @@ Tom Brady,225,OPEN,
 Trevor Lawrence,75,OPEN,
 Ty Simpson,175,OPEN,
 Washington Commanders - No Styles & Daniels,49,OPEN,
+Josh Allen,140,SOLD,deusmaximus
+Carnell Tate,105,SOLD,deusmaximus
+Green Bay Packers - No Love,44,SOLD,flo84
+Jordyn Tyson,75,SOLD,deusmaximus
+"Los Angeles Rams - No Stafford, Simpson & Garrett",39,SOLD,rhein_rams_cards
+Myles Garrett,39,SOLD,rhein_rams_cards
+New Orleans Saints - No Tyson,75,SOLD,deusmaximus

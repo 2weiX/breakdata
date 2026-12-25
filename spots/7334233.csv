@@ -7,7 +7,6 @@ spot,price,state,buyer
 #6,8,OPEN,
 #7,8,OPEN,
 Seattle Seahawks,8,SOLD,miguellissabon
-#9,8,OPEN,
 #10,8,OPEN,
 Minnesota Vikings,8,SOLD,miguellissabon
 #12,8,OPEN,
@@ -27,7 +26,8 @@ Houston Texans,8,SOLD,miguellissabon
 Tennessee Titans,8,SOLD,miguellissabon
 #27,8,OPEN,
 #28,8,OPEN,
-#29,8,OPEN,
 #30,8,OPEN,
 #31,8,OPEN,
 #32,8,OPEN,
+Kansas City Chiefs,8,SOLD,rayleigh_j_b
+Detroit Lions,8,SOLD,rayleigh_j_b

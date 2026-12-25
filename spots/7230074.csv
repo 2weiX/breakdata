@@ -1,7 +1,5 @@
 spot,price,state,buyer
 Houston Texans,2,SOLD,musashi323
-New York Jets,1,SOLD,sergiocastro5
-Chicago Bears,1,SOLD,sergiocastro5
 Detroit Lions,2,SOLD,brob007
 Atlanta Falcons,3,SOLD,dereksim57205
 Kansas City Chiefs,1,SOLD,brob007
@@ -32,3 +30,5 @@ Baltimore Ravens,6,SOLD,chitownsportzz
 Seattle Seahawks,4,SOLD,ericnorris325
 Philadelphia Eagles,3,SOLD,02ohta
 #33,3,OPEN,
+New York Jets,1,SOLD,sergc5
+Chicago Bears,1,SOLD,sergc5
