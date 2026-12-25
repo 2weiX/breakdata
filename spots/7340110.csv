@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Kansas City Chiefs,135,SOLD,unclbeny
+Baltimore Ravens,120,SOLD,faulk28
+Buffalo Bills,102,SOLD,tshroll
+Philadelphia Eagles,88,SOLD,willriv43766
+Washington Commanders,98,SOLD,unclbeny
+#6,99,SOLD,bigjohn1204
+Indianapolis Colts,98,SOLD,williamlance77
+Chicago Bears,116,SOLD,williamlance77
+Cincinnati Bengals,116,SOLD,bigjohn1204
+New England Patriots,111,SOLD,3putt4double
+Miscellaneous,73,SOLD,3putt4double
+Tennessee Titans,99,SOLD,3putt4double
+Pittsburgh Steelers,99,SOLD,unclbeny
+Green Bay Packers,91,SOLD,bigjohn1204
+#15,110,SOLD,mywifesaidno1
+Cleveland Browns,110,SOLD,mywifesaidno1
+Dallas Cowboys,125,SOLD,mywifesaidno1
+#18,120,SOLD,mywifesaidno1
+#19,125,SOLD,mywifesaidno1
+Detroit Lions,110,SOLD,hibdon88
+New York Giants,105,SOLD,tracy2020
+Las Vegas Raiders,105,SOLD,snowwwyskillz
+Jacksonville Jaguars,125,SOLD,tracy2020
+#24,100,SOLD,hibdon88
+Los Angeles Rams,115,SOLD,mywifesaidno1
+Denver Broncos,120,SOLD,mywifesaidno1
+New Orleans Saints,100,SOLD,hibdon88
+Minnesota Vikings,84,SOLD,hibdon88
+#29,92,SOLD,fistebest7
+Atlanta Falcons,90,SOLD,scottrob99
+Carolina Panthers,91,SOLD,fistebest7
+#32,85,SOLD,mywifesaidno1
+Seattle Seahawks,92,SOLD,cboyd8891
+New York Jets,108,SOLD,cboyd8891
+Tampa Bay Buccaneers,115,SOLD,cboyd8891
+San Francisco 49ers,125,SOLD,bigjohn1204
+Los Angeles Chargers,98,SOLD,fistebest7
+Houston Texans,32,SOLD,cboyd8891
+Miami Dolphins,61,SOLD,fistebest7
+Arizona Cardinals,53,SOLD,hibdon88

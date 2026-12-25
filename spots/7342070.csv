@@ -1,0 +1,15 @@
+spot,price,state,buyer
+"Auburn (S), Oklahoma State (BB, CC, LCA, HL, LRA), Rutgers (BB, CC), Utah (M)",35,SOLD,rustid
+Virginia (M),7,SOLD,johnnyjim95802
+Wyoming,10,SOLD,chtinaz74
+NIU,7,SOLD,johnnyjim95802
+"Baylor (BB, M, LCA, HL, LRA)",10,SOLD,chtinaz74
+New Mexico,11,SOLD,kylecro1031
+"Indiana (BB, CC, M), Louisiana (BB)",18,SOLD,uriah81
+"Notre Dame (BB, CC, S, LCA, LRA), Oregon (CC)",19,SOLD,poedaniel
+"Navy (LCA, HL)",5,SOLD,johnnyjim95802
+Illinois,7,SOLD,postman_515
+"Florida (BB, CC, S, LCA, FA, HL), Memphis, TCU (BB, CC, M), Washington (BB, CC)",35,SOLD,rustid
+"Appalachian State (FA), Virginia Tech",19,SOLD,poedaniel
+Florida State (LRA),10,SOLD,postman_515
+#14,1,OPEN,

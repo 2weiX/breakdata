@@ -1,11 +1,9 @@
 spot,price,state,buyer
-Baltimore Ravens,179,OPEN,
 Carolina Panthers,199,OPEN,
-Chicago Bears,389,OPEN,
-Cincinnati Bengals,329,OPEN,
-Detroit Lions,209,OPEN,
 Green Bay Packers,149,OPEN,
 Miami Dolphins,169,OPEN,
 "New York Giants, Browns",400,SOLD,ballgame94oh
 New York Jets,209,OPEN,
 Washington Commanders,189,OPEN,
+"Ravens, Bears, Lions",650,SOLD,peakcardadventures
+Cincinnati Bengals,290,SOLD,4k_cardzz
