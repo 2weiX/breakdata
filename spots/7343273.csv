@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,3,SOLD,generalfive1
+Atlanta Falcons,53,SOLD,tformation
+Baltimore Ravens,145,SOLD,danaticats
+Buffalo Bills,157,SOLD,weijulia09976
+Carolina Panthers,67,SOLD,initiativewon
+Chicago Bears,145,SOLD,delidad3
+Cincinnati Bengals,81,SOLD,onlysportfanz
+Cleveland Browns,76,SOLD,bglenn1522
+Dallas Cowboys,16,SOLD,jcarroll57
+Denver Broncos,126,SOLD,delidad3
+Detroit Lions,53,SOLD,bglenn1522
+Green Bay Packers,170,SOLD,wildcats2686
+Houston Texans,56,SOLD,weijulia09976
+Indianapolis Colts,60,SOLD,weijulia09976
+Jacksonville Jaguars,60,SOLD,weijulia09976
+Kansas City Chiefs,182,SOLD,wildcats2686
+Las Vegas Raiders,175,SOLD,hartbreaksnsingles
+Los Angeles Chargers,140,SOLD,weijulia09976
+Los Angeles Rams,150,SOLD,danaticats
+Miami Dolphins,48,SOLD,steamymotorboat
+Minnesota Vikings,190,SOLD,weijulia09976
+New England Patriots,155,SOLD,danaticats
+New Orleans Saints,39,SOLD,onlysportfanz
+New York Giants,160,SOLD,wildcats2686
+New York Jets,55,SOLD,tformation
+Philadelphia Eagles,167,SOLD,delidad3
+Pittsburgh Steelers,260,SOLD,flandersnj32
+San Francisco 49ers,136,SOLD,onlysportfanz
+Seattle Seahawks,175,SOLD,wildcats2686
+Tampa Bay Buccaneers,165,SOLD,interestedparty
+Tennessee Titans,58,SOLD,bglenn1522
+Washington Commanders,53,SOLD,bglenn1522
+MISC,250,SOLD,flandersnj32
+T,165,SOLD,weijulia09976
+T,167,SOLD,wildcats2686
+T,160,SOLD,wildcats2686
+T,150,SOLD,delidad3
+T,151,SOLD,delidad3
+T,132,SOLD,wildcats2686
+T,170,SOLD,interestedparty
+T,160,SOLD,delidad3
+T,160,SOLD,interestedparty
+T,57,SOLD,initiativewon
+T,64,SOLD,initiativewon
+T,53,SOLD,bglenn1522

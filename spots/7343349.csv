@@ -1,34 +1,49 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,46,SOLD,bglenn1522
+Atlanta Falcons,70,SOLD,cooperdejawn
+Baltimore Ravens,222,SOLD,calmer_than_you_are
+Buffalo Bills,61,SOLD,buzzy_sports
+Carolina Panthers,46,SOLD,bglenn1522
+Chicago Bears,225,SOLD,weijulia09976
+Cincinnati Bengals,43,SOLD,bglenn1522
+Cleveland Browns,220,SOLD,cooperdejawn
+Dallas Cowboys,166,SOLD,wildcats2686
+Denver Broncos,155,SOLD,troymarcyes
+Detroit Lions,211,SOLD,wildcats2686
+Green Bay Packers,183,SOLD,jjmac8729
+Houston Texans,40,SOLD,buzzy_sports
+Indianapolis Colts,44,SOLD,bglenn1522
+Jacksonville Jaguars,38,SOLD,steamymotorboat
+Kansas City Chiefs,190,SOLD,dman2525
+Las Vegas Raiders,165,SOLD,calmer_than_you_are
+Los Angeles Chargers,77,SOLD,weijulia09976
+Los Angeles Rams,217,SOLD,wildcats2686
+Miami Dolphins,24,SOLD,devils44
+Minnesota Vikings,227,SOLD,hartbreaksnsingles
+New England Patriots,64,SOLD,steamymotorboat
+New Orleans Saints,52,SOLD,wildcats2686
+New York Giants,223,SOLD,calmer_than_you_are
+New York Jets,60,SOLD,ralph10431
+Philadelphia Eagles,180,SOLD,steamymotorboat
+Pittsburgh Steelers,180,SOLD,calmer_than_you_are
+San Francisco 49ers,116,SOLD,jcarroll57
+Seattle Seahawks,196,SOLD,wildcats2686
+Tampa Bay Buccaneers,58,SOLD,buzzy_sports
+Tennessee Titans,54,SOLD,ralph10431
+Washington Commanders,226,SOLD,weijulia09976
+MISC,44,SOLD,bglenn1522
+T,30,SOLD,jaxpav
+T,211,SOLD,wildcats2686
+T,204,SOLD,calmer_than_you_are
+T,230,SOLD,wildcats2686
+T,276,SOLD,cooperdejawn
+T,190,SOLD,troymarcyes
+T,190,SOLD,calmer_than_you_are
+T,170,SOLD,jjmac8729
+t,136,SOLD,steamymotorboat
+T,30,SOLD,jaxpav
+T,35,SOLD,weijulia09976
+T,94,SOLD,weijulia09976
+T,54,SOLD,buzzy_sports
+T,81,SOLD,cooperdejawn
+T,16,SOLD,bglenn1522

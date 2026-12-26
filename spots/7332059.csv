@@ -1,18 +1,18 @@
 spot,price,state,buyer
 "Arizona, Los Angeles Rams, 49ers, Seahawks/ Remaining Big Ten, including Penn State, Nebraska, and Iowa",34.2,SOLD,vonphilster
 "Atlanta, Carolina, New Orleans, Tampa Bay",18,SOLD,mattbro66488
-"Baltimore, Cincinnati, Cleveland, Pittsburgh",20,OPEN,
-"Buffalo, Miami, New England, New York Jets",25,OPEN,
+"Baltimore, Cincinnati, Cleveland, Pittsburgh",10,SOLD,stevemon30606
+"Buffalo, Miami, New England, New York Jets",15,SOLD,bigpackmann
 "Chicago, Detroit, Green Bay, Minnesota",28,SOLD,kgmocha10
-"Dallas, New York Giants, Eagles, Commanders",28,OPEN,
-"Denver, Chiefs, Las Vegas Raiders, Chargers",31,OPEN,
+"Dallas, New York Giants, Eagles, Commanders",16,SOLD,masonnich03
+"Denver, Chiefs, Las Vegas Raiders, Chargers",21,SOLD,stevemon30606
 "Houston, Colts, Jaguars, Titans",18,SOLD,justzano
 Texas,40,SOLD,willybumbumtha3rd
 Notre Dame,38,SOLD,armyvet_11b
 Michigan & Texas A&M,61,SOLD,turcowski
 Miami,30.4,SOLD,vonphilster
 Ohio St.,30,SOLD,wembeastmode
-Oregon,36,OPEN,
+Oregon,30,SOLD,bigpackmann
 Oklahoma St. ,24.8,SOLD,dtruitt
 Georgia,26,SOLD,mattbro66488
 Oklahoma,21,SOLD,txbandit817
@@ -26,3 +26,4 @@ Florida & Remaining SEC,20.8,SOLD,vonphilster
 Texas Tech + BYU,13.3,SOLD,bluelazereyes
 "Remaining Big 12, including Utah",15,SOLD,vonphilster
 All other colleges,10,SOLD,alexandercas34207
+Oregon,26,SOLD,masonnich03

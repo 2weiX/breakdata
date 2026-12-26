@@ -1,50 +1,51 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Ohio State,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-"SEC Others (Arkansas, Florida, LSU, Missouri, Oklahoma, South Carolina, Tennessee)",,OPEN,
-"ACC Others + Others (California, Clemson, Duke, FSU, Georgia Tech, North Carolina, Pitt, SMU, Stanford)",,OPEN,
-"BIG 12 Others (Arizona State, Houston Kansas State, TCU, Texas Tech)",,OPEN,
-BIG 10 Others (No Ohio State & Oregon),,OPEN,
-Washington Commanders,,OPEN,
-Kansas City Chiefs,,OPEN,
-Georgia,,OPEN,
-Oregon,,OPEN,
-Ole Miss,,OPEN,
-Alabama,,OPEN,
-BYU,,OPEN,
-Indiana,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Texas,,OPEN,
-USC,,OPEN,
+Arizona Cardinals,40,SOLD,gmoney1250
+Atlanta Falcons,31,SOLD,kobeblast
+Baltimore Ravens,1,SOLD,thehoot27
+Buffalo Bills,32,SOLD,ripunclephil
+Carolina Panthers,32,SOLD,ripunclephil
+Chicago Bears,34,SOLD,coachcharrison
+Cincinnati Bengals,38,SOLD,chubbachubbachoochoo
+Cleveland Browns,48,SOLD,allthewrongmoves
+Dallas Cowboys,38,SOLD,gmoney1250
+Denver Broncos,32,SOLD,coachcharrison
+Detroit Lions,38,SOLD,msilvia89
+Green Bay Packers,45,SOLD,hockeytripp26
+Houston Texans,36,SOLD,feldmancardshow
+Indianapolis Colts,41,SOLD,kevin06909
+Jacksonville Jaguars,37,SOLD,ant_man81
+Las Vegas Raiders,40,SOLD,msilvia89
+Los Angeles Chargers,13,SOLD,hockeytripp26
+Los Angeles Rams,36,SOLD,duchess92jm
+Miami Dolphins,39,SOLD,allthewrongmoves
+Minnesota Vikings,43,SOLD,lowemoney
+New England Patriots,42,SOLD,msilvia89
+New Orleans Saints,35,SOLD,thehoot27
+New York Giants,31,SOLD,feldmancardshow
+New York Jets,36,SOLD,msilvia89
+Philadelphia Eagles,43,SOLD,feldmancardshow
+Pittsburgh Steelers,37,SOLD,daytondrilling
+San Francisco 49ers,37,SOLD,msilvia89
+Seattle Seahawks,36,SOLD,shaegolf
+Tampa Bay Buccaneers,39,SOLD,gmoney1250
+Tennessee Titans,42,SOLD,jase96950
+Ohio State,36,SOLD,duchess92jm
+Notre Dame,37,SOLD,feldmancardshow
+Miami,39,SOLD,ryancas22002
+"SEC Others (Arkansas, Florida, LSU, Missouri, Oklahoma, South Carolina, Tennessee)",42,SOLD,thebrimsontide
+"ACC Others + Others (California, Clemson, Duke, FSU, Georgia Tech, North Carolina, Pitt, SMU, Stanford)",35,SOLD,shaegolf
+"BIG 12 Others (Arizona State, Houston Kansas State, TCU, Texas Tech)",38,SOLD,daytondrilling
+BIG 10 Others (No Ohio State & Oregon),36,SOLD,feldmancardshow
+Washington Commanders,36,SOLD,ant_man81
+Kansas City Chiefs,36,SOLD,ant_man81
+Georgia,36,SOLD,jase96950
+Oregon,41,SOLD,chubbachubbachoochoo
+Ole Miss,37,SOLD,msilvia89
+Alabama,35,SOLD,thehoot27
+BYU,36,SOLD,chubbachubbachoochoo
+Indiana,37,SOLD,msilvia89
+Oklahoma State,34,SOLD,jase96950
+Texas A&M,38,SOLD,msilvia89
+Texas,36,SOLD,msilvia89
+USC,32,SOLD,coachcharrison
+#1,37,SOLD,brobun
