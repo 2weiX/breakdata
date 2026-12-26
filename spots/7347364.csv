@@ -1,33 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,3,SOLD,amandaham15831
+Baltimore Ravens,7,SOLD,amandaham15831
+Buffalo Bills,23,SOLD,wcm1024
+Carolina Panthers,22,SOLD,kilovictory
+Chicago Bears,11,SOLD,goodson1
+Cincinnati Bengals,9,SOLD,deathamphetamine
+Dallas Cowboys,14,SOLD,hsalinasjr
+Green Bay Packers,10,SOLD,longo33
+Houston Texans,11,SOLD,tkboy
+Jacksonville Jaguars,8,SOLD,chaoschris1221
+Kansas City Chiefs,7,SOLD,donnievegas1968
+Miami Dolphins,9,SOLD,deathamphetamine
+New Orleans Saints,15,SOLD,wcm1024
+Pittsburgh Steelers,12,SOLD,wcm1024
+Seattle Seahawks,10,SOLD,meansilverback
+Tennessee Titans,6,SOLD,meansilverback
+"Los Angeles Chargers, San Francisco 49ers",16,SOLD,wcm1024
+"Detroit Lions, Minnesota Vikings",21,SOLD,amandaham15831
+"Las Vegas Raiders, Los Angeles Rams",20,SOLD,amandaham15831
+"New York Giants, Washington Commanders",26,SOLD,kilovictory
+"Indianapolis Colts, New England Patriots",24,SOLD,hsalinasjr
+"Philadelphia Eagles, Tampa Bay Buccaneers",21,SOLD,amandaham15831
+"Cleveland Browns, Denver Broncos",19,SOLD,kilovictory
+"Atlanta Falcons, New York Jets",13,SOLD,kilovictory
