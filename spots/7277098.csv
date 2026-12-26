@@ -1,17 +1,20 @@
 spot,price,state,buyer
-Arizona Cardinals,26,OPEN,
+Arizona Cardinals,22,SOLD,johnfalador
 Atlanta Falcons,4.2,SOLD,kamiro92
 Baltimore Ravens,10.4,SOLD,brianhigh18
+Buffalo Bills,19.2,SOLD,glennleigh93
 Carolina Panthers,4.2,SOLD,kamiro92
 Chicago Bears,10.5,SOLD,kamiro92
-Cleveland Browns,9,OPEN,
+Cincinnati Bengals,9.6,SOLD,glennleigh93
+Cleveland Browns,9,SOLD,gavinhom
 Dallas Cowboys,18,OPEN,
 Denver Broncos,7.65,SOLD,208highdeserthobby
 Detroit Lions,16,OPEN,
-Green Bay Packers,11,OPEN,
+Green Bay Packers,8,SOLD,gavinhom
 Houston Texans,10,OPEN,
-Indianapolis Colts,7,OPEN,
+Indianapolis Colts,5,SOLD,gavinhom
 Jacksonville Jaguars,3.5,SOLD,kamiro92
+Kansas City Chiefs,20,SOLD,lo_bros_cards
 Las Vegas Raiders,25,SOLD,kamiro92
 Los Angeles Chargers,4.9,SOLD,kamiro92
 Los Angeles Rams,30,OPEN,
@@ -20,14 +23,11 @@ Minnesota Vikings,9.6,SOLD,brianhigh18
 New England Patriots,10,SOLD,nopantslachance
 New Orleans Saints,3.5,SOLD,kamiro92
 New York Giants,18,OPEN,
-New York Jets,22,OPEN,
-Philadelphia Eagles,14,OPEN,
-Pittsburgh Steelers,22,OPEN,
+New York Jets,16,OPEN,
+Philadelphia Eagles,12,SOLD,johnfalador
+Pittsburgh Steelers,17,SOLD,johnfalador
 San Francisco 49ers,12,SOLD,beorn360
 Seattle Seahawks,5.6,SOLD,jamescah33131
 Tampa Bay Buccaneers,5.6,SOLD,kamiro92
 Tennessee Titans,3.5,SOLD,kamiro92
 Washington Commanders,8,SOLD,swagpaints
-Buffalo Bills,19.2,SOLD,glennleigh93
-Cincinnati Bengals,9.6,SOLD,glennleigh93
-Kansas City Chiefs,20,SOLD,lo_bros_cards

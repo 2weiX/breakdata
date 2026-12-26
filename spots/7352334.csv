@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+#1,112,SOLD,cboyd8891
+Pittsburgh Steelers,116,SOLD,cboyd8891
+#3,116,SOLD,mywifesaidno1
+San Francisco 49ers,120,SOLD,cboyd8891
+Detroit Lions,116,SOLD,mywifesaidno1
+Washington Commanders,121,SOLD,scottrob99
+Minnesota Vikings,116,SOLD,mywifesaidno1
+Tennessee Titans,120,SOLD,cboyd8891
+Las Vegas Raiders,133,SOLD,nick1103
+Buffalo Bills,135,SOLD,cboyd8891
+Cleveland Browns,135,SOLD,slimreaper28
+Cincinnati Bengals,140,SOLD,mywifesaidno1
+Miami Dolphins,139,SOLD,slimreaper28
+Los Angeles Rams,140,SOLD,cboyd8891
+New York Giants,140,SOLD,slimreaper28
+Chicago Bears,150,SOLD,mnsportsguys23
+Miscellaneous,145,SOLD,mnsportsguys23
+New Orleans Saints,155,SOLD,mnsportsguys23
+Green Bay Packers,160,SOLD,mnsportsguys23
+Philadelphia Eagles,126,SOLD,mywifesaidno1
+Kansas City Chiefs,131,SOLD,mywifesaidno1
+Denver Broncos,135,SOLD,mnsportsguys23
+Atlanta Falcons,131,SOLD,mywifesaidno1
+Carolina Panthers,135,SOLD,mnsportsguys23
+Baltimore Ravens,131,SOLD,mywifesaidno1
+#26,112,SOLD,mywifesaidno1
+Los Angeles Chargers,116,SOLD,mywifesaidno1
+Dallas Cowboys,112,SOLD,mywifesaidno1
+Arizona Cardinals,63,SOLD,3putt4double
+New York Jets,58,SOLD,3putt4double
+Seattle Seahawks,65,SOLD,3putt4double
+Jacksonville Jaguars,54,SOLD,mjskradski
+Houston Texans,66,SOLD,danpov17
+Tampa Bay Buccaneers,69,SOLD,gunn_colton
+New England Patriots,82,SOLD,cboyd8891
+Indianapolis Colts,60,SOLD,gunn_colton

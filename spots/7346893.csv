@@ -1,12 +1,12 @@
 spot,price,state,buyer
-Division 1,,OPEN,
-Division 2,,OPEN,
-Division 3,,OPEN,
-Division 4,,OPEN,
-Division 5,,OPEN,
-Division 6,,OPEN,
-Division 7,,OPEN,
-Division 8,,OPEN,
-Division 9,,OPEN,
-Division 10,,OPEN,
-Division 11,,OPEN,
+Division 5,11,SOLD,danadou
+Division 10,1,SOLD,danadou
+Division 9,12,SOLD,danadou
+Division 4,38,SOLD,danadou
+Division 2,26,SOLD,twizzlep
+Division 8,12,SOLD,danadou
+Division 7,18,SOLD,danadou
+Division 6,38,SOLD,badgerlando
+Division 1,27,SOLD,nlindstrom84
+Division 11,34,SOLD,nlindstrom84
+Division 3,28,SOLD,danadou

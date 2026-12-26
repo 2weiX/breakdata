@@ -1,33 +1,18 @@
 spot,price,state,buyer
-Arizona Cardinals,14,OPEN,
-Atlanta Falcons,9,OPEN,
-Baltimore Ravens,9,OPEN,
-Buffalo Bills,14,OPEN,
-Carolina Panthers,10,OPEN,
-Chicago Bears,14,OPEN,
-Cincinnati Bengals,12,OPEN,
-Cleveland Browns,12,OPEN,
-Dallas Cowboys,12,OPEN,
-Denver Broncos,10,OPEN,
+Arizona Cardinals,11.2,SOLD,driver2270
+Atlanta Falcons,70,SOLD,harrydunn
+Buffalo Bills,11.9,SOLD,driver2270
+Chicago Bears,14,SOLD,beardownrips
+Cincinnati Bengals,10.2,SOLD,driver2270
+Denver Broncos,10,SOLD,sdmfberzerker
 Detroit Lions,10,SOLD,harrydunn
-Green Bay Packers,10,OPEN,
-Houston Texans,9,OPEN,
-Indianapolis Colts,9,OPEN,
-Jacksonville Jaguars,10,OPEN,
-Kansas City Chiefs,15,OPEN,
-Las Vegas Raiders,24,OPEN,
-Los Angeles Chargers,10,OPEN,
-Los Angeles Rams,16,OPEN,
-Miami Dolphins,11,OPEN,
-Minnesota Vikings,10,OPEN,
-New England Patriots,12,OPEN,
-New Orleans Saints,12,OPEN,
-New York Giants,14,OPEN,
-New York Jets,11,OPEN,
+Green Bay Packers,8,SOLD,sdmfberzerker
+Kansas City Chiefs,12,SOLD,driver2270
+Las Vegas Raiders/Cowboys,30,SOLD,harrydunn
+Minnesota Vikings,8,SOLD,stmaad
+New England Patriots,10,SOLD,mandos_bounties
+New York Giants/Seahawks,20,SOLD,mandos_bounties
 Philadelphia Eagles,7.2,SOLD,branson91
-Pittsburgh Steelers,9,OPEN,
-San Francisco 49ers,11,OPEN,
-Seattle Seahawks,11,OPEN,
-Tampa Bay Buccaneers,11,OPEN,
+San Francisco 49ers,8.8,SOLD,driver2270
+Tampa Bay Buccaneers,8.8,SOLD,stone_in_michigan
 Tennessee Titans,16,SOLD,blainepete
-Washington Commanders,11,OPEN,

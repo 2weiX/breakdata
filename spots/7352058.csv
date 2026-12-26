@@ -1,32 +1,16 @@
 spot,price,state,buyer
-Arizona Cardinals,19,OPEN,
-Atlanta Falcons,7,OPEN,
-Baltimore Ravens,10,OPEN,
 Buffalo Bills,15,SOLD,peoplebelive
-Carolina Panthers,9,OPEN,
 Chicago Bears,12,SOLD,makten
-Cincinnati Bengals,10,OPEN,
-Cleveland Browns,8,OPEN,
+Cincinnati Bengals,10,SOLD,thederren
 Denver Broncos,12,SOLD,peoplebelive
-Detroit Lions,10,OPEN,
-Green Bay Packers,9,OPEN,
-Houston Texans,6,OPEN,
-Indianapolis Colts,6,OPEN,
-Jacksonville Jaguars,7,OPEN,
-Kansas City Chiefs,19,OPEN,
+Jacksonville Jaguars,6.3,SOLD,thederren
 Las Vegas Raiders,34,SOLD,peoplebelive
-Los Angeles Chargers,6,OPEN,
-Los Angeles Rams,23,OPEN,
-Miami Dolphins,7,OPEN,
 Minnesota Vikings,9,SOLD,bigdome
-New England Patriots,19,OPEN,
-New Orleans Saints,10,OPEN,
-New York Giants,14,OPEN,
-New York Jets,11,OPEN,
-Philadelphia Eagles,9,OPEN,
-Pittsburgh Steelers,12,OPEN,
+New England Patriots,17.1,SOLD,thederren
+New York Jets,11,SOLD,thederren
+Philadelphia Eagles,9,SOLD,delawareknifeguy
 San Francisco 49ers,9,SOLD,makten
 Seattle Seahawks,7,SOLD,makten
-Tampa Bay Buccaneers,15,OPEN,
 Tennessee Titans,13.5,SOLD,stephenang30023
-Washington Commanders,8,OPEN,
+Washington Commanders,8,SOLD,thederren
+Ravens Cards Falcons Panthers Browns Lions Packers Texans Colts Chiefs Chargers Rams Fins Saints Giants Steelers Bucs,170,SOLD,silverslugercards

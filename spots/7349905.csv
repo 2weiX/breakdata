@@ -1,38 +1,50 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
+DOWNTOWN,130,SOLD,endzonechasers
+Jacksonville Jaguars,148,SOLD,shuntshu
+T,120,SOLD,endzonechasers
+Los Angeles Chargers,125,SOLD,endzonechasers
+T,125,SOLD,bryog
+Chicago Bears,130,SOLD,peterrab53119
+Pittsburgh Steelers,120,SOLD,endzonechasers
+Kansas City Chiefs,120,SOLD,endzonechasers
+Cleveland Browns,110,SOLD,bryog
+New York Giants,27,SOLD,hartbreaksnsingles
+MISC,112,SOLD,endzonechasers
+T,140,SOLD,hartbreaksnsingles
+DOWNTOWN,137,SOLD,peterrab53119
+DOWNTOWN,116,SOLD,bryog
+Green Bay Packers,112,SOLD,bigjohn1204
+New England Patriots,113,SOLD,bigjohn1204
+T,100,SOLD,bigjohn1204
+Buffalo Bills,131,SOLD,allen2626
+Denver Broncos,111,SOLD,bigjohn1204
+Dallas Cowboys,121,SOLD,bigjohn1204
+San Francisco 49ers,106,SOLD,bigjohn1204
+T,99,SOLD,bigjohn1204
+Baltimore Ravens,99,SOLD,steamymotorboat
+Philadelphia Eagles,101,SOLD,bigjohn1204
+T,105,SOLD,steamymotorboat
+T,107,SOLD,steamymotorboat
+Los Angeles Rams,86,SOLD,allen2626
+Cincinnati Bengals,74,SOLD,bigjohn1204
+T,11,SOLD,allen2626
+Tampa Bay Buccaneers,62,SOLD,peterupinyou85
+T,57,SOLD,steamymotorboat
+Las Vegas Raiders,61,SOLD,steamymotorboat
+Atlanta Falcons,60,SOLD,dman2525
+T,71,SOLD,tomscuz00
+Detroit Lions,90,SOLD,tomscuz00
+Minnesota Vikings,94,SOLD,dman2525
+Seattle Seahawks,75,SOLD,tomscuz00
+T,78,SOLD,dman2525
+Washington Commanders,70,SOLD,steamymotorboat
+T,75,SOLD,dman2525
+New Orleans Saints,65,SOLD,steamymotorboat
+Arizona Cardinals,67,SOLD,peterrab53119
+Carolina Panthers,68,SOLD,countrycards27
+DOWNTOWN,72,SOLD,peterrab53119
+Indianapolis Colts,20,SOLD,peterupinyou85
+Tennessee Titans,26,SOLD,northern_fisherman
+Houston Texans,7,SOLD,allen2626
+New York Jets,18,SOLD,countrycards27
+Miami Dolphins,20,SOLD,weijulia09976

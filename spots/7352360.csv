@@ -2,7 +2,7 @@ spot,price,state,buyer
 AFC NORTH ,130,OPEN,
 AFC EAST,155,OPEN,
 AFC South,130,OPEN,
-AFC West,180,OPEN,
+AFC West,155,SOLD,bricecog
 NFC North,105,SOLD,jheals1985cardz
 NFC South,100,OPEN,
 NFC West ,170,OPEN,

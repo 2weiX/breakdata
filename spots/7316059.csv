@@ -1,31 +1,20 @@
 spot,price,state,buyer
-Arizona Cardinals,25,OPEN,
-Atlanta Falcons,15,OPEN,
-Baltimore Ravens,15,OPEN,
-Carolina Panthers,20,OPEN,
-Cincinnati Bengals,25,OPEN,
-Cleveland Browns,25,OPEN,
-Dallas Cowboys,20,OPEN,
-Denver Broncos,20,OPEN,
-Detroit Lions,20,OPEN,
+Atlanta Falcons,8,SOLD,hashytag
+Baltimore Ravens,10,SOLD,stratosberg
+Buffalo Bills,36,SOLD,boyo047
+Carolina Panthers,12,SOLD,firedork_54235
+Chicago Bears,28,SOLD,boyo047
+Cleveland Browns,18,SOLD,firedork_54235
+Denver Broncos,12,SOLD,stratosberg
 Green Bay Packers,25,SOLD,firedork_54235
-Houston Texans,15,OPEN,
-Jacksonville Jaguars,20,OPEN,
-Las Vegas Raiders,75,OPEN,
-Los Angeles Rams,20,OPEN,
-Miami Dolphins,15,OPEN,
-New England Patriots,35,OPEN,
-New Orleans Saints,20,OPEN,
-New York Giants,25,OPEN,
-New York Jets,15,OPEN,
-Philadelphia Eagles,20,OPEN,
-Pittsburgh Steelers,20,OPEN,
-San Francisco 49ers,30,OPEN,
-Seattle Seahawks,20,OPEN,
-Tampa Bay Buccaneers,20,OPEN,
-Tennessee Titans,40,OPEN,
+Houston Texans,10,SOLD,hashytag
+Kansas City Chiefs,20,SOLD,boyo047
+Las Vegas Raiders,50,SOLD,uptruebreed
+Miami Dolphins,12,SOLD,jamesnev14725
+Philadelphia Eagles,14,SOLD,hashytag
 Washington Commanders,16,SOLD,jlg84
 "Vikings, Chargers, Colts",35,SOLD,stratosberg
-Buffalo Bills,36,SOLD,boyo047
-Chicago Bears,28,SOLD,boyo047
-Kansas City Chiefs,20,SOLD,boyo047
+"Giants, Rams, Jets, 49ers",55,SOLD,hashytag
+"Bengals, Lions, Patriots, Seahawks",70,SOLD,buzzlit3beer
+"Jaguars, Cardinals",35,SOLD,jags52
+Closing Deal 5 Teams,75,SOLD,hashytag

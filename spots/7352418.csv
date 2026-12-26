@@ -1,2 +1,13 @@
 spot,price,state,buyer
-#1,1,OPEN,
+"Baltimore Ravens, New Orleans Saints",18,SOLD,donalbr622
+"Dallas Cowboys, Kansas City Chiefs, Los Angeles Chargers, New York Jets",39,SOLD,billielalag
+"Arizona Cardinals, Buffalo Bills, Chicago Bears, Detroit Lions, Houston Texans, New York Giants",46,SOLD,billielalag
+"Cincinnati Bengals, Las Vegas Raiders, Tennessee Titans",27,SOLD,donalbr622
+"Jacksonville Jaguars, Los Angeles Rams, New England Patriots",27,SOLD,bigsexymn007
+"Cleveland Browns, Tampa Bay Buccaneers, Washington Commanders",26,SOLD,hashytag
+"Atlanta Falcons, Indianapolis Colts, Miami Dolphins, Seattle Seahawks",34,SOLD,hashytag
+Minnesota Vikings,11,SOLD,bigsexymn007
+"Philadelphia Eagles, Pittsburgh Steelers",18,SOLD,hashytag
+"Green Bay Packers, San Francisco 49ers",19,SOLD,okie_cardz
+Denver Broncos,11,SOLD,hashytag
+Carolina Panthers,8,SOLD,donalbr622

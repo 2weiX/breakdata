@@ -1,12 +1,12 @@
 spot,price,state,buyer
-Division 1,,OPEN,
-Division 2,,OPEN,
-Division 3,,OPEN,
-Division 4,,OPEN,
-Division 5,,OPEN,
-Division 6,,OPEN,
-Division 7,,OPEN,
-Division 8,,OPEN,
-Division 9,,OPEN,
-Division 10,,OPEN,
-Division 11,,OPEN,
+Division 8,32,SOLD,spazaletto
+Division 1,30,SOLD,danadou
+Division 9,23,SOLD,javiercel
+Division 7,24,SOLD,danadou
+Division 11,25,SOLD,gemmedat
+Division 4,22,SOLD,danadou
+Division 2,26,SOLD,spazaletto
+Division 6,27,SOLD,spazaletto
+Division 5,35,SOLD,danadou
+Division 10,40,SOLD,spazaletto
+Division 3,35,SOLD,spazaletto

@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,36,OPEN,
+Arizona Cardinals,28,SOLD,jonassch1328
+Atlanta Falcons,14,SOLD,mjjunior90
 Baltimore Ravens,20.4,SOLD,dahle1977christian
 Buffalo Bills,28,SOLD,albertvdk
 Carolina Panthers,11.2,SOLD,shocksi
-Cleveland Browns,28,OPEN,
-Dallas Cowboys,28,OPEN,
+Chicago Bears,40,SOLD,mjjunior90
+Cincinnati Bengals,19,SOLD,mjjunior90
+Cleveland Browns,19,SOLD,mhpatrick
+Dallas Cowboys,21,SOLD,mikeb29688
 Denver Broncos,20.4,SOLD,shocksi
 Detroit Lions,19.2,SOLD,collectorio
 Green Bay Packers,14,SOLD,finstephan
 Houston Texans,10,SOLD,felixleu83738
-Indianapolis Colts,14,OPEN,
-Jacksonville Jaguars,24,OPEN,
+Indianapolis Colts,7,SOLD,barabas34
+Jacksonville Jaguars,18,SOLD,quehlgeist
 Kansas City Chiefs,50,SOLD,soenke23
 Las Vegas Raiders,56,SOLD,rivengton
-Los Angeles Chargers,20,OPEN,
-Los Angeles Rams,50,OPEN,
-Minnesota Vikings,18,SOLD,dansch33128
-New York Jets,28,OPEN,
-Philadelphia Eagles,28,OPEN,
-San Francisco 49ers,23.8,SOLD,torius82
-Tampa Bay Buccaneers,28,SOLD,adhsfretchen
-Washington Commanders,20.4,SOLD,torius82
-Atlanta Falcons,14,SOLD,mjjunior90
-Chicago Bears,40,SOLD,mjjunior90
-Cincinnati Bengals,19,SOLD,mjjunior90
+Los Angeles Chargers,2,SOLD,mjjunior90
+Los Angeles Rams,50,SOLD,grma1989
 Miami Dolphins,8,SOLD,barabas34
+Minnesota Vikings,18,SOLD,dansch33128
 New England Patriots,40,SOLD,bighoffes80
 New Orleans Saints,28,SOLD,mjjunior90
 New York Giants,28,SOLD,mjjunior90
+New York Jets,22.4,SOLD,mhpatrick
+Philadelphia Eagles,19,SOLD,tjoma1994
 Pittsburgh Steelers,22.4,SOLD,bokeeh
+San Francisco 49ers,23.8,SOLD,torius82
 Seattle Seahawks,24,SOLD,mjjunior90
+Tampa Bay Buccaneers,28,SOLD,adhsfretchen
 Tennessee Titans,32,SOLD,deusmaximus
+Washington Commanders,20.4,SOLD,torius82

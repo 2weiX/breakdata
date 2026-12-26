@@ -1,0 +1,38 @@
+spot,price,state,buyer
+#1,7,SOLD,donalbr622
+Carolina Panthers,9,SOLD,junniasr
+Minnesota Vikings,10,SOLD,higher32
+Cleveland Browns,11,SOLD,benniepue
+#5,11,SOLD,donalbr622
+Indianapolis Colts,11,SOLD,benniepue
+New York Giants,14,SOLD,donalbr622
+Denver Broncos,14,SOLD,donalbr622
+SELECT BLASTER,14,SOLD,benniepue
+SELECT BLASTER,15,SOLD,nickhaze356
+Baltimore Ravens,10,SOLD,donalbr622
+Chicago Bears,8,SOLD,donalbr622
+New Orleans Saints,10,SOLD,donalbr622
+San Francisco 49ers,10,SOLD,donalbr622
+Jacksonville Jaguars,9,SOLD,dmvdreamers
+Las Vegas Raiders,8,SOLD,dmvdreamers
+Arizona Cardinals,11,SOLD,donalbr622
+Tampa Bay Buccaneers,11,SOLD,donalbr622
+New England Patriots,11,SOLD,donalbr622
+Pittsburgh Steelers,11,SOLD,donalbr622
+Los Angeles Rams,11,SOLD,donalbr622
+Houston Texans,12,SOLD,donalbr622
+Miami Dolphins,15,SOLD,pandamoney4638
+Philadelphia Eagles,13,SOLD,higher32
+Cincinnati Bengals,8,SOLD,donalbr622
+SELECT BLASTER,9,SOLD,donalbr622
+New York Jets,8,SOLD,donalbr622
+Buffalo Bills,10,SOLD,donalbr622
+Atlanta Falcons,9,SOLD,donalbr622
+Los Angeles Chargers,11,SOLD,donalbr622
+SELECT BLASTER,10,SOLD,dmvdreamers
+Green Bay Packers,6,SOLD,nickhaze356
+Dallas Cowboys,6,SOLD,nickhaze356
+Seattle Seahawks,6,SOLD,nickhaze356
+Tennessee Titans,7,SOLD,nickhaze356
+Detroit Lions,3,SOLD,modena16
+Washington Commanders,4,SOLD,modena16

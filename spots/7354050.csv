@@ -1,0 +1,38 @@
+spot,price,state,buyer
+Los Angeles Chargers,4,SOLD,benking77_82
+SELECT BLASTER,7,SOLD,dmvdreamers
+Dallas Cowboys,7,SOLD,dmvdreamers
+Jacksonville Jaguars,6,SOLD,pandamoney4638
+#5,8,SOLD,dmvdreamers
+Baltimore Ravens,6,SOLD,dmvdreamers
+Las Vegas Raiders,8,SOLD,donalbr622
+#8,7,SOLD,donalbr622
+Denver Broncos,10,SOLD,donalbr622
+New Orleans Saints,12,SOLD,donalbr622
+Detroit Lions,8,SOLD,donalbr622
+New England Patriots,9,SOLD,donalbr622
+Buffalo Bills,11,SOLD,donalbr622
+Tennessee Titans,9,SOLD,donalbr622
+Washington Commanders,12,SOLD,junniasr
+Chicago Bears,11,SOLD,junniasr
+Philadelphia Eagles,11,SOLD,donalbr622
+San Francisco 49ers,11,SOLD,donalbr622
+SELECT BLASTER,11,SOLD,donalbr622
+Carolina Panthers,15,SOLD,donalbr622
+Los Angeles Rams,12,SOLD,donalbr622
+Cleveland Browns,14,SOLD,donalbr622
+Indianapolis Colts,10,SOLD,donalbr622
+SELECT BLASTER,14,SOLD,pandamoney4638
+Cincinnati Bengals,7,SOLD,donalbr622
+Atlanta Falcons,8,SOLD,donalbr622
+New York Giants,7,SOLD,donalbr622
+Miami Dolphins,16,SOLD,donalbr622
+Green Bay Packers,11,SOLD,donalbr622
+Minnesota Vikings,10,SOLD,donalbr622
+Seattle Seahawks,12,SOLD,donalbr622
+SELECT BLASTER,14,SOLD,pandamoney4638
+Houston Texans,5,SOLD,dmvdreamers
+Tampa Bay Buccaneers,4,SOLD,dmvdreamers
+New York Jets,4,SOLD,higher32
+Pittsburgh Steelers,4,SOLD,tlwleo5
+Arizona Cardinals,3,SOLD,tlwleo5
