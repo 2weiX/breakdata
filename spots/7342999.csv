@@ -2,8 +2,8 @@ spot,price,state,buyer
 Arizona Cardinals,6,SOLD,shawnbutlersha
 Atlanta Falcons,7,OPEN,
 Baltimore Ravens,9,OPEN,
-Buffalo Bills,9,OPEN,
-Carolina Panthers,6,OPEN,
+Buffalo Bills,9,SOLD,lawnman9
+Carolina Panthers,6,SOLD,lawnman9
 Chicago Bears,9,SOLD,shawnbutlersha
 Cincinnati Bengals,9,SOLD,shawnbutlersha
 Cleveland Browns,7,SOLD,shawnbutlersha
@@ -25,7 +25,7 @@ New York Giants,8,OPEN,
 New York Jets,7,OPEN,
 Philadelphia Eagles,11,OPEN,
 Pittsburgh Steelers,11,OPEN,
-San Francisco 49ers,10,OPEN,
+San Francisco 49ers,10,SOLD,lawnman9
 Seattle Seahawks,8,OPEN,
 Tampa Bay Buccaneers,8,OPEN,
 Tennessee Titans,7,OPEN,
@@ -35,6 +35,6 @@ other acc,9,OPEN,
 big 12,11,OPEN,
 notre dame,6,SOLD,shawnbutlersha
 michigan,6,OPEN,
-miami,6,OPEN,
+miami,6,SOLD,shawnbutlersha
 south carolina,5,OPEN,
 high school,3,OPEN,

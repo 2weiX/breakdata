@@ -1,33 +1,24 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Tampa Bay Buccaneers,9,SOLD,kurtiserb
+"Buffalo Bills, Green Bay Packers",20,SOLD,wangchang
+Chicago Bears,15,SOLD,kurtiserb
+Cleveland Browns,16,SOLD,wangchang
+Tennessee Titans,15,SOLD,kurtiserb
+New Orleans Saints,16,SOLD,wangchang
+New England Patriots,11,SOLD,scottyjr11
+Cincinnati Bengals,15,SOLD,wangchang
+Carolina Panthers,14,SOLD,kurtiserb
+Los Angeles Rams,15,SOLD,wangchang
+Pittsburgh Steelers,14,SOLD,smwdna
+Kansas City Chiefs,14,SOLD,smwdna
+"Las Vegas Raiders, New York Jets",20,SOLD,smwdna
+Arizona Cardinals,15,SOLD,codygro1922
+"Baltimore Ravens, Los Angeles Chargers",27,SOLD,scottyjr11
+New York Giants,8,SOLD,kurtiserb
+Miami Dolphins,15,SOLD,wangchang
+Dallas Cowboys,12,SOLD,kurtiserb
+"Denver Broncos, Detroit Lions",25,SOLD,trashtalkinsob
+Washington Commanders,17,SOLD,clipperhandjermaine
+"Jacksonville Jaguars, Philadelphia Eagles",25,SOLD,trashtalkinsob
+"Indianapolis Colts, Minnesota Vikings",23,SOLD,clipperhandjermaine
+Atlanta Falcons,9,SOLD,cardshark78237

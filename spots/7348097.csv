@@ -1,15 +1,15 @@
 spot,price,state,buyer
-Indianapolis Colts,18,OPEN,
+Indianapolis Colts,12.75,SOLD,legendsandlyrics
 Houston Texans,18,OPEN,
 Los Angeles Chargers,18,OPEN,
 Green Bay Packers,18,OPEN,
 Miami Dolphins,23,OPEN,
-New York Jets,23,OPEN,
+New York Jets,16.5,SOLD,legendsandlyrics
 Seattle Seahawks,23,OPEN,
 Pittsburgh Steelers,23,OPEN,
 Carolina Panthers,23,OPEN,
 New Orleans Saints,26,OPEN,
-Atlanta Falcons,26,OPEN,
+Atlanta Falcons,18.5,SOLD,legendsandlyrics
 Minnesota Vikings,26,OPEN,
 New York Giants,26,OPEN,
 Cleveland Browns,29,OPEN,
