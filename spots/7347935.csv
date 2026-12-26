@@ -1,44 +1,50 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-USA,,OPEN,
-SUN BELT,,OPEN,
-MTN WEST,,OPEN,
-MAC + JAC,,OPEN,
-INDEPENDENT,,OPEN,
-AMERICAN,,OPEN,
-PAC 12,,OPEN,
-BIG 12,,OPEN,
-BIG 10,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
+Philadelphia Eagles,19,SOLD,austin981
+INDEPENDENT,18,SOLD,jonimode
+Chicago Bears,15,SOLD,austin981
+Cincinnati Bengals,17,SOLD,austin981
+Washington Commanders,17,SOLD,gmck19
+ACC,16,SOLD,bigdrehits
+Tampa Bay Buccaneers,17,SOLD,johnmor56061
+Minnesota Vikings,19,SOLD,scratcher19
+Denver Broncos,34,SOLD,scratcher19
+Tradeback,25,SOLD,gmck19
+San Francisco 49ers,30,SOLD,jwill104
+Cleveland Browns,23,SOLD,scratcher19
+Detroit Lions,27,SOLD,gmck19
+Tennessee Titans,18,SOLD,steveric_
+Tradeback,27,SOLD,steveric_
+Las Vegas Raiders,34,SOLD,gmck19
+Pittsburgh Steelers,23,SOLD,blue42motion
+Baltimore Ravens,23,SOLD,steveric_
+Indianapolis Colts,26,SOLD,steveric_
+#20,26,SOLD,jasonrob87862
+New England Patriots,26,SOLD,johnmor56061
+SUN BELT,26,SOLD,steveric_
+Dallas Cowboys,26,SOLD,bigdrehits
+BIG 10,25,SOLD,deathamphetamine
+Carolina Panthers,23,SOLD,johnmor56061
+BIG 12,28,SOLD,deathamphetamine
+MAC + JAC,27,SOLD,johnmor56061
+Houston Texans,29,SOLD,justinappleby
+Buffalo Bills,32,SOLD,steveric_
+New Orleans Saints,34,SOLD,steveric_
+New York Jets,26,SOLD,steveric_
+Tradeback,20,SOLD,justinappleby
+Tradeback,23,SOLD,justinappleby
+Tradeback,26,SOLD,steveric_
+Los Angeles Rams,23,SOLD,justinappleby
+SEC,25,SOLD,austin981
+PAC 12,22,SOLD,mlbcollector1998
+USA,25,SOLD,deathamphetamine
+Arizona Cardinals,20,SOLD,mlbcollector1998
+Jacksonville Jaguars,20,SOLD,deathamphetamine
+Atlanta Falcons,24,SOLD,adamife
+New York Giants,25,SOLD,adamife
+Kansas City Chiefs,25,SOLD,justinappleby
+Miami Dolphins,17,SOLD,treviett
+Los Angeles Chargers,20,SOLD,deathamphetamine
+Green Bay Packers,20,SOLD,treviett
+AMERICAN,16,SOLD,calripz
+Seattle Seahawks,15,SOLD,treviett
+MTN WEST,10,SOLD,johnmor56061

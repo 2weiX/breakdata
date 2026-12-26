@@ -1,9 +1,9 @@
 spot,price,state,buyer
 Arizona Cardinals,26,OPEN,
-Atlanta Falcons,6,OPEN,
-Baltimore Ravens,13,OPEN,
+Atlanta Falcons,4.2,SOLD,kamiro92
+Baltimore Ravens,10.4,SOLD,brianhigh18
 Buffalo Bills,24,OPEN,
-Carolina Panthers,6,OPEN,
+Carolina Panthers,4.2,SOLD,kamiro92
 Chicago Bears,10.5,SOLD,kamiro92
 Cincinnati Bengals,12,OPEN,
 Cleveland Browns,9,OPEN,
@@ -18,7 +18,7 @@ Kansas City Chiefs,25,OPEN,
 Las Vegas Raiders,25,SOLD,kamiro92
 Los Angeles Chargers,4.9,SOLD,kamiro92
 Los Angeles Rams,30,OPEN,
-Miami Dolphins,6,OPEN,
+Miami Dolphins,4.2,SOLD,kamiro92
 Minnesota Vikings,12,OPEN,
 New England Patriots,10,SOLD,nopantslachance
 New Orleans Saints,3.5,SOLD,kamiro92

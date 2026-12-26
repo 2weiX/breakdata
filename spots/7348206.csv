@@ -2,9 +2,8 @@ spot,price,state,buyer
 #1,80,SOLD,adamassal037
 Minnesota Vikings,77,SOLD,adamassal037
 #3,76,SOLD,adamassal037
-#4,66,SOLD,urban56
+Denver Broncos,66,SOLD,urban56
 Indianapolis Colts,68,SOLD,urban56
-Denver Broncos,94,SOLD,bobbybombsdropsbombs69
 Philadelphia Eagles,76,SOLD,6capper
 #8,75,SOLD,6capper
 #9,72,SOLD,zfaiad86
@@ -20,7 +19,6 @@ New England Patriots,93,SOLD,mrfunkocardz
 #19,96,SOLD,mrfunkocardz
 Pittsburgh Steelers,98,SOLD,user_2e179c9f6912
 #21,95,SOLD,mrfunkocardz
-#22,89,SOLD,bobbybombsdropsbombs69
 Cleveland Browns,96,SOLD,mrfunkocardz
 Washington Commanders,89,SOLD,mrfunkocardz
 Green Bay Packers,78,SOLD,mrfunkocardz
@@ -32,4 +30,18 @@ Miami Dolphins,59,SOLD,gillygillycards
 #31,61,SOLD,urban56
 New York Jets,76,SOLD,user_2e179c9f6912
 Kansas City Chiefs,60,SOLD,dj8686
-#34,1,OPEN,
+Jacksonville Jaguars,42,SOLD,urban56
+MISC,57,SOLD,mrfunkocardz
+Los Angeles Chargers,112,SOLD,mrfunkocardz
+San Francisco 49ers,137,SOLD,mrfunkocardz
+Detroit Lions,45,SOLD,zfaiad86
+#39,46,SOLD,urban56
+#40,43,SOLD,byronrob09927
+#41,27,SOLD,birdgang1129
+Tennessee Titans,31,SOLD,rippinfloor
+Houston Texans,31,SOLD,matthewnel76188
+Seattle Seahawks,39,SOLD,dongesta
+New Orleans Saints,42,SOLD,dongesta
+Carolina Panthers,38,SOLD,urban56
+Arizona Cardinals,25,SOLD,dongesta
+Atlanta Falcons,26,SOLD,matthewnel76188

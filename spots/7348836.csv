@@ -1,0 +1,19 @@
+spot,price,state,buyer
+1,200,SOLD,vegasmann
+Los Angeles Chargers,170,SOLD,vegasmann
+3,204,SOLD,hgbreaks
+Denver Broncos,205,SOLD,hgbreaks
+Green Bay Packers,205,SOLD,rorsam
+Cincinnati Bengals,200,SOLD,vegasmann
+San Francisco 49ers,179,SOLD,crazychris11
+Las Vegas Raiders,185,SOLD,vegasmann
+9,205,SOLD,westcoastcollectorss
+Miscellaneous,215,SOLD,westcoastcollectorss
+11,230,SOLD,westcoastcollectorss
+New Orleans Saints,250,SOLD,rorsam
+#13,260,SOLD,rorsam
+Detroit Lions,250,SOLD,westcoastcollectorss
+Dallas Cowboys,250,SOLD,westcoastcollectorss
+Buffalo Bills,245,SOLD,westcoastcollectorss
+Houston Texans,260,SOLD,westcoastcollectorss
+#18,1,OPEN,

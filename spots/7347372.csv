@@ -1,33 +1,18 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Las Vegas Raiders,8,SOLD,rockchalkjayhawk
+Denver Broncos,12,SOLD,victorpm3
+Los Angeles Rams,17,SOLD,rockchalkjayhawk
+"Detroit Lions, Tennessee Titans",26,SOLD,rockchalkjayhawk
+"Atlanta Falcons, Buffalo Bills, Cleveland Browns, Indianapolis Colts",31,SOLD,ronnor1965
+"Miami Dolphins, New Orleans Saints",25,SOLD,blakespa91200
+"Dallas Cowboys, Philadelphia Eagles, Seattle Seahawks",46,SOLD,rockchalkjayhawk
+"New York Giants, Tampa Bay Buccaneers",21,SOLD,ronnor1965
+"Chicago Bears, Green Bay Packers",51,SOLD,victorpm3
+"Minnesota Vikings, New York Jets",25,SOLD,ronnor1965
+San Francisco 49ers,13,SOLD,ronnor1965
+"Baltimore Ravens, Pittsburgh Steelers",20,SOLD,rockchalkjayhawk
+"Arizona Cardinals, New England Patriots",17,SOLD,ronnor1965
+"Carolina Panthers, Kansas City Chiefs",16,SOLD,victorpm3
+"Jacksonville Jaguars, Washington Commanders",18,SOLD,ronnor1965
+"Houston Texans, Los Angeles Chargers",16,SOLD,trent67743468
+Cincinnati Bengals,30,SOLD,ronnor1965

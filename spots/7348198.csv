@@ -1,6 +1,6 @@
 spot,price,state,buyer
 MISC,536.25,SOLD,senor7
-Seattle Seahawks,540,SOLD,ddddtol123
+#2,540,SOLD,ddddtol123
 Kansas City Chiefs,650,SOLD,jdp44jags
 Los Angeles Chargers,660,SOLD,ddddtol123
 Carolina Panthers,690,SOLD,camelback3448
@@ -12,10 +12,35 @@ Dallas Cowboys,620,SOLD,camelback3448
 Los Angeles Rams,660,SOLD,kadedillard5
 New Orleans Saints,660,SOLD,jdp44jags
 Buffalo Bills,572,SOLD,jdp44jags
-New York Jets,540,SOLD,kadedillard5
+#14,540,SOLD,kadedillard5
 Tampa Bay Buccaneers,680,SOLD,mahomesfan1
 New York Giants,705,SOLD,mahomesfan1
-Washington Commanders,431.25,SOLD,kob_bean
+#17,431.25,SOLD,kob_bean
 Green Bay Packers,730,SOLD,robwolf5555
 Jacksonville Jaguars,680,SOLD,robwolf5555
-#20,1,OPEN,
+#20,670,SOLD,kob_bean
+Cincinnati Bengals,710,SOLD,davidlshirley
+#22,650,SOLD,ddddtol123
+Pittsburgh Steelers,700,SOLD,ddddtol123
+New England Patriots,545,SOLD,kob_bean
+San Francisco 49ers,506,SOLD,gskilly
+Atlanta Falcons,552,SOLD,davidlshirley
+#27,560,SOLD,gskilly
+Baltimore Ravens,285,SOLD,davidlshirley
+Detroit Lions,311,SOLD,kadedillard5
+Denver Broncos,190,SOLD,davidlshirley
+#31,236,SOLD,davidlshirley
+Seattle Seahawks,175,SOLD,davidlshirley
+#33,195,SOLD,davidlshirley
+#34,166,SOLD,kadedillard5
+#35,160,SOLD,jat1014
+Minnesota Vikings,157,SOLD,bayarea_rich_420
+Houston Texans,127,SOLD,return_of_farrstar
+Philadelphia Eagles,88,SOLD,return_of_farrstar
+Las Vegas Raiders,50,SOLD,return_of_farrstar
+Washington Commanders,50,SOLD,jkpeanut
+Tennessee Titans,46,SOLD,return_of_farrstar
+Miami Dolphins,46,SOLD,gr8bambin0
+New York Jets,39,SOLD,mob0228
+Arizona Cardinals,37,SOLD,blakespa91200
+Indianapolis Colts,38,SOLD,backofficebreaks86
