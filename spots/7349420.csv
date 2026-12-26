@@ -1,0 +1,17 @@
+spot,price,state,buyer
+Atlanta Falcons,9,SOLD,kayrudi
+Minnesota Vikings,17,SOLD,dennispas1997
+"Denver Broncos, Tennessee Titans",31,SOLD,kayrudi
+"New England Patriots, San Francisco 49ers",38,SOLD,kayrudi
+"New Orleans Saints, Philadelphia Eagles",13,SOLD,kayrudi
+#6,9,SOLD,jaxatax212
+"Los Angeles Rams, Pittsburgh Steelers",30,SOLD,kayrudi
+"Baltimore Ravens, Detroit Lions, Las Vegas Raiders",43,SOLD,low401
+Tampa Bay Buccaneers,27,SOLD,kayrudi
+"Carolina Panthers, Cincinnati Bengals",35,SOLD,philly_hit_squad
+"Seattle Seahawks, Washington Commanders",26,SOLD,philly_hit_squad
+"Arizona Cardinals, Green Bay Packers",34,SOLD,philly_hit_squad
+Miami Dolphins,47,SOLD,kayrudi
+"Dallas Cowboys, Indianapolis Colts",34,SOLD,philly_hit_squad
+New York Giants,27,SOLD,kayrudi
+"Houston Texans, Kansas City Chiefs",22,SOLD,kayrudi
