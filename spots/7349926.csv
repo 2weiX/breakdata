@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Buffalo Bills,26,SOLD,winkleman_dinkles
+Carolina Panthers,19,SOLD,morganj0508
+Cincinnati Bengals,21,SOLD,winkleman_dinkles
+Dallas Cowboys,17,SOLD,winkleman_dinkles
+Denver Broncos,18,SOLD,morganj0508
+Detroit Lions,30,SOLD,winkleman_dinkles
+Indianapolis Colts,17,SOLD,winkleman_dinkles
+Jacksonville Jaguars,17,SOLD,tony423
+Kansas City Chiefs,22,SOLD,winkleman_dinkles
+Las Vegas Raiders,22,SOLD,toddsch79108
+Los Angeles Chargers,16,SOLD,thelaw_cards
+Miami Dolphins,17,SOLD,chrissch61027
+Minnesota Vikings,15,SOLD,thelaw_cards
+New England Patriots,32,SOLD,thelaw_cards
+New York Giants,16,SOLD,morganj0508
+Pittsburgh Steelers,16,SOLD,chuckapp
+San Francisco 49ers,18,SOLD,winkleman_dinkles
+Seattle Seahawks,17,SOLD,zachpor98582
+Tampa Bay Buccaneers,18,SOLD,chuckapp
+Tennessee Titans,24,SOLD,jokinwelda
+Washington Commanders,22,SOLD,chuckapp
+#6,18,SOLD,toddsch79108
+"Chicago Bears, Green Bay Packers",38,SOLD,winkleman_dinkles
+"Atlanta Falcons, Los Angeles Rams",36,SOLD,winkleman_dinkles
+"New Orleans Saints, Philadelphia Eagles",18,SOLD,winkleman_dinkles
+#26,25,SOLD,winkleman_dinkles
+"Baltimore Ravens, Cleveland Browns",35,SOLD,zachblanch
+#28,12,SOLD,chuckapp
+#29,1,OPEN,
