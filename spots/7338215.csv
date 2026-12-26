@@ -6,7 +6,6 @@ spot,price,state,buyer
 #5,7,OPEN,
 #6,7,OPEN,
 #7,7,OPEN,
-#8,7,OPEN,
 #9,7,OPEN,
 #10,7,OPEN,
 #11,7,OPEN,
@@ -31,3 +30,4 @@ spot,price,state,buyer
 #30,7,OPEN,
 #31,7,OPEN,
 #32,7,OPEN,
+Detroit Lions,7,SOLD,carbau79

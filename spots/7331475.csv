@@ -1,11 +1,8 @@
 spot,price,state,buyer
 Arizona Cardinals,116,OPEN,
-Atlanta Falcons,41,OPEN,
 Baltimore Ravens,75,OPEN,
 Buffalo Bills,100,SOLD,koeter88
 Carolina Panthers,58,SOLD,emperor_cards
-Chicago Bears,116,OPEN,
-Cincinnati Bengals,64,OPEN,
 Cleveland Browns,104,OPEN,
 Denver Broncos,99,SOLD,kramer77db
 Detroit Lions,57,SOLD,dagorn91
@@ -21,7 +18,6 @@ Miami Dolphins,73,OPEN,
 Minnesota Vikings,58,SOLD,bergstadtzwerg
 New England Patriots,160,OPEN,
 New Orleans Saints,80,SOLD,deusmaximus
-New York Giants,104,OPEN,
 New York Jets,102,OPEN,
 Philadelphia Eagles,66.3,SOLD,passi97
 Pittsburgh Steelers,75,OPEN,
@@ -31,3 +27,7 @@ Tampa Bay Buccaneers,73,OPEN,
 Tennessee Titans,105,SOLD,deusmaximus
 Washington Commanders,73,OPEN,
 Dallas Cowboys,75,SOLD,maxrox72
+Atlanta Falcons,41,SOLD,christiand47
+Chicago Bears,116,SOLD,jscardz00
+Cincinnati Bengals,58,SOLD,frikandel_420
+New York Giants,104,SOLD,christopherkn93874

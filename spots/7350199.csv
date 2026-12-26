@@ -1,37 +1,31 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Michigan,1,SOLD,willybumbumtha3rd
+Baylor / Cincinnati,1,SOLD,charlitosbaby3
+Pittsburgh / West Virginia / Syracuse / UConn,2,SOLD,charlitosbaby3
+Oklahoma State,6,SOLD,brianjan
+Wisconsin / Michigan State / Kansas / Kansas State,8,SOLD,opa713523
+Georgia,7,SOLD,brianjan
+California / Stanford / UCLA / San Diego State,7,SOLD,lobolob51507
+"Notre Dame, Oklahoma",23,SOLD,brianjan
+Clemson / NC State / Wake Forest / Charlotte,8,SOLD,opa713523
+Auburn / Arkansas,10,SOLD,brianjan
+Alabama,8,SOLD,brianjan
+"Ohio State, Vanderbilt / Mississippi State / Missouri / Louisiana",15,SOLD,brianjan
+#13,8,SOLD,willybumbumtha3rd
+LSU,7,SOLD,brianjan
+"South Carolina, Louisville / Kentucky / Marshall / Akron",16,SOLD,brianjan
+BYU,10,SOLD,gregorygra
+Texas,9,SOLD,jamon8886
+Texas A&M,15,SOLD,boognish0420
+Arizona State / Arizona / Houston / Texas State,7,SOLD,brianjan
+Tennessee,8,SOLD,gregorygra
+USC,7,SOLD,brianjan
+Penn State / Rutgers / Maryland / Delaware,8,SOLD,boognish0420
+Navy / Appalachian State / Georgia Tech / Western Michigan,7,SOLD,lobolob51507
+Washington / Boise State / UNLV / Fresno State,7,SOLD,boognish0420
+"Miami, Ole Miss",20,SOLD,htownchip
+Florida,7,SOLD,htownchip
+"Florida State / UCF / Southern Miss, Colorado / Utah / Wyoming / New Mexico",14,SOLD,lobolob51507
+Nebraska / Iowa / Iowa State / Minnesota,18,SOLD,opa713523
+"Oregon, Texas Tech / TCU / SMU / Tulsa",19,SOLD,htownchip
+"Indiana / Purdue / Northwestern / Illinois, Boston College / Virginia Tech / Virginia / North Carolina",11,SOLD,brianjan

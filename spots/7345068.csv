@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,75,OPEN,
 Atlanta Falcons,28,SOLD,coleuswizard
-Baltimore Ravens,48,OPEN,
-Buffalo Bills,85,OPEN,
-Carolina Panthers,64,OPEN,
-Chicago Bears,100,OPEN,
-Cincinnati Bengals,70,OPEN,
 Cleveland Browns,75,SOLD,ptamike
-Dallas Cowboys,68,OPEN,
-Denver Broncos,65,OPEN,
 Detroit Lions,54,OPEN,
-Green Bay Packers,30,OPEN,
-Houston Texans,25,OPEN,
-Indianapolis Colts,35,OPEN,
-Jacksonville Jaguars,45,OPEN,
-Kansas City Chiefs,85,OPEN,
-Las Vegas Raiders,120,OPEN,
 Los Angeles Chargers,35,OPEN,
-Los Angeles Rams,85,OPEN,
-Miami Dolphins,35,OPEN,
-Minnesota Vikings,45,OPEN,
-New England Patriots,85,OPEN,
 New Orleans Saints,55,OPEN,
 New York Giants,65,SOLD,badgerdanno
-New York Jets,55,OPEN,
 Philadelphia Eagles,52,SOLD,dbargas
 Pittsburgh Steelers,55,OPEN,
 San Francisco 49ers,95,SOLD,badgerdanno
-Seattle Seahawks,40,OPEN,
 Tampa Bay Buccaneers,55,OPEN,
-Tennessee Titans,110,OPEN,
-Washington Commanders,60,OPEN,
+Arizona Cardinals,65,OPEN,
+Baltimore Ravens,35,SOLD,badgerdanno
+Buffalo Bills,75,OPEN,
+Carolina Panthers,55,OPEN,
+Chicago Bears,90,SOLD,krow75
+Cincinnati Bengals,65,OPEN,
+Dallas Cowboys,65,OPEN,
+Denver Broncos,55,OPEN,
+Green Bay Packers,30,SOLD,thos13
+Houston Texans,10,SOLD,deronwal
+Indianapolis Colts,30,OPEN,
+Jacksonville Jaguars,38,SOLD,badgerdanno
+Kansas City Chiefs,75,OPEN,
+Las Vegas Raiders,110,OPEN,
+Los Angeles Rams,75,OPEN,
+Miami Dolphins,30,OPEN,
+Minnesota Vikings,40,OPEN,
+New England Patriots,75,OPEN,
+New York Jets,45,OPEN,
+Seattle Seahawks,35,OPEN,
+Tennessee Titans,85.5,SOLD,badgerdanno
+Washington Commanders,50,SOLD,deronwal

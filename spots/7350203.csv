@@ -1,37 +1,24 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Pittsburgh / West Virginia / Syracuse / UConn,13,SOLD,boognish0420
+Notre Dame,8,SOLD,gregorygra
+"Ole Miss, Navy / Appalachian State / Georgia Tech / Western Michigan",23,SOLD,boognish0420
+Georgia,15,SOLD,boognish0420
+Michigan,15,SOLD,boognish0420
+Miami,7,SOLD,jamon8886
+Tennessee,8,SOLD,jamon8886
+"Florida, Baylor / Cincinnati",18,SOLD,boognish0420
+BYU,7,SOLD,boognish0420
+Arizona State / Arizona / Houston / Texas State,8,SOLD,boognish0420
+Auburn / Arkansas,10,SOLD,gregorygra
+Texas Tech / TCU / SMU / Tulsa,5,SOLD,boognish0420
+LSU,5,SOLD,boognish0420
+Colorado / Utah / Wyoming / New Mexico,8,SOLD,boognish0420
+Washington / Boise State / UNLV / Fresno State,8,SOLD,brianjan
+South Carolina,11,SOLD,brianjan
+Louisville / Kentucky / Marshall / Akron,10,SOLD,brianjan
+Boston College / Virginia Tech / Virginia / North Carolina,11,SOLD,brianjan
+USC,13,SOLD,boognish0420
+Texas,10,SOLD,boognish0420
+"Alabama, Vanderbilt / Mississippi State / Missouri / Louisiana",31,SOLD,boognish0420
+"Oklahoma State, Oklahoma",23,SOLD,boognish0420
+Florida State / UCF / Southern Miss,21,SOLD,boognish0420
