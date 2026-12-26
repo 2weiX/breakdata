@@ -1,15 +1,56 @@
 spot,price,state,buyer
 "Auburn (S), Oklahoma State (BB, CC, LCA, HL, LRA), Rutgers (BB, CC), Utah (M)",35,SOLD,rustid
 Virginia (M),7,SOLD,johnnyjim95802
-Wyoming,10,SOLD,chtinaz74
-NIU,7,SOLD,johnnyjim95802
+Georgia (CC),10,SOLD,chtinaz74
+SMU (M),7,SOLD,johnnyjim95802
 "Baylor (BB, M, LCA, HL, LRA)",10,SOLD,chtinaz74
 New Mexico,11,SOLD,kylecro1031
 "Indiana (BB, CC, M), Louisiana (BB)",18,SOLD,uriah81
 "Notre Dame (BB, CC, S, LCA, LRA), Oregon (CC)",19,SOLD,poedaniel
-"Navy (LCA, HL)",5,SOLD,johnnyjim95802
+#9,5,SOLD,johnnyjim95802
 Illinois,7,SOLD,postman_515
 "Florida (BB, CC, S, LCA, FA, HL), Memphis, TCU (BB, CC, M), Washington (BB, CC)",35,SOLD,rustid
-"Appalachian State (FA), Virginia Tech",19,SOLD,poedaniel
+"Appalachian State (FA), UCLA (M)",19,SOLD,poedaniel
 Florida State (LRA),10,SOLD,postman_515
-#14,1,OPEN,
+UCF,10,SOLD,lifterlucas
+"Alabama (CC, S, HL), Arizona (CC), Kansas State, South Carolina (BB, LCA)",33,SOLD,paulie716
+Stanford (M),10,SOLD,poedaniel
+Hawaii,7,SOLD,jasontur57554
+"Clemson (BB, CC), Delaware, Michigan (BB, CC, S, LCA, HL, TB), Northwestern (FA)",35,SOLD,rustid
+Colorado,10,SOLD,jasontur57554
+"Kansas (BB, CC, M), Miami (BB, CC, LCA), High School - Peyton Manning",33,SOLD,poedaniel
+West Virginia (LCA),7,SOLD,ronniebur75840
+High School - Caleb Williams,7,SOLD,ronniebur75840
+Arkansas (CC),10,SOLD,dwdiego
+San Diego State (LCA),7,SOLD,brianmacross61
+"Tennessee (CC, S, LCA)",7,SOLD,brianmacross61
+Southern Mississippi,7,SOLD,trevorgeo
+"Boston College (LCA, HL, LRA), Colorado State, Navy (LCA, HL), Penn State (S)",32,SOLD,livi1321
+"Mississippi State (BB, CC)",10,SOLD,john_316_glorytogod
+Houston (BB),7,SOLD,john_316_glorytogod
+High School - Josh Allen,7,SOLD,postman_515
+Liberty,8,SOLD,john_316_glorytogod
+"Arizona State (BB, CC, M), Louisville, Michigan State (BB, CC), Ole Miss (BB, CC, LCA)",35,SOLD,john_316_glorytogod
+"Kentucky (BB, CC)",10,SOLD,postman_515
+Washington State (M),10,SOLD,livi1321
+"USC (BB, CC, HL)",10,SOLD,john_316_glorytogod
+Western Michigan,7,SOLD,postman_515
+"Iowa State (M), Wyoming",19,SOLD,john_316_glorytogod
+Texas Tech (M),10,SOLD,postman_515
+Boise State,10,SOLD,livi1321
+"Minnesota, Oklahoma (BB, CC, LCA, HL, LRA), Syracuse (M), Western Kentucky (M)",35,SOLD,zecklow
+Maryland,7,SOLD,donniew67
+"LSU (CC, S, FA, HL), Marshall",13,SOLD,poedaniel
+"Pittsburgh (CC, LCA, HL, LRA)",18,SOLD,keepelevated
+Purdue,34,SOLD,keepelevated
+"Cincinnati (BB, CC)",8,SOLD,keepelevated
+Iowa,10,SOLD,ishb2693
+"BYU (BB, CC, LRA)",10,SOLD,ishb2693
+Duke,7,SOLD,brandonbor13631
+Akron,7,SOLD,brandonbor13631
+UAB,7,SOLD,brandonbor13631
+Tulane,13,SOLD,brandonbor13631
+"Charlotte, James Madison, NC State, Nebraska (BB, CC, M, LCA, HL)",39,SOLD,brandonbor13631
+"North Carolina (M), Texas (BB, CC, LCA, HL, LRA), UNLV, Virginia Tech",45,SOLD,dylripspacks
+"Texas A&M (BB, CC, S, LCA, HL, LRA), UConn (BB)",9,SOLD,dylripspacks
+"Fresno State, Georgia Tech, Miami (OH), Middle Tennessee, Missouri (M), NIU, Toledo, USF, Utah State, Wisconsin (BB)",16,SOLD,trevorgeo

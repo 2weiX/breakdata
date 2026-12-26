@@ -1,33 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,26,OPEN,
-Atlanta Falcons,19,OPEN,
-Baltimore Ravens,23,OPEN,
+Arizona Cardinals,26,SOLD,welcomeinchat
+Atlanta Falcons/ Chargers/ Dolphins,43,SOLD,rafripscards
+Baltimore Ravens/ Vikings ,33,SOLD,accardcollections
 Buffalo Bills,19,SOLD,jrosas23
-Carolina Panthers,23,OPEN,
+Carolina Panthers,15,SOLD,odawg_cards
+Chicago Bears,24,SOLD,fatguyinbasementbuyingcards
 Cincinnati Bengals,20,SOLD,billyowe71370
 Cleveland Browns,26,SOLD,billyowe71370
-Dallas Cowboys,27,OPEN,
-Denver Broncos,23,OPEN,
-Detroit Lions,23,OPEN,
-Green Bay Packers,24,OPEN,
-Houston Texans,21,OPEN,
-Indianapolis Colts,21,OPEN,
-Jacksonville Jaguars,20,OPEN,
-Kansas City Chiefs,24,OPEN,
+Dallas Cowboys/ Saints ,40,SOLD,rafripscards
+Denver Broncos,23,SOLD,208highdeserthobby
+Detroit Lions,20,SOLD,accardcollections
+Green Bay Packers,24,SOLD,joe36773
+Houston Texans,15,SOLD,joe36773
+Indianapolis Colts,18,SOLD,rafripscards
+Jacksonville Jaguars,15,SOLD,joe36773
 Las Vegas Raiders,24,SOLD,figlar_th
-Los Angeles Chargers,20,OPEN,
 Los Angeles Rams,24,SOLD,rouwayne
-Miami Dolphins,17,OPEN,
-Minnesota Vikings,19,OPEN,
 New England Patriots,19,SOLD,davidleu72825
-New Orleans Saints,23,OPEN,
-New York Giants,23,OPEN,
-New York Jets,122,OPEN,
-San Francisco 49ers,32,SOLD,figlar_th
-Washington Commanders,19,SOLD,swagpaints
-Chicago Bears,24,SOLD,fatguyinbasementbuyingcards
+New York Giants/ Chiefs,39,SOLD,big_coolie
+New York Jets,17.6,SOLD,bigtomtom48
 Philadelphia Eagles,24,SOLD,johnkiriakou
 Pittsburgh Steelers,16,SOLD,thegreatest899
+San Francisco 49ers,32,SOLD,figlar_th
 Seattle Seahawks,18.2,SOLD,hodgyboy
 Tampa Bay Buccaneers,22,SOLD,fatguyinbasementbuyingcards
 Tennessee Titans,20.4,SOLD,peoplebelive
+Washington Commanders,19,SOLD,swagpaints
