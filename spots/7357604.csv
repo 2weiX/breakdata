@@ -1,7 +1,8 @@
 spot,price,state,buyer
-AFC East,18,OPEN,
-AFC West,18,OPEN,
-AFC South,18,OPEN,
+AFC East,18,SOLD,damedwyer
+AFC West,18,SOLD,damedwyer
+AFC South,17,OPEN,
 NFC East,18,SOLD,flipj90
-NFC West,18,OPEN,
-NFC South,18,OPEN,
+NFC West,17,OPEN,
+NFC South,18,SOLD,marco49143
+NIL / College,18,SOLD,flipj90

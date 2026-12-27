@@ -4,8 +4,8 @@ Atlanta Falcons,40,OPEN,
 Baltimore Ravens,75,OPEN,
 Buffalo Bills,145,OPEN,
 Carolina Panthers,75,OPEN,
-Chicago Bears,130,SOLD,19kilocards
-Cincinnati Bengals,85,SOLD,plysammy
+Chicago Bears,100,OPEN,
+Cincinnati Bengals,85,OPEN,
 Cleveland Browns,120,OPEN,
 Dallas Cowboys,140,OPEN,
 Denver Broncos,85,OPEN,
@@ -15,9 +15,9 @@ Houston Texans,50,OPEN,
 Indianapolis Colts,50,OPEN,
 Jacksonville Jaguars,60,OPEN,
 Kansas City Chiefs,160,OPEN,
-Las Vegas Raiders,210,SOLD,kent9999
-"Los Angeles Chargers, Dolphins, CJ Daniels /10",80,SOLD,kamiro92
-Los Angeles Rams,120,SOLD,2sonscards
+Las Vegas Raiders,210,OPEN,
+"Los Angeles Chargers, Dolphins, CJ Daniels /10",80,OPEN,
+Los Angeles Rams,150,OPEN,
 Minnesota Vikings,75,OPEN,
 New England Patriots,100,OPEN,
 New Orleans Saints,85,OPEN,
@@ -25,8 +25,9 @@ New York Giants,90,OPEN,
 New York Jets,80,OPEN,
 Philadelphia Eagles,90,OPEN,
 Pittsburgh Steelers,65,OPEN,
-"San Francisco 49ers, Stribling Pink, Kirk GOld",120,SOLD,darciswe
+"San Francisco 49ers, Stribling Pink, Kirk GOld",120,OPEN,
 Seattle Seahawks,100,OPEN,
 Tampa Bay Buccaneers,80,OPEN,
 Tennessee Titans,140,OPEN,
-Washington Commanders,70,SOLD,zrjohnson200xx
+Washington Commanders,90,OPEN,
+#19,150,SOLD,2sonscards

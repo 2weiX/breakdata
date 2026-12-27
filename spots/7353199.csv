@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,33,OPEN,
+Arizona Cardinals,33,SOLD,__joel
 Atlanta Falcons,10,SOLD,gavinhom
-Baltimore Ravens,14,OPEN,
+Baltimore Ravens,14,SOLD,__joel
 Buffalo Bills,22,SOLD,huthut_sportscards
 Chicago Bears,20,SOLD,__joel
 Cincinnati Bengals,13,SOLD,kamiro92
 Cleveland Browns,14,SOLD,gavinhom
-Dallas Cowboys,16,OPEN,
-Denver Broncos,21,OPEN,
+Dallas Cowboys,13,SOLD,johnfalador
+Denver Broncos,21,SOLD,kruzey94
 Detroit Lions,13,SOLD,gavinhom
 Green Bay Packers,11,SOLD,414collect
 Houston Texans,9,SOLD,gavinhom
-Indianapolis Colts,10,OPEN,
+Indianapolis Colts,10,SOLD,jrecinto
 Jacksonville Jaguars,10,SOLD,huthut_sportscards
 Kansas City Chiefs,23,SOLD,__joel
 Las Vegas Raiders,80,SOLD,__joel
-Los Angeles Chargers,14,OPEN,
-Los Angeles Rams,33,OPEN,
-Miami Dolphins,15,OPEN,
-Minnesota Vikings,12,OPEN,
-New England Patriots,29,OPEN,
-New Orleans Saints,18,OPEN,
-New York Giants,20,OPEN,
+Los Angeles Chargers,14,SOLD,kruzey94
+Los Angeles Rams,24,SOLD,2sonscards
+Miami Dolphins,15,SOLD,jrecinto
+Minnesota Vikings,12,SOLD,kruzey94
+New England Patriots,29,SOLD,__joel
+New Orleans Saints,18,SOLD,__joel
+New York Giants,20,SOLD,kruzey94
 New York Jets,14,SOLD,gavinhom
-Philadelphia Eagles,21,OPEN,
+Philadelphia Eagles,21,SOLD,kruzey94
 Pittsburgh Steelers,15,SOLD,gavinhom
 San Francisco 49ers,18,SOLD,squallie
-Seattle Seahawks,18,OPEN,
-Tampa Bay Buccaneers,13,OPEN,
+Seattle Seahawks,18,SOLD,kruzey94
+Tampa Bay Buccaneers,10.5,SOLD,whit_cards
 Tennessee Titans,16,SOLD,robertsch
-Washington Commanders,16,OPEN,
+Washington Commanders,16,SOLD,kruzey94
 Carolina Panthers,7,SOLD,kamiro92

@@ -1,8 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,11,SOLD,bootheel
 Atlanta Falcons,10,SOLD,whodeymeek41
-Baltimore Ravens,12,OPEN,
-Carolina Panthers,10,OPEN,
 Chicago Bears,13,SOLD,whodeymeek41
 Cincinnati Bengals,13,SOLD,whodeymeek41
 Cleveland Browns,13,SOLD,babs338
@@ -10,19 +8,15 @@ Dallas Cowboys - Seahawks - (Bear Only),22,SOLD,bear6262
 Denver Broncos - Jags - Eagles (For BABS Only),32,SOLD,babs338
 Detroit Lions,11,SOLD,whodeymeek41
 Green Bay Packers,10,SOLD,gottem88
-Houston Texans,9,OPEN,
-Indianapolis Colts,9,OPEN,
 Kansas City Chiefs,13,SOLD,bootheel
-Los Angeles Chargers,9,OPEN,
 Los Angeles Rams,13,SOLD,bigcatwaxrips
-Miami Dolphins,10,OPEN,
 Minnesota Vikings,9,SOLD,whodeymeek41
 New England Patriots,10,SOLD,bootheel
-New Orleans Saints,11,OPEN,
 New York Giants,13,SOLD,whodeymeek41
-New York Jets,11,OPEN,
 Pittsburgh Steelers,12,SOLD,bigcatwaxrips
 San Francisco 49ers,13,SOLD,bootheel
 Tampa Bay Buccaneers,10,SOLD,bootheel
 Tennessee Titans,11,SOLD,babs338
 Washington Commanders,8,SOLD,bear6262
+Baltimore Ravens - Panthers - Texans - Colts - Chargers (Felt Only),40,SOLD,feltinoh
+New Orleans Saints - Dolphins - Jets (Cdawgs only),25,SOLD,cdawgscards

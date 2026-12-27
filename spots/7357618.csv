@@ -1,30 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,13,OPEN,
-Atlanta Falcons,10,OPEN,
-Baltimore Ravens,10,OPEN,
+Arizona Cardinals,13,SOLD,mudville_sports_cards
 Buffalo Bills,13,SOLD,stickyfingerscollects
-Carolina Panthers,13,OPEN,
-Chicago Bears,13,OPEN,
-Cincinnati Bengals,13,OPEN,
-Cleveland Browns,13,OPEN,
-Dallas Cowboys,13,OPEN,
+Carolina Panthers,10,SOLD,pma1
+Chicago Bears,13,SOLD,rndstarstorm
+Cincinnati Bengals,13,SOLD,rndstarstorm
+Cleveland Browns,13,SOLD,rndstarstorm
+Dallas Cowboys,13,SOLD,av1122
 Denver Broncos,13,SOLD,pma1
-Detroit Lions,13,OPEN,
-Green Bay Packers,10,OPEN,
-Houston Texans,8,OPEN,
-Indianapolis Colts,8,OPEN,
-Jacksonville Jaguars,13,OPEN,
 Las Vegas Raiders,25,SOLD,giantgoatfrog11
-Los Angeles Chargers,8,OPEN,
-Los Angeles Rams,13,OPEN,
-Minnesota Vikings,10,OPEN,
+Los Angeles Rams,13,SOLD,rndstarstorm
+Minnesota Vikings,10,SOLD,mudville_sports_cards
 New England Patriots,15,SOLD,nopantslachance
-New Orleans Saints,10,OPEN,
-New York Jets,8,OPEN,
+New Orleans Saints,10,SOLD,rndstarstorm
+New York Jets,8,SOLD,rndstarstorm
 San Francisco 49ers,13,SOLD,alaska_salmon_raider
-Seattle Seahawks,10,OPEN,
-Tampa Bay Buccaneers,10,OPEN,
+Seattle Seahawks,10,SOLD,markree75504
+Tampa Bay Buccaneers,10,SOLD,av1122
 Tennessee Titans,13,SOLD,giantgoatfrog11
 Washington Commanders,8,SOLD,pma1
 "EAGLES, CHIEFS",20,SOLD,pma1
 "GIANTS, DOLPHINS, STEELERS",23,SOLD,alaska_salmon_raider
+"LIONS, JAGUARS, PACKERS",30,SOLD,alaska_salmon_raider
+"TEXANS, COLTS, CHARGERS",20,SOLD,alaska_salmon_raider
+"FALCONS, RAVENS",15,SOLD,wecanmakeit

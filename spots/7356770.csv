@@ -1,36 +1,36 @@
 spot,price,state,buyer
-Arizona Cardinals,1,OPEN,
-Atlanta Falcons,1,OPEN,
-Baltimore Ravens,1,OPEN,
+Arizona Cardinals,5,SOLD,bigboipapichulo69
+Atlanta Falcons,5,SOLD,patrickogh
+Baltimore Ravens,3,SOLD,apcardsandcollectibles
 Buffalo Bills,5,SOLD,apcardsandcollectibles
 Carolina Panthers,1,SOLD,nabeats
-Chicago Bears,1,OPEN,
-Cincinnati Bengals,1,OPEN,
+Chicago Bears,14,SOLD,james_bond1235
+Cincinnati Bengals,6,SOLD,james_bond1235
 Cleveland Browns,5,SOLD,patrickogh
 Dallas Cowboys,6,SOLD,apcardsandcollectibles
 Denver Broncos,1,SOLD,apcardsandcollectibles
 Detroit Lions,1,SOLD,largemayo
-Green Bay Packers,1,OPEN,
+Green Bay Packers,3,SOLD,apcardsandcollectibles
 Houston Texans,4,SOLD,fm_supercollectible
 Indianapolis Colts,6,SOLD,apcardsandcollectibles
 Jacksonville Jaguars,4,SOLD,fm_supercollectible
 Kansas City Chiefs,6,SOLD,fm_supercollectible
 Las Vegas Raiders,10,SOLD,366cardz
-Los Angeles Chargers,1,OPEN,
-Los Angeles Rams,1,OPEN,
+Los Angeles Chargers,3,SOLD,apcardsandcollectibles
+Los Angeles Rams,4,SOLD,fm_supercollectible
 Miami Dolphins,5,SOLD,bigboipapichulo69
-Minnesota Vikings,1,OPEN,
+Minnesota Vikings,4,SOLD,apcardsandcollectibles
 New England Patriots,5,SOLD,apcardsandcollectibles
 New Orleans Saints,5,SOLD,river_valley_rips
-New York Giants,1,OPEN,
+New York Giants,6,SOLD,patrickogh
 New York Jets,4,SOLD,fm_supercollectible
-Philadelphia Eagles,1,OPEN,
+Philadelphia Eagles,4,SOLD,river_valley_rips
 Pittsburgh Steelers,3,SOLD,apcardsandcollectibles
 San Francisco 49ers,6,SOLD,apcardsandcollectibles
 Seattle Seahawks,7,SOLD,apcardsandcollectibles
-Tampa Bay Buccaneers,1,OPEN,
+Tampa Bay Buccaneers,4,SOLD,apcardsandcollectibles
 Tennessee Titans,1,SOLD,waouleh313
-Washington Commanders,1,OPEN,
+Washington Commanders,3,SOLD,fm_supercollectible
 "ohio state buckeyes, florida state seminoles, auburn tigers, utah utes",11,SOLD,tuckerlaf
 "michigan wolverines, cal golden bears, bc eagles, virginia cavaliers",8,SOLD,river_valley_rips
 "texas longhorns, smu mustangs, duke blue devils, illinois fighting illini",7,SOLD,nabeats
@@ -38,8 +38,8 @@ Washington Commanders,1,OPEN,
 "oregon ducks, houston cougars, south carolina gamecocks, nc state wolfpack",5,SOLD,nabeats
 "usc trojans, clemson tigers, michigan state spartans, north carolina tar heels",5,SOLD,bigboipapichulo69
 "notre dame fighting irish, byu cougars, kansas state wildcats, kentucky wildcats",7,SOLD,fm_supercollectible
-"alabama crimson tide, lsu tigers, stanford cardinals, tcu horned frogs",1,OPEN,
-"georgia bulldogs, missouri tigers, forida gators, washington huskies",1,OPEN,
-"texas a&m aggies, texas tech red raiders, wisconsin badgers, tennese volunteers",1,OPEN,
+"alabama crimson tide, lsu tigers, stanford cardinals, tcu horned frogs",6,SOLD,fm_supercollectible
+"georgia bulldogs, missouri tigers, forida gators, washington huskies",8,SOLD,fm_supercollectible
+"texas a&m aggies, texas tech red raiders, wisconsin badgers, tennese volunteers",11,SOLD,fm_supercollectible
 "indiana hoosiers, oklahoma sooners, colorado buffaloes, west virginia mountaneers",8,SOLD,bigboipapichulo69
 "miami hurricanes, oklahoma state cowboys, arkansas razorbacks, arizona state sun devils",7,SOLD,apcardsandcollectibles

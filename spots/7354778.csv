@@ -1,33 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,40,SOLD,hvacmatt
+Atlanta Falcons,44,SOLD,totallynotthefbi
+Baltimore Ravens,34,SOLD,my_breaking_point
+Buffalo Bills,34,SOLD,hannahbanana3250
+Carolina Panthers,21,SOLD,hp66503
+Chicago Bears,23,SOLD,johnappleseednyc
+Cincinnati Bengals,22,SOLD,hawkr13
+Cleveland Browns,40,SOLD,totallynotthefbi
+Dallas Cowboys,27,SOLD,peterparker343
+Denver Broncos,23,SOLD,rayhil31014
+Detroit Lions,24,SOLD,hp66503
+Green Bay Packers,32,SOLD,reelbite
+Houston Texans,18,SOLD,ratedrookierips
+Indianapolis Colts,38,SOLD,totallynotthefbi
+Jacksonville Jaguars,22,SOLD,hannahbanana3250
+Kansas City Chiefs,21,SOLD,wjbrown3233
+Las Vegas Raiders,22,SOLD,otruss
+Los Angeles Chargers,31,SOLD,hvacmatt
+Los Angeles Rams,21,SOLD,peterparker343
+Miami Dolphins,23,SOLD,peterparker343
+Minnesota Vikings,21,SOLD,hawkr13
+New England Patriots,16,SOLD,peterparker343
+New Orleans Saints,6,SOLD,rayhil31014
+New York Giants,34,SOLD,my_breaking_point
+New York Jets,23,SOLD,rayhil31014
+Philadelphia Eagles,23,SOLD,squadrips
+Pittsburgh Steelers,22,SOLD,rayhil31014
+San Francisco 49ers,1,SOLD,ratedrookierips
+Seattle Seahawks,22,SOLD,sssmokincards
+Tampa Bay Buccaneers,25,SOLD,boochiee
+Tennessee Titans,26,SOLD,otruss
+Washington Commanders,36,SOLD,my_breaking_point
+#6,20,SOLD,peterparker343
+NIL SPOT,860,SOLD,jfelker16

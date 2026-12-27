@@ -1,0 +1,37 @@
+spot,price,state,buyer
+"Dolphins, Heat, Marlins",31,SOLD,bandeh
+"Packers, Bucks, Brewers",26,SOLD,dmgeist
+"49ers, Warriors, SFGiants, Valkaries",31,SOLD,bandeh
+#4,15,SOLD,dmgeist
+#5,11,SOLD,dmgeist
+#6,12,SOLD,dmgeist
+#7,13,SOLD,dmgeist
+"Raiders, Jazz, Athletics, Aces",31,SOLD,bandeh
+"Texans, Rockets, Astros, Comets",31,SOLD,bandeh
+"Patriots, Celtics, Red Sox",13,SOLD,dmgeist
+"Rams, Lakers, Angels, Sparks",12,SOLD,dmgeist
+"Giants, Knicks, Yankees",30,SOLD,bandeh
+"Broncos, Nuggets, Rockies",26,SOLD,dmgeist
+"Jaguars, Padres",13,SOLD,bromatt22
+"Cowboys, Mavericks, Rangers, Wings, Ravens, SAC Kings, Orioles, Monarchs",11,SOLD,hippie3674
+"Browns, Cavs, Guardians",9,SOLD,hippie3674
+"Bears, Bulls, Cubs, Sky",13,SOLD,bandeh
+"Falcons, Hawks, Braves, Dream",13,SOLD,ant228
+"Panthers, Hornets, POR Fire",13,SOLD,bandeh
+"Chiefs. Thunder, Royals",26,SOLD,bandeh
+"Steelers, Spurs, Pirates",15,SOLD,nickjoh08625
+"Saints, Pelicans",13,SOLD,anthonycos
+"Titans, Grizzlies, STL Cardinals",13,SOLD,anthonycos
+"Chargers, Clippers, Dodgers",12,SOLD,chasecubsdaddy
+"Jets, Nets, Mets, Liberty",14,SOLD,bandeh
+"Eagles, 76ers, Phillies",14,SOLD,bandeh
+#27,16,SOLD,bandeh
+"Lions, Pistons, Tigers",30,SOLD,bandeh
+"Seahawks, Trail Blazers, Mariners, Storm",11,SOLD,anthonycos
+"Vikings, Wolves, Twins, Lynx",9,SOLD,ant228
+"Cardinals, Diamondbacks,Suns, Mercury",9,SOLD,nickjoh08625
+"Bengals, Reds, Conn SUN",7,SOLD,anthonycos
+"Bills, Raptors, Blue Jays, Tempo",9,SOLD,jamiejam1001
+"Buccaneers, Magic, Rays",8,SOLD,nickjoh08625
+"Commanders, Wizards, Nationals, Mystics",5,SOLD,jchaines2012
+"Colts, Pacers, White Sox, Fever",21.85,SOLD,mikeyj573

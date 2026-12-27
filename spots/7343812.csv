@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,12,SOLD,stovepipe88
+Atlanta Falcons,8,SOLD,clenz29
+Baltimore Ravens,8,SOLD,downtown_matt
+Buffalo Bills,9,SOLD,christianrho49316
+Chicago Bears,17,SOLD,shaunmoe81150
+Cincinnati Bengals,10,SOLD,christianrho49316
+Cleveland Browns,10,SOLD,christianrho49316
+Dallas Cowboys,10,SOLD,shaunmoe81150
+Denver Broncos,10,SOLD,bigmike2111
+Detroit Lions,10,SOLD,clenz29
+Green Bay Packers,10,SOLD,christianrho49316
+Houston Texans,17,SOLD,shaunmoe81150
+Indianapolis Colts,11,SOLD,downtown_matt
+Jacksonville Jaguars,11,SOLD,downtown_matt
+Kansas City Chiefs,16,SOLD,shaunmoe81150
+Las Vegas Raiders,10,SOLD,waxscout
+Los Angeles Chargers,10,SOLD,downtown_matt
+Los Angeles Rams,11,SOLD,downtown_matt
+Miami Dolphins,10,SOLD,shaunmoe81150
+Minnesota Vikings,11,SOLD,christianrho49316
+New England Patriots,10,SOLD,waxscout
+New Orleans Saints,14,SOLD,shaunmoe81150
+New York Giants,10,SOLD,christianrho49316
+New York Jets,8,SOLD,stovepipe88
+Philadelphia Eagles,9,SOLD,downtown_matt
+Pittsburgh Steelers,11,SOLD,shaunmoe81150
+San Francisco 49ers,10,SOLD,clenz29
+Seattle Seahawks,9,SOLD,christianrho49316
+Tampa Bay Buccaneers,10,SOLD,bigmike2111
+Washington Commanders,9,SOLD,stovepipe88
+#2,10,SOLD,christianrho49316
+"Carolina Panthers, Tennessee Titans",23,SOLD,shaunmoe81150

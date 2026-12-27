@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Misc.,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Las Vegas Raiders,,OPEN,
+Atlanta Falcons,161,SOLD,johncec41293
+Baltimore Ravens,510,SOLD,dadsbankdaughtersvault
+Buffalo Bills,350,SOLD,westcoastcollectorss
+Carolina Panthers,190,SOLD,bccardvault
+Chicago Bears,295,SOLD,johncec41293
+Cincinnati Bengals,370,SOLD,westcoastcollectorss
+Cleveland Browns,385,SOLD,micmcg42
+Dallas Cowboys,409,SOLD,dadsbankdaughtersvault
+Denver Broncos,160,SOLD,c63ak
+Detroit Lions,455,SOLD,westcoastcollectorss
+Green Bay Packers,300,SOLD,jay2141
+Indianapolis Colts,1,SOLD,drothenberger92
+Jacksonville Jaguars,1,SOLD,drothenberger92
+Kansas City Chiefs,519,SOLD,dadsbankdaughtersvault
+Misc.,343,SOLD,bigthingscoming
+Los Angeles Chargers,327,SOLD,jay2141
+Los Angeles Rams,370,SOLD,trav0119
+Minnesota Vikings,320,SOLD,bigthingscoming
+New England Patriots,530,SOLD,joe420co
+New York Giants,390,SOLD,meykel67
+Philadelphia Eagles,395,SOLD,westcoastcollectorss
+Pittsburgh Steelers,3,SOLD,casualcollect_
+San Francisco 49ers,393,SOLD,nholland164
+Seattle Seahawks,390,SOLD,meykel67
+Washington Commanders,199,SOLD,mvbcollections
+#6,445,SOLD,dadsbankdaughtersvault
+#13,333,SOLD,bigthingscoming
+#15,340,SOLD,jay2141
+#16,340,SOLD,jay2141
+#17,343,SOLD,jay2141
+#18,345,SOLD,bigthingscoming
+#19,230,SOLD,micmcg42
+#25,445,SOLD,westcoastcollectorss
+#26,425,SOLD,westcoastcollectorss
+#28,135,SOLD,johncec41293
+#30,170,SOLD,c63ak
+#34,210,SOLD,mvbcollections
+#35,221,SOLD,mvbcollections
+"Houston Texans, Tampa Bay Buccaneers, Tennessee Titans, Las Vegas Raiders",8,SOLD,drothenberger92
+"Arizona Cardinals, Miami Dolphins, New Orleans Saints, New York Jets",17,SOLD,jacktunney

@@ -1,33 +1,36 @@
 spot,price,state,buyer
-Buffalo Bills,,OPEN,
-Miami Dolphins,,OPEN,
-New York Jets,,OPEN,
-New England Patriots,,OPEN,
-Baltimore Ravens,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Cleveland Browns,,OPEN,
-Cincinnati Bengals,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Tennessee Titans,,OPEN,
-Denver Broncos,,OPEN,
-Kansas City Chiefs,,OPEN,
-Los Angeles Chargers,,OPEN,
-Dallas Cowboys,,OPEN,
-New York Giants,,OPEN,
-Philladelphia Eagles,,OPEN,
-Washington Commanders,,OPEN,
-Chicago Bears,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Minnesota Vikings,,OPEN,
-Atalanta Falcons,,OPEN,
-Carolina Panthers,,OPEN,
-New Orleans Saints,,OPEN,
-Los Angeles Rams,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Arizona Cardinals,,OPEN,
-Las Vegas Raiders,,OPEN,
+Buffalo Bills,6,SOLD,itsmitzzify
+Miami Dolphins,8,SOLD,thomasbyr27057
+New York Jets,7,SOLD,itsmitzzify
+New England Patriots,1,SOLD,tomdev
+Baltimore Ravens,8,SOLD,cardhawk26
+Pittsburgh Steelers,8,SOLD,thomasbyr27057
+Cleveland Browns,8,SOLD,happyvalleyripper
+Cincinnati Bengals,7,SOLD,itsmitzzify
+Houston Texans,9,SOLD,marinetracker1833
+Indianapolis Colts,8,SOLD,marinetracker1833
+Tennessee Titans,8,SOLD,wia_sports
+Denver Broncos,8,SOLD,marinetracker1833
+Kansas City Chiefs,7,SOLD,wia_sports
+Los Angeles Chargers,8,SOLD,thomasbyr27057
+Dallas Cowboys,9,SOLD,marinetracker1833
+New York Giants,8,SOLD,marinetracker1833
+Washington Commanders,8,SOLD,thomasbyr27057
+Chicago Bears,8,SOLD,marinetracker1833
+Detroit Lions,8,SOLD,marinetracker1833
+Minnesota Vikings,7,SOLD,itsmitzzify
+Atalanta Falcons,8,SOLD,marinetracker1833
+Carolina Panthers,1,SOLD,wia_sports
+New Orleans Saints,8,SOLD,happyvalleyripper
+Los Angeles Rams,9,SOLD,cardhawk26
+San Francisco 49ers,10,SOLD,alyssasdustydarlings
+Seattle Seahawks,8,SOLD,thomasbyr27057
+Tampa Bay Buccaneers,14,SOLD,cardhawk26
+Arizona Cardinals,6,SOLD,tomdev
+Las Vegas Raiders,6,SOLD,itsmitzzify
+traded,8,SOLD,wia_sports
+traded,8,SOLD,happyvalleyripper
+#25,17,SOLD,wia_sports
+#32,6,SOLD,cardhawk26
+"Jacksonville Jaguars, Philladelphia Eagles, Green Bay Packers",15,SOLD,thomasbyr27057
+#34,10,SOLD,nick2k2013

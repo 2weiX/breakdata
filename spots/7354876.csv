@@ -1,33 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,15,SOLD,kurtiserb
+Atlanta Falcons,10,SOLD,bennettman19
+Baltimore Ravens,16,SOLD,lo_bros_cards
+Carolina Panthers,9,SOLD,kurtiserb
+Chicago Bears,11,SOLD,overmier
+Houston Texans,5,SOLD,og_gambill
+Jacksonville Jaguars,10,SOLD,colepri20577
+Los Angeles Chargers,5,SOLD,overmier
+Minnesota Vikings,15,SOLD,kurtiserb
+New England Patriots,9,SOLD,junniasr
+Philadelphia Eagles,10,SOLD,thalos37
+Seattle Seahawks,8,SOLD,lo_bros_cards
+Washington Commanders,15,SOLD,kurtiserb
+"Dallas Cowboys, Pittsburgh Steelers",28,SOLD,shane31396
+"Green Bay Packers, New York Giants",29,SOLD,overmier
+"Cincinnati Bengals, Cleveland Browns",27,SOLD,lo_bros_cards
+"Los Angeles Rams, Tennessee Titans",27,SOLD,kurtiserb
+"Denver Broncos, Miami Dolphins",32,SOLD,kurtiserb
+"Buffalo Bills, San Francisco 49ers",29,SOLD,overmier
+"New York Jets, Tampa Bay Buccaneers",17,SOLD,kurtiserb
+"Kansas City Chiefs, Las Vegas Raiders",30,SOLD,shane31396
+"Detroit Lions, Indianapolis Colts, New Orleans Saints",21,SOLD,og_gambill
