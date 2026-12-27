@@ -1,6 +1,6 @@
 spot,price,state,buyer
-AFC NORTH ,130,OPEN,
+AFC NORTH ,110,SOLD,swurl
 AFC EAST,155,OPEN,
 AFC South,130,OPEN,
 NFC South,110,OPEN,
-NFC West ,170,OPEN,
+NFC West ,170,SOLD,figlar_th

@@ -1,34 +1,54 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+Arizona Cardinals,14,SOLD,peggy_3000
+Atlanta Falcons,23,SOLD,wizzy11
+Baltimore Ravens,65,SOLD,bigsino1
+Buffalo Bills,105,SOLD,dennispas1997
+Carolina Panthers,62,SOLD,millerbros
+Chicago Bears,105,SOLD,dennispas1997
+Cincinnati Bengals,40,SOLD,rt89
+Cleveland Browns,120,SOLD,mrt4jr
+Dallas Cowboys,73,SOLD,shawnegan1975
+Denver Broncos,53,SOLD,terrifier1992
+Detroit Lions,51,SOLD,rt89
+Green Bay Packers,116,SOLD,shawnegan1975
+Houston Texans,30,SOLD,wizzy11
+Indianapolis Colts,21,SOLD,jpendo12
+Jacksonville Jaguars,44,SOLD,chizel88
+Kansas City Chiefs,166,SOLD,shawnegan1975
+Las Vegas Raiders,57,SOLD,millerbros
+Los Angeles Chargers,150,SOLD,shawnegan1975
+Los Angeles Rams,69,SOLD,bigsino1
+Minnesota Vikings,97,SOLD,millerbros
+New England Patriots,107,SOLD,dennispas1997
+New Orleans Saints,12,SOLD,gooodyyy
+New York Giants,73,SOLD,shawnegan1975
+New York Jets,12,SOLD,peggy_3000
+Philadelphia Eagles,62,SOLD,theofficialfind
+Pittsburgh Steelers,160,SOLD,shawnegan1975
+San Francisco 49ers,50,SOLD,mobilejoe
+Seattle Seahawks,17,SOLD,chizel88
+Tampa Bay Buccaneers,65,SOLD,jpendo12
+Washington Commanders,92,SOLD,mrt4jr
+NIL,100,SOLD,millerbros
+T,125,SOLD,shawnegan1975
+T,112,SOLD,dennispas1997
+T,99,SOLD,millerbros
+T,98,SOLD,millerbros
+T,100,SOLD,dennispas1997
+T,74,SOLD,gooodyyy
+T,91,SOLD,gooodyyy
+T,96,SOLD,gooodyyy
+T,91,SOLD,shawnegan1975
+T,91,SOLD,terrifier1992
+T,96,SOLD,terrifier1992
+T,100,SOLD,shawnegan1975
+T,85,SOLD,millerbros
+T,83,SOLD,millerbros
+T,76,SOLD,terrifier1992
+T,111,SOLD,shawnegan1975
+T,62,SOLD,millerbros
+T,60,SOLD,theofficialfind
+T,36,SOLD,jpendo12
+T,38,SOLD,terrifier1992
+T,42,SOLD,wizzy11
+#53,15,SOLD,bigsino1
