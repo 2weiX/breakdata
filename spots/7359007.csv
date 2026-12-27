@@ -1,34 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+#1,117,SOLD,codycha94949
+Cleveland Browns,125,SOLD,nicboy
+New England Patriots,120,SOLD,codycha94949
+Philadelphia Eagles,102,SOLD,cfam47
+Los Angeles Chargers,115,SOLD,worldphoenix
+New York Giants,106,SOLD,cfam47
+Denver Broncos,101,SOLD,snowwwyskillz
+#8,100,SOLD,worldphoenix
+Green Bay Packers,98,SOLD,codycha94949
+Minnesota Vikings,91,SOLD,codycha94949
+Cincinnati Bengals,101,SOLD,jamescle79342
+#12,103,SOLD,jamescle79342
+Chicago Bears,107,SOLD,gonzalesduane
+San Francisco 49ers,105,SOLD,worldphoenix
+#15,95,SOLD,jamescle79342
+#16,100,SOLD,jamescle79342
+Los Angeles Rams,116,SOLD,jamescle79342
+Baltimore Ravens,98,SOLD,jamescle79342
+Kansas City Chiefs,100,SOLD,jamescle79342
+#20,96,SOLD,jamescle79342
+Miscellaneous,92,SOLD,jamescle79342
+Atlanta Falcons,66,SOLD,mytsharp21
+Detroit Lions,90,SOLD,worldphoenix
+Pittsburgh Steelers,82,SOLD,codycha94949
+Washington Commanders,73,SOLD,mytsharp21
+#26,66,SOLD,mytsharp21
+Houston Texans,68,SOLD,cfam47
+#28,70,SOLD,codycha94949
+Seattle Seahawks,68,SOLD,codycha94949
+Dallas Cowboys,74,SOLD,codycha94949
+#31,64,SOLD,cfam47
+#32,66,SOLD,codycha94949
+Las Vegas Raiders,1,SOLD,cfam47
+Carolina Panthers,42,SOLD,cfam47
+#35,31,SOLD,cfam47
+Indianapolis Colts,55,SOLD,joshkee85012
+#37,1,OPEN,

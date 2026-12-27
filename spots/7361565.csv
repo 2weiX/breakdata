@@ -2,7 +2,7 @@ spot,price,state,buyer
 Arizona Cardinals,5,OPEN,
 Atlanta Falcons,5,OPEN,
 Baltimore Ravens,6,OPEN,
-Buffalo Bills,8,OPEN,
+Buffalo Bills,6,SOLD,tadzielinski
 Carolina Panthers,5,OPEN,
 Chicago Bears,10,OPEN,
 Cincinnati Bengals,6,OPEN,
@@ -26,10 +26,10 @@ New York Jets,5,OPEN,
 Philadelphia Eagles,8,OPEN,
 Pittsburgh Steelers,9,OPEN,
 "San Francisco 49ers, Broncos",15,SOLD,brolo25
-Seattle Seahawks,6,OPEN,
+Seattle Seahawks,6,SOLD,adamrose2024
 Tampa Bay Buccaneers,5,OPEN,
 Tennessee Titans,9,OPEN,
 Washington Commanders,7,OPEN,
-NIL B,15,OPEN,
+NIL B,12,SOLD,gregorygra
 NIL C,12,SOLD,brolo25
 NIL D,27,SOLD,joemad

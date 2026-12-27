@@ -8,7 +8,7 @@ BOX 8,41,SOLD,tomcat427
 CHASER 8,37,SOLD,yoopcards
 CHASER 1,39,SOLD,bdflee3
 BOX 4,56,SOLD,redroof
-New Orleans Saints,53,SOLD,gov4050
+CHASER 4,53,SOLD,gov4050
 BOX 6,61,SOLD,gov4050
 BOX 2,35,SOLD,michaelhix32880
 BOX 5,36,SOLD,gov4050
@@ -17,5 +17,34 @@ Tampa Bay Buccaneers,46,SOLD,redroof
 BOX 9,54,SOLD,redroof
 CHASER 11,45,SOLD,gov4050
 CHASER 6,43,SOLD,thegrimrippers25
-Washington Commanders,44,SOLD,gov4050
-#20,1,OPEN,
+TRADE SPOT,44,SOLD,gov4050
+BOX 1,42,SOLD,michaelhix32880
+TRADE SPOT,41,SOLD,gov4050
+Seattle Seahawks,39,SOLD,kbuch950003
+CHASER 5,42,SOLD,michaelhix32880
+TRADE SPOT,41,SOLD,michaelhix32880
+Buffalo Bills,39,SOLD,kbuch950003
+Indianapolis Colts,45,SOLD,zacfromsac
+BOX 7,46,SOLD,tomcat427
+Los Angeles Rams,49,SOLD,zacfromsac
+New England Patriots,36,SOLD,tomcat427
+Los Angeles Chargers,51,SOLD,davclark
+CHASER 7,40,SOLD,pocket_protector
+New York Jets,40,SOLD,davclark
+New Orleans Saints,31,SOLD,davclark
+CHASER 12,32,SOLD,tomcat427
+Tennessee Titans,71,SOLD,marco49143
+BOX 3,1,SOLD,zfent0301
+Denver Broncos,59,SOLD,marco49143
+Chicago Bears,62,SOLD,zfent0301
+Baltimore Ravens,62,SOLD,marco49143
+CHASER 10,58,SOLD,zfent0301
+Pittsburgh Steelers,59,SOLD,marco49143
+Miami Dolphins,60,SOLD,davclark
+Houston Texans,69,SOLD,marco49143
+Washington Commanders,63,SOLD,zfent0301
+BOX 11,75,SOLD,zfent0301
+Kansas City Chiefs,56,SOLD,marco49143
+Cincinnati Bengals,51,SOLD,zfent0301
+CHASER 3,64,SOLD,marco49143
+Carolina Panthers,32,SOLD,marco49143
