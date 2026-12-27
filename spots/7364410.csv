@@ -1,33 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,11,SOLD,acfink
+Atlanta Falcons,14,SOLD,painterblake
+Baltimore Ravens,34,SOLD,acfink
+Buffalo Bills,18,SOLD,m4d4fy93
+Carolina Panthers,10,SOLD,acfink
+Chicago Bears,18,SOLD,acfink
+Cincinnati Bengals,18,SOLD,acfink
+Cleveland Browns,21,SOLD,criticalchase
+Denver Broncos,22,SOLD,acfink
+Detroit Lions,15,SOLD,acfink
+Jacksonville Jaguars,14,SOLD,matthewter32909
+Kansas City Chiefs,23,SOLD,acfink
+Las Vegas Raiders,18,SOLD,acfink
+Los Angeles Chargers,11,SOLD,painterblake
+Los Angeles Rams,17,SOLD,acfink
+Miami Dolphins,13,SOLD,bwilson03
+Minnesota Vikings,11,SOLD,acfink
+New England Patriots,17,SOLD,acfink
+New Orleans Saints,23,SOLD,acfink
+New York Giants,19,SOLD,m4d4fy93
+New York Jets,18,SOLD,acfink
+Philadelphia Eagles,20,SOLD,m4d4fy93
+Pittsburgh Steelers,16,SOLD,painterblake
+San Francisco 49ers,20,SOLD,m4d4fy93
+Seattle Seahawks,17,SOLD,m4d4fy93
+Tampa Bay Buccaneers,19,SOLD,acfink
+Tennessee Titans,18,SOLD,acfink
+Washington Commanders,16,SOLD,m4d4fy93
+Tradeback,15,SOLD,acfink
+#7,15,SOLD,stevegrant1
+#11,18,SOLD,m4d4fy93
+#23,18,SOLD,acfink
+Tradeback,18,SOLD,acfink
+#28,16,SOLD,acfink
+Tradeback,17,SOLD,m4d4fy93
+#30,15,SOLD,acfink
+Tradeback,19,SOLD,acfink
+"Dallas Cowboys, Houston Texans",27,SOLD,bwilson03
+"Green Bay Packers, Indianapolis Colts",30,SOLD,richc2125
