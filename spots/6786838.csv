@@ -9,10 +9,8 @@ Cleveland Browns,8,SOLD,masonbea17173
 MAC+Jackson ST,8,SOLD,footballcardking
 PAC-12,8,SOLD,footballcardking
 Minnesota Vikings,8,SOLD,postage_stamp_malone
-FBS- Independent ,8,SOLD,postage_stamp_malone
 Los Angeles Rams,8,SOLD,postage_stamp_malone
 ACC,8,SOLD,postage_stamp_malone
-American Conf ,8,SOLD,postage_stamp_malone
 San Francisco 49ers,8,SOLD,theiesneakerh34d
 Green Bay Packers,9,SOLD,theiesneakerh34d
 "Atlanta Falcons, Carolina Panthers, Detroit Lions, Kansas City Chiefs, Las Vegas Raiders, Los Angeles Chargers, New York Jets, Pittsburgh Steelers, Seattle Seahawks, Washington Commanders, Big 12, Mountain WEST, SUN BELT",9,SOLD,theiesneakerh34d
@@ -30,3 +28,5 @@ Houston Texans,7,SOLD,postage_stamp_malone
 Indianapolis Colts,8,SOLD,postage_stamp_malone
 "Dallas Cowboys, New York Giants",10,SOLD,postage_stamp_malone
 #31,1,OPEN,
+FBS- Independent,8,SOLD,postage_stamp_malone
+American Conf,8,SOLD,postage_stamp_malone

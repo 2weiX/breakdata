@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Arizona Cardinals ,,OPEN,
 Atlanta Falcons,,OPEN,
 Baltimore Ravens,,OPEN,
 Buffalo Bills,,OPEN,
@@ -31,4 +30,5 @@ Seattle Seahawks,,OPEN,
 Tampa Bay Buccaneers,,OPEN,
 Tennessee Titans,,OPEN,
 Washington Commanders,,OPEN,
-MISC ,,OPEN,
+Arizona Cardinals,,OPEN,
+MISC,,OPEN,
