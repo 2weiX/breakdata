@@ -1,33 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Baltimore Ravens,15,SOLD,m4d4fy93
+Cincinnati Bengals,25,SOLD,stevethetm
+Denver Broncos,43,SOLD,ldubs69
+Kansas City Chiefs,43,SOLD,mcwhite31
+Las Vegas Raiders,37,SOLD,m4d4fy93
+New England Patriots,17,SOLD,m4d4fy93
+New York Giants,11,SOLD,m4d4fy93
+Philadelphia Eagles,31,SOLD,mcwhite31
+Pittsburgh Steelers,57,SOLD,trentnys
+Tampa Bay Buccaneers,15,SOLD,m4d4fy93
+Tennessee Titans,1,SOLD,batman9889
+"Chicago Bears, Los Angeles Rams",12,SOLD,m4d4fy93
+#5,14,SOLD,m4d4fy93
+"Buffalo Bills, Los Angeles Chargers",40,SOLD,gsco43
+"Detroit Lions, Green Bay Packers",63,SOLD,gsco43
+#10,45,SOLD,m4d4fy93
+"Cleveland Browns, Houston Texans",42,SOLD,gsco43
+"Atlanta Falcons, Carolina Panthers",32,SOLD,gsco43
+"Miami Dolphins, Minnesota Vikings, Washington Commanders",44,SOLD,ldubs69
+"New York Jets, San Francisco 49ers",47,SOLD,mcwhite31
+"Arizona Cardinals, Jacksonville Jaguars",42,SOLD,cliff89235
+"Indianapolis Colts, Seattle Seahawks",41,SOLD,colombianme
+"Dallas Cowboys, New Orleans Saints",41,SOLD,ldubs69
+#24,1,OPEN,
