@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,131,SOLD,olliemigcards
+Atlanta Falcons,105,SOLD,luckyjaf
+Baltimore Ravens,88,SOLD,luckyjaf
+Buffalo Bills,92,SOLD,ellbeau
+Carolina Panthers,8,SOLD,kevinpetersen4
+Chicago Bears,140,SOLD,olliemigcards
+Cincinnati Bengals,130,SOLD,olliemigcards
+Cleveland Browns,136,SOLD,luckyjaf
+Dallas Cowboys,81.75,SOLD,chance2424
+Denver Broncos,121,SOLD,jojoseef07
+Detroit Lions,54,SOLD,jojoseef07
+Green Bay Packers,91,SOLD,luckyjaf
+Houston Texans,11,SOLD,luckyjaf
+Indianapolis Colts,10,SOLD,jojoseef07
+Jacksonville Jaguars,98,SOLD,ellbeau
+Kansas City Chiefs,96,SOLD,luckyjaf
+Las Vegas Raiders,121,SOLD,mywifesaidno1
+Los Angeles Chargers,136,SOLD,mywifesaidno1
+Los Angeles Rams,91,SOLD,pocket_protector
+Miami Dolphins,9,SOLD,bobbysteele402
+Minnesota Vikings,111,SOLD,olliemigcards
+New England Patriots,110,SOLD,ellbeau
+New Orleans Saints,110,SOLD,wetbannana
+New York Giants,116,SOLD,wetbannana
+New York Jets,11,SOLD,jojoseef07
+Philadelphia Eagles,131,SOLD,pocket_protector
+Pittsburgh Steelers,107,SOLD,mywifesaidno1
+San Francisco 49ers,121,SOLD,olliemigcards
+Seattle Seahawks,8,SOLD,kevinpetersen4
+Tampa Bay Buccaneers,116,SOLD,luckyjaf
+Tennessee Titans,9,SOLD,blakerod55771
+Washington Commanders,127,SOLD,andersrb87
+MISC,138,SOLD,gdanny
+#1,105,SOLD,ellbeau
+#5,109,SOLD,mywifesaidno1
+#8,88,SOLD,luckyjaf
+#16,109.25,SOLD,andersrb87
+#21,130,SOLD,mywifesaidno1
+#26,116,SOLD,luckyjaf
+#30,98,SOLD,mywifesaidno1

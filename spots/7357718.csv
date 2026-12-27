@@ -1,0 +1,19 @@
+spot,price,state,buyer
+New York Giants,7,SOLD,brandx25
+New England Patriots,19,SOLD,ttwoods
+San Francisco 49ers,18,SOLD,bigfish_rich_sports
+Denver Broncos,21,SOLD,bearking311
+Baltimore Ravens,15,SOLD,ttwoods
+Cleveland Browns,20,SOLD,jmrtnz1985
+"Chicago Bears, New Orleans Saints",32,SOLD,shaun_tha_smooth1
+"Arizona Cardinals, Carolina Panthers",34,SOLD,jmrtnz1985
+Miami Dolphins,18,SOLD,cubsbearsdude1983
+"Detroit Lions, Jacksonville Jaguars",36,SOLD,cubsbearsdude1983
+Dallas Cowboys,21,SOLD,ttwoods
+Green Bay Packers,16,SOLD,bigfish_rich_sports
+Kansas City Chiefs,20,SOLD,bigfish_rich_sports
+Tampa Bay Buccaneers,12,SOLD,bearking311
+"Seattle Seahawks, Washington Commanders",37,SOLD,zacharygis
+"Los Angeles Rams, Pittsburgh Steelers",36,SOLD,cubsbearsdude1983
+Houston Texans,23,SOLD,shaun_tha_smooth1
+#18,1,OPEN,

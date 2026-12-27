@@ -1,33 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,25,SOLD,lowemoney
+Atlanta Falcons,18,SOLD,jzeller921
+Baltimore Ravens,5,SOLD,zscott20
+Buffalo Bills,25,SOLD,trevorirw
+Carolina Panthers,24,SOLD,frogodoz
+Chicago Bears,24,SOLD,lowemoney
+Cincinnati Bengals,1,SOLD,tobyj77
+Cleveland Browns,20,SOLD,richardfox41722
+Dallas Cowboys,21,SOLD,joedep05167
+Denver Broncos,16,SOLD,jzeller921
+Detroit Lions,21,SOLD,richardfox41722
+Green Bay Packers,6,SOLD,tobyj77
+Houston Texans,25,SOLD,a55h013
+Indianapolis Colts,25,SOLD,tobyj77
+Jacksonville Jaguars,18,SOLD,richardfox41722
+Kansas City Chiefs,24,SOLD,rickdunn09324
+Las Vegas Raiders,25,SOLD,zscott20
+Los Angeles Chargers,5,SOLD,redbeardsbreaks1
+Los Angeles Rams,25,SOLD,trevorirw
+Miami Dolphins,8,SOLD,tobyj77
+Minnesota Vikings,25,SOLD,jzeller921
+New England Patriots,19,SOLD,joedep05167
+New Orleans Saints,24,SOLD,lowemoney
+New York Giants,26,SOLD,joedep05167
+New York Jets,18,SOLD,tobyj77
+Philadelphia Eagles,22,SOLD,rickdunn09324
+Pittsburgh Steelers,24,SOLD,rickdunn09324
+San Francisco 49ers,20,SOLD,joedep05167
+Seattle Seahawks,25,SOLD,zscott20
+Tampa Bay Buccaneers,22,SOLD,joedep05167
+Tennessee Titans,22,SOLD,joedep05167
+Washington Commanders,20,SOLD,jmartino13
+Tradeback,22,SOLD,joedep05167
+Tradeback,16,SOLD,jmartino13
+Tradeback,21,SOLD,richardfox41722
+Tradeback,23,SOLD,rickdunn09324

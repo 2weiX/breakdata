@@ -2,8 +2,8 @@ spot,price,state,buyer
 Arizona Cardinals,33,OPEN,
 Atlanta Falcons,10,SOLD,gavinhom
 Baltimore Ravens,14,OPEN,
-Buffalo Bills,25,OPEN,
-Chicago Bears,20,OPEN,
+Buffalo Bills,22,SOLD,huthut_sportscards
+Chicago Bears,20,SOLD,__joel
 Cincinnati Bengals,13,SOLD,kamiro92
 Cleveland Browns,14,SOLD,gavinhom
 Dallas Cowboys,16,OPEN,
@@ -12,9 +12,9 @@ Detroit Lions,13,SOLD,gavinhom
 Green Bay Packers,11,SOLD,414collect
 Houston Texans,9,SOLD,gavinhom
 Indianapolis Colts,10,OPEN,
-Jacksonville Jaguars,10,OPEN,
-Kansas City Chiefs,23,OPEN,
-Las Vegas Raiders,80,OPEN,
+Jacksonville Jaguars,10,SOLD,huthut_sportscards
+Kansas City Chiefs,23,SOLD,__joel
+Las Vegas Raiders,80,SOLD,__joel
 Los Angeles Chargers,14,OPEN,
 Los Angeles Rams,33,OPEN,
 Miami Dolphins,15,OPEN,

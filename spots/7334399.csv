@@ -4,7 +4,6 @@ spot,price,state,buyer
 #3,9,OPEN,
 #4,9,OPEN,
 #5,9,OPEN,
-#6,9,OPEN,
 #7,9,OPEN,
 #8,9,OPEN,
 #9,9,OPEN,
@@ -31,3 +30,4 @@ spot,price,state,buyer
 #30,9,OPEN,
 #31,9,OPEN,
 #32,9,OPEN,
+Denver Broncos,9,SOLD,carbau79
