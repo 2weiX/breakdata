@@ -1,33 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,35,SOLD,williameaf
+Atlanta Falcons,35,SOLD,mdegma
+Baltimore Ravens,29,SOLD,williameaf
+Buffalo Bills,49,SOLD,tonyko
+Carolina Panthers,29,SOLD,mattl86
+Chicago Bears,45,SOLD,saintster1971
+Cincinnati Bengals,38,SOLD,manueltor86482
+Cleveland Browns,49,SOLD,manueltor86482
+Dallas Cowboys,43,SOLD,saintster1971
+Denver Broncos,49,SOLD,mattbordner
+Detroit Lions,41,SOLD,mdegma
+Green Bay Packers,40,SOLD,mattl86
+Houston Texans,27,SOLD,mattbordner
+Indianapolis Colts,44,SOLD,mattl86
+Jacksonville Jaguars,45,SOLD,mattl86
+Kansas City Chiefs,29,SOLD,johnyou79662
+Las Vegas Raiders,32,SOLD,mattl86
+Los Angeles Chargers,38,SOLD,mdegma
+Los Angeles Rams,30,SOLD,mattl86
+Miami Dolphins,39,SOLD,mdegma
+Minnesota Vikings,45,SOLD,mdegma
+New England Patriots,37,SOLD,mattl86
+New Orleans Saints,34,SOLD,saintster1971
+New York Giants,42,SOLD,williameaf
+New York Jets,25,SOLD,chaylan
+Philadelphia Eagles,39,SOLD,williameaf
+Pittsburgh Steelers,33,SOLD,yomammaripz
+San Francisco 49ers,37,SOLD,mdegma
+Seattle Seahawks,53,SOLD,manueltor86482
+Tampa Bay Buccaneers,38,SOLD,mdegma
+Tennessee Titans,37,SOLD,mattl86
+Washington Commanders,25,SOLD,mattl86
+#1,50,SOLD,manueltor86482
+#5,42,SOLD,joshkee85012
+#7,36,SOLD,mattl86
+#9,54,SOLD,manueltor86482
+#14,37,SOLD,mattl86
+misc,53,SOLD,saintster1971

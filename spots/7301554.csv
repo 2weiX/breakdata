@@ -1,11 +1,11 @@
 spot,price,state,buyer
 Pittsburgh Steelers,9,SOLD,bokeeh
 SEC,9,SOLD,fabhup
-ACC/ BIG 12,9,OPEN,
+ACC/ BIG 12,9,SOLD,mhtradingcards
 Arizona Cardinals,9,OPEN,
 Atlanta Falcons,9,OPEN,
 Baltimore Ravens,7,SOLD,michfrei
-Big Ten,9,OPEN,
+Big Ten,9,SOLD,mhtradingcards
 Buffalo Bills,9,OPEN,
 Carolina Panthers,9,OPEN,
 Chicago Bears,9,OPEN,
@@ -26,9 +26,9 @@ New England Patriots,9,OPEN,
 New Orleans Saints,9,OPEN,
 New York Giants,9,OPEN,
 New York Jets,9,OPEN,
-Other/Rest,9,OPEN,
+Other/Rest,7.2,SOLD,carstencollectz
 Philadelphia Eagles,9,OPEN,
-San Francisco 49ers,9,OPEN,
+San Francisco 49ers,9,SOLD,mhtradingcards
 Seattle Seahawks,9,OPEN,
 Tampa Bay Buccaneers,9,OPEN,
 Tennessee Titans,9,OPEN,

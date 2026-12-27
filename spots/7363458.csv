@@ -1,34 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,17,SOLD,tuffrip
+Baltimore Ravens,58,SOLD,dvndvn
+Buffalo Bills,290,SOLD,shaneomac144
+Carolina Panthers,82,SOLD,primepullsyakima
+Chicago Bears,355,SOLD,shaneomac144
+Cincinnati Bengals,291,SOLD,karlin
+Cleveland Browns,240,SOLD,bmaui
+Dallas Cowboys,3,SOLD,legends_jordan
+Denver Broncos,400,SOLD,shaneomac144
+Detroit Lions,400,SOLD,legends_jordan
+Green Bay Packers,410,SOLD,karlin
+Houston Texans,59,SOLD,conc88
+Jacksonville Jaguars,18,SOLD,conc88
+Kansas City Chiefs,310,SOLD,kank1997
+Los Angeles Chargers,280,SOLD,esteban58
+Los Angeles Rams,280,SOLD,shaneomac144
+Minnesota Vikings,340,SOLD,shaneomac144
+New England Patriots,430,SOLD,shaneomac144
+New York Giants,310,SOLD,shaneomac144
+New York Jets,245,SOLD,bmaui
+Philadelphia Eagles,430,SOLD,shaneomac144
+Pittsburgh Steelers,340,SOLD,shaneomac144
+San Francisco 49ers,280,SOLD,bigboylovesburrito
+Seattle Seahawks,13,SOLD,primepullsyakima
+Tampa Bay Buccaneers,132,SOLD,jboy2000
+Tennessee Titans,295,SOLD,chasingmonsters
+Washington Commanders,18,SOLD,primepullsyakima
+MISC,395,SOLD,legends_jordan
+#4,310,SOLD,karlin
+#7,325,SOLD,karlin
+#14,270,SOLD,shaneomac144
+#15,250,SOLD,shaneomac144
+#18,246,SOLD,shaneomac144
+#19,300,SOLD,shaneomac144
+#20,271,SOLD,shaneomac144
+#21,280,SOLD,shaneomac144
+#23,290,SOLD,shaneomac144
+#24,225,SOLD,chasingmonsters
+#25,310,SOLD,shaneomac144
+#30,280,SOLD,shaneomac144
+#36,20,SOLD,primepullsyakima
+"Arizona Cardinals, Indianapolis Colts, Miami Dolphins",21,SOLD,founderspackz
+"Las Vegas Raiders, New Orleans Saints",45,SOLD,founderspackz
