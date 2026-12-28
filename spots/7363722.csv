@@ -2,15 +2,14 @@ spot,price,state,buyer
 Arizona Cardinals,68,OPEN,
 Atlanta Falcons,48,OPEN,
 Baltimore Ravens,55,OPEN,
-Buffalo Bills,58,OPEN,
 Carolina Panthers,52,OPEN,
-Chicago Bears,52,OPEN,
+Chicago Bears,52,SOLD,spurg3
 Cincinnati Bengals,55,OPEN,
-Cleveland Browns,55,OPEN,
-Dallas Cowboys,58,OPEN,
+Cleveland Browns,42,SOLD,clekardzkyle
+Dallas Cowboys,58,SOLD,trentp101
 Denver Broncos,55,OPEN,
 Detroit Lions,52,OPEN,
-Green Bay Packers,52,OPEN,
+Green Bay Packers,38,SOLD,timmatthews97
 Houston Texans,42,OPEN,
 Indianapolis Colts,48,OPEN,
 Jacksonville Jaguars,48,OPEN,
@@ -20,15 +19,15 @@ Los Angeles Chargers,48,OPEN,
 Los Angeles Rams,65,OPEN,
 Miami Dolphins,48,OPEN,
 Minnesota Vikings,48,OPEN,
-New England Patriots,58,OPEN,
-New Orleans Saints,52,OPEN,
-New York Giants,55,OPEN,
+New Orleans Saints,44.2,SOLD,mrolmos
+New York Giants,40,SOLD,jawsh18
 New York Jets,45,OPEN,
 Philadelphia Eagles,52,OPEN,
 Pittsburgh Steelers,41.6,SOLD,allison_1318
-San Francisco 49ers,58,OPEN,
-Seattle Seahawks,52,OPEN,
+San Francisco 49ers,44,SOLD,steph1918
+Seattle Seahawks,41.6,SOLD,mrolmos
 Tampa Bay Buccaneers,58,OPEN,
 Tennessee Titans,52,OPEN,
-Washington Commanders,45,OPEN,
+Washington Commanders,31.5,SOLD,treysto
 NIL Spot/ All College Teams,240,OPEN,
+Buffalo Bills & Patriots,90,SOLD,live_free999

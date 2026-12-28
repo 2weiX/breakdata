@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,121,SOLD,bucketsmcelroy
+Atlanta Falcons,82,SOLD,cboyd8891
+Baltimore Ravens,126,SOLD,cboyd8891
+Buffalo Bills,115,SOLD,cboyd8891
+Carolina Panthers,40,SOLD,bucketsmcelroy
+Chicago Bears,97,SOLD,mywifesaidno1
+Cincinnati Bengals,120,SOLD,mywifesaidno1
+Cleveland Browns,125,SOLD,snowwwyskillz
+Dallas Cowboys,46,SOLD,vpbroker
+Denver Broncos,88,SOLD,vpbroker
+Detroit Lions,127,SOLD,cboyd8891
+Green Bay Packers,125,SOLD,mywifesaidno1
+Houston Texans,37,SOLD,bucketsmcelroy
+Indianapolis Colts,35,SOLD,raymond14stone
+Jacksonville Jaguars,54,SOLD,jojoseef07
+Kansas City Chiefs,121,SOLD,mywifesaidno1
+Las Vegas Raiders,130,SOLD,cboyd8891
+Los Angeles Chargers,100,SOLD,mywifesaidno1
+Los Angeles Rams,135,SOLD,cboyd8891
+Miami Dolphins,111,SOLD,tshroll
+Minnesota Vikings,130,SOLD,snowwwyskillz
+New England Patriots,96,SOLD,vpbroker
+New Orleans Saints,39,SOLD,davidandres
+New York Giants,138,SOLD,cboyd8891
+New York Jets,30,SOLD,davidandres
+Philadelphia Eagles,125,SOLD,mywifesaidno1
+Pittsburgh Steelers,68,SOLD,vpbroker
+San Francisco 49ers,150,SOLD,elxtra
+Seattle Seahawks,58,SOLD,jojoseef07
+Tampa Bay Buccaneers,83,SOLD,elxtra
+Tennessee Titans,132,SOLD,silverspo73333
+Washington Commanders,86,SOLD,mywifesaidno1
+Miscellaneous,119,SOLD,snowwwyskillz
+#3,121,SOLD,cboyd8891
+#14,116,SOLD,mywifesaidno1
+#18,112,SOLD,cboyd8891
+#20,101,SOLD,mywifesaidno1
+#22,97,SOLD,vpbroker
+#29,82,SOLD,elxtra
+#31,76,SOLD,cboyd8891

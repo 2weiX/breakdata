@@ -1,34 +1,45 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,221,SOLD,hartbreaksnsingles
+Baltimore Ravens,192,SOLD,bigjohn1204
+Buffalo Bills,262,SOLD,weijulia09976
+Carolina Panthers,55,SOLD,hartbreaksnsingles
+Chicago Bears,10,SOLD,breakinbacon
+Cincinnati Bengals,140,SOLD,barjac90063
+Cleveland Browns,523,SOLD,irbnal76014
+Dallas Cowboys,176,SOLD,skunkycardemporium315
+Detroit Lions,182,SOLD,troymarcyes
+Green Bay Packers,208,SOLD,barjac90063
+Jacksonville Jaguars,132,SOLD,barjac90063
+Kansas City Chiefs,255,SOLD,breakinbacon
+Las Vegas Raiders,95,SOLD,breakinbacon
+Los Angeles Chargers,191,SOLD,hartbreaksnsingles
+Los Angeles Rams,130,SOLD,interestedparty
+New England Patriots,270,SOLD,weijulia09976
+New York Giants,190,SOLD,skunkycardemporium315
+Philadelphia Eagles,255,SOLD,yourmomiskindahot
+Pittsburgh Steelers,290,SOLD,barjac90063
+Seattle Seahawks,108,SOLD,yourmomiskindahot
+Tennessee Titans,44,SOLD,hartbreaksnsingles
+Washington Commanders,120,SOLD,bigjohn1204
+MISC,131,SOLD,skunkycardemporium315
+T,145,SOLD,interestedparty
+T,131,SOLD,skunkycardemporium315
+T,55,SOLD,weijulia09976
+T,165,SOLD,skunkycardemporium315
+T,181,SOLD,bigjohn1204
+T,190,SOLD,skunkycardemporium315
+T,186,SOLD,hartbreaksnsingles
+T,192,SOLD,bigjohn1204
+T,190,SOLD,bigjohn1204
+T,182,SOLD,troymarcyes
+T,198,SOLD,bigjohn1204
+T,211,SOLD,barjac90063
+"Denver Broncos, San Francisco 49ers",156,SOLD,skunkycardemporium315
+T,116,SOLD,bigjohn1204
+T,148,SOLD,hartbreaksnsingles
+T,150,SOLD,yourmomiskindahot
+T,160,SOLD,hartbreaksnsingles
+"Miami Dolphins, Minnesota Vikings",135,SOLD,interestedparty
+"New York Jets, Tampa Bay Buccaneers",37,SOLD,bglenn1522
+"Houston Texans, Indianapolis Colts",13,SOLD,xmac15x
+"Arizona Cardinals, New Orleans Saints",21,SOLD,barjac90063

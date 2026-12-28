@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,35,OPEN,
-Atlanta Falcons,14,OPEN,
-Baltimore Ravens,21,OPEN,
+Arizona Cardinals,26,SOLD,realjust1n
+Atlanta Falcons,11,SOLD,realjust1n
+Baltimore Ravens,16,SOLD,realjust1n
 Buffalo Bills,32,SOLD,realjust1n
-Carolina Panthers,14,OPEN,
-Chicago Bears,18,OPEN,
-Cincinnati Bengals,21,OPEN,
-Cleveland Browns,11,OPEN,
+Carolina Panthers,11,SOLD,realjust1n
+Chicago Bears,18,SOLD,brian_ch44
+Cincinnati Bengals,16,SOLD,realjust1n
+Cleveland Browns,8,SOLD,realjust1n
 Dallas Cowboys,18.9,SOLD,realjust1n
-Denver Broncos,18,OPEN,
-Detroit Lions,21,OPEN,
-Green Bay Packers,21,OPEN,
+Denver Broncos,14,SOLD,realjust1n
+Detroit Lions,16,SOLD,realjust1n
+Green Bay Packers,16,SOLD,realjust1n
 Houston Texans,14,SOLD,sarge_sith
-Indianapolis Colts,14,OPEN,
-Jacksonville Jaguars,14,OPEN,
-Kansas City Chiefs,32,OPEN,
-Los Angeles Chargers,14,OPEN,
-Los Angeles Rams,27,OPEN,
-Miami Dolphins,14,OPEN,
+Indianapolis Colts,11,SOLD,realjust1n
+Jacksonville Jaguars,11,SOLD,realjust1n
+Kansas City Chiefs,24,SOLD,realjust1n
+Los Angeles Chargers,11,SOLD,realjust1n
+Los Angeles Rams,20,SOLD,realjust1n
+Miami Dolphins,11,SOLD,realjust1n
 Minnesota Vikings,11,SOLD,brianben27145
 New England Patriots,18,SOLD,realjust1n
-New Orleans Saints,32,OPEN,
-New York Giants,11,OPEN,
-New York Jets,11,OPEN,
-Philadelphia Eagles,27,OPEN,
-Pittsburgh Steelers,18,OPEN,
+New Orleans Saints,24,SOLD,realjust1n
+New York Giants,11,SOLD,realjust1n
+New York Jets,8,SOLD,realjust1n
+Philadelphia Eagles,20,SOLD,realjust1n
+Pittsburgh Steelers,14,SOLD,realjust1n
 San Francisco 49ers,28,SOLD,bigl_29
-Seattle Seahawks,18,OPEN,
-Tampa Bay Buccaneers,14,OPEN,
-Tennessee Titans,32,OPEN,
-Washington Commanders,18,OPEN,
-Los Vegas Raiders,44,OPEN,
+Seattle Seahawks,16,SOLD,realjust1n
+Tampa Bay Buccaneers,11,SOLD,realjust1n
+Tennessee Titans,28,SOLD,realjust1n
+Washington Commanders,16,SOLD,realjust1n
+Los Vegas Raiders,35,SOLD,realjust1n

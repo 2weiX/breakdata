@@ -1,33 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,70,OPEN,
-Atlanta Falcons,20,OPEN,
-Baltimore Ravens,30,OPEN,
-Buffalo Bills,50,OPEN,
-Carolina Panthers,20,OPEN,
+Atlanta Falcons,10,SOLD,schwartzmier
+Carolina Panthers,10,SOLD,loganras20236
 B1 & B2: Chicago Bears,60,SOLD,gernate
-Cincinnati Bengals,40,OPEN,
+Cincinnati Bengals,20,SOLD,tvermote
 Cleveland Browns,24,SOLD,wilbur06648
-Dallas Cowboys,30,OPEN,
-Denver Broncos,30,OPEN,
-Detroit Lions,40,OPEN,
-Green Bay Packers,20,OPEN,
-Houston Texans,20,OPEN,
-Indianapolis Colts,20,OPEN,
-Jacksonville Jaguars,20,OPEN,
-Kansas City Chiefs,80,OPEN,
-Las Vegas Raiders,100,OPEN,
-Los Angeles Chargers,20,OPEN,
-Los Angeles Rams,60,OPEN,
-Miami Dolphins,20,OPEN,
-Minnesota Vikings,20,OPEN,
-New England Patriots,70,OPEN,
-New Orleans Saints,40,OPEN,
-New York Giants,40,OPEN,
-New York Jets,30,OPEN,
-Philadelphia Eagles,40,OPEN,
-Pittsburgh Steelers,30,OPEN,
+Dallas Cowboys,15,SOLD,latenightripsllc
+Denver Broncos,15,SOLD,loganlostandfound
+Green Bay Packers,10,SOLD,sandcar
+Houston Texans,10,SOLD,schwartzmier
+Indianapolis Colts,10,SOLD,schwartzmier
+Jacksonville Jaguars,15,SOLD,tombomb81898
+Las Vegas Raiders,40,SOLD,schwartzmier
+Los Angeles Chargers,10,SOLD,loganlostandfound
+Los Angeles Rams,30,SOLD,pokegooper
+Miami Dolphins,10,SOLD,schwartzmier
+Minnesota Vikings,10,SOLD,schwartzmier
+New England Patriots,35,SOLD,gernate
+New York Giants,20,SOLD,gufmichael
+New York Jets,15,SOLD,sandcar
 San Francisco 49ers,48,SOLD,heavy131711
 Seattle Seahawks,30,SOLD,gernate
-Tampa Bay Buccaneers,40,OPEN,
-Tennessee Titans,40,OPEN,
+Tampa Bay Buccaneers,15,SOLD,pokegooper
+Tennessee Titans,20,SOLD,tvermote
 Washington Commanders,24,SOLD,arnettmet
+Eagles & Ravens,30,SOLD,fresh65
+"Chiefs, Bills, Lions",100,SOLD,csanchez_80
+Cardinals & Saints,40,SOLD,gernate
+STEELERS,15,SOLD,latenightripsllc

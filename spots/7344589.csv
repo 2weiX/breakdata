@@ -1,30 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,30,OPEN,
-Atlanta Falcons,8,OPEN,
+Arizona Cardinals,12,SOLD,jammer69
+Atlanta Falcons,8,SOLD,harry84
 Baltimore Ravens,10,SOLD,live_rips
 Buffalo Bills,30,SOLD,t17billsmafia
-Carolina Panthers,28,OPEN,
-Cincinnati Bengals,28,OPEN,
+Cincinnati Bengals,25,SOLD,whodeymeek41
 Cleveland Browns,13,SOLD,pick75
-Denver Broncos,18,OPEN,
+Denver Broncos,15,SOLD,harry84
 Green Bay Packers,13,SOLD,jammer69
-Houston Texans,10,OPEN,
-Indianapolis Colts,10,OPEN,
-Jacksonville Jaguars,18,OPEN,
-Kansas City Chiefs,28,OPEN,
-Las Vegas Raiders,40,OPEN,
-Los Angeles Chargers,10,OPEN,
-Los Angeles Rams,25,OPEN,
+Houston Texans,2,SOLD,zachzac91271
+Indianapolis Colts,2,SOLD,smalls74
+Jacksonville Jaguars,13,SOLD,whodeymeek41
+Los Angeles Chargers,5,SOLD,jammer69
+Los Angeles Rams,18,SOLD,mystic_maeve
 Miami Dolphins,10,SOLD,chirpa
-New England Patriots,20,OPEN,
-New Orleans Saints,15,OPEN,
+New Orleans Saints,10,SOLD,zachzac91271
 New York Giants,20,SOLD,pick75
-New York Jets,10,OPEN,
-Philadelphia Eagles,15,OPEN,
-Pittsburgh Steelers,13,OPEN,
-Seattle Seahawks,15,OPEN,
-Tampa Bay Buccaneers,18,OPEN,
-Tennessee Titans,25,OPEN,
-Washington Commanders,13,OPEN,
+New York Jets,5,SOLD,jammer69
+Washington Commanders,6,SOLD,harry84
 Bears / Cowboys / 49ers,65,SOLD,smalls74
 Vikings / Lions ,30,SOLD,zachzac91271
+Chiefs / Raiders ,50,SOLD,smalls74
+Seahawks / Titans ,30,SOLD,zachzac91271
+Buccaneers / Patriots ,25,SOLD,smalls74
+Panthers / Eagles / Steelers,30,SOLD,zachzac91271

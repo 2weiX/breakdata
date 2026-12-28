@@ -1,41 +1,63 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-C1,,OPEN,
-C2,,OPEN,
-C3,,OPEN,
-C4,,OPEN,
-C5,,OPEN,
-C6,,OPEN,
-C7,,OPEN,
-C8,,OPEN,
+Arizona Cardinals,5,SOLD,ctarr
+Baltimore Ravens,3,SOLD,merchgrouppros
+Buffalo Bills,13,SOLD,duatracy
+Chicago Bears,11,SOLD,duatracy
+Cincinnati Bengals,1,SOLD,colblone33
+Cleveland Browns,15,SOLD,duatracy
+Denver Broncos,10,SOLD,leemiller38242
+Detroit Lions,3,SOLD,ctarr
+Green Bay Packers,4,SOLD,ctarr
+Houston Texans,3,SOLD,merchgrouppros
+Indianapolis Colts,4,SOLD,ctarr
+Kansas City Chiefs,6,SOLD,duatracy
+Las Vegas Raiders,6,SOLD,duatracy
+Los Angeles Rams,8,SOLD,ctarr
+Miami Dolphins,1,SOLD,colblone33
+New Orleans Saints,11,SOLD,duatracy
+New York Giants,10,SOLD,duatracy
+Philadelphia Eagles,5,SOLD,travfull512
+San Francisco 49ers,13,SOLD,duatracy
+Seattle Seahawks,15,SOLD,duatracy
+Tampa Bay Buccaneers,10,SOLD,duatracy
+C1,3,SOLD,miltai04
+C2,13.5,SOLD,travfull512
+C3,15,SOLD,duatracy
+C4,9,SOLD,duatracy
+C5,10.4,SOLD,duatracy
+C6,7,SOLD,duatracy
+C7,7,SOLD,duatracy
+C8,8,SOLD,duatracy
+#1,9,SOLD,duatracy
+#3,10,SOLD,duatracy
+#6,7,SOLD,duatracy
+#8,7,SOLD,duatracy
+#14,15,SOLD,leemiller38242
+#15,13.5,SOLD,duatracy
+#16,14.45,SOLD,duatracy
+#17,15.3,SOLD,leemiller38242
+#19,21,SOLD,leemiller38242
+#20,19,SOLD,leemiller38242
+#21,15,SOLD,leemiller38242
+#22,13,SOLD,duatracy
+#24,13,SOLD,duatracy
+#25,13,SOLD,duatracy
+#26,10,SOLD,leemiller38242
+#29,11,SOLD,duatracy
+#30,13,SOLD,duatracy
+#32,8,SOLD,duatracy
+#34,11,SOLD,travfull512
+#36,10,SOLD,duatracy
+#37,11,SOLD,duatracy
+#38,13,SOLD,duatracy
+#40,11,SOLD,duatracy
+#41,5,SOLD,travfull512
+#42,13,SOLD,duatracy
+#43,11,SOLD,duatracy
+#44,11,SOLD,travfull512
+#45,11,SOLD,travfull512
+#47,5,SOLD,travfull512
+#49,5,SOLD,miltai04
+#50,2,SOLD,travfull512
+#54,1,SOLD,miltai04
+#56,1,SOLD,miltai04

@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,93,SOLD,ayers53
+Atlanta Falcons,135,SOLD,jamescle79342
+Baltimore Ravens,126,SOLD,jamescle79342
+Buffalo Bills,98,SOLD,mywifesaidno1
+Carolina Panthers,130,SOLD,ca25
+Chicago Bears,140,SOLD,rogerdorn3rdbase
+Cincinnati Bengals,140,SOLD,camostan88
+Cleveland Browns,150,SOLD,rogerdorn3rdbase
+Dallas Cowboys,165,SOLD,twiv12
+Denver Broncos,98,SOLD,ayers53
+Detroit Lions,145,SOLD,jamescle79342
+Green Bay Packers,125,SOLD,jamescle79342
+Houston Texans,84,SOLD,ayers53
+Indianapolis Colts,109,SOLD,mywifesaidno1
+Jacksonville Jaguars,81,SOLD,ayers53
+Kansas City Chiefs,142,SOLD,mywifesaidno1
+Las Vegas Raiders,115,SOLD,silverspo73333
+Los Angeles Chargers,157,SOLD,jamescle79342
+Los Angeles Rams,160,SOLD,rogerdorn3rdbase
+Miami Dolphins,78,SOLD,ayers53
+Minnesota Vikings,81,SOLD,willriv43766
+New England Patriots,135,SOLD,jamescle79342
+New Orleans Saints,88,SOLD,hook13
+New York Giants,151,SOLD,jamescle79342
+New York Jets,85,SOLD,willriv43766
+Philadelphia Eagles,141,SOLD,jamescle79342
+Pittsburgh Steelers,115,SOLD,ca25
+San Francisco 49ers,130,SOLD,jamescle79342
+Seattle Seahawks,58,SOLD,ayers53
+Tampa Bay Buccaneers,81,SOLD,rogerdorn3rdbase
+Tennessee Titans,58,SOLD,tshroll
+Washington Commanders,140,SOLD,jamescle79342
+Miscellaneous,91,SOLD,mywifesaidno1
+#3,126,SOLD,jamescle79342
+#6,135,SOLD,jamescle79342
+#9,205,SOLD,rogerdorn3rdbase
+#12,145,SOLD,jamescle79342
+#19,195,SOLD,rogerdorn3rdbase
+#21,145,SOLD,rogerdorn3rdbase
+#22,141,SOLD,mywifesaidno1
+#30,78,SOLD,ayers53
+#33,87,SOLD,jamescle79342

@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,44,SOLD,gunn_colton
+Atlanta Falcons,83,SOLD,elxtra
+Baltimore Ravens,125,SOLD,wisdomrips
+Buffalo Bills,145,SOLD,mywifesaidno1
+Carolina Panthers,100,SOLD,rogerdorn3rdbase
+Chicago Bears,155,SOLD,mywifesaidno1
+Cincinnati Bengals,135,SOLD,snowwwyskillz
+Cleveland Browns,124,SOLD,camostan88
+Dallas Cowboys,125,SOLD,rogerdorn3rdbase
+Denver Broncos,167,SOLD,rogerdorn3rdbase
+Detroit Lions,145,SOLD,wisdomrips
+Green Bay Packers,145,SOLD,rogerdorn3rdbase
+Houston Texans,155,SOLD,tantan86904
+Indianapolis Colts,86,SOLD,rogerdorn3rdbase
+Jacksonville Jaguars,150,SOLD,rogerdorn3rdbase
+Kansas City Chiefs,160,SOLD,dustinnor07517
+Las Vegas Raiders,130,SOLD,rogerdorn3rdbase
+Los Angeles Chargers,172,SOLD,rogerdorn3rdbase
+Los Angeles Rams,175,SOLD,rogerdorn3rdbase
+Miami Dolphins,80,SOLD,wisdomrips
+Minnesota Vikings,167,SOLD,rogerdorn3rdbase
+New England Patriots,110,SOLD,cboyd8891
+New Orleans Saints,105,SOLD,cboyd8891
+New York Giants,180,SOLD,rogerdorn3rdbase
+New York Jets,155,SOLD,silverspo73333
+Philadelphia Eagles,165,SOLD,tantan86904
+Pittsburgh Steelers,97,SOLD,mywifesaidno1
+San Francisco 49ers,107,SOLD,cboyd8891
+Seattle Seahawks,82,SOLD,rogerdorn3rdbase
+Tampa Bay Buccaneers,160,SOLD,wilson607
+Tennessee Titans,105,SOLD,cboyd8891
+Washington Commanders,120,SOLD,dustinnor07517
+Miscellaneous,125,SOLD,cboyd8891
+#2,145,SOLD,dustinnor07517
+#4,150,SOLD,tantan86904
+#11,156,SOLD,tantan86904
+#13,145,SOLD,rogerdorn3rdbase
+#16,140,SOLD,wisdomrips
+#20,130,SOLD,cboyd8891
+#21,140,SOLD,mywifesaidno1
+#23,155,SOLD,rogerdorn3rdbase
+#33,94,SOLD,mywifesaidno1

@@ -1,15 +1,13 @@
 spot,price,state,buyer
 Baltimore Ravens,22,SOLD,brianhigh18
 Chicago Bears,35,SOLD,ericest06631
-Cincinnati Bengals,45,OPEN,
-Green Bay Packers,30,OPEN,
+Cincinnati Bengals,30,SOLD,wlat1533
 Las Vegas Raiders,75,SOLD,mike_lagunovich
 Los Angeles Rams,28,SOLD,chipinitatu
 Minnesota Vikings,24,SOLD,brianhigh18
-Philadelphia Eagles,30,OPEN,
-Pittsburgh Steelers,25,OPEN,
+Philadelphia Eagles,12,SOLD,brianhigh18
 San Francisco 49ers,40,SOLD,pizzakingripz
-Seattle Seahawks,35,OPEN,
+Seattle Seahawks,20,SOLD,shottiepippenspalace
 Tennessee Titans,26,SOLD,chipinitatu
 Atlanta Falcons,8,SOLD,dandan87982
 Buffalo Bills,31,SOLD,hellzzzbellzzz
@@ -26,3 +24,4 @@ Tampa Bay Buccaneers,24,SOLD,hellzzzbellzzz
 "Chiefs, Lions, Cardinals",90,SOLD,rjuniort
 "Broncos, Jets, Phins",40,SOLD,jdbige
 "commanders,saints",30,SOLD,jdbige
+"Steelers, Packers",25,SOLD,wlat1533

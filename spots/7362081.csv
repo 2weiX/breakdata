@@ -1,34 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,25,OPEN,
-Atlanta Falcons,15,OPEN,
-Baltimore Ravens,12,OPEN,
-Buffalo Bills,30,OPEN,
+Arizona Cardinals,9,SOLD,bobcat2106
+Atlanta Falcons,6,SOLD,sandlot_shadows
+Baltimore Ravens,6,SOLD,sandlot_shadows
 Carolina Panthers,8,SOLD,justjoshin03
-Chicago Bears,25,OPEN,
-Cincinnati Bengals,15,OPEN,
-Cleveland Browns,15,OPEN,
-Dallas Cowboys,15,OPEN,
-Denver Broncos,15,OPEN,
-Detroit Lions,15,OPEN,
-Green Bay Packers,12,OPEN,
-Houston Texans,12,OPEN,
+Chicago Bears,15,SOLD,___rodney___
+Cincinnati Bengals,10,SOLD,sandlot_shadows
+Cleveland Browns,12,SOLD,berhope
+Dallas Cowboys,5,SOLD,sandlot_shadows
+Denver Broncos,12,SOLD,sandlot_shadows
+Detroit Lions,10,SOLD,sandlot_shadows
+Green Bay Packers,9,SOLD,berhope
+Houston Texans,1,SOLD,sandlot_shadows
 Indianapolis Colts,6,SOLD,hunterbutler69
-Jacksonville Jaguars,12,OPEN,
+Jacksonville Jaguars,12,SOLD,bennyhan18582
 Kansas City Chiefs,18,SOLD,bobcat2106
-Las Vegas Raiders,50,OPEN,
 Los Angeles Chargers,7,SOLD,wia_sports
-Los Angeles Rams,25,OPEN,
+Los Angeles Rams,10,SOLD,bobcat2106
 Miami Dolphins,5,SOLD,hunterbutler69
 Minnesota Vikings,9,SOLD,tripleaaa1139
 New England Patriots,15,SOLD,tripleaaa1139
 New Orleans Saints,5,SOLD,tripleaaa1139
 New York Giants,12,SOLD,jcarey308
-New York Jets,20,OPEN,
-Philadelphia Eagles,15,OPEN,
+New York Jets,8,SOLD,sandlot_shadows
+Philadelphia Eagles,8,SOLD,sandlot_shadows
 Pittsburgh Steelers,5,SOLD,hunterbutler69
-San Francisco 49ers,25,OPEN,
-Seattle Seahawks,15,OPEN,
-Tampa Bay Buccaneers,25,OPEN,
-Tennessee Titans,25,OPEN,
+San Francisco 49ers,18,SOLD,jcarey308
+Seattle Seahawks,8,SOLD,sandlot_shadows
+Tampa Bay Buccaneers,15,SOLD,___rodney___
+Tennessee Titans,15,SOLD,berhope
 Washington Commanders,5,SOLD,wia_sports
-Washington Commanders,10,OPEN,
+Washington Commanders,4,SOLD,jcarey308
+"Buffalo Bills, Raiders",60,SOLD,sandlot_shadows

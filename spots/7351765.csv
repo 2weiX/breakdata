@@ -2,11 +2,11 @@ spot,price,state,buyer
 Arizona Cardinals,52,OPEN,
 Atlanta Falcons,26,OPEN,
 Baltimore Ravens,42,OPEN,
-Buffalo Bills,54,SOLD,scottyvegas
+Buffalo Bills,68,OPEN,
 Carolina Panthers,32,OPEN,
 Chicago Bears,68,OPEN,
 Cincinnati Bengals,48,OPEN,
-Cleveland Browns,35,SOLD,berhope
+Cleveland Browns,44,OPEN,
 Dallas Cowboys,44,OPEN,
 Denver Broncos,48,OPEN,
 Detroit Lions,44,OPEN,
@@ -29,3 +29,5 @@ San Francisco 49ers,68,OPEN,
 Seattle Seahawks,52,OPEN,
 Tampa Bay Buccaneers,44,OPEN,
 Washington Commanders,34,OPEN,
+#4,68,SOLD,scottyvegas
+#8,44,SOLD,berhope

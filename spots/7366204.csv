@@ -1,37 +1,37 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Michigan,9,SOLD,beartrap711
+Texas,7,SOLD,beartrap711
+Notre Dame,7,SOLD,stestewart96331
+Miami,6,SOLD,charlitosbaby3
+Oregon,6,SOLD,texasnft
+Tennessee,13,SOLD,texasnft
+Ole Miss,9,SOLD,ben_dover321
+Oklahoma State,8,SOLD,stestewart96331
+Texas A&M,5,SOLD,sheywae
+Florida,7,SOLD,texasnft
+Ohio State,5,SOLD,texasnft
+Alabama,6,SOLD,beartrap711
+Oklahoma,6,SOLD,stestewart96331
+BYU,6,SOLD,stestewart96331
+South Carolina,6,SOLD,sheywae
+LSU,6,SOLD,hams482
+Georgia,7,SOLD,texasnft
+Clemson / NC State / Wake Forest / Charlotte,6,SOLD,stestewart96331
+Penn State / Rutgers / Maryland / Delaware,6,SOLD,stestewart96331
+Indiana / Purdue / Northwestern / Illinois,7,SOLD,ben_dover321
+Wisconsin / Michigan State / Kansas / Kansas State,7,SOLD,beartrap711
+Washington / Boise State / UNLV / Fresno State,5,SOLD,stestewart96331
+California / Stanford / UCLA / San Diego State,4,SOLD,stestewart96331
+Texas Tech / TCU / SMU / Tulsa,6,SOLD,stestewart96331
+Baylor / Cincinnati,6,SOLD,stestewart96331
+Pittsburgh / West Virginia / Syracuse / UConn,6,SOLD,hams482
+Boston College / Virginia Tech / Virginia / North Carolina,5,SOLD,beartrap711
+Louisville / Kentucky / Marshall / Akron,6,SOLD,stestewart96331
+Vanderbilt / Mississippi State / Missouri / Louisiana,8,SOLD,beartrap711
+Navy / Appalachian State / Georgia Tech / Western Michigan,5,SOLD,stestewart96331
+Tradeback,6,SOLD,hams482
+"Florida State / UCF / Southern Miss, Auburn / Arkansas",11,SOLD,stestewart96331
+Tradeback,5,SOLD,sheywae
+Tradeback,6,SOLD,stestewart96331
+"USC, Colorado / Utah / Wyoming / New Mexico",15,SOLD,stestewart96331
+"Nebraska / Iowa / Iowa State / Minnesota, Arizona State / Arizona / Houston / Texas State",11,SOLD,beartrap711

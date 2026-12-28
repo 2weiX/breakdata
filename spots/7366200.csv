@@ -1,37 +1,37 @@
 spot,price,state,buyer
-Michigan,,OPEN,
-Texas,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-Oregon,,OPEN,
-Tennessee,,OPEN,
-Ole Miss,,OPEN,
-Oklahoma State,,OPEN,
-Texas A&M,,OPEN,
-Florida,,OPEN,
-Ohio State,,OPEN,
-USC,,OPEN,
-Alabama,,OPEN,
-Oklahoma,,OPEN,
-BYU,,OPEN,
-South Carolina,,OPEN,
-LSU,,OPEN,
-Georgia,,OPEN,
-Clemson / NC State / Wake Forest / Charlotte,,OPEN,
-Florida State / UCF / Southern Miss,,OPEN,
-Penn State / Rutgers / Maryland / Delaware,,OPEN,
-Indiana / Purdue / Northwestern / Illinois,,OPEN,
-Nebraska / Iowa / Iowa State / Minnesota,,OPEN,
-Wisconsin / Michigan State / Kansas / Kansas State,,OPEN,
-Colorado / Utah / Wyoming / New Mexico,,OPEN,
-Washington / Boise State / UNLV / Fresno State,,OPEN,
-California / Stanford / UCLA / San Diego State,,OPEN,
-Arizona State / Arizona / Houston / Texas State,,OPEN,
-Texas Tech / TCU / SMU / Tulsa,,OPEN,
-Baylor / Cincinnati,,OPEN,
-Pittsburgh / West Virginia / Syracuse / UConn,,OPEN,
-Boston College / Virginia Tech / Virginia / North Carolina,,OPEN,
-Louisville / Kentucky / Marshall / Akron,,OPEN,
-Vanderbilt / Mississippi State / Missouri / Louisiana,,OPEN,
-Navy / Appalachian State / Georgia Tech / Western Michigan,,OPEN,
-Auburn / Arkansas,,OPEN,
+Michigan,6,SOLD,pats_nation1959
+Texas,9,SOLD,jbrass2019
+Notre Dame,8,SOLD,jbrass2019
+Miami,3,SOLD,charlitosbaby3
+Oregon,6,SOLD,jamon8886
+Tennessee,9,SOLD,jbrass2019
+Ole Miss,7,SOLD,jbrass2019
+Oklahoma State,7,SOLD,confluencer7
+Texas A&M,13,SOLD,tvalansky28
+Florida,6,SOLD,jamon8886
+Ohio State,21,SOLD,jbrass2019
+USC,10,SOLD,jbrass2019
+Alabama,6,SOLD,jbrass2019
+Oklahoma,8,SOLD,jbrass2019
+BYU,11,SOLD,tvalansky28
+South Carolina,7,SOLD,jbrass2019
+Clemson / NC State / Wake Forest / Charlotte,10,SOLD,jbrass2019
+Florida State / UCF / Southern Miss,6,SOLD,budd12869
+Penn State / Rutgers / Maryland / Delaware,7,SOLD,jbrass2019
+Indiana / Purdue / Northwestern / Illinois,3,SOLD,charlitosbaby3
+Nebraska / Iowa / Iowa State / Minnesota,13,SOLD,goodvibes603
+Wisconsin / Michigan State / Kansas / Kansas State,7,SOLD,pats_nation1959
+Colorado / Utah / Wyoming / New Mexico,7,SOLD,jamon8886
+Washington / Boise State / UNLV / Fresno State,7,SOLD,jbrass2019
+California / Stanford / UCLA / San Diego State,13,SOLD,goodvibes603
+Arizona State / Arizona / Houston / Texas State,7,SOLD,pats_nation1959
+Texas Tech / TCU / SMU / Tulsa,5,SOLD,charlitosbaby3
+Baylor / Cincinnati,8,SOLD,pats_nation1959
+Pittsburgh / West Virginia / Syracuse / UConn,5,SOLD,charlitosbaby3
+Boston College / Virginia Tech / Virginia / North Carolina,11,SOLD,tvalansky28
+Louisville / Kentucky / Marshall / Akron,8,SOLD,jbrass2019
+Vanderbilt / Mississippi State / Missouri / Louisiana,6,SOLD,charlitosbaby3
+Navy / Appalachian State / Georgia Tech / Western Michigan,13,SOLD,tvalansky28
+Auburn / Arkansas,11,SOLD,jbrass2019
+"LSU, Georgia",12,SOLD,confluencer7
+Tradeback,7,SOLD,jbrass2019

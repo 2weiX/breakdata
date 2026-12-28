@@ -1,34 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,15,SOLD,travis_pontes
+Atlanta Falcons,20,SOLD,travis_pontes
+Baltimore Ravens,17,SOLD,tshroll
+Buffalo Bills,12,SOLD,727kickz
+Carolina Panthers,18,SOLD,chadgdog
+Chicago Bears,7,SOLD,aaronklo63972
+Cincinnati Bengals,17,SOLD,travis_pontes
+Cleveland Browns,17,SOLD,robienel
+Dallas Cowboys,15,SOLD,chadgdog
+Denver Broncos,15,SOLD,robienel
+Detroit Lions,15,SOLD,aaronklo63972
+Green Bay Packers,13,SOLD,travis_pontes
+Houston Texans,15,SOLD,travis_pontes
+Indianapolis Colts,13,SOLD,chadgdog
+Jacksonville Jaguars,16,SOLD,uperdecpoooches
+Kansas City Chiefs,16,SOLD,chadgdog
+Las Vegas Raiders,22,SOLD,martymar89504
+Los Angeles Chargers,21,SOLD,cardsrfun1772
+Los Angeles Rams,17,SOLD,chadgdog
+Miami Dolphins,17,SOLD,chadgdog
+Minnesota Vikings,20,SOLD,robienel
+New England Patriots,13,SOLD,aaronklo63972
+New Orleans Saints,19,SOLD,robienel
+New York Giants,21,SOLD,aaronklo63972
+New York Jets,21,SOLD,robienel
+Philadelphia Eagles,18,SOLD,travis_pontes
+Pittsburgh Steelers,36,SOLD,miketbb3
+San Francisco 49ers,22,SOLD,travis_pontes
+Seattle Seahawks,18,SOLD,miketbb3
+Tampa Bay Buccaneers,14,SOLD,aaronklo63972
+Tennessee Titans,18,SOLD,robienel
+Washington Commanders,14,SOLD,travis_pontes
+Miscellaneous,19,SOLD,chadgdog
+#11,18,SOLD,sal_breaks

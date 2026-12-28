@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Detroit Lions,4,SOLD,philmaz
-Philadelphia Eagles,4,SOLD,philmaz
+Philadelphia Eagles,4,SOLD,hooper6318
 Dallas Cowboys,4,SOLD,philmaz
 Trade1,4,SOLD,philmaz
 New York Jets,4,SOLD,philmaz
@@ -16,7 +16,7 @@ Tampa Bay Buccaneers,4,SOLD,philmaz
 Arizona Cardinals,4,SOLD,philmaz
 New England Patriots,4,SOLD,philmaz
 Pittsburgh Steelers,4,SOLD,hooper6318
-Chicago Bears,4,SOLD,hooper6318
+Chicago Bears,4,SOLD,philmaz
 Kansas City Chiefs,4,SOLD,hooper6318
 New Orleans Saints,4,SOLD,itsmrpurp
 Indianapolis Colts,5,SOLD,itsmrpurp
@@ -27,4 +27,9 @@ Jacksonville Jaguars,5,SOLD,hooper6318
 Denver Broncos,4,SOLD,itsmrpurp
 Los Angeles Chargers,5,SOLD,itsmrpurp
 Cleveland Browns,4,SOLD,squirtle34
-#29,1,OPEN,
+Atlanta Falcons,3,SOLD,hooper6318
+Houston Texans,3,SOLD,hooper6318
+San Francisco 49ers,5,SOLD,hooper6318
+Green Bay Packers,3,SOLD,philmaz
+Baltimore Ravens,3,SOLD,philmaz
+Tennessee Titans,3,SOLD,philmaz

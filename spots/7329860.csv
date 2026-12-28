@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,9,SOLD,hiddengemsports_nj
+Arizona Cardinals,9,OPEN,
 Atlanta Falcons,5,OPEN,
 Baltimore Ravens,7,OPEN,
-Buffalo Bills,10,SOLD,vaniabandz
 Carolina Panthers,7,OPEN,
 Chicago Bears,10,OPEN,
-Cincinnati Bengals,9.6,SOLD,tmc2121
+Cincinnati Bengals,12,OPEN,
 Cleveland Browns,14,OPEN,
 Dallas Cowboys,6,OPEN,
 Denver Broncos,5,OPEN,
-Detroit Lions,5,SOLD,chord2se7en
+Detroit Lions,8,OPEN,
 Green Bay Packers,7,OPEN,
 Houston Texans,5,OPEN,
 Indianapolis Colts,5,OPEN,
 Jacksonville Jaguars,8,OPEN,
 Kansas City Chiefs,11,OPEN,
-Las Vegas Raiders,16,SOLD,dan21mg
+Las Vegas Raiders,16,OPEN,
 Los Angeles Chargers,5,OPEN,
 Los Angeles Rams,8,OPEN,
 Miami Dolphins,5,OPEN,
 Minnesota Vikings,8,OPEN,
-New England Patriots,5,SOLD,thepackroom24
 New Orleans Saints,5,SOLD,real_deal_kardz509
 New York Giants,9,OPEN,
 New York Jets,8,OPEN,
 Philadelphia Eagles,9,OPEN,
-Pittsburgh Steelers,7,SOLD,dan21mg
-San Francisco 49ers,13,SOLD,hiddengemsports_nj
+Pittsburgh Steelers,7,OPEN,
+San Francisco 49ers,13,OPEN,
 Seattle Seahawks,9,OPEN,
 Tampa Bay Buccaneers,7,OPEN,
-Tennessee Titans,11.2,SOLD,thewaxinitiative
+Tennessee Titans,14,OPEN,
 Washington Commanders,7,OPEN,
+#7,12,SOLD,tmc2121
+#24,9,SOLD,jcarey308
+#31,14,SOLD,thewaxinitiative

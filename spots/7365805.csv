@@ -1,38 +1,56 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-🏢DOWNTOWN🏢,,OPEN,
-🏢DOWNTOWN🏢,,OPEN,
-🏢DOWNTOWN🏢,,OPEN,
-🏢DOWNTOWN🏢,,OPEN,
+Arizona Cardinals,71,SOLD,csponable
+Atlanta Falcons,72,SOLD,csponable
+Baltimore Ravens,69,SOLD,peterrab53119
+Buffalo Bills,125,SOLD,spyy134
+Carolina Panthers,28,SOLD,jb1963
+Chicago Bears,75,SOLD,steamymotorboat
+Cincinnati Bengals,130,SOLD,yourmomiskindahot
+Cleveland Browns,74,SOLD,csponable
+Dallas Cowboys,126,SOLD,sweensween6
+Denver Broncos,149,SOLD,weijulia09976
+Detroit Lions,122,SOLD,weijulia09976
+Green Bay Packers,140,SOLD,sweensween6
+Houston Texans,70,SOLD,weijulia09976
+Indianapolis Colts,89,SOLD,peterrab53119
+Jacksonville Jaguars,58,SOLD,peterrab53119
+Kansas City Chiefs,115,SOLD,yourmomiskindahot
+Las Vegas Raiders,75,SOLD,steamymotorboat
+Los Angeles Chargers,135,SOLD,csponable
+Los Angeles Rams,155,SOLD,peterrab53119
+Miami Dolphins,65,SOLD,csponable
+Minnesota Vikings,175,SOLD,weijulia09976
+New England Patriots,131,SOLD,sweensween6
+New Orleans Saints,56,SOLD,cheekybutz
+New York Giants,130,SOLD,peterrab53119
+New York Jets,13,SOLD,jb1963
+Philadelphia Eagles,135,SOLD,weijulia09976
+Pittsburgh Steelers,155,SOLD,weijulia09976
+San Francisco 49ers,101,SOLD,peterrab53119
+Seattle Seahawks,60,SOLD,csponable
+Tampa Bay Buccaneers,69,SOLD,weijulia09976
+Tennessee Titans,102,SOLD,peterrab53119
+Washington Commanders,141,SOLD,weijulia09976
+MISC,71,SOLD,yourmomiskindahot
+🏢DOWNTOWN🏢,157,SOLD,sweensween6
+🏢DOWNTOWN🏢,74,SOLD,sweensween6
+🏢DOWNTOWN🏢,145,SOLD,weijulia09976
+🏢DOWNTOWN🏢,106,SOLD,weijulia09976
+T,165,SOLD,sweensween6
+T,96,SOLD,sweensween6
+T,118,SOLD,sweensween6
+T,140,SOLD,weijulia09976
+T,150,SOLD,weijulia09976
+T,133,SOLD,peterrab53119
+T,135,SOLD,weijulia09976
+T,130,SOLD,spyy134
+T,117,SOLD,yourmomiskindahot
+T,42,SOLD,csponable
+T,67,SOLD,peterrab53119
+T,77,SOLD,weijulia09976
+T,79,SOLD,csponable
+T,64,SOLD,csponable
+T,65,SOLD,steamymotorboat
+T,59,SOLD,csponable
+T,68,SOLD,csponable
+T,77,SOLD,peterrab53119
