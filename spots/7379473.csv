@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Dallas Cowboys,180,SOLD,dkuj
+T,175,SOLD,spyy134
+Pittsburgh Steelers,186,SOLD,peepawfloyd
+Philadelphia Eagles,170,SOLD,endzonechasers
+T,170,SOLD,endzonechasers
+Cleveland Browns,172,SOLD,endzonechasers
+T,161,SOLD,xmac15x
+Los Angeles Rams,196,SOLD,brettlau
+San Francisco 49ers,178,SOLD,endzonechasers
+New York Giants,180,SOLD,xmac15x
+Seattle Seahawks,173,SOLD,spyy134
+T,180,SOLD,sweensween6
+Indianapolis Colts,205,SOLD,peterupinyou85
+Baltimore Ravens,3,SOLD,sweensween6
+T,0,SOLD,sweensween6
+MISC,0,SOLD,sweensween6
+New England Patriots,208,SOLD,sweensween6
+Minnesota Vikings,205,SOLD,sweensween6
+Kansas City Chiefs,205,SOLD,sweensween6
+Tampa Bay Buccaneers,119,SOLD,endzonechasers
+Chicago Bears,45,SOLD,peterupinyou85
+T,160,SOLD,sweensween6
+New Orleans Saints,115,SOLD,sweensween6
+Houston Texans,72,SOLD,dstezzi44
+Denver Broncos,87,SOLD,xmac15x
+Las Vegas Raiders,73,SOLD,dstezzi44
+T,81,SOLD,sweensween6
+Tennessee Titans,101,SOLD,steamymotorboat
+Los Angeles Chargers,99,SOLD,steamymotorboat
+Arizona Cardinals,84,SOLD,pokegrizz1
+Carolina Panthers,86,SOLD,sweensween6
+Cincinnati Bengals,78,SOLD,breakinbacon
+Buffalo Bills,80,SOLD,dstezzi44
+Green Bay Packers,67,SOLD,pokegrizz1
+Jacksonville Jaguars,51,SOLD,breakinbacon
+New York Jets,63,SOLD,breakinbacon
+Miami Dolphins,51,SOLD,breakinbacon
+Atlanta Falcons,63,SOLD,breakinbacon
+Washington Commanders,63,SOLD,breakinbacon
+Detroit Lions,115,SOLD,breakinbacon

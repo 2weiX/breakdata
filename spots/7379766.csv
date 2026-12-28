@@ -1,14 +1,15 @@
 spot,price,state,buyer
-NFC EAST,,OPEN,
-NFC NORTH,,OPEN,
-NFC SOUTH,,OPEN,
-NFC WEST,,OPEN,
-AFC NORTH,,OPEN,
-AFC SOUTH,,OPEN,
-AFC EAST,,OPEN,
-AFC WEST,,OPEN,
-NBA,,OPEN,
-Miscelaneous,,OPEN,
-Black Pandora,,OPEN,
-NFL Autos,,OPEN,
-MLB,,OPEN,
+AFC WEST,15,SOLD,picklericks_cards
+NFC WEST,20,SOLD,sirslabs
+NFL Autos,20,SOLD,picklericks_cards
+MLB,20,SOLD,mariosantana10
+AFC EAST,21,SOLD,blackopsbaseball21
+AFC NORTH,17,SOLD,picklericks_cards
+NBA,20,SOLD,picklericks_cards
+NFC SOUTH,15,SOLD,joeyq22
+NFC EAST,15,SOLD,picklericks_cards
+NFC NORTH,14,SOLD,mariosantana10
+Miscelaneous,14,SOLD,mariosantana10
+AFC SOUTH,1,SOLD,mariosantana10
+#13,25,SOLD,blackopsbaseball21
+Black Pandora,1,SOLD,mariosantana10

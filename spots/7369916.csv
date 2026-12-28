@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Jeremiyah Love & Carson Beck,129,OPEN,
 Trey McBride,12,OPEN,
-"Arizona Cardinals – Legends – Anquan Boldin, Kurt Warner, Larry Fitzgerald",10,OPEN,
 Arizona Cardinals – Rest,9,SOLD,buzzufo
 "Atlanta Falcons – Legends – Deion Sanders, Tony Gonzalez, Michael Vick",8,SOLD,holundermann
 Lamar Jackson,55,OPEN,
@@ -17,15 +16,12 @@ Caleb Williams,75,SOLD,bjwormuth
 Chicago Bears – Rest,12,SOLD,bjwormuth
 Joe Burrow,99,OPEN,
 Ja'Marr Chase,29,OPEN,
-"Cincinnati Bengals – Legends – Boomer Esiason, Anthony Muñoz",8,OPEN,
 Denzel Boston & KC Concepcion,55,OPEN,
 Myles Garrett,32,SOLD,fabhup
-Carson Schwesinger,19,OPEN,
 "Cleveland Browns – Legends – Ozzie Newsome, Bernie Kosar, Joe Thomas",10,OPEN,
 CeeDee Lamb,22,SOLD,flyvi37
 Dallas Cowboys – Rest,7.2,SOLD,flyvi37
 "Denver Broncos – Legends – Terrell Davis, Steve Atwater, Von Miller",15,OPEN,
-Jared Goff & Barry Sanders,19,OPEN,
 Detroit Lions – Rest,15,OPEN,
 Jordan Love,19,SOLD,sascha_biegemann
 Micah Parsons,14,SOLD,matthiasradakovits83
@@ -35,18 +31,12 @@ Green Bay Packers – Rest,15,SOLD,matthiasradakovits83
 C.J. Stroud,29,OPEN,
 Nico Collins & Andre Johnson,15,OPEN,
 Daniel Jones & Jonathan Taylor,15,OPEN,
-Peyton Manning & Edgerrin James,15,OPEN,
 Trevor Lawrence,39,OPEN,
-"Jacksonville Jaguars – Legends – Maurice Jones-Drew, Tony Boselli",8,OPEN,
 Patrick Mahomes,99,SOLD,schmexlenny
 "Kansas City Chiefs – Legends – Christian Okoye, Dante Hall",12,OPEN,
 Kansas City Chiefs – Rest,15,SOLD,alexte
-Fernando Mendoza,189,OPEN,
-"Las Vegas Raiders – Legends – Bo Jackson, Howie Long, Marcus Allen, Tim Brown",12,OPEN,
 Las Vegas Raiders – Rest,10.8,SOLD,bigg_steve
 Justin Herbert,25,OPEN,
-Ladd McConkey & Omarion Hampton,15,OPEN,
-"Los Angeles Chargers – Legends – Dan Fouts, Antonio Gates",8,OPEN,
 Matthew Stafford,45,SOLD,fabhup
 Ty Simpson,79,OPEN,
 Puka Nacua & Kyren Williams,29,OPEN,
@@ -55,8 +45,6 @@ Los Angeles Rams – Rest,12,SOLD,s3_xin
 De'Von Achane,19,OPEN,
 "Miami Dolphins – Legends – Dan Marino, Bob Griese",9,SOLD,fabian_93
 Miami Dolphins – Rest,19,SOLD,alexte
-Justin Jefferson,59,OPEN,
-"Minnesota Vikings – Legends – Randy Moss, Cris Carter",10,OPEN,
 Minnesota Vikings – Rest,13,SOLD,nrw_vikings
 Drake Maye,68,SOLD,buzzufo
 "New England Patriots – Legends – Ty Law, Adam Vinatieri, Rob Gronkowski",15,SOLD,buzzufo
@@ -71,22 +59,13 @@ David Bailey & Darrelle Revis,25,SOLD,schari87xxx
 Kenyon Sadiq & Cade Klubnik,24,SOLD,er_win
 Jalen Hurts & Saquon Barkley,49,OPEN,
 "Philadelphia Eagles – Legends – Brian Westbrook, Eric Allen, Brian Dawkins",19,OPEN,
-Philadelphia Eagles – Rest,10,OPEN,
-Aaron Rodgers,19,OPEN,
-Jerry Rice,25,OPEN,
-"San Francisco 49ers – Legends – Frank Gore, Roger Craig, Joe Montana",12,OPEN,
 San Francisco 49ers – Rest,10,SOLD,ernie474
 Jaxon Smith-Njigba,53,SOLD,breaksunchained
-Sam Darnold,15,OPEN,
 Seattle Seahawks – Rest,15,SOLD,breaksunchained
-Baker Mayfield,19,OPEN,
 Emeka Egbuka & Bucky Irving,19,SOLD,tjako1977
-"Tampa Bay Buccaneers – Legends – Warren Sapp, Mike Alstott",15,OPEN,
 Tampa Bay Buccaneers – Rest,15,SOLD,tjako1977
 "Tennessee Titans – Legends – Bruce Matthews, Warren Moon, Eddie George, Jevon Kearse",15,OPEN,
-Tennessee Titans – Rest,12,OPEN,
 Jayden Daniels,69,OPEN,
-"Washington Commanders – Legends – Art Monk, Sean Taylor, John Riggins, DeAngelo Hall",15,OPEN,
 Seattle Seahawks Legends,15,SOLD,breaksunchained
 Bijan Robinson & Drake London,25,SOLD,boene32
 Atlanta Falcons – Rest,10,SOLD,boene32
@@ -123,3 +102,24 @@ Tom Brady,165,SOLD,schmittissportcards
 Brock Purdy & Steve Young,109,SOLD,schmittissportcards
 "Jadarian Price, Zach Charbonnet & George Holani",16,SOLD,mikeb29688
 Sonny Styles,24,SOLD,fabian_93
+"Arizona Cardinals – Legends – Anquan Boldin, Kurt Warner, Larry Fitzgerald",10,SOLD,juliolds523
+"Cincinnati Bengals – Legends – Boomer Esiason, Anthony Muñoz",3,SOLD,js5cards
+Carson Schwesinger,19,SOLD,berto0407
+Jared Goff & Barry Sanders,19,SOLD,mhpatrick
+Peyton Manning & Edgerrin James,12,SOLD,mhpatrick
+"Jacksonville Jaguars – Legends – Maurice Jones-Drew, Tony Boselli",4,SOLD,js5cards
+Fernando Mendoza,165,SOLD,raiderkalle
+"Las Vegas Raiders – Legends – Bo Jackson, Howie Long, Marcus Allen, Tim Brown",9.6,SOLD,darth_olli
+Ladd McConkey & Omarion Hampton,12,SOLD,danielber23
+"Los Angeles Chargers – Legends – Dan Fouts, Antonio Gates",4,SOLD,tjako1977
+Justin Jefferson,50,SOLD,bigg_steve
+"Minnesota Vikings – Legends – Randy Moss, Cris Carter",8.5,SOLD,tjako1977
+Philadelphia Eagles – Rest,8,SOLD,cedricboxbreak
+Aaron Rodgers,16,SOLD,matthiasradakovits83
+Jerry Rice,21.25,SOLD,tjako1977
+"San Francisco 49ers – Legends – Frank Gore, Roger Craig, Joe Montana",12,SOLD,berto0407
+Sam Darnold,12,SOLD,breaksunchained
+Baker Mayfield,19,SOLD,berto0407
+"Tampa Bay Buccaneers – Legends – Warren Sapp, Mike Alstott",15,SOLD,berto0407
+Tennessee Titans – Rest,9,SOLD,cedricboxbreak
+"Washington Commanders – Legends – Art Monk, Sean Taylor, John Riggins, DeAngelo Hall",12,SOLD,cedricboxbreak
