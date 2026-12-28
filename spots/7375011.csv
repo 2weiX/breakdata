@@ -1,0 +1,48 @@
+spot,price,state,buyer
+#1,235,SOLD,vegasmann
+#2,275,SOLD,vegasmann
+#3,255,SOLD,patoc15119
+New York Giants,265,SOLD,patoc15119
+Cleveland Browns,240,SOLD,vegasmann
+Kansas City Chiefs,250,SOLD,patoc15119
+San Francisco 49ers,230,SOLD,vegasmann
+New England Patriots,204,SOLD,vegasmann
+Baltimore Ravens,215,SOLD,strbanger
+Green Bay Packers,225,SOLD,strbanger
+#11,235,SOLD,vegasmann
+Los Angeles Chargers,241,SOLD,vegasmann
+#13,230,SOLD,strbanger
+MISC,250,SOLD,patoc15119
+Dallas Cowboys,242,SOLD,vegasmann
+#16,224.4,SOLD,vegasmann
+#17,212,SOLD,jaf_sports
+Minnesota Vikings,202,SOLD,patoc15119
+Detroit Lions,205,SOLD,patoc15119
+#20,195,SOLD,strbanger
+#21,210,SOLD,jonand81600
+Buffalo Bills,197,SOLD,jonand81600
+Chicago Bears,200,SOLD,jonand81600
+#24,170,SOLD,jandscards
+Cincinnati Bengals,190,SOLD,jonand81600
+#26,185,SOLD,strbanger
+Atlanta Falcons,161.5,SOLD,jandscards
+#28,175,SOLD,patoc15119
+Philadelphia Eagles,130,SOLD,jandscards
+Houston Texans,145,SOLD,jandscards
+#31,125,SOLD,jandscards
+Arizona Cardinals,165,SOLD,jandscards
+Jacksonville Jaguars,125,SOLD,jandscards
+Pittsburgh Steelers,140,SOLD,vegasmann
+#35,150,SOLD,vegasmann
+#36,88,SOLD,jandscards
+Seattle Seahawks,21,SOLD,charliehoge
+Las Vegas Raiders,21,SOLD,charliehoge
+Carolina Panthers,23,SOLD,charliehoge
+"Indianapolis Colts, Miami Dolphins, New Orleans Saints",22,SOLD,jandscards
+Washington Commanders,22,SOLD,jandscards
+Tennessee Titans,3,SOLD,charliehoge
+Tampa Bay Buccaneers,7,SOLD,jandscards
+New York Jets,22,SOLD,jandscards
+#45,21,SOLD,jandscards
+Denver Broncos,86,SOLD,jandscards
+Los Angeles Rams,685,SOLD,patoc15119

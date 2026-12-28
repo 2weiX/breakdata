@@ -1,0 +1,27 @@
+spot,price,state,buyer
+Arizona Cardinals,5,OPEN,
+Atlanta Falcons,3,OPEN,
+Baltimore Ravens,3,OPEN,
+Buffalo Bills,3,SOLD,brianlin51276
+Chicago Bears,3,OPEN,
+Cincinnati Bengals,3,OPEN,
+"Eagles, Browns, Panthers, 49ers",10,SOLD,brianlin51276
+Dallas Cowboys,3,SOLD,brianlin51276
+Denver Broncos,3,OPEN,
+Detroit Lions,3,OPEN,
+Green Bay Packers,3,OPEN,
+Houston Texans,3,OPEN,
+Indianapolis Colts,3,OPEN,
+Jacksonville Jaguars,3,OPEN,
+"Giants, Jets, Titans, Chiefs",10,SOLD,brianlin51276
+Las Vegas Raiders,5,SOLD,brianlin51276
+Los Angeles Chargers,3,OPEN,
+Los Angeles Rams,5,OPEN,
+Miami Dolphins,3,OPEN,
+Minnesota Vikings,3,OPEN,
+New England Patriots,5,OPEN,
+New Orleans Saints,3,OPEN,
+Pittsburgh Steelers,3,SOLD,brianlin51276
+Seattle Seahawks,3,OPEN,
+Tampa Bay Buccaneers,3,OPEN,
+Washington Commanders,3,OPEN,
