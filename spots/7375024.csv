@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Denver Broncos,125,SOLD,tappage
-#2,130,SOLD,vegasmann
+MISC,130,SOLD,vegasmann
 Dallas Cowboys,141,SOLD,vegasmann
 Minnesota Vikings,140,SOLD,vegasmann
 #5,141,SOLD,jtvnyc
@@ -10,10 +10,34 @@ Los Angeles Chargers,156,SOLD,jtvnyc
 New York Giants,151,SOLD,jtvnyc
 Detroit Lions,150,SOLD,maahc11
 New England Patriots,145,SOLD,vegasmann
-New York Jets,149,SOLD,vegasmann
+#12,149,SOLD,vegasmann
 #13,141,SOLD,vegasmann
 #14,115,SOLD,vegasmann
 Cincinnati Bengals,135,SOLD,vegasmann
 #16,140,SOLD,vegasmann
-#17,130,SOLD,vegasmann
-#18,1,OPEN,
+Chicago Bears,130,SOLD,vegasmann
+Los Angeles Rams,130,SOLD,corey_hits
+Tampa Bay Buccaneers,165,SOLD,vegasmann
+Houston Texans,120,SOLD,dirtyone6969
+#21,125,SOLD,pantayoyo13
+Atlanta Falcons,115,SOLD,pantayoyo13
+Kansas City Chiefs,120,SOLD,dirtyone6969
+Green Bay Packers,130,SOLD,botrosp1979
+San Francisco 49ers,127,SOLD,botrosp1979
+Washington Commanders,125,SOLD,botrosp1979
+Baltimore Ravens,135,SOLD,maahc11
+Philadelphia Eagles,117,SOLD,maahc11
+Buffalo Bills,134,SOLD,botrosp1979
+#30,89,SOLD,dirtyone6969
+Las Vegas Raiders,1,SOLD,thedegen1
+#32,2,SOLD,bigpoppy1304
+Carolina Panthers,9,SOLD,botrosp1979
+#34,8,SOLD,botrosp1979
+Seattle Seahawks,6,SOLD,eaglesfantim62
+Tennessee Titans,1,SOLD,eaglesfantim62
+New Orleans Saints,8,SOLD,jandscards
+New York Jets,8,SOLD,jandscards
+Miami Dolphins,8,SOLD,logjeep
+"Arizona Cardinals, Indianapolis Colts",13,SOLD,logjeep
+#41,50,SOLD,maahc11
+Pittsburgh Steelers,300,SOLD,joshanspach

@@ -1,31 +1,30 @@
 spot,price,state,buyer
-Atlanta Hawks,20,OPEN,
-Boston Celtics,20,OPEN,
-Brooklyn Nets,30,OPEN,
-Charlotte Hornets,35,OPEN,
-Chicago Bulls,40,OPEN,
-Cleveland Cavaliers,15,OPEN,
+Atlanta Hawks,11,SOLD,ottersallday
+Boston Celtics,20,SOLD,whats_for_suppa_jerry
+Brooklyn Nets,15,SOLD,kostas80
+Charlotte Hornets,30,SOLD,juicedbox
+Chicago Bulls,30,SOLD,kostas80
+Cleveland Cavaliers,15,SOLD,bigpoppadump
 Dallas Mavericks,75,SOLD,jasontru62316
 Denver Nuggets #12,15,SOLD,the_men_in_tights
 Detroit Pistons,15,SOLD,esmitty700
 Golden State Warriors,35,SOLD,kostas80
 Houston Rockets,20,SOLD,dustin785
-Indiana Pacers,15,OPEN,
+Indiana Pacers,10,SOLD,ottersallday
 LA Clippers,20,SOLD,mills285
-LA Lakers,75,OPEN,
+LA Lakers,50,SOLD,deepfriedwhiskey
 Memphis Grizzlies,35,SOLD,dustin785
-Miami Heat,15,OPEN,
+Miami Heat,15,SOLD,bwal88261
 Milwaukee Bucks,25,SOLD,kostas80
 Minnesota Timberwolves,20,SOLD,dustin785
-New Orleans Pelicans,20,OPEN,
-New York Knicks,20,OPEN,
+New Orleans Pelicans,19,SOLD,mills285
+New York Knicks,20,SOLD,bwal88261
 Oklahoma City Thunder,20,SOLD,esmitty700
-Orlando Magic,15,OPEN,
+Orlando Magic,5,SOLD,curtpow23
 Philadelphia Sixers,40,SOLD,jasontru62316
-Phoenix Suns,15,OPEN,
-Portland Trail Blazers,15,OPEN,
+Phoenix Suns,7,SOLD,slickss
+Portland Trail Blazers,10,SOLD,curtpow23
 Sacramento Kings,35,SOLD,jasontru62316
 San Antonio Spurs,60,SOLD,kostas80
-Toronto Raptors,20,OPEN,
-Utah Jazz,50,OPEN,
-Washington Wizards,45,OPEN,
+Toronto Raptors,15,SOLD,kostas80
+Washington Wizards,35,SOLD,juicedbox
