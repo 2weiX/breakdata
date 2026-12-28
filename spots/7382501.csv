@@ -1,0 +1,20 @@
+spot,price,state,buyer
+"Rams, Lakers, Angels",1,SOLD,cl25land
+"Vikings, Wolves, Twins",4,SOLD,cl25land
+"Patriots, Celtics, Red Sox",1,SOLD,cl25land
+"Bengals, Reds",3,SOLD,cl25land
+"Cowboys, Mavericks, Rangers",5,SOLD,cl25land
+"Saints, Pelicans",6,SOLD,smith1714
+"Browns, Cavs, Guardians",6,SOLD,alyhuc
+"Colts, Pacers, White Sox",7,SOLD,alyhuc
+"Giants, Knicks, Yankees",6,SOLD,alyhuc
+"Bills, Raptors, Blue Jays",8,SOLD,alyhuc
+"Steelers, Spurs, Pirates",6,SOLD,alyhuc
+"Jaguars, Padres",6,SOLD,cl25land
+"Falcons, Hawks, Braves",5,SOLD,cl25land
+"49ers, Warriors, SFGiants",5,SOLD,cl25land
+#15,5,SOLD,alyhuc
+"Eagles, 76ers, Phillies",6,SOLD,alyhuc
+"Packers, Bucks, Brewers",1,SOLD,cl25land
+"Buccaneers, Magic, Rays",5,SOLD,cl25land
+"Jets, Nets, Mets",6,SOLD,alyhuc
