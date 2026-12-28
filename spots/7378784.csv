@@ -1,15 +1,38 @@
 spot,price,state,buyer
 Houston Texans,3,SOLD,gusadamson
 Chicago Bears,5,SOLD,lrelow
-Minnesota Vikings,3,SOLD,lachandkeyed
 TRADE,3,SOLD,lachandkeyed
 New York Jets,5,SOLD,lrelow
 Tennessee Titans,4,SOLD,lachandkeyed
 Buffalo Bills,4,SOLD,puntkonex
-Cincinnati Bengals,4,SOLD,lachandkeyed
-Dallas Cowboys,1,SOLD,lachandkeyed
 Indianapolis Colts,3,SOLD,lrelow
 Seattle Seahawks,3,SOLD,lrelow
 Denver Broncos,4,SOLD,lachandkeyed
-Tampa Bay Buccaneers,3,SOLD,lrelow
-#14,1,OPEN,
+TRADE 2,3,SOLD,lachandkeyed
+TRADE 1,4,SOLD,lachandkeyed
+TRADE 4,1,SOLD,lachandkeyed
+Detroit Lions,3,SOLD,lrelow
+Atlanta Falcons,4,SOLD,lachandkeyed
+Miami Dolphins,4,SOLD,gusadamson
+TRADE 3,3,SOLD,lrelow
+Baltimore Ravens,3,SOLD,lachandkeyed
+Las Vegas Raiders,4,SOLD,gusadamson
+Washington Commanders,5,SOLD,lachandkeyed
+Los Angeles Rams,4,SOLD,gusadamson
+New York Giants,3,SOLD,lrelow
+Pittsburgh Steelers,5,SOLD,puntkonex
+Los Angeles Chargers,4,SOLD,lachandkeyed
+New England Patriots,3,SOLD,puntkonex
+Minnesota Vikings,3,SOLD,lrelow
+Green Bay Packers,3,SOLD,lrelow
+Cleveland Browns,3,SOLD,lachandkeyed
+Kansas City Chiefs,3,SOLD,lrelow
+Jacksonville Jaguars,1,SOLD,lachandkeyed
+Arizona Cardinals,3,SOLD,puntkonex
+Cincinnati Bengals,6,SOLD,jakeymelo7
+Philadelphia Eagles,6,SOLD,jakeymelo7
+Tampa Bay Buccaneers,6,SOLD,jakeymelo7
+New Orleans Saints,6,SOLD,jakeymelo7
+Dallas Cowboys,7,SOLD,jakeymelo7
+Carolina Panthers,7,SOLD,jakeymelo7
+San Francisco 49ers,14,SOLD,jakeymelo7

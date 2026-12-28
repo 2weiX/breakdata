@@ -19,10 +19,8 @@ spot,price,state,buyer
 #19,8,OPEN,
 #20,8,OPEN,
 #21,8,OPEN,
-#22,8,OPEN,
 #23,8,OPEN,
 #24,8,OPEN,
-#25,8,OPEN,
 #26,8,OPEN,
 #27,8,OPEN,
 #28,8,OPEN,
@@ -31,3 +29,5 @@ spot,price,state,buyer
 #31,8,OPEN,
 #32,8,OPEN,
 Denver Broncos,8,SOLD,jaekelinho
+Detroit Lions,8,SOLD,ecki91
+Los Angeles Rams,8,SOLD,brayce90

@@ -1,44 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-USA,,OPEN,
-SUN BELT,,OPEN,
-MTN WEST,,OPEN,
-MAC + JAC,,OPEN,
-INDEPENDENT,,OPEN,
-AMERICAN,,OPEN,
-PAC 12,,OPEN,
-BIG 12,,OPEN,
-BIG 10,,OPEN,
-ACC,,OPEN,
-SEC,,OPEN,
+ACC,8,SOLD,juicysib
+Carolina Panthers,9,SOLD,brandonblunk
+INDEPENDENT,13,SOLD,mcwhite31
+Buffalo Bills,11,SOLD,mcwhite31
+Seattle Seahawks,11,SOLD,mcwhite31
+Houston Texans,12,SOLD,iggysix
+Los Angeles Rams,12,SOLD,mcwhite31
+Tradeback,15,SOLD,ripping101breaks
+Tampa Bay Buccaneers,12,SOLD,tristan248
+Atlanta Falcons,14,SOLD,iggysix
+MTN WEST,13,SOLD,coryblo91934
+PAC 12,11,SOLD,iggysix
+New York Jets,17,SOLD,boone1981
+Cincinnati Bengals,15,SOLD,boone1981
+Cleveland Browns,17,SOLD,boone1981
+Kansas City Chiefs,14,SOLD,boone1981
+Tennessee Titans,15,SOLD,boone1981
+AMERICAN,14,SOLD,ripping101breaks
+Washington Commanders,16,SOLD,boone1981
+#20,14,SOLD,coryblo91934
+Dallas Cowboys,17,SOLD,juicysib
+USA,10,SOLD,cubsbearsdude1983
+New Orleans Saints,13,SOLD,tazmaraz729
+New England Patriots,13,SOLD,tristan248
+San Francisco 49ers,12,SOLD,ghostbuster11582
+MAC + JAC,15,SOLD,boone1981
+Arizona Cardinals,15,SOLD,ghostbuster11582
+Los Angeles Chargers,15,SOLD,ghostbuster11582
+Detroit Lions,15,SOLD,boone1981
+Las Vegas Raiders,14,SOLD,ghostbuster11582
+Jacksonville Jaguars,12,SOLD,tristan248
+Green Bay Packers,14,SOLD,tristan248
+Indianapolis Colts,16,SOLD,dukiepie
+New York Giants,14,SOLD,cubsbearsdude1983
+Miami Dolphins,15,SOLD,cubsbearsdude1983
+BIG 10,17,SOLD,boone1981
+Minnesota Vikings,15,SOLD,dukiepie
+Baltimore Ravens,15,SOLD,bfromthe503
+Pittsburgh Steelers,16,SOLD,ghostbuster11582
+Philadelphia Eagles,15,SOLD,cubsbearsdude1983
+BIG 12,20,SOLD,tristan248
+Chicago Bears,21,SOLD,cubsbearsdude1983
+Denver Broncos,23,SOLD,tristan248
+SEC,30,SOLD,mcwhite31
+SUN BELT,5,SOLD,tristan248

@@ -1,3 +1,13 @@
 spot,price,state,buyer
 Detroit Lions,2,SOLD,biggui4400
-#2,1,OPEN,
+Carolina Panthers,2,SOLD,meephits
+Los Angeles Rams,2,SOLD,meephits
+Kansas City Chiefs,3,SOLD,meephits
+"Atlanta Falcons, Minnesota Vikings",4,SOLD,meephits
+"Buffalo Bills, Las Vegas Raiders",4,SOLD,meephits
+"Indianapolis Colts, New York Jets",4,SOLD,meephits
+"Arizona Cardinals, Cleveland Browns, Tampa Bay Buccaneers",4,SOLD,meephits
+"Denver Broncos, Pittsburgh Steelers",4,SOLD,meephits
+"Chicago Bears, New England Patriots, Seattle Seahawks",4,SOLD,meephits
+"Baltimore Ravens, Cincinnati Bengals, Tennessee Titans",4,SOLD,meephits
+"Green Bay Packers, Houston Texans, Jacksonville Jaguars, Los Angeles Chargers, New Orleans Saints",8,SOLD,meephits

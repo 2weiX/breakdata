@@ -1,34 +1,31 @@
 spot,price,state,buyer
-🧪 Arizona Cardinals 🔬,,OPEN,
-🧬 Atlanta Falcons ⚗️,,OPEN,
-⚡ Baltimore Ravens 🧫,,OPEN,
-🔮 Buffalo Bills ⚛️,,OPEN,
-🧲 Carolina Panthers 💥,,OPEN,
-🔬 Chicago Bears ☣️,,OPEN,
-☢️ Cincinnati Bengals 🧪,,OPEN,
-⚗️ Cleveland Browns 🧬,,OPEN,
-🧫 Dallas Cowboys 🔥,,OPEN,
-⚛️ Denver Broncos 🧲,,OPEN,
-💥 Detroit Lions 🔮,,OPEN,
-☣️ Green Bay Packers ⚡,,OPEN,
-🔥 Houston Texans ☢️,,OPEN,
-🧠 Indianapolis Colts 🦠,,OPEN,
-🦠 Jacksonville Jaguars 💉,,OPEN,
-💉 Kansas City Chiefs 🧬,,OPEN,
-🧪 Las Vegas Raiders ⚡,,OPEN,
-🔬 Los Angeles Chargers ⚛️,,OPEN,
-🧬 Los Angeles Rams 💥,,OPEN,
-⚗️ Miami Dolphins 🧲,,OPEN,
-🧫 Minnesota Vikings 🔮,,OPEN,
-⚛️ New England Patriots ☢️,,OPEN,
-🧲 New Orleans Saints ☣️,,OPEN,
-⚡ New York Giants 🧠,,OPEN,
-🔮 New York Jets 🦠,,OPEN,
-💥 Philadelphia Eagles 🧪,,OPEN,
-☢️ Pittsburgh Steelers 🔬,,OPEN,
-☣️ San Francisco 49ers ⚗️,,OPEN,
-🔥 Seattle Seahawks 🧫,,OPEN,
-🧠 Tampa Bay Buccaneers ⚡,,OPEN,
-🦠 Tennessee Titans ⚛️,,OPEN,
-💉 Washington Commanders 🔥,,OPEN,
-🧑‍🔬 MISC 🧪,,OPEN,
+🧫 Minnesota Vikings 🔮,45,SOLD,sal_breaks
+🔬 Los Angeles Chargers ⚛️,46,SOLD,sal_breaks
+🧠 Tampa Bay Buccaneers ⚡,42,SOLD,dexbradley
+🧫 Dallas Cowboys 🔥,19,SOLD,markbuyz
+💉 Kansas City Chiefs 🧬,26,SOLD,sal_breaks
+🔥 Houston Texans ☢️,25,SOLD,sal_breaks
+☢️ Pittsburgh Steelers 🔬,25,SOLD,sal_breaks
+⚗️ Cleveland Browns 🧬,31,SOLD,sal_breaks
+🔬 Chicago Bears ☣️,34,SOLD,mhoo99622
+#10,25,SOLD,sal_breaks
+⚗️ Miami Dolphins 🧲,27,SOLD,mhoo99622
+🧪 Arizona Cardinals 🔬,25,SOLD,mhoo99622
+🧪 Las Vegas Raiders ⚡,30,SOLD,mhoo99622
+#14,31,SOLD,dmagicripz
+"☢️ Cincinnati Bengals 🧪, 🧠 Indianapolis Colts 🦠",70,SOLD,mhoo99622
+#16,24,SOLD,dmagicripz
+🦠 Tennessee Titans ⚛️,62,SOLD,johnwyatt
+🧲 Carolina Panthers 💥,30,SOLD,dmagicripz
+☣️ Green Bay Packers ⚡,32,SOLD,bionicsquirel
+🔥 Seattle Seahawks 🧫,31,SOLD,mhoo99622
+#21,35,SOLD,sal_breaks
+#22,35,SOLD,sal_breaks
+💥 Philadelphia Eagles 🧪,68,SOLD,sal_breaks
+⚛️ New England Patriots ☢️,50,SOLD,michaelmic76076
+🧑‍🔬 MISC 🧪,53,SOLD,mhoo99622
+⚡ New York Giants 🧠,56,SOLD,ronfran3825
+💥 Detroit Lions 🔮,49,SOLD,michaelmic76076
+⚛️ Denver Broncos 🧲,59,SOLD,tpert85
+#29,56,SOLD,ronfran3825
+#30,1,OPEN,
