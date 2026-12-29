@@ -1,33 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,9,SOLD,timothy32103
+Atlanta Falcons,7,SOLD,timothy32103
+Baltimore Ravens,10,SOLD,aefowler90
+Buffalo Bills,9,SOLD,mrswanronson
+Carolina Panthers,13,SOLD,aefowler90
+Chicago Bears,15,SOLD,mrswanronson
+Cincinnati Bengals,11,SOLD,break_em_off
+Cleveland Browns,10,SOLD,nickperros
+Dallas Cowboys,11,SOLD,aefowler90
+Denver Broncos,10,SOLD,chicagoshqipe
+Detroit Lions,10,SOLD,stevenrey30455
+Green Bay Packers,9,SOLD,jcole18
+Houston Texans,13,SOLD,mrswanronson
+Indianapolis Colts,16,SOLD,aefowler90
+Jacksonville Jaguars,11,SOLD,nickperros
+Kansas City Chiefs,11,SOLD,aefowler90
+Las Vegas Raiders,19,SOLD,joviewetfoot
+Los Angeles Chargers,10,SOLD,tripleaaa1139
+Los Angeles Rams,7,SOLD,timothy32103
+Miami Dolphins,17,SOLD,aefowler90
+Minnesota Vikings,12,SOLD,mrswanronson
+New England Patriots,11,SOLD,timothy32103
+New Orleans Saints,9,SOLD,nickperros
+New York Jets,9,SOLD,stevenrey30455
+Philadelphia Eagles,6,SOLD,nickperros
+Pittsburgh Steelers,6,SOLD,timothy32103
+San Francisco 49ers,16,SOLD,mrswanronson
+Seattle Seahawks,11,SOLD,stevenrey30455
+Tampa Bay Buccaneers,8,SOLD,mrswanronson
+Washington Commanders,15,SOLD,mrswanronson
+"New York Giants, Tennessee Titans",7,SOLD,tripleaaa1139
+Tradeback,6,SOLD,nickperros
+Tradeback,9,SOLD,mrswanronson

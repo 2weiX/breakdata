@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Patrick Mahomes II (IV) (GG x2) (ETCH) (UV x2) (AUTO) (HELIX) (SE) (KAIJU) (LG) (TECMO),7999,OPEN,
 Tom Brady (IV) (KAIJU x2) (UV x2) (AUTO x4) (HELIX) (GG),7199,OPEN,
-Jaxson Dart (PREM1ERE) (AUTO x5) (RPA) (TECMO AUTO) (DUAL) (RR) (HELIX) (GG) (KAIJU) (UV) (TECMO) (IV) (91 AUTO),5599,OPEN,
 Fernando Mendoza (RR) (GG) (KAIJU) (IV) (ETCH) (UV) (91 AUTO) (AUTO x2) (DUAL),2000,SOLD,huskerviking
 Caleb Williams (IV) (UV) (91 AUTO) (AUTO x4) (PREM1ERE) (HELIX) (SE) (GG) (KAIJU),5599,OPEN,
 Drake Maye (IV) (HELIX) (KAIJU) (ETCH) (SBAN) (TECMO) (PREM1ERE) (AUTO x4) (UV),4799,OPEN,
@@ -22,7 +21,6 @@ Myles Garrett (IV) (KAIJU) (MADDEN) (TECMO) (UV) (TECMO AUTO) (GOLD SHIELD AUTO)
 Bryce Young (IV) (GG) (HELIX) (91 AUTO) (AUTO x3) (DUAL) (PREM1ERE),1999,OPEN,
 Carnell Tate (RR) (GG) (HELIX) (KAIJU) (IV) (UV) (91 AUTO) (AUTO x2) (DUAL),1599,OPEN,
 Jeremiyah Love (RR) (GG) (HELIX) (KAIJU) (IV) (ETCH) (UV) (91 AUTO) (AUTO x2) (DUAL),1599,OPEN,
-Justin Jefferson (AUTO x3) (HELIX) (SE) (GG) (UV) (IV) (KAIJU) (TECMO) (TECMO AUTO),1599,OPEN,
 Shedeur Sanders (PREM1ERE) (AUTO) (RR) (GG),1599,OPEN,
 Jalen Hurts (AUTO x2) (TECMO AUTO) (HELIX) (SE) (GG) (KAIJU) (TECMO) (IV) (DUAL),1399,OPEN,
 Carson Beck (RR) (IV) (DUAL) (AUTO),1399,OPEN,
@@ -38,7 +36,6 @@ Peyton Manning (AUTO x2) (UV),799,OPEN,
 Bijan Robinson (IV) (PREM1ERE) (HELIX) (SE) (GG) (UV),799,OPEN,
 Trevor Lawrence (IV) (GG) (ETCH) (AUTO),799,OPEN,
 Justin Herbert (GG) (UV) (AUTO) (HELIX),799,OPEN,
-Emeka Egbuka (PREM1ERE) (AUTO x5) (RPA) (DUAL x2) (RR) (SE) (GG) (91 AUTO),799,OPEN,
 Dak Prescott (IV) (GG) (HELIX) (KAIJU) (ETCH) (AUTO x4) (DUAL) + James Pearce Jr.,749,OPEN,
 Jared Goff (IV) (ETCH) (91 AUTO) (AUTO x2) + Steve Avila/Olu Oluwatimi,749,OPEN,
 Jerry Rice (IV) (HELIX) (TECMO) (AUTO) (TECMO AUTO),649,OPEN,
@@ -59,15 +56,13 @@ Jordan Addison (AUTO x3) (PREM1ERE),499,OPEN,
 KC Concepcion (RR) (IV) (DUAL) (AUTO),499,OPEN,
 Kenneth Walker III (SBAN) (AUTO x2) + Rashan Gary/Jake Bates,499,OPEN,
 Bucky Irving (PREM1ERE) (AUTO x2) (DUAL) + Tyler Allgeier,499,OPEN,
-CeeDee Lamb (AUTO x3) (DUAL) (HELIX) (SE) (GG) (UV),499,OPEN,
 Drew Allar (RR) (IV) (AUTO),275,SOLD,iluvsaggies
 Cade Klubnik (RR) (AUTO),287.2,SOLD,mcgdustin
-Christian McCaffrey (UV) (91 AUTO) (AUTO) (SE),325,OPEN,
 Denzel Boston (RR) (IV) (DUAL) (AUTO),279,OPEN,
 Derrick Henry (TECMO) (UV) (AUTO x2) (TECMO AUTO) (HELIX) (SE) (GG),150,SOLD,ricco215
-Jadarian Price (RR) (IV) (AUTO),279,OPEN,
+Jadarian Price (RR) (IV) (AUTO),150,SOLD,chucknazty
 Makai Lemon (RR) (GG) (HELIX) (IV) (UV) (AUTO x2),279,OPEN,
-Michael Penix Jr. (PREM1ERE) (AUTO),279,OPEN,
+Michael Penix Jr. (PREM1ERE) (AUTO),33,SOLD,cardboardcrack80
 Xavier Worthy (91 AUTO) (AUTO x2) (PREM1ERE),279,OPEN,
 Riley Leonard (AUTO) (RPA),239,OPEN,
 Cam Little (PREM1ERE),239,OPEN,
@@ -76,13 +71,13 @@ Sam Darnold (GG) (HELIX) (SBAN) (91 AUTO) (DUAL) (AUTO),115,SOLD,coopscards_23
 Joe Milton III (PREM1ERE),199,OPEN,
 Bo Jackson (AUTO) (TECMO AUTO) (TECMO) + Azareye'h Thomas (PREM1ERE),159.2,SOLD,hittabreakz
 Parker Washington (PREM1ERE),90,SOLD,gatorshow
-Sean Taylor (UV),159,OPEN,
+Sean Taylor (UV),49,SOLD,chucknazty
 Jalen Coker (PREM1ERE),100,SOLD,iluvsaggies
 Ladd McConkey (AUTO x4) (PREM1ERE),100,SOLD,mann33
 Tez Johnson (AUTO x2) (RPA),159,OPEN,
 Arvell Reese (RR) (IV) (DUAL) (AUTO),115,SOLD,bigpoppa1973
 Christian Gonzalez (SBAN) (PREM1ERE) + Michael Wilson (AUTO) (PREM1ERE),225,SOLD,cardvarkcollectibles
-Drew Brees (AUTO x2) (DUAL),159,OPEN,
+Drew Brees (AUTO x2) (DUAL),100,SOLD,adamcc
 Randy Moss (AUTO x2),90,SOLD,collum_collection
 Sonny Styles (RR) (IV) (AUTO),115,SOLD,drstewiebreaks
 George Kittle (IV) (UV) (AUTO x2) (SE),127.2,SOLD,jeffcampy
@@ -91,3 +86,4 @@ Kenyon Sadiq (RR) (AUTO),111.3,SOLD,squints4thewin51
 Keon Coleman (AUTO x4) (PREM1ERE),100,SOLD,mattspy
 Malachi Fields (AUTO),159,OPEN,
 Caleb Downs (RR) (IV) (DUAL) (AUTO),50,SOLD,dadandthekiddosrippacks
+Jaxson Dart / JJEFF / CMC / CEEDEE / EGBUKA (PREM1ERE) (AUTO x5) (RPA) (TECMO AUTO) (DUAL) (RR) (HELIX) (GG) (KAIJU) (UV) (TECMO) (IV) (91 AUTO),3500,SOLD,ariklecards

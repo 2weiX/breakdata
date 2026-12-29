@@ -1,11 +1,11 @@
 spot,price,state,buyer
-#1,90,OPEN,
-#2,90,OPEN,
-#3,90,OPEN,
-#4,90,OPEN,
-#5,90,OPEN,
-#6,90,OPEN,
-#7,90,OPEN,
-#8,90,OPEN,
-#9,90,OPEN,
-#10,90,OPEN,
+Spot 7,90,SOLD,markatoz
+Spot 6,90,SOLD,benfrazier1980
+Spot 3,90,SOLD,benfrazier1980
+Spot 10,90,SOLD,cbinco1
+Spot 8,90,SOLD,leafdoug
+Spot 5,90,SOLD,benfrazier1980
+Spot 4,90,SOLD,benfrazier1980
+Spot 1,90,SOLD,thedadvader
+Spot 2,90,SOLD,benfrazier1980
+Spot 9,90,SOLD,benfrazier1980

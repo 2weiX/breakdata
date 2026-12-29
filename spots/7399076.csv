@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,50,SOLD,siknick81620
+Baltimore Ravens,210,SOLD,thecardcultureonig
+Buffalo Bills,160,SOLD,thecardcultureonig
+Carolina Panthers,27,SOLD,chrisman02207
+Chicago Bears,97,SOLD,siknick81620
+Cincinnati Bengals,150,SOLD,wildcats2686
+Cleveland Browns,151,SOLD,spyy134
+Dallas Cowboys,146,SOLD,thecardcultureonig
+Denver Broncos,35,SOLD,spindle0421
+Detroit Lions,231,SOLD,heyroth355
+Green Bay Packers,195,SOLD,weijulia09976
+Indianapolis Colts,123,SOLD,scootdodoubleg
+Jacksonville Jaguars,88,SOLD,siknick81620
+Kansas City Chiefs,155,SOLD,weijulia09976
+Los Angeles Chargers,180,SOLD,jsbrown7
+Los Angeles Rams,165,SOLD,wildcats2686
+Minnesota Vikings,161,SOLD,scootdodoubleg
+New York Giants,186,SOLD,wildcats2686
+Pittsburgh Steelers,160,SOLD,thecardcultureonig
+San Francisco 49ers,245,SOLD,heyroth355
+Seattle Seahawks,165,SOLD,spyy134
+Tampa Bay Buccaneers,185,SOLD,weijulia09976
+Tennessee Titans,101,SOLD,siknick81620
+Washington Commanders,102,SOLD,thecardcultureonig
+MISC,24,SOLD,chrisman02207
+T,150,SOLD,spyy134
+T,165,SOLD,spyy134
+T,150,SOLD,spyy134
+T,165,SOLD,thecardcultureonig
+T,225,SOLD,weijulia09976
+"New England Patriots, Philadelphia Eagles",445,SOLD,jsbrown7
+T,180,SOLD,wildcats2686
+T,148,SOLD,scootdodoubleg
+T,116,SOLD,scootdodoubleg
+T,47,SOLD,siknick81620
+T,68,SOLD,siknick81620
+T,99,SOLD,siknick81620
+"Miami Dolphins, New York Jets",13,SOLD,jsbrown7
+"Arizona Cardinals, Houston Texans",53,SOLD,spindle0421
+"Las Vegas Raiders, New Orleans Saints",49,SOLD,peterrab53119

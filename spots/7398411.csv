@@ -1,10 +1,10 @@
 spot,price,state,buyer
-AFC North,,OPEN,
-AFC East,,OPEN,
-AFC West,,OPEN,
-AFC South,,OPEN,
-NFC North,,OPEN,
-NFC East,,OPEN,
-NFC West,,OPEN,
-NFC South,,OPEN,
-Misc,,OPEN,
+AFC North,35,SOLD,_valdes_
+AFC East,35,SOLD,_valdes_
+AFC West,35,SOLD,frumundaretired
+AFC South,35,SOLD,frumundaretired
+NFC North,37,SOLD,saintnickb
+NFC East,35,SOLD,_valdes_
+NFC West,35,SOLD,_valdes_
+NFC South,35,SOLD,_valdes_
+Misc,35,SOLD,_valdes_

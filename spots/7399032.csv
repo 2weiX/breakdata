@@ -1,18 +1,12 @@
 spot,price,state,buyer
 Denver Broncos,122,SOLD,spyy134
-#2,141,SOLD,spyy134
-#3,141,SOLD,spyy134
 Los Angeles Chargers,141,SOLD,mooseluce
 New York Giants,151,SOLD,spyy134
-#6,142,SOLD,mooseluce
-#7,142,SOLD,mooseluce
 Los Angeles Rams,130,SOLD,masonriver
 Tampa Bay Buccaneers,125,SOLD,undisclosedinformation
 Dallas Cowboys,141,SOLD,undisclosedinformation
 Chicago Bears,135,SOLD,mooseluce
-#12,125,SOLD,undisclosedinformation
 Green Bay Packers,131,SOLD,kingnothing_84
-#14,126,SOLD,kingnothing_84
 Jacksonville Jaguars,131,SOLD,kingnothing_84
 Minnesota Vikings,120,SOLD,heatmizers
 Kansas City Chiefs,141,SOLD,kingnothing_84
@@ -24,5 +18,30 @@ Cleveland Browns,88,SOLD,spyy134
 Baltimore Ravens,72,SOLD,prepper616
 Las Vegas Raiders,83,SOLD,spyy134
 Philadelphia Eagles,85,SOLD,wildcats2686
-#26,89,SOLD,spyy134
-#27,1,OPEN,
+T,141,SOLD,spyy134
+T,141,SOLD,spyy134
+T,142,SOLD,mooseluce
+T,142,SOLD,mooseluce
+T,125,SOLD,undisclosedinformation
+T,126,SOLD,kingnothing_84
+T,89,SOLD,spyy134
+Washington Commanders,87,SOLD,paxtonkuhlman
+T,105,SOLD,paxtonkuhlman
+T,98,SOLD,everythinginsurance
+T,120,SOLD,everythinginsurance
+T,132,SOLD,paxtonkuhlman
+Pittsburgh Steelers,145,SOLD,everythinginsurance
+Atlanta Falcons,140,SOLD,wildcats2686
+T,160,SOLD,joeyf1977
+T,145,SOLD,joeyf1977
+New England Patriots,115,SOLD,paxtonkuhlman
+Houston Texans,75,SOLD,joeyf1977
+New York Jets,72,SOLD,joeyf1977
+Arizona Cardinals,74,SOLD,everythinginsurance
+Tennessee Titans,78,SOLD,weijulia09976
+Indianapolis Colts,96,SOLD,weijulia09976
+San Francisco 49ers,98,SOLD,weijulia09976
+Miami Dolphins,31,SOLD,wildcats2686
+Carolina Panthers,0,SOLD,heatmizers
+Detroit Lions,0,SOLD,heatmizers
+New Orleans Saints,10,SOLD,thecardcultureonig

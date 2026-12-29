@@ -1,0 +1,42 @@
+spot,price,state,buyer
+#1,54,SOLD,jgil76
+San Francisco 49ers,28,SOLD,bigred111797
+GC,47,SOLD,jgil76
+Denver Broncos,46,SOLD,bigred111797
+Philadelphia Eagles,48,SOLD,bigred111797
+Buffalo Bills,45,SOLD,travis_pontes
+Minnesota Vikings,3,SOLD,bigred111797
+Kansas City Chiefs,49,SOLD,bigred111797
+GC,47,SOLD,bigred111797
+Cincinnati Bengals,71,SOLD,bigred111797
+Jacksonville Jaguars,50,SOLD,travis_pontes
+Misc,50,SOLD,zt15
+GM,53,SOLD,zt15
+Los Angeles Rams,49,SOLD,jgil76
+Tampa Bay Buccaneers,46,SOLD,bigred111797
+Baltimore Ravens,48,SOLD,zt15
+#17,47,SOLD,jgil76
+New England Patriots,26,SOLD,bigred111797
+#19,45,SOLD,travis_pontes
+New York Jets,45,SOLD,bigred111797
+Las Vegas Raiders,32,SOLD,bigred111797
+New York Giants,44,SOLD,jgil76
+Washington Commanders,49,SOLD,zt15
+Tennessee Titans,49,SOLD,bigred111797
+Carolina Panthers,51,SOLD,jgil76
+Dallas Cowboys,46,SOLD,travis_pontes
+Cleveland Browns,51,SOLD,bigred111797
+#28,79,SOLD,bigred111797
+Arizona Cardinals,41,SOLD,zt15
+New Orleans Saints,50,SOLD,bigred111797
+GM,51,SOLD,bigred111797
+Pittsburgh Steelers,30,SOLD,zt15
+Chicago Bears,37,SOLD,travis_pontes
+Atlanta Falcons,1,SOLD,bigred111797
+Detroit Lions,11,SOLD,bigred111797
+Miami Dolphins,18,SOLD,bigred111797
+Houston Texans,17,SOLD,bigred111797
+Green Bay Packers,16,SOLD,bigred111797
+Los Angeles Chargers,16,SOLD,bigred111797
+Indianapolis Colts,17,SOLD,bigred111797
+Seattle Seahawks,1,SOLD,bigred111797

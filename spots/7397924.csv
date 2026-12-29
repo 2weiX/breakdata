@@ -1,14 +1,23 @@
 spot,price,state,buyer
 "Arizona Cardinals, Buffalo Bills, Carolina Panthers, San Francisco 49ers",49,SOLD,jaketay71043
 "Detroit Lions, Green Bay Packers",32,SOLD,shamlin924
-"Cincinnati Bengals, Los Angeles Rams",30,SOLD,krausshaussofcards
 Las Vegas Raiders,12,SOLD,packfannfl
 "Indianapolis Colts, ***COLLEGE***ACC",29,SOLD,dark_lord_collectibles
 "Baltimore Ravens, New York Jets",29,SOLD,jaketay71043
-"Cleveland Browns, ***COLLEGE***ND/IND/ALL OTHER",24,SOLD,shamlin924
 ***COLLEGE***SEC,12,SOLD,jaketay71043
 Philadelphia Eagles,12,SOLD,dark_lord_collectibles
 "Chicago Bears, Miami Dolphins",29,SOLD,tw3129
 "New England Patriots, Tampa Bay Buccaneers",29,SOLD,tw3129
 "Kansas City Chiefs, ***COLLEGE***BIG 12",29,SOLD,tw3129
-#13,1,OPEN,
+"Cincinnati Bengals, Cleveland Browns, Los Angeles Rams",30,SOLD,krausshaussofcards
+***COLLEGE***ND/IND/ALL OTHER,24,SOLD,shamlin924
+New York Giants,15,SOLD,dark_lord_collectibles
+***COLLEGE***BIG 10,17,SOLD,dark_lord_collectibles
+Jacksonville Jaguars,12,SOLD,krausshaussofcards
+"Minnesota Vikings, Tennessee Titans",20,SOLD,tw3129
+"Denver Broncos, New Orleans Saints, Seattle Seahawks",24,SOLD,potbellyben
+Pittsburgh Steelers,7,SOLD,jaketay71043
+Dallas Cowboys,8,SOLD,potbellyben
+Washington Commanders,7,SOLD,tw3129
+Houston Texans,5,SOLD,potbellyben
+"Atlanta Falcons, Los Angeles Chargers",10,SOLD,jaketay71043

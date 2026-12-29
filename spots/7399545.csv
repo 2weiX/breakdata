@@ -1,0 +1,38 @@
+spot,price,state,buyer
+#1,7,SOLD,michaeldawes270
+Chicago Bears,6,SOLD,michaeldawes270
+SELECT BLASTER,9,SOLD,michaeldawes270
+Tennessee Titans,8,SOLD,primeseeker
+SELECT BLASTER,8,SOLD,robertjen59
+Seattle Seahawks,6,SOLD,robertjen59
+Dallas Cowboys,6,SOLD,michaeldawes270
+#8,8,SOLD,dinaberry
+Denver Broncos,9,SOLD,dinaberry
+SELECT BLASTER,9,SOLD,michaeldawes270
+Las Vegas Raiders,8,SOLD,dinaberry
+Carolina Panthers,8,SOLD,dinaberry
+SELECT BLASTER,11,SOLD,dinaberry
+New England Patriots,6,SOLD,dinaberry
+Cleveland Browns,6,SOLD,b_kos
+Green Bay Packers,7,SOLD,dinaberry
+Tampa Bay Buccaneers,4,SOLD,dinaberry
+New Orleans Saints,8,SOLD,dinaberry
+Los Angeles Rams,6,SOLD,b_kos
+Baltimore Ravens,7,SOLD,dinaberry
+Detroit Lions,9,SOLD,dinaberry
+Philadelphia Eagles,6,SOLD,b_kos
+Atlanta Falcons,7,SOLD,robertjen59
+San Francisco 49ers,7,SOLD,dinaberry
+Jacksonville Jaguars,6,SOLD,b_kos
+Cincinnati Bengals,8,SOLD,dinaberry
+New York Giants,7,SOLD,dinaberry
+Washington Commanders,8,SOLD,dinaberry
+Buffalo Bills,10,SOLD,michaeldawes270
+Los Angeles Chargers,6,SOLD,dinaberry
+Indianapolis Colts,8,SOLD,solution_breaks
+Arizona Cardinals,6,SOLD,robertjen59
+Houston Texans,6,SOLD,robertjen59
+Minnesota Vikings,5,SOLD,robertjen59
+Pittsburgh Steelers,3,SOLD,jltrading
+Miami Dolphins,2,SOLD,dinaberry
+New York Jets,4,SOLD,b_kos
