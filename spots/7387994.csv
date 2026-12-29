@@ -1,33 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,21,SOLD,jrawleigh
+Atlanta Falcons,16,SOLD,rustyricks79
+Baltimore Ravens,19,SOLD,jrawleigh
+Buffalo Bills,11,SOLD,mmcquarie07
+Carolina Panthers,17,SOLD,rustyricks79
+Chicago Bears,25,SOLD,jrawleigh
+Cincinnati Bengals,15,SOLD,jmrtnz1985
+Cleveland Browns,17,SOLD,rustyricks79
+Dallas Cowboys,19,SOLD,jrawleigh
+Denver Broncos,9,SOLD,509_sports
+Detroit Lions,24,SOLD,jmrtnz1985
+Green Bay Packers,15,SOLD,frankiep53
+Houston Texans,7,SOLD,rustyricks79
+Indianapolis Colts,14,SOLD,jmrtnz1985
+Jacksonville Jaguars,26,SOLD,rustyricks79
+Las Vegas Raiders,31,SOLD,rustyricks79
+Los Angeles Chargers,21,SOLD,rustyricks79
+Miami Dolphins,22,SOLD,509_sports
+Minnesota Vikings,23,SOLD,grinder240
+New England Patriots,15,SOLD,grinder240
+New York Giants,20,SOLD,jmrtnz1985
+New York Jets,19,SOLD,jrawleigh
+Philadelphia Eagles,23,SOLD,mmcquarie07
+Pittsburgh Steelers,25,SOLD,golfgearaholics
+Seattle Seahawks,27,SOLD,jrawleigh
+Tampa Bay Buccaneers,14,SOLD,jmrtnz1985
+Tennessee Titans,21,SOLD,jrawleigh
+Washington Commanders,17,SOLD,golfgearaholics
+"Kansas City Chiefs, San Francisco 49ers",39,SOLD,509_sports
+"Los Angeles Rams, New Orleans Saints",38,SOLD,frankiep53

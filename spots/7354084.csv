@@ -1,43 +1,35 @@
 spot,price,state,buyer
-Alabama,129,OPEN,
-Auburn,69,OPEN,
-California,129,OPEN,
-Clemson,69,OPEN,
+Alabama,90,SOLD,georgeaja44605
+Auburn,45,SOLD,kaj40eva
+Clemson,50,SOLD,smellysausagecards
 Colorado,15,SOLD,hobottnews
 Delaware,19,SOLD,ju1ior
-Florida,99,OPEN,
-Florida State,69,OPEN,
+Florida State,45,SOLD,everything_nestalgia
 Georgia Tech,15.2,SOLD,beej_15
 Illinois,22,SOLD,swellyc92
-Kentucky,52,OPEN,
 Louisiana,10,SOLD,hobottnews
 Louisiana Tech,11.2,SOLD,tuckfreyer
-LSU,89,OPEN,
-Miami (FL),299,OPEN,
-Michigan,179,OPEN,
+LSU,65,SOLD,tuckfreyer
+Miami (FL),260,SOLD,georgeaja44605
+Michigan,179,SOLD,cb2_morf
 Michigan State,23,SOLD,duke_97
 Mississippi State,119.2,SOLD,nicholaslou88696
 Missouri,50,SOLD,ranga_rips
 *MXP’s Requested Combo* - Notre Dame | Washington State ,249,SOLD,mxpjoke8
 Ohio State,155,SOLD,kritessportscards
-Oregon,129,OPEN,
-Rutgers,59,OPEN,
 SMU,23.2,SOLD,blawke
-South Carolina,79,OPEN,
 Stanford,36,SOLD,itsjt123
 Syracuse,16.8,SOLD,bceagle515
-Tennessee,129,OPEN,
-Texas A&M,99,OPEN,
+Tennessee,85,SOLD,themintrock
+Texas A&M,75,SOLD,georgeaja44605
 Texas State,19,SOLD,rustid
 Texas Tech,55,SOLD,keepelevated
 Utah,37,SOLD,keepelevated
-Vanderbilt,49,OPEN,
 Virginia Tech,22,SOLD,retnuhllah
-Washington,69,OPEN,
-Wisconsin,39,OPEN,
+Wisconsin,19,SOLD,smittay42
 Big Ten Combo,28,SOLD,jamon8886
 Pac-12 Combo,28,SOLD,jonpeay
-Other Combo,69,OPEN,
+Other Combo,40,SOLD,georgeaja44605
 *RUSTIDs Requested Combo* - Indiana | Oklahoma State | Penn State,325,SOLD,rustid
 *FLEE’s Requested Combo* - Houston | Wake Forest ,70,SOLD,fleebagg
 "*BEEJ* - BC/Duke/Louisville/NC.ST | Ja. State | Mia.(OH) | IMMAC ONLY | QBs Co.| IMMAC ONLY - (WR & TE) Combo | IMMAC ONLY | RB, FB & Kickers Combo",140,SOLD,beej_15
@@ -65,3 +57,4 @@ IMMAC ONLY | Defense Combo,32,SOLD,beej_15
 *TOPPDAWG* - Nebraska | UNC,80,SOLD,toppdawg33
 *BREWER* - BYU | Texas ,385,SOLD,brewercardauctions
 *BREWER* - BYU | Texas,385,SOLD,brewercardauctions
+*RUST* - Kentucky | Vandy,50,SOLD,rustid

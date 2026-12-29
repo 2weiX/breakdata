@@ -1,110 +1,100 @@
 spot,price,state,buyer
-Fernando Mendoza (RR) (GG) (KAIJU) (IV) (ETCH) (UV) (91 AUTO) (AUTO x2) (DUAL),1995,OPEN,
-Tom Brady (IV) (KAIJU) (UV) (AUTO x3),1725,OPEN,
-Patrick Mahomes II (IV) (GG) (ETCH) (UV) (AUTO),1380,OPEN,
 Brock Purdy (IV) (GG) (ETCH) (AUTO x2) (DUAL),590,SOLD,eddiemurphy5
-Ty Simpson (RR) (GG) (HELIX) (IV) (UV) (91 AUTO) (AUTO x2) (DUAL),520,OPEN,
-Josh Allen (IV) (GG) (HELIX) (MADDEN) (ETCH) (UV) (AUTO),520,OPEN,
-Bo Nix (KAIJU) (ETCH) (91 AUTO) (AUTO) (DUAL) (PREM1ERE),415,OPEN,
-CJ Stroud (IV) (GG) (PREM1ERE),415,OPEN,
-Jayden Daniels (91 AUTO) (AUTO) (PREM1ERE),415,OPEN,
-Matthew Stafford (IV) (HELIX) (BUYBACK) (MADDEN) (ETCH) (UV) (AUTO x2) (GOLD SHIELD AUTO) (GOLD SHIELD),415,OPEN,
-Jaxon Smith-Njigba (IV) (MADDEN) (ETCH) (SBAN) (UV) (AUTO) (DUAL) (GOLD SHIELD AUTO) (GOLD SHIELD) (PREM1ERE),380,OPEN,
-Joe Burrow (IV) (GG) (TECMO) (AUTO x2) (DUAL) (TECMO AUTO),380,OPEN,
-Bijan Robinson (IV) (PREM1ERE),340,OPEN,
-Brock Bowers (IV) (91 AUTO) (AUTO) (PREM1ERE),340,OPEN,
-Bryce Young (IV) (GG) (HELIX) (91 AUTO) (AUTO) (DUAL) (PREM1ERE),340,OPEN,
-Jahmyr Gibbs (AUTO) (DUAL) (PREM1ERE),340,OPEN,
-Myles Garrett (IV) (KAIJU) (MADDEN) (TECMO) (UV) (TECMO AUTO) (GOLD SHIELD AUTO) (GOLD SHIELD),340,OPEN,
+Josh Allen (IV) (GG) (HELIX) (MADDEN) (ETCH) (UV) (AUTO),364,SOLD,fervi
+CJ Stroud (IV) (GG) (PREM1ERE),90,SOLD,beausdiamonds1122
+Matthew Stafford (IV) (HELIX) (BUYBACK) (MADDEN) (ETCH) (UV) (AUTO x2) (GOLD SHIELD AUTO) (GOLD SHIELD),200,SOLD,beausdiamonds1122
+Bijan Robinson (IV) (PREM1ERE),72,SOLD,manzanita221
+Brock Bowers (IV) (91 AUTO) (AUTO) (PREM1ERE),78,SOLD,beausdiamonds1122
+Jahmyr Gibbs (AUTO) (DUAL) (PREM1ERE),272,SOLD,stoutsprotege
+Myles Garrett (IV) (KAIJU) (MADDEN) (TECMO) (UV) (TECMO AUTO) (GOLD SHIELD AUTO) (GOLD SHIELD),126,SOLD,zachsta83
 Caleb Williams (IV) (UV) (91 AUTO) (AUTO) (PREM1ERE),340,SOLD,clayballs5
-Tetairoa McMillan (ETCH) (AUTO x2) (DUAL) (GOLD SHIELD AUTO) (GOLD SHIELD),315,OPEN,
-Carson Beck (RR) (IV) (DUAL) (AUTO),245,OPEN,
-Jeremiyah Love (RR) (GG) (HELIX) (KAIJU) (IV) (ETCH) (UV) (91 AUTO) (AUTO x2) (DUAL),245,OPEN,
-Brian Thomas Jr. (AUTO x2) (PREM1ERE),205,OPEN,
-Derrick Henry (TECMO) (UV) (AUTO) (TECMO AUTO),205,OPEN,
+Tetairoa McMillan (ETCH) (AUTO x2) (DUAL) (GOLD SHIELD AUTO) (GOLD SHIELD),180,SOLD,inky_sc
+Carson Beck (RR) (IV) (DUAL) (AUTO),150,SOLD,kickzallday
+Brian Thomas Jr. (AUTO x2) (PREM1ERE),24,SOLD,househoops
+Derrick Henry (TECMO) (UV) (AUTO) (TECMO AUTO),87,SOLD,beausdiamonds1122
 Drew Allar (RR) (IV) (AUTO),205,SOLD,wally34goat
-Peyton Manning (AUTO),205,OPEN,
-Trevor Lawrence (IV) (GG) (ETCH) (AUTO),205,OPEN,
-William Perry (TECMO) (AUTO) (TECMO AUTO),205,OPEN,
-Warren Moon (TECMO) (AUTO) (TECMO AUTO),205,OPEN,
-Troy Aikman (TECMO) (TECMO AUTO),205,OPEN,
-Sterling Sharpe (TECMO) (AUTO) (TECMO AUTO),205,OPEN,
-Cornelius Bennett (TECMO) (TECMO AUTO),205,OPEN,
-Christian Okoye (TECMO) (TECMO AUTO),205,OPEN,
-Art Monk (TECMO) (AUTO) (TECMO AUTO),205,OPEN,
-Rod Woodson (TECMO) (AUTO) (TECMO AUTO),205,OPEN,
-Carson Schwesinger (AUTO x2) (GOLD SHIELD AUTO) (GOLD SHIELD),190,OPEN,
-Denzel Boston (RR) (IV) (DUAL) (AUTO),175,OPEN,
+Peyton Manning (AUTO),72,SOLD,beausdiamonds1122
+Trevor Lawrence (IV) (GG) (ETCH) (AUTO),136,SOLD,jeffbel24091
+William Perry (TECMO) (AUTO) (TECMO AUTO),23,SOLD,househoops
+Warren Moon (TECMO) (AUTO) (TECMO AUTO),29,SOLD,househoops
+Troy Aikman (TECMO) (TECMO AUTO),24,SOLD,househoops
+Sterling Sharpe (TECMO) (AUTO) (TECMO AUTO),23,SOLD,jasonl35
+Cornelius Bennett (TECMO) (TECMO AUTO),16,SOLD,househoops
+Christian Okoye (TECMO) (TECMO AUTO),21,SOLD,househoops
+Art Monk (TECMO) (AUTO) (TECMO AUTO),21,SOLD,danksinatra23
+Rod Woodson (TECMO) (AUTO) (TECMO AUTO),22,SOLD,beazyb22
+Carson Schwesinger (AUTO x2) (GOLD SHIELD AUTO) (GOLD SHIELD),54,SOLD,zachsta83
+Denzel Boston (RR) (IV) (DUAL) (AUTO),105,SOLD,swishers24
 Drake Maye (IV) (HELIX) (KAIJU) (ETCH) (SBAN) (TECMO) (PREM1ERE),175,SOLD,wally34goat
-Drew Brees (AUTO) (DUAL),175,OPEN,
-Edgerrin Cooper (AUTO) (PREM1ERE),175,OPEN,
-Ja'Marr Chase (MADDEN) (ETCH) (91 AUTO) (DUAL),175,OPEN,
-Lamar Jackson (IV) (KAIJU),175,OPEN,
-Michael Penix Jr. (PREM1ERE),175,OPEN,
-Parker Washington (PREM1ERE),175,OPEN,
-Sam Darnold (GG) (HELIX) (SBAN) (91 AUTO) (DUAL),175,OPEN,
-Blake Corum (PREM1ERE),140,OPEN,
-Bo Jackson (AUTO),140,OPEN,
-Bucky Irving (PREM1ERE),140,OPEN,
-Cam Little (PREM1ERE),140,OPEN,
+Edgerrin Cooper (AUTO) (PREM1ERE),14,SOLD,househoops
+Ja'Marr Chase (MADDEN) (ETCH) (91 AUTO) (DUAL),83,SOLD,zachsta83
+Lamar Jackson (IV) (KAIJU),92,SOLD,beausdiamonds1122
+Michael Penix Jr. (PREM1ERE),13,SOLD,phk1221
+Sam Darnold (GG) (HELIX) (SBAN) (91 AUTO) (DUAL),53,SOLD,phk1221
+Blake Corum (PREM1ERE),25,SOLD,ab96
+Bo Jackson (AUTO),53,SOLD,encore_sc
+Bucky Irving (PREM1ERE),17,SOLD,househoops
+Cam Little (PREM1ERE),11,SOLD,thebreakvault_
 Cam Ward (91 AUTO) (AUTO x2),110,SOLD,clayballs5
 Carnell Tate (RR) (GG) (HELIX) (KAIJU) (IV) (UV) (91 AUTO) (AUTO x2) (DUAL),140,SOLD,bjv508
-CeeDee Lamb (UV) (AUTO x2),140,OPEN,
-Chase Brown (AUTO) (PREM1ERE),140,OPEN,
+CeeDee Lamb (UV) (AUTO x2),75,SOLD,jeffbel24091
+Chase Brown (AUTO) (PREM1ERE),17,SOLD,househoops
 Christian McCaffrey (UV) (91 AUTO) (AUTO),140,SOLD,eddiemurphy5
-George Kittle (IV) (UV),140,OPEN,
-Jadarian Price (RR) (IV) (AUTO),140,OPEN,
-Jalen Carter (PREM1ERE),140,OPEN,
-Jalen Coker (PREM1ERE),140,OPEN,
-Jalen Hurts (IV) (AUTO) (DUAL),140,OPEN,
-Jerry Rice (IV) (HELIX) (TECMO) (AUTO) (TECMO AUTO),140,OPEN,
-Joe Milton III (PREM1ERE),140,OPEN,
-Jordan Addison (AUTO) (PREM1ERE),140,OPEN,
+Jadarian Price (RR) (IV) (AUTO),75,SOLD,apollo314
+Jalen Carter (PREM1ERE),14,SOLD,zachsta83
+Jalen Coker (PREM1ERE),17,SOLD,inky_sc
+Jalen Hurts (IV) (AUTO) (DUAL),86,SOLD,michael2757
+Joe Milton III (PREM1ERE),12,SOLD,househoops
+Jordan Addison (AUTO) (PREM1ERE),20,SOLD,picksix35
 Jordyn Tyson (RR) (GG) (HELIX) (IV) (ETCH) (91 AUTO) (DUAL) (AUTO),140,SOLD,chadbec
-Josh Downs (PREM1ERE),140,OPEN,
+Josh Downs (PREM1ERE),16,SOLD,papercutpro
 Justin Jefferson (IV) (KAIJU) (TECMO) (AUTO) (TECMO AUTO),140,SOLD,picksix35
 KC Concepcion (RR) (IV) (DUAL) (AUTO),140,SOLD,jt305
-Makai Lemon (RR) (GG) (HELIX) (IV) (UV) (AUTO x2),140,OPEN,
-Malachi Fields (AUTO),140,OPEN,
-Puka Nacua (AUTO) (PREM1ERE),140,OPEN,
-Rome Odunze (PREM1ERE),120,OPEN,
-Zay Flowers (AUTO) (PREM1ERE),120,OPEN,
-Baker Mayfield (GG) (HELIX),120,OPEN,
+Makai Lemon (RR) (GG) (HELIX) (IV) (UV) (AUTO x2),119,SOLD,amoore9295
+Malachi Fields (AUTO),30,SOLD,zachsta83
+Puka Nacua (AUTO) (PREM1ERE),73,SOLD,beausdiamonds1122
+Rome Odunze (PREM1ERE),95,SOLD,clayballs5
+Zay Flowers (AUTO) (PREM1ERE),23,SOLD,papercutpro
+Baker Mayfield (GG) (HELIX),37,SOLD,kidcollects
 Amon-Ra St. Brown (GG) (HELIX) (UV) (AUTO) (DUAL),100,SOLD,funt
-Christian Gonzalez (SBAN) (PREM1ERE),100,OPEN,
-Jared Goff (IV) (ETCH) (91 AUTO) (AUTO),100,OPEN,
-Aaron Rodgers (IV) (GG) (AUTO),100,OPEN,
-Anthony Richardson (PREM1ERE),100,OPEN,
-Arvell Reese (RR) (IV) (DUAL) (AUTO),100,OPEN,
-Caleb Downs (RR) (IV) (DUAL) (AUTO),100,OPEN,
-Dak Prescott (IV) (GG) (HELIX) (KAIJU) (ETCH) (AUTO) (DUAL),100,OPEN,
-Dalton Kincaid (PREM1ERE),100,OPEN,
-Dan Marino (IV) (AUTO),100,OPEN,
-Devon Witherspoon (SBAN) (PREM1ERE),100,OPEN,
-Jared Verse (PREM1ERE),100,OPEN,
-Jaxson Dart (IV) (91 AUTO) (AUTO x2),100,OPEN,
-Justin Herbert (GG) (UV) (AUTO),100,OPEN,
-Kenneth Walker III (SBAN) (AUTO),70,OPEN,
-Randy Moss (AUTO),70,OPEN,
-Saquon Barkley (AUTO) (DUAL),70,OPEN,
-Braelon Allen (PREM1ERE),70,OPEN,
+Christian Gonzalez (SBAN) (PREM1ERE),13,SOLD,househoops
+Jared Goff (IV) (ETCH) (91 AUTO) (AUTO),75,SOLD,jeffbel24091
+Aaron Rodgers (IV) (GG) (AUTO),40,SOLD,wally34goat
+Anthony Richardson (PREM1ERE),15,SOLD,househoops
+Arvell Reese (RR) (IV) (DUAL) (AUTO),70,SOLD,notorreyous
+Caleb Downs (RR) (IV) (DUAL) (AUTO),65,SOLD,kaylecow
+Dak Prescott (IV) (GG) (HELIX) (KAIJU) (ETCH) (AUTO) (DUAL),100,SOLD,baylinecollectibles
+Dalton Kincaid (PREM1ERE),17,SOLD,gumbi205
+Dan Marino (IV) (AUTO),21,SOLD,chadbec
+Devon Witherspoon (SBAN) (PREM1ERE),15,SOLD,papercutpro
+Jared Verse (PREM1ERE),6,SOLD,househoops
+Jaxson Dart (IV) (91 AUTO) (AUTO x2),100,SOLD,jasontur57554
+Justin Herbert (GG) (UV) (AUTO),100,SOLD,boomtown503
+Kenneth Walker III (SBAN) (AUTO),50,SOLD,tubear
+Randy Moss (AUTO),15,SOLD,beazyb22
+Saquon Barkley (AUTO) (DUAL),30,SOLD,beazyb22
+Braelon Allen (PREM1ERE),16,SOLD,brewdog444
 Cade Klubnik (RR) (AUTO),70,SOLD,jt305
-De'Von Achane (GG) (AUTO) (PREM1ERE),70,OPEN,
-Garrett Nussmeier (IV) (AUTO),70,OPEN,
-Garrett Wilson (GG) (91 AUTO) (DUAL),70,OPEN,
-Kenyon Sadiq (RR) (AUTO),70,OPEN,
-Keon Coleman (AUTO) (PREM1ERE),70,OPEN,
-Ladd McConkey (AUTO) (PREM1ERE),70,OPEN,
-Micah Parsons (IV) (UV),70,OPEN,
-Michael Wilson (AUTO) (PREM1ERE),70,OPEN,
-Quentin Johnston (PREM1ERE),70,OPEN,
+De'Von Achane (GG) (AUTO) (PREM1ERE),24,SOLD,chadbec
+Garrett Nussmeier (IV) (AUTO),35,SOLD,ryansul14188
+Garrett Wilson (GG) (91 AUTO) (DUAL),25,SOLD,gumbi205
+Kenyon Sadiq (RR) (AUTO),49,SOLD,brandongolf00
+Keon Coleman (AUTO) (PREM1ERE),17,SOLD,chadbec
+Ladd McConkey (AUTO) (PREM1ERE),23,SOLD,fervi
+Micah Parsons (IV) (UV),40,SOLD,markbuyz
+Michael Wilson (AUTO) (PREM1ERE),11,SOLD,brewdog444
+Quentin Johnston (PREM1ERE),9,SOLD,codycar96904
 Sam LaPorta (PREM1ERE),70,SOLD,funt
-Sean Taylor (UV),70,OPEN,
-Sonny Styles (RR) (IV) (AUTO),70,OPEN,
-Spencer Rattler (PREM1ERE),70,OPEN,
-Tre Tucker (PREM1ERE),70,OPEN,
-Tyson Bagent (PREM1ERE),70,OPEN,
-Will Anderson Jr. (PREM1ERE),70,OPEN,
-Will Levis (PREM1ERE),70,OPEN,
-Xavier Legette (PREM1ERE),70,OPEN,
-Xavier Worthy (91 AUTO) (AUTO) (PREM1ERE),70,OPEN,
+Sean Taylor (UV),16,SOLD,beazyb22
+Sonny Styles (RR) (IV) (AUTO),56,SOLD,industrybreakers
+Spencer Rattler (PREM1ERE),11,SOLD,brewdog444
+Tre Tucker (PREM1ERE),7,SOLD,natewolk12
+Tyson Bagent (PREM1ERE),8,SOLD,charlesken
+Will Anderson Jr. (PREM1ERE),8,SOLD,johnbar72083
+Will Levis (PREM1ERE),4,SOLD,charlesken
+Xavier Legette (PREM1ERE),4,SOLD,thegiver
+Xavier Worthy (91 AUTO) (AUTO) (PREM1ERE),13,SOLD,bluecancun
+Fernando Mendoza + Jeremiyah Love,1500,SOLD,fervi
+Tom Brady + Joe Burrow,1400,SOLD,edpave
+"Patrick Mahomes II, JSN, Ty Simpson, Bryce Young, Bo Nix, Jayden Daniels",2133,SOLD,beausdiamonds1122
+Jerry Rice + George Kittle,200,SOLD,varsityoddish

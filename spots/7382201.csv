@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,126,SOLD,ileftwilsonontheisland
+Atlanta Falcons,152,SOLD,justin_tyme_cardz
+Baltimore Ravens,380,SOLD,celo3199
+Buffalo Bills,295,SOLD,bnel555
+Carolina Panthers,31,SOLD,joeyf1977
+Chicago Bears,290,SOLD,thriftymerchant
+Cincinnati Bengals,375,SOLD,celo3199
+Cleveland Browns,395,SOLD,celo3199
+Dallas Cowboys,375,SOLD,celo3199
+Denver Broncos,382,SOLD,celo3199
+Detroit Lions,96,SOLD,joeyf1977
+Green Bay Packers,391,SOLD,celo3199
+Houston Texans,341,SOLD,ileftwilsonontheisland
+Jacksonville Jaguars,134,SOLD,ileftwilsonontheisland
+Kansas City Chiefs,264,SOLD,thriftymerchant
+Las Vegas Raiders,380,SOLD,farheezy
+Los Angeles Chargers,341,SOLD,farheezy
+Los Angeles Rams,375,SOLD,celo3199
+Miami Dolphins,124,SOLD,return_of_farrstar
+Minnesota Vikings,385,SOLD,celo3199
+New England Patriots,375,SOLD,farheezy
+New York Giants,391,SOLD,celo3199
+Philadelphia Eagles,170,SOLD,justin_tyme_cardz
+Pittsburgh Steelers,341,SOLD,celo3199
+San Francisco 49ers,195,SOLD,buzzy_sports
+Seattle Seahawks,118,SOLD,ileftwilsonontheisland
+Tampa Bay Buccaneers,84,SOLD,buzzy_sports
+Tennessee Titans,106,SOLD,ileftwilsonontheisland
+Washington Commanders,9,SOLD,buzzy_sports
+MISC,395,SOLD,celo3199
+#5,295,SOLD,bnel555
+#17,375,SOLD,celo3199
+#19,381,SOLD,celo3199
+#20,505,SOLD,celo3199
+#21,375,SOLD,farheezy
+#24,229,SOLD,thriftymerchant
+#34,195,SOLD,celo3199
+"Indianapolis Colts, New Orleans Saints, New York Jets",25,SOLD,joeyf1977

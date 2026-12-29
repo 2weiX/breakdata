@@ -2,7 +2,6 @@ spot,price,state,buyer
 "Detroit Lions, Los Angeles Rams, New Orleans Saints, San Francisco 49ers",34,SOLD,bigsexymn007
 "Carolina Panthers, Dallas Cowboys, Denver Broncos, Los Angeles Chargers",34,SOLD,bigsexymn007
 Buffalo Bills,10,SOLD,okie_cardz
-#4,10,SOLD,bigsexymn007
 New York Giants,10,SOLD,big_zs_cards
 Cincinnati Bengals,8,SOLD,okie_cardz
 Seattle Seahawks,8,SOLD,okie_cardz
@@ -14,4 +13,14 @@ Cleveland Browns,8,SOLD,okie_cardz
 Miami Dolphins,8,SOLD,big_zs_cards
 Washington Commanders,10,SOLD,big_zs_cards
 Chicago Bears,8,SOLD,big_zs_cards
-#16,1,OPEN,
+Arizona Cardinals,10,SOLD,bigsexymn007
+New York Jets,8,SOLD,big_zs_cards
+Kansas City Chiefs,8,SOLD,okie_cardz
+New England Patriots,8,SOLD,big_zs_cards
+Pittsburgh Steelers,8,SOLD,bigsexymn007
+Tampa Bay Buccaneers,8,SOLD,bigsexymn007
+Indianapolis Colts,7,SOLD,rippingforgrails
+Philadelphia Eagles,3.68,SOLD,bigsexymn007
+Atlanta Falcons,5,SOLD,bigsexymn007
+Houston Texans,5,SOLD,bigsexymn007
+"Baltimore Ravens, vikings",4,SOLD,bigsexymn007

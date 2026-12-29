@@ -1,121 +1,124 @@
 spot,price,state,buyer
-1. Cooper Flagg,,OPEN,
-2. Victor Wembanyama,,OPEN,
-3. LeBron James,,OPEN,
-4. Stephen Curry,,OPEN,
-5. Luka Dončić,,OPEN,
-6. Dylan Harper,,OPEN,
-7. Kon Knueppel,,OPEN,
-8. VJ Edgecombe,,OPEN,
-9. Ace Bailey,,OPEN,
-10. Shai Gilgeous-Alexander,,OPEN,
-11. Anthony Edwards,,OPEN,
-12. Nikola Jokić,,OPEN,
-13. Kevin Durant,,OPEN,
-14. Giannis Antetokounmpo,,OPEN,
-15. Jayson Tatum,,OPEN,
-16. Jalen Brunson,,OPEN,
-17. Cade Cunningham,,OPEN,
-18. Chet Holmgren,,OPEN,
-19. Tyrese Maxey,,OPEN,
-20. Devin Booker,,OPEN,
-21. Franz Wagner,,OPEN,
-22. Paolo Banchero,,OPEN,
-23. Jalen Williams,,OPEN,
-24. Stephon Castle,,OPEN,
-25. Alperen Sengun,,OPEN,
-26. Amen Thompson,,OPEN,
-27. Jalen Johnson,,OPEN,
-28. Ja Morant,,OPEN,
-29. Donovan Mitchell,,OPEN,
-30. Trae Young,,OPEN,
-31. Jaylen Brown,,OPEN,
-32. Tyrese Haliburton,,OPEN,
-33. Joel Embiid,,OPEN,
-34. Kyrie Irving,,OPEN,
-35. James Harden,,OPEN,
-36. LaMelo Ball,,OPEN,
-37. Kawhi Leonard,,OPEN,
-38. Jamal Murray,,OPEN,
-39. Scottie Barnes,,OPEN,
-40. Derik Queen,,OPEN,
-41. Cedric Coward,,OPEN,
-42. Jeremiah Fears,,OPEN,
-43. Tre Johnson III,,OPEN,
-44. Egor Dëmin,,OPEN,
-45. Kasparas Jakučionis,,OPEN,
-46. Collin Murray-Boyles,,OPEN,
-47. Khaman Maluach,,OPEN,
-48. Yang Hansen,,OPEN,
-49. Shaquille O'Neal,,OPEN,
-50. Allen Iverson,,OPEN,
-51. Larry Bird,,OPEN,
-52. Magic Johnson,,OPEN,
-53. Dirk Nowitzki,,OPEN,
-54. Dwyane Wade,,OPEN,
-55. Kevin Garnett,,OPEN,
-56. Vince Carter,,OPEN,
-57. Tracy McGrady,,OPEN,
-58. Carmelo Anthony,,OPEN,
-59. Kareem Abdul-Jabbar,,OPEN,
-60. Hakeem Olajuwon,,OPEN,
-61. Maxime Raynaud + Draymond Green + Dwight Howard,,OPEN,
-62. Adou Thiero + Dominique Wilkins + Dyson Daniels,,OPEN,
-63. Alijah Martin + Domantas Sabonis + Evan Mobley,,OPEN,
-64. Asa Newell + Dillon Brooks + Gary Payton,,OPEN,
-65. Ben Saraf + Devin Vassell + Gradey Dick,,OPEN,
-66. Danny Wolf + Desmond Bane + Grant Hill,,OPEN,
-67. Drake Powell + Derrick White + Herbert Jones,,OPEN,
-68. Joan Beringer + Dennis Rodman + Immanuel Quickley,,OPEN,
-69. Johni Broome + DeMar DeRozan + Isaiah Collier,,OPEN,
-70. Liam McNeeley + De'Aaron Fox + Ivica Zubac,,OPEN,
-71. Nique Clifford + David Robinson + Jalen Green,,OPEN,
-72. Noah Penda + Darius Garland + Jalen Wilson,,OPEN,
-73. Nolan Traore + Collin Sexton + Jared McCain,,OPEN,
-74. Rasheer Fleming + Collin Gillespie + Jaren Jackson Jr.,,OPEN,
-75. Ryan Kalkbrenner + Cam Spencer + Jason Kidd,,OPEN,
-76. Sion James + Brice Sensabaugh + Jaylen Wells,,OPEN,
-77. Tyrese Proctor + Brandon Ingram + Jaylon Tyson,,OPEN,
-78. Walter Clayton Jr. + Bobby Portis + Jermaine O'Neal,,OPEN,
-79. Will Richard + Bilal Coulibaly + Jimmy Butler III,,OPEN,
-80. Will Riley + Bennedict Mathurin + Joe Johnson,,OPEN,
-81. Yanic Konan-Niederhäuser + Baron Davis + John Collins,,OPEN,
-82. Anfernee Simons + Ayo Dosunmu + John Stockton,,OPEN,
-83. Brooks Barnhizer + Austin Reaves + Jordan Poole,,OPEN,
-84. Chaz Lanier + Ausar Thompson + Josh Giddey,,OPEN,
-85. Coby White + Anthony Black + Julius Randle,,OPEN,
-86. Jamir Watkins + Anfernee Hardaway + Karl-Anthony Towns,,OPEN,
-87. Javon Small + Andrew Nembhard + Kel'el Ware,,OPEN,
-88. John Tonje + Alex Sarr + Klay Thompson,,OPEN,
-89. Kam Jones + Ajay Mitchell + Kyshawn George,,OPEN,
-90. Kobe Sanders + Aaron Gordon + Larry Johnson,,OPEN,
-91. Micah Peavy + Zach LaVine + Lauri Markkanen,,OPEN,
-92. Michael Porter Jr. + Tyler Herro + Manu Ginobili,,OPEN,
-93. Noa Essengue + Trey Murphy III + Max Christie,,OPEN,
-94. Reed Sheppard + Matas Buzelis + Mikal Bridges,,OPEN,
-95. Thomas Sorber + Keyonte George + Miles Bridges,,OPEN,
-96. Zaccharie Risacher + Jase Richardson + Moses Moody,,OPEN,
-97. Amari Williams + Jalen Duren + Myles Turner,,OPEN,
-98. Bruce Brown + Hugo González + Naz Reid,,OPEN,
-99. Cameron Johnson + Deni Avdija + Nickeil Alexander-Walker,,OPEN,
-100. Dalen Terry + Carter Bryant + Noah Clowney,,OPEN,
-101. Deron Williams + Brandon Miller + Norman Powell,,OPEN,
-102. Jahmai Mashack + Bam Adebayo + OG Anunoby,,OPEN,
-103. Jake LaRavia + Ryan Nembhard + Oscar Robertson,,OPEN,
-104. Jamal Shead + Caleb Love + Pascal Siakam,,OPEN,
-105. Kelly Oubre Jr. + Zach Collins + Patrick Ewing,,OPEN,
-106. Koby Brea + Vít Krejčí + Paul George,,OPEN,
-107. Kyle Filipowski + Tyler Smith + Payton Pritchard,,OPEN,
-108. Lachlan Olbrich + Ty Lawson + Peyton Watson,,OPEN,
-109. Larry Hughes + Trevor Ariza + Ray Allen,,OPEN,
-110. Max Shulga + Trayce Jackson-Davis + Rip Hamilton,,OPEN,
-111. Mike Bibby + TJ Ford + Rui Hachimura,,OPEN,
-112. Nate Robinson + Tidjane Salaün + Russell Westbrook,,OPEN,
-113. Neemias Queta + Tayshaun Prince + Ryan Rollins,,OPEN,
-114. Nic Claxton + Taylor Hendricks + Scoot Henderson,,OPEN,
-115. Nick Young + Taelon Peter + Shaedon Sharpe,,OPEN,
-116. Nicolas Batum + Sam Merrill + Steve Francis,,OPEN,
-117. Quentin Richardson + Ryan Dunn + Steve Nash,,OPEN,
-118. Rashard Lewis + Rudy Tomjanovich + Terrence Shannon Jr.,,OPEN,
-119. Ricky Davis + Rudy Gay + Tony Parker + Zion Williamson,,OPEN,
-120. Rob Dillingham + Robert Horry + Toumani Camara + Yao Ming,,OPEN,
+1. Cooper Flagg,11,SOLD,ryan4252
+2. Victor Wembanyama,9,SOLD,samfou
+3. LeBron James,9,SOLD,t_double
+4. Stephen Curry,11,SOLD,grahamwarren
+5. Luka Dončić,12,SOLD,ryan4252
+6. Dylan Harper,9,SOLD,samfou
+7. Kon Knueppel,16,SOLD,robrob39929
+8. VJ Edgecombe,6,SOLD,theuglymango
+9. Ace Bailey,11,SOLD,los_210breakz
+10. Shai Gilgeous-Alexander,22,SOLD,trog59
+11. Anthony Edwards,7,SOLD,jdmac222
+12. Nikola Jokić,9,SOLD,samfou
+13. Kevin Durant,9,SOLD,jdmac222
+14. Giannis Antetokounmpo,16,SOLD,samfou
+15. Jayson Tatum,18,SOLD,legendsandlyrics
+16. Jalen Brunson,14,SOLD,samfou
+17. Cade Cunningham,14,SOLD,grahamwarren
+18. Chet Holmgren,6,SOLD,jbburns48
+19. Tyrese Maxey,8,SOLD,t_double
+20. Devin Booker,10,SOLD,jdmac222
+21. Franz Wagner,8,SOLD,nstevens597
+22. Paolo Banchero,11,SOLD,jdmac222
+23. Jalen Williams,9,SOLD,johnnykpoker
+24. Stephon Castle,26,SOLD,nstevens597
+25. Alperen Sengun,7,SOLD,ryan4252
+26. Amen Thompson,9,SOLD,jdmac222
+27. Jalen Johnson,19,SOLD,jdmac222
+28. Ja Morant,27,SOLD,justjason01
+29. Donovan Mitchell,10,SOLD,nstevens597
+30. Trae Young,8,SOLD,leroybocefus
+31. Jaylen Brown,15,SOLD,trog59
+32. Tyrese Haliburton,10,SOLD,t_double
+33. Joel Embiid,13,SOLD,nstevens597
+34. Kyrie Irving,17,SOLD,samfou
+35. James Harden,7,SOLD,ctaylor_302
+36. LaMelo Ball,10,SOLD,nstevens597
+37. Kawhi Leonard,16,SOLD,trog59
+38. Jamal Murray,20,SOLD,nstevens597
+39. Scottie Barnes,15,SOLD,trog59
+40. Derik Queen,19,SOLD,nstevens597
+41. Cedric Coward,26,SOLD,jdmac222
+42. Jeremiah Fears,11,SOLD,ctaylor_302
+43. Tre Johnson III,10,SOLD,los_210breakz
+44. Egor Dëmin,23,SOLD,jpolo84
+45. Kasparas Jakučionis,8,SOLD,jdmac222
+46. Collin Murray-Boyles,9,SOLD,nstevens597
+47. Khaman Maluach,14,SOLD,legendsandlyrics
+48. Yang Hansen,6,SOLD,ctaylor_302
+49. Shaquille O'Neal,18,SOLD,samfou
+50. Allen Iverson,26,SOLD,justjason01
+51. Larry Bird,10,SOLD,t_double
+52. Magic Johnson,20,SOLD,yotsmot
+53. Dirk Nowitzki,9,SOLD,coach_cornbread
+54. Dwyane Wade,7,SOLD,chrisice8
+55. Kevin Garnett,7,SOLD,jdmac222
+56. Vince Carter,10,SOLD,los_210breakz
+57. Tracy McGrady,32,SOLD,trog59
+58. Carmelo Anthony,11,SOLD,trog59
+59. Kareem Abdul-Jabbar,20,SOLD,trog59
+60. Hakeem Olajuwon,7,SOLD,jdmac222
+61. Maxime Raynaud + Draymond Green + Dwight Howard,15,SOLD,ryan4252
+62. Adou Thiero + Dominique Wilkins + Dyson Daniels,20,SOLD,trog59
+63. Alijah Martin + Domantas Sabonis + Evan Mobley,1,SOLD,ryan4252
+64. Asa Newell + Dillon Brooks + Gary Payton,9,SOLD,jdmac222
+65. Ben Saraf + Devin Vassell + Gradey Dick,11,SOLD,jdmac222
+66. Danny Wolf + Desmond Bane + Grant Hill,19,SOLD,13dustin13
+67. Drake Powell + Derrick White + Herbert Jones,21,SOLD,samfou
+68. Joan Beringer + Dennis Rodman + Immanuel Quickley,9,SOLD,jdmac222
+69. Johni Broome + DeMar DeRozan + Isaiah Collier,9,SOLD,t_double
+70. Liam McNeeley + De'Aaron Fox + Ivica Zubac,15,SOLD,samfou
+71. Nique Clifford + David Robinson + Jalen Green,16,SOLD,samfou
+72. Noah Penda + Darius Garland + Jalen Wilson,14,SOLD,trog59
+73. Nolan Traore + Collin Sexton + Jared McCain,7,SOLD,nstevens597
+74. Rasheer Fleming + Collin Gillespie + Jaren Jackson Jr.,15,SOLD,samfou
+75. Ryan Kalkbrenner + Cam Spencer + Jason Kidd,20,SOLD,trog59
+76. Sion James + Brice Sensabaugh + Jaylen Wells,9,SOLD,t_double
+77. Tyrese Proctor + Brandon Ingram + Jaylon Tyson,12,SOLD,ryan4252
+78. Walter Clayton Jr. + Bobby Portis + Jermaine O'Neal,9,SOLD,jdmac222
+79. Will Richard + Bilal Coulibaly + Jimmy Butler III,1,SOLD,ctaylor_302
+80. Will Riley + Bennedict Mathurin + Joe Johnson,10,SOLD,samfou
+81. Yanic Konan-Niederhäuser + Baron Davis + John Collins,15,SOLD,justjason01
+82. Anfernee Simons + Ayo Dosunmu + John Stockton,14,SOLD,legendsandlyrics
+83. Brooks Barnhizer + Austin Reaves + Jordan Poole,5,SOLD,ryan4252
+84. Chaz Lanier + Ausar Thompson + Josh Giddey,3,SOLD,ryan4252
+85. Coby White + Anthony Black + Julius Randle,9,SOLD,t_double
+86. Jamir Watkins + Anfernee Hardaway + Karl-Anthony Towns,10,SOLD,jdmac222
+87. Javon Small + Andrew Nembhard + Kel'el Ware,10,SOLD,sethsav211
+88. John Tonje + Alex Sarr + Klay Thompson,9,SOLD,johnnykpoker
+89. Kam Jones + Ajay Mitchell + Kyshawn George,6,SOLD,samfou
+90. Kobe Sanders + Aaron Gordon + Larry Johnson,10,SOLD,mikefre05137
+91. Micah Peavy + Zach LaVine + Lauri Markkanen,10,SOLD,samfou
+92. Michael Porter Jr. + Tyler Herro + Manu Ginobili,16,SOLD,nstevens597
+93. Noa Essengue + Trey Murphy III + Max Christie,14,SOLD,ryan4252
+94. Reed Sheppard + Matas Buzelis + Mikal Bridges,7,SOLD,t_double
+95. Thomas Sorber + Keyonte George + Miles Bridges,19,SOLD,samfou
+96. Zaccharie Risacher + Jase Richardson + Moses Moody,11,SOLD,trog59
+97. Amari Williams + Jalen Duren + Myles Turner,16,SOLD,nstevens597
+98. Bruce Brown + Hugo González + Naz Reid,6,SOLD,samfou
+99. Cameron Johnson + Deni Avdija + Nickeil Alexander-Walker,11,SOLD,mikefre05137
+100. Dalen Terry + Carter Bryant + Noah Clowney,7,SOLD,nobodysox
+101. Deron Williams + Brandon Miller + Norman Powell,10,SOLD,samfou
+102. Jahmai Mashack + Bam Adebayo + OG Anunoby,8,SOLD,samfou
+103. Jake LaRavia + Ryan Nembhard + Oscar Robertson,6,SOLD,jdmac222
+104. Jamal Shead + Caleb Love + Pascal Siakam,10,SOLD,jdmac222
+105. Kelly Oubre Jr. + Zach Collins + Patrick Ewing,11,SOLD,samfou
+106. Koby Brea + Vít Krejčí + Paul George,13,SOLD,nstevens597
+107. Kyle Filipowski + Tyler Smith + Payton Pritchard,7,SOLD,jdmac222
+108. Lachlan Olbrich + Ty Lawson + Peyton Watson,1,SOLD,trog59
+109. Larry Hughes + Trevor Ariza + Ray Allen,17,SOLD,justjason01
+110. Max Shulga + Trayce Jackson-Davis + Rip Hamilton,15,SOLD,trog59
+111. Mike Bibby + TJ Ford + Rui Hachimura,25,SOLD,trog59
+112. Nate Robinson + Tidjane Salaün + Russell Westbrook,13,SOLD,trog59
+113. Neemias Queta + Tayshaun Prince + Ryan Rollins,10,SOLD,sethsav211
+114. Nic Claxton + Taylor Hendricks + Scoot Henderson,6,SOLD,justjason01
+115. Nick Young + Taelon Peter + Shaedon Sharpe,17,SOLD,yotsmot
+116. Nicolas Batum + Sam Merrill + Steve Francis,14,SOLD,trog59
+117. Quentin Richardson + Ryan Dunn + Steve Nash,6,SOLD,jbburns48
+118. Rashard Lewis + Rudy Tomjanovich + Terrence Shannon Jr.,8,SOLD,samfou
+119. Ricky Davis + Rudy Gay + Tony Parker + Zion Williamson,9,SOLD,jdmac222
+120. Rob Dillingham + Robert Horry + Toumani Camara + Yao Ming,15,SOLD,jdmac222
+#17,14,SOLD,justjason01
+#19,11,SOLD,justjason01
+#35,13,SOLD,ryan4252

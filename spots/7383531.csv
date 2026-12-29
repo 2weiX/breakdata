@@ -1,38 +1,52 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
+Arizona Cardinals,23,SOLD,spyy134
+Atlanta Falcons,62,SOLD,meckmess1316
+Baltimore Ravens,150,SOLD,marbrent
+Buffalo Bills,99,SOLD,xmac15x
+Carolina Panthers,20,SOLD,rad62chevyss
+Chicago Bears,106,SOLD,meckmess1316
+Cincinnati Bengals,106,SOLD,marbrent
+Cleveland Browns,112,SOLD,spyy134
+Dallas Cowboys,126,SOLD,spyy134
+Denver Broncos,126,SOLD,spyy134
+Detroit Lions,94,SOLD,stevencro16159
+Green Bay Packers,94,SOLD,sweensween6
+Houston Texans,67,SOLD,meckmess1316
+Indianapolis Colts,70,SOLD,marbrent
+Jacksonville Jaguars,200,SOLD,sweensween6
+Kansas City Chiefs,96,SOLD,xmac15x
+Las Vegas Raiders,121,SOLD,marbrent
+Los Angeles Chargers,100,SOLD,sweensween6
+Los Angeles Rams,96,SOLD,spyy134
+Miami Dolphins,11,SOLD,buzzy_sports
+Minnesota Vikings,190,SOLD,sweensween6
+New England Patriots,132,SOLD,everythinginsurance
+New Orleans Saints,66,SOLD,meckmess1316
+New York Giants,131,SOLD,everythinginsurance
+New York Jets,39,SOLD,rad62chevyss
+Philadelphia Eagles,93,SOLD,stevencro16159
+Pittsburgh Steelers,84,SOLD,stevencro16159
+San Francisco 49ers,62,SOLD,kcj1017
+Seattle Seahawks,95,SOLD,everythinginsurance
+Tampa Bay Buccaneers,93,SOLD,stevencro16159
+Tennessee Titans,70,SOLD,x18robbase
+Washington Commanders,115,SOLD,psully0513
+MISC,98,SOLD,sweensween6
+DOWNTOWN,132,SOLD,spyy134
+DOWNTOWN,120,SOLD,everythinginsurance
+DOWNTOWN,115,SOLD,spyy134
+DOWNTOWN,185,SOLD,sweensween6
+T,127,SOLD,spyy134
+T,140,SOLD,everythinginsurance
+T,122,SOLD,xmac15x
+T,102,SOLD,spyy134
+T,110,SOLD,sweensween6
+T,89,SOLD,spyy134
+T,98,SOLD,sweensween6
+T,103,SOLD,marbrent
+T,101,SOLD,marbrent
+T,170,SOLD,marbrent
+T,120,SOLD,sweensween6
+T,175,SOLD,marbrent
+T,190,SOLD,marbrent
+T,160,SOLD,sweensween6

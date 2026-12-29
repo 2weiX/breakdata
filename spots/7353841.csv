@@ -2,9 +2,9 @@ spot,price,state,buyer
 #1,40,OPEN,
 #2,40,OPEN,
 #3,40,OPEN,
-#5,40,OPEN,
 #6,40,OPEN,
 #7,40,OPEN,
 #8,40,OPEN,
 #9,40,OPEN,
-AFC North,40,SOLD,akroyal
+#4,50,SOLD,akroyal
+AFC East,40,SOLD,mhass95

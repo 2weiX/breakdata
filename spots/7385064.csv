@@ -1,22 +1,22 @@
 spot,price,state,buyer
 Arizona Cardinals,10,SOLD,cardshopguy
-Atlanta Falcons,10,OPEN,
+Atlanta Falcons,10,SOLD,backuscardvault
 Baltimore Ravens,10,SOLD,abeeler
-Buffalo Bills,10,OPEN,
-Carolina Panthers,10,OPEN,
-Chicago Bears,10,OPEN,
+Buffalo Bills,10,SOLD,cardshopguy
+Carolina Panthers,10,SOLD,cardshopguy
+Chicago Bears,16,SOLD,cardsrfun1772
 Cincinnati Bengals,10,SOLD,abeeler
 Cleveland Browns,11,SOLD,jerrycasler
 Dallas Cowboys,16,SOLD,cardshopguy
 Denver Broncos,19,SOLD,cahill1984
 Detroit Lions,13,SOLD,cardshopguy
-Green Bay Packers,10,OPEN,
-Houston Texans,10,OPEN,
+Green Bay Packers,17,SOLD,cardsrfun1772
+Houston Texans,11,SOLD,backuscardvault
 Indianapolis Colts,19,SOLD,cardsrfun1772
-Jacksonville Jaguars,10,OPEN,
-Kansas City Chiefs,10,OPEN,
+Jacksonville Jaguars,10,SOLD,picklericks_cards
+Kansas City Chiefs,14,SOLD,cardshopguy
 Las Vegas Raiders,16,SOLD,jerrycasler
-Los Angeles Chargers,10,OPEN,
+Los Angeles Chargers,10,SOLD,cahill1984
 Los Angeles Rams,10,SOLD,jbremerjr
 Miami Dolphins,11,SOLD,jerrycasler
 Minnesota Vikings,16.2,SOLD,cardshopguy
@@ -24,48 +24,48 @@ New England Patriots,10,SOLD,backuscardvault
 New Orleans Saints,15,SOLD,hunteralexander
 New York Giants,10,SOLD,jerrycasler
 New York Jets,10,SOLD,backuscardvault
-Philadelphia Eagles,10,OPEN,
+Philadelphia Eagles,10,SOLD,backuscardvault
 Pittsburgh Steelers,10,SOLD,hunteralexander
-San Francisco 49ers,10,OPEN,
-Seattle Seahawks,10,OPEN,
-Tampa Bay Buccaneers,10,OPEN,
+San Francisco 49ers,14,SOLD,backuscardvault
+Seattle Seahawks,10,SOLD,hunteralexander
+Tampa Bay Buccaneers,10,SOLD,cahill1984
 Tennessee Titans,10,OPEN,
 Washington Commanders,10,OPEN,
-Alabama,1,OPEN,
-BYU,1,OPEN,
-Cal,1,OPEN,
-Clemson,1,OPEN,
-Colorado,1,OPEN,
-Florida,1,OPEN,
-Florida State,1,OPEN,
-Georgia,1,OPEN,
-All Other Schools,1,OPEN,
-Houston,1,OPEN,
-Illinois,1,OPEN,
-Indiana,1,OPEN,
-Kansas State,1,OPEN,
-Kentucky,1,OPEN,
-LSU,1,OPEN,
-Miami,1,OPEN,
-Michigan State,1,OPEN,
-Michigan,1,OPEN,
-Missouri,1,OPEN,
-NC State,1,OPEN,
-Notre Dame,1,OPEN,
-Ohio State,1,OPEN,
-Oklahoma State,1,OPEN,
-Ole Miss,1,OPEN,
-Oregon,1,OPEN,
-Penn State,1,OPEN,
-SMU,1,OPEN,
-South Carolina,1,OPEN,
-Stanford,1,OPEN,
-TCU,1,OPEN,
-Tennessee,1,OPEN,
-Texas A&M,1,OPEN,
-Texas,1,OPEN,
-Texas Tech,1,OPEN,
-USC,1,OPEN,
-Virginia,1,OPEN,
-Washington,1,OPEN,
+Alabama,10,SOLD,dakotah13
+BYU,1,SOLD,marzac501
+Cal,3,SOLD,marzac501
+Clemson,3,SOLD,cardshopguy
+Colorado,1,SOLD,marzac501
+Florida,5,SOLD,cardshopguy
+Florida State,2,SOLD,backuscardvault
+Georgia,16,SOLD,abeeler
+All Other Schools,3,SOLD,marzac501
+Houston,1,SOLD,hayespacers07
+Illinois,2,SOLD,cardsrfun1772
+Indiana,9,SOLD,backuscardvault
+Kansas State,1,SOLD,marzac501
+Kentucky,3,SOLD,cardshopguy
+LSU,7,SOLD,jerrycasler
+Miami,11,SOLD,jerrycasler
+Michigan State,3,SOLD,stonwy667
+Michigan,13,SOLD,stonwy667
+Missouri,1,SOLD,marzac501
+NC State,1,SOLD,marzac501
+Notre Dame,10,SOLD,backuscardvault
+Ohio State,25,SOLD,cahill1984
+Oklahoma State,12,SOLD,cardshopguy
+Ole Miss,17,SOLD,backuscardvault
+Oregon,11,SOLD,abeeler
+Penn State,3,SOLD,cardsrfun1772
+SMU,2,SOLD,cardshopguy
+South Carolina,2,SOLD,cardshopguy
+Stanford,1,SOLD,cardshopguy
+TCU,1,SOLD,cardshopguy
+Tennessee,2,SOLD,cardsrfun1772
+Texas A&M,3,SOLD,marzac501
+Texas,11,SOLD,cardshopguy
+Texas Tech,1,SOLD,marzac501
+USC,4,SOLD,hayespacers07
+Virginia,1,SOLD,cardshopguy
+Washington,2,SOLD,cardshopguy
 Wisconsin,1,OPEN,

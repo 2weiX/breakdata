@@ -1,9 +1,8 @@
 spot,price,state,buyer
-AFC North,12,OPEN,
+AFC North,12,SOLD,jokercards8
 AFC East,18,SOLD,jokercards8
 AFC West,16,SOLD,bstanton77
-AFC South,9,OPEN,
+AFC South,5,SOLD,gabeski
 NFC North,8,SOLD,gabeski
-NFC East,15,OPEN,
-NFC West,22,OPEN,
-NFC South,7,OPEN,
+NFC West,20,SOLD,heckeset000
+NFC South,7,SOLD,gabeski

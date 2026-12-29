@@ -1,13 +1,12 @@
 spot,price,state,buyer
 Arizona Cardinals,30,SOLD,soup53
-Baltimore Ravens,30,OPEN,
+Baltimore Ravens,30,SOLD,socal_garage_golfers
 Buffalo Bills,28,SOLD,codydor02761
-Carolina Panthers,20,OPEN,
+Carolina Panthers,10,SOLD,angieaz82
 Chicago Bears,17.5,SOLD,dancc01
 Cincinnati Bengals,20,SOLD,soup53
 Cleveland Browns,10.5,SOLD,soup53
 Dallas Cowboys,25,SOLD,ahughes918
-Denver Broncos,30,OPEN,
 Detroit Lions,20,SOLD,antoniowat20137
 Green Bay Packers,18,SOLD,dancc01
 Houston Texans,3,SOLD,esqeefy
@@ -15,18 +14,16 @@ Indianapolis Colts,4,SOLD,pol1shp1stol
 Jacksonville Jaguars,10.5,SOLD,jarrettmoe
 Kansas City Chiefs,24,SOLD,dancc01
 Las Vegas Raiders,40,SOLD,bstanton77
-Los Angeles Chargers,25,OPEN,
-Los Angeles Rams,40,OPEN,
 Miami Dolphins,10,SOLD,soup53
-Minnesota Vikings,30,OPEN,
-New England Patriots,35,OPEN,
-New Orleans Saints,20,OPEN,
+New England Patriots,25,SOLD,socal_garage_golfers
+New Orleans Saints,10,SOLD,socal_garage_golfers
 New York Giants,12,SOLD,jarrettmoe
-Philadelphia Eagles,25,OPEN,
+Philadelphia Eagles,10,SOLD,angieaz82
 San Francisco 49ers,40,SOLD,843_breaks
 Seattle Seahawks,17.5,SOLD,soup53
-Tampa Bay Buccaneers,40,OPEN,
 Tennessee Titans,32,SOLD,sreagan
 Washington Commanders,20,SOLD,oksportsguy
 Falcons & Steelers,20,SOLD,soup53
 New York Jets,16,SOLD,bigtomtom48
+Bucs & RAMS,55,SOLD,socal_garage_golfers
+Vikings/Broncos/Chargers,42,SOLD,mintconditionexchange

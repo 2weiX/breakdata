@@ -1,34 +1,51 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,72,SOLD,rushcardden
+Atlanta Falcons,151,SOLD,case4dave
+Baltimore Ravens,130,SOLD,rushcardden
+Buffalo Bills,143,SOLD,ppalmer77
+Carolina Panthers,42,SOLD,danksinatra23
+Chicago Bears,174,SOLD,nbrown5314
+Cincinnati Bengals,145,SOLD,eppersr2525
+Cleveland Browns,161,SOLD,chase_theory
+Dallas Cowboys,78,SOLD,tannermow
+Denver Broncos,62,SOLD,eppersr2525
+Detroit Lions,140,SOLD,kingdsal
+Green Bay Packers,144,SOLD,ppalmer77
+Houston Texans,151,SOLD,ppalmer77
+Indianapolis Colts,96,SOLD,rushcardden
+Jacksonville Jaguars,36,SOLD,hottytoddykicks
+Kansas City Chiefs,166,SOLD,eppersr2525
+Las Vegas Raiders,100,SOLD,cboyd8891
+Los Angeles Chargers,160,SOLD,case4dave
+Los Angeles Rams,132,SOLD,ppalmer77
+Miami Dolphins,38,SOLD,stonedavcards
+Minnesota Vikings,161,SOLD,chase_theory
+New England Patriots,75,SOLD,rushcardden
+New Orleans Saints,74,SOLD,droidking
+New York Giants,164,SOLD,case4dave
+New York Jets,40,SOLD,danksinatra23
+Philadelphia Eagles,160,SOLD,chase_theory
+Pittsburgh Steelers,140,SOLD,ppalmer77
+San Francisco 49ers,160,SOLD,ppalmer77
+Seattle Seahawks,44,SOLD,rushcardden
+Tampa Bay Buccaneers,38,SOLD,rebmat420
+Tennessee Titans,43,SOLD,rushcardden
+Washington Commanders,145,SOLD,ppalmer77
+Miscellaneous,156,SOLD,chase_theory
+#1,132,SOLD,eppersr2525
+#2,155,SOLD,case4dave
+#3,185,SOLD,case4dave
+#7,161,SOLD,chase_theory
+#12,151,SOLD,chase_theory
+#16,135,SOLD,eppersr2525
+#20,142,SOLD,kingdsal
+#22,142,SOLD,ppalmer77
+#24,150,SOLD,ppalmer77
+#26,144,SOLD,ppalmer77
+#30,151,SOLD,cboyd8891
+#31,135,SOLD,case4dave
+#32,144,SOLD,tannermow
+#33,150,SOLD,cboyd8891
+#34,135,SOLD,tannermow
+#37,82,SOLD,cboyd8891
+#40,72,SOLD,thisisaburner2026

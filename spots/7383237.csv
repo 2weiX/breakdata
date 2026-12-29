@@ -1,32 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,3,SOLD,mktk7
+Atlanta Falcons,2,SOLD,brisau46191
+Baltimore Ravens,2,SOLD,bkress7707
+Buffalo Bills,2,SOLD,slone5
+Carolina Panthers,2,SOLD,raiders765
+Chicago Bears,2,SOLD,bkress7707
+Cincinnati Bengals,1,SOLD,slone5
+Cleveland Browns,2,SOLD,michaelbra24043
+Dallas Cowboys,2,SOLD,santabreaks
+Denver Broncos,3,SOLD,robertjen59
+Detroit Lions,2,SOLD,bkress7707
+Green Bay Packers,2,SOLD,brisau46191
+Houston Texans,3,SOLD,ajnotcomp
+Indianapolis Colts,3,SOLD,ajnotcomp
+Jacksonville Jaguars,2,SOLD,617_breaks
+Kansas City Chiefs,2,SOLD,bkress7707
+Las Vegas Raiders,5,SOLD,dwdiego
+Los Angeles Chargers,3,SOLD,dwdiego
+Miami Dolphins,2,SOLD,ajnotcomp
+Minnesota Vikings,2,SOLD,brisau46191
+New England Patriots,2,SOLD,brisau46191
+New Orleans Saints,3,SOLD,bigvic541
+New York Giants,3,SOLD,robertjen59
+New York Jets,2,SOLD,bigvic541
+Philadelphia Eagles,2,SOLD,brisau46191
+Pittsburgh Steelers,2,SOLD,raiders765
+San Francisco 49ers,3,SOLD,ajnotcomp
+Seattle Seahawks,2,SOLD,ajnotcomp
+Tampa Bay Buccaneers,1,SOLD,bigvic541
+Tennessee Titans,2,SOLD,o_v_f___918___o_v_f
+Washington Commanders,3,SOLD,o_v_f___918___o_v_f
+#5,2,SOLD,slone5

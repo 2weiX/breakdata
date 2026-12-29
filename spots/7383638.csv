@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,22,SOLD,jamesjen69
+Atlanta Falcons,40,SOLD,cooperdejawn
+Baltimore Ravens,26,SOLD,buzzy_sports
+Buffalo Bills,166,SOLD,chest_rockwell
+Carolina Panthers,26,SOLD,cooperdejawn
+Chicago Bears,229,SOLD,bigjohn1204
+Cincinnati Bengals,58,SOLD,buzzy_sports
+Cleveland Browns,155,SOLD,breakinbacon
+Dallas Cowboys,170,SOLD,bigjohn1204
+Denver Broncos,1,SOLD,jamesjen69
+Detroit Lions,54,SOLD,cardford
+Green Bay Packers,166,SOLD,bigjohn1204
+Houston Texans,29,SOLD,cooperdejawn
+Indianapolis Colts,41,SOLD,breakinbacon
+Jacksonville Jaguars,126,SOLD,cooperdejawn
+Los Angeles Chargers,166,SOLD,breakinbacon
+Los Angeles Rams,64,SOLD,cardford
+Miami Dolphins,28,SOLD,breakinbacon
+Minnesota Vikings,221,SOLD,brocklam
+New England Patriots,151,SOLD,spyy134
+New Orleans Saints,53,SOLD,delidad3
+New York Giants,161,SOLD,bigjohn1204
+New York Jets,35,SOLD,breakinbacon
+Philadelphia Eagles,38,SOLD,breakinbacon
+Pittsburgh Steelers,88,SOLD,spyy134
+San Francisco 49ers,194,SOLD,breakinbacon
+Seattle Seahawks,58,SOLD,spyy134
+Tampa Bay Buccaneers,34,SOLD,breakinbacon
+Tennessee Titans,43,SOLD,delidad3
+Washington Commanders,5,SOLD,peterupinyou85
+MISC,155,SOLD,chest_rockwell
+"Kansas City Chiefs, Las Vegas Raiders",151,SOLD,breakinbacon
+T,459,SOLD,breakinbacon
+T,156,SOLD,bigjohn1204
+T,210,SOLD,bigjohn1204
+T,155,SOLD,chest_rockwell
+T,129,SOLD,bigjohn1204
+T,54,SOLD,cardford
+T,41,SOLD,buzzy_sports
+T,69,SOLD,delidad3
+T,49,SOLD,delidad3

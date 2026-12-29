@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Atlanta Falcons,6,SOLD,weshock
+Baltimore Ravens,32,SOLD,beeks219
+Buffalo Bills,396,SOLD,baseballcardkid28
+Chicago Bears,375,SOLD,packheights
+Cincinnati Bengals,210,SOLD,thelongcards
+Cleveland Browns,430,SOLD,packheights
+Dallas Cowboys,310,SOLD,packheights
+Denver Broncos,122,SOLD,jtvnyc
+Detroit Lions,53,SOLD,jtvnyc
+Green Bay Packers,351,SOLD,packheights
+Houston Texans,35,SOLD,koolaide5
+Indianapolis Colts,10,SOLD,koolaide5
+Kansas City Chiefs,296,SOLD,baseballcardkid28
+Las Vegas Raiders,15,SOLD,weshock
+Los Angeles Chargers,115,SOLD,baseballcardkid28
+Los Angeles Rams,341,SOLD,packheights
+Minnesota Vikings,410,SOLD,baseballcardkid28
+New England Patriots,361,SOLD,baseballcardkid28
+New York Giants,340,SOLD,baseballcardkid28
+Philadelphia Eagles,69,SOLD,baseballcardkid28
+Pittsburgh Steelers,1001,SOLD,packheights
+San Francisco 49ers,385,SOLD,baseballcardkid28
+Seattle Seahawks,30,SOLD,weshock
+Tampa Bay Buccaneers,26,SOLD,koolaide5
+Tennessee Titans,140,SOLD,baseballcardkid28
+Washington Commanders,12,SOLD,koolaide5
+MISC,105,SOLD,jtvnyc
+#1,1,OPEN,
+#11,255,SOLD,packheights
+#12,270,SOLD,baseballcardkid28
+#13,227,SOLD,packheights
+#14,230,SOLD,baseballcardkid28
+#15,240,SOLD,packheights
+#16,401,SOLD,baseballcardkid28
+#18,265,SOLD,baseballcardkid28
+#19,311,SOLD,thelongcards
+#20,250,SOLD,baseballcardkid28
+#23,200,SOLD,baseballcardkid28
+"Arizona Cardinals, Carolina Panthers, Jacksonville Jaguars, Miami Dolphins, New Orleans Saints, New York Jets",68,SOLD,brocardz35

@@ -15,12 +15,10 @@ spot,price,state,buyer
 #15,8,OPEN,
 #16,8,OPEN,
 #17,8,OPEN,
-#18,8,OPEN,
 #19,8,OPEN,
 #20,8,OPEN,
 #21,8,OPEN,
 #23,8,OPEN,
-#24,8,OPEN,
 #26,8,OPEN,
 #27,8,OPEN,
 #28,8,OPEN,
@@ -31,3 +29,5 @@ spot,price,state,buyer
 Denver Broncos,8,SOLD,jaekelinho
 Detroit Lions,8,SOLD,ecki91
 Los Angeles Rams,8,SOLD,brayce90
+Las Vegas Raiders,8,SOLD,sideline_stash
+Tennessee Titans,8,SOLD,jan2407

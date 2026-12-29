@@ -1,2 +1,40 @@
 spot,price,state,buyer
-#1,1,OPEN,
+Jacksonville Jaguars,5,SOLD,jaxburg21
+Chicago Bears,15,SOLD,thecoindrop
+Cincinnati Bengals,22,SOLD,bryant0901
+Philadelphia Eagles,18,SOLD,enoone23
+San Francisco 49ers,21,SOLD,enoone23
+Kansas City Chiefs,22,SOLD,bryant0901
+New York Giants,39,SOLD,enoone23
+MISC,17,SOLD,bryant0901
+Baltimore Ravens,23,SOLD,bryant0901
+Arizona Cardinals,26,SOLD,csaw02
+#11,30,SOLD,enoone23
+#12,1,SOLD,jaxburg21
+#13,19,SOLD,thecoindrop
+#14,35,SOLD,simp2181
+Cleveland Browns,25,SOLD,samman40467
+Houston Texans,26,SOLD,andyspv
+Atlanta Falcons,31,SOLD,jdeeeezy77
+Dallas Cowboys,26,SOLD,jdeeeezy77
+#19,36,SOLD,enoone23
+#20,35,SOLD,mikeian19074
+#21,33,SOLD,thecoindrop
+New Orleans Saints,31,SOLD,mikeian19074
+New England Patriots,27,SOLD,jdeeeezy77
+Green Bay Packers,27,SOLD,jdeeeezy77
+Buffalo Bills,22,SOLD,jdeeeezy77
+Los Angeles Rams,31,SOLD,enoone23
+#27,25,SOLD,enoone23
+Tampa Bay Buccaneers,66,SOLD,enoone23
+"Denver Broncos, Los Angeles Chargers",51,SOLD,samman40467
+"Minnesota Vikings, Washington Commanders",42,SOLD,thecoindrop
+Indianapolis Colts,23,SOLD,samman40467
+Miami Dolphins,20,SOLD,samman40467
+Tennessee Titans,15,SOLD,bryant0901
+New York Jets,15,SOLD,thecoindrop
+Detroit Lions,15,SOLD,samman40467
+Carolina Panthers,17,SOLD,enoone23
+Las Vegas Raiders,17,SOLD,samman40467
+Seattle Seahawks,22,SOLD,bryant0901
+Pittsburgh Steelers,45,SOLD,thecoindrop

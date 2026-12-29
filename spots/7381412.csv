@@ -1,33 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,31,SOLD,bigapple
+Atlanta Falcons,42,SOLD,canes469
+Baltimore Ravens,30,SOLD,canes469
+Buffalo Bills,30,SOLD,bigapple
+Carolina Panthers,46,SOLD,bigapple
+Chicago Bears,18,SOLD,cfam47
+Cincinnati Bengals,26,SOLD,xitvp55
+Cleveland Browns,28,SOLD,iv0824
+Detroit Lions,49,SOLD,icemullen007
+Green Bay Packers,31,SOLD,bigapple
+Jacksonville Jaguars,7,SOLD,bigapple
+Kansas City Chiefs,56,SOLD,canes469
+Las Vegas Raiders,23,SOLD,cfam47
+Los Angeles Chargers,22,SOLD,canes469
+Los Angeles Rams,23,SOLD,bigapple
+Miami Dolphins,42,SOLD,bigapple
+Minnesota Vikings,24,SOLD,bigapple
+New England Patriots,15,SOLD,jsalsa123
+New York Giants,25,SOLD,bigapple
+New York Jets,37,SOLD,justright024
+Philadelphia Eagles,22,SOLD,bigapple
+Pittsburgh Steelers,43,SOLD,bigapple
+San Francisco 49ers,20,SOLD,canes469
+Seattle Seahawks,17,SOLD,mariosantana10
+Tampa Bay Buccaneers,7,SOLD,bigapple
+"Houston Texans, New Orleans Saints",40,SOLD,bigapple
+"Dallas Cowboys, Denver Broncos, Indianapolis Colts, Tennessee Titans, Washington Commanders",7,SOLD,bigapple

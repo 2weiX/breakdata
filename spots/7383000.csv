@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Baltimore Ravens,53,SOLD,slimmpickinz
+Buffalo Bills,255,SOLD,baseballcardkid28
+Carolina Panthers,38,SOLD,bluegrassrips
+Chicago Bears,277,SOLD,baseballcardkid28
+Cincinnati Bengals,251,SOLD,thelongcards
+Cleveland Browns,265,SOLD,baseballcardkid28
+Dallas Cowboys,276,SOLD,baseballcardkid28
+Denver Broncos,257,SOLD,chasingmonsters
+Detroit Lions,170,SOLD,cshepp6
+Green Bay Packers,256,SOLD,thelongcards
+Houston Texans,27,SOLD,sambbb
+Jacksonville Jaguars,27,SOLD,waldoscardshtx
+Kansas City Chiefs,180,SOLD,packheights
+Las Vegas Raiders,42,SOLD,josiahimh
+Los Angeles Chargers,261,SOLD,baseballcardkid28
+Los Angeles Rams,251,SOLD,baseballcardkid28
+Minnesota Vikings,215,SOLD,cshepp6
+New England Patriots,280,SOLD,baseballcardkid28
+New York Giants,281,SOLD,baseballcardkid28
+New York Jets,37,SOLD,josiahimh
+Philadelphia Eagles,276,SOLD,packheights
+Pittsburgh Steelers,261,SOLD,baseballcardkid28
+San Francisco 49ers,256,SOLD,cshepp6
+Seattle Seahawks,32,SOLD,waldoscardshtx
+Tampa Bay Buccaneers,40,SOLD,sambbb
+Washington Commanders,171,SOLD,cshepp6
+MISC,165,SOLD,cshepp6
+#5,226,SOLD,baseballcardkid28
+#9,250,SOLD,thelongcards
+#12,255,SOLD,baseballcardkid28
+#15,255,SOLD,baseballcardkid28
+#16,261,SOLD,packheights
+#24,202,SOLD,packheights
+#25,216,SOLD,packheights
+#27,54,SOLD,cshepp6
+"Arizona Cardinals, Atlanta Falcons, Indianapolis Colts, Miami Dolphins, New Orleans Saints, Tennessee Titans",56,SOLD,josiahimh

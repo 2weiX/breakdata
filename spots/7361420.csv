@@ -1,11 +1,8 @@
 spot,price,state,buyer
-Arizona Cardinals ,42,OPEN,
+Arizona Cardinals ,42,SOLD,adariusandobi
 Atlanta Falcons ,44,SOLD,20golden20g
-Baltimore Ravens ,34,OPEN,
-Buffalo Bills ,49,OPEN,
-Carolina Panthers ,44,OPEN,
+Baltimore Ravens ,75,SOLD,jmp1568
 Chicago Bears ,59,SOLD,royale747
-Cincinnati Bengals ,44,OPEN,
 Cleveland Browns ,50,SOLD,stephenang30023
 Dallas Cowboys ,59,SOLD,alohabats
 Denver Broncos ,44,SOLD,alohabats
@@ -13,21 +10,16 @@ Detroit Lions ,49,SOLD,billiemissile
 Green Bay Packers ,49,SOLD,royale747
 Houston Texans,29,SOLD,mikew1
 Indianapolis Colts ,39,SOLD,davidcha09424
-Jacksonville Jaguars ,29,OPEN,
 Kansas City Chiefs ,49,SOLD,alohabats
 Las Vegas Raiders,59,SOLD,boston_j93
-Los Angeles Chargers ,44,OPEN,
-Los Angeles Rams ,42,OPEN,
-Miami Dolphins ,44,OPEN,
+Miami Dolphins ,39,SOLD,djc504
 Minnesota Vikings ,44,SOLD,alohabats
 New England Patriots ,49,SOLD,billiemissile
-New Orleans Saints ,49,OPEN,
 New York Giants ,39,SOLD,papaglidds
-New York Jets ,34,OPEN,
-Philadelphia Eagles ,44,OPEN,
 Pittsburgh Steelers ,37,SOLD,jmp1568
 San Francisco 49ers ,59,SOLD,davidcha09424
-Seattle Seahawks,34,OPEN,
 Tampa Bay Buccaneers,44,SOLD,boston_j93
-Tennessee Titans ,44,OPEN,
 Washington Commanders ,39,SOLD,mikew1
+Cincinnati Bengals /Bills,80,SOLD,davidcha09424
+Philadelphia Eagles /Saints,82,SOLD,mikew1
+Seattle Seahawks/Titans,65,SOLD,syllinova

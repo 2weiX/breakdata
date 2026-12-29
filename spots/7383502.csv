@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,14,SOLD,endzonechasers
+Atlanta Falcons,19,SOLD,professorstank
+Baltimore Ravens,61,SOLD,xmac15x
+Buffalo Bills,140,SOLD,endzonechasers
+Carolina Panthers,23,SOLD,jacobz2736
+Chicago Bears,112,SOLD,mos_cards
+Cincinnati Bengals,84,SOLD,xmac15x
+Cleveland Browns,166,SOLD,breakinbacon
+Dallas Cowboys,102,SOLD,endzonechasers
+Denver Broncos,166,SOLD,peepawfloyd
+Detroit Lions,110,SOLD,endzonechasers
+Green Bay Packers,135,SOLD,endzonechasers
+Houston Texans,23,SOLD,jaimeg1313
+Indianapolis Colts,21,SOLD,jacobz2736
+Jacksonville Jaguars,42,SOLD,xmac15x
+Kansas City Chiefs,163,SOLD,breakinbacon
+Las Vegas Raiders,58,SOLD,thunder_boomer
+Los Angeles Chargers,161,SOLD,kzkardz9
+Los Angeles Rams,163,SOLD,maximumgirth
+Miami Dolphins,20,SOLD,dstezzi44
+Minnesota Vikings,0,SOLD,mos_cards
+New England Patriots,161,SOLD,kzkardz9
+New Orleans Saints,16,SOLD,mhoo99622
+New York Giants,170,SOLD,thunder_boomer
+New York Jets,1,SOLD,maximumgirth
+Philadelphia Eagles,163,SOLD,xrpdill
+Pittsburgh Steelers,146,SOLD,endzonechasers
+San Francisco 49ers,126,SOLD,endzonechasers
+Seattle Seahawks,143,SOLD,endzonechasers
+Tampa Bay Buccaneers,17,SOLD,dstezzi44
+Tennessee Titans,23,SOLD,endzonechasers
+Washington Commanders,19,SOLD,dstezzi44
+MISC,86,SOLD,endzonechasers
+T,168,SOLD,peepawfloyd
+T,164,SOLD,xrpdill
+T,159,SOLD,kzkardz9
+T,142,SOLD,endzonechasers
+T,148,SOLD,thunder_boomer
+T,157,SOLD,breakinbacon
+T,157,SOLD,breakinbacon
+T,164,SOLD,endzonechasers
+T,167,SOLD,breakinbacon
+T,88,SOLD,endzonechasers
+T,105,SOLD,xmac15x
+T,92,SOLD,mos_cards

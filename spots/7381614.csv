@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Arizona Cardinals,41,SOLD,dpturnerjr
+Atlanta Falcons,93,SOLD,kcj1017
+Baltimore Ravens,116,SOLD,zachystacks
+Buffalo Bills,72,SOLD,laurraejay
+Carolina Panthers,88,SOLD,cboyd8891
+Chicago Bears,110,SOLD,hook13
+Cincinnati Bengals,110,SOLD,t50970
+Cleveland Browns,91,SOLD,tracy2020
+Dallas Cowboys,120,SOLD,t50970
+Denver Broncos,88,SOLD,zachystacks
+Detroit Lions,88,SOLD,jdawggg22
+Green Bay Packers,135,SOLD,davidlshirley
+Houston Texans,69,SOLD,jason97732
+Indianapolis Colts,40,SOLD,hibdon88
+Jacksonville Jaguars,48,SOLD,jason97732
+Kansas City Chiefs,81,SOLD,dpturnerjr
+Las Vegas Raiders,97,SOLD,t50970
+Los Angeles Chargers,141,SOLD,zachystacks
+Los Angeles Rams,100,SOLD,cboyd8891
+Miami Dolphins,93,SOLD,t50970
+Minnesota Vikings,51,SOLD,jdawggg22
+New England Patriots,1,SOLD,tracy2020
+New Orleans Saints,42,SOLD,hibdon88
+New York Giants,96,SOLD,t50970
+New York Jets,60,SOLD,jason97732
+Philadelphia Eagles,121,SOLD,t50970
+Pittsburgh Steelers,113,SOLD,tracy2020
+San Francisco 49ers,111,SOLD,jdawggg22
+Seattle Seahawks,74,SOLD,hibdon88
+Tampa Bay Buccaneers,65,SOLD,jdawggg22
+Tennessee Titans,110,SOLD,silverspo73333
+Washington Commanders,73,SOLD,jdawggg22
+Miscellaneous,106,SOLD,tracy2020
+#9,121,SOLD,t50970
+#12,120,SOLD,jdawggg22
+#16,100,SOLD,tracy2020
+#20,88,SOLD,zachystacks
+#22,94,SOLD,cboyd8891
+#23,95,SOLD,cboyd8891
+#30,88,SOLD,cboyd8891

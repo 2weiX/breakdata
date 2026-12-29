@@ -1,41 +1,41 @@
 spot,price,state,buyer
-#1,15,SOLD,confusion023
-#2,10,SOLD,lonestar_chasers
-#3,15,SOLD,schmidtty
-#4,15,SOLD,veterans_breaks
-#5,10,SOLD,lonestar_chasers
-#6,10,SOLD,abrahamram91929
-#7,10,SOLD,veterans_breaks
-#8,15,SOLD,thehobbysyndicate2_0
-#9,15,SOLD,veterans_breaks
-#10,10,OPEN,
-#11,10,SOLD,veterans_breaks
 #12,10,OPEN,
-#13,15,SOLD,jawsh18
-#14,10,SOLD,jokercards8
-#15,10,SOLD,6ten_breaks
-#16,10,SOLD,justinbul47999
-#17,15,SOLD,jokercards8
 #18,10,OPEN,
-#19,15,SOLD,jrripper
-#20,10,SOLD,lonestar_chasers
-#21,10,SOLD,michaelmcc559
-#22,10,SOLD,jokercards8
-#23,14.25,SOLD,thehobbysyndicate2_0
-#24,10,OPEN,
 #25,10,OPEN,
 #26,10,OPEN,
 #27,10,OPEN,
 #28,10,OPEN,
-#29,15,SOLD,michaelmcc559
-#30,15,SOLD,jokercards8
-#31,10,SOLD,jrripper
 #32,10,OPEN,
 #33,10,OPEN,
 #34,10,OPEN,
-#35,10,SOLD,6ten_breaks
 #36,10,OPEN,
 #37,10,OPEN,
-#38,10,SOLD,lonestar_chasers
 #39,10,OPEN,
-#40,10,SOLD,jrripper
+Seattle Seahawks,15,SOLD,confusion023
+New England Patriots,10,SOLD,lonestar_chasers
+"usc,washington,tennessee,kansas state,west virginia,wa state,new mexico,southern miss,western michigan,delaware,voston college",15,SOLD,schmidtty
+Jacksonville Jaguars,15,SOLD,veterans_breaks
+Los Angeles Chargers,10,SOLD,lonestar_chasers
+Washington Commanders,10,SOLD,abrahamram91929
+"notre dame,alabama,missisippi st,lowa st,ucf,marshall,wyoming,baylor,lowa,marland,wake forest",10,SOLD,veterans_breaks
+"byu,oregon,texas a&m,indiana,auburn,utah,stanford,kansas,arizona,south carolina,texas state",15,SOLD,thehobbysyndicate2_0
+Miami Dolphins,15,SOLD,veterans_breaks
+"TEXAS,Arizona st,florida,wisconsin,arkansas,purdue,minnesota,Virginia ,florida atlantic,jackson state,boise st",5,SOLD,michaelmcc559
+Buffalo Bills,10,SOLD,veterans_breaks
+"miami,vanderbilt,ohio st,colorado,smu,fresno st,charlotte,akron,louisville,syracuse,georgia tech",15,SOLD,jawsh18
+Denver Broncos,10,SOLD,jokercards8
+Chicago Bears,10,SOLD,6ten_breaks
+Detroit Lions,10,SOLD,justinbul47999
+Carolina Panthers,15,SOLD,jokercards8
+Houston Texans and snowman sp,15,SOLD,jrripper
+Minnesota Vikings,10,SOLD,lonestar_chasers
+Indianapolis Colts and all highschool cards,10,SOLD,michaelmcc559
+"oklahoma st,ole miss,lsu,kentucky,north carolina,san diego st,louisiana,uconn,missouri,texas tech,Houston",10,SOLD,jokercards8
+San Francisco 49ers,14.25,SOLD,thehobbysyndicate2_0
+Los Angeles Rams,10,SOLD,michaelmcc559
+"michigan,oklahoma,clemson,florida stnebraska,illinois,tcu,michigan st,rutgers,nc state,virginia tech",15,SOLD,michaelmcc559
+Dallas Cowboys,15,SOLD,jokercards8
+Tennessee Titans,10,SOLD,jrripper
+Arizona Cardinals,10,SOLD,6ten_breaks
+"california,cincinnati,georgia,penn st,pittsburgh,unlv,western kentucky,tulsa,ucla,duke,northwersern",10,SOLD,lonestar_chasers
+Cincinnati Bengals,10,SOLD,jrripper

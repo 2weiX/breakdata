@@ -1,39 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,22,OPEN,
-Atlanta Falcons,15,OPEN,
-Baltimore Ravens,15,OPEN,
+Arizona Cardinals,12.8,SOLD,jilliandaw
+Atlanta Falcons,9,SOLD,cbennettsports
+Baltimore Ravens,10,SOLD,stocks411
 Carolina Panthers,11,SOLD,coreyt19
-Chicago Bears,22,OPEN,
-Cincinnati Bengals,18,OPEN,
-Cleveland Browns,18,OPEN,
-Dallas Cowboys,18,OPEN,
-Denver Broncos,16,OPEN,
-Green Bay Packers,14,OPEN,
-Houston Texans,13,OPEN,
-Indianapolis Colts,12,OPEN,
-Jacksonville Jaguars,15,OPEN,
-Las Vegas Raiders,50,OPEN,
-Los Angeles Chargers,12,OPEN,
-Los Angeles Rams,20,OPEN,
-Minnesota Vikings,15,OPEN,
-New England Patriots,20,OPEN,
-New Orleans Saints,20,OPEN,
-New York Giants,20,OPEN,
-New York Jets,18,OPEN,
-Philadelphia Eagles,13,OPEN,
-Pittsburgh Steelers,14,OPEN,
+Cincinnati Bengals,13,SOLD,mb1355
+Denver Broncos,12.8,SOLD,jilliandaw
+Green Bay Packers,10,SOLD,urhairsinmytoploader
+Indianapolis Colts,11,SOLD,icedtee94
+Jacksonville Jaguars,9,SOLD,blacktarzan07
+Las Vegas Raiders,49,SOLD,urhairsinmytoploader
+Los Angeles Chargers,8,SOLD,cbennettsports
+Los Angeles Rams,16,SOLD,2sonscards
+Minnesota Vikings,11,SOLD,jilliandaw
+New England Patriots,13,SOLD,the_penguin_king
+New York Giants,13,SOLD,the_penguin_king
+New York Jets,14.4,SOLD,tyland82
+Philadelphia Eagles,12,SOLD,blacktarzan07
 San Francisco 49ers,15,SOLD,turtlepaws
-Seattle Seahawks,15,OPEN,
+Seattle Seahawks,14,SOLD,blacktarzan07
 Tampa Bay Buccaneers,19,SOLD,coreyt19
 Tennessee Titans,20,SOLD,msmisery788083
-Washington Commanders,15,OPEN,
+Washington Commanders,14,SOLD,blacktarzan07
 SEC 1,37,SOLD,coreyt19
-SEC 2,32,OPEN,
-BIG TEN 1,28,OPEN,
-BIG TEN 2,28,OPEN,
-BIG 12 ONE,22,OPEN,
-BIG 12 TWO,22,OPEN,
-ACC 1,18,OPEN,
+SEC 2,25.6,SOLD,cbennettsports
+BIG TEN 1,27,SOLD,icedtee94
+BIG 12 ONE,16,SOLD,coreyt19
+BIG 12 TWO,15,SOLD,urhairsinmytoploader
+ACC 1,15,SOLD,dietzelscardstop
 ACC 2,17,SOLD,coreyt19
 NOTRE DAME & OTHERS,37,SOLD,coreyt19
 "*** BILLS, CHIEFS, DOLPHINS, LIONS",55,SOLD,msmisery788083
+*** BEARS & Pittsburgh Steelers,31,SOLD,ashymoss
+*** COWBOYS & BIG TEN 2,35,SOLD,jhoff_coach

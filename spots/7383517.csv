@@ -1,38 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
+Arizona Cardinals,101,SOLD,cardford
+Atlanta Falcons,68,SOLD,ajtajt131
+Baltimore Ravens,120,SOLD,whaleofwax
+Buffalo Bills,77,SOLD,whaleofwax
+Carolina Panthers,34,SOLD,peterupinyou85
+Chicago Bears,200,SOLD,jaypro78
+Cincinnati Bengals,64,SOLD,whaleofwax
+Cleveland Browns,89,SOLD,jaypro78
+Dallas Cowboys,51,SOLD,maximumgirth
+Denver Broncos,96,SOLD,squirt_turkey
+Detroit Lions,64,SOLD,steamymotorboat
+Green Bay Packers,79,SOLD,jaypro78
+Houston Texans,61,SOLD,xmac15x
+Indianapolis Colts,58,SOLD,steamymotorboat
+Jacksonville Jaguars,105,SOLD,whaleofwax
+Kansas City Chiefs,94,SOLD,spyy134
+Las Vegas Raiders,68,SOLD,peterupinyou85
+Los Angeles Chargers,76,SOLD,scuddmissle
+Los Angeles Rams,90,SOLD,newbie2121
+Miami Dolphins,68,SOLD,arounds66
+Minnesota Vikings,92,SOLD,spyy134
+New England Patriots,107,SOLD,weijulia09976
+New Orleans Saints,79,SOLD,shakas
+New York Giants,100,SOLD,squirt_turkey
+New York Jets,66,SOLD,scuddmissle
+Philadelphia Eagles,45,SOLD,jaypro78
+Pittsburgh Steelers,97,SOLD,ernie777
+San Francisco 49ers,62,SOLD,steamymotorboat
+Seattle Seahawks,71,SOLD,jaypro78
+Tampa Bay Buccaneers,74,SOLD,cardford
+Tennessee Titans,62,SOLD,steamymotorboat
+Washington Commanders,93,SOLD,masonriver
+MISC,88,SOLD,spyy134
+DOWNTOWN,95,SOLD,masonriver
+DOWNTOWN,114,SOLD,newbie2121
+DOWNTOWN,115,SOLD,maximumgirth
+DOWNTOWN,74,SOLD,jkb_burns
+T,95,SOLD,spyy134
+T,88,SOLD,maximumgirth
+T,101,SOLD,maximumgirth
+T,115,SOLD,maximumgirth
+T,88,SOLD,whaleofwax
+T,67,SOLD,jaypro78
+T,97,SOLD,jaypro78
+T,51,SOLD,steamymotorboat
+T,67,SOLD,xmac15x
+T,69,SOLD,cardford

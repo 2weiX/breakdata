@@ -1,34 +1,30 @@
 spot,price,state,buyer
-CHASER 1,,OPEN,
-Cleveland Browns,,OPEN,
-Arizona Cardinals,,OPEN,
-CHASER 2,,OPEN,
-Dallas Cowboys,,OPEN,
-Atlanta Falcons,,OPEN,
-Carolina Panthers,,OPEN,
-Cincinnati Bengals,,OPEN,
-Detroit Lions,,OPEN,
-CHASER 3,,OPEN,
-Indianapolis Colts,,OPEN,
-CHASER 4,,OPEN,
-Los Angeles Rams,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 5,,OPEN,
-CHASER 6,,OPEN,
-Los Angeles Chargers,,OPEN,
-Houston Texans,,OPEN,
-Miami Dolphins,,OPEN,
-CHASER 7,,OPEN,
-Tennessee Titans,,OPEN,
-Minnesota Vikings,,OPEN,
-New York Jets,,OPEN,
-Pittsburgh Steelers,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 9,,OPEN,
-Philadelphia Eagles,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-CHASER 10,,OPEN,
-San Francisco 49ers,,OPEN,
-CHASER 8,,OPEN,
-Seattle Seahawks,,OPEN,
+CHASER 1,16,SOLD,davepac
+Cleveland Browns,20,SOLD,phicody
+Arizona Cardinals,15,SOLD,davepac
+CHASER 2,14,SOLD,dillonr3
+Dallas Cowboys,15,SOLD,lbird71760
+Atlanta Falcons,11,SOLD,dillonr3
+Carolina Panthers,15,SOLD,davepac
+Cincinnati Bengals,14,SOLD,dillonr3
+CHASER 3,17,SOLD,michaelhur21658
+Indianapolis Colts,14,SOLD,rojo112233
+CHASER 4,14,SOLD,dillonr3
+Los Angeles Rams,10,SOLD,lbird71760
+Jacksonville Jaguars,14,SOLD,lbird71760
+CHASER 5,15,SOLD,lbird71760
+CHASER 6,16,SOLD,dillonr3
+Houston Texans,15,SOLD,phicody
+CHASER 7,19,SOLD,xitvp55
+Tennessee Titans,13,SOLD,dillonr3
+Minnesota Vikings,13,SOLD,davepac
+New York Jets,17,SOLD,rojo112233
+Pittsburgh Steelers,15,SOLD,davepac
+New Orleans Saints,19,SOLD,smokinmeats76
+CHASER 9,19,SOLD,smokinmeats76
+Philadelphia Eagles,15,SOLD,lbird71760
+Tampa Bay Buccaneers,11,SOLD,dillonr3
+CHASER 10,16,SOLD,dillonr3
+CHASER 8,20,SOLD,phicody
+Seattle Seahawks,17,SOLD,smokinmeats76
+"Detroit Lions, Kansas City Chiefs, Los Angeles Chargers, Miami Dolphins, San Francisco 49ers",1,SOLD,phicody

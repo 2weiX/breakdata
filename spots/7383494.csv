@@ -1,42 +1,54 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-KABOOM,,OPEN,
-KABOOM,,OPEN,
-KABOOM,,OPEN,
-KABOOM,,OPEN,
+Arizona Cardinals,53,SOLD,endzonechasers
+Atlanta Falcons,22,SOLD,mos_cards
+Baltimore Ravens,100,SOLD,mos_cards
+Buffalo Bills,46,SOLD,endzonechasers
+Carolina Panthers,99,SOLD,chris7177
+Chicago Bears,95,SOLD,xrpdill
+Cincinnati Bengals,155,SOLD,xrpdill
+Cleveland Browns,110,SOLD,thunder_boomer
+Dallas Cowboys,158,SOLD,roncat2404
+Denver Broncos,110,SOLD,spyy134
+Detroit Lions,94,SOLD,maximumgirth
+Green Bay Packers,62,SOLD,endzonechasers
+Houston Texans,65,SOLD,spyy134
+Indianapolis Colts,3,SOLD,dstezzi44
+Jacksonville Jaguars,91,SOLD,boochie0707
+Kansas City Chiefs,141,SOLD,kingnothing_84
+Las Vegas Raiders,46,SOLD,thunder_boomer
+Los Angeles Chargers,150,SOLD,peepawfloyd
+Los Angeles Rams,111,SOLD,xrpdill
+Miami Dolphins,49,SOLD,mos_cards
+Minnesota Vikings,81,SOLD,xrpdill
+New England Patriots,110,SOLD,maximumgirth
+New Orleans Saints,88,SOLD,reel_pullz
+New York Giants,108,SOLD,mos_cards
+New York Jets,115,SOLD,smokinmeats76
+Philadelphia Eagles,151,SOLD,roncat2404
+Pittsburgh Steelers,98,SOLD,maximumgirth
+San Francisco 49ers,58,SOLD,dstezzi44
+Seattle Seahawks,55,SOLD,maximumgirth
+Tampa Bay Buccaneers,60,SOLD,spyy134
+Tennessee Titans,38,SOLD,mos_cards
+Washington Commanders,50,SOLD,endzonechasers
+MISC,116,SOLD,spyy134
+DOWNTOWN,161,SOLD,calmer_than_you_are
+DOWNTOWN,141,SOLD,xrpdill
+DOWNTOWN,115,SOLD,spyy134
+DOWNTOWN,111,SOLD,pokegrizz1
+KABOOM,141,SOLD,spyy134
+KABOOM,156,SOLD,maximumgirth
+KABOOM,92,SOLD,kcj1017
+KABOOM,81,SOLD,spyy134
+T,156,SOLD,peepawfloyd
+T,151,SOLD,spyy134
+T,151,SOLD,spyy134
+T,150,SOLD,xrpdill
+T,65,SOLD,kingnothing_84
+T,165,SOLD,roncat2404
+T,103,SOLD,pokegrizz1
+T,93,SOLD,boochie0707
+T,107,SOLD,mos_cards
+T,89,SOLD,mos_cards
+T,120,SOLD,kcj1017
+T,40,SOLD,thunder_boomer

@@ -1,40 +1,44 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-SEC,,OPEN,
-ACC,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-ALL OTHER,,OPEN,
-INDEPENDANT,,OPEN,
-PAC 12,,OPEN,
+Arizona Cardinals,92,SOLD,davidmil35752
+Atlanta Falcons,88,SOLD,shurr37
+Baltimore Ravens,63,SOLD,moneybagcardz
+Buffalo Bills,150,SOLD,michaeltat2005
+Carolina Panthers,83,SOLD,coconutzy
+Chicago Bears,108,SOLD,latkyle22044
+Cincinnati Bengals,75,SOLD,latkyle22044
+Cleveland Browns,93,SOLD,michaeltat2005
+Dallas Cowboys,96,SOLD,totallynotthefbi
+Denver Broncos,97,SOLD,coconutzy
+Detroit Lions,81,SOLD,maypo12
+Green Bay Packers,64,SOLD,latkyle22044
+Houston Texans,63,SOLD,coconutzy
+Indianapolis Colts,68,SOLD,moneybagcardz
+Jacksonville Jaguars,90,SOLD,maypo12
+Kansas City Chiefs,85,SOLD,michaeltat2005
+Las Vegas Raiders,78,SOLD,croquetas8
+Los Angeles Chargers,68,SOLD,moneybagcardz
+Los Angeles Rams,100,SOLD,coconutzy
+Miami Dolphins,93,SOLD,coconutzy
+Minnesota Vikings,78,SOLD,latkyle22044
+New England Patriots,135,SOLD,michaeltat2005
+New Orleans Saints,50,SOLD,seanysellz
+New York Giants,101,SOLD,michaeltat2005
+New York Jets,60,SOLD,michaeltat2005
+Philadelphia Eagles,95,SOLD,coreyhunc13
+Pittsburgh Steelers,71,SOLD,coconutzy
+San Francisco 49ers,63,SOLD,coreyhunc13
+Seattle Seahawks,67,SOLD,messna
+Tampa Bay Buccaneers,150,SOLD,leeloe
+Tennessee Titans,94,SOLD,coconutzy
+Washington Commanders,88,SOLD,coconutzy
+SEC,87,SOLD,maypo12
+ACC,90,SOLD,davidmil35752
+BIG 10,85,SOLD,coconutzy
+BIG 12,95,SOLD,michaeltat2005
+ALL OTHER,96,SOLD,jamoran008
+INDEPENDANT,69,SOLD,totallynotthefbi
+PAC 12,62,SOLD,coreyhunc13
+#4,87,SOLD,coconutzy
+#8,81,SOLD,croquetas8
+#14,93,SOLD,michaeltat2005
+#16,93,SOLD,michaeltat2005

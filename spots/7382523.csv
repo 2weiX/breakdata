@@ -1,13 +1,14 @@
 spot,price,state,buyer
-AFC North,,OPEN,
-AFC East,,OPEN,
-AFC West,,OPEN,
-AFC South,,OPEN,
-NFC North,,OPEN,
-NFC East,,OPEN,
-NFC West,,OPEN,
-NFC South,,OPEN,
-MISC,,OPEN,
-NIL,,OPEN,
-MLB,,OPEN,
-NBA,,OPEN,
+AFC North,10,SOLD,wallst_neckties
+AFC East,10,SOLD,wallst_neckties
+AFC West,10,SOLD,jumbojett21
+AFC South,1,SOLD,jumbojett21
+NFC North,10,SOLD,wallst_neckties
+NFC East,10,SOLD,wallst_neckties
+NFC West,10,SOLD,jumbojett21
+NFC South,10,SOLD,wallst_neckties
+MISC,10,SOLD,wallst_neckties
+NIL,10,SOLD,jumbojett21
+MLB,10,SOLD,jumbojett21
+NBA,10,SOLD,jumbojett21
+#1,10,SOLD,trherri_21
