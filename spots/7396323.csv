@@ -1,81 +1,92 @@
 spot,price,state,buyer
-Texas State,,OPEN,
-NC State,,OPEN,
-Southern Miss,,OPEN,
-Minnesota,,OPEN,
-Houston,,OPEN,
-Kentucky,,OPEN,
-Kansas,,OPEN,
-Louisiana,,OPEN,
-Washington,,OPEN,
-Purdue,,OPEN,
-UCLA,,OPEN,
-LSU,,OPEN,
-Mississippi State,,OPEN,
-Baylor,,OPEN,
-Arizona State,,OPEN,
-UCF,,OPEN,
-West Virginia,,OPEN,
-Wake Forest,,OPEN,
-Navy,,OPEN,
-South Carolina,,OPEN,
-Cincinnati,,OPEN,
-Rutgers,,OPEN,
-Boise State,,OPEN,
-Syracuse,,OPEN,
-New Mexico,,OPEN,
-Pittsburgh,,OPEN,
-Vanderbilt,,OPEN,
-Virginia,,OPEN,
-Appalachian State+Iowa,,OPEN,
-Charlotte+Georgia Tech,,OPEN,
-BYU,,OPEN,
-Texas Tech,,OPEN,
-Missouri,,OPEN,
-Boston College,,OPEN,
-California,,OPEN,
-Oklahoma State,,OPEN,
-Kansas State,,OPEN,
-Oregon,,OPEN,
-Maryland,,OPEN,
-Virginia Tech,,OPEN,
-Wisconsin,,OPEN,
-SMU,,OPEN,
-Marshall,,OPEN,
-Tennessee,,OPEN,
-Clemson,,OPEN,
-North Carolina,,OPEN,
-Ole Miss,,OPEN,
-Utah,,OPEN,
-Alabama,,OPEN,
-Miami,,OPEN,
-Northwestern,,OPEN,
-Florida State,,OPEN,
-Delaware,,OPEN,
-Arizona,,OPEN,
-Colorado,,OPEN,
-Nebraska,,OPEN,
-Stanford,,OPEN,
-Texas A&M,,OPEN,
-Notre Dame,,OPEN,
-Auburn,,OPEN,
-Louisville,,OPEN,
-Oklahoma,,OPEN,
-Penn State,,OPEN,
-Georgia,,OPEN,
-Iowa State,,OPEN,
-Tulsa,,OPEN,
-Ohio State,,OPEN,
-UConn+UNLV,,OPEN,
-Michigan,,OPEN,
-Akron+Fresno State,,OPEN,
-TCU,,OPEN,
-Indiana,,OPEN,
-Western Michigan,,OPEN,
-Michigan State,,OPEN,
-USC,,OPEN,
-Arkansas,,OPEN,
-Illinois,,OPEN,
-Florida,,OPEN,
-Texas,,OPEN,
-San Diego State,,OPEN,
+LSU,26,SOLD,alekaha
+Oklahoma State,27,SOLD,alekaha
+Ole Miss,31,SOLD,quags3kev
+Notre Dame,29,SOLD,quags3kev
+#5,30,SOLD,quags3kev
+Kentucky,1,SOLD,twindadcards
+TCU,10,SOLD,alekaha
+#8,21,SOLD,texasnft
+Mississippi State,16,SOLD,alekaha
+Kansas,17,SOLD,kragarrett29257
+Stanford,1,SOLD,texasnft
+Appalachian State+Iowa,15,SOLD,alekaha
+California,18,SOLD,quags3kev
+#14,24,SOLD,breakingbroke
+Delaware,21,SOLD,quags3kev
+Pittsburgh,21,SOLD,alekaha
+Syracuse,25,SOLD,shawndie41462
+#18,21,SOLD,quags3kev
+Arkansas,19,SOLD,shawndie41462
+Cincinnati,21,SOLD,quags3kev
+San Diego State,17,SOLD,michaelwal76409
+#22,16,SOLD,alekaha
+#23,1,SOLD,texasnft
+BYU,17,SOLD,michaelwal76409
+Louisville,19,SOLD,dfrank47456
+#26,16,SOLD,michaelwal76409
+Texas State,17,SOLD,michaelwal76409
+Tennessee,17,SOLD,michaelwal76409
+Miami,17,SOLD,michaelwal76409
+West Virginia,16,SOLD,dfrank47456
+#31,17,SOLD,herbwil72508
+Arizona,19,SOLD,quags3kev
+South Carolina,22,SOLD,quags3kev
+#34,15,SOLD,herbwil72508
+Florida State,13,SOLD,texasnft
+Ohio State,16,SOLD,twindadcards
+Louisiana,12,SOLD,herbwil72508
+Oregon,15,SOLD,michaelwal76409
+North Carolina,13,SOLD,michaelwal76409
+Missouri,16,SOLD,michaelwal76409
+#41,14,SOLD,twindadcards
+Rutgers,12,SOLD,texasnft
+Indiana,16,SOLD,alekaha
+Texas A&M,14,SOLD,scherzerb
+Marshall,13,SOLD,alekaha
+#46,14,SOLD,scherzerb
+Texas,18,SOLD,scherzerb
+Clemson,16,SOLD,alekaha
+Utah,16,SOLD,alekaha
+Purdue,17,SOLD,scherzerb
+Baylor,18,SOLD,alekaha
+Iowa State,16,SOLD,michaelwal76409
+Charlotte+Georgia Tech,16,SOLD,michaelwal76409
+Maryland,17,SOLD,scherzerb
+Tulsa,16,SOLD,quags3kev
+Houston,7,SOLD,2drunkbrothers
+Northwestern,18,SOLD,jetcollects
+Virginia Tech,18,SOLD,quags3kev
+USC,15,SOLD,michaelwal76409
+Wisconsin,16,SOLD,kylemes89496
+Arizona State,15,SOLD,2drunkbrothers
+Boise State,14,SOLD,ddhind
+Florida,18,SOLD,ddhind
+Vanderbilt,15,SOLD,scherzerb
+UConn+UNLV,22,SOLD,ddhind
+Boston College,16,SOLD,ddhind
+Washington,19,SOLD,scherzerb
+UCF,16,SOLD,ddhind
+Auburn,15,SOLD,ddhind
+Colorado,19,SOLD,ddhind
+Penn State,19,SOLD,ddhind
+Texas Tech,15,SOLD,ddhind
+Oklahoma,16,SOLD,ddhind
+New Mexico,17,SOLD,ddhind
+Southern Miss,16,SOLD,ddhind
+Minnesota,15,SOLD,twindadcards
+Michigan,15,SOLD,ddhind
+Georgia,4,SOLD,2drunkbrothers
+UCLA,10,SOLD,2drunkbrothers
+NC State,9,SOLD,dpulizzi20
+Kansas State,8,SOLD,letitride78
+Virginia,10,SOLD,letitride78
+Nebraska,14,SOLD,scherzerb
+Western Michigan,11,SOLD,scherzerb
+Alabama,13,SOLD,letitride78
+Wake Forest,8,SOLD,kylemes89496
+Akron+Fresno State,6,SOLD,herbwil72508
+Michigan State,5,SOLD,dpulizzi20
+SMU,4,SOLD,dfrank47456
+Illinois,5,SOLD,herbwil72508
+Navy,3,SOLD,texasnft

@@ -1,34 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,145,SOLD,dj_jay_keez
+Pittsburgh Steelers,197,SOLD,dj_jay_keez
+Dallas Cowboys,116.25,SOLD,dj_jay_keez
+#4,195,SOLD,dj_jay_keez
+#5,505,SOLD,alisha1982
+Los Angeles Rams,197,SOLD,dj_jay_keez
+#7,160,SOLD,astory306
+Green Bay Packers,175,SOLD,astory306
+Cleveland Browns,215,SOLD,goatbron_1
+#10,138.75,SOLD,jsellzcards
+#11,161.25,SOLD,shaneomac144
+#12,138.75,SOLD,shaneomac144
+Los Angeles Chargers,142.5,SOLD,shaneomac144
+#14,185,SOLD,jsellzcards
+MISC,275,SOLD,shaneomac144
+#16,270,SOLD,goatbron_1
+New England Patriots,270,SOLD,goatbron_1
+Kansas City Chiefs,185,SOLD,shaneomac144
+Minnesota Vikings,190,SOLD,jsellzcards
+Philadelphia Eagles,130,SOLD,jsellzcards
+Detroit Lions,200,SOLD,jsellzcards
+#22,155,SOLD,jsellzcards
+#23,210,SOLD,jsellzcards
+#24,165,SOLD,jsellzcards
+#25,140,SOLD,jsellzcards
+San Francisco 49ers,225,SOLD,shaneomac144
+Chicago Bears,190,SOLD,jsellzcards
+Cincinnati Bengals,58,SOLD,goatbron_1
+Atlanta Falcons,65,SOLD,goatbron_1
+#30,83,SOLD,goatbron_1
+#31,86,SOLD,goatbron_1
+New Orleans Saints,78,SOLD,latkyle22044
+#33,91,SOLD,shaneomac144
+Buffalo Bills,150,SOLD,shaneomac144
+Tampa Bay Buccaneers,112,SOLD,goatbron_1
+#36,105,SOLD,kingoftherapids
+Denver Broncos,128,SOLD,shaneomac144
+New York Giants,99,SOLD,kingoftherapids
+Baltimore Ravens,46,SOLD,kingoftherapids
+Washington Commanders,16,SOLD,zacharylyon2018
+Seattle Seahawks,25,SOLD,allen_what_did_you_do_
+Houston Texans,22,SOLD,lutherburden
+Carolina Panthers,17,SOLD,dgill20
+Las Vegas Raiders,20,SOLD,dgill20
+Jacksonville Jaguars,18,SOLD,dgill20
+"Arizona Cardinals, Indianapolis Colts, Miami Dolphins, New York Jets, Tennessee Titans",32,SOLD,dandal95031

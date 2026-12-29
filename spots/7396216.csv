@@ -2,11 +2,11 @@ spot,price,state,buyer
 #1,15,SOLD,kevinjan50095
 Pittsburgh Steelers,17,SOLD,kevinjan50095
 Chicago Bears,16,SOLD,kevinjan50095
-#4,18,SOLD,kevinjan50095
+Dallas Cowboys,18,SOLD,kevinjan50095
 Philadelphia Eagles,20,SOLD,kevinjan50095
 #6,23,SOLD,kevinjan50095
 Los Angeles Chargers,26,SOLD,kevinjan50095
-New Orleans Saints,21,SOLD,kevinjan50095
+#8,21,SOLD,kevinjan50095
 Los Angeles Rams,21,SOLD,jkmont10
 Minnesota Vikings,25,SOLD,kevinjan50095
 #11,21,SOLD,jkmont10
@@ -17,4 +17,29 @@ San Francisco 49ers,22,SOLD,kevinjan50095
 #16,19,SOLD,kevinjan50095
 Cincinnati Bengals,23,SOLD,sleva21
 #18,23,SOLD,kevinjan50095
-#19,1,OPEN,
+New York Giants,21,SOLD,nygmen42
+New England Patriots,23,SOLD,mattcoo03061992
+Denver Broncos,22,SOLD,kevinjan50095
+Carolina Panthers,21,SOLD,jkmont10
+Kansas City Chiefs,23,SOLD,kevinjan50095
+Seattle Seahawks,20,SOLD,kevinjan50095
+#25,20,SOLD,kevinjan50095
+New Orleans Saints,17,SOLD,dulacsmacks
+Cleveland Browns,15,SOLD,tswizzy95
+Atlanta Falcons,18,SOLD,sleva21
+#29,18,SOLD,mattcoo03061992
+#30,22,SOLD,kevinjan50095
+Indianapolis Colts,19,SOLD,mattcoo03061992
+#32,20,SOLD,kevinjan50095
+Buffalo Bills,23,SOLD,tswizzy95
+#34,16,SOLD,jkmont10
+Tampa Bay Buccaneers,19,SOLD,kevinjan50095
+Detroit Lions,17,SOLD,jeremycus73738
+Las Vegas Raiders,20,SOLD,jeremycus73738
+New York Jets,20,SOLD,jeremycus73738
+Houston Texans,22,SOLD,tswizzy95
+Tennessee Titans,22,SOLD,kevinjan50095
+MISC,19,SOLD,droidking
+Miami Dolphins,20,SOLD,jeremycus73738
+Green Bay Packers,24,SOLD,kevinjan50095
+Arizona Cardinals,8,SOLD,jeremycus73738

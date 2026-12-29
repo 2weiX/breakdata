@@ -1,32 +1,30 @@
 spot,price,state,buyer
 Arizona Cardinals,22,SOLD,captid4
 Atlanta Falcons,20,OPEN,
-Baltimore Ravens,24,OPEN,
+Baltimore Ravens,12,SOLD,pma1
 Buffalo Bills,25.6,SOLD,codydor02761
-Carolina Panthers,18,OPEN,
+Carolina Panthers,9,SOLD,pma1
 Chicago Bears,21,SOLD,bexleytaylor
-Cincinnati Bengals,30,OPEN,
+Cincinnati Bengals,15,SOLD,flabuckeyes
 Cleveland Browns,16,SOLD,wilhelmbillybow
-Dallas Cowboys,26,OPEN,
-Denver Broncos,22,OPEN,
-Detroit Lions,24,OPEN,
-Green Bay Packers,16,OPEN,
-Houston Texans,14,OPEN,
+Dallas Cowboys,16,SOLD,flabuckeyes
+Denver Broncos,11,SOLD,joelamb41
+Detroit Lions,12,SOLD,shawtime22
+Green Bay Packers,8,SOLD,bubbahin23
+Houston Texans,7,SOLD,shawtime22
 Indianapolis Colts,14,OPEN,
-Jacksonville Jaguars,26,OPEN,
 Kansas City Chiefs,25,SOLD,captid4
-Las Vegas Raiders,64,OPEN,
+Las Vegas Raiders,45,SOLD,shawtime22
 Los Angeles Chargers,12,SOLD,pma1
-Los Angeles Rams,38,OPEN,
-Miami Dolphins,18,OPEN,
-Minnesota Vikings,20,OPEN,
+Los Angeles Rams / JAGUARS ,40,SOLD,bubbahin23
+Minnesota Vikings,10,SOLD,bubbahin23
 New England Patriots,23,SOLD,nopantslachance
-New Orleans Saints,20,OPEN,
+New Orleans Saints / DOLPHINS ,20,SOLD,cashcards910
 New York Giants,16,SOLD,flabuckeyes
 New York Jets,14,SOLD,cashcards910
-Philadelphia Eagles,28,OPEN,
+Philadelphia Eagles,14,SOLD,riptidechases
 Pittsburgh Steelers,16,SOLD,spents
+San Francisco 49ers / BUCS ,40,SOLD,bubbahin23
 Seattle Seahawks,14,SOLD,wilhelmbillybow
 Tennessee Titans,23.69,SOLD,showtime61555
 Washington Commanders,16,SOLD,pma1
-San Francisco 49ers / BUCS ,40,SOLD,bubbahin23

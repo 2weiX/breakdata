@@ -1,33 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,3,OPEN,
+Arizona Cardinals,3,SOLD,littleguy89
 Atlanta Falcons,3,SOLD,dholguin979
-Baltimore Ravens,3,OPEN,
-Buffalo Bills,3,OPEN,
+Baltimore Ravens,3,SOLD,coachpaul44
+Buffalo Bills,3,SOLD,mattragz
 Carolina Panthers,3,SOLD,littleguy89
 Chicago Bears,3,SOLD,sullyscards10
 Cincinnati Bengals,3,SOLD,sullyscards10
 Cleveland Browns,3,SOLD,sullyscards10
 Dallas Cowboys,4,SOLD,dholguin979
-Denver Broncos,3,OPEN,
+Denver Broncos,3,SOLD,dholguin979
 Detroit Lions,3,SOLD,coachpaul44
-Green Bay Packers,3,OPEN,
+"Packers, Colts, eagles, seahawks",9,SOLD,dholguin979
 Houston Texans,3,SOLD,littleguy89
 Indianapolis Colts,3,OPEN,
-Jacksonville Jaguars,3,OPEN,
-Kansas City Chiefs,3,OPEN,
-Las Vegas Raiders,3,OPEN,
+Jacksonville Jaguars,3,SOLD,sullyscards10
+Kansas City Chiefs,3,SOLD,sullyscards10
+Las Vegas Raiders,5,SOLD,littleguy89
 Los Angeles Chargers,3,SOLD,littleguy89
 Los Angeles Rams,3,SOLD,littleguy89
 Miami Dolphins,3,SOLD,westcoastpackrats
-Minnesota Vikings,3,OPEN,
-New England Patriots,3,OPEN,
-New Orleans Saints,3,OPEN,
-New York Giants,3,OPEN,
+Minnesota Vikings,3,SOLD,dholguin979
+New England Patriots,3,SOLD,dholguin979
+New Orleans Saints,3,SOLD,dholguin979
+New York Giants,3,SOLD,coachpaul44
 New York Jets,3,SOLD,littleguy89
 Philadelphia Eagles,3,OPEN,
 Pittsburgh Steelers,3,SOLD,mattragz
 San Francisco 49ers,3,SOLD,i_really_need_a_heart_asap_
 Seattle Seahawks,3,OPEN,
 Tampa Bay Buccaneers,4,SOLD,dholguin979
-Tennessee Titans,3,OPEN,
-Washington Commanders,3,OPEN,
+Tennessee Titans,3,SOLD,dholguin979
+Washington Commanders,3,SOLD,howardmcg

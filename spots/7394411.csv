@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Alabama Crimson Tide / miami dolphins,80,SOLD,lou_zassole
-Arizona Cardinals,67,OPEN,
-Atlanta Falcons,97,OPEN,
+Arizona Cardinals,50,SOLD,glea44
+Atlanta Falcons,80,SOLD,samoaho
 Baltimore Ravens,54,OPEN,
 Buffalo Bills / cincy bengals,70,SOLD,schleicher79
 BYU Cougars,42,OPEN,
@@ -14,16 +14,15 @@ Dallas Cowboys,103,OPEN,
 Denver Broncos,91,OPEN,
 Detroit Lions,115,OPEN,
 Georgia Bulldogs,103,OPEN,
-Green Bay Packers,48,OPEN,
 Houston Cougars,36,OPEN,
-Houston Texans,36,OPEN,
+Houston Texans,6,SOLD,wakenbreak420
 Indiana Hoosiers,73,OPEN,
 Indianapolis Colts/Baltimore Colts,60,SOLD,twinbreakss
-Jacksonville Jaguars,36,OPEN,
-Kansas City Chiefs,42,OPEN,
+Jacksonville Jaguars,6,SOLD,diddlydeez
+Kansas City Chiefs,25,SOLD,samoaho
 Los Angeles Raiders/Oakland Raiders,67,OPEN,
 Los Angeles Rams,79,OPEN,
-LSU Tigers,73,OPEN,
+"LSU Tigers,GREEN BAY PACKERS",80,SOLD,timmatthews97
 Miami Hurricanes,79,OPEN,
 Michigan Wolverines,73,OPEN,
 Minnesota Vikings,109,OPEN,
@@ -31,7 +30,7 @@ New England Patriots,68,SOLD,wakenbreak420
 New Orleans Saints,79,OPEN,
 New York Giants,91,OPEN,
 New York Jets,54,OPEN,
-Notre Dame Fighting Irish,103,OPEN,
+Notre Dame Fighting Irish,75,SOLD,glea44
 Ohio State Buckeyes,151,OPEN,
 Oklahoma Sooners,91,OPEN,
 Oklahoma State Cowboys,80,SOLD,guyhowsmycards
@@ -41,14 +40,14 @@ Penn State Nittany Lions,54,OPEN,
 Philadelphia Eagles,61,OPEN,
 Pittsburgh Steelers,91,OPEN,
 San Diego Chargers,48,OPEN,
-San Francisco 49ers,103,OPEN,
+San Francisco 49ers,72.1,SOLD,p1ay4keepzz
 Seattle Seahawks,48,OPEN,
 South Carolina Gamecocks,42,OPEN,
 Tampa Bay Buccaneers,42,OPEN,
-Houston Oilers,36,OPEN,
+Houston Oilers,4,SOLD,bottomtier1967
 Texas A&M Aggies,42,OPEN,
 Texas Longhorns,97,OPEN,
-Texas Tech Red Raiders,36,OPEN,
+Texas Tech Red Raiders,4,SOLD,bottomtier1967
 USC Trojans,79,OPEN,
 Washington Redskins,85,OPEN,
 xAll Other NCAA (Colorado Buffaloes + Florida Gators + Florida State Seminoles + High School + Illinois Fighting Illini + Kansas State Wildcats + Kentucky Wildcats + Michigan State Spartans + Missouri Tigers + NC State Wolfpack + SMU Mustangs + St. Louis Cardinals + Stanford Cardinal + TCU Horned Frogs + Tennessee Volunteers + Virginia Cavaliers + Wisconsin Badgers),212,OPEN,
