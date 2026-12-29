@@ -1,0 +1,40 @@
+spot,price,state,buyer
+Baltimore Ravens,32,SOLD,voigtlander
+New York Giants,30,SOLD,okimotojp
+Tennessee Titans,30,SOLD,harmon08312002
+New York Jets,29,SOLD,harmon08312002
+Carolina Panthers,26,SOLD,harmon08312002
+Pittsburgh Steelers,34,SOLD,rogerbogema
+#7,32,SOLD,harmon08312002
+New England Patriots,26,SOLD,okimotojp
+San Francisco 49ers,26,SOLD,okimotojp
+Las Vegas Raiders,26,SOLD,okimotojp
+Miami Dolphins,28,SOLD,harmon08312002
+Indianapolis Colts,25,SOLD,drjoelsalego
+#13,27,SOLD,okimotojp
+Los Angeles Rams,31,SOLD,drjoelsalego
+Cincinnati Bengals,30,SOLD,rogerbogema
+#16,22,SOLD,drjoelsalego
+Cleveland Browns,22,SOLD,drjoelsalego
+#18,25,SOLD,painterblake
+#19,20,SOLD,drjoelsalego
+Denver Broncos,21,SOLD,painterblake
+MISC,20,SOLD,painterblake
+Atlanta Falcons,22,SOLD,painterblake
+Seattle Seahawks,16,SOLD,painterblake
+Minnesota Vikings,10,SOLD,painterblake
+Washington Commanders,8,SOLD,painterblake
+Jacksonville Jaguars,7,SOLD,painterblake
+Green Bay Packers,11,SOLD,painterblake
+Buffalo Bills,9,SOLD,denisegal26329
+Houston Texans,9,SOLD,painterblake
+Philadelphia Eagles,11,SOLD,painterblake
+New Orleans Saints,12,SOLD,chris_thecollector
+Detroit Lions,10.8,SOLD,jakeblizz
+Chicago Bears,8,SOLD,chris_thecollector
+Kansas City Chiefs,9,SOLD,jakeblizz
+Arizona Cardinals,8,SOLD,chris_thecollector
+Tampa Bay Buccaneers,8,SOLD,drozaza
+Los Angeles Chargers,10,SOLD,drozaza
+Dallas Cowboys,9,SOLD,chris_thecollector
+#39,1,OPEN,

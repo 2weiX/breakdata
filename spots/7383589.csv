@@ -1,42 +1,52 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC`,,OPEN,
-GOAT,,OPEN,
-GOAT,,OPEN,
-GOAT,,OPEN,
-GOAT,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
+Atlanta Falcons,22,SOLD,bglenn1522
+Buffalo Bills,79,SOLD,whicord
+Chicago Bears,151,SOLD,kcj1017
+Cincinnati Bengals,41,SOLD,bglenn1522
+Cleveland Browns,161,SOLD,chadhoo19974
+Dallas Cowboys,150,SOLD,cardford
+Denver Broncos,166,SOLD,cardford
+Detroit Lions,172,SOLD,bigjohn1204
+Green Bay Packers,147,SOLD,spyy134
+Indianapolis Colts,158,SOLD,allen2626
+Kansas City Chiefs,165,SOLD,kcj1017
+Las Vegas Raiders,71,SOLD,kcj1017
+Los Angeles Chargers,177,SOLD,kcj1017
+Los Angeles Rams,155,SOLD,spyy134
+Miami Dolphins,76,SOLD,bglenn1522
+Minnesota Vikings,45,SOLD,scuddmissle
+New England Patriots,172,SOLD,bigjohn1204
+New Orleans Saints,36,SOLD,kcj1017
+New York Giants,166,SOLD,spyy134
+Philadelphia Eagles,40,SOLD,buzzy_sports
+Pittsburgh Steelers,152,SOLD,allen2626
+San Francisco 49ers,141,SOLD,bigjohn1204
+Seattle Seahawks,37,SOLD,bglenn1522
+Washington Commanders,35,SOLD,bglenn1522
+MISC`,39,SOLD,jamesjen69
+GOAT,180,SOLD,bigjohn1204
+GOAT,170,SOLD,kcj1017
+GOAT,130,SOLD,bigjohn1204
+GOAT,115,SOLD,kcj1017
+DOWNTOWN,157,SOLD,kcj1017
+DOWNTOWN,181,SOLD,cardford
+DOWNTOWN,176,SOLD,kcj1017
+DOWNTOWN,85,SOLD,whicord
+T,160,SOLD,kcj1017
+T,150,SOLD,spyy134
+T,166,SOLD,bigjohn1204
+T,173,SOLD,kcj1017
+T,171,SOLD,bigjohn1204
+T,171,SOLD,bigjohn1204
+T,186,SOLD,kcj1017
+T,169,SOLD,bigjohn1204
+T,161,SOLD,bigjohn1204
+T,141,SOLD,kcj1017
+G,121,SOLD,bigjohn1204
+T,126,SOLD,whicord
+T,86,SOLD,bglenn1522
+T,72,SOLD,whicord
+"Jacksonville Jaguars, Tennessee Titans",48,SOLD,allen2626
+"Carolina Panthers, New York Jets",46,SOLD,kcj1017
+"Arizona Cardinals, Houston Texans",56,SOLD,kcj1017
+"Baltimore Ravens, Tampa Bay Buccaneers",63,SOLD,allen2626

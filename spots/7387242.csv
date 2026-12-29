@@ -1,0 +1,39 @@
+spot,price,state,buyer
+Arizona Cardinals,22,OPEN,
+Atlanta Falcons,15,OPEN,
+Baltimore Ravens,15,OPEN,
+Carolina Panthers,11,SOLD,coreyt19
+Chicago Bears,22,OPEN,
+Cincinnati Bengals,18,OPEN,
+Cleveland Browns,18,OPEN,
+Dallas Cowboys,18,OPEN,
+Denver Broncos,16,OPEN,
+Green Bay Packers,14,OPEN,
+Houston Texans,13,OPEN,
+Indianapolis Colts,12,OPEN,
+Jacksonville Jaguars,15,OPEN,
+Las Vegas Raiders,50,OPEN,
+Los Angeles Chargers,12,OPEN,
+Los Angeles Rams,20,OPEN,
+Minnesota Vikings,15,OPEN,
+New England Patriots,20,OPEN,
+New Orleans Saints,20,OPEN,
+New York Giants,20,OPEN,
+New York Jets,18,OPEN,
+Philadelphia Eagles,13,OPEN,
+Pittsburgh Steelers,14,OPEN,
+San Francisco 49ers,15,SOLD,turtlepaws
+Seattle Seahawks,15,OPEN,
+Tampa Bay Buccaneers,19,SOLD,coreyt19
+Tennessee Titans,20,SOLD,msmisery788083
+Washington Commanders,15,OPEN,
+SEC 1,37,SOLD,coreyt19
+SEC 2,32,OPEN,
+BIG TEN 1,28,OPEN,
+BIG TEN 2,28,OPEN,
+BIG 12 ONE,22,OPEN,
+BIG 12 TWO,22,OPEN,
+ACC 1,18,OPEN,
+ACC 2,17,SOLD,coreyt19
+NOTRE DAME & OTHERS,37,SOLD,coreyt19
+"*** BILLS, CHIEFS, DOLPHINS, LIONS",55,SOLD,msmisery788083
