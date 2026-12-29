@@ -1,10 +1,8 @@
 spot,price,state,buyer
 New York Giants,11,SOLD,ewanpipewan721
 Baltimore Ravens,13,SOLD,foundedcards
-#3,11,SOLD,ewanpipewan721
 Pittsburgh Steelers,12,SOLD,ewanpipewan721
 Arizona Cardinals,17,SOLD,ewanpipewan721
-#6,18,SOLD,ewanpipewan721
 Las Vegas Raiders,20,SOLD,ewanpipewan721
 Los Angeles Rams,9,SOLD,foundedcards
 San Francisco 49ers,11,SOLD,foundedcards
@@ -28,4 +26,10 @@ Cincinnati Bengals,5,SOLD,levisis
 Philadelphia Eagles,1,SOLD,levisis
 Carolina Panthers,6,SOLD,levisis
 Washington Commanders,17,SOLD,foundedcards
-#30,1,OPEN,
+TRADE,11,SOLD,ewanpipewan721
+TRADE,18,SOLD,ewanpipewan721
+Tampa Bay Buccaneers,15,SOLD,levisis
+Miami Dolphins,3,SOLD,alex_medlin51
+Indianapolis Colts,3,SOLD,levisis
+Los Angeles Chargers,3,SOLD,levisis
+Houston Texans,1,SOLD,levisis

@@ -1,43 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinatti Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jags,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Bucs,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-SEC,,OPEN,
-Big Ten,,OPEN,
-Big 12,,OPEN,
-ACC,,OPEN,
-Pac-12/Keisean Henderson,,OPEN,
-Mountain West/Messiah Hampton,,OPEN,
-Sun Belt/American/Mark Bowman,,OPEN,
-Conference USA/Trea Taylor,,OPEN,
-MAC + Jac St/Chris Henry Jr.,,OPEN,
-Independent (Notre Dame/Uconn),,OPEN,
+Arizona Cardinals,25,SOLD,tigobeez
+Atlanta Falcons,32,SOLD,slickss
+Baltimore Ravens,32,SOLD,wnybreaks
+Buffalo Bills,24,SOLD,travazza
+Carolina Panthers,26,SOLD,eugenemoy91412
+Chicago Bears,24,SOLD,tigobeez
+Cincinatti Bengals,32,SOLD,ominai
+Cleveland Browns,30,SOLD,ominai
+Dallas Cowboys,30,SOLD,papa_doc
+Denver Broncos,25,SOLD,slickss
+Detroit Lions,17,SOLD,tigobeez
+Green Bay Packers,19,SOLD,ominai
+Houston Texans,32,SOLD,travazza
+Indianapolis Colts,27,SOLD,tigobeez
+Jacksonville Jags,19,SOLD,itsnotbails
+Las Vegas Raiders,25,SOLD,eugenemoy91412
+Los Angeles Chargers,30,SOLD,thetileguy50
+Los Angeles Rams,26,SOLD,tigobeez
+Miami Dolphins,25,SOLD,dukiepie
+Minnesota Vikings,30,SOLD,slickss
+New England Patriots,22,SOLD,mdecker28
+New Orleans Saints,26,SOLD,wnybreaks
+New York Giants,27,SOLD,eugenemoy91412
+New York Jets,20,SOLD,itsnotbails
+Philadelphia Eagles,24,SOLD,eugenemoy91412
+Pittsburgh Steelers,26,SOLD,eugenemoy91412
+Seattle Seahawks,25,SOLD,ominai
+Tampa Bay Bucs,19,SOLD,ominai
+Tennessee Titans,26,SOLD,travazza
+Washington Commanders,26,SOLD,eugenemoy91412
+SEC,25,SOLD,jasongoh
+Big Ten,27,SOLD,tigobeez
+Big 12,25,SOLD,travazza
+ACC,24,SOLD,thetileguy50
+Pac-12/Keisean Henderson,21,SOLD,uhlby
+Mountain West/Messiah Hampton,25,SOLD,tigobeez
+Sun Belt/American/Mark Bowman,25,SOLD,jasongoh
+Conference USA/Trea Taylor,16,SOLD,dukiepie
+MAC + Jac St/Chris Henry Jr.,23,SOLD,zachattack78
+Independent (Notre Dame/Uconn),32,SOLD,ominai
+"Kansas City Chiefs, San Francisco 49ers",23,SOLD,thetileguy50
+Tradeback,23,SOLD,zachattack78
+Tradeback,29,SOLD,travazza
+#19,24,SOLD,tigobeez
+#22,32,SOLD,zachattack78
+#44,17,SOLD,itsnotbails

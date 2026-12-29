@@ -1,11 +1,11 @@
 spot,price,state,buyer
 All NIL / College,385,SOLD,taylorhendricksglazer
-New York Giants,275,OPEN,
-Tennessee Titans,185,OPEN,
-Cleveland Browns,175,OPEN,
+New York Giants,69,SOLD,countcollectibles
+Tennessee Titans,35,SOLD,makana
+Cleveland Browns,66,SOLD,bighands20
 Las Vegas Raiders,119,SOLD,taylorhendricksglazer
-New Orleans Saints,155,OPEN,
-Dallas Cowboys,145,OPEN,
+New Orleans Saints,14,SOLD,jeezy707
+Dallas Cowboys,59,SOLD,makana
 Chicago Bears,80,SOLD,kungfupanda2
 Denver Broncos,40,SOLD,stunnna99
 San Francisco 49ers,50,SOLD,jeezy707
@@ -32,3 +32,4 @@ Tampa Bay Buccaneers,11,SOLD,dw2835
 Los Angeles Rams,1,SOLD,yanpao04465
 Buffalo Bills,13,SOLD,stunnna99
 Seattle Seahawks,16,SOLD,stunnna99
+Steelers ,46,SOLD,countcollectibles

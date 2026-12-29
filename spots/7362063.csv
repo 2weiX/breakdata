@@ -1,33 +1,33 @@
 spot,price,state,buyer
-#1,25,SOLD,user_86b35fb2be16
-#2,25,OPEN,
-#3,22,SOLD,reice886
-#5,25,SOLD,camdog17
-#6,25,SOLD,joeladdo41
-#7,25,SOLD,bilbry3
-#8,15,SOLD,lrelow
-#9,23.25,SOLD,reice886
-#11,25,SOLD,camdog17
-#12,25,SOLD,noddy_87
-#13,15,SOLD,lrelow
-#15,25,SOLD,mightymeerkats
-#16,13,SOLD,reice886
-#17,25,SOLD,camdog17
-#18,25,SOLD,mightymeerkats
-#19,25,SOLD,braedospence
-#20,25,SOLD,lrelow
-#21,25,OPEN,
-#22,25,SOLD,coins_n_cards
-#23,15,SOLD,lrelow
-#25,25,OPEN,
-#26,25,SOLD,allaboutthebasecards
-#27,25,SOLD,mrslaps
-#28,13,SOLD,reice886
-#29,25,SOLD,noddy_87
-#31,25,OPEN,
-#4,25,SOLD,coins_n_cards
-#10,22,SOLD,allaboutthebasecards
-#14,22,SOLD,cs48338
-#24,25,SOLD,riewoldt23
-#30,25,SOLD,riewoldt23
-#32,25,SOLD,vault216
+Arizona Cardinals,25,SOLD,user_86b35fb2be16
+Las Vegas Raiders,25,SOLD,mightymeerkats
+New York Giants,22,SOLD,reice886
+Los Angeles Rams,25,SOLD,coins_n_cards
+Dallas Cowboys,25,SOLD,camdog17
+Detroit Lions,25,SOLD,joeladdo41
+Seattle Seahawks,25,SOLD,bilbry3
+Indianapolis Colts,15,SOLD,lrelow
+Cleveland Browns,23.25,SOLD,reice886
+Minnesota Vikings,22,SOLD,allaboutthebasecards
+Los Angeles Chargers,25,SOLD,camdog17
+Tennessee Titans,25,SOLD,noddy_87
+Jacksonville Jaguars,15,SOLD,lrelow
+Cincinnati Bengals,22,SOLD,cs48338
+Buffalo Bills,25,SOLD,mightymeerkats
+Philadelphia Eagles,13,SOLD,reice886
+New York Jets,25,SOLD,camdog17
+Denver Broncos,25,SOLD,mightymeerkats
+Miami Dolphins,25,SOLD,braedospence
+New Orleans Saints,25,SOLD,lrelow
+Pittsburgh Steelers,25,SOLD,mrslaps
+Atlanta Falcons,25,SOLD,coins_n_cards
+Tampa Bay Buccaneers,15,SOLD,lrelow
+Baltimore Ravens,25,SOLD,riewoldt23
+New England Patriots,22,SOLD,joeladdo41
+Chicago Bears,25,SOLD,allaboutthebasecards
+Green Bay Packers,25,SOLD,mrslaps
+San Francisco 49ers,13,SOLD,reice886
+Houston Texans,25,SOLD,noddy_87
+Kansas City Chiefs,25,SOLD,riewoldt23
+Carolina Panthers,23.25,SOLD,reice886
+Washington Commanders,25,SOLD,vault216
