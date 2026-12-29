@@ -4,8 +4,10 @@ spot,price,state,buyer
 #3,9,OPEN,
 #4,9,OPEN,
 #5,9,OPEN,
+Denver Broncos,9,SOLD,carbau79
 #7,9,OPEN,
 #8,9,OPEN,
+Cincinnati Bengals,9,SOLD,ecki91
 #10,9,OPEN,
 #11,9,OPEN,
 #12,9,OPEN,
@@ -18,16 +20,14 @@ spot,price,state,buyer
 #19,9,OPEN,
 #20,9,OPEN,
 #21,9,OPEN,
+Indianapolis Colts,9,SOLD,ecki91
 #23,9,OPEN,
 #24,9,OPEN,
-#26,9,OPEN,
+Detroit Lions,9,SOLD,brayce90
+Philadelphia Eagles,9,SOLD,miguellissabon
+New York Jets,9,SOLD,sideline_stash
 #28,9,OPEN,
 #29,9,OPEN,
 #30,9,OPEN,
 #31,9,OPEN,
 #32,9,OPEN,
-Denver Broncos,9,SOLD,carbau79
-Cincinnati Bengals,9,SOLD,ecki91
-Indianapolis Colts,9,SOLD,ecki91
-Detroit Lions,9,SOLD,brayce90
-New York Jets,9,SOLD,sideline_stash

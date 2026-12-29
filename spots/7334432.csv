@@ -2,8 +2,11 @@ spot,price,state,buyer
 #1,8,OPEN,
 #2,8,OPEN,
 #3,8,OPEN,
+New England Patriots,8,SOLD,ecki91
+Tennessee Titans,8,SOLD,jan2407
 #6,8,OPEN,
 #7,8,OPEN,
+San Francisco 49ers,8,SOLD,carbau79
 #9,8,OPEN,
 #10,8,OPEN,
 #11,8,OPEN,
@@ -14,20 +17,17 @@ spot,price,state,buyer
 #16,8,OPEN,
 #17,8,OPEN,
 #18,8,OPEN,
+New York Jets,8,SOLD,sideline_stash
 #20,8,OPEN,
 #21,8,OPEN,
 Kansas City Chiefs,8,SOLD,lauraha97
-#23,8,OPEN,
+Dallas Cowboys,8,SOLD,koeter88
 #24,8,OPEN,
-#26,8,OPEN,
+Buffalo Bills,8,SOLD,brayce90
+Pittsburgh Steelers,8,SOLD,miguellissabon
 #27,8,OPEN,
 #28,8,OPEN,
 #29,8,OPEN,
 #30,8,OPEN,
-#32,8,OPEN,
-San Francisco 49ers,8,SOLD,carbau79
-New England Patriots,8,SOLD,ecki91
-Buffalo Bills,8,SOLD,brayce90
 Cincinnati Bengals,8,SOLD,fabian_93
-Tennessee Titans,8,SOLD,jan2407
-New York Jets,8,SOLD,sideline_stash
+#32,8,OPEN,

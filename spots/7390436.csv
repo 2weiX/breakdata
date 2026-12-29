@@ -1,34 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,285,SOLD,ghoem5
+Kansas City Chiefs,289,SOLD,ghoem5
+Carolina Panthers,240,SOLD,meykel67
+New York Giants,251,SOLD,meykel67
+#5,190,SOLD,el_mon
+Chicago Bears,260,SOLD,meykel67
+#7,261,SOLD,meykel67
+Dallas Cowboys,210,SOLD,el_mon
+San Francisco 49ers,250,SOLD,ghoem5
+#10,255,SOLD,ghoem5
+Buffalo Bills,190,SOLD,el_mon
+Pittsburgh Steelers,210,SOLD,marineoorah
+Los Angeles Chargers,200,SOLD,el_mon
+Green Bay Packers,185,SOLD,el_mon
+#15,166,SOLD,meykel67
+Cincinnati Bengals,255,SOLD,crorocka
+New England Patriots,248,SOLD,crorocka
+Philadelphia Eagles,169,SOLD,6capper
+#19,76,SOLD,meykel67
+#20,155,SOLD,hatcher912
+Los Angeles Rams,160,SOLD,hatcher912
+Cleveland Browns,61,SOLD,zz4768
+Denver Broncos,38,SOLD,anotherone149
+MISC,60,SOLD,kden007
+Detroit Lions,76,SOLD,cashcashcash
+Baltimore Ravens,53,SOLD,kden007
+Minnesota Vikings,120,SOLD,zz4768
+"Arizona Cardinals, Atlanta Falcons, Houston Texans, Indianapolis Colts, Jacksonville Jaguars, Las Vegas Raiders, Miami Dolphins, New Orleans Saints, New York Jets, Seattle Seahawks, Tampa Bay Buccaneers, Tennessee Titans, Washington Commanders",231,SOLD,beef5

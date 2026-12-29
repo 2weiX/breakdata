@@ -1,40 +1,56 @@
 spot,price,state,buyer
-Chaser 1🔥,,OPEN,
-Chaser 2🔥,,OPEN,
-Chaser 3🔥,,OPEN,
-Chaser 4🔥,,OPEN,
-Chaser 5🔥,,OPEN,
-Chaser 6🔥,,OPEN,
-Chaser 7🔥,,OPEN,
-Chaser 8🔥,,OPEN,
-Chaser 9🔥,,OPEN,
-Chaser 10🔥,,OPEN,
-Chaser 11🔥,,OPEN,
-Chaser 12🔥,,OPEN,
-Chaser 13🔥,,OPEN,
-CARDINALS,,OPEN,
-FALCONS,,OPEN,
-RAVENS,,OPEN,
-BILLS,,OPEN,
-BENGALS,,OPEN,
-BROWNS,,OPEN,
-LIONS,,OPEN,
-PACKERS,,OPEN,
-COLTS,,OPEN,
-CHARGERS,,OPEN,
-DOLPHINS,,OPEN,
-VIKINGS,,OPEN,
-JETS,,OPEN,
-EAGLES,,OPEN,
-49ERS,,OPEN,
-BUCCANEERS,,OPEN,
-TITANS,,OPEN,
-COMMANDERS,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-ACC,,OPEN,
-BIG 10,,OPEN,
-INDEPENDENT,,OPEN,
-BIG SKY,,OPEN,
-HIGH SCHOOL,,OPEN,
-SANTA / SNOWMAN,,OPEN,
+#1,24,SOLD,jakeseit
+#2,28,SOLD,jakeseit
+FALCONS,24,SOLD,jakeseit
+Chaser 11🔥,24,SOLD,jakeseit
+#5,17,SOLD,phillyspecial96
+#6,13,SOLD,phillyspecial96
+BIG 12,14,SOLD,phillyspecial96
+Chaser 9🔥,1,SOLD,dextergun
+Chaser 2🔥,11,SOLD,michap11
+Chaser 12🔥,8,SOLD,dextergun
+BENGALS,9,SOLD,michap11
+#12,11,SOLD,lucky909
+Chaser 8🔥,17,SOLD,lucky909
+#14,15,SOLD,whinick33634
+#15,16,SOLD,whinick33634
+#16,16,SOLD,whinick33634
+#17,17,SOLD,whinick33634
+RAVENS,14,SOLD,whinick33634
+Chaser 4🔥,16,SOLD,whinick33634
+Chaser 7🔥,14,SOLD,dextergun
+Chaser 3🔥,14,SOLD,michap11
+Chaser 10🔥,14,SOLD,whinick33634
+LIONS,13,SOLD,michap11
+#24,12,SOLD,lucky909
+#25,17,SOLD,bmielsdawgyo
+Chaser 1🔥,21,SOLD,lucky909
+SANTA / SNOWMAN,19,SOLD,bmielsdawgyo
+Chaser 6🔥,20,SOLD,whinick33634
+#29,21,SOLD,bmielsdawgyo
+BUCCANEERS,21,SOLD,bmielsdawgyo
+#31,21,SOLD,lucky909
+EAGLES,14,SOLD,bmielsdawgyo
+#33,18,SOLD,bmielsdawgyo
+Chaser 5🔥,16,SOLD,bmielsdawgyo
+#35,14,SOLD,bmielsdawgyo
+BIG 10,15,SOLD,bmielsdawgyo
+SEC,14,SOLD,bmielsdawgyo
+#38,13,SOLD,lucky909
+BIG SKY,14,SOLD,lucky909
+COMMANDERS,9,SOLD,bmielsdawgyo
+ACC,12,SOLD,lucky909
+INDEPENDENT,13,SOLD,whinick33634
+Chaser 13🔥,15,SOLD,bmielsdawgyo
+BILLS,13,SOLD,ajb140
+CHARGERS,21,SOLD,ajb140
+#46,18,SOLD,ajb140
+VIKINGS,16,SOLD,frank_from_accounting
+JETS,12,SOLD,bmielsdawgyo
+BROWNS,14,SOLD,bmielsdawgyo
+CARDINALS,13,SOLD,shakas
+COLTS,5,SOLD,bmielsdawgyo
+DOLPHINS,11,SOLD,bmielsdawgyo
+TITANS,12,SOLD,whinick33634
+49ERS,11,SOLD,frank_from_accounting
+PACKERS,12,SOLD,lucky909
