@@ -1,42 +1,51 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-KABOOM,,OPEN,
-KABOOM,,OPEN,
-KABOOM,,OPEN,
-KABOOM,,OPEN,
+Los Angeles Chargers,250,SOLD,delidad3
+Chicago Bears,195,SOLD,scootdodoubleg
+Dallas Cowboys,200,SOLD,scootdodoubleg
+T,200,SOLD,scootdodoubleg
+Kansas City Chiefs,230,SOLD,scootdodoubleg
+Cleveland Browns,236,SOLD,scootdodoubleg
+T,220,SOLD,scootdodoubleg
+T,235,SOLD,scootdodoubleg
+New York Giants,240,SOLD,scootdodoubleg
+DOWNTOWN,245,SOLD,scootdodoubleg
+Los Angeles Rams,240,SOLD,scootdodoubleg
+Minnesota Vikings,240,SOLD,scootdodoubleg
+T,240,SOLD,scootdodoubleg
+New England Patriots,240,SOLD,scootdodoubleg
+T,249,SOLD,scootdodoubleg
+KABOOM,275,SOLD,dj8686
+MISC,171,SOLD,scootdodoubleg
+T,215,SOLD,scootdodoubleg
+KABOOM,191,SOLD,weijulia09976
+Denver Broncos,174,SOLD,scootdodoubleg
+KABOOM,195,SOLD,scootdodoubleg
+T,179,SOLD,pokegrizz1
+San Francisco 49ers,176,SOLD,pokegrizz1
+Cincinnati Bengals,171,SOLD,bigjohn1204
+Detroit Lions,176,SOLD,bigjohn1204
+DOWNTOWN,166,SOLD,bigjohn1204
+T,162,SOLD,pokegrizz1
+DOWNTOWN,130,SOLD,spyy134
+T,125,SOLD,spyy134
+DOWNTOWN,145,SOLD,dj8686
+T,126,SOLD,dj8686
+Pittsburgh Steelers,150,SOLD,pokegrizz1
+T,98,SOLD,dj8686
+Green Bay Packers,89,SOLD,dj8686
+Carolina Panthers,100,SOLD,pokegrizz1
+Baltimore Ravens,84,SOLD,dj8686
+Washington Commanders,62,SOLD,spyy134
+T,76,SOLD,pokegrizz1
+T,62,SOLD,delidad3
+KABOOM,66,SOLD,delidad3
+Atlanta Falcons,37,SOLD,dj8686
+Miami Dolphins,33,SOLD,ludachris939
+Buffalo Bills,34,SOLD,ludachris939
+Las Vegas Raiders,39,SOLD,mattheinz2323
+Philadelphia Eagles,22,SOLD,ludachris939
+Seattle Seahawks,13,SOLD,ludachris939
+"Arizona Cardinals, New Orleans Saints",16,SOLD,siknick81620
+"Houston Texans, New York Jets",20,SOLD,dj8686
+"Tampa Bay Buccaneers, Tennessee Titans",27,SOLD,mattheinz2323
+"Indianapolis Colts, Jacksonville Jaguars",0,SOLD,prepper616

@@ -1,0 +1,36 @@
+spot,price,state,buyer
+#1,225,SOLD,packheights
+#2,288,SOLD,packheights
+#3,313,SOLD,packheights
+Los Angeles Rams,311,SOLD,packheights
+San Francisco 49ers,321,SOLD,packheights
+Los Angeles Chargers,390,SOLD,packheights
+#7,206,SOLD,mdragicevich
+#8,273,SOLD,mdragicevich
+Baltimore Ravens,283,SOLD,mdragicevich
+#10,298,SOLD,johnc28
+Kansas City Chiefs,225,SOLD,mdragicevich
+Dallas Cowboys,296,SOLD,mdragicevich
+Green Bay Packers,266,SOLD,mdragicevich
+Carolina Panthers,266,SOLD,mdragicevich
+Seattle Seahawks,256,SOLD,mdragicevich
+Buffalo Bills,281,SOLD,packheights
+#17,281,SOLD,packheights
+Pittsburgh Steelers,312,SOLD,packheights
+Chicago Bears,301,SOLD,packheights
+Cleveland Browns,301,SOLD,mdragicevich
+Cincinnati Bengals,245,SOLD,mdragicevich
+#22,200,SOLD,mdragicevich
+Washington Commanders,243,SOLD,mdragicevich
+Detroit Lions,232,SOLD,clo2310
+MISC,185,SOLD,mdragicevich
+New England Patriots,151,SOLD,mdragicevich
+New York Jets,205,SOLD,michaelpeck
+Minnesota Vikings,96,SOLD,mdragicevich
+#29,98,SOLD,mdragicevich
+New York Giants,481,SOLD,packheights
+Denver Broncos,185,SOLD,mdragicevich
+Philadelphia Eagles,82,SOLD,elykship
+"Las Vegas Raiders, Tampa Bay Buccaneers",150,SOLD,michaelpeck
+"Atlanta Falcons, Houston Texans, Indianapolis Colts, Jacksonville Jaguars",165,SOLD,graham4793
+"Arizona Cardinals, Miami Dolphins, New Orleans Saints, Tennessee Titans",76,SOLD,masonriver

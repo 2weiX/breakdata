@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Cincinnati Bengals,130,SOLD,pokeybreaks
+Tampa Bay Buccaneers,120,SOLD,pokeybreaks
+San Francisco 49ers,120,SOLD,pokeybreaks
+Kansas City Chiefs,120,SOLD,pokeybreaks
+Chicago Bears,116,SOLD,pokeybreaks
+Baltimore Ravens,127,SOLD,pokeybreaks
+Los Angeles Chargers,136,SOLD,pokeybreaks
+Buffalo Bills,137,SOLD,pokeybreaks
+#9,43,SOLD,patoc15119
+Dallas Cowboys,150,SOLD,patoc15119
+Cleveland Browns,142,SOLD,pokeybreaks
+#12,125,SOLD,pokeybreaks
+#13,7,SOLD,astory306
+Los Angeles Rams,116,SOLD,astory306
+Denver Broncos,131,SOLD,astory306
+#16,130,SOLD,pokeybreaks
+Green Bay Packers,130,SOLD,astory306
+#18,119,SOLD,pokeybreaks
+Tennessee Titans,115,SOLD,astory306
+Washington Commanders,91,SOLD,kitchhh
+Pittsburgh Steelers,84,SOLD,astory306
+#22,99,SOLD,pokeybreaks
+New England Patriots,89,SOLD,pokeybreaks
+Minnesota Vikings,99,SOLD,pokeybreaks
+#25,99,SOLD,astory306
+MISC,101,SOLD,astory306
+Philadelphia Eagles,105,SOLD,pokeybreaks
+Houston Texans,105,SOLD,astory306
+#29,105,SOLD,astory306
+Jacksonville Jaguars,92,SOLD,dannykarlof
+#31,81,SOLD,dannykarlof
+Indianapolis Colts,51,SOLD,kitchhh
+Miami Dolphins,74,SOLD,jojoseef07
+Las Vegas Raiders,27,SOLD,jojoseef07
+Seattle Seahawks,28,SOLD,tj6637
+Carolina Panthers,17,SOLD,jojoseef07
+New Orleans Saints,10,SOLD,logjeep
+New York Jets,6,SOLD,tj6637
+Arizona Cardinals,7,SOLD,carternobl
+Atlanta Falcons,33,SOLD,carternobl
+Detroit Lions,72,SOLD,jojoseef07
+New York Giants,480,SOLD,astory306

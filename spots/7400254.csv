@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,74,SOLD,pokeybreaks
+Green Bay Packers,78,SOLD,pokeybreaks
+Buffalo Bills,81,SOLD,pokeybreaks
+Cincinnati Bengals,89,SOLD,pokeybreaks
+Los Angeles Rams,95,SOLD,pokeybreaks
+MISC,81,SOLD,pokeybreaks
+New England Patriots,86,SOLD,pokeybreaks
+Dallas Cowboys,74,SOLD,pokeybreaks
+#9,76,SOLD,pokeybreaks
+San Francisco 49ers,89,SOLD,nic87
+New York Giants,89,SOLD,pokeybreaks
+Minnesota Vikings,89,SOLD,nic87
+Las Vegas Raiders,90,SOLD,nic87
+Cleveland Browns,91,SOLD,nic87
+Los Angeles Chargers,97,SOLD,nic87
+Atlanta Falcons,1,SOLD,pokeybreaks
+Pittsburgh Steelers,97,SOLD,nic87
+Kansas City Chiefs,50,SOLD,pokeybreaks
+Baltimore Ravens,71,SOLD,pokeybreaks
+Denver Broncos,70,SOLD,pokeybreaks
+Detroit Lions,73,SOLD,pokeybreaks
+#22,68,SOLD,pokeybreaks
+#23,74,SOLD,nic87
+Arizona Cardinals,81,SOLD,nic87
+Philadelphia Eagles,84,SOLD,nic87
+#26,75,SOLD,chance2424
+Chicago Bears,73,SOLD,chance2424
+Jacksonville Jaguars,23,SOLD,bunchfarms
+Houston Texans,10,SOLD,nic87
+Washington Commanders,6,SOLD,nic87
+Tennessee Titans,11,SOLD,nic87
+Carolina Panthers,7,SOLD,nic87
+Seattle Seahawks,8,SOLD,nic87
+Miami Dolphins,11,SOLD,bunchfarms
+Indianapolis Colts,8,SOLD,nic87
+New Orleans Saints,8,SOLD,cam1767
+#37,7,SOLD,nic87
+New York Jets,3,SOLD,logjeep
+Tampa Bay Buccaneers,42,SOLD,patoc15119

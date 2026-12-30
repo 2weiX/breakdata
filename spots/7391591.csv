@@ -1,7 +1,7 @@
 spot,price,state,buyer
 ARI - TXTECH,44,OPEN,
 BAL - SMU,29,OPEN,
-BUF - MTST,49,OPEN,
+BUF - MTST,49,SOLD,disney_broke
 CAR - SCAR,22,SOLD,crozs_breakz
 CHI - UND,49,SOLD,jawsh18
 CIN - OHST ... SF4 - ORE,75,SOLD,jawsh18
@@ -13,7 +13,7 @@ GBP - OKST ,44,OPEN,
 HOU - TAMU / TBB - BAMA ,50,SOLD,mikew1
 IND - IND ,25,SOLD,deon3080
 JAX -FSU,29,OPEN,
-KCC - MIZZ,49,OPEN,
+KCC - MIZZ,49,SOLD,mint13
 LVR - CAL,99,OPEN,
 LAR - UCLA,39,OPEN,
 MIA - MIA / NEP - OLE MISS / ATL - UGA / LAC -USC,110,SOLD,joes_comics

@@ -2,7 +2,7 @@ spot,price,state,buyer
 Kansas City Chiefs,11,SOLD,johng99409
 Tennessee Titans,11,SOLD,johng99409
 Tampa Bay Buccaneers,11,SOLD,johng99409
-"Carolina Panthers, Denver Broncos",30,SOLD,altitude24cards
+"Carolina Panthers, Denver Broncos, Chargers",30,SOLD,altitude24cards
 Washington Commanders,11,SOLD,altitude24cards
 "Arizona Cardinals, Buffalo Bills",30,SOLD,altitude24cards
 Los Angeles Rams,11,SOLD,nb1788
@@ -15,4 +15,11 @@ Minnesota Vikings,11,SOLD,deviant_me
 New Orleans Saints,11,SOLD,deviant_me
 Green Bay Packers,11,SOLD,deviant_me
 Cleveland Browns,11,SOLD,nb1788
-#17,1,OPEN,
+Detroit Lions,11,SOLD,nb1788
+Dallas Cowboys,10,SOLD,johng99409
+Cincinnati Bengals,10,SOLD,johng99409
+Baltimore Ravens,10,SOLD,deviant_me
+Indianapolis Colts,10,SOLD,100footbacards
+Philadelphia Eagles,10,SOLD,dw2835
+Atlanta Falcons,10,SOLD,dw2835
+"Houston Texans, Miami Dolphins, New York Jets",15,SOLD,rcbiel80

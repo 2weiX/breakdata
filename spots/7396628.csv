@@ -1,34 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+#1,61,SOLD,sharonhead
+#2,96,SOLD,looseaction
+Washington Commanders,102,SOLD,looseaction
+Detroit Lions,101,SOLD,sharonhead
+Dallas Cowboys,110,SOLD,briandua58429
+New York Giants,115,SOLD,joshuabos46831
+#7,115,SOLD,joshuabos46831
+Buffalo Bills,120,SOLD,joshuabos46831
+Philadelphia Eagles,120,SOLD,joshuabos46831
+#10,120,SOLD,joshuabos46831
+Miscellaneous,110,SOLD,sharonhead
+Los Angeles Chargers,115,SOLD,joshuabos46831
+Arizona Cardinals,115,SOLD,angelus_satani
+Denver Broncos,112,SOLD,angelus_satani
+#15,105,SOLD,briandua58429
+#16,115,SOLD,briandua58429
+Pittsburgh Steelers,115,SOLD,tracy2020
+Las Vegas Raiders,105,SOLD,briandua58429
+New Orleans Saints,105,SOLD,joshuabos46831
+New England Patriots,115,SOLD,briandua58429
+Cleveland Browns,102,SOLD,kevinlopez7718
+#22,110,SOLD,tracy2020
+Cincinnati Bengals,120,SOLD,tracy2020
+Houston Texans,118,SOLD,tracy2020
+Baltimore Ravens,115,SOLD,tracy2020
+Kansas City Chiefs,110,SOLD,ifyouskunkmeurg4y
+Green Bay Packers,119,SOLD,ifyouskunkmeurg4y
+Chicago Bears,124,SOLD,nic87
+Minnesota Vikings,109,SOLD,ifyouskunkmeurg4y
+#30,94,SOLD,ifyouskunkmeurg4y
+San Francisco 49ers,88,SOLD,t50970
+Carolina Panthers,65,SOLD,jason97732
+Tampa Bay Buccaneers,63,SOLD,jason97732
+#34,65,SOLD,joshuabos46831
+Los Angeles Rams,73,SOLD,joshuabos46831
+Jacksonville Jaguars,34,SOLD,silverspo73333
+Miami Dolphins,32,SOLD,tracy2020
+New York Jets,21,SOLD,tracy2020
+Seattle Seahawks,41,SOLD,jason97732
+Tennessee Titans,27,SOLD,tracy2020
+Atlanta Falcons,50,SOLD,jason97732
+Indianapolis Colts,38,SOLD,t50970
