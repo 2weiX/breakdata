@@ -6,8 +6,6 @@ spot,price,state,buyer
 #5,9,OPEN,
 #6,9,OPEN,
 #7,9,OPEN,
-#8,9,OPEN,
-#9,9,OPEN,
 #10,9,OPEN,
 #11,9,OPEN,
 Denver Broncos,9,SOLD,mightytim84
@@ -15,7 +13,6 @@ Los Angeles Rams,9,SOLD,anfraheha
 #14,9,OPEN,
 Los Angeles Chargers,9,SOLD,ato38
 #16,9,OPEN,
-#17,9,OPEN,
 #18,9,OPEN,
 Chicago Bears,9,SOLD,anfraheha
 #20,9,OPEN,
@@ -31,3 +28,5 @@ Jacksonville Jaguars,9,SOLD,bighoffes80
 New England Patriots,9,SOLD,anfraheha
 #31,9,OPEN,
 #32,9,OPEN,
+San Francisco 49ers,9,SOLD,rayleigh_j_b
+Cleveland Browns,9,SOLD,rayleigh_j_b

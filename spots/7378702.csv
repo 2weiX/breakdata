@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Arizona Cardinals,110,OPEN,
+Arizona Cardinals,99,SOLD,mattf450
 Atlanta Falcons,35,OPEN,
 Baltimore Ravens,50,OPEN,
 Buffalo Bills,110,OPEN,
@@ -20,7 +20,7 @@ Los Angeles Chargers,35,OPEN,
 Los Angeles Rams,110,OPEN,
 Miami Dolphins,30,OPEN,
 Minnesota Vikings,35,OPEN,
-New England Patriots,150,OPEN,
+New England Patriots,127.5,SOLD,peterjam00404
 New Orleans Saints,60,OPEN,
 New York Giants,75,OPEN,
 New York Jets,70,OPEN,

@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,21,SOLD,hookem1995
-Atlanta Falcons,15,OPEN,
+Atlanta Falcons,10,SOLD,hookem1995
 Baltimore Ravens,14,SOLD,bmorebreaks21
 Buffalo Bills,21.6,SOLD,mickeypr16
 Carolina Panthers,19,OPEN,
@@ -18,7 +18,7 @@ Las Vegas Raiders NO PIT COMBO,85,SOLD,johnnyarr
 Los Angeles Chargers,15.2,SOLD,mickeypr16
 Los Angeles Rams,35,OPEN,
 Miami Dolphins,19,OPEN,
-Minnesota Vikings,21,OPEN,
+Minnesota Vikings,15,SOLD,harvardgrad
 New England Patriots,27,OPEN,
 New York Giants,21.6,SOLD,hookem1995
 Philadelphia Eagles,16.8,SOLD,hookem1995
