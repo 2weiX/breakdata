@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Tennessee Volunteers,10,SOLD,pick75
+Carolina Panthers,10,SOLD,pick75
 Indiana Hoosiers,10,SOLD,gmoney2244
 Group of 5 & Independents,15,SOLD,jbone1706
 Dallas Cowboys,17,SOLD,gufmichael
@@ -37,7 +37,7 @@ Buffalo Bills,11,SOLD,jack_bech
 San Francisco 49ers,13,SOLD,drewegg
 "Detroit Lions, Las Vegas Raiders",13,SOLD,isaacegg
 "Arizona Cardinals, Oklahoma State Cowboys",12,SOLD,mb1355
-Carolina Panthers,8,SOLD,irish_breaks
+Tennessee Volunteers,8,SOLD,irish_breaks
 Pittsburgh Steelers,8,SOLD,jack_bech
 Tennessee Titans,8,SOLD,irish_breaks
 Los Angeles Chargers,8,SOLD,jesus_christ_is_lord123
@@ -53,4 +53,7 @@ Mississippi State Bulldogs,11,SOLD,gmoney2244
 Philadelphia Eagles,10,SOLD,mb1355
 Houston Texans,10,SOLD,wagarbombs
 Kentucky Wildcats,15,SOLD,classiccitycards_9
-#55,1,OPEN,
+"New York Jets, Vanderbilt Commodores",14,SOLD,mb1355
+Georgia Bulldogs,14,SOLD,finnwak23313
+Seattle Seahawks,8,SOLD,drewegg
+"Cincinnati Bearcats, Miami Hurricanes, SMU Mustangs, Pac-12 (All Teams)",24,SOLD,mb1355

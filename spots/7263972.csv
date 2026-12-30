@@ -2,27 +2,25 @@ spot,price,state,buyer
 Arizona Cardinals,7,OPEN,
 Atlanta Falcons,2,OPEN,
 Baltimore Ravens,4,OPEN,
+Buffalo Bills,5,SOLD,marvderhalunke
+Carolina Panthers,2,SOLD,fkoglu
+Chicago Bears,4,SOLD,fkoglu
 Cleveland Browns,4,OPEN,
+Dallas Cowboys,4,SOLD,carbau79
 Denver Broncos,4,OPEN,
 Houston Texans,2,OPEN,
 Indianapolis Colts,2,OPEN,
 Jacksonville Jaguars,3,OPEN,
 Kansas City Chiefs,8,SOLD,pohli81
 Las Vegas Raiders,12,OPEN,
-Los Angeles Chargers,1.5,SOLD,tusmarkus
 Minnesota Vikings,3,OPEN,
 New England Patriots,7,OPEN,
-New Orleans Saints,2.2,SOLD,tusmarkus
 New York Giants,5,OPEN,
 New York Jets,3,OPEN,
 Philadelphia Eagles,3,OPEN,
 Pittsburgh Steelers,3,SOLD,bokeeh
 San Francisco 49ers,12,OPEN,
-Washington Commanders,3,OPEN,
-Carolina Panthers,2,SOLD,fkoglu
-Chicago Bears,4,SOLD,fkoglu
-Tennessee Titans,3,SOLD,fkoglu
-Buffalo Bills,5,SOLD,marvderhalunke
-"GB, CIN, DET, SEA, LAR, MIA",21,SOLD,mellow94
-Dallas Cowboys,4,SOLD,carbau79
 Tampa Bay Buccaneers,3,SOLD,carbau79
+Tennessee Titans,3,SOLD,fkoglu
+Washington Commanders,3,OPEN,
+"GB, CIN, DET, SEA, LAR, MIA",21,SOLD,mellow94

@@ -1,34 +1,42 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Minnesota Vikings,54,SOLD,patoc15119
+New England Patriots,68,SOLD,patoc15119
+Los Angeles Rams,74,SOLD,baddestkneesbears
+Cincinnati Bengals,53,SOLD,pokeybreaks
+Houston Texans,56,SOLD,pokeybreaks
+Chicago Bears,68,SOLD,patoc15119
+Philadelphia Eagles,43,SOLD,pokeybreaks
+Cleveland Browns,65,SOLD,pokeybreaks
+New York Giants,65,SOLD,pokeybreaks
+Denver Broncos,55,SOLD,pokeybreaks
+Kansas City Chiefs,68,SOLD,patoc15119
+MISC,64,SOLD,pokeybreaks
+#13,59,SOLD,pokeybreaks
+Green Bay Packers,50,SOLD,luiscadena_23
+#15,53.2,SOLD,_slick
+Baltimore Ravens,56,SOLD,_slick
+#17,61,SOLD,pokeybreaks
+Dallas Cowboys,56,SOLD,legendarycollect
+San Francisco 49ers,59,SOLD,kzkardz9
+#20,53,SOLD,pokeybreaks
+#21,47,SOLD,kzkardz9
+Buffalo Bills,50,SOLD,kzkardz9
+#23,41,SOLD,pokeybreaks
+Detroit Lions,46,SOLD,pokeybreaks
+#25,23,SOLD,patoc15119
+Tennessee Titans,44,SOLD,pokeybreaks
+Las Vegas Raiders,61,SOLD,dannykarlof
+Tampa Bay Buccaneers,74,SOLD,patoc15119
+#29,51,SOLD,patoc15119
+#30,40,SOLD,dannykarlof
+#31,41,SOLD,patoc15119
+Indianapolis Colts,44,SOLD,cmpp
+Washington Commanders,24,SOLD,cmpp
+Pittsburgh Steelers,43,SOLD,cmpp
+"Arizona Cardinals, Seattle Seahawks",37,SOLD,cmpp
+Carolina Panthers,15,SOLD,logjeep
+Miami Dolphins,8,SOLD,cmpp
+Jacksonville Jaguars,8,SOLD,legendarycollect
+"New Orleans Saints, New York Jets",10,SOLD,logjeep
+Atlanta Falcons,24,SOLD,patoc15119
+Los Angeles Chargers,200,SOLD,dannykarlof

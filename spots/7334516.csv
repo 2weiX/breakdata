@@ -2,6 +2,7 @@ spot,price,state,buyer
 #1,8,OPEN,
 #2,8,OPEN,
 #3,8,OPEN,
+Washington Commanders,8,SOLD,tpsbmp93821
 #5,8,OPEN,
 #6,8,OPEN,
 #7,8,OPEN,
@@ -20,7 +21,7 @@ Las Vegas Raiders,8,SOLD,sideline_stash
 #20,8,OPEN,
 #21,8,OPEN,
 Detroit Lions,8,SOLD,ecki91
-#23,8,OPEN,
+Los Angeles Chargers,8,SOLD,jaekelinho
 Tennessee Titans,8,SOLD,jan2407
 Los Angeles Rams,8,SOLD,brayce90
 Minnesota Vikings,8,SOLD,miguellissabon
@@ -30,4 +31,3 @@ Minnesota Vikings,8,SOLD,miguellissabon
 #30,8,OPEN,
 #31,8,OPEN,
 #32,8,OPEN,
-Washington Commanders,8,SOLD,tpsbmp93821

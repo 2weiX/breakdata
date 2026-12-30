@@ -1,10 +1,9 @@
 spot,price,state,buyer
 Houston Texans,80,SOLD,frankcapoi3
 New York Jets,125,SOLD,herewegoj
-Atlanta Falcons,90,OPEN,
-Los Angeles Chargers,350,OPEN,
+Los Angeles Chargers,250,OPEN,
 Los Angeles Rams,200,OPEN,
-Miami Dolphins,235,OPEN,
+Miami Dolphins,175,OPEN,
 New Orleans Saints,150,OPEN,
-Pittsburgh Steelers,275,OPEN,
-Washington Commanders,250,OPEN,
+Pittsburgh Steelers,200,OPEN,
+Washington Commanders,200,OPEN,

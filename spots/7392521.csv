@@ -1,30 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,9.6,SOLD,freshy2k
+#1,12,SOLD,freshy2k
 Atlanta Falcons,6,OPEN,
-Buffalo Bills,11.2,SOLD,db3737
+#3,14,SOLD,db3737
 Carolina Panthers,5,OPEN,
-Chicago Bears,9.35,SOLD,junniasr
+#5,11,SOLD,junniasr
 Cincinnati Bengals,13,OPEN,
 Dallas Cowboys,9,OPEN,
 Denver Broncos,11,OPEN,
+#9,11,SOLD,freshy2k
 Green Bay Packers,9,OPEN,
 Houston Texans,7,OPEN,
-Indianapolis Colts,2.1,SOLD,freshy2k
+#12,3,SOLD,freshy2k
 Jacksonville Jaguars,6,OPEN,
 Kansas City Chiefs,16,OPEN,
-Las Vegas Raiders,24.8,SOLD,freshy2k
+#15,31,SOLD,freshy2k
 Los Angeles Chargers,8,OPEN,
-Los Angeles Rams,7,SOLD,romanscards15
 Minnesota Vikings,8,OPEN,
 New England Patriots,12,OPEN,
 New Orleans Saints,8,OPEN,
-New York Giants,9,SOLD,db3737
-New York Jets,1,SOLD,freshy2k
+#21,11,SOLD,db3737
 Philadelphia Eagles,8,OPEN,
-San Francisco 49ers,16.8,SOLD,freshy2k
+#24,21,SOLD,freshy2k
 Seattle Seahawks,13,OPEN,
-Tennessee Titans,10,SOLD,freshy2k
-Detroit Lions,7.7,SOLD,freshy2k
-Washington Commanders,5.6,SOLD,freshy2k
-"Tampa Bay Buccaneers, Miami Dolphins ",12,SOLD,blueprintvintage
-"Pittsburgh Steelers, Baltimore Ravens, Cleveland Browns",15,SOLD,_beer_budget_
+#26,13,SOLD,freshy2k
+#27,8,SOLD,freshy2k
+"Tampa Bay Buccaneers, Miami Dolphins ",12,OPEN,
+"Pittsburgh Steelers, Baltimore Ravens, Cleveland Browns",15,OPEN,
+Arizona Cardinals,12,OPEN,
+Detroit Lions,11,OPEN,
+New York Jets,4,OPEN,
+Los Angeles Rams,7,OPEN,
+Las Vegas Raiders,31,OPEN,
+New York Giants,11,OPEN,
+Buffalo Bills,14,OPEN,
+San Francisco 49ers,21,OPEN,
+Indianapolis Colts,3,OPEN,
+Washington Commanders,8,OPEN,
+Chicago Bears,11,OPEN,
+Tennessee Titans,13,OPEN,

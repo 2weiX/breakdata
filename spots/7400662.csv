@@ -1,24 +1,10 @@
 spot,price,state,buyer
-Arizona Cardinals,80,OPEN,
-Cleveland Browns,50,OPEN,
-Denver Broncos,50,OPEN,
-Detroit Lions,60,OPEN,
-Green Bay Packers,55,OPEN,
-Houston Texans,40,OPEN,
-Indianapolis Colts,35,OPEN,
-Kansas City Chiefs,70,OPEN,
-Las Vegas Raiders,90,OPEN,
-Los Angeles Chargers,40,OPEN,
-Miami Dolphins,35,OPEN,
-Minnesota Vikings,55,OPEN,
-New England Patriots,85,OPEN,
-New Orleans Saints,45,OPEN,
-New York Giants,60,OPEN,
-New York Jets,40,OPEN,
-Philadelphia Eagles,45,OPEN,
-Pittsburgh Steelers,50,OPEN,
+Green Bay Packers,40,SOLD,jasonkin50019
+Indianapolis Colts,25,SOLD,jasonkin50019
+Kansas City Chiefs,78,SOLD,jasonkin50019
+Miami Dolphins,25,SOLD,jasonkin50019
+"New England Patriots, RAIDERS",150,SOLD,mikecurran1980
+New York Giants,45,SOLD,medough
+Philadelphia Eagles,35,SOLD,jasonkin50019
 San Francisco 49ers,70,SOLD,minicollector
-Seattle Seahawks,80,OPEN,
-Tampa Bay Buccaneers,75,OPEN,
-Tennessee Titans,65,OPEN,
-Washington Commanders,50,OPEN,
+Tampa Bay Buccaneers,75,SOLD,jasonkin50019

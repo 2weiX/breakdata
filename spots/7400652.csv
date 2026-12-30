@@ -1,7 +1,7 @@
 spot,price,state,buyer
 LSU Tigers,75,SOLD,hp66503
 Denver Broncos,81,SOLD,scott8gk
-Jacksonville Jaguars,77,SOLD,hp66503
+#3,77,SOLD,hp66503
 #4,75,SOLD,efgreene22
 Indiana Hoosiers,84,SOLD,efgreene22
 Detroit Lions,85,SOLD,jwill104
@@ -10,3 +10,66 @@ Detroit Lions,85,SOLD,jwill104
 Dallas Cowboys,140,SOLD,jwill104
 #10,119,SOLD,jwill104
 Penn State,125,SOLD,jwill104
+Notre Dame Fighting Irish,106,SOLD,jwill104
+All Unlisted NIL Teams,89,SOLD,jwill104
+USC Trojans,92,SOLD,scott8gk
+#15,99,SOLD,jwill104
+Georgia Bulldogs,102,SOLD,airtom69
+Miami Dolphins,100,SOLD,coconutzy
+Florida Gators,97,SOLD,airtom69
+San Francisco 49ers,96,SOLD,rob6587
+Clemson Tigers,101,SOLD,jerrybol
+Oregon Ducks,101,SOLD,tcf2021
+Miami Hurricanes,105,SOLD,hp66503
+Michigan Wolverines,105,SOLD,brandonbor13631
+#24,105,SOLD,brandonbor13631
+#25,105,SOLD,brandonbor13631
+Cincinnati Bengals,110,SOLD,therealhouseofcardssc
+Texas Longhorns,125,SOLD,brandonbor13631
+Arizona Cardinals,120,SOLD,coconutzy
+#29,120,SOLD,ryanrus58693
+Ole Miss Rebels,125,SOLD,ryanrus58693
+#31,119,SOLD,brandonbor13631
+Cleveland Browns + Ohio State Buckeyes,115,SOLD,brandonbor13631
+Kentucky Wildcats,92,SOLD,lawnboy_85
+Kansas City Chiefs,91,SOLD,ccscribblez
+Atlanta Falcons,95,SOLD,tcf2021
+Oklahoma State Cowboys,110,SOLD,tcf2021
+#37,91,SOLD,ryanrus58693
+#38,96,SOLD,greggross0324
+South Carolina Gamecocks,99,SOLD,greggross0324
+Missouri Tigers,94,SOLD,greggross0324
+Oklahoma Sooners,88,SOLD,dch82082
+Tampa Bay Buccaneers,88,SOLD,ccscribblez
+Chicago Bears,86,SOLD,hp66503
+#44,80,SOLD,ccscribblez
+Florida State Seminoles,75,SOLD,jwball
+#46,81,SOLD,ccscribblez
+Tennessee Titans,78,SOLD,hp66503
+BYU Cougars,78,SOLD,jwill104
+Las Vegas Raiders,79,SOLD,ryanrus58693
+New York Jets,37,SOLD,dch82082
+Los Angeles Chargers,53,SOLD,tcf2021
+Jacksonville Jaguars,90,SOLD,ryanrus58693
+Indianapolis Colts,83,SOLD,ryanrus58693
+Buffalo Bills,72,SOLD,dch82082
+Green Bay Packers,84,SOLD,ryanrus58693
+Baltimore Ravens,68,SOLD,dch82082
+Carolina Panthers,56,SOLD,jwball
+New York Giants,65,SOLD,dch82082
+TCU Horned Frogs,65,SOLD,mdslawn85
+Illinois,63,SOLD,therealhouseofcardssc
+Alabama Crimson Tide,66,SOLD,therealhouseofcardssc
+Pittsburgh Steelers,89,SOLD,therealhouseofcardssc
+Philadelphia Eagles,81,SOLD,therealhouseofcardssc
+Minnesota Vikings,68,SOLD,dvlara
+New Orleans Saints,81,SOLD,mdslawn85
+California Golden Bears,58,SOLD,ryanrus58693
+Houston Texans,61,SOLD,pristinepaks
+SMU Mustangs,54,SOLD,pconzz
+Stanford,50,SOLD,mattyhon
+Texas Tech Red Raiders,44,SOLD,sunriseskip
+Washington Commanders,49,SOLD,ryanrus58693
+Los Angeles Rams,47,SOLD,ryanrus58693
+New England Patriots,53,SOLD,mdslawn85
+Seattle Seahawks,42,SOLD,mdslawn85
