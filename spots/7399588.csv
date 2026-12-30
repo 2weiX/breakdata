@@ -1,33 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,13,SOLD,gmoneytx
+Dallas Cowboys,17,SOLD,ottocj
+Tennessee Titans,15,SOLD,ottocj
+Baltimore Ravens,16,SOLD,ottocj
+Detroit Lions,17,SOLD,ottocj
+New Orleans Saints,16,SOLD,ryanfra49600
+New York Jets,19,SOLD,gmoneytx
+Chicago Bears,19,SOLD,ottocj
+Cleveland Browns,20,SOLD,gmoneytx
+#10,22,SOLD,michael_hynson
+Denver Broncos,19,SOLD,gmoneytx
+New York Giants,19,SOLD,mjb_222
+San Francisco 49ers,17,SOLD,gmoneytx
+Miami Dolphins,18,SOLD,gmoneytx
+Buffalo Bills,15,SOLD,kevinstef22
+Atlanta Falcons,12,SOLD,uperdecpoooches
+Jacksonville Jaguars,15,SOLD,gmoneytx
+New England Patriots,11,SOLD,gmoneytx
+Carolina Panthers,15,SOLD,uperdecpoooches
+Los Angeles Rams,17,SOLD,tlieb13
+Kansas City Chiefs,20,SOLD,tlieb13
+Philadelphia Eagles,17,SOLD,tlieb13
+Pittsburgh Steelers,11,SOLD,uperdecpoooches
+Cincinnati Bengals,15,SOLD,tlieb13
+Las Vegas Raiders,18,SOLD,jm__cards
+"Green Bay Packers, Houston Texans, Indianapolis Colts, Los Angeles Chargers, Minnesota Vikings, Seattle Seahawks, Tampa Bay Buccaneers, Washington Commanders",5,SOLD,uperdecpoooches
+nil,4,SOLD,uperdecpoooches

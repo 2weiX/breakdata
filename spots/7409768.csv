@@ -1,7 +1,6 @@
 spot,price,state,buyer
 1,47,SOLD,nickgallengallery
 2,64,SOLD,nickgallengallery
-New York Jets,26,SOLD,allen2626
 Dallas Cowboys,55,SOLD,ruenolan
 New York Giants,59,SOLD,nickgallengallery
 Kansas City Chiefs,82,SOLD,divebarcards
@@ -11,8 +10,40 @@ Cleveland Browns,73,SOLD,golfofmerica
 10,71,SOLD,christian86
 Buffalo Bills,84,SOLD,christian86
 Miscellaneous,78,SOLD,golfofmerica
-Philadelphia Eagles,63,SOLD,christian86
 #14,86,SOLD,golfofmerica
 15,77,SOLD,christian86
 New England Patriots,87,SOLD,christian86
-#17,1,OPEN,
+3,26,SOLD,allen2626
+13,63,SOLD,christian86
+17,83,SOLD,christian86
+Los Angeles Chargers,79,SOLD,christian86
+Pittsburgh Steelers,73,SOLD,christian86
+20,71,SOLD,christian86
+21,86,SOLD,nickgallengallery
+Denver Broncos,80,SOLD,christian86
+Minnesota Vikings,101,SOLD,thecardsky
+24,42,SOLD,christian86
+25,82,SOLD,christian86
+Tampa Bay Buccaneers,71,SOLD,nickgallengallery
+Philadelphia Eagles,72,SOLD,allen2626
+Houston Texans,66,SOLD,culturaunited
+San Francisco 49ers,65,SOLD,christian86
+Baltimore Ravens,60,SOLD,divebarcards
+Indianapolis Colts,76,SOLD,guyrobbbie
+32,43,SOLD,tx_plumber
+Atlanta Falcons,54,SOLD,tx_plumber
+34,68,SOLD,tx_plumber
+Miami Dolphins,58,SOLD,bannedforwinninggivies
+36,55,SOLD,dukiepie
+Chicago Bears,50,SOLD,dukiepie
+Washington Commanders,32,SOLD,divebarcards
+Green Bay Packers,26,SOLD,divebarcards
+Detroit Lions,67,SOLD,tx_plumber
+Cincinnati Bengals,81,SOLD,nickgallengallery
+Las Vegas Raiders,17,SOLD,yomammaripz
+Jacksonville Jaguars,23,SOLD,bmorris2124
+Seattle Seahawks,29,SOLD,reggaejoe
+Tennessee Titans,9,SOLD,guyrobbbie
+Carolina Panthers,12,SOLD,bmorris2124
+Arizona Cardinals,15,SOLD,bmorris2124
+"New Orleans Saints, New York Jets",35,SOLD,adkins75

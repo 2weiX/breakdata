@@ -1,13 +1,13 @@
 spot,price,state,buyer
 Alabama,14,SOLD,brianlin51276
-Florida,16,OPEN,
-Georgia,16,OPEN,
-Texas,16,OPEN,
-Ohio,16,OPEN,
 California,16,OPEN,
 Louisiana/Mississippi,14,SOLD,brianlin51276
 Carolina's,11.2,SOLD,brianlin51276
-Great Lakes,16,OPEN,
-Mid-South,16,OPEN,
-Northeast/Mid-Atlantic,16,OPEN,
 West/Plains,14,SOLD,brianlin51276
+Florida,12,OPEN,
+Georgia,12,OPEN,
+Texas,8.4,SOLD,brianlin51276
+Ohio,12,OPEN,
+Great Lakes,12,OPEN,
+Mid-South,12,OPEN,
+Northeast/Mid-Atlantic,14,OPEN,

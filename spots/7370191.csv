@@ -28,7 +28,6 @@ spot,price,state,buyer
 #27,17,OPEN,
 #28,17,OPEN,
 #29,17,OPEN,
-#30,17,OPEN,
 #31,17,OPEN,
 #32,17,OPEN,
 #33,17,OPEN,
@@ -37,3 +36,4 @@ spot,price,state,buyer
 #36,17,OPEN,
 #37,17,OPEN,
 #38,17,OPEN,
+#30,17,SOLD,deusmaximus
