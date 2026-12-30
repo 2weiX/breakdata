@@ -1,33 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,40,OPEN,
+Arizona Cardinals,35,OPEN,
 Atlanta Falcons,25,OPEN,
 Baltimore Ravens,30,OPEN,
-Buffalo Bills,40,OPEN,
+Buffalo Bills,32,SOLD,mickeypr16
 Carolina Panthers,25,OPEN,
-Chicago Bears,45,OPEN,
-Cincinnati Bengals,35,OPEN,
-Cleveland Browns,30,OPEN,
+Chicago Bears,38.25,SOLD,blackbear23
+Cincinnati Bengals,25,SOLD,russellbul
 Dallas Cowboys,30,OPEN,
 Denver Broncos,30,OPEN,
-Detroit Lions,30,OPEN,
-Green Bay Packers,30,OPEN,
+Detroit Lions,30,SOLD,style_violent13
+Green Bay Packers,30,SOLD,big_zs_cards
 Houston Texans,20,OPEN,
 Indianapolis Colts,20,OPEN,
 Jacksonville Jaguars,25,OPEN,
-Kansas City Chiefs,50,OPEN,
-Las Vegas Raiders,80,OPEN,
+Las Vegas Raiders,80,SOLD,style_violent13
 Los Angeles Chargers,20,OPEN,
-Los Angeles Rams,35,OPEN,
-Miami Dolphins,25,OPEN,
-Minnesota Vikings,30,OPEN,
-New England Patriots,40,OPEN,
-New Orleans Saints,30,OPEN,
-New York Giants,40,OPEN,
-New York Jets,35,OPEN,
-Philadelphia Eagles,30,OPEN,
-Pittsburgh Steelers,30,OPEN,
-San Francisco 49ers,35,OPEN,
-Seattle Seahawks,30,OPEN,
-Tampa Bay Buccaneers,35,OPEN,
-Tennessee Titans,40,OPEN,
-Washington Commanders,30,OPEN,
+Los Angeles Rams,28,SOLD,coastalcardworks
+Minnesota Vikings,25,OPEN,
+New England Patriots,31,SOLD,hashytag
+New Orleans Saints,25,OPEN,
+New York Jets,30,OPEN,
+Pittsburgh Steelers,25,OPEN,
+Seattle Seahawks,25,OPEN,
+Tampa Bay Buccaneers,31,SOLD,hashytag
+Kansas City Chiefs/BROWNS/COMMANDERS,95,SOLD,hashytag
+San Francisco 49ers/EAGLES/DOLPHINS,65,SOLD,baboons24

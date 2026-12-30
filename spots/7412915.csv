@@ -1,34 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Baltimore Ravens,105,SOLD,lickhitty
+Buffalo Bills,110,SOLD,mjskradski
+Chicago Bears,83,SOLD,ericdela94
+Dallas Cowboys,111,SOLD,ericdela94
+Green Bay Packers,90,SOLD,scottrob99
+Houston Texans,110,SOLD,ifyouskunkmeurg4y
+Indianapolis Colts,96,SOLD,jojoseef07
+Kansas City Chiefs,98,SOLD,jojoseef07
+Los Angeles Chargers,98,SOLD,mjskradski
+Los Angeles Rams,105,SOLD,dudegolferjosh4
+Minnesota Vikings,98,SOLD,ifyouskunkmeurg4y
+New England Patriots,110,SOLD,hucklebeee
+New York Giants,120,SOLD,hucklebeee
+Pittsburgh Steelers,105,SOLD,dudegolferjosh4
+San Francisco 49ers,125,SOLD,ericdela94
+Seattle Seahawks,105,SOLD,buddy_hobbs38
+Tampa Bay Buccaneers,87,SOLD,mytsharp21
+Tennessee Titans,98,SOLD,jojoseef07
+Washington Commanders,99,SOLD,buddy_hobbs38
+Miscellaneous,102,SOLD,dudegolferjosh4
+#2,84,SOLD,mjskradski
+#6,101,SOLD,dudegolferjosh4
+#7,110,SOLD,hucklebeee
+#13,106,SOLD,buddy_hobbs38
+#17,110,SOLD,dudegolferjosh4
+#26,1,OPEN,

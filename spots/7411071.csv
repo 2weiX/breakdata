@@ -1,34 +1,37 @@
 spot,price,state,buyer
-🧪 Arizona Cardinals 🔬,,OPEN,
-🧬 Atlanta Falcons ⚗️,,OPEN,
-⚡ Baltimore Ravens 🧫,,OPEN,
-🔮 Buffalo Bills ⚛️,,OPEN,
-🧲 Carolina Panthers 💥,,OPEN,
-🔬 Chicago Bears ☣️,,OPEN,
-☢️ Cincinnati Bengals 🧪,,OPEN,
-⚗️ Cleveland Browns 🧬,,OPEN,
-🧫 Dallas Cowboys 🔥,,OPEN,
-⚛️ Denver Broncos 🧲,,OPEN,
-💥 Detroit Lions 🔮,,OPEN,
-☣️ Green Bay Packers ⚡,,OPEN,
-🔥 Houston Texans ☢️,,OPEN,
-🧠 Indianapolis Colts 🦠,,OPEN,
-🦠 Jacksonville Jaguars 💉,,OPEN,
-💉 Kansas City Chiefs 🧬,,OPEN,
-🧪 Las Vegas Raiders ⚡,,OPEN,
-🔬 Los Angeles Chargers ⚛️,,OPEN,
-🧬 Los Angeles Rams 💥,,OPEN,
-⚗️ Miami Dolphins 🧲,,OPEN,
-🧫 Minnesota Vikings 🔮,,OPEN,
-⚛️ New England Patriots ☢️,,OPEN,
-🧲 New Orleans Saints ☣️,,OPEN,
-⚡ New York Giants 🧠,,OPEN,
-🔮 New York Jets 🦠,,OPEN,
-💥 Philadelphia Eagles 🧪,,OPEN,
-☢️ Pittsburgh Steelers 🔬,,OPEN,
-☣️ San Francisco 49ers ⚗️,,OPEN,
-🔥 Seattle Seahawks 🧫,,OPEN,
-🧠 Tampa Bay Buccaneers ⚡,,OPEN,
-🦠 Tennessee Titans ⚛️,,OPEN,
-💉 Washington Commanders 🔥,,OPEN,
-🧑‍🔬 MISC 🧪,,OPEN,
+🧪 Arizona Cardinals 🔬,25,SOLD,samsonthepilot
+⚡ Baltimore Ravens 🧫,26,SOLD,redheadrepairs
+🔮 Buffalo Bills ⚛️,32,SOLD,markbuyz
+🧲 Carolina Panthers 💥,34,SOLD,markbuyz
+🔬 Chicago Bears ☣️,35,SOLD,joshuabreaks
+☢️ Cincinnati Bengals 🧪,41,SOLD,italianmuski
+🧫 Dallas Cowboys 🔥,34,SOLD,redheadrepairs
+⚛️ Denver Broncos 🧲,21,SOLD,__punk_in_drublic__
+🔥 Houston Texans ☢️,27,SOLD,joshuabreaks
+🦠 Jacksonville Jaguars 💉,26,SOLD,__punk_in_drublic__
+💉 Kansas City Chiefs 🧬,32,SOLD,jaydenvig71363
+🧪 Las Vegas Raiders ⚡,36,SOLD,joshuabreaks
+🧬 Los Angeles Rams 💥,36,SOLD,redheadrepairs
+🧫 Minnesota Vikings 🔮,42,SOLD,bionicsquirel
+⚛️ New England Patriots ☢️,44,SOLD,rennergade2012
+🧲 New Orleans Saints ☣️,44,SOLD,bionicsquirel
+⚡ New York Giants 🧠,30,SOLD,jaydenvig71363
+💥 Philadelphia Eagles 🧪,37,SOLD,markbuyz
+☢️ Pittsburgh Steelers 🔬,43,SOLD,bustdownc
+☣️ San Francisco 49ers ⚗️,34,SOLD,joshuabreaks
+🧠 Tampa Bay Buccaneers ⚡,50,SOLD,bionicsquirel
+💉 Washington Commanders 🔥,34,SOLD,redheadrepairs
+🧑‍🔬 MISC 🧪,37,SOLD,jaydenvig71363
+#1,27,SOLD,markbuyz
+#5,38,SOLD,markbuyz
+#6,36,SOLD,joshuabreaks
+#8,38,SOLD,joshuabreaks
+#19,46,SOLD,redheadrepairs
+#21,26,SOLD,joshuabreaks
+#24,25,SOLD,joshuabreaks
+#26,47,SOLD,bustdownc
+"⚗️ Cleveland Browns 🧬, ☣️ Green Bay Packers ⚡",22,SOLD,bionicsquirel
+"🧠 Indianapolis Colts 🦠, 🦠 Tennessee Titans ⚛️",15,SOLD,joshuabreaks
+"🧬 Atlanta Falcons ⚗️, 🔥 Seattle Seahawks 🧫",19,SOLD,jearnia
+"💥 Detroit Lions 🔮, 🔬 Los Angeles Chargers ⚛️",20,SOLD,tpert85
+"⚗️ Miami Dolphins 🧲, 🔮 New York Jets 🦠",16,SOLD,redheadrepairs

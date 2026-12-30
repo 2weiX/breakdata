@@ -1,13 +1,13 @@
 spot,price,state,buyer
-AFC North,,OPEN,
-AFC East,,OPEN,
-AFC West,,OPEN,
-AFC South,,OPEN,
-NFC North,,OPEN,
-NFC East,,OPEN,
-NFC West,,OPEN,
-NFC South,,OPEN,
-MISC,,OPEN,
-NIL,,OPEN,
-NBA,,OPEN,
-MLB,,OPEN,
+AFC North,10,SOLD,kleavi
+AFC East,11,SOLD,mariosantana10
+AFC West,14,SOLD,kleavi
+AFC South,12,SOLD,mariosantana10
+NFC North,12,SOLD,dougd123
+NFC East,10,SOLD,mariosantana10
+NFC West,11,SOLD,mariosantana10
+NFC South,14,SOLD,warrewj
+MISC,15,SOLD,moortk
+NIL,13,SOLD,mariosantana10
+NBA,9,SOLD,mariosantana10
+MLB,12,SOLD,jseagle1992

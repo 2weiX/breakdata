@@ -1,34 +1,37 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Baltimore Ravens,63,SOLD,siknick81620
+Buffalo Bills,91,SOLD,siknick81620
+Chicago Bears,151,SOLD,spyy134
+Cincinnati Bengals,151,SOLD,spyy134
+Cleveland Browns,108,SOLD,spyy134
+Dallas Cowboys,151,SOLD,siknick81620
+Denver Broncos,122,SOLD,siknick81620
+Detroit Lions,53,SOLD,siknick81620
+Jacksonville Jaguars,58,SOLD,siknick81620
+Kansas City Chiefs,60,SOLD,thunder_boomer
+Las Vegas Raiders,21,SOLD,bglenn1522
+Los Angeles Chargers,140,SOLD,spyy134
+Los Angeles Rams,136,SOLD,spyy134
+Miami Dolphins,66,SOLD,bglenn1522
+Minnesota Vikings,134,SOLD,siknick81620
+New England Patriots,98,SOLD,bglenn1522
+New York Giants,141,SOLD,siknick81620
+Philadelphia Eagles,98,SOLD,spyy134
+Pittsburgh Steelers,84,SOLD,siknick81620
+San Francisco 49ers,53,SOLD,peterupinyou85
+Seattle Seahawks,92,SOLD,scootdodoubleg
+Tampa Bay Buccaneers,100,SOLD,thunder_boomer
+MISC,130,SOLD,thunder_boomer
+T,165,SOLD,siknick81620
+T,156,SOLD,spyy134
+T,136,SOLD,spyy134
+T,109,SOLD,thunder_boomer
+T,92,SOLD,siknick81620
+T,88,SOLD,scootdodoubleg
+T,66,SOLD,siknick81620
+T,51,SOLD,peterupinyou85
+"Arizona Cardinals, Tennessee Titans",32,SOLD,buddha076
+"Carolina Panthers, Houston Texans",39,SOLD,buddha076
+"Green Bay Packers, New York Jets",46,SOLD,breakinbacon
+"Indianapolis Colts, Washington Commanders",32,SOLD,breakinbacon
+"Atlanta Falcons, New Orleans Saints",19,SOLD,breakinbacon

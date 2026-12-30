@@ -1,40 +1,52 @@
 spot,price,state,buyer
-#1,113,SOLD,sweensween6
 Minnesota Vikings,160,SOLD,sweensween6
-#3,175,SOLD,mooseluce
 Kansas City Chiefs,210,SOLD,everythinginsurance
-#5,115,SOLD,sweensween6
 Pittsburgh Steelers,15,SOLD,sweensween6
-#7,15,SOLD,sweensween6
 New England Patriots,215,SOLD,sweensween6
 Cleveland Browns,35,SOLD,cooperdejawn
 Dallas Cowboys,225,SOLD,sweensween6
-#11,30,SOLD,cooperdejawn
 Washington Commanders,245,SOLD,sweensween6
 Los Angeles Chargers,215,SOLD,everythinginsurance
 KABOOMS,225,SOLD,everythinginsurance
 Los Angeles Rams,165,SOLD,inexperiencedcollector
-#16,175,SOLD,everythinginsurance
 Detroit Lions,170,SOLD,everythinginsurance
-#18,180,SOLD,everythinginsurance
 KABOOM,86,SOLD,cooperdejawn
 Chicago Bears,158,SOLD,scootdodoubleg
 Green Bay Packers,176,SOLD,everythinginsurance
-#22,180,SOLD,everythinginsurance
-#23,180,SOLD,xmac15x
 Seattle Seahawks,190,SOLD,xmac15x
 KABOOM,180,SOLD,weijulia09976
-#26,188,SOLD,weijulia09976
 KABOOM,142,SOLD,cooperdejawn
 Jacksonville Jaguars,18,SOLD,gardaitron39
 Las Vegas Raiders,88,SOLD,inexperiencedcollector
-#30,83,SOLD,inexperiencedcollector
 Cincinnati Bengals,78,SOLD,mooseluce
 Carolina Panthers,74,SOLD,spyy134
 MISC,77,SOLD,spyy134
 Baltimore Ravens,73,SOLD,weijulia09976
-#35,66,SOLD,spyy134
-#36,69,SOLD,mooseluce
-New York Jets,70,SOLD,stephenbra41107
+New York Jets,11,SOLD,chingybruh
 Atlanta Falcons,69,SOLD,mooseluce
-#39,1,OPEN,
+T,113,SOLD,sweensween6
+T,175,SOLD,mooseluce
+T,115,SOLD,sweensween6
+T,15,SOLD,sweensween6
+T,30,SOLD,cooperdejawn
+T,175,SOLD,everythinginsurance
+T,180,SOLD,everythinginsurance
+T,180,SOLD,everythinginsurance
+T,180,SOLD,xmac15x
+T,188,SOLD,weijulia09976
+T,83,SOLD,inexperiencedcollector
+T,66,SOLD,spyy134
+T,69,SOLD,mooseluce
+T,70,SOLD,stephenbra41107
+New York Giants,69,SOLD,everythinginsurance
+Buffalo Bills,59,SOLD,spyy134
+Philadelphia Eagles,59,SOLD,stephenbra41107
+San Francisco 49ers,50,SOLD,scootdodoubleg
+Denver Broncos,16,SOLD,inexperiencedcollector
+Houston Texans,25,SOLD,cooperdejawn
+Tennessee Titans,20,SOLD,inexperiencedcollector
+Indianapolis Colts,24,SOLD,interestedparty
+Tampa Bay Buccaneers,18,SOLD,jasongoh
+Miami Dolphins,11,SOLD,gardaitron39
+Arizona Cardinals,15,SOLD,xmac15x
+New Orleans Saints,11,SOLD,mooseluce

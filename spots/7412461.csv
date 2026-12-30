@@ -1,33 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,6,SOLD,cardnurse78
+Atlanta Falcons,13,SOLD,reybru
+Baltimore Ravens,12,SOLD,shashabooiii
+Carolina Panthers,8,SOLD,reybru
+Chicago Bears,12,SOLD,shashabooiii
+Cleveland Browns,7,SOLD,reybru
+Dallas Cowboys,8,SOLD,jaydencanes24
+Denver Broncos,7,SOLD,shashabooiii
+Detroit Lions,9,SOLD,jaydencanes24
+Green Bay Packers,8,SOLD,kilachef
+Houston Texans,8,SOLD,jaydencanes24
+Jacksonville Jaguars,9,SOLD,coastalcardworks
+Kansas City Chiefs,11,SOLD,shashabooiii
+Los Angeles Chargers,7,SOLD,scottlaf58093
+Los Angeles Rams,9,SOLD,shashabooiii
+Miami Dolphins,5,SOLD,coastalcardworks
+Minnesota Vikings,4,SOLD,cardnurse78
+New England Patriots,6,SOLD,cardnurse78
+New Orleans Saints,7,SOLD,coastalcardworks
+New York Giants,9,SOLD,kilachef
+New York Jets,8,SOLD,kilachef
+Philadelphia Eagles,8,SOLD,scottlaf58093
+Pittsburgh Steelers,8,SOLD,reybru
+San Francisco 49ers,11,SOLD,shashabooiii
+Seattle Seahawks,6,SOLD,cardnurse78
+Tampa Bay Buccaneers,6,SOLD,cardnurse78
+Tennessee Titans,10,SOLD,shashabooiii
+Washington Commanders,6,SOLD,chrisung
+"Indianapolis Colts, Las Vegas Raiders",23,SOLD,kilachef
+"Buffalo Bills, Cincinnati Bengals",22,SOLD,scottlaf58093

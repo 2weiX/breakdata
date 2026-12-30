@@ -1,38 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
-DOWNTOWN,,OPEN,
+Atlanta Falcons,28,SOLD,siknick81620
+Baltimore Ravens,62,SOLD,jdoof27
+Buffalo Bills,59,SOLD,sweensween6
+Chicago Bears,156,SOLD,undisclosedinformation
+Cincinnati Bengals,83,SOLD,scootdodoubleg
+Cleveland Browns,163,SOLD,undisclosedinformation
+Dallas Cowboys,88,SOLD,spyy134
+Denver Broncos,72,SOLD,siknick81620
+Detroit Lions,45,SOLD,antalian77
+Green Bay Packers,54,SOLD,mytsharp21
+Houston Texans,12,SOLD,peterupinyou85
+Kansas City Chiefs,168,SOLD,undisclosedinformation
+Las Vegas Raiders,83,SOLD,scootdodoubleg
+Los Angeles Rams,145,SOLD,scootdodoubleg
+Miami Dolphins,13,SOLD,1of1sports
+Minnesota Vikings,61,SOLD,jdoof27
+New England Patriots,55,SOLD,mytsharp21
+New Orleans Saints,9,SOLD,slantbreaks
+New York Giants,165,SOLD,scootdodoubleg
+Philadelphia Eagles,61,SOLD,jdoof27
+Pittsburgh Steelers,66,SOLD,spyy134
+San Francisco 49ers,143,SOLD,undisclosedinformation
+Seattle Seahawks,21,SOLD,mytsharp21
+Tampa Bay Buccaneers,12,SOLD,bglenn1522
+Washington Commanders,11,SOLD,lantzuh
+MISC,59,SOLD,buzzy_sports
+DOWNTOWN,146,SOLD,undisclosedinformation
+DOWNTOWN,160,SOLD,undisclosedinformation
+DOWNTOWN,115,SOLD,cooperdejawn
+DOWNTOWN,72,SOLD,jdoof27
+T,151,SOLD,undisclosedinformation
+T,146,SOLD,spyy134
+T,153,SOLD,scootdodoubleg
+T,151,SOLD,scootdodoubleg
+T,155,SOLD,undisclosedinformation
+T,166,SOLD,undisclosedinformation
+T,105,SOLD,spyy134
+T,124,SOLD,spyy134
+T,72,SOLD,scootdodoubleg
+T,57,SOLD,sweensween6
+T,64,SOLD,jdoof27
+T,62,SOLD,jdoof27
+#34,60,SOLD,jdoof27
+T,54,SOLD,mytsharp21
+"Carolina Panthers, Los Angeles Chargers",53,SOLD,lantzuh
+"Arizona Cardinals, Tennessee Titans",21,SOLD,antalian77
+"Indianapolis Colts, Jacksonville Jaguars, New York Jets",49,SOLD,siknick81620
