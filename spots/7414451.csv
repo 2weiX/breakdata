@@ -1,0 +1,42 @@
+spot,price,state,buyer
+#1,88,SOLD,terminaltakes
+Dallas Cowboys,106,SOLD,terminaltakes
+Carolina Panthers,110,SOLD,charlie0826
+San Francisco 49ers,125,SOLD,charlie0826
+Seattle Seahawks,121,SOLD,terminaltakes
+Jacksonville Jaguars,114,SOLD,bfeld
+Minnesota Vikings,119,SOLD,drewgon14534
+New England Patriots,150,SOLD,drewgon14534
+Cincinnati Bengals,113,SOLD,botrosp1979
+#10,141,SOLD,botrosp1979
+Los Angeles Rams,120,SOLD,botrosp1979
+Cleveland Browns,110,SOLD,buzzy_sports
+New York Giants,116,SOLD,buzzy_sports
+Kansas City Chiefs,130,SOLD,drewgon14534
+#15,132,SOLD,buzzy_sports
+Buffalo Bills,139,SOLD,drewgon14534
+Philadelphia Eagles,126,SOLD,drewgon14534
+Atlanta Falcons,126,SOLD,drewgon14534
+#19,101,SOLD,fthatwheel
+Los Angeles Chargers,146,SOLD,fthatwheel
+Green Bay Packers,124,SOLD,justin_tyme_cardz
+Pittsburgh Steelers,116,SOLD,culturaunited
+#23,100,SOLD,flandizzle
+New Orleans Saints,131,SOLD,freddel05419
+Arizona Cardinals,115,SOLD,darrinkoep
+Indianapolis Colts,145,SOLD,drewgon14534
+#27,150,SOLD,culturaunited
+#28,146,SOLD,justin_tyme_cardz
+Las Vegas Raiders,100,SOLD,botrosp1979
+MISC,125,SOLD,drewgon14534
+"New York Jets, Tampa Bay Buccaneers",130,SOLD,bigfootcardcabin
+Detroit Lions,173,SOLD,bigfootcardcabin
+#33,145,SOLD,drewgon14534
+#34,125,SOLD,botrosp1979
+Chicago Bears,118,SOLD,flandizzle
+Denver Broncos,65,SOLD,bigfootcardcabin
+Houston Texans,67,SOLD,bigfootcardcabin
+Washington Commanders,59,SOLD,bigfootcardcabin
+Baltimore Ravens,55,SOLD,bigfootcardcabin
+#40,72,SOLD,drewgon14534
+"Miami Dolphins, Tennessee Titans",28,SOLD,bigfootcardcabin
