@@ -1,101 +1,39 @@
 spot,price,state,buyer
-Brock Purdy,,OPEN,
-Josh Allen,,OPEN,
-Joe Burrow,,OPEN,
-Jahmyr Gibbs,,OPEN,
-Jaxon Smith-Njigba,,OPEN,
-Caleb Williams,,OPEN,
-Fernando Mendoza (R),,OPEN,
-Carnell Tate (R),,OPEN,
-Patrick Mahomes II,,OPEN,
-Drake Maye,,OPEN,
-Jayden Daniels,,OPEN,
-Lamar Jackson,,OPEN,
-Justin Herbert,,OPEN,
-Jalen Hurts,,OPEN,
-CJ Stroud,,OPEN,
-Bo Nix,,OPEN,
-Dak Prescott,,OPEN,
-Jared Goff,,OPEN,
-Jordan Love,,OPEN,
-Trevor Lawrence,,OPEN,
-Jaxson Dart,,OPEN,
-Cam Ward,,OPEN,
-Tom Brady,,OPEN,
-Jeremiyah Love (R),,OPEN,
-Ty Simpson (R),,OPEN,
-KC Concepcion (R),,OPEN,
-Cade Klubnik (R),,OPEN,
-Jonah Coleman (R),,OPEN,
-Carson Beck (R),,OPEN,
-Drew Allar (R),,OPEN,
-Jordyn Tyson (R),,OPEN,
-Makai Lemon (R),,OPEN,
-David Bailey (R),,OPEN,
-Sonny Styles (R),,OPEN,
-Caleb Downs (R),,OPEN,
-Ja'Marr Chase,,OPEN,
-Puka Nacua,,OPEN,
-Ashton Jeanty,,OPEN,
-Brock Bowers,,OPEN,
-Joe Montana,,OPEN,
-A.J. Brown / A.J. Haulcy (R) / A.J. Terrell Jr. / Aaron Jones Sr. / Aaron Rodgers,,OPEN,
-Abdul Carter / Adam Randall (R) / Aidan Hutchinson / Akheem Mesidor (R) / Alec Pierce,,OPEN,
-Alvin Kamara / Amon-Ra St. Brown / Andre Reed / Andrei Iosivas / Anthony Hill Jr. (R),,OPEN,
-Antonio Gates / Antonio Williams (R) / Arvell Reese (R) / Athan Kaliakmanis (R) / Avieon Terrell (R),,OPEN,
-Baker Mayfield / Barry Sanders / Behren Morton (R) / Bhayshul Tuten / Bijan Robinson,,OPEN,
-Blake Corum / Boomer Esiason / Braelon Allen / Brandon Aubrey / Brandon Cisse (R),,OPEN,
-Breece Hall / Brenen Thompson (R) / Brett Favre / Brian Bosworth / Brian Dawkins / Brian Robinson Jr.,,OPEN,
-Brian Thomas Jr. / Bryce Lance (R) / Bryce Young / Bucky Irving / Bud Clark (R),,OPEN,
-Byron Murphy / Caleb Banks (R) / Caleb Douglas (R) / Caleb Lomu (R) / Calvin Ridley,,OPEN,
-Cam Little / Cam Skattebo / Carson Schwesinger / Casey Kreiter / Cashius Howell (R),,OPEN,
-CeeDee Lamb / Chad Johnson / Chase Brown / Chimere Dike / Chris Bell (R),,OPEN,
-Chris Brazzell II (R) / Chris Johnson (R) / Chris Jones / Chris Olave / Christen Miller (R),,OPEN,
-Christian Gonzalez / Christian McCaffrey / Christian Watson / Chuba Hubbard / CJ Allen (R),,OPEN,
-CJ Daniels (R) / Colbie Young (R) / Cole Kmet / Cole Payton (R) / Colston Loveland / Colton Hood (R),,OPEN,
-Cooper DeJean / Courtland Sutton / Cyrus Allen (R) / D'Andre Swift / D'Angelo Ponds (R),,OPEN,
-Dalton Kincaid / Dani Dennis-Sutton (R) / Daniel Jones / Danny White / Darnell Washington,,OPEN,
-Davante Adams / David Montgomery / Davison Igbinosun (R) / Dawson Knox / De'Von Achane,,OPEN,
-De'Zhaun Stribling (R) / Deebo Samuel Sr. / Deion Burks (R) / Demond Claiborne (R) / Denzel Boston (R),,OPEN,
-Derek Stingley Jr. / Derrick Henry / Derrick Moore (R) / Deshaun Watson / DeVonta Smith,,OPEN,
-Dexter Lawrence / Dez Bryant / Dillon Thieneman (R) / DJ Moore / DK Metcalf / Dont'e Thornton Jr.,,OPEN,
-Drake London / Eli Heidenreich (R) / Eli Manning / Eli Raridon (R) / Eli Stowers (R),,OPEN,
-Elijah Sarratt (R) / Emeka Egbuka / Emmanuel McNeil-Warren (R) / Emmett Johnson (R) / Evan McPherson,,OPEN,
-Francis Mauigoa (R) / Fred Warner / Garrett Nussmeier (R) / Garrett Wilson / Geno Smith,,OPEN,
-George Karlaftis / George Kittle / George Pickens / Germie Bernard (R) / Harold Fannin Jr.,,OPEN,
-Harold Perkins Jr. (R) / Isaac TeSlaa / Isaiah Bond / Isaiah Likely / J.J. McCarthy,,OPEN,
-Ja'Kobi Lane (R) / Ja'Tavion Sanders / Jack Bech / Jack Ham / Jacob Rodriguez (R),,OPEN,
-Jacoby Brissett / Jacory Croskey-Merritt / Jadarian Price (R) / Jake Ferguson / Jakobi Meyers / Jalen Carter,,OPEN,
-Jalen Coker / Jalen McMillan / Jam Miller (R) / Jamaal Charles / Jamal Haynes (R),,OPEN,
-James Cook / Jameson Williams / Jared Verse / Javonte Williams / Jayden Higgins,,OPEN,
-Jayden Reed / Jaylen Waddle / Jaylen Warren / Jaylen Wright / Jermod McCoy (R),,OPEN,
-Jerry Jeudy / Jerry Rice / Joe Royer (R) / John Elway / Jonathan Taylor,,OPEN,
-Jonnu Smith / Jordan Addison / Josh Cameron (R) / Josh Downs / Josh Jacobs,,OPEN,
-Justin Jefferson / Kaden Wetjen (R) / Kadyn Proctor (R) / Kaelon Black (R) / Kayden McDonald (R) / Kayshon Boutte,,OPEN,
-Kaytron Allen (R) / Keith Abney II (R) / Keldric Faulk (R) / Kendrick Law (R) / Kenneth Walker III,,OPEN,
-Kenyon Sadiq (R) / Keon Coleman / Kevin Coleman Jr. (R) / Khalil Mack / Khalil Shakir,,OPEN,
-Kool-Aid McKinstry / Kyle Hamilton / Kyle Monangai / Kyle Pitts Sr. / Kyler Murray,,OPEN,
-Kyren Williams / Ladd McConkey / Luke Schoonmaker / Luther Burden III / Malachi Fields (R),,OPEN,
-Malachi Lawrence (R) / Malik Nabers / Malik Washington / Malik Willis / Mansoor Delane (R),,OPEN,
-Marshall Faulk / Marvin Harrison Jr. / Marvin Mims Jr. / Mason Taylor / Matthew Golden,,OPEN,
-Matthew Stafford / Max Klare (R) / Maxx Crosby / Micah Parsons / Michael Irvin / Michael Penix Jr.,,OPEN,
-Michael Pittman Jr. / Michael Wilson / Mike Evans / Mike Quick / Mike Washington Jr. (R),,OPEN,
-Miller Moss (R) / Montez Sweat / Myles Garrett / Nick Emmanwori / Nick Singleton (R),,OPEN,
-Nico Collins / O'Cyrus Torrence / Odell Beckham Jr. / Ollie Gordon II / Omar Cooper Jr. (R),,OPEN,
-Omarion Hampton / Oronde Gadsden / Ozzie Newsome / Parker Washington / Pat Bryant,,OPEN,
-Pat Surtain II / Peter Woods (R) / Peyton Manning / Phil Simms / Quentin Johnston,,OPEN,
-Quentin Lake / Quinn Ewers / Quinnen Williams / Quinshon Judkins / Quinyon Mitchell / R Mason Thomas (R),,OPEN,
-Rachaad White / Rashee Rice / Rashid Shaheed / Rashod Bateman / Ray Davis,,OPEN,
-Ray Lewis / Reggie Virgil (R) / Rhamondre Stevenson / Ricky Pearsall / Ricky Sanders,,OPEN,
-Ricky Williams / Rico Dowdle / RJ Harvey / Rome Odunze / Romello Height (R),,OPEN,
-Romeo Doubs / Rueben Bain Jr. (R) / Sam Darnold / Sam LaPorta / Saquon Barkley,,OPEN,
-Sauce Gardner / Seth McGowan (R) / Shedeur Sanders / Skyler Bell (R) / Spencer Fano (R),,OPEN,
-T.J. Parker (R) / T.J. Watt / Talanoa Hufanga / Tank Dell / Taylen Green (R),,OPEN,
-Ted Hurst (R) / Tee Higgins / Terrell Davis / Terry McLaurin / Tetairoa McMillan / Tez Johnson,,OPEN,
-Theo Johnson / Tim Brown / Tony Pollard / Travis Etienne Jr. / Travis Hunter,,OPEN,
-Travis Kelce / Travon Walker / Tre Tucker / Tre' Harris III / Trent McDuffie,,OPEN,
-TreVeyon Henderson / Trey Benson / Trey Hendrickson / Trey McBride / Treydan Stukes (R),,OPEN,
-Troy Franklin / Tua Tagovailoa / Tucker Kraft / Tyjae Spears / Tyler Allgeier,,OPEN,
-Tyler Shough / Tyler Warren / Wan'Dale Robinson / Will Anderson Jr. / Woody Marks,,OPEN,
-Xavier Legette / Xavier Worthy / Zach Charbonnet / Zachariah Branch (R) / Zavion Thomas (R) / Zay Flowers,,OPEN,
-ALL DUAL CARDS / DUAL AUTOS,,OPEN,
+Fernando Mendoza (R),3,SOLD,eyejoe
+Justin Herbert,3,SOLD,skeeteronmyskeetthingy_yuh_420
+TreVeyon Henderson / Trey Benson / Trey Hendrickson / Trey McBride / Treydan Stukes (R),1,SOLD,anthonym95
+Justin Jefferson / Kaden Wetjen (R) / Kadyn Proctor (R) / Kaelon Black (R) / Kayden McDonald (R) / Kayshon Boutte,4,SOLD,anthonym95
+Drew Allar (R),4,SOLD,skeeteronmyskeetthingy_yuh_420
+Brock Purdy,3,SOLD,eyejoe
+Joe Montana,2,SOLD,skeeteronmyskeetthingy_yuh_420
+Alvin Kamara / Amon-Ra St. Brown / Andre Reed / Andrei Iosivas / Anthony Hill Jr. (R),3,SOLD,eyejoe
+Byron Murphy / Caleb Banks (R) / Caleb Douglas (R) / Caleb Lomu (R) / Calvin Ridley,3,SOLD,skeeteronmyskeetthingy_yuh_420
+Trevor Lawrence,3,SOLD,skeeteronmyskeetthingy_yuh_420
+Dak Prescott,2,SOLD,skeeteronmyskeetthingy_yuh_420
+Travis Kelce / Travon Walker / Tre Tucker / Tre' Harris III / Trent McDuffie,3,SOLD,kevind5588
+Kyren Williams / Ladd McConkey / Luke Schoonmaker / Luther Burden III / Malachi Fields (R),3,SOLD,skeeteronmyskeetthingy_yuh_420
+ALL DUAL CARDS / DUAL AUTOS,3,SOLD,skeeteronmyskeetthingy_yuh_420
+Puka Nacua,3,SOLD,skeeteronmyskeetthingy_yuh_420
+Omarion Hampton / Oronde Gadsden / Ozzie Newsome / Parker Washington / Pat Bryant,2,SOLD,skeeteronmyskeetthingy_yuh_420
+Ted Hurst (R) / Tee Higgins / Terrell Davis / Terry McLaurin / Tetairoa McMillan / Tez Johnson,3,SOLD,skeeteronmyskeetthingy_yuh_420
+Carnell Tate (R),4,SOLD,kevind5588
+#19,3,SOLD,skeeteronmyskeetthingy_yuh_420
+Matthew Stafford / Max Klare (R) / Maxx Crosby / Micah Parsons / Michael Irvin / Michael Penix Jr.,4,SOLD,kevind5588
+Ricky Williams / Rico Dowdle / RJ Harvey / Rome Odunze / Romello Height (R),4,SOLD,brian_t2020
+Lamar Jackson,3,SOLD,eyejoe
+Abdul Carter / Adam Randall (R) / Aidan Hutchinson / Akheem Mesidor (R) / Alec Pierce,3,SOLD,piggypacks88
+#24,3,SOLD,anthonym95
+Ja'Marr Chase,3,SOLD,adriangar59932
+Nico Collins / O'Cyrus Torrence / Odell Beckham Jr. / Ollie Gordon II / Omar Cooper Jr. (R),3,SOLD,piggypacks88
+KC Concepcion (R),3,SOLD,piggypacks88
+Jaxson Dart,3,SOLD,kevind5588
+Baker Mayfield / Barry Sanders / Behren Morton (R) / Bhayshul Tuten / Bijan Robinson,2,SOLD,adriangar59932
+Drake Maye,1,SOLD,kevind5588
+Jahmyr Gibbs,1,SOLD,eyejoe
+Sonny Styles (R),2,SOLD,brian_t2020
+Kenyon Sadiq (R) / Keon Coleman / Kevin Coleman Jr. (R) / Khalil Mack / Khalil Shakir,1,SOLD,piggypacks88
+De'Zhaun Stribling (R) / Deebo Samuel Sr. / Deion Burks (R) / Demond Claiborne (R) / Denzel Boston (R),2,SOLD,eyejoe
+Caleb Williams,2,SOLD,yanks22
+Cade Klubnik (R),4,SOLD,sgoydog
+Rachaad White / Rashee Rice / Rashid Shaheed / Rashod Bateman / Ray Davis,4,SOLD,sgoydog
+#38,3,SOLD,brian_t2020
