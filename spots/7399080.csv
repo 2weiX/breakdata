@@ -1,151 +1,110 @@
 spot,price,state,buyer
-"Adam Warlock(#123)(AUTO, PC)",,OPEN,
-Agent 13(#39),,OPEN,
-"Agent Cleary(#168)(AUTO, WM AUTO)",,OPEN,
-Agent Maria Hill(#11)(AUTO),,OPEN,
-Agent Phil Coulson(#12)(AUTO),,OPEN,
-Agatha Harkness(#138)(AUTO),,OPEN,
-Ajak(#87)(AUTO),,OPEN,
-Aldrich Killian(#15),,OPEN,
-America Chavez(#97),,OPEN,
-"Ammit(#95), Ashley Greene(WM-11)",,OPEN,
-"Ant-Man(#72)(AUTO, PC, MZ AUTO, OYL, ST)",,OPEN,
-Ayesha(#52)(AUTO),,OPEN,
-Baron Zemo(#75)(AUTO),,OPEN,
-"Beast(#193)(AUTO, DA, TA, QA, X97 SSP, X97 AUTO)",,OPEN,
-Black Bolt(#102)(SA),,OPEN,
-"Black Panther(#38)(AUTO, MZ, OYL, MM)",,OPEN,
-"Black Widow(#10)(MM, OYL)",,OPEN,
-Bruce Banner(#13)(ST),,OPEN,
-"Bullseye(#180)(AUTO, QA, DD AUTO)",,OPEN,
-"Captain America(#9)(AUTO, PC, DA, TA, ST AUTO, OYL, MZ)",,OPEN,
-Captain Carter(#103)(AUTO),,OPEN,
-"Captain Marvel(#71)(AUTO, PC, ST AUTO, OYL, MZ)",,OPEN,
-"Cassie Long(#121), Barnaby(WM-12)",,OPEN,
-Classic Loki(#77)(AUTO),,OPEN,
-"Classic Wonder Man(#171)(AUTO, DA, WM AUTO)",,OPEN,
-"Clea(#104)(AUTO, TA)",,OPEN,
-Cosmo(#126)(AUTO),,OPEN,
-Crossbones(#37)(AUTO),,OPEN,
-"Cyclops(#194)(AUTO, DA, TA, QA, X97 SSP, X97 AUTO)",,OPEN,
-"Dar-Benn(#136), Vivian(WM-13)",,OPEN,
-Darcy Lewis(#20)(AUTO),,OPEN,
-"Daredevil(#172)(AUTO, DA, QA, DD AUTO, MM)",,OPEN,
-"Death(#139), Martha Williams(WM-14)",,OPEN,
-Doctor Doom(#200)(MM),,OPEN,
-"Doctor Strange(#63)(AUTO, PC, DA, TA, OYL)",,OPEN,
-Dr. Christine Palmer(#98)(AUTO),,OPEN,
-Dr. Erik Selvig(#19)(AUTO),,OPEN,
-"Dr. Jane Foster(#18), Eric Williams(WM-15)",,OPEN,
-"Dr. Maya Hansen(#17), Powell(DD-14)",,OPEN,
-"Doorman(#166)(DA, WM AUTO)",,OPEN,
-Drax(#47)(OYL),,OPEN,
-Druig(#88)(AUTO),,OPEN,
-"Ego(#45)(AUTO, PC)",,OPEN,
-Echo(#137)(AUTO),,OPEN,
-Erik Killmonger(#58)(AUTO),,OPEN,
-"Everett K. Ross(#60), Daniel Blake(DD-3)(AUTO)",,OPEN,
-"Falcon(#184)(AUTO, OYL)",,OPEN,
-"Foggy Nelson(#176)(AUTO, DD AUTO)",,OPEN,
-"Frigga(#21), Janelle Jackson(WM-3)",,OPEN,
-Galactus(#161)(AUTO),,OPEN,
-Gamora(#161)(AUTO),,OPEN,
-Gargantos(#50)(OYL),,OPEN,
-G'iah(#130)(AUTO),,OPEN,
-"Ghost(#152)(AUTO, MZ)",,OPEN,
-Gorr(#110)(AUTO),,OPEN,
-Grandmaster(#54)(AUTO),,OPEN,
-"Groot(#64), Ma Gnucci(P-4)(AUTO)",,OPEN,
-"Happy Hogan(#4), Curtis Hoyle(P-2)",,OPEN,
-"Hawkeye(#29)(AUTO, PC, ST, MZ)",,OPEN,
-"Heimdall(#53), Ben Urich(DD-25)",,OPEN,
-"Hela(#55)(AUTO, PC)",,OPEN,
-"Hope Van Dyne(#34), Heather Glenn(DD-19)(AUTO)",,OPEN,
-"Howard the Duck(#28), Buck Cashman(DD-12)(AUTO)",,OPEN,
-"Hulk(#31)(OYL, ST)",,OPEN,
-"Human Torch(#191)(AUTO, DA, QA)",,OPEN,
-Ikaris(#86)(MZ),,OPEN,
-"Invisible Woman(#190)(AUTO, DA, QA, MM)",,OPEN,
-"Ironheart(#154)(AUTO, MZ)",,OPEN,
-"Iron Man(#8)(MM, OYL)",,OPEN,
-Isaiah Bradley(#145)(AUTO),,OPEN,
-"Janet Van Dyne(#67), Angela Del Toro(DD-15)",,OPEN,
-"Jessica Jones(#178)(AUTO, DA, QA, DD AUTO)",,OPEN,
-Jimmy Woo(#74)(AUTO),,OPEN,
-"Joe Pantoliano(#169)(AUTP, WM AUTO)",,OPEN,
-"John F. Walker(#187)(AUTO, ST, ST AUTO)",,OPEN,
-"Josh Gad(#167)(AUTO, WM AUTO)",,OPEN,
-Justin Hammer(#2)(AUTO),,OPEN,
-Kaecilius(#44)(AUTO),,OPEN,
-"Karen Page(#175)(AUTO, DD AUTO)",,OPEN,
-Karl Mordo(#43)(AUTO),,OPEN,
-"Kate Bishop(#90)(AUTO, PC, ST, MZ, MZ AUTO, ST AUTO)",,OPEN,
-Katy Chen(#81)(AUTO),,OPEN,
-"K.E.V.I.N. (#113), Jacques Duquesne(DD-13)(AUTO)",,OPEN,
-Khonshu(#92)(AUTO),,OPEN,
-"Kingpin(#173)(AUTO, DA, QA, DD AUTO)",,OPEN,
-"Kingo(#89), Latverian Witches(D-14)",,OPEN,
-Korg(#106)(AUTO),,OPEN,
-Lady Sif(#22)(AUTO),,OPEN,
-"Loki(#7)(AUTO, PC, ST, ST AUTO)",,OPEN,
-"Luis(#36), F.R.I.D.A.Y.(MZ-20)",,OPEN,
-"Luke Cage(#179)(AUTO, DA, QA, DD AUTO)",,OPEN,
-"M'Baku(#119)(AUTO, ST, ST AUTO)",,OPEN,
-"Magneto(#198)(AUTO, DA, TA, QA)",,OPEN,
-Malekith(#23)(AUTO),,OPEN,
-"Man-Thing(#115), Nezarr(CA-1)",,OPEN,
-Mantis(#127)(AUTO),,OPEN,
-"Mephisto(#155), Toussaint/Prince T'Challa(RD-13)",,OPEN,
-"Melina Vostokoff(#78), Peggy Carter(RD-5)",,OPEN,
-"Miek(#107), Franklin Richards(R-3)",,OPEN,
-Mobius(#131)(AUTO),,OPEN,
-"M.O.D.O.K.(#122), Onslaught(R-3)",,OPEN,
-Mole Man(#162)(AUTO),,OPEN,
-Monica Rambeau(#135)(AUTO),,OPEN,
-"Moon Knight(#91)(AUTO, PC, ST, ST AUTO)",,OPEN,
-Morris(#84)(AUTO),,OPEN,
-"Mr. Charles(#177)(AUTO, DD AUTO)",,OPEN,
-"Mr. Knight(#96)(AUTO, ST)",,OPEN,
-"Ms. Marvel(#134)(AUTO, MZ, ST AUTO, MZ AUTO)",,OPEN,
-"Mister Fantastic(#101)(AUTO, DA, TA, QA, MM)",,OPEN,
-Muse(#148)(AUTO),,OPEN,
-"Mystique(#195)(AUTO, TA)",,OPEN,
-Nakia(#117)(AUTO),,OPEN,
-"Namor(#186)(AUTO, DA, MZ)",,OPEN,
-Natalie Washington(#156)(AUTO),,OPEN,
-"Nebula(#48)(AUTO, OYL)",,OPEN,
-"Nick Fury(#6)(AUTO, PC)",,OPEN,
-Nova Prime(#26)(AUTO),,OPEN,
-"O.B.(#133), Rescue(OYL-14)",,OPEN,
-"Odin(#24)(AUTO, PC)",,OPEN,
-"Okoye(#118)(OYL,MZ)",,OPEN,
-Pepper Potts(#14)(AUTO),,OPEN,
-Pietro Maximoff(#30)(AUTO),,OPEN,
-"Professor X(#199)(AUTO, DA, TA, QA, X97 SSP)",,OPEN,
-Queen Ramonda(#116)(AUTO),,OPEN,
-Rachel Rozman(#163)(AUTO),,OPEN,
-"Red Guardian(#188)(AUTO, QA, ST, MZ, ST AUTO, MZ AUTO)",,OPEN,
-"Red hulk(#144)(AUTO, DA)",,OPEN,
-"Rocket(#46)(AUTO, DA, TA, OYL)",,OPEN,
-Ronan(#25)(AUTO),,OPEN,
-"Scarlet Scarab(#93), Ronin(OYL-16)",,OPEN,
-"Sentry(#153)(AUTO, QA, ST AUTO)",,OPEN,
-"Shang-Chi(#80)(AUTO, PC, ST, ST AUTO, MZ, MZ AUTO)",,OPEN,
-Sharon Davis(#141)(AUTO),,OPEN,
-"She-Hulk(#111)(AUTO, PC)",,OPEN,
-"Sidewinder(#146), Abomination(MZ-10)",,OPEN,
-"Silver Surfer(#160), Blade/Blade Knight(MZ-2)(AUTO)",,OPEN,
-"Skurge(#57), Colossus/King Colossus(XM97-1)(AUTO)",,OPEN,
-"Spider-Man(#62)(AUTO, PC, DA, TA, OYL, MZ)",,OPEN,
-"Star-Lord(#49)(AUTO, PC, DA, TA, OYL)",,OPEN,
-Surtur(#56)(AUTO),,OPEN,
-Sylvie(#132)(AUTO),,OPEN,
-"Supreme Intelligence(#68), Omega Red(XM97-26)",,OPEN,
-"Talos(#128)(AUTO, ST, ST AUTO)",,OPEN,
-Taskmaster(#79)(AUTO),,OPEN,
-"Taweret(#94), Strong Guy(XM97-24)",,OPEN,
-Thaddeus Ross(#40)(AUTO),,OPEN,
-"Thanos(#66)(AUTO, PC, MZ)",,OPEN,
-The Ancient One(#42)(AUTO),,OPEN,
-The Collector(#27)(AUTO),,OPEN,
-"The Destroyer(#5), Val Cooper(XM97-23)",,OPEN,
+"Thor(#181)(OYL, MM, MZ, ST)",10,SOLD,wifletch1971
+"Kate Bishop(#90)(AUTO, PC, ST, MZ, MZ AUTO, ST AUTO)",10,SOLD,wifletch1971
+Black Bolt(#102)(SA),10,SOLD,wifletch1971
+"Ego(#45)(AUTO, PC)",1,SOLD,keisto052489
+"Goose(#69), Storm(XM97-15)(AUTO)",1,SOLD,keisto052489
+Drax(#47)(OYL),1,SOLD,keisto052489
+"Invisible Woman(#190)(AUTO, DA, QA, MM)",1,SOLD,keisto052489
+Captain Carter(#103)(AUTO),1,SOLD,keisto052489
+"Doctor Strange(#63)(AUTO, PC, DA, TA, OYL)",1,SOLD,keisto052489
+"Joe Pantoliano(#169)(AUTP, WM AUTO)",2,SOLD,travis_814
+Queen Ramonda(#116)(AUTO),1,SOLD,keisto052489
+"Odin(#24)(AUTO, PC)",1,SOLD,travis_814
+"The Thing(#192)(AUTO, QA)",1,SOLD,keisto052489
+"Vanessa Fisk(#174)(AUTO, DD AUTO)",1,SOLD,travis_814
+Pepper Potts(#14)(AUTO),1,SOLD,keisto052489
+"Yelena Belova(#150)(AUTO, DA, TA, QA, ST AUTO, MZ AUTO, MZ), Maverick(XM97-30)",2,SOLD,keisto052489
+Gamora(#161)(AUTO),1,SOLD,travis_814
+"Captain America(#183)(Sam Wilson)(AUTO, PC, DA, TA, ST AUTO, OYL, MZ)",10,SOLD,wifletch1971
+"Nick Fury(#6)(AUTO, PC)",10,SOLD,wifletch1971
+"Man-Thing(#115), Nezarr(CA-1)",10,SOLD,wifletch1971
+Dr. Christine Palmer(#98)(AUTO),10,SOLD,wifletch1971
+"Iron Man(#8)(MM, OYL)",1,SOLD,keisto052489
+"Lilia Calderu(#140), Cable/Nathan Summers(XM97-5, XM97-32)(AUTO)",1,SOLD,keisto052489
+Agatha Harkness(#138)(AUTO),10,SOLD,wifletch1971
+"Sonya Falsworth(#129), Wolverine(MM-8, XM97-17, XM-10, RD-17)(AUTO, DA, TA, QA, PC)",1,SOLD,keisto052489
+"Wenwu(#82), Sunspot(XM97-7)(AUTO)",10,SOLD,wifletch1971
+"Mystique(#195)(AUTO, TA)",10,SOLD,wifletch1971
+"Josh Gad(#167)(AUTO, WM AUTO)",10,SOLD,wifletch1971
+"Captain America(#9)(AUTO, PC, DA, TA, ST AUTO, OYL, MZ)",10,SOLD,wifletch1971
+Monica Rambeau(#135)(AUTO),10,SOLD,wifletch1971
+"Sersi(#85)(AUTO), Punisher/Frank Castle(P-1)(AUTO, DA, QA)",2,SOLD,dhittercards
+Erik Killmonger(#58)(AUTO),4,SOLD,travis_814
+"War Machine(#16)(AUTO, OYL)",1,SOLD,dhittercards
+"Mister Fantastic(#101)(AUTO, DA, TA, QA, MM)",2,SOLD,dhittercards
+"Hulk(#31)(OYL, ST)",2,SOLD,brandonluc12076
+"Okoye(#118)(OYL,MZ)",3,SOLD,travis_814
+"O.B.(#133), Rescue(OYL-14)",1,SOLD,travis_814
+"Von Kovak(#170), Morph(XM97-14)",1,SOLD,dhittercards
+"Yon-Rogg(#70)(AUTO), Emma Frost(XM97-34)",1,SOLD,travis_814
+"Cyclops(#194)(AUTO, DA, TA, QA, X97 SSP, X97 AUTO)",1,SOLD,travis_814
+"Skurge(#57), Colossus/King Colossus(XM97-1)(AUTO)",1,SOLD,unovasyndicate
+Ulysses Klaue(#32)(AUTO),1,SOLD,unovasyndicate
+"M.O.D.O.K.(#122), Onslaught(R-3)",1,SOLD,unovasyndicate
+Grandmaster(#54)(AUTO),3,SOLD,unovasyndicate
+The Hood(#157)(AUTO),1,SOLD,unovasyndicate
+"Talos(#128)(AUTO, ST, ST AUTO)",1,SOLD,unovasyndicate
+"Wiccan(#142)(AUTO), Lady Deathstrike(XM97-28)",3,SOLD,unovasyndicate
+Pietro Maximoff(#30)(AUTO),2,SOLD,unovasyndicate
+"Foggy Nelson(#176)(AUTO, DD AUTO)",2,SOLD,unovasyndicate
+Sharon Davis(#141)(AUTO),2,SOLD,unovasyndicate
+Mobius(#131)(AUTO),2,SOLD,unovasyndicate
+"Thanos(#66)(AUTO, PC, MZ)",9,SOLD,sc00tertrash
+"Silver Surfer(#160), Blade/Blade Knight(MZ-2)(AUTO)",11,SOLD,unovasyndicate
+"The Destroyer(#5), Val Cooper(XM97-23)",15,SOLD,unovasyndicate
+"The Leader(#147), Multiple Man(XM97-22)",13,SOLD,sc00tertrash
+"White Tiger(#149), Polaris(XM97-2, XM-2)",14,SOLD,unovasyndicate
+"Heimdall(#53), Ben Urich(DD-25)",16,SOLD,sc00tertrash
+"John F. Walker(#187)(AUTO, ST, ST AUTO)",20,SOLD,sc00tertrash
+The Ancient One(#42)(AUTO),16,SOLD,sc00tertrash
+Ajak(#87)(AUTO),20,SOLD,unovasyndicate
+Jimmy Woo(#74)(AUTO),15,SOLD,unovasyndicate
+"Spider-Man(#62)(AUTO, PC, DA, TA, OYL, MZ)",20,SOLD,sc00tertrash
+Doctor Doom(#200)(MM),25,SOLD,bdooley42
+"H.E.R.B.I.E.(#159), Bishop(XM97-12, XM-6)(AUTO)",25,SOLD,unovasyndicate
+"Black Panther(#185)(Shuri)(AUTO, MZ, OYL, MM)",21,SOLD,unovasyndicate
+"Happy Hogan(#4), Curtis Hoyle(P-2)",25,SOLD,unovasyndicate
+"Death(#139), Martha Williams(WM-14)",28,SOLD,sc00tertrash
+"Mister Fantastic(#189)(Doomsday)(AUTO, DA, TA, QA, MM)",9,SOLD,sc00tertrash
+"Beast(#193)(AUTO, DA, TA, QA, X97 SSP, X97 AUTO)",9,SOLD,sc00tertrash
+"Frigga(#21), Janelle Jackson(WM-3)",13,SOLD,sc00tertrash
+"Wong(#99)(AUTO), Deadpool(MM-7, RD-17)(AUTO, DA, TA, QA, PC)",9,SOLD,sc00tertrash
+"Shang-Chi(#80)(AUTO, PC, ST, ST AUTO, MZ, MZ AUTO)",9,SOLD,wifletch1971
+"Hope Van Dyne(#34), Heather Glenn(DD-19)(AUTO)",9,SOLD,sc00tertrash
+"Nebula(#48)(AUTO, OYL)",9,SOLD,sc00tertrash
+"Yondu Udonta(#51)(AUTO), Jubilee(XM97-8)",9,SOLD,sc00tertrash
+"Falcon(#184)(AUTO, OYL)",9,SOLD,sc00tertrash
+"Supreme Intelligence(#68), Omega Red(XM97-26)",9,SOLD,sc00tertrash
+"Moon Knight(#91)(AUTO, PC, ST, ST AUTO)",1,SOLD,brandonluc12076
+"Professor X(#199)(AUTO, DA, TA, QA, X97 SSP)",9,SOLD,hilltop4g
+Karl Mordo(#43)(AUTO),3,SOLD,sc00tertrash
+Druig(#88)(AUTO),2,SOLD,sc00tertrash
+"Sidewinder(#146), Abomination(MZ-10)",9,SOLD,sc00tertrash
+"Toothgnasher & Toothgrinder(#108), Wolfsbane(XM97-21)",9,SOLD,sc00tertrash
+"Melina Vostokoff(#78), Peggy Carter(RD-5)",9,SOLD,hilltop4g
+The Mighty Thor(#109)(AUTO),9,SOLD,hilltop4g
+"Yellow Jacket(#35)(AUTO), Mother Askani(XM97-31)",9,SOLD,sc00tertrash
+"The Vision(#73)(AUTO, PC)",10,SOLD,jollygreenaverageheight
+"Vision(#65)(AUTO, PC)",9,SOLD,sc00tertrash
+"Mr. Charles(#177)(AUTO, DD AUTO)",9,SOLD,dadand2girlzcollect
+"Groot(#64), Ma Gnucci(P-4)(AUTO)",9,SOLD,hilltop4g
+"Nightcrawler(#197)(AUTO, X97 SSP, X97 AUTO), Sabretooth(XM97-27)(AUTO)",9,SOLD,sc00tertrash
+"Ms. Marvel(#134)(AUTO, MZ, ST AUTO, MZ AUTO)",10,SOLD,sc00tertrash
+"Loki(#7)(AUTO, PC, ST, ST AUTO)",10,SOLD,sc00tertrash
+Thaddeus Ross(#40)(AUTO),10,SOLD,dadand2girlzcollect
+"Classic Wonder Man(#171)(AUTO, DA, WM AUTO)",9,SOLD,hilltop4g
+"Karen Page(#175)(AUTO, DD AUTO)",7,SOLD,dadand2girlzcollect
+"Mr. Knight(#96)(AUTO, ST)",3,SOLD,jollygreenaverageheight
+"Agent Cleary(#168)(AUTO, WM AUTO)",1,SOLD,jollygreenaverageheight
+"Gambit(#196)(AUTO, X97 SSP, x97 AUTO)",65,SOLD,sc00tertrash
+"Magneto(#198)(AUTO, DA, TA, QA)",4,SOLD,dadand2girlzcollect
+"Miss Minutes(#76), Apocalypse/En Sabah Nur(XM97-3, XM-9)(AUTO)",9,SOLD,dadand2girlzcollect
+"K.E.V.I.N. (#113), Jacques Duquesne(DD-13)(AUTO)",2,SOLD,dadand2girlzcollect
+Echo(#137)(AUTO),1,SOLD,rosecity_auctions
+Justin Hammer(#2)(AUTO),1,SOLD,keisto052489
+Classic Loki(#77)(AUTO),1,SOLD,keisto052489
+"Valentine Allegra de Fontaine(#151)(AUTO, TA)",2,SOLD,rosecity_auctions
+Ikaris(#86)(MZ),1,SOLD,keisto052489
+"Clea(#104)(AUTO, TA)",2,SOLD,dadand2girlzcollect
+#109,1,OPEN,

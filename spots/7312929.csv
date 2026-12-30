@@ -1,33 +1,20 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Buffalo Bills,2,SOLD,thecardexchangehq
+New Orleans Saints,4,SOLD,thecardexchangehq
+Tampa Bay Buccaneers,6,SOLD,thecardexchangehq
+Chicago Bears,6,SOLD,jaychr22028
+Jacksonville Jaguars,1,SOLD,thecardexchangehq
+Cleveland Browns,3,SOLD,thecardexchangehq
+"Cincinnati Bengals, Las Vegas Raiders",13,SOLD,ibcollectibles
+Tennessee Titans,6,SOLD,ibcollectibles
+New York Jets,6,SOLD,etaylor76
+"Seattle Seahawks, Washington Commanders",13,SOLD,etaylor76
+Arizona Cardinals,6,SOLD,etaylor76
+Indianapolis Colts,5,SOLD,prettycoolforawifi
+Los Angeles Chargers,5,SOLD,prettycoolforawifi
+Detroit Lions,6,SOLD,etaylor76
+San Francisco 49ers,6,SOLD,ibcollectibles
+Dallas Cowboys,6,SOLD,thecardexchangehq
+Minnesota Vikings,5,SOLD,prettycoolforawifi
+Carolina Panthers,6,SOLD,ibcollectibles
+#19,1,OPEN,
