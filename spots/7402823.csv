@@ -1,0 +1,36 @@
+spot,price,state,buyer
+Arizona Cardinals,26,SOLD,jon_henderson00
+Atlanta Falcons,20.4,SOLD,mikemiller76
+Baltimore Ravens,19,OPEN,
+Buffalo Bills,22,OPEN,
+Carolina Panthers,20,OPEN,
+Chicago Bears,26,SOLD,richieschiltzric
+Cincinnati Bengals,14,SOLD,veterans_breaks
+Cleveland Browns,14,SOLD,__joel
+Denver Broncos,27,SOLD,__joel
+Detroit Lions,26,SOLD,tyland82
+Green Bay Packers,17,SOLD,onlyskippy
+Houston Texans,12,SOLD,jon_henderson00
+Indianapolis Colts,20,OPEN,
+Jacksonville Jaguars,12,OPEN,
+Kansas City Chiefs,12,SOLD,forkliftdriver
+Las Vegas Raiders,23,SOLD,hollywoodzcards
+Los Angeles Chargers,11.9,SOLD,jon_henderson00
+Los Angeles Rams,19,OPEN,
+Minnesota Vikings,24,SOLD,100footbacards
+New England Patriots,24,SOLD,__joel
+New Orleans Saints,28,OPEN,
+New York Giants,16,SOLD,richieschiltzric
+New York Jets,13,SOLD,veterans_breaks
+Philadelphia Eagles,13,OPEN,
+Pittsburgh Steelers,26,OPEN,
+San Francisco 49ers,28,SOLD,mikemiller76
+Seattle Seahawks,12,SOLD,jon_henderson00
+Tampa Bay Buccaneers,18,OPEN,
+Tennessee Titans,15,SOLD,__joel
+Washington Commanders,12,SOLD,onlyskippy
+ACC,65,SOLD,acardzknocklife
+BIG10,65,SOLD,__joel
+BIG12,32,OPEN,
+SEC,72,OPEN,
+"Notre Dame, High School & All others ",44,OPEN,

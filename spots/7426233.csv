@@ -1,31 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,12,OPEN,
-Atlanta Falcons,10,OPEN,
-Baltimore Ravens,10,OPEN,
-Carolina Panthers,10,OPEN,
+Atlanta Falcons,9,SOLD,briangraham15
 Chicago Bears,10,SOLD,badger509
-Cincinnati Bengals,12,OPEN,
-Cleveland Browns,10,OPEN,
-Dallas Cowboys,10,OPEN,
-Denver Broncos,10,OPEN,
+Dallas Cowboys,9,SOLD,atc002z
+Denver Broncos,10,SOLD,thegiver
 Detroit Lions,10,SOLD,kevinhol64848
-Green Bay Packers,10,OPEN,
-Houston Texans,10,OPEN,
-Indianapolis Colts,10,OPEN,
-Jacksonville Jaguars,10,OPEN,
 Kansas City Chiefs,10,SOLD,kevinhol64848
 Las Vegas Raiders,18,SOLD,bigsexymn007
-Los Angeles Chargers,10,OPEN,
+Los Angeles Chargers,8,SOLD,curtis37827
 Los Angeles Rams,8,SOLD,kevinhol64848
-Miami Dolphins,10,OPEN,
+Miami Dolphins,9,SOLD,roy64872
 New England Patriots,9,SOLD,kevinhol64848
-New Orleans Saints,10,OPEN,
+New Orleans Saints,10,SOLD,jupiter_joe
 New York Giants,10,SOLD,bigbluehitfactory
 New York Jets,8,SOLD,bigbluehitfactory
-Philadelphia Eagles,10,OPEN,
-Pittsburgh Steelers,10,OPEN,
+Pittsburgh Steelers,8,SOLD,thayerb
 San Francisco 49ers,18,SOLD,badger509
-Seattle Seahawks,10,OPEN,
-Washington Commanders,10,OPEN,
+Washington Commanders,9,SOLD,chubby_cards
 "Bills, Vikings",27,SOLD,bigsexymn007
 "Bucs, Titans",20,SOLD,thayerb
+"Arizona, Seattle",18,SOLD,thayerb
+"Browns, Bengals",19.6,SOLD,brucebonger
+"JAGS, PANTHERS",17,SOLD,thegiver
+"RAVENS, PHILLY",18,SOLD,shashabooiii
+"PACKERS, TEXANS, COLTS",26,SOLD,bigsexymn007

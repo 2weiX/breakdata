@@ -1,0 +1,33 @@
+spot,price,state,buyer
+Seattle Seahawks,15,SOLD,dmartinez_singles
+"Los Angeles Chargers, New York Giants, Washington Commanders",40,SOLD,boldak
+"Cincinnati Bengals, Detroit Lions, New Orleans Saints",40,SOLD,boldak
+"Kansas City Chiefs, New England Patriots, Tennessee Titans",42,SOLD,shawnfnmod
+New York Jets,12,SOLD,brandonmac642
+Buffalo Bills,12,SOLD,wyattg88017
+Pittsburgh Steelers,12,SOLD,dmartinez_singles
+Atlanta Falcons,15,SOLD,dmartinez_singles
+Arizona Cardinals,12,SOLD,josephros41032
+Baltimore Ravens,12,SOLD,josephros41032
+Philadelphia Eagles,15,SOLD,dmartinez_singles
+Dallas Cowboys,12,SOLD,brandonmac642
+Cleveland Browns,12,SOLD,bensok62115
+Denver Broncos,12,SOLD,bensok62115
+Minnesota Vikings,12,SOLD,bensok62115
+Houston Texans,13,SOLD,dhittercards
+Los Angeles Rams,12,SOLD,dhittercards
+"Chicago Bears, Green Bay Packers, Tampa Bay Buccaneers",40,SOLD,jeezy26
+"Carolina Panthers, Las Vegas Raiders",28,SOLD,jeezy26
+#20,10,SOLD,dhittercards
+"Indianapolis Colts, Jacksonville Jaguars, Miami Dolphins",22,SOLD,bensok62115
+#22,12,OPEN,
+#23,12,OPEN,
+#24,12,OPEN,
+#25,12,OPEN,
+#26,12,OPEN,
+#27,12,OPEN,
+#28,12,OPEN,
+#29,12,OPEN,
+#30,12,OPEN,
+#31,12,OPEN,
+#32,12,OPEN,

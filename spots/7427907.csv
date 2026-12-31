@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+T,128,SOLD,ryanhan41096
+T,115,SOLD,slantbreaks
+T,150,SOLD,buzzy_sports
+T,178,SOLD,rell23
+Kansas City Chiefs,185,SOLD,slantbreaks
+Baltimore Ravens,189,SOLD,rell23
+Los Angeles Rams,189,SOLD,rell23
+MISC,174,SOLD,ryanhan41096
+Minnesota Vikings,177,SOLD,ryanhan41096
+Dallas Cowboys,140,SOLD,buzzy_sports
+Pittsburgh Steelers,129,SOLD,buzzy_sports
+Seattle Seahawks,100,SOLD,jdharris23
+Green Bay Packers,95,SOLD,slantbreaks
+Detroit Lions,120.7,SOLD,dj8686
+Buffalo Bills,144,SOLD,mrt4jr
+T,148,SOLD,mrt4jr
+T,120,SOLD,jdharris23
+T,129,SOLD,ryanhan41096
+T,140,SOLD,jdharris23
+Philadelphia Eagles,139,SOLD,ryanhan41096
+Cleveland Browns,148,SOLD,generalfive1
+Los Angeles Chargers,138,SOLD,allen2626
+T,145,SOLD,allen2626
+New York Giants,129,SOLD,ryanhan41096
+Indianapolis Colts,127,SOLD,codygro1922
+Las Vegas Raiders,118,SOLD,scootdodoubleg
+Cincinnati Bengals,130,SOLD,endzonechasers
+Denver Broncos,123,SOLD,endzonechasers
+Houston Texans,126,SOLD,endzonechasers
+San Francisco 49ers,112,SOLD,bglenn1522
+T,128,SOLD,endzonechasers
+#32,120,SOLD,alecburke23
+T,110,SOLD,dj8686
+Arizona Cardinals,132,SOLD,delidad3
+New England Patriots,145,SOLD,delidad3
+Chicago Bears,73,SOLD,endzonechasers
+Tampa Bay Buccaneers,30,SOLD,dj8686
+Atlanta Falcons,46,SOLD,dj8686
+New York Jets,16,SOLD,chrisman02207
+Miami Dolphins,29,SOLD,stoutdienasty
+Washington Commanders,30,SOLD,bglenn1522
+Jacksonville Jaguars,15,SOLD,thegoatedguy3
+Carolina Panthers,25,SOLD,jkb_burns
+Tennessee Titans,21,SOLD,barjac90063
+New Orleans Saints,16,SOLD,barjac90063

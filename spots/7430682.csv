@@ -1,0 +1,11 @@
+spot,price,state,buyer
+Big Ten Others,6,SOLD,merchgrouppros
+Miami Dolphins,6,SOLD,ezmack4
+New Orleans Saints,6,SOLD,ph1660
+Atlanta Falcons,6,SOLD,ph1660
+Chicago Bears,5,SOLD,ph1660
+"Dallas Cowboys, Acc",11,SOLD,ph1660
+"Las Vegas Raiders, Seattle Seahawks",15,SOLD,ezmack4
+"Detroit Lions, New England Patriots",12,SOLD,ph1660
+"Philadelphia Eagles, Ohio St",11,SOLD,ph1660
+#10,1,OPEN,

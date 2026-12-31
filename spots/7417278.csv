@@ -1,65 +1,52 @@
 spot,price,state,buyer
 Arizona Cardinals,7,SOLD,driver2270
-Atlanta Falcons,8,OPEN,
-Baltimore Ravens,8,OPEN,
+Atlanta Falcons/Baltimore Ravens,4,SOLD,wlkfool
 Buffalo Bills,4.2,SOLD,kylbod
 Carolina Panthers,6,SOLD,wlkfool
 Chicago Bears,10,SOLD,driver2270
 Cincinnati Bengals,6,SOLD,downtown_jb
-Cleveland Browns,6,OPEN,
-Dallas Cowboys,10,OPEN,
-Denver Broncos,10,OPEN,
+Dallas Cowboys,7,SOLD,cardsrfun1772
+Denver Broncos,8,SOLD,cmass22
 Detroit Lions,10,SOLD,stone_in_michigan
-Green Bay Packers,8,OPEN,
-Houston Texans,8,OPEN,
+Green Bay Packers/Cleveland Browns,5,SOLD,hollidaybreaks
+Houston Texans/Jacksonville Jags,6,OPEN,
 Indianapolis Colts,6,SOLD,cardsrfun1772
-Jacksonville Jaguars,6,OPEN,
-Kansas City Chiefs,8,OPEN,
+Kansas City Chiefs/ New Orleans Saints,6,SOLD,hollidaybreaks
 Las Vegas Raiders,10,SOLD,driver2270
-Los Angeles Chargers,8,OPEN,
-Los Angeles Rams/Cardinals,8,OPEN,
-Miami Dolphins,8,OPEN,
-Minnesota Vikings,9,OPEN,
+Los Angeles Rams/Cardinals/LA Chargers,6,SOLD,jdrudd2
+Miami Dolphins,6.4,SOLD,stmaad
+Minnesota Vikings,7.2,SOLD,stmaad
 New England Patriots,8,SOLD,mike_bl
-New Orleans Saints,8,OPEN,
-New York Giants,8,OPEN,
-New York Jets,8,OPEN,
-Philadelphia Eagles,8,OPEN,
+New York Giants,6,SOLD,tsweitzer
+Philadelphia Eagles/ NY Jets,5,OPEN,
 Pittsburgh Steelers,6,SOLD,cardsrfun1772
 San Francisco 49ers,8,SOLD,driver2270
-Seattle Seahawks,8,OPEN,
-Tampa Bay Buccaneers,8,OPEN,
-Tennessee Titans/Oilers,8,OPEN,
-Washington Commanders,8,OPEN,
-Alabama,10,OPEN,
-Arizona State/Arkansas,6,OPEN,
-BYU,12,OPEN,
+Seattle Seahawks,6.4,SOLD,adamp44
+Tennessee Titans/Oilers/TB Bucs,5,OPEN,
+Washington Commanders,5.6,SOLD,kylbod
+Alabama,7,SOLD,tsweitzer
+BYU,8.5,SOLD,db0932
 Cal,6,SOLD,kylbod
-Clemson/Colorado,5,OPEN,
-Florida,9,OPEN,
-Florida State/Duke,7,OPEN,
+Clemson/Colorado/FSU/Duke,4,SOLD,wlkfool
+Florida,9,SOLD,adamp44
 Georgia/Georgia Tech,11,SOLD,wlkfool
-Highschool,8,OPEN,
-Houston/Kentucky,6,OPEN,
-Illinois/MSU,6,OPEN,
+Highschool/Houston/ASU/Arkansas,7,SOLD,mike_bl
 Indiana,10,SOLD,wlkfool
-Kansas/KansasState,6,OPEN,
+Kansas/KState/Kentucky,5,OPEN,
 LSU/Memphis,10,SOLD,downtown_jb
-Miami,15,OPEN,
+Miami,13,SOLD,adamp44
 Michigan,12,SOLD,driver2270
-Minnesota/Nebraska,5,OPEN,
-Missouri/NC State,7,OPEN,
-UNC/North Texas,3,OPEN,
+Minnesota/Nebraska/UNC/North Texas,4,SOLD,hollidaybreaks
 Notre Dame,18,SOLD,mike_bl
 Ohio State,16,SOLD,bfranklin78
-Oklahoma,10,OPEN,
+Oklahoma,8,SOLD,adamp44
 Oklahoma State,16,SOLD,bfranklin78
-Ole Miss,8,OPEN,
+Ole Miss,8,SOLD,cmass22
 Oregon,12,SOLD,cmass22
-Penn State/Pittsburgh,7,OPEN,
-SMU/South Carolina/SDSU,8,OPEN,
-Stanford/TCU/Tennessee,6,OPEN,
+Penn State/Pittsburgh/Illinois/MSU,5,SOLD,wlkfool
+SMU/South Carolina/SDSU,10,SOLD,tomdev
+Stanford/TCU/Tennessee,3,SOLD,tomdev
 Texas,18,SOLD,driver2270
-Texas A&M/ TexasTech,10,OPEN,
-USC/UTAH,10,OPEN,
-Washington/Wisconsin/Virginia/WVU,7,OPEN,
+Texas A&M/ TexasTech,8,SOLD,bfranklin78
+USC/UTAH,10,SOLD,adamp44
+Washington/Wisconsin/Virginia/WVU,5,OPEN,
