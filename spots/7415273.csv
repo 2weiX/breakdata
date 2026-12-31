@@ -1,33 +1,22 @@
 spot,price,state,buyer
-Arizona Cardinals,25,OPEN,
+Arizona Cardinals,10,SOLD,deifmillan
 Atlanta Falcons,6,SOLD,ryancur38359
-Baltimore Ravens,10,OPEN,
-Buffalo Bills,15,OPEN,
-Carolina Panthers,7,OPEN,
-Chicago Bears,16,OPEN,
-Cincinnati Bengals,12,OPEN,
-Cleveland Browns,14,OPEN,
-Dallas Cowboys,12,OPEN,
-Denver Broncos,15,OPEN,
+Baltimore Ravens/packers/jets/vikings/steelers,40,SOLD,deifmillan
+Buffalo Bills,6,SOLD,jeremyelv
+Carolina Panthers,5.6,SOLD,cmelv33
+Cincinnati Bengals,12,SOLD,paulpau99841
+Cleveland Browns,10,SOLD,deifmillan
+Dallas Cowboys,8,SOLD,deifmillan
+Denver Broncos,8,SOLD,deifmillan
 Detroit Lions,10,SOLD,paulpau99841
-Green Bay Packers,8,OPEN,
-Houston Texans,6,OPEN,
-Indianapolis Colts,8,OPEN,
-Jacksonville Jaguars,8,OPEN,
-Kansas City Chiefs,20,OPEN,
-Las Vegas Raiders,40,OPEN,
-Los Angeles Chargers,10,OPEN,
-Los Angeles Rams,22,OPEN,
+Houston Texans. AND 49ERS IN ALL BREAKS,38.95,SOLD,pandemiccardzuk
+Jacksonville Jaguars,5,SOLD,pandemiccardzuk
+Las Vegas Raiders/BUCCANEERS/GIANTS/COLTS/BEARS/RAMS,85,SOLD,deifmillan
+Los Angeles Chargers,7,SOLD,deifmillan
 Miami Dolphins,8,SOLD,jamesnev14725
-Minnesota Vikings,12,OPEN,
-New England Patriots,22,OPEN,
-New Orleans Saints,15,OPEN,
-New York Giants,18,OPEN,
-New York Jets,13,OPEN,
-Philadelphia Eagles,14,OPEN,
-Pittsburgh Steelers,12,OPEN,
-San Francisco 49ers,12,OPEN,
-Seattle Seahawks,12,OPEN,
-Tampa Bay Buccaneers,10,OPEN,
-Tennessee Titans,17,OPEN,
-Washington Commanders,12,OPEN,
+New England Patriots,13,SOLD,deifmillan
+New Orleans Saints,10,SOLD,deifmillan
+Philadelphia Eagles,9.8,SOLD,phredscardsnfl
+Seattle Seahawks,9,SOLD,jeremyelv
+Tennessee Titans,12,SOLD,paulpau99841
+Washington Commanders,7,SOLD,paulpau99841

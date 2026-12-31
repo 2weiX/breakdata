@@ -1,89 +1,24 @@
 spot,price,state,buyer
-Tom Brady,13,SOLD,darian2023
-Joe Burrow,16,SOLD,travishan96152
-Josh Allen,13,SOLD,darian2023
-Drew Mestemaker,14,SOLD,coreysco50402
-Caleb Williams,13,SOLD,tsalihall
-Bear Bachmeier,13,SOLD,james00731
-Cam Ward,13,SOLD,darian2023
-Lamar Jackson,14,SOLD,darian2023
-Bo Nix,13,SOLD,strazach
-Jared Goff,15,SOLD,jcovers
-Jaxson Dart,8,SOLD,wil4leiato
-Matthew Stafford,10,SOLD,jcovers
-Peyton Manning,14,SOLD,james00731
-Caleb Downs,11,SOLD,yakefarm
-Christian McCaffrey,14,SOLD,jcovers
-Jaxon Smith-Njigba,11,SOLD,chrispretr
-Makai Lemon,13,SOLD,metroboom213
-Puka Nacua,11,SOLD,jbone1706
-Josh Jacobs,15,SOLD,msanchez30
-Juwan Johnson / Kaden Shields-Dutton,6,SOLD,mikeyb13662
-Kadyn Proctor,13,SOLD,1ofnonesteve
-Kaelon Black,14,SOLD,james00731
-Kaleb Johnson,11,SOLD,darian2023
-Kamari Lassiter / Kamario Taylor,15,SOLD,metroboom213
-Kam Chancellor / Kamren Kinchens,13,SOLD,darian2023
-Katin Houser / Kayshon Boutte,14,SOLD,raulcuadra
-Kayden McDonald,13,SOLD,tgunzo
-Keenan Allen,15,SOLD,wcivil7
-Kenneth Gainwell / Kenneth Grant,10,SOLD,msanchez30
-Kenny Clark / Kevin Riley,9,SOLD,darian2023
-Kenyon Sadiq,13,SOLD,marshall98423
-Keyjuan Brown / Keylan Rutledge,14,SOLD,alpinecollects
-Khalil Shakir / Khobie Martin,15,SOLD,metroboom213
-KK Smith / K'Lavon Chaisson,13,SOLD,james00731
-Kobie Turner / Kool-Aid McKinstry,12,SOLD,cashslabs
-Kyle Monangai,10,SOLD,marshall98423
-Kyler Murray,13,SOLD,msanchez30
-Kyren Williams,10,SOLD,darian2023
-Kyri Shoels / Laiatu Latu,12,SOLD,jcovers
-Ladd McConkey,10,SOLD,mikeyb13662
-Laremy Tunsil / Lawson Luckie,10,SOLD,metroboom213
-Lawrence Taylor,11,SOLD,saaabo
-Leonard Moore / LeRoy Butler,11,SOLD,saaabo
-London Humphreys / Lotzeir Brooks,13,SOLD,clenz29
-Luke Schoonmaker / Lunch Winfield,13,SOLD,metroboom213
-Luther Burden III,15,SOLD,metroboom213
-Malachi Fields,15,SOLD,metroboom213
-Malachi Hosley / Malcolm Smith,15,SOLD,metroboom213
-Malachi Lawrence / Ray Davis,11,SOLD,jbone1706
-Malik Nabers,13,SOLD,jcovers
-Malik Willis,13,SOLD,metroboom213
-Mansoor Delane,11,SOLD,apizzle007
-Marlin Klein,13,SOLD,tsalihall
-MarShawn Lloyd / Marvin Mims Jr.,11,SOLD,strazach
-Mason Taylor / Tyler Allgeier,12,SOLD,jcovers
-Matthew Golden,13,SOLD,mikeyb13662
-Maurice Jones-Drew,14,SOLD,metroboom213
-Max Iheanachor / Micah Ford,11,SOLD,strazach
-Maxx Crosby,11,SOLD,darian2023
-Micahi Danzy / Michael Mayer,11,SOLD,saaabo
-Michael Pittman Jr.,11,SOLD,chrispretr
-Mike Evans,12,SOLD,james00731
-Mike Washington Jr.,11,SOLD,darian2023
-Mikey Matthews / Minkah Fitzpatrick,14,SOLD,metroboom213
-Montez Sweat / Na'eem Abdul-Rahim Gladding,13,SOLD,apizzle007
-Nakobe Dean / Nate Wiggins,9,SOLD,apizzle007
-Nate Boerkircher,11,SOLD,darian2023
-Nick Bosa,12,SOLD,eraddajerk
-Nick Singleton,15,SOLD,jbone1706
-Nico Collins,13,SOLD,yakefarm
-Olaivavega Ioane / Brian Bosworth,10,SOLD,darian2023
-Ollie Gordon II,12,SOLD,saaabo
-Omar Cooper Jr.,13,SOLD,clenz29
-Oronde Gadsden,7,SOLD,westcoastcardsdh
-Pat Surtain II,14,SOLD,wcivil7
-Rachaad White,13,SOLD,msanchez30
-Randy Moss,13,SOLD,metroboom213
 Tiger Bachmeier,15,SOLD,darian2023
 Seth McGowan,12,SOLD,wcivil7
+Jared Goff,15,SOLD,jcovers
+Pat Surtain II,14,SOLD,wcivil7
+Keenan Allen,15,SOLD,wcivil7
 Xavier Watts,15,SOLD,jcovers
+Caleb Williams,13,SOLD,tsalihall
+Malik Nabers,13,SOLD,jcovers
 Steve Young,15,SOLD,jcovers
 T.J. Watt,12,SOLD,marshall98423
+Christian McCaffrey,14,SOLD,jcovers
+Kenyon Sadiq,13,SOLD,marshall98423
+Marlin Klein,13,SOLD,tsalihall
 Warren Sapp,12,SOLD,jcovers
+Matthew Stafford,10,SOLD,jcovers
+Bo Nix,13,SOLD,strazach
 Sauce Gardner,14,SOLD,jcovers
+Drew Mestemaker,14,SOLD,coreysco50402
 Theo Johnson,15,SOLD,coreysco50402
+Katin Houser / Kayshon Boutte,14,SOLD,raulcuadra
 Riley Leonard,16,SOLD,coreysco50402
 Zachariah Branch,13,SOLD,jcovers
 Xavier McKinney,13,SOLD,jcovers
@@ -91,60 +26,271 @@ Sonny Styles,13,SOLD,marshall98423
 Zay Flowers,15,SOLD,metroboom213
 Spencer Rattler,13,SOLD,jcovers
 Warren Moon,12,SOLD,msanchez30
+Keyjuan Brown / Keylan Rutledge,14,SOLD,alpinecollects
+Kyler Murray,13,SOLD,msanchez30
+Josh Jacobs,15,SOLD,msanchez30
+Joe Burrow,16,SOLD,travishan96152
 Savion Williams,6,SOLD,travishan96152
 Von Miller,16,SOLD,travishan96152
 Terrell Anderson,20,SOLD,travishan96152
 Rob Gronkowski,22,SOLD,travishan96152
 Terrance Carter Jr.,6,SOLD,saaabo
+Kaleb Johnson,11,SOLD,darian2023
 Tommy Tremble,13,SOLD,darian2023
 Vicari Swain,17,SOLD,metroboom213
+Luther Burden III,15,SOLD,metroboom213
+MarShawn Lloyd / Marvin Mims Jr.,11,SOLD,strazach
+Nick Bosa,12,SOLD,eraddajerk
 Will Shipley,17,SOLD,metroboom213
 Zach Allen / Marshall Faulk,11,SOLD,marshall98423
+Malik Willis,13,SOLD,metroboom213
 Steve Atwater,13,SOLD,jcovers
+Mikey Matthews / Minkah Fitzpatrick,14,SOLD,metroboom213
+Kyri Shoels / Laiatu Latu,12,SOLD,jcovers
+Nate Boerkircher,11,SOLD,darian2023
+Maxx Crosby,11,SOLD,darian2023
 Teitum Tuioti,14,SOLD,darian2023
 Troy Polamalu,14,SOLD,darian2023
 Trevor Etienne,13,SOLD,jcovers
+Kayden McDonald,13,SOLD,tgunzo
 Tez Johnson,14,SOLD,darian2023
 Romello Height,11,SOLD,jcovers
+Laremy Tunsil / Lawson Luckie,10,SOLD,metroboom213
+Randy Moss,13,SOLD,metroboom213
 Zion Young,14,SOLD,metroboom213
 Ryan Browne,15,SOLD,darian2023
+Kyren Williams,10,SOLD,darian2023
 Taylen Green,15,SOLD,darian2023
 Rashod Bateman,14,SOLD,darian2023
+Tom Brady,13,SOLD,darian2023
 William Perry,12,SOLD,jcovers
+Mason Taylor / Tyler Allgeier,12,SOLD,jcovers
 Yhonzae Pierre,15,SOLD,metroboom213
 Ray Lewis,17,SOLD,metroboom213
 Rhamondre Stevenson,13,SOLD,darian2023
+Juwan Johnson / Kaden Shields-Dutton,6,SOLD,mikeyb13662
+Ladd McConkey,10,SOLD,mikeyb13662
+Kyle Monangai,10,SOLD,marshall98423
 Tyler Guyton,11,SOLD,darian2023
+Josh Allen,13,SOLD,darian2023
 Tyjae Spears,15,SOLD,darian2023
+Khalil Shakir / Khobie Martin,15,SOLD,metroboom213
+Luke Schoonmaker / Lunch Winfield,13,SOLD,metroboom213
 Sterling Sharpe,13,SOLD,metroboom213
 Rueben Bain Jr.,11,SOLD,mikeyb13662
 Walter Payton,13,SOLD,darian2023
 Xavier Worthy,13,SOLD,darian2023
 T'Vondre Sweat / O'Cyrus Torrence,11,SOLD,darian2023
+Kenny Clark / Kevin Riley,9,SOLD,darian2023
+Kam Chancellor / Kamren Kinchens,13,SOLD,darian2023
+Mike Washington Jr.,11,SOLD,darian2023
 Tyson Bagent,11,SOLD,darian2023
 Tucker Kraft,13,SOLD,darian2023
 Vita Vea,14,SOLD,metroboom213
+Makai Lemon,13,SOLD,metroboom213
 Roger Craig,10,SOLD,mikeyb13662
+Michael Pittman Jr.,11,SOLD,chrispretr
 Steve Largent,11,SOLD,apizzle007
 Taysom Hill / Phil Simms,11,SOLD,mikeyb13662
 Tank Bigsby,13,SOLD,msanchez30
 Rod Woodson,13,SOLD,darian2023
+Rachaad White,13,SOLD,msanchez30
 Tre Tucker,13,SOLD,chrispretr
 Wayne Knight,11,SOLD,mikeyb13662
 Terrell Davis,11,SOLD,mikeyb13662
+Kamari Lassiter / Kamario Taylor,15,SOLD,metroboom213
+Malachi Fields,15,SOLD,metroboom213
 Thurman Thomas,13,SOLD,metroboom213
 Tre Harris III,12,SOLD,james00731
 Trey McBride,14,SOLD,darian2023
+Lamar Jackson,14,SOLD,darian2023
 Sam Roush,13,SOLD,james00731
+Micahi Danzy / Michael Mayer,11,SOLD,saaabo
+Mike Evans,12,SOLD,james00731
 Tyquan Thornton,13,SOLD,generaldan1996
 Re'Shaun Sanford,13,SOLD,yakefarm
 Travis Kelce,13,SOLD,msanchez30
 Vince Young,13,SOLD,chrispretr
+Kaelon Black,14,SOLD,james00731
+Matthew Golden,13,SOLD,mikeyb13662
 Zavion Thomas,13,SOLD,metroboom213
+Malachi Hosley / Malcolm Smith,15,SOLD,metroboom213
+Maurice Jones-Drew,14,SOLD,metroboom213
+Peyton Manning,14,SOLD,james00731
+KK Smith / K'Lavon Chaisson,13,SOLD,james00731
+Bear Bachmeier,13,SOLD,james00731
+Nico Collins,13,SOLD,yakefarm
+Leonard Moore / LeRoy Butler,11,SOLD,saaabo
+Lawrence Taylor,11,SOLD,saaabo
+Oronde Gadsden,7,SOLD,westcoastcardsdh
+Jaxson Dart,8,SOLD,wil4leiato
 T.J. Parker,16,SOLD,dp36901
 Tre Brown III / Ricky Williams,13,SOLD,apizzle007
+Caleb Downs,11,SOLD,yakefarm
+Max Iheanachor / Micah Ford,11,SOLD,strazach
+Nick Singleton,15,SOLD,jbone1706
 Terry McLaurin,13,SOLD,jbone1706
+Jaxon Smith-Njigba,11,SOLD,chrispretr
+Puka Nacua,11,SOLD,jbone1706
+Olaivavega Ioane / Brian Bosworth,10,SOLD,darian2023
+Cam Ward,13,SOLD,darian2023
+Malachi Lawrence / Ray Davis,11,SOLD,jbone1706
+Mansoor Delane,11,SOLD,apizzle007
 Tua Tagovailoa,13,SOLD,clenz29
+Montez Sweat / Na'eem Abdul-Rahim Gladding,13,SOLD,apizzle007
+Kadyn Proctor,13,SOLD,1ofnonesteve
+Kenneth Gainwell / Kenneth Grant,10,SOLD,msanchez30
+Omar Cooper Jr.,13,SOLD,clenz29
 Tee Higgins,14,SOLD,cashslabs
+Kobie Turner / Kool-Aid McKinstry,12,SOLD,cashslabs
+Nakobe Dean / Nate Wiggins,9,SOLD,apizzle007
 Terrance Ferguson,14,SOLD,cashslabs
-#149,1,OPEN,
+London Humphreys / Lotzeir Brooks,13,SOLD,clenz29
+Ollie Gordon II,12,SOLD,saaabo
+Rashee Rice,16,SOLD,metroboom213
+Jayden Maiava,17,SOLD,1ofnonesteve
+CJ Stroud,16,SOLD,prodbydev
+Mason Heintschel / Mason Mini,15,SOLD,darian2023
+Turbo Richard,15,SOLD,cashslabs
+Scotty Fox Jr.,14,SOLD,chrispretr
+Tyrone Tracy Jr.,13,SOLD,clenz29
+Roschon Johnson,12,SOLD,saaabo
+Trent Williams,10,SOLD,saaabo
+Nick Bolton / Nick Emmanwori,16,SOLD,darian2023
+Kevin Winston Jr. / Keon Coleman,14,SOLD,clenz29
+Tory Blaylock,14,SOLD,manonfire925
+Lukas Van Ness / Luke Kuechly,11,SOLD,saaabo
+Michael Turner / Mike Alstott,13,SOLD,shen12
+Rome Odunze,15,SOLD,metroboom213
+Omarion Hampton,13,SOLD,1ofnonesteve
+Kyle Juszczyk / Kyle Williams,13,SOLD,msanchez30
+Victor Snow,15,SOLD,clenz29
+Kenneth Walker III,10,SOLD,saaabo
+Kris Jenkins / Kwazi Gilmer,7,SOLD,saaabo
+Kirk Cousins,13,SOLD,darian2023
+Wyatt Young,15,SOLD,southslide85
+Josiah Trotter / Juelz Goff,15,SOLD,clenz29
+Richard Sherman,11,SOLD,1ofnonesteve
+Michael Wilson / Andre Reed,5,SOLD,saaabo
+Will Levis,14,SOLD,clenz29
+T.J. Hockenson,11,SOLD,chrispretr
+Payton Wilson / Quay Walker,13,SOLD,clenz29
+Quentin Johnston / Quenton Nelson,11,SOLD,darian2023
+Michael Vick,14,SOLD,metroboom213
+Parker Livingstone / Parker Washington,13,SOLD,1ofnonesteve
+Malik Washington / Mandrell Desir,13,SOLD,darian2023
+Ronde Barber,11,SOLD,clenz29
+Sam Darnold,11,SOLD,shen12
+Jordyn Tyson,15,SOLD,chrispretr
+Reed Blankenship / Danny White,11,SOLD,saaabo
+Sidney Stewart,15,SOLD,thehobbyclinic
+Kyle Pitts,15,SOLD,southslide85
+Trey Hendrickson,13,SOLD,apizzle007
+Pat Freiermuth / Pat Tillman,15,SOLD,eternaldeathslayer3
+Quinn Meinerz / Rashid Shaheed,15,SOLD,eternaldeathslayer3
+Russell Wilson,17,SOLD,southslide85
+Travis Etienne Jr.,17,SOLD,darian2023
+Tae Meadows,17,SOLD,dobi24
+KJ Duff / KJ Jackson,15,SOLD,dukiepie
+Fernando Mendoza,17,SOLD,tylerfra92974
+T.J. Moore,15,SOLD,apizzle007
+Kenny Minchey,7,SOLD,darian2023
+Max Klare,13,SOLD,southslide85
+Kaytron Allen,11,SOLD,rippen4you
+Ted Hurst,15,SOLD,southslide85
+Woody Marks,11,SOLD,rippen4you
+Michael Strahan,9,SOLD,darian2023
+Rodney Fields Jr.,15,SOLD,rippen4you
+Talanoa Hufanga,14,SOLD,metroboom213
+Joshua Karty / Joshua Moore,11,SOLD,chrispretr
+Larry Fitzgerald,15,SOLD,1ofnonesteve
+RJ Harvey,11,SOLD,darian2023
+Jadarian Price,13,SOLD,metroboom213
+Josh Hoover,10,SOLD,clenz29
+Tre Richardson,9,SOLD,cvojack
+Tony Pollard,10,SOLD,dobi24
+Tyler Warren,13,SOLD,clenz29
+Will Hammond,11,SOLD,cvojack
+Ricky Pearsall,13,SOLD,dobi24
+Will Lee III,15,SOLD,dobi24
+Robert Spillane,15,SOLD,dobi24
+Marcel Reed,13,SOLD,metroboom213
+Skyler Bell,12,SOLD,cvojack
+Tim Brown,7,SOLD,dobi24
+Rodney Tisdale Jr. / Jamaal Charles,12,SOLD,jasontan75548
+Michael Penix Jr.,11,SOLD,metroboom213
+Peter Woods / Chad Johnson,10,SOLD,dobi24
+Keldric Faulk,9,SOLD,southslide85
+Tacario Davis,11,SOLD,metroboom213
+LeSean McCoy,9,SOLD,metroboom213
+Marvin Harrison Jr.,10,SOLD,southslide85
+Trent McDuffie,7,SOLD,mloc51
+Khalil Mack,10,SOLD,jasontan75548
+Waymond Jordan,11,SOLD,clenz29
+TJ Abrams / Ricky Sanders,9,SOLD,myhelmet
+Tre Spivey,10,SOLD,jasontan75548
+Kyle Hamilton / Jonnu Smith,10,SOLD,jasontan75548
+Josh Downs / Josh Hines-Allen,6,SOLD,clenz29
+Ryan Niblett,8,SOLD,dobi24
+Nolan James Jr. / Olamide Zaccheaus,9,SOLD,chale_holmes
+Carnell Tate,10,SOLD,dobi24
+Marvis Parrish / Mason Graham,3,SOLD,mloc51
+Luke McCaffrey / Luke Musgrave,10,SOLD,chale_holmes
+Tetairoa McMillan,9,SOLD,clenz29
+Sammy Brown / Jack Ham,9,SOLD,chrispretr
+Sire Gaines,9,SOLD,chrispretr
+Trey Benson,10,SOLD,jasontan75548
+KC Concepcion,10,SOLD,savvysavv_n
+Uchenna Nwosu,7,SOLD,savvysavv_n
+Que'Sean Brown / Quinnen Williams,8,SOLD,chale_holmes
+Spencer Fano / Mike Quick,8,SOLD,chale_holmes
+Cade Klubnik,6,SOLD,mloc51
+Will Howard,8,SOLD,metroboom213
+TreVeyon Henderson,8,SOLD,msanchez30
+Xavier Legette,9,SOLD,dez52
+King Miller / Kirby Vorhees,7,SOLD,dez52
+Josh Cameron / Muhsin Muhammad,8,SOLD,jojo_bears
+Kurt Warner,8,SOLD,metroboom213
+Quinn Ewers,7,SOLD,msanchez30
+Keith Abney II / Cole Kmet,7,SOLD,myhelmet
+Zahir Mathis,9,SOLD,andrewwil40067
+Roquan Smith,8,SOLD,msanchez30
+Will Reichard,7,SOLD,rivertownrips
+LT Overton / Lucky Sutton,8,SOLD,rivertownrips
+Nik Bonitto / Nik McMillan,8,SOLD,rivertownrips
+Mark Andrews,7,SOLD,rivertownrips
+Kendrick Law / Kendrick Raphael,7,SOLD,clenz29
+Yannick Smith,7,SOLD,juniormar38670
+Michael Irvin,8,SOLD,rivertownrips
+Travis Hunter,7,SOLD,jojo_bears
+Will Johnson,8,SOLD,kingbertttt
+Quinshon Judkins,7,SOLD,kingbertttt
+Tony Romo,9,SOLD,kingbertttt
+Marco Jones / Marist Liufau,11,SOLD,dukiepie
+Yamir Knight,11,SOLD,chale_holmes
+Sean Taylor,11,SOLD,kingbertttt
+Travon Walker,12,SOLD,kingbertttt
+Sam LaPorta,9,SOLD,charliebvtg
+Tyreek Hill,9,SOLD,dukiepie
+Monroe Freeling,10,SOLD,saaabo
+Tony Boselli,10,SOLD,saaabo
+Terrell Suggs,10,SOLD,charliebvtg
+Ty Law,11,SOLD,dukiepie
+Zach Charbonnet,7,SOLD,saaabo
+Julian Neal / Junior Colson,10,SOLD,charliebvtg
+Mack Hollins / Makhi Hughes,9,SOLD,saaabo
+Carson Beck,9,SOLD,jasoncla48082
+Justin Joly / Steve Smith,5,SOLD,mloc51
+Lee Hunter / Tank Dell,7,SOLD,mloc51
+Sutton Smith,7,SOLD,chanceyburns
+Mike Sainristil / Mike Singletary,7,SOLD,myhelmet
+Nick Marsh / Nick Minicucci,8,SOLD,chanceyburns
+Micah Parsons,9,SOLD,southslide85
+Tony Gonzalez,7,SOLD,southslide85
+Will Anderson Jr.,8,SOLD,chanceyburns
+Omarion Miller / Ozzie Newsome,10,SOLD,chale_holmes
+Reggie Virgil,17,SOLD,chale_holmes
+Kaden Wetjen / Kaelan Chudzinski,21,SOLD,southslide85
+Tyler Shough,23,SOLD,chanceyburns
+Troy Aikman,21,SOLD,mloc51
+Shedeur Sanders,25,SOLD,southslide85

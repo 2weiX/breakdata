@@ -1,40 +1,77 @@
 spot,price,state,buyer
-Chaser 1🔥,,OPEN,
-Chaser 2🔥,,OPEN,
-Chaser 3🔥,,OPEN,
-Chaser 4🔥,,OPEN,
-Chaser 5🔥,,OPEN,
-Chaser 6🔥,,OPEN,
-Chaser 7🔥,,OPEN,
-Chaser 8🔥,,OPEN,
-Chaser 9🔥,,OPEN,
-Chaser 10🔥,,OPEN,
-Chaser 11🔥,,OPEN,
-Chaser 12🔥,,OPEN,
-Chaser 13🔥,,OPEN,
-PANTHERS,,OPEN,
-BENGALS,,OPEN,
-COWBOYS,,OPEN,
-LIONS,,OPEN,
-TEXANS,,OPEN,
-COLTS,,OPEN,
-RAIDERS,,OPEN,
-RAMS,,OPEN,
-DOLPHINS,,OPEN,
-VIKINGS,,OPEN,
-PATRIOTS,,OPEN,
-SAINTS,,OPEN,
-JETS,,OPEN,
-EAGLES,,OPEN,
-49ERS,,OPEN,
-SEAHAWKS,,OPEN,
-BUCCANEERS,,OPEN,
-COMMANDERS,,OPEN,
-SEC,,OPEN,
-BIG 12,,OPEN,
-ACC,,OPEN,
-BIG 10,,OPEN,
-INDEPENDENT,,OPEN,
-BIG SKY,,OPEN,
-HIGH SCHOOL,,OPEN,
-SANTA / SNOWMAN,,OPEN,
+#1,17,SOLD,nuckenfutz
+#2,17,SOLD,nuckenfutz
+#3,10,SOLD,nuckenfutz
+#4,13,SOLD,dustemall41
+#5,35,SOLD,sal_breaks
+#6,14,SOLD,sal_breaks
+BIG SKY,17,SOLD,sal_breaks
+#8,7,SOLD,derekwhi00812
+#9,14,SOLD,ronnieseven7
+COWBOYS,15,SOLD,jawdog
+Chaser 1🔥,15,SOLD,ronnieseven7
+#12,16,SOLD,ronnieseven7
+#13,13,SOLD,ronnieseven7
+#14,11,SOLD,ronnieseven7
+#15,17,SOLD,ronnieseven7
+BIG 12,14,SOLD,jawdog
+Chaser 13🔥,14,SOLD,ronnieseven7
+#18,13,SOLD,derekwhi00812
+Chaser 7🔥,17,SOLD,jawdog
+#20,17,SOLD,ronnieseven7
+Chaser 10🔥,17,SOLD,ronnieseven7
+SANTA / SNOWMAN,14,SOLD,derekwhi00812
+Chaser 4🔥,15,SOLD,ronnieseven7
+#24,13,SOLD,pi_314159
+#25,15,SOLD,pi_314159
+#26,17,SOLD,pi_314159
+#27,13,SOLD,ronnieseven7
+#28,15,SOLD,ronnieseven7
+#29,16,SOLD,ronnieseven7
+BUCCANEERS,15,SOLD,daltontho00308
+Chaser 5🔥,16,SOLD,ronnieseven7
+#32,13,SOLD,ronnieseven7
+#33,14,SOLD,ronnieseven7
+Chaser 2🔥,11,SOLD,pi_314159
+COMMANDERS,16,SOLD,williamgro90525
+#36,13,SOLD,pi_314159
+#37,14,SOLD,pi_314159
+#38,15,SOLD,sbjr82
+#39,13,SOLD,ronnieseven7
+Chaser 11🔥,13,SOLD,ronnieseven7
+#41,11,SOLD,pi_314159
+#42,13,SOLD,sbjr82
+Chaser 9🔥,15,SOLD,sbjr82
+Chaser 8🔥,11,SOLD,pi_314159
+VIKINGS,11,SOLD,pi_314159
+PANTHERS,11,SOLD,sbjr82
+Chaser 3🔥,10,SOLD,ronnieseven7
+#48,13,SOLD,nuckenfutz
+Chaser 12🔥,11,SOLD,nuckenfutz
+TEXANS,7,SOLD,nuckenfutz
+#51,5,SOLD,itachi0uchiha
+BENGALS,10,SOLD,culm3356
+#53,5,SOLD,itachi0uchiha
+SEC,8,SOLD,itachi0uchiha
+#55,5,SOLD,itachi0uchiha
+RAIDERS,8,SOLD,bdd160
+#57,9,SOLD,itachi0uchiha
+LIONS,8,SOLD,bdd160
+49ERS,8,SOLD,itachi0uchiha
+#60,7,SOLD,jjlafleur4458
+#61,9,SOLD,ambhen710
+#62,12,SOLD,ambhen710
+RAMS,42,SOLD,ambhen710
+Chaser 6🔥,29,SOLD,jjlafleur4458
+#65,7,SOLD,jjlafleur4458
+ACC,40,SOLD,lampztcg
+COLTS,11,SOLD,ambhen710
+BIG 10,7,SOLD,jjlafleur4458
+SAINTS,15,SOLD,todgers1
+SEAHAWKS,14,SOLD,williamgro90525
+HIGH SCHOOL,15,SOLD,williamgro90525
+EAGLES,17,SOLD,zbohme
+DOLPHINS,15,SOLD,todgers1
+PATRIOTS,19,SOLD,todgers1
+JETS,17,SOLD,joeyfatbags
+INDEPENDENT,70,SOLD,lampztcg

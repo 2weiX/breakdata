@@ -1,33 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,25,OPEN,
-Atlanta Falcons,8,OPEN,
-Baltimore Ravens,10,OPEN,
-Buffalo Bills,15,OPEN,
-Carolina Panthers,7,OPEN,
-Chicago Bears,16,OPEN,
-Cincinnati Bengals,12,OPEN,
-Cleveland Browns,14,OPEN,
-Dallas Cowboys,12,OPEN,
-Denver Broncos,15,OPEN,
+Arizona Cardinals,10,SOLD,deifmillan
+Atlanta Falcons,8,SOLD,deifmillan
+Baltimore Ravens,6,SOLD,deifmillan
+Buffalo Bills,25,SOLD,deifmillan
+Carolina Panthers,7,SOLD,deifmillan
+Chicago Bears,11,SOLD,cbach0
+Cincinnati Bengals,12,SOLD,paulpau99841
+Cleveland Browns,8,SOLD,paulpau99841
+Dallas Cowboys,8,SOLD,deifmillan
+Denver Broncos,9,SOLD,deifmillan
 Detroit Lions,8,SOLD,jeremyelv
-Green Bay Packers,8,OPEN,
-Houston Texans,6,OPEN,
-Indianapolis Colts,8,OPEN,
-Jacksonville Jaguars,8,OPEN,
-Kansas City Chiefs,20,OPEN,
-Las Vegas Raiders,40,OPEN,
-Los Angeles Chargers,10,OPEN,
-Los Angeles Rams,22,OPEN,
+Green Bay Packers,6,SOLD,deifmillan
+Houston Texans,4,SOLD,deifmillan
+Indianapolis Colts,1,SOLD,liamhawth
+Jacksonville Jaguars,8,SOLD,kingnarmer
+"Kansas City Chiefs IN BREAKS 1,2,3",25,SOLD,noautoinhere
+Las Vegas Raiders,28,SOLD,42_carl
+Los Angeles Chargers,6,SOLD,deifmillan
+Los Angeles Rams,11,SOLD,deifmillan
 Miami Dolphins,8,SOLD,jamesnev14725
-Minnesota Vikings,12,OPEN,
-New England Patriots,22,OPEN,
-New Orleans Saints,15,OPEN,
-New York Giants,18,OPEN,
-New York Jets,13,OPEN,
-Philadelphia Eagles,14,OPEN,
-Pittsburgh Steelers,12,OPEN,
-San Francisco 49ers,12,OPEN,
-Seattle Seahawks,12,OPEN,
-Tampa Bay Buccaneers,10,OPEN,
-Tennessee Titans,17,OPEN,
-Washington Commanders,12,OPEN,
+Minnesota Vikings,9,SOLD,deifmillan
+New England Patriots,19,SOLD,deifmillan
+New Orleans Saints,7,SOLD,paulpau99841
+New York Giants,15,SOLD,deifmillan
+New York Jets,8,SOLD,liamhawth
+Philadelphia Eagles,11,SOLD,deifmillan
+Pittsburgh Steelers,5,SOLD,liamhawth
+Seattle Seahawks,10,SOLD,kingnarmer
+Tampa Bay Buccaneers,7.2,SOLD,deifmillan
+Tennessee Titans,20,SOLD,deifmillan
+Washington Commanders,11,SOLD,paulpau99841
