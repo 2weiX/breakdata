@@ -1,33 +1,27 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,33,SOLD,dillonr3
+Atlanta Falcons,39,SOLD,dillonr3
+Baltimore Ravens,35,SOLD,miketbb3
+Buffalo Bills,34,SOLD,nmsasquatch
+Carolina Panthers,40,SOLD,miketbb3
+Chicago Bears,36,SOLD,dillonr3
+Denver Broncos,37,SOLD,dillonr3
+Detroit Lions,38,SOLD,patricia628
+Green Bay Packers,65,SOLD,miketbb3
+Houston Texans,75,SOLD,leoking1710
+Las Vegas Raiders,37,SOLD,dillonr3
+Los Angeles Chargers,41,SOLD,nmsasquatch
+Los Angeles Rams,35,SOLD,patricia628
+Minnesota Vikings,38,SOLD,patricia628
+New England Patriots,40,SOLD,patricia628
+New Orleans Saints,40,SOLD,jrezac15
+New York Giants,42,SOLD,dillonr3
+New York Jets,38,SOLD,anthonym03
+Philadelphia Eagles,28,SOLD,miketbb3
+San Francisco 49ers,35,SOLD,miketbb3
+Seattle Seahawks,40,SOLD,dillonr3
+Tennessee Titans,45,SOLD,dillonr3
+Washington Commanders,36,SOLD,patricia628
+#17,63,SOLD,peterrab53119
+"Cincinnati Bengals, Cleveland Browns, Dallas Cowboys, Indianapolis Colts, Jacksonville Jaguars, Kansas City Chiefs, Miami Dolphins, Pittsburgh Steelers, Tampa Bay Buccaneers",11,SOLD,406stewart
+nil,9,SOLD,kodeman52

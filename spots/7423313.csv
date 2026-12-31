@@ -1,26 +1,25 @@
 spot,price,state,buyer
-Boston Celtics,20,OPEN,
-Brooklyn Nets,35,OPEN,
-Charlotte Hornets,25,OPEN,
+Boston Celtics,15,SOLD,slickss
+Brooklyn Nets,25,SOLD,brycejor99788
+Charlotte Hornets,25,SOLD,drealb
 Chicago Bulls,50,SOLD,bigh_sportscards
 Cleveland Cavaliers / Pistons / Heat / Hawks / Blazers,65,SOLD,drealb
 Dallas Mavericks,65,SOLD,kostas80
-Denver Nuggets,20,OPEN,
+Denver Nuggets,15,SOLD,blueprintvintage
 Golden State Warriors / Wizards,100,SOLD,williamlance77
-Houston Rockets,20,OPEN,
-Indiana Pacers,15,OPEN,
+Houston Rockets,15,SOLD,blueprintvintage
+Indiana Pacers,10,SOLD,brycejor99788
 LA Clippers,25,SOLD,mills285
-LA Lakers,75,OPEN,
-Memphis Grizzlies,55,OPEN,
-Milwaukee Bucks,30,OPEN,
-Minnesota Timberwolves,20,OPEN,
-New Orleans Pelicans,20,OPEN,
+LA Lakers,45,SOLD,slickss
+Memphis Grizzlies,30,SOLD,wiserone
+Milwaukee Bucks,25,SOLD,drealb
+Minnesota Timberwolves,20,SOLD,brycejor99788
+New Orleans Pelicans,3,SOLD,brycejor99788
 New York Knicks,20,SOLD,williamlance77
-Oklahoma City Thunder,30,OPEN,
-Orlando Magic,15,OPEN,
+Oklahoma City Thunder,30,SOLD,brycejor99788
+Orlando Magic,10,SOLD,blueprintvintage
 Philadelphia Sixers,25,SOLD,fidj4985
-Phoenix Suns,15,OPEN,
+Phoenix Suns,6,SOLD,brycejor99788
 Sacramento Kings,60,SOLD,jasontru62316
 San Antonio Spurs,75,SOLD,kostas80
-Toronto Raptors,20,OPEN,
-Utah Jazz,55,OPEN,
+Toronto Raptors,5,SOLD,brycejor99788

@@ -1,6 +1,4 @@
 spot,price,state,buyer
-#1,25,OPEN,
-#2,25,OPEN,
 #3,25,OPEN,
 #4,25,OPEN,
 #5,25,OPEN,
@@ -8,12 +6,6 @@ spot,price,state,buyer
 #7,25,OPEN,
 #8,25,OPEN,
 #9,25,OPEN,
-#10,25,OPEN,
-#11,25,OPEN,
-#12,25,OPEN,
-#13,25,OPEN,
-#14,25,OPEN,
-#15,25,OPEN,
 #16,25,OPEN,
 #17,25,OPEN,
 #18,25,OPEN,
@@ -27,7 +19,15 @@ spot,price,state,buyer
 #26,25,OPEN,
 #27,25,OPEN,
 #28,25,OPEN,
-#29,25,OPEN,
 #30,25,OPEN,
 #31,25,OPEN,
-#32,25,OPEN,
+Denver Broncos,25,SOLD,blaketho74774
+Indianapolis Colts,25,SOLD,itzyxboogie
+Carolina Panthers,25,SOLD,hashytag
+Tampa Bay Buccaneers,25,SOLD,hashytag
+Baltimore Ravens,25,SOLD,hashytag
+Atlanta Falcons,25,SOLD,hashytag
+New York Giants,25,SOLD,principalbreaks
+Jacksonville Jaguars,25,SOLD,principalbreaks
+Washington Commanders,25,SOLD,itzyxboogie
+Las Vegas Raiders,25,SOLD,blaketho74774

@@ -1,6 +1,5 @@
 spot,price,state,buyer
 ATL - Avieon Terrell (A),5,OPEN,
-ATL - Bijan Robinson (P1),14.4,SOLD,nysportsfan
 ATL - Deion Sanders (A),8,OPEN,
 ATL - Drake London (A),10,OPEN,
 ATL - Harold Perkins Jr. (A),4,OPEN,
@@ -14,15 +13,11 @@ AZ - Larry Fitzgerald (A),8,OPEN,
 AZ - Trey McBride,1,SOLD,onefluover
 AZ/LAR - Kurt Warner (A),5,OPEN,
 BAL - Elijah Sarratt (A),4,OPEN,
-BAL - Ja'Kobi Lane (A),8,SOLD,btolle
 BAL - Jonathan Ogden (A),4,OPEN,
-BAL - Kyle Hamilton (A),4,SOLD,btolle
 BAL - Lamar Jackson (K),22.4,SOLD,nysportsfan
 BAL - Nate Wiggins (P1),4,OPEN,
 BAL - Ray Lewis (A),8,OPEN,
-BAL - Terrell Suggs (A),4,SOLD,btolle
 "BAL - Zay Flowers (A, P1)",14,OPEN,
-BAL - Zion Young (A),3.2,SOLD,btolle
 "BAL/TEN - Derrick Henry (A, UV, T)",28,OPEN,
 "BUF - Cornelius Bennett (A, T)",7,OPEN,
 BUF - Dalton Kincaid (P1),7,OPEN,
@@ -43,7 +38,6 @@ CIN - Andrei Iosivas (P1) / Amarius Mims (P1) / Kris Jenkins (P1),4,OPEN,
 CIN - Boomer Esiason (A),4,OPEN,
 "CIN - Chase Brown (A, P1)",7,OPEN,
 CIN - Joe Burrows (A),117,OPEN,
-"CLE - Bernie Kosar (A, T) / Shedeur Sanders",5,SOLD,kamiro92
 "CLE - Carson Schwesinger (A, GS)",10,OPEN,
 CLE - KC Concepcion (A),11,OPEN,
 CLE - Ozzie Newsome (A),4,OPEN,
@@ -66,7 +60,6 @@ GB - Dani Dennis-Sutton (A),5,OPEN,
 GB - Jordan Love,10,OPEN,
 GB - Josh Jacobs (A),4,OPEN,
 GB - Luke Musgrove (P1) / Marshawn Llyod (P1) / Dontayvion Wicks (P1),4,OPEN,
-GB - Matthew Golden (A),6,SOLD,kamiro92
 GB - Micah Parsons (UV),10,OPEN,
 "GB - Sterling Sharpe (A, T)",8,OPEN,
 HOU - CJ Stroud (P1) / Cade Stover (P1),42,OPEN,
@@ -86,7 +79,6 @@ KC - Garrett Nussmeier (A),8,OPEN,
 KC - Mansoor Delane (A),7,OPEN,
 KC - Peter Woods (A),4,OPEN,
 "KC - Rashee Rice (P1) / Xavier Worthy (A, P1)",8,OPEN,
-KC/SEA - Kenneth Walker III (A),5,SOLD,kamiro92
 LAC - Antonio Gates (A),4,OPEN,
 LAC - Brenen Thompson (A),4,OPEN,
 LAC - Joe Alt (P1),4,OPEN,
@@ -104,7 +96,6 @@ LAR - Max Klare (A),7,OPEN,
 "LV - Brock Bowers (A, P1) / Michael Mayer (P1)",28,OPEN,
 LV - Howie Long (A),4,OPEN,
 LV - Maxx Crosby (A),8,OPEN,
-LV - Mike Washington Jr. (A),3.5,SOLD,kamiro92
 LV - Tim Brown (A),4,OPEN,
 LV - Tre Tucker (P1),4,OPEN,
 MIA - Caleb Douglas (A),8,OPEN,
@@ -118,7 +109,6 @@ MIN - Randy Moss (A),8,OPEN,
 NE - Caleb Lomu (A),4,OPEN,
 "NE - Drake Maye (A, T, K, P1)",75,OPEN,
 NO - Archie Manning (A),4,OPEN,
-NO - Chris Olave (A),2.8,SOLD,kamiro92
 NO - Jordyn Tyson (A),24,OPEN,
 NO - Tyler Shough (A) / Drew Brees (A),24,OPEN,
 NYG - Arvell Reese (A),14,OPEN,
@@ -132,7 +122,6 @@ NYG/NYJ - Braelon Allen (P1) / Tyrone Tracy Jr. (P1) / Theo Johnson (P1),4,OPEN,
 NYJ - Breece Hall (A) / Garrett Wilson (A),14,OPEN,
 NYJ - David Bailey (A),8,SOLD,nysportsfan
 NYJ - Kenyon Sadiq (A),10,OPEN,
-NYJ - Omar Cooper Jr.,2.8,SOLD,kamiro92
 PHI - Brian Dawkins (A),4,OPEN,
 PHI - Cole Payton (A),4,OPEN,
 PHI - Eli Stowers,4,OPEN,
@@ -143,12 +132,10 @@ PHI - Saquon Barkley (A),18,OPEN,
 PHI - Tank Bigsby (P1) / Will Shipley (P1) / Jeremiah Trotter (P1),4,OPEN,
 PIT - Aaron Rodgers (A),8,OPEN,
 PIT - Drew Allar (A),33.6,SOLD,berncardy
-PIT - Germie Bernard (A),6.5,SOLD,kamiro92
 PIT - Jerome Bettis (A),4,OPEN,
 PIT - T.J. Watt (A),8,OPEN,
 SEA - Byron Murphy (P1) / Zach Charbonnet (P1) / George Holini (P1),4,OPEN,
 "SEA - Jaxon Smith-Njigba (A, UV, P1, GS)",48.8,SOLD,berncardy
-SEA/NYJ - Sam Darnold (A),6,SOLD,kamiro92
 SF - Brock Purdy (A),117,OPEN,
 SF - George Kittle (UV),10,OPEN,
 SF - Jacob Cowing (P1) / Jake Moody (P1),4,OPEN,
@@ -170,7 +157,6 @@ WAS - Sonny Styles (A),33,OPEN,
 WAS - Terry McLaurin (A),4,OPEN,
 ZZ - ATL Others,10,OPEN,
 ZZ - AZ Others,10,OPEN,
-ZZ - BAL Others,8,SOLD,btolle
 ZZ - BUF Others,11,OPEN,
 ZZ - CAR Others,11,OPEN,
 ZZ - CIN Others,11,OPEN,
