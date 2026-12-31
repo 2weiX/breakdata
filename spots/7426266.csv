@@ -1,18 +1,37 @@
 spot,price,state,buyer
-Minnesota Vikings,36,SOLD,duanevos
 Dallas Cowboys,7,SOLD,blackchill7
 Los Angeles Rams,26,SOLD,duanevos
 Buffalo Bills,30,SOLD,duanevos
-#5,24,SOLD,duanevos
 New England Patriots,11,SOLD,blackchill7
-Kansas City Chiefs,125,SOLD,duanevos
-Pittsburgh Steelers,30,SOLD,duanevos
+Pittsburgh Steelers,26,SOLD,derdav2008
 Jacksonville Jaguars,26,SOLD,blackchill7
 Arizona Cardinals,26,SOLD,916kid
-Houston Texans,31,SOLD,duanevos
+Houston Texans,28,SOLD,skollvikings
 New Orleans Saints,32,SOLD,kd2410
 Las Vegas Raiders,38,SOLD,duanevos
 Philadelphia Eagles,32,SOLD,kd2410
-Baltimore Ravens,35,SOLD,danadou
-Carolina Panthers,28,SOLD,skollvikings
-#17,1,OPEN,
+Baltimore Ravens,24,SOLD,duanevos
+Carolina Panthers,20,SOLD,kd2410
+#1,36,SOLD,duanevos
+Los Angeles Chargers,125,SOLD,duanevos
+Chicago Bears,30,SOLD,duanevos
+#11,31,SOLD,duanevos
+#15,35,SOLD,danadou
+"Detroit Lions, Kansas City Chiefs",31,SOLD,danadou
+Green Bay Packers,30,SOLD,s14nate
+New York Jets,32,SOLD,danadou
+San Francisco 49ers,29,SOLD,blackchill7
+#21,27,SOLD,skollvikings
+#22,31,SOLD,duanevos
+Atlanta Falcons,30,SOLD,danadou
+"Miami Dolphins, Minnesota Vikings",28,SOLD,skollvikings
+Cincinnati Bengals,18,SOLD,danadou
+Washington Commanders,25,SOLD,duanevos
+Indianapolis Colts,26,SOLD,danadou
+Cleveland Browns,27,SOLD,duanevos
+Denver Broncos,26,SOLD,skollvikings
+Tennessee Titans,26,SOLD,duanevos
+Tampa Bay Buccaneers,24,SOLD,916kid
+MISC,30,SOLD,danadou
+New York Giants,23,SOLD,blackchill7
+Seattle Seahawks,24,SOLD,duanevos

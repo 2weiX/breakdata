@@ -1,7 +1,7 @@
 spot,price,state,buyer
 Arizona Cardinals,21,OPEN,
 Atlanta Falcons,38,OPEN,
-Baltimore Ravens,9,OPEN,
+Baltimore Ravens,9,SOLD,jannik815
 Buffalo Bills,15,OPEN,
 Carolina Panthers,9,OPEN,
 Chicago Bears,18,OPEN,
@@ -35,10 +35,10 @@ Alabama Crimson Tide,30,OPEN,
 BYU Cougars,36,OPEN,
 Clemson Tigers,10,OPEN,
 Georgia Bulldogs,32,OPEN,
-Houston Cougars,10,OPEN,
+Houston Cougars,10,SOLD,jannik815
 Indiana Hoosiers,23,OPEN,
 LSU Tigers,29,OPEN,
-Miami Hurricanes,17,OPEN,
+Miami Hurricanes,17,SOLD,jannik815
 Michigan Wolverines,26,OPEN,
 Missouri Tigers,10,OPEN,
 Notre Dame Fighting Irish,32,OPEN,

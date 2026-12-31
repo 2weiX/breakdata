@@ -1,38 +1,39 @@
 spot,price,state,buyer
-CHASE 1,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-CHASE 2,,OPEN,
-Carolina Panthers,,OPEN,
-CHASE 3,,OPEN,
-CHASE 4,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-CHASE 5,,OPEN,
-Washington Commanders,,OPEN,
-Los Angeles Chargers,,OPEN,
-CHASE 6,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-CHASE 7,,OPEN,
-CHASE 8,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-CHASE 9,,OPEN,
-Pittsburgh Steelers,,OPEN,
-CHASE 10,,OPEN,
-CHASE 11,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-CHASE 12,,OPEN,
-Pack #1,,OPEN,
-Pack #2,,OPEN,
-Pack #3,,OPEN,
-Pack #4,,OPEN,
-Pack #5,,OPEN,
-Pack #6,,OPEN,
+CHASE 1,14,SOLD,bobbyswa63002
+Atlanta Falcons,6,SOLD,buckeyesrule
+Baltimore Ravens,9,SOLD,buckeyesrule
+CHASE 2,12,SOLD,bobbyswa63002
+Carolina Panthers,7,SOLD,kennyomar
+CHASE 3,6,SOLD,jo098
+CHASE 4,7,SOLD,bobbyswa63002
+Cleveland Browns,6,SOLD,blacklabel_cards
+Dallas Cowboys,7,SOLD,kennyomar
+Denver Broncos,8,SOLD,bobbyswa63002
+Detroit Lions,7,SOLD,buckeyesrule
+Green Bay Packers,6,SOLD,donald284
+Houston Texans,28,SOLD,buckeyesrule
+Indianapolis Colts,6,SOLD,buckeyesrule
+Jacksonville Jaguars,8,SOLD,jongill0603
+CHASE 5,6,SOLD,buckeyesrule
+Washington Commanders,6,SOLD,bobbyswa63002
+Los Angeles Chargers,6,SOLD,packs_on_packs124
+CHASE 6,6,SOLD,jongill0603
+Miami Dolphins,6,SOLD,buckeyesrule
+Minnesota Vikings,9,SOLD,buckeyesrule
+CHASE 7,6,SOLD,buckeyesrule
+CHASE 8,9,SOLD,donald284
+New York Giants,6,SOLD,buckeyesrule
+New York Jets,6,SOLD,buckeyesrule
+CHASE 9,8,SOLD,bobbyswa63002
+Pittsburgh Steelers,6,SOLD,donald284
+CHASE 10,7,SOLD,kennyomar
+CHASE 11,9,SOLD,kennyomar
+Tampa Bay Buccaneers,6,SOLD,blacklabel_cards
+CHASE 12,8,SOLD,bobbyswa63002
+Pack #1,7,SOLD,kennyomar
+Pack #2,8,SOLD,bobbyswa63002
+Pack #3,6,SOLD,bobbyswa63002
+Pack #4,6,SOLD,parker3333
+Pack #5,6,SOLD,resinfusion
+Pack #6,6,SOLD,bobbyswa63002
+#7,6,SOLD,jongill0603

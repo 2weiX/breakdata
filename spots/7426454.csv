@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Miscellaneous,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,2,SOLD,dukiepie
+Atlanta Falcons,148,SOLD,jasonotree
+Baltimore Ravens,205,SOLD,timelesscollection
+Buffalo Bills,130,SOLD,antme11
+Miscellaneous,193,SOLD,vegasmann
+Chicago Bears,125,SOLD,huiska
+Cincinnati Bengals,106,SOLD,michaelgri73841
+Cleveland Browns,230,SOLD,nickgallengallery
+Dallas Cowboys,230,SOLD,vegasmann
+Denver Broncos,50,SOLD,jasonotree
+Detroit Lions,121,SOLD,nickgallengallery
+Green Bay Packers,195,SOLD,vegasmann
+Houston Texans,8,SOLD,antme11
+Indianapolis Colts,2,SOLD,dukiepie
+Jacksonville Jaguars,137,SOLD,huiska
+Kansas City Chiefs,210,SOLD,vegasmann
+Las Vegas Raiders,44,SOLD,michaelgri73841
+Los Angeles Chargers,216,SOLD,vegasmann
+Los Angeles Rams,270,SOLD,timelesscollection
+Miami Dolphins,6,SOLD,adambaca9000
+Minnesota Vikings,138,SOLD,huiska
+New England Patriots,225,SOLD,vegasmann
+New Orleans Saints,3,SOLD,adambaca9000
+New York Giants,89,SOLD,jasonotree
+New York Jets,230,SOLD,nickgallengallery
+Philadelphia Eagles,200,SOLD,corey_hits
+Pittsburgh Steelers,177,SOLD,nickgallengallery
+San Francisco 49ers,215,SOLD,vegasmann
+Seattle Seahawks,11,SOLD,adambaca9000
+Tennessee Titans,152,SOLD,mshap2425
+Washington Commanders,210,SOLD,vegasmann
+#1,232,SOLD,marshall98423
+6,220,SOLD,vegasmann
+7,227,SOLD,vegasmann
+10,200,SOLD,timelesscollection
+13,208,SOLD,vegasmann
+16,205,SOLD,timelesscollection
+18,267,SOLD,timelesscollection
+19,195,SOLD,corey_hits
+23,210,SOLD,nickgallengallery
+24,149,SOLD,vegasmann
+"Tampa Bay Buccaneers, 25",126,SOLD,corey_hits
+26,200,SOLD,gaspullz
+28,80,SOLD,huiska
+"Carolina Panthers, 34",93,SOLD,huiska

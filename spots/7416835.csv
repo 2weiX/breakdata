@@ -4,10 +4,8 @@ spot,price,state,buyer
 #5,25,OPEN,
 #6,25,OPEN,
 #7,25,OPEN,
-#8,25,OPEN,
 #9,25,OPEN,
 #16,25,OPEN,
-#17,25,OPEN,
 #18,25,OPEN,
 #19,25,OPEN,
 #20,25,OPEN,
@@ -20,7 +18,6 @@ spot,price,state,buyer
 #27,25,OPEN,
 #28,25,OPEN,
 #30,25,OPEN,
-#31,25,OPEN,
 Denver Broncos,25,SOLD,blaketho74774
 Indianapolis Colts,25,SOLD,itzyxboogie
 Carolina Panthers,25,SOLD,hashytag
@@ -31,3 +28,6 @@ New York Giants,25,SOLD,principalbreaks
 Jacksonville Jaguars,25,SOLD,principalbreaks
 Washington Commanders,25,SOLD,itzyxboogie
 Las Vegas Raiders,25,SOLD,blaketho74774
+Arizona Cardinals,25,SOLD,phillywilly1972
+Miami Dolphins,25,SOLD,gagebogeys
+Minnesota Vikings,25,SOLD,phillywilly1972
