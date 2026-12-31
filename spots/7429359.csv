@@ -1,34 +1,39 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+New York Giants,57,SOLD,schett_bag
+Philadelphia Eagles,51,SOLD,schett_bag
+Los Angeles Rams,46,SOLD,schett_bag
+Green Bay Packers,68,SOLD,ifyouskunkmeurg4y
+Carolina Panthers,81,SOLD,ifyouskunkmeurg4y
+Kansas City Chiefs,81,SOLD,chranch1437
+Los Angeles Chargers,83,SOLD,el_mon
+Dallas Cowboys,73,SOLD,chranch1437
+Pittsburgh Steelers,73,SOLD,chranch1437
+San Francisco 49ers,72,SOLD,lesmo5738
+#11,73,SOLD,lesmo5738
+Washington Commanders,76,SOLD,chranch1437
+#13,79,SOLD,chranch1437
+Cleveland Browns,84,SOLD,matthewber22127
+#15,125,SOLD,chranch1437
+Baltimore Ravens,82,SOLD,matthewber22127
+#17,87,SOLD,chranch1437
+Cincinnati Bengals,80,SOLD,lesmo5738
+Las Vegas Raiders,79,SOLD,chranch1437
+#20,58,SOLD,lesmo5738
+Tennessee Titans,63,SOLD,ifyouskunkmeurg4y
+New York Jets,54,SOLD,ifyouskunkmeurg4y
+Houston Texans,54,SOLD,chino18025
+#24,53,SOLD,chino18025
+Buffalo Bills,57,SOLD,ifyouskunkmeurg4y
+Minnesota Vikings,51,SOLD,mbobbys
+Seattle Seahawks,51,SOLD,sammyking74
+MISC,62,SOLD,ifyouskunkmeurg4y
+Indianapolis Colts,68,SOLD,andrew_lippert
+Chicago Bears,75,SOLD,vicsvault1
+New Orleans Saints,54,SOLD,matthewber22127
+Jacksonville Jaguars,57,SOLD,jpendo11
+New England Patriots,63,SOLD,vicsvault1
+Detroit Lions,68,SOLD,jphillips169
+Denver Broncos,68,SOLD,vicsvault1
+Tampa Bay Buccaneers,25,SOLD,vicsvault1
+Atlanta Falcons,31,SOLD,alexcop72672
+"Arizona Cardinals, Miami Dolphins",30,SOLD,alexcop72672

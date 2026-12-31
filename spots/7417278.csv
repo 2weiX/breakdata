@@ -9,7 +9,6 @@ Dallas Cowboys,7,SOLD,cardsrfun1772
 Denver Broncos,8,SOLD,cmass22
 Detroit Lions,10,SOLD,stone_in_michigan
 Green Bay Packers/Cleveland Browns,5,SOLD,hollidaybreaks
-Houston Texans/Jacksonville Jags,6,OPEN,
 Indianapolis Colts,6,SOLD,cardsrfun1772
 Kansas City Chiefs/ New Orleans Saints,6,SOLD,hollidaybreaks
 Las Vegas Raiders,10,SOLD,driver2270
@@ -18,11 +17,9 @@ Miami Dolphins,6.4,SOLD,stmaad
 Minnesota Vikings,7.2,SOLD,stmaad
 New England Patriots,8,SOLD,mike_bl
 New York Giants,6,SOLD,tsweitzer
-Philadelphia Eagles/ NY Jets,5,OPEN,
 Pittsburgh Steelers,6,SOLD,cardsrfun1772
 San Francisco 49ers,8,SOLD,driver2270
 Seattle Seahawks,6.4,SOLD,adamp44
-Tennessee Titans/Oilers/TB Bucs,5,OPEN,
 Washington Commanders,5.6,SOLD,kylbod
 Alabama,7,SOLD,tsweitzer
 BYU,8.5,SOLD,db0932
@@ -32,7 +29,6 @@ Florida,9,SOLD,adamp44
 Georgia/Georgia Tech,11,SOLD,wlkfool
 Highschool/Houston/ASU/Arkansas,7,SOLD,mike_bl
 Indiana,10,SOLD,wlkfool
-Kansas/KState/Kentucky,5,OPEN,
 LSU/Memphis,10,SOLD,downtown_jb
 Miami,13,SOLD,adamp44
 Michigan,12,SOLD,driver2270
@@ -49,4 +45,8 @@ Stanford/TCU/Tennessee,3,SOLD,tomdev
 Texas,18,SOLD,driver2270
 Texas A&M/ TexasTech,8,SOLD,bfranklin78
 USC/UTAH,10,SOLD,adamp44
-Washington/Wisconsin/Virginia/WVU,5,OPEN,
+Houston Texans/Jacksonville Jags,3,SOLD,db0932
+Philadelphia Eagles/ NY Jets,3,SOLD,db0932
+Tennessee Titans/Oilers/TB Bucs,4,SOLD,kylbod
+Kansas/KState/Kentucky,3,SOLD,kylbod
+Washington/Wisconsin/Virginia/WVU,3,SOLD,stmaad

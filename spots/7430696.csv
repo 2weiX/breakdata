@@ -1,43 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Oklahoma St,,OPEN,
-Notre Dame,,OPEN,
-BYU,,OPEN,
-Georgia,,OPEN,
-Ohio St,,OPEN,
-Big 12 Others,,OPEN,
-Acc,,OPEN,
-Big Ten Others,,OPEN,
-SEC Others,,OPEN,
-All Other Schools,,OPEN,
+New York Jets,5,SOLD,nickspadafora4
+New England Patriots,6,SOLD,nickspadafora4
+Denver Broncos,5,SOLD,nickspadafora4
+Acc,4,SOLD,papaprimexo
+Chicago Bears,8,SOLD,nickspadafora4
+New Orleans Saints,8,SOLD,nickspadafora4
+Baltimore Ravens,8,SOLD,nickspadafora4
+Minnesota Vikings,6,SOLD,ph1660
+"Buffalo Bills, Green Bay Packers",15,SOLD,nickspadafora4
+"Big 12 Others, SEC Others",15,SOLD,nickspadafora4
+Dallas Cowboys,7,SOLD,ph1660
+Georgia,8,SOLD,nickspadafora4
+"Arizona Cardinals, BYU",17,SOLD,ph1660
+"Seattle Seahawks, Tampa Bay Buccaneers",16,SOLD,nickspadafora4
+"Oklahoma St, Ohio St",17,SOLD,ph1660
+"San Francisco 49ers, Washington Commanders",19,SOLD,nickspadafora4
+"Miami Dolphins, New York Giants",18,SOLD,ph1660
+"Indianapolis Colts, Pittsburgh Steelers",21,SOLD,nickspadafora4
+"Cleveland Browns, Big Ten Others",10,SOLD,ph1660
+"Carolina Panthers, Houston Texans",18,SOLD,ph1660
+"Atlanta Falcons, All Other Schools",23,SOLD,ph1660
+Los Angeles Chargers,9,SOLD,ph1660
+Philadelphia Eagles,7,SOLD,nickspadafora4
+Notre Dame,8,SOLD,nickspadafora4
+Las Vegas Raiders,5,SOLD,ph1660
+Cincinnati Bengals,8,SOLD,nickspadafora4
+Detroit Lions,8,SOLD,ph1660
+Los Angeles Rams,3,SOLD,papaprimexo
+Tennessee Titans,3,SOLD,nickspadafora4
+"Jacksonville Jaguars, Kansas City Chiefs",4,SOLD,nickspadafora4

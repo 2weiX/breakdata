@@ -1,9 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,26,SOLD,jon_henderson00
 Atlanta Falcons,20.4,SOLD,mikemiller76
-Baltimore Ravens,19,OPEN,
-Buffalo Bills,22,OPEN,
-Carolina Panthers,20,OPEN,
 Chicago Bears,26,SOLD,richieschiltzric
 Cincinnati Bengals,14,SOLD,veterans_breaks
 Cleveland Browns,14,SOLD,__joel
@@ -11,26 +8,29 @@ Denver Broncos,27,SOLD,__joel
 Detroit Lions,26,SOLD,tyland82
 Green Bay Packers,17,SOLD,onlyskippy
 Houston Texans,12,SOLD,jon_henderson00
-Indianapolis Colts,20,OPEN,
-Jacksonville Jaguars,12,OPEN,
 Kansas City Chiefs,12,SOLD,forkliftdriver
 Las Vegas Raiders,23,SOLD,hollywoodzcards
 Los Angeles Chargers,11.9,SOLD,jon_henderson00
-Los Angeles Rams,19,OPEN,
 Minnesota Vikings,24,SOLD,100footbacards
 New England Patriots,24,SOLD,__joel
-New Orleans Saints,28,OPEN,
 New York Giants,16,SOLD,richieschiltzric
 New York Jets,13,SOLD,veterans_breaks
-Philadelphia Eagles,13,OPEN,
-Pittsburgh Steelers,26,OPEN,
 San Francisco 49ers,28,SOLD,mikemiller76
 Seattle Seahawks,12,SOLD,jon_henderson00
-Tampa Bay Buccaneers,18,OPEN,
 Tennessee Titans,15,SOLD,__joel
 Washington Commanders,12,SOLD,onlyskippy
 ACC,65,SOLD,acardzknocklife
 BIG10,65,SOLD,__joel
-BIG12,32,OPEN,
-SEC,72,OPEN,
-"Notre Dame, High School & All others ",44,OPEN,
+Baltimore Ravens,19,SOLD,richieschiltzric
+Buffalo Bills,21,SOLD,thatcarddad
+Carolina Panthers,19,SOLD,6ten_breaks
+Indianapolis Colts,20,SOLD,hollywoodzcards
+Jacksonville Jaguars,12,SOLD,hollywoodzcards
+Los Angeles Rams,19,SOLD,richieschiltzric
+New Orleans Saints,23,SOLD,jon_henderson00
+Philadelphia Eagles,13,SOLD,richieschiltzric
+Pittsburgh Steelers,22,SOLD,jlightning77
+Tampa Bay Buccaneers,17,SOLD,__joel
+BIG12,27,SOLD,jon_henderson00
+SEC,72,SOLD,veterans_breaks
+"Notre Dame, High School & All others ",43,SOLD,savageripz2106

@@ -1,0 +1,45 @@
+spot,price,state,buyer
+Cincinnati Bengals,20,SOLD,schlorbeeesch
+Philadelphia Eagles,20,SOLD,bobbo2005
+#3,21,SOLD,paul02999
+#4,20,SOLD,schlorbeeesch
+SELECT BLASTER,20,SOLD,paul02999
+Carolina Panthers,20,SOLD,schwantech
+SELECT BLASTER,22,SOLD,canesthang5
+Detroit Lions,18,SOLD,schwantech
+SELECT BLASTER,10,SOLD,paul02999
+SELECT BLASTER,15,SOLD,roundboyz
+Jacksonville Jaguars,13,SOLD,roundboyz
+SELECT BLASTER,17,SOLD,mrbojangles14
+Tennessee Titans,11,SOLD,paul02999
+Seattle Seahawks,15,SOLD,mikejones0906
+SELECT BLASTER,18,SOLD,canesthang5
+New York Giants,12,SOLD,mrbojangles14
+San Francisco 49ers,14,SOLD,paul02999
+SELECT BLASTER,11,SOLD,justjason01
+SELECT BLASTER,16,SOLD,cre781
+Washington Commanders,15,SOLD,cre781
+New England Patriots,18,SOLD,paul02999
+Atlanta Falcons,16,SOLD,dinaberry
+Chicago Bears,16,SOLD,dinaberry
+Los Angeles Rams,16,SOLD,dinaberry
+SELECT BLASTER,15,SOLD,rich14843
+New Orleans Saints,2,SOLD,dinaberry
+Buffalo Bills,14,SOLD,dinaberry
+Las Vegas Raiders,9,SOLD,dinaberry
+Tampa Bay Buccaneers,14,SOLD,dinaberry
+Minnesota Vikings,14,SOLD,justjason01
+Baltimore Ravens,15,SOLD,dinaberry
+Pittsburgh Steelers,18,SOLD,endgame2026
+Arizona Cardinals,17,SOLD,mlfitzy
+Kansas City Chiefs,15,SOLD,mlfitzy
+Houston Texans,15,SOLD,justjason01
+Dallas Cowboys,14,SOLD,mlfitzy
+New York Jets,14,SOLD,paul02999
+Indianapolis Colts,17,SOLD,justjason01
+Denver Broncos,20,SOLD,matthewpiz58407
+Cleveland Browns,19,SOLD,mlfitzy
+Miami Dolphins,20,SOLD,herbwil72508
+Los Angeles Chargers,22,SOLD,mrbojangles14
+SELECT BLASTER,26,SOLD,mrbojangles14
+Green Bay Packers,22,SOLD,mrbojangles14

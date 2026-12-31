@@ -1,11 +1,9 @@
 spot,price,state,buyer
-Spot 1,,OPEN,
-Spot 2,,OPEN,
-Spot 3,,OPEN,
-Spot 4,,OPEN,
-Spot 5,,OPEN,
-Spot 6,,OPEN,
-Spot 7,,OPEN,
-Spot 8,,OPEN,
-Spot 9,,OPEN,
-Spot 10,,OPEN,
+Spot 4,1,SOLD,dogoodthings
+Spot 1,1,SOLD,johnh0561
+Spot 9,1,SOLD,dogoodthings
+Spot 10,1,SOLD,dogoodthings
+Spot 3,0.9,SOLD,dogoodthings
+Spot 6,1,SOLD,johnh0561
+Spot 7,1,SOLD,johnh0561
+#8,1,OPEN,
