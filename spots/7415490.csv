@@ -1,0 +1,60 @@
+spot,price,state,buyer
+#1,105,SOLD,vegasmann
+#2,110,SOLD,vegasmann
+Green Bay Packers,120,SOLD,vegasmann
+Dallas Cowboys,128,SOLD,vegasmann
+Cleveland Browns,185,SOLD,jacket36917
+New England Patriots,115,SOLD,vegasmann
+San Francisco 49ers,125,SOLD,vegasmann
+BOX #1,130,SOLD,henry73
+Houston Texans,132,SOLD,henry73
+#10,128,SOLD,vegasmann
+#11,130,SOLD,collinduol
+BOX #2,133,SOLD,ryan6985
+Baltimore Ravens,120,SOLD,vegasmann
+MISC.,138,SOLD,henry73
+#15,138,SOLD,vegasmann
+Detroit Lions,115,SOLD,big_timber
+New York Giants,110,SOLD,big_timber
+#18,131,SOLD,terminaltakes
+#19,125,SOLD,terminaltakes
+#20,132,SOLD,joeyf1977
+Kansas City Chiefs,190,SOLD,joeyf1977
+Philadelphia Eagles,195,SOLD,joeyf1977
+Chicago Bears,170,SOLD,joeyf1977
+Minnesota Vikings,160,SOLD,joeyf1977
+Pittsburgh Steelers,128,SOLD,terminaltakes
+#26,133,SOLD,terminaltakes
+#27,86,SOLD,henry73
+#28,55,SOLD,ianpena1123
+Denver Broncos,70,SOLD,jacket36917
+BOX #4,89,SOLD,jacket36917
+#31,85,SOLD,jacket36917
+Cincinnati Bengals,90,SOLD,collinduol
+#33,82,SOLD,ianpena1123
+#34,87,SOLD,ianpena1123
+Los Angeles Rams,92,SOLD,flycolumbus15
+Buffalo Bills,84,SOLD,ianpena1123
+#37,65,SOLD,ryan6985
+#38,48,SOLD,shaungil01242
+Seattle Seahawks,60,SOLD,ryan6985
+Indianapolis Colts,88,SOLD,joeyf1977
+BOX #3,92,SOLD,henry73
+Atlanta Falcons,53,SOLD,shaungil01242
+Tampa Bay Buccaneers,51,SOLD,ryan6985
+#44,54,SOLD,ryan6985
+Washington Commanders,54,SOLD,henry73
+#46,53,SOLD,joeyf1977
+#47,51,SOLD,shaungil01242
+#48,44,SOLD,ryan6985
+#49,54,SOLD,jacket36917
+Arizona Cardinals,44,SOLD,ryan6985
+#51,44,SOLD,henry73
+New York Jets,53,SOLD,trapoo
+Carolina Panthers,50,SOLD,joeyf1977
+Tennessee Titans,51,SOLD,trapoo
+New Orleans Saints,69,SOLD,joeyf1977
+Miami Dolphins,79,SOLD,joeyf1977
+Jacksonville Jaguars,93,SOLD,joeyf1977
+Los Angeles Chargers,160,SOLD,joeyf1977
+Las Vegas Raiders,27,SOLD,trapoo

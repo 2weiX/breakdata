@@ -1,32 +1,15 @@
 spot,price,state,buyer
-Arizona Cardinals,4,OPEN,
-Atlanta Falcons,5,OPEN,
-Baltimore Ravens,5,OPEN,
-Carolina Panthers,4,OPEN,
-Chicago Bears,6,OPEN,
-Cincinnati Bengals,5,OPEN,
-Cleveland Browns,5,OPEN,
-Dallas Cowboys,5,OPEN,
-Denver Broncos,5,OPEN,
-Detroit Lions,5,OPEN,
+Carolina Panthers,4,SOLD,sixsixrips
+"Chicago Bears, Bengals",8,SOLD,brolo25
+"Denver Broncos, Lions, Rams",10,SOLD,johnnythebarber77
 Green Bay Packers,8,SOLD,jacobmor36120
-Houston Texans,5,OPEN,
-Indianapolis Colts,4,OPEN,
-Jacksonville Jaguars,6,OPEN,
-Kansas City Chiefs,5,OPEN,
+"Indianapolis Colts, Browns, Ravems",12,SOLD,ehhhhdee720
+"Kansas City Chiefs, Steelers, giants,",12,SOLD,brolo25
 "Las Vegas Raiders, Bills",15,SOLD,ehhhhdee720
-Los Angeles Chargers,5,OPEN,
-Los Angeles Rams,5,OPEN,
-Miami Dolphins,4,OPEN,
-Minnesota Vikings,5,OPEN,
-New England Patriots,6,OPEN,
-New Orleans Saints,4,OPEN,
-New York Giants,6,OPEN,
-New York Jets,4,OPEN,
-Philadelphia Eagles,5,OPEN,
-Pittsburgh Steelers,5,OPEN,
+"Miami Dolphins, Chargers, Jags, Texans, Falcons",20,SOLD,brolo25
+"New Orleans Saints, Eagles",10,SOLD,johnnythebarber77
 San Francisco 49ers,6,SOLD,raiderdaryle
-Seattle Seahawks,5,OPEN,
-Tampa Bay Buccaneers,5,OPEN,
+"Seattle Seahawks, Jets, Vikings",10,SOLD,ehhhhdee720
+Tampa Bay Buccaneers,5,SOLD,sixsixrips
 Tennessee Titans,9,SOLD,jacobmor36120
-Washington Commanders,5,OPEN,
+"Washington Commanders, Cards, Cowboys, Patriots",16,SOLD,brolo25

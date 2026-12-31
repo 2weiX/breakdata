@@ -1,0 +1,45 @@
+spot,price,state,buyer
+#1,99,SOLD,case_or_skunk
+San Francisco 49ers,130,SOLD,case_or_skunk
+Chicago Bears,148,SOLD,ct2083
+#4,116,SOLD,case_or_skunk
+Dallas Cowboys,150,SOLD,case_or_skunk
+#6,175,SOLD,nick__bro
+Cleveland Browns,160,SOLD,nick__bro
+Detroit Lions,150,SOLD,case_or_skunk
+#9,165,SOLD,chranch1437
+#10,127,SOLD,chranch1437
+#11,170,SOLD,nick__bro
+Misc.,184,SOLD,nick__bro
+Los Angeles Chargers,166,SOLD,chranch1437
+Houston Texans,170,SOLD,chranch1437
+#15,160,SOLD,case_or_skunk
+Baltimore Ravens,130,SOLD,6capper
+New York Jets,165,SOLD,nick__bro
+Cincinnati Bengals,170,SOLD,nick__bro
+#19,175,SOLD,6capper
+Green Bay Packers,160,SOLD,case_or_skunk
+Los Angeles Rams,170,SOLD,case_or_skunk
+Tampa Bay Buccaneers,110,SOLD,husky23
+#23,120,SOLD,6capper
+#24,130,SOLD,6capper
+Minnesota Vikings,145,SOLD,husky23
+Buffalo Bills,138,SOLD,6capper
+Atlanta Falcons,136,SOLD,wencarter12
+Pittsburgh Steelers,140,SOLD,ronniegann
+#29,67,SOLD,husky23
+Arizona Cardinals,130,SOLD,husky23
+Jacksonville Jaguars,127,SOLD,chranch1437
+Las Vegas Raiders,100,SOLD,husky23
+Kansas City Chiefs,120,SOLD,case_or_skunk
+New Orleans Saints,81,SOLD,chranch1437
+Miami Dolphins,83,SOLD,cardflows
+New England Patriots,185,SOLD,6capper
+New York Giants,191,SOLD,6capper
+Philadelphia Eagles,64,SOLD,seljake
+Denver Broncos,57,SOLD,bglenn1522
+Washington Commanders,28,SOLD,6capper
+Carolina Panthers,17,SOLD,6capper
+Tennessee Titans,23,SOLD,nick__bro
+Seattle Seahawks,14,SOLD,case_or_skunk
+Indianapolis Colts,7,SOLD,seljake

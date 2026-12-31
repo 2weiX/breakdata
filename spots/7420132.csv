@@ -1,44 +1,70 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
-GG1,,OPEN,
-GG2,,OPEN,
-GG3,,OPEN,
-GG4,,OPEN,
-GG5,,OPEN,
-GG6,,OPEN,
-GG7,,OPEN,
-GG8,,OPEN,
-GG9,,OPEN,
-GG10,,OPEN,
+#1,240,SOLD,jkirish1
+#2,260,SOLD,jkirish1
+GG10,400,SOLD,jkirish1
+#4,360,SOLD,joetunstall3
+#5,335,SOLD,joetunstall3
+#6,405,SOLD,jkirish1
+GG1,390,SOLD,jkirish1
+#8,410,SOLD,jkirish1
+GG3,335,SOLD,joetunstall3
+Los Angeles Rams,335,SOLD,joetunstall3
+Kansas City Chiefs,313,SOLD,joedal21119
+#12,305,SOLD,joedal21119
+GG9,320,SOLD,joedal21119
+GG5,320,SOLD,camocarbon_andy
+Buffalo Bills,370,SOLD,jkirish1
+#16,410,SOLD,jkirish1
+#17,255,SOLD,joetunstall3
+GG7,400,SOLD,jkirish1
+#19,330,SOLD,joetunstall3
+#20,280,SOLD,trav0119
+#21,290,SOLD,trav0119
+GG4,285,SOLD,trav0119
+#23,495,SOLD,bluballz69
+#24,235,SOLD,jkirish1
+#25,440,SOLD,camocarbon_andy
+#26,330,SOLD,joetunstall3
+Dallas Cowboys,310,SOLD,joedal21119
+GG8,305,SOLD,joetunstall3
+Detroit Lions,320,SOLD,camocarbon_andy
+#30,255,SOLD,joedal21119
+New York Giants,270,SOLD,trav0119
+Green Bay Packers,145,SOLD,bryanb0604
+Houston Texans,190,SOLD,camocarbon_andy
+Cincinnati Bengals,200,SOLD,mpiik
+#35,205,SOLD,ggfittingsfatboy
+GG2,125,SOLD,bryanb0604
+Washington Commanders,200,SOLD,ggfittingsfatboy
+#38,170,SOLD,camocarbon_andy
+Seattle Seahawks,155,SOLD,camocarbon_andy
+Carolina Panthers,160,SOLD,charleshartz
+#41,113,SOLD,mpiik
+#42,155,SOLD,mpiik
+New England Patriots,175,SOLD,joetunstall3
+#44,170,SOLD,mpiik
+New York Jets,165,SOLD,southernstar1227
+Denver Broncos,170,SOLD,mpiik
+#47,175,SOLD,joedal21119
+#48,170,SOLD,joedal21119
+Los Angeles Chargers,165,SOLD,camocarbon_andy
+#50,205,SOLD,camocarbon_andy
+San Francisco 49ers,185,SOLD,joedal21119
+GG6,170,SOLD,mpiik
+Miami Dolphins,88,SOLD,camocarbon_andy
+Tennessee Titans,66,SOLD,jamesjen69
+Baltimore Ravens,64,SOLD,shaungil01242
+Chicago Bears,125,SOLD,mpiik
+Cleveland Browns,93,SOLD,gmilesbackup
+Minnesota Vikings,58,SOLD,gmilesbackup
+New Orleans Saints,44,SOLD,gmilesbackup
+Atlanta Falcons,42,SOLD,jamesjen69
+Indianapolis Colts,1,SOLD,jamesjen69
+Las Vegas Raiders,0,SOLD,certfieddegenerate
+Pittsburgh Steelers,81,SOLD,shaungil01242
+Arizona Cardinals,29,SOLD,gilbertjr74134
+#65,42,SOLD,dankwoodz123
+Tampa Bay Buccaneers,33,SOLD,breakingbigbill
+Philadelphia Eagles,25,SOLD,mewtwocollecting
+NIL,51,SOLD,camocarbon_andy
+Jacksonville Jaguars,30,SOLD,burkeyblk

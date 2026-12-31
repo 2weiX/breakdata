@@ -1,34 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+#1,560,SOLD,cromags
+MISC,600,SOLD,cromags
+Pittsburgh Steelers,600,SOLD,cromags
+#4,600,SOLD,cromags
+#5,670,SOLD,dkass75
+Cincinnati Bengals,688,SOLD,cromags
+Chicago Bears,710,SOLD,jdp44jags
+New York Giants,670,SOLD,dkass75
+Los Angeles Rams,636,SOLD,dkass75
+Baltimore Ravens,600,SOLD,dkass75
+#11,600,SOLD,baseballcardkid28
+#12,650,SOLD,tstar14
+Cleveland Browns,681,SOLD,tstar14
+Denver Broncos,660,SOLD,baseballcardkid28
+Minnesota Vikings,670,SOLD,tstar14
+#16,705,SOLD,tstar14
+#17,600,SOLD,baseballcardkid28
+Kansas City Chiefs,951,SOLD,tstar14
+#19,550,SOLD,baseballcardkid28
+#20,760,SOLD,baseballcardkid28
+Jacksonville Jaguars,620,SOLD,baseballcardkid28
+San Francisco 49ers,490,SOLD,baseballcardkid28
+Los Angeles Chargers,391,SOLD,baseballcardkid28
+#24,395,SOLD,cromags
+New York Jets,395,SOLD,baseballcardkid28
+Detroit Lions,520,SOLD,vibrating_gummy
+#27,470,SOLD,vibrating_gummy
+Carolina Panthers,590,SOLD,tstar14
+#29,770,SOLD,vibrating_gummy
+Buffalo Bills,510,SOLD,msteven2
+Green Bay Packers,480,SOLD,vibrating_gummy
+#32,471,SOLD,baseballcardkid28
+#33,670,SOLD,cromags
+#34,540,SOLD,tstar14
+#35,521,SOLD,tstar14
+#36,541,SOLD,tstar14
+Tampa Bay Buccaneers,485,SOLD,tstar14
+#38,510,SOLD,tstar14
+Dallas Cowboys,485,SOLD,cromags
+"Atlanta Falcons, Houston Texans, Washington Commanders",140,SOLD,djholz
+New England Patriots,1920,SOLD,chasingmonsters
+Philadelphia Eagles,255,SOLD,thealredteam
+Seattle Seahawks,46,SOLD,seamoon12321
+"Indianapolis Colts, Miami Dolphins",50,SOLD,djholz
+Las Vegas Raiders,22,SOLD,parlay
+"Arizona Cardinals, New Orleans Saints, Tennessee Titans",19,SOLD,going_postal
