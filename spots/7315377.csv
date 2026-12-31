@@ -1,33 +1,24 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,4,SOLD,andrewchi93001
+Atlanta Falcons,4,SOLD,djb04
+Buffalo Bills,5,SOLD,timmon1983
+Carolina Panthers,3,SOLD,andrewchi93001
+Chicago Bears,5,SOLD,dan82
+Cleveland Browns,5,SOLD,rocketjessie
+Detroit Lions,3,SOLD,timmon1983
+Houston Texans,1,SOLD,rambos_red_army
+Indianapolis Colts,3,SOLD,dan82
+Miami Dolphins,3,SOLD,timmon1983
+Minnesota Vikings,4,SOLD,aglaf
+New England Patriots,5,SOLD,timmon1983
+New York Jets,5,SOLD,dan82
+Seattle Seahawks,1,SOLD,louisbs3
+"Baltimore Ravens, Denver Broncos",8,SOLD,gavinres
+"Cincinnati Bengals, New Orleans Saints",8,SOLD,darrencox33909
+"Green Bay Packers, Jacksonville Jaguars",8,SOLD,dan82
+"Kansas City Chiefs, San Francisco 49ers",8,SOLD,rambos_red_army
+"Los Angeles Rams, Tampa Bay Buccaneers",8,SOLD,dan82
+"Los Angeles Chargers, Philadelphia Eagles",8,SOLD,gazbo060606
+"Tennessee Titans, Washington Commanders",8,SOLD,gazbo060606
+"New York Giants, Pittsburgh Steelers",8,SOLD,gazbo060606
+"Dallas Cowboys, Las Vegas Raiders",10,SOLD,ljwillz

@@ -1,59 +1,55 @@
 spot,price,state,buyer
-Arizona Cardinals,29,OPEN,
 Atlanta Falcons,35,OPEN,
 Baltimore Ravens,20,OPEN,
 Buffalo Bills,40,SOLD,kevfrombuffalo
-Carolina Panthers,39,OPEN,
+Carolina Panthers,30,SOLD,bencollectz21
 Chicago Bears,29,SOLD,southe07
-Cincinnati Bengals,26,OPEN,
+Cincinnati Bengals,22,SOLD,jbtherookie
 Cleveland Browns,17,OPEN,
 Dallas Cowboys & Longhorns ( Cammy ) ,129,SOLD,cammy1873
-Denver Broncos,81,OPEN,
-Detroit Lions,61,OPEN,
+Denver Broncos,79,OPEN,
+Detroit Lions,59,OPEN,
 Green Bay Packers,75,OPEN,
-Houston Texans,15,OPEN,
-Indianapolis Colts,49,OPEN,
+Houston Texans,15,SOLD,orkneybowl
+Indianapolis Colts,41,SOLD,sammysam26074
 Jacksonville Jaguars,15,OPEN,
 Kansas City Chiefs,27,SOLD,aglaf
 Las Vegas Raiders,45,OPEN,
-Los Angeles Chargers,33,OPEN,
 Los Angeles Rams,42,SOLD,coreybla65176
 Miami Dolphins,33,OPEN,
 Minnesota Vikings,45,OPEN,
 New England Patriots,45,SOLD,r3idy83
 New Orleans Saints,49,OPEN,
-New York Giants,59,OPEN,
 New York Jets,15.2,SOLD,stagbeetle
 Philadelphia Eagles,39,OPEN,
 Pittsburgh Steelers,52,SOLD,lewisjd11
 San Francisco 49ers,55.2,SOLD,matthewcal23691
 Seattle Seahawks,31.2,SOLD,demaeder
-Tampa Bay Buccaneers,41,OPEN,
-Tennessee Titans,19,OPEN,
+Tampa Bay Buccaneers,39,OPEN,
+Tennessee Titans,15,SOLD,orkneybowl
 Washington Commanders,36,OPEN,
-Alabama,41,OPEN,
-BYU,45,OPEN,
-Georgia ,79,OPEN,
 Oregon ,92.5,SOLD,sammysam26074
-LSU,49,OPEN,
-Texas A&M,36,OPEN,
-Texas Tech ,25,OPEN,
+LSU,42,SOLD,jbtherookie
+Texas Tech ,20,SOLD,ryanmor1873
 USC & Ole Miss ,97,SOLD,prawnbreakers_sean
 Ohio State,125,OPEN,
-Miami Hurricanes,81,OPEN,
+Miami Hurricanes,79,OPEN,
 Houston Cougars,39,OPEN,
 Michigan ,77,OPEN,
 Indiana ,51,OPEN,
 Oklahoma,29.6,SOLD,demaeder
 Oklahoma State,30,SOLD,cammy1873
 Penn State,31,OPEN,
-Clemson ,27,OPEN,
+Clemson ,20,SOLD,ljwillz
 California,17,SOLD,unique_sports
-Missouri,31,OPEN,
-Notre dame,79,OPEN,
+Missouri,26,SOLD,mphawk
+Notre dame,63.2,SOLD,vaughny01
 SMU & High School ,29,OPEN,
-South Carolina + Tennessee + Arizona State ,51,OPEN,
+South Carolina + Tennessee + Arizona State ,41,SOLD,kingswood_cards
 Florida State + Florida + North Carolina ,33.15,SOLD,lordfarquar
 Michigan State + Arkansas + illinois + TCU ,21,OPEN,
 Nebraska +Kansas State + Duke + Georgia Tech ,37,OPEN,
 Stanford + Minnesota + Pittsburgh + Washington,19,SOLD,whitby26
+Arizona Cardinals & Texas A&M,54,SOLD,cueben
+Los Angeles Chargers + Giants + Georgia ,135,SOLD,blower35
+BYU & Bama ,65,SOLD,unique_sports

@@ -1,8 +1,48 @@
 spot,price,state,buyer
-#1,132,SOLD,jdhome88
 New England Patriots,156,SOLD,spyy134
 Denver Broncos,138,SOLD,jdhome88
 Detroit Lions,138,SOLD,jdhome88
 Los Angeles Chargers,146,SOLD,jdhome88
 San Francisco 49ers,147,SOLD,alecburke23
-#7,1,OPEN,
+T,132,SOLD,jdhome88
+Minnesota Vikings,138,SOLD,allen2626
+T,112,SOLD,endzonechasers
+T,142,SOLD,everythinginsurance
+Pittsburgh Steelers,144,SOLD,everythinginsurance
+Kansas City Chiefs,140,SOLD,endzonechasers
+T,119,SOLD,antsanchez408
+Seattle Seahawks,138,SOLD,endzonechasers
+T,110,SOLD,delidad3
+T,137,SOLD,antsanchez408
+#16,140,SOLD,mclovins98
+Carolina Panthers,132,SOLD,endzonechasers
+Cleveland Browns,148,SOLD,everythinginsurance
+T,137,SOLD,everythinginsurance
+T,136,SOLD,endzonechasers
+Los Angeles Rams,140,SOLD,dstezzi44
+Atlanta Falcons,143,SOLD,everythinginsurance
+T,134,SOLD,everythinginsurance
+New York Giants,141,SOLD,delidad3
+MISC,131,SOLD,antsanchez408
+T,105,SOLD,endzonechasers
+Buffalo Bills,72,SOLD,endzonechasers
+Philadelphia Eagles,74,SOLD,dstezzi44
+Cincinnati Bengals,78,SOLD,antsanchez408
+Dallas Cowboys,66,SOLD,dstezzi44
+T,58,SOLD,everythinginsurance
+Las Vegas Raiders,62,SOLD,dstezzi44
+Washington Commanders,71,SOLD,everythinginsurance
+Chicago Bears,65,SOLD,dstezzi44
+T,36,SOLD,buzzy_sports
+Houston Texans,34,SOLD,buzzy_sports
+Tampa Bay Buccaneers,14,SOLD,jdharris23
+T,41,SOLD,jdharris23
+Green Bay Packers,86,SOLD,buzzy_sports
+Baltimore Ravens,62,SOLD,buzzy_sports
+New York Jets,24,SOLD,kitkat401
+New Orleans Saints,26,SOLD,bucksfan45
+Jacksonville Jaguars,24,SOLD,dstezzi44
+Tennessee Titans,32,SOLD,interestedparty
+Indianapolis Colts,13,SOLD,buzzy_sports
+Arizona Cardinals,13,SOLD,bucksfan45
+Miami Dolphins,11,SOLD,1of1sports

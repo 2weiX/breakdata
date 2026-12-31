@@ -1,34 +1,43 @@
 spot,price,state,buyer
-🧪 Arizona Cardinals 🔬,,OPEN,
-🧬 Atlanta Falcons ⚗️,,OPEN,
-⚡ Baltimore Ravens 🧫,,OPEN,
-🔮 Buffalo Bills ⚛️,,OPEN,
-🧲 Carolina Panthers 💥,,OPEN,
-🔬 Chicago Bears ☣️,,OPEN,
-☢️ Cincinnati Bengals 🧪,,OPEN,
-⚗️ Cleveland Browns 🧬,,OPEN,
-🧫 Dallas Cowboys 🔥,,OPEN,
-⚛️ Denver Broncos 🧲,,OPEN,
-💥 Detroit Lions 🔮,,OPEN,
-☣️ Green Bay Packers ⚡,,OPEN,
-🔥 Houston Texans ☢️,,OPEN,
-🧠 Indianapolis Colts 🦠,,OPEN,
-🦠 Jacksonville Jaguars 💉,,OPEN,
-💉 Kansas City Chiefs 🧬,,OPEN,
-🧪 Las Vegas Raiders ⚡,,OPEN,
-🔬 Los Angeles Chargers ⚛️,,OPEN,
-🧬 Los Angeles Rams 💥,,OPEN,
-⚗️ Miami Dolphins 🧲,,OPEN,
-🧫 Minnesota Vikings 🔮,,OPEN,
-⚛️ New England Patriots ☢️,,OPEN,
-🧲 New Orleans Saints ☣️,,OPEN,
-⚡ New York Giants 🧠,,OPEN,
-🔮 New York Jets 🦠,,OPEN,
-💥 Philadelphia Eagles 🧪,,OPEN,
-☢️ Pittsburgh Steelers 🔬,,OPEN,
-☣️ San Francisco 49ers ⚗️,,OPEN,
-🔥 Seattle Seahawks 🧫,,OPEN,
-🧠 Tampa Bay Buccaneers ⚡,,OPEN,
-🦠 Tennessee Titans ⚛️,,OPEN,
-💉 Washington Commanders 🔥,,OPEN,
-🧑‍🔬 MISC 🧪,,OPEN,
+🧪 Arizona Cardinals 🔬,34,SOLD,kingzoltar
+🧬 Atlanta Falcons ⚗️,32,SOLD,w8knnautique
+⚡ Baltimore Ravens 🧫,43,SOLD,jtyson03
+🔮 Buffalo Bills ⚛️,42,SOLD,amysch00647
+🧲 Carolina Panthers 💥,39,SOLD,sinellc
+🔬 Chicago Bears ☣️,40,SOLD,amysch00647
+☢️ Cincinnati Bengals 🧪,40,SOLD,w8knnautique
+⚗️ Cleveland Browns 🧬,29,SOLD,jtyson03
+🧫 Dallas Cowboys 🔥,45,SOLD,johnwyatt
+⚛️ Denver Broncos 🧲,40,SOLD,w8knnautique
+💥 Detroit Lions 🔮,37,SOLD,w8knnautique
+🦠 Jacksonville Jaguars 💉,34,SOLD,chilling91
+💉 Kansas City Chiefs 🧬,33,SOLD,joeyeeooo
+🧪 Las Vegas Raiders ⚡,70,SOLD,amysch00647
+🔬 Los Angeles Chargers ⚛️,34,SOLD,jtyson03
+🧬 Los Angeles Rams 💥,64,SOLD,nomercyripz
+⚗️ Miami Dolphins 🧲,33,SOLD,sinellc
+🧫 Minnesota Vikings 🔮,50,SOLD,nomercyripz
+⚛️ New England Patriots ☢️,1,SOLD,chilling91
+🧲 New Orleans Saints ☣️,34,SOLD,w8knnautique
+⚡ New York Giants 🧠,39,SOLD,johnwyatt
+🔮 New York Jets 🦠,32,SOLD,joeyeeooo
+💥 Philadelphia Eagles 🧪,41,SOLD,jtyson03
+☢️ Pittsburgh Steelers 🔬,36,SOLD,kingzoltar
+☣️ San Francisco 49ers ⚗️,30,SOLD,w8knnautique
+🔥 Seattle Seahawks 🧫,39,SOLD,amysch00647
+🧠 Tampa Bay Buccaneers ⚡,30,SOLD,jtyson03
+🦠 Tennessee Titans ⚛️,36,SOLD,jtyson03
+💉 Washington Commanders 🔥,36,SOLD,sinellc
+#1,38,SOLD,w8knnautique
+#6,32,SOLD,w8knnautique
+#9,42,SOLD,amysch00647
+#12,42,SOLD,w8knnautique
+#16,48,SOLD,w8knnautique
+#18,29,SOLD,w8knnautique
+#20,30,SOLD,jtyson03
+#26,34,SOLD,johnwyatt
+#27,38,SOLD,johnwyatt
+#29,42,SOLD,johnwyatt
+#31,41,SOLD,johnwyatt
+#32,41,SOLD,nomercyripz
+"☣️ Green Bay Packers ⚡, 🔥 Houston Texans ☢️, 🧠 Indianapolis Colts 🦠, 🧑‍🔬 MISC 🧪",46,SOLD,sinellc
