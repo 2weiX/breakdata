@@ -1,21 +1,21 @@
 spot,price,state,buyer
 CJ Carr,349,OPEN,
-Drew Mestemaker,349,OPEN,
+Drew Mestemaker,245,SOLD,atx1986
 Javian Osborne,349,OPEN,
-Darian Mensah,199,OPEN,
+Darian Mensah,140,SOLD,jt305
 Julian Sayin,169,OPEN,
 Trinidad Chambliss,169,OPEN,
 Joe Namath,145,OPEN,
-Keelon Russell,145,OPEN,
+Keelon Russell/ daniel hill,110,SOLD,legendsandlyrics
 Bear Bachmeier,159,OPEN,
 Charles Becker,139,OPEN,
 Barry Sanders,109,OPEN,
 Dante Moore,105,OPEN,
 Jayden Maiava,99,OPEN,
-Pat Tillman,99,OPEN,
+Pat Tillman,79.2,SOLD,nje21
 Peyton Manning,99,OPEN,
-Sean Taylor,99,OPEN,
-Gunner Stockton,89,OPEN,
+Sean Taylor,70,SOLD,jt305
+Gunner Stockton,65,SOLD,isoucy
 Caleb Hawkins,85,OPEN,
 Calvin Johnson,85,OPEN,
 Emmitt Smith,85,OPEN,
@@ -28,15 +28,15 @@ Cam Coleman,79,OPEN,
 Jaron-Keawe Sagapolutele,79,OPEN,
 Kewan Lacy,79,OPEN,
 Dakorien Moore,75,OPEN,
-Austin Simmons,69,OPEN,
+Austin Simmons,40,SOLD,piggpenpulls
 Drew Brees,69,OPEN,
 Adrian Peterson,65,OPEN,
 Anquan Boldin,65,OPEN,
 Brett Favre,65,OPEN,
 Brian Urlacher,65,OPEN,
-Chris Henry Jr.,65,OPEN,
+Chris Henry Jr.,50,SOLD,amorehart
 Dan Marino,65,OPEN,
-Joe Montana,65,OPEN,
+Joe Montana,45.5,SOLD,p1ay4keepzz
 John Mateer,65,OPEN,
 Johnny Manziel,65,OPEN,
 Julio Jones,65,OPEN,
@@ -50,7 +50,7 @@ Antonio Gates,49,OPEN,
 Drew Pearson,49,OPEN,
 John Elway,49,OPEN,
 Mark Bowman,49,OPEN,
-Mark Fletcher Jr.,49,OPEN,
+Mark Fletcher Jr.,35,SOLD,jt305
 Ray Lewis,49,OPEN,
 Rob Gronkowski,49,OPEN,
 Rod Smith,49,OPEN,
@@ -79,38 +79,37 @@ Ryan Wingo,35,OPEN,
 Evan Stewart,29,OPEN,
 Joey McGuire,29,OPEN,
 TJ Moore,29,OPEN,
-Tony Gonzalez,29,OPEN,
+Tony Gonzalez,21,SOLD,beazyb22
 Will Hammond,29,OPEN,
 DeAndre Hopkins,20.3,SOLD,briangar04481
 Earl Campbell,29,OPEN,
 Jim Zorn,29,OPEN,
 Mario Craver,29,OPEN,
-Rocco Becht,29,OPEN,
+Rocco Becht,15,SOLD,piggpenpulls
 Steve Largent,29,OPEN,
 Brian Bosworth,25,OPEN,
-Dia Bell,25,OPEN,
+Dia Bell,17.5,SOLD,mike13jones
 Tony Casillas,25,OPEN,
 Bowe Bentley,25,OPEN,
 Luke Kuechly,25,OPEN,
 Jordan Faison,25,OPEN,
-Anthony Colandrea,25,OPEN,
-Antonio Brown,25,OPEN,
+Anthony Colandrea,17.5,SOLD,andrewolson84
+Antonio Brown,18,SOLD,beazyb22
 Drake Lindsey,25,OPEN,
 J'Koby Williams,25,OPEN,
 King Miller,25,OPEN,
 Trent Mosley,25,OPEN,
-Daniel Hill,19,OPEN,
 Davis Warren,19,OPEN,
 Deuce Alexander,19,OPEN,
 Dylan Raiola,19,OPEN,
 Isaiah Sategna III,19,OPEN,
 Michael Vick,19,OPEN,
 Turbo Richard,19,OPEN,
-Alessio Milivojevic,19,OPEN,
-Avery Johnson,19,OPEN,
+Alessio Milivojevic,14,SOLD,isoucy
+Avery Johnson,10,SOLD,piggpenpulls
 Colton Joseph,19,OPEN,
 Micah Ford,19,OPEN,
-Patrick Willis,19,OPEN,
+Patrick Willis,14.49,SOLD,olas81
 Sterling Sharpe,19,OPEN,
 Messiah Hampton,15,OPEN,
 Terrell Davis,15,OPEN,
@@ -118,7 +117,7 @@ Antonio Freeman,15,OPEN,
 Ashton Daniels,15,OPEN,
 Brandon Inniss,15,OPEN,
 Chauncey Bowens,15,OPEN,
-Colt McCoy/Vince Young,15,OPEN,
+Colt McCoy/Vince Young,7,SOLD,yeager76
 Cris Carter,15,OPEN,
 Curt Warner,15,OPEN,
 Derrick Brooks,15,OPEN,
@@ -126,12 +125,12 @@ Dez Bryant,15,OPEN,
 Donald Driver,15,OPEN,
 Earl Thomas III,15,OPEN,
 Eddie George,15,SOLD,kimmat86167
-Fred Biletnikoff,15,OPEN,
+Fred Biletnikoff,5,SOLD,johngre68698
 Jim Kelly,15,OPEN,
 Julius Peppers,15,OPEN,
 Kerry Collins,15,OPEN,
 Michael Irvin,15,OPEN,
-Reggie Wayne,15,OPEN,
+Reggie Wayne,10.5,SOLD,isoucy
 Richard Sherman,15,OPEN,
 Ricky Williams,15,OPEN,
 Tim Brown,15,OPEN,
@@ -140,7 +139,7 @@ Winston Watkins Jr.,15,OPEN,
 Eric Dickerson,13,OPEN,
 Kam Chancellor,9.1,SOLD,snailssells
 Anthony Munoz,13,OPEN,
-Archie Griffin,13,OPEN,
+Archie Griffin,13,SOLD,kimmat86167
 Bo Jackson,10.4,SOLD,legendsandlyrics
 Desmond Howard,13,OPEN,
 Devin Hester,13,OPEN,
@@ -152,50 +151,50 @@ JJ Buchanan,13,OPEN,
 Jordan Marshall,13,OPEN,
 Kevin Jennings,13,OPEN,
 Marcus Stokes,13,OPEN,
-Michael Crabtree,13,OPEN,
+Michael Crabtree,4,SOLD,olas81
 Randall Cunningham,13,OPEN,
 Tony Dorsett,13,OPEN,
 Wes Welker,13,OPEN,
 Willis McGahee,13,OPEN,
-Arian Foster,11,OPEN,
+Arian Foster,1,SOLD,erspence
 Bernie Kosar,11,OPEN,
-Bodpegn Miller,11,OPEN,
-Braden Pegan,11,OPEN,
-Brandon Marshall,11,OPEN,
+Bodpegn Miller,2,SOLD,erspence
+Braden Pegan,2,SOLD,itztilli
+Brandon Marshall,7.7,SOLD,thecarddoctor22
 Bruce Smith,11,OPEN,
 Chris Chambers,11,OPEN,
 Chris Denson,11,OPEN,
 Christopher Vizzina,11,OPEN,
-Cutter Boley,11,OPEN,
-Dallas Wilson,11,OPEN,
-Daniel Odom,11,OPEN,
+Cutter Boley,5,SOLD,piggpenpulls
+Dallas Wilson,7.7,SOLD,snailssells
+Daniel Odom,1,SOLD,erspence
 Danny Amendola,11,OPEN,
-Dante Hall,11,OPEN,
+Dante Hall,2,SOLD,erspence
 DeMarcus Ware,11,OPEN,
-Dezmen Roebuck,11,OPEN,
-Dwayne Bowe,11,OPEN,
+Dezmen Roebuck,1,SOLD,itztilli
+Dwayne Bowe,1,SOLD,erspence
 Emmett Mosley V,7.7,SOLD,yeager76
-Fred Taylor,11,OPEN,
+Fred Taylor,1,SOLD,erspence
 Isaiah Marshall,11,OPEN,
-Jack Ham,11,OPEN,
+Jack Ham,1,SOLD,erspence
 Jared Allen,11,OPEN,
 Javin Gordon,11,OPEN,
-Jayce Brown,11,OPEN,
+Jayce Brown,1,SOLD,johngre68698
 Jayden Wade,11,OPEN,
 Jeremy Shockey,11,OPEN,
-Jerome Bettis Jr.,11,OPEN,
+Jerome Bettis Jr.,7.7,SOLD,johngre68698
 Jimmy Graham,11,OPEN,
-Josh Gordon,11,OPEN,
+Josh Gordon,3,SOLD,erspence
 Justice Haynes,11,OPEN,
 Kaydon Finley,11,OPEN,
 Koby Howard,11,OPEN,
-Kordell Stewart,11,OPEN,
+Kordell Stewart,1,SOLD,johngre68698
 Marcus Allen,11,OPEN,
 Ottis Anderson,11,OPEN,
-Peyton Hillis,11,OPEN,
+Peyton Hillis,2,SOLD,erspence
 Peyton Lewis,11,OPEN,
 Raghib Rocket Ismail,11,OPEN,
-Roddy White,11,OPEN,
+Roddy White,2,SOLD,johngre68698
 Sedrick Alexander,11,OPEN,
 Tiki Barber,11,OPEN,
 Willie Parker,11,OPEN,
@@ -207,26 +206,26 @@ Clinton Portis/Frank Gore,9,OPEN,
 Jayden Denegal,9,OPEN,
 Madden Williams,9,OPEN,
 Walker Eget,9,OPEN,
-Yamir Knight,9,OPEN,
+Yamir Knight,1,SOLD,johngre68698
 Alex Perry,7,OPEN,
 Cam Cook,7,OPEN,
-Deion Sanders,7,OPEN,
+Deion Sanders,2,SOLD,johngre68698
 Jaron Pula,7,OPEN,
-Kenny Minchey,7,OPEN,
+Kenny Minchey,3,SOLD,johngre68698
 Kyson Brown,7,OPEN,
 Tyson Turner,7,OPEN,
-Braylon Staley,5,OPEN,
+Braylon Staley,1,SOLD,johngre68698
 Bryson Beaver,5,OPEN,
 Carson Boyd,5,OPEN,
 Chaston Ditta,5,OPEN,
 CJ Sadler,5,OPEN,
 Jake Delhomme,5,OPEN,
 Jayden Duke Scott,5,OPEN,
-Jett Thomalla,5,OPEN,
+Jett Thomalla,4,SOLD,johngre68698
 Kam Perry,5,OPEN,
 Kendrick Raphael,5,OPEN,
-KJ Jackson,5,OPEN,
+KJ Jackson,2,SOLD,isoucy
 Linkon Cure,5,OPEN,
 Naeem Burroughs,5,OPEN,
-Parker Livingstone,5,OPEN,
-Raleek Brown,5,OPEN,
+Parker Livingstone,2,SOLD,itztilli
+Raleek Brown,1,SOLD,erspence

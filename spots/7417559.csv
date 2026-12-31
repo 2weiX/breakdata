@@ -1,33 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Buffalo Bills,69,SOLD,gaucho_collects
+Denver Broncos,68,SOLD,littlecb
+#3,68,SOLD,beanius
+Detroit Lions,71,SOLD,mshane79
+Pittsburgh Steelers,68,SOLD,cbar75
+Minnesota Vikings,69,SOLD,beanius
+Houston Texans,73,SOLD,codycar96904
+New York Giants,73,SOLD,codycar96904
+Washington Commanders,71,SOLD,mshane79
+Philadelphia Eagles,74,SOLD,codycar96904
+Seattle Seahawks,73,SOLD,tannertat
+Tampa Bay Buccaneers,105,SOLD,tannertat
+Los Angeles Rams,94,SOLD,gaucho_collects
+Las Vegas Raiders,66,SOLD,mshane79
+Baltimore Ravens,62,SOLD,codycar96904
+#16,75,SOLD,tannertat
+Cincinnati Bengals,67,SOLD,codycar96904
+Cleveland Browns,110,SOLD,tannertat
+Arizona Cardinals,81,SOLD,bdjr7
+Tennessee Titans,74,SOLD,tannertat
+Dallas Cowboys,68,SOLD,gaucho_collects
+San Francisco 49ers,73,SOLD,bdjr7
+New York Jets,68,SOLD,bdjr7
+Kansas City Chiefs,75,SOLD,bdjr7
+New England Patriots,70,SOLD,gaucho_collects
+Jacksonville Jaguars,78,SOLD,bdjr7
+Atlanta Falcons,56,SOLD,dabus_sports_cards
+Green Bay Packers,60,SOLD,coachs_cardz
+New Orleans Saints,65,SOLD,tannertat
+Miami Dolphins,56,SOLD,mshane79
+Los Angeles Chargers,62,SOLD,gaucho_collects
+Indianapolis Colts,66,SOLD,gaucho_collects
+Chicago Bears,77,SOLD,gaucho_collects
+Carolina Panthers,59,SOLD,jburgee10

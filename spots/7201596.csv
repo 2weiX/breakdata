@@ -45,18 +45,16 @@ CIN - Boomer Esiason (A),5,OPEN,
 CIN - Joe Burrows (A) ,100,OPEN,
 "CLE - Bernie Kosar (A, T) / Shedeur Sanders",5,SOLD,kamiro92
 "CLE - Carson Schwesinger (A, GS)",10,OPEN,
-CLE - KC Concepcion (A),12,OPEN,
 CLE - Ozzie Newsome (A),4,OPEN,
 DAL - Brandon Aubrey (P1) / Brevyn Spann-Ford (P1) / Luke Schoonmaker (P1),4,OPEN,
 DAL - Caleb Downs (A),15,OPEN,
-"DAL - CeeDee Lamb (A, UV)",15,OPEN,
+"DAL - CeeDee Lamb (A, UV), DAL - Troy Aikman (A, T)",15,SOLD,rustyswt28
 DAL - Cooper Beebe (P1) / Tyler Guyton (P1) / Marist Liafau (P1),4,OPEN,
 "DAL - Dak Prescott (A, K) / Tony Romo (A)",30,OPEN,
 DAL - DeMarco Murray (A),4,OPEN,
 DAL - Dez Bryant (A),4,OPEN,
 DAL - George Pickens,4,SOLD,nickgideon
 DAL - Javonte Williams (A),5,OPEN,
-"DAL - Troy Aikman (A, T)",8,OPEN,
 "DEN - Bo Nix (A, K, P1) / John Elway (A)",65,OPEN,
 DEN - Pat Surtain II (A),10,OPEN,
 DEN - Terrell Davis (A),5,OPEN,
@@ -64,7 +62,7 @@ DEN - Von Miller (A),5,OPEN,
 "DET - Amon-Ra St. Brown (A, UV)",15,OPEN,
 GB - Dani Dennis-Sutton (A),6,OPEN,
 GB - Jordan Love,10,OPEN,
-GB - Josh Jacobs (A),5,OPEN,
+GB - Josh Jacobs (A),2,SOLD,reggie_white
 GB - Luke Musgrove (P1) / Marshawn Llyod (P1) / Dontayvion Wicks (P1),5,OPEN,
 GB - Matthew Golden (A),6,SOLD,kamiro92
 GB - Micah Parsons (UV),50,OPEN,
@@ -72,14 +70,14 @@ GB - Micah Parsons (UV),50,OPEN,
 HOU - CJ Stroud (P1) / Cade Stover (P1),30,OPEN,
 HOU - Nico Collins (A),9,OPEN,
 "HOU - Will Anderson Jr. (A, P1) / Calen Bullock (P1) / Henry To'oto'o (P1)",9,OPEN,
-IND - Anthony Richardson (P1) / Josh Downs (P1),10,OPEN,
+IND - Anthony Richardson (P1) / Josh Downs (P1),7,SOLD,cadensul91441
 IND - CJ Allen (A),5,OPEN,
 IND - Deion Burks (A) / Anthony Gould (P1),5,OPEN,
 IND - Jonathan Taylor (A),8,OPEN,
 IND - Tyler Warren (A),8,OPEN,
 JAX - Brenton Strange (P1) / Cam Little (P1),8,OPEN,
 "JAX - Brian Thomas Jr. (A, P1) / Parker Washington (P1)",10,OPEN,
-JAX - Trevor Lawrence (A),25,OPEN,
+"JAX - Trevor Lawrence (A), ",25,OPEN,
 "KC - Christian Okoye (A, T)",8,OPEN,
 KC - Emmett Johnson (A),15,OPEN,
 KC - Garrett Nussmeier (A),8,OPEN,
@@ -90,7 +88,6 @@ KC/SEA - Kenneth Walker III (A),5,SOLD,kamiro92
 LAC - Antonio Gates (A),5,OPEN,
 LAC - Brenen Thompson (A),5,OPEN,
 LAC - Joe Alt (P1),5,OPEN,
-"LAC - Justin Herbert (A, UV)",20,OPEN,
 "LAC - Ladd McConkey (A, P1) / Quentin Johnston (P1)",8,OPEN,
 LAC - Omarion Hampton (A),6,OPEN,
 LAR - Blake Corum (P1),6,OPEN,
@@ -104,7 +101,7 @@ LAR - Max Klare (A),7,OPEN,
 "LV - Brock Bowers (A, P1) / Michael Mayer (P1)",20,SOLD,kent9999
 LV - Fernando Mendoza (A) ,100,SOLD,figlar_th
 LV - Howie Long (A),5,OPEN,
-LV - Maxx Crosby (A),8,OPEN,
+LV - Maxx Crosby (A),4,SOLD,hellaboss
 LV - Mike Washington Jr. (A),5,SOLD,kamiro92
 LV - Tim Brown (A),5,OPEN,
 LV - Tre Tucker (P1),3.5,SOLD,kamiro92
@@ -155,7 +152,6 @@ SF - George Kittle (UV),10,SOLD,iowahawks12
 SF - Jacob Cowing (P1) / Jake Moody (P1),4,OPEN,
 SF - Joe Montana (A),8,OPEN,
 TB/CLE - Baker Mayfield,25,OPEN,
-TB - Emeka Egbuka (A),7,OPEN,
 TB - Jalen McMillan (P1) / Chris Braswell (P1) / Graham Barton (P1),5,OPEN,
 TB - Rueben Bain Jr. (A),5,OPEN,
 TB - Ted Hurst (A),3.5,SOLD,kamiro92
@@ -203,3 +199,6 @@ ZZ - SF others ,7,SOLD,dabearsmongo
 ZZ - SEA others ,10,OPEN,
 ZZ - TB others ,10,SOLD,thecardboardbandit
 "Patrick Mahomes (A, UV)",120,OPEN,
+TB - Emeka Egbuk (A),7,OPEN,
+CLE - KC Concepcion (A),12,OPEN,
+"LAC - Justin Herbert (A, UV)",20,OPEN,

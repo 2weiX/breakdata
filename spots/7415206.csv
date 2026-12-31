@@ -1,34 +1,36 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-misc,,OPEN,
+San Francisco 49ers,397,SOLD,packheights
+Pittsburgh Steelers,391,SOLD,dangsheesh
+Chicago Bears,367,SOLD,packheights
+Baltimore Ravens,385,SOLD,packheights
+Cincinnati Bengals,371,SOLD,surfman2025
+Los Angeles Chargers,331,SOLD,surfman2025
+Philadelphia Eagles,385,SOLD,kpey7
+#8,270,SOLD,packheights
+#9,326,SOLD,awesomealexyt24
+Dallas Cowboys,381,SOLD,packheights
+New England Patriots,398,SOLD,packheights
+#12,331,SOLD,surfman2025
+#13,266,SOLD,surfman2025
+#14,246,SOLD,packheights
+misc,280,SOLD,selling777
+Kansas City Chiefs,220,SOLD,selling777
+Jacksonville Jaguars,240,SOLD,surfman2025
+Minnesota Vikings,245,SOLD,surfman2025
+Washington Commanders,265,SOLD,pinnacle307
+Arizona Cardinals,360,SOLD,pinnacle307
+Carolina Panthers,460,SOLD,pinnacle307
+#22,315,SOLD,dabaum
+Tennessee Titans,260,SOLD,dabaum
+Denver Broncos,295,SOLD,lukethebaum
+Los Angeles Rams,220,SOLD,surfman2025
+New York Jets,140,SOLD,foxracer0127
+Buffalo Bills,180,SOLD,foxracer0127
+Cleveland Browns,170,SOLD,heep359
+New York Giants,403,SOLD,youbetta
+Green Bay Packers,245,SOLD,dabaum
+Detroit Lions,165,SOLD,foxracer0127
+Tampa Bay Buccaneers,10,SOLD,youbetta
+"Atlanta Falcons, Houston Texans",100,SOLD,lukethebaum
+"Indianapolis Colts, Las Vegas Raiders",73,SOLD,cuhweef46
+"Miami Dolphins, New Orleans Saints, Seattle Seahawks",74,SOLD,trippyspain
