@@ -1,0 +1,30 @@
+spot,price,state,buyer
+Los Angeles Rams,29,SOLD,john_1031
+Kansas City Chiefs,32,SOLD,bignrich
+Tampa Bay Buccaneers,34,SOLD,john_1031
+New England Patriots,36,SOLD,danville1207
+Cincinnati Bengals,29,SOLD,espi110
+#6,33,SOLD,espi110
+New York Giants,34,SOLD,john_1031
+Tennessee Titans,35,SOLD,john_1031
+Seattle Seahawks,36,SOLD,john_1031
+New York Jets,36,SOLD,joshgre03042
+#11,37,SOLD,john_1031
+Buffalo Bills,37,SOLD,john_1031
+#13,37,SOLD,john_1031
+Chicago Bears,50,SOLD,john_1031
+#15,34,SOLD,espi110
+Indianapolis Colts,33,SOLD,littlecb
+Los Angeles Chargers,30,SOLD,wrx05
+New Orleans Saints,36,SOLD,john_1031
+Cleveland Browns,38,SOLD,wrx05
+#20,32,SOLD,espi110
+Arizona Cardinals,40,SOLD,john_1031
+Washington Commanders,22,SOLD,wrx05
+#23,36,SOLD,joshgre03042
+Dallas Cowboys,32,SOLD,joshgre03042
+Denver Broncos,30,SOLD,espi110
+Minnesota Vikings,50,SOLD,john_1031
+Detroit Lions,30,SOLD,joshgre03042
+Atlanta Falcons,30,SOLD,rafdaniel
+#29,1,OPEN,

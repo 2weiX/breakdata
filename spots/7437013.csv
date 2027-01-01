@@ -1,12 +1,12 @@
 spot,price,state,buyer
-ACC Combo - BC / FSU / GT / NC State / UNC / UVA,39,OPEN,
+ACC Combo - BC / FSU / GT / NC State / UNC / UVA,29,SOLD,farverchristopher0
 American Combo - Memphis / Tulsa,7,SOLD,bombsquad_sportscards
 Big 12 Combo - Arizona / Houston / UCF,19,OPEN,
 Big Ten Combo - Iowa / MD / NU / Purdue / UCLA,39,OPEN,
 Delaware,9,SOLD,ju1ior
 MAC Combo - Akron / Western Michigan,6,OPEN,
 Mountain West Combo - New Mexico / UNLV / Wyoming,8,OPEN,
-Pac-12 Combo - Fresno St / Oregon St / SDSU / TXST / WSU,29,OPEN,
+Pac-12 Combo - Fresno St / Oregon St / SDSU / TXST / WSU,23.2,SOLD,filly86
 Sun Belt Combo - James Madison / Louisiana,19,OPEN,
 Alabama,49,OPEN,
 Arizona State,49,OPEN,
@@ -35,13 +35,13 @@ Michigan,59,OPEN,
 Michigan State,29,OPEN,
 Minnesota,19,OPEN,
 Mississippi State,59,OPEN,
-Missouri,39,OPEN,
+Missouri,31.2,SOLD,kyates80
 Nebraska,29,OPEN,
 Notre Dame,109,OPEN,
 Ohio State,42,OPEN,
 Oklahoma,39,OPEN,
 Oklahoma State,59,OPEN,
-Ole Miss,29,OPEN,
+Ole Miss,23.2,SOLD,filly86
 Oregon,59,OPEN,
 Penn State,25,OPEN,
 Pittsburgh,25,OPEN,
@@ -56,7 +56,7 @@ Texas,109,OPEN,
 Texas A&M,49,OPEN,
 Texas Tech,39,OPEN,
 UConn,5,OPEN,
-USC,29,OPEN,
+USC,23.2,SOLD,filly86
 Utah,31.2,SOLD,bombsquad_sportscards
 Vanderbilt,39,OPEN,
 Wake Forest,29,OPEN,
