@@ -1,32 +1,33 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-CHASER 1,,OPEN,
-CHASER 2,,OPEN,
-Cincinnati Bengals,,OPEN,
-Dallas Cowboys,,OPEN,
-CHASER 3,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-CHASER 4,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 5,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-CHASER 6,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 7,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-CHASER 8,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,12,SOLD,jrezac15
+Atlanta Falcons,14,SOLD,barkbreaks
+Baltimore Ravens,10,SOLD,kincaidoraid
+Buffalo Bills,17,SOLD,rojo112233
+CHASER 1,10,SOLD,kincaidoraid
+CHASER 2,21,SOLD,ben_dover321
+Cincinnati Bengals,15,SOLD,caroboi919
+Dallas Cowboys,13,SOLD,barkbreaks
+CHASER 3,15,SOLD,rojo112233
+Detroit Lions,13,SOLD,barkbreaks
+Green Bay Packers,11,SOLD,sawyer007
+Houston Texans,11,SOLD,lakehillmanager
+Indianapolis Colts,11,SOLD,sawyer007
+CHASER 4,13,SOLD,sawyer007
+Kansas City Chiefs,13,SOLD,rojo112233
+CHASER 5,18,SOLD,kincaidoraid
+Los Angeles Chargers,11,SOLD,sawyer007
+Los Angeles Rams,11,SOLD,lakehillmanager
+Miami Dolphins,15,SOLD,lakehillmanager
+Minnesota Vikings,11,SOLD,caroboi919
+CHASER 6,13,SOLD,sawyer007
+New Orleans Saints,25,SOLD,counting_cards1
+CHASER 7,16,SOLD,kincaidoraid
+New York Jets,11,SOLD,kincaidoraid
+Philadelphia Eagles,10,SOLD,kincaidoraid
+Pittsburgh Steelers,10,SOLD,kincaidoraid
+San Francisco 49ers,10,SOLD,kincaidoraid
+Seattle Seahawks,11,SOLD,sawyer007
+Tampa Bay Buccaneers,11,SOLD,lakehillmanager
+CHASER 8,16,SOLD,kincaidoraid
+Washington Commanders,11,SOLD,barkbreaks
+#3,13,SOLD,sawyer007
