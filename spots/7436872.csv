@@ -1,34 +1,40 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Miscellaneous,,OPEN,
+Detroit Lions,131,SOLD,skemmy
+Seattle Seahawks,143,SOLD,skemmy
+Cincinnati Bengals,156,SOLD,rogerdorn3rdbase
+Miscellaneous,146,SOLD,rogerdorn3rdbase
+Tampa Bay Buccaneers,136,SOLD,ellbeau
+Philadelphia Eagles,136,SOLD,bigjohn1204
+#7,151,SOLD,lickhitty
+New York Jets,156,SOLD,thekrakken14
+Los Angeles Chargers,168,SOLD,lickhitty
+Minnesota Vikings,170,SOLD,bigjohn1204
+Cleveland Browns,159,SOLD,lickhitty
+Atlanta Falcons,160,SOLD,lickhitty
+New York Giants,175,SOLD,lickhitty
+#14,166,SOLD,bigjohn1204
+Buffalo Bills,145,SOLD,rogerdorn3rdbase
+Pittsburgh Steelers,151,SOLD,bigjohn1204
+Baltimore Ravens,156,SOLD,rogerdorn3rdbase
+#18,166,SOLD,joedal21119
+Green Bay Packers,185,SOLD,joedal21119
+San Francisco 49ers,182,SOLD,primepullslv
+Los Angeles Rams,171,SOLD,bigjohn1204
+#22,195,SOLD,lickhitty
+New England Patriots,200,SOLD,joedal21119
+Kansas City Chiefs,175,SOLD,bigjohn1204
+#25,195,SOLD,rogerdorn3rdbase
+#26,184,SOLD,bigjohn1204
+Tennessee Titans,189,SOLD,rogerdorn3rdbase
+Jacksonville Jaguars,190,SOLD,rogerdorn3rdbase
+Carolina Panthers,185,SOLD,rogerdorn3rdbase
+Chicago Bears,187,SOLD,rogerdorn3rdbase
+Miami Dolphins,165,SOLD,primepullslv
+Denver Broncos,186,SOLD,primepullslv
+Washington Commanders,145,SOLD,skemmy
+Arizona Cardinals,133,SOLD,primepullslv
+Houston Texans,121,SOLD,skemmy
+Indianapolis Colts,150,SOLD,bigjohn1204
+New Orleans Saints,175,SOLD,rogerdorn3rdbase
+Las Vegas Raiders,195,SOLD,bigjohn1204
+Dallas Cowboys,245,SOLD,rogerdorn3rdbase

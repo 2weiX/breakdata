@@ -1,5 +1,5 @@
 spot,price,state,buyer
-Houston Texans,136,SOLD,mort1592000
+T,136,SOLD,mort1592000
 Kansas City Chiefs,160,SOLD,jonathanash6714
 Carolina Panthers,148,SOLD,jrowell3
 Green Bay Packers,150,SOLD,david14597
@@ -7,4 +7,31 @@ Buffalo Bills,175,SOLD,cactusstatecards
 Chicago Bears,190,SOLD,bridyvig
 Detroit Lions,175,SOLD,cactusstatecards
 Cleveland Browns,205,SOLD,jettrips
-#9,206,SOLD,david14597
+Pittsburgh Steelers,206,SOLD,david14597
+Denver Broncos,200,SOLD,jzaceret
+Los Angeles Chargers,215,SOLD,robdcruz0826
+Atlanta Falcons,180,SOLD,raywhite317
+San Francisco 49ers,186,SOLD,mort1592000
+MISC,195,SOLD,raywhite317
+#15,211,SOLD,robdcruz0826
+T,198,SOLD,raywhite317
+Indianapolis Colts,196,SOLD,woz71692
+Tampa Bay Buccaneers,195,SOLD,grail_hunterr
+Baltimore Ravens,215,SOLD,woz71692
+Cincinnati Bengals,220,SOLD,grail_hunterr
+Dallas Cowboys,250,SOLD,grail_hunterr
+Tennessee Titans,235,SOLD,lucky9871
+New York Giants,240,SOLD,grail_hunterr
+Philadelphia Eagles,230,SOLD,raywhite317
+Arizona Cardinals,220,SOLD,woz71692
+Miami Dolphins,230,SOLD,woz71692
+Seattle Seahawks,225,SOLD,lucky9871
+#28,255,SOLD,jonathanash6714
+Las Vegas Raiders,225,SOLD,woz71692
+New York Jets,220,SOLD,sweatyballs
+Washington Commanders,240,SOLD,fiskeeee
+Minnesota Vikings,290,SOLD,fiskeeee
+Los Angeles Rams,330,SOLD,ecnauf16
+#34,260,SOLD,sweatyballs
+#35,250,SOLD,fiskeeee
+#36,230,SOLD,fiskeeee

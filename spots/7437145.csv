@@ -1,34 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC.,,OPEN,
+San Francisco 49ers,109,SOLD,covid_steve
+Los Angeles Rams,105,SOLD,covid_steve
+Detroit Lions,77,SOLD,michaeltho19509
+#4,88,SOLD,michaeltho19509
+New England Patriots,112,SOLD,michaeltho19509
+Jacksonville Jaguars,74,SOLD,covid_steve
+Chicago Bears,75,SOLD,covid_steve
+Miami Dolphins,60,SOLD,covid_steve
+Kansas City Chiefs,66,SOLD,covid_steve
+Denver Broncos,81,SOLD,covid_steve
+Tennessee Titans,68,SOLD,covid_steve
+Minnesota Vikings,66,SOLD,covid_steve
+Carolina Panthers,66,SOLD,covid_steve
+MISC.,68,SOLD,covid_steve
+Indianapolis Colts,53,SOLD,covid_steve
+Seattle Seahawks,61,SOLD,covid_steve
+Green Bay Packers,101,SOLD,michaeltho19509
+Arizona Cardinals,119,SOLD,covid_steve
+Houston Texans,117,SOLD,covid_steve
+Cleveland Browns,111,SOLD,michaeltho19509
+New Orleans Saints,83,SOLD,covid_steve
+Tampa Bay Buccaneers,81,SOLD,covid_steve
+New York Giants,74,SOLD,covid_steve
+Pittsburgh Steelers,102,SOLD,michaeltho19509
+Los Angeles Chargers,73,SOLD,covid_steve
+Philadelphia Eagles,78,SOLD,covid_steve
+Washington Commanders,78,SOLD,covid_steve
+Atlanta Falcons,83,SOLD,covid_steve
+Baltimore Ravens,87,SOLD,covid_steve
+Dallas Cowboys,89,SOLD,covid_steve
+New York Jets,74,SOLD,bigdaddylisp
+Las Vegas Raiders,69,SOLD,pluckaduck88
+Buffalo Bills,98,SOLD,covid_steve
+Cincinnati Bengals,86,SOLD,quad_jokers

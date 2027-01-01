@@ -1,34 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Miscellaneous,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Kansas City Chiefs,205,SOLD,nickgallengallery
+2,237,SOLD,sheehan45
+3,250,SOLD,sheehan45
+4,190,SOLD,bigmikejames
+Los Angeles Chargers,210,SOLD,sheehan45
+6,215,SOLD,bigmikejames
+New York Giants,248,SOLD,vegasmann
+Cleveland Browns,260,SOLD,bigmikejames
+Miscellaneous,255,SOLD,bigmikejames
+10,213,SOLD,rob_goose
+Chicago Bears,255,SOLD,rob_goose
+12,130,SOLD,sheehan45
+New England Patriots,227,SOLD,izzy_215
+Dallas Cowboys,210,SOLD,sheehan45
+Green Bay Packers,200,SOLD,rob_goose
+Philadelphia Eagles,180,SOLD,vegasmann
+Seattle Seahawks,170,SOLD,izzy_215
+19,165,SOLD,jayjay00341
+Jacksonville Jaguars,175,SOLD,jayjay00341
+Atlanta Falcons,150,SOLD,nickgallengallery
+22,165,SOLD,cashkhalifa
+23,154,SOLD,cashkhalifa
+San Francisco 49ers,180,SOLD,lickhitty
+Tennessee Titans,190,SOLD,casanova15
+26,195,SOLD,cashkhalifa
+"Miami Dolphins, Pittsburgh Steelers",195,SOLD,cashkhalifa
+Los Angeles Rams,145,SOLD,casanova15
+Buffalo Bills,74,SOLD,cashkhalifa
+Minnesota Vikings,150,SOLD,vegasmann
+#31,161,SOLD,vegasmann

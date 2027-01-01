@@ -1,43 +1,29 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-Ohio St,,OPEN,
-Oklahoma St,,OPEN,
-Georgia,,OPEN,
-BYU,,OPEN,
-Notre Dame,,OPEN,
-SEC - Other,,OPEN,
-Big 10 - Other,,OPEN,
-Big 12 - Other,,OPEN,
-ACC,,OPEN,
-All Other Schools HS,,OPEN,
+New York Giants,5,SOLD,peterjcote67
+Minnesota Vikings,5,SOLD,peterjcote67
+Indianapolis Colts,5,SOLD,ryankel63941
+All Other Schools HS,5,SOLD,ryankel63941
+Chicago Bears,5,SOLD,ryankel63941
+"Arizona Cardinals, Detroit Lions",11,SOLD,ryankel63941
+"Buffalo Bills, Big 10 - Other",11,SOLD,ryankel63941
+"Cleveland Browns, Dallas Cowboys",13,SOLD,fantasyog
+"Ohio St, SEC - Other",14,SOLD,fantasyog
+"Denver Broncos, Tampa Bay Buccaneers",15,SOLD,bills064
+"Oklahoma St, Georgia",14,SOLD,ryankel63941
+"Las Vegas Raiders, BYU",15,SOLD,fantasyog
+"Atlanta Falcons, San Francisco 49ers",16,SOLD,fantasyog
+"New England Patriots, Big 12 - Other",14,SOLD,cmoney864
+"New Orleans Saints, Notre Dame",13,SOLD,bills064
+#16,10,SOLD,ryankel63941
+"Green Bay Packers, Philadelphia Eagles",10,SOLD,bills064
+"Pittsburgh Steelers, Seattle Seahawks",9,SOLD,bills064
+ACC,8,SOLD,peterjcote67
+Kansas City Chiefs,4,SOLD,poolhallbreaksandrips2
+Baltimore Ravens,5,SOLD,poolhallbreaksandrips2
+Washington Commanders,7,SOLD,fantasyog
+Los Angeles Rams,5,SOLD,poolhallbreaksandrips2
+Miami Dolphins,5,SOLD,poolhallbreaksandrips2
+Cincinnati Bengals,5,SOLD,mitchramsdell3
+"Houston Texans, Jacksonville Jaguars",11,SOLD,tisoncrews
+"New York Jets, Tennessee Titans",10,SOLD,poolhallbreaksandrips2
+"Carolina Panthers, Los Angeles Chargers",8,SOLD,mitchramsdell3

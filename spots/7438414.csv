@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+San Francisco 49ers,290,SOLD,el_mon
+Chicago Bears,280,SOLD,ghoem5
+Los Angeles Rams,195,SOLD,schett_bag
+New England Patriots,200,SOLD,schett_bag
+Philadelphia Eagles,256,SOLD,schett_bag
+#6,255,SOLD,schett_bag
+Dallas Cowboys,256,SOLD,chambergs
+Las Vegas Raiders,246,SOLD,moebk718
+#9,237,SOLD,schett_bag
+Los Angeles Chargers,227,SOLD,chambergs
+Jacksonville Jaguars,131,SOLD,tripleblack
+MISC,182,SOLD,el_mon
+Pittsburgh Steelers,205,SOLD,moebk718
+Cleveland Browns,210,SOLD,el_mon
+Kansas City Chiefs,230,SOLD,moebk718
+Minnesota Vikings,206,SOLD,el_mon
+New York Giants,240,SOLD,el_mon
+Carolina Panthers,216,SOLD,moebk718
+Detroit Lions,215,SOLD,el_mon
+Indianapolis Colts,220,SOLD,moebk718
+#21,211,SOLD,mike_elgin
+Tennessee Titans,220,SOLD,tripleblack
+Seattle Seahawks,211,SOLD,mike_elgin
+Tampa Bay Buccaneers,206,SOLD,moebk718
+Baltimore Ravens,221,SOLD,el_mon
+Cincinnati Bengals,219,SOLD,el_mon
+Houston Texans,130,SOLD,tripleblack
+New York Jets,170,SOLD,el_mon
+Arizona Cardinals,164,SOLD,el_mon
+Washington Commanders,120,SOLD,moebk718
+Miami Dolphins,126,SOLD,el_mon
+#32,165,SOLD,moebk718
+Atlanta Falcons,164,SOLD,el_mon
+Green Bay Packers,181,SOLD,el_mon
+#35,160,SOLD,moebk718
+"Buffalo Bills, New Orleans Saints",161,SOLD,el_mon
+#37,145,SOLD,tripleblack
+#38,38,SOLD,tripleblack
+#39,160,SOLD,el_mon
+Denver Broncos,160,SOLD,chambergs
+#41,185,SOLD,moebk718
+#42,190,SOLD,el_mon
+#43,225,SOLD,moebk718
+#44,237,SOLD,el_mon
+#45,255,SOLD,el_mon
