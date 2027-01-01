@@ -9,7 +9,7 @@ spot,price,state,buyer
 #8,8,OPEN,
 #9,8,OPEN,
 #10,8,OPEN,
-#11,8,OPEN,
+#11,8,SOLD,ddavis41
 #12,8,OPEN,
 #13,8,OPEN,
 #14,8,OPEN,
@@ -17,7 +17,7 @@ spot,price,state,buyer
 #16,8,OPEN,
 #17,8,OPEN,
 #18,8,OPEN,
-#19,8,OPEN,
+#19,8,SOLD,ddavis41
 #20,8,OPEN,
 #21,8,OPEN,
 #22,8,OPEN,
@@ -39,5 +39,5 @@ spot,price,state,buyer
 #38,8,OPEN,
 #39,8,OPEN,
 #40,8,OPEN,
-#41,8,OPEN,
+#41,8,SOLD,ddavis41
 #42,8,OPEN,

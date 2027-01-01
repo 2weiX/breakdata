@@ -1,34 +1,34 @@
 spot,price,state,buyer
-CHASER 1,,OPEN,
-Cleveland Browns,,OPEN,
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Dallas Cowboys,,OPEN,
-CHASER 2,,OPEN,
-Carolina Panthers,,OPEN,
-Cincinnati Bengals,,OPEN,
-CHASER 3,,OPEN,
-Detroit Lions,,OPEN,
-Indianapolis Colts,,OPEN,
-CHASER 4,,OPEN,
-Los Angeles Rams,,OPEN,
-Jacksonville Jaguars,,OPEN,
-CHASER 5,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 6,,OPEN,
-Los Angeles Chargers,,OPEN,
-Houston Texans,,OPEN,
-Miami Dolphins,,OPEN,
-Tennessee Titans,,OPEN,
-CHASER 7,,OPEN,
-Minnesota Vikings,,OPEN,
-New York Jets,,OPEN,
-Pittsburgh Steelers,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 9,,OPEN,
-Philadelphia Eagles,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-CHASER 10,,OPEN,
-San Francisco 49ers,,OPEN,
-CHASER 8,,OPEN,
-Seattle Seahawks,,OPEN,
+CHASER 1,27,SOLD,bennettstyle
+Cleveland Browns,26,SOLD,xitvp55
+Arizona Cardinals,25,SOLD,xitvp55
+Atlanta Falcons,28,SOLD,caseyask
+Dallas Cowboys,23,SOLD,karlyn832
+CHASER 2,37,SOLD,xitvp55
+Carolina Panthers,30,SOLD,karlyn832
+Cincinnati Bengals,38,SOLD,bryceg22
+CHASER 3,41,SOLD,karlyn832
+Detroit Lions,31,SOLD,karlyn832
+Indianapolis Colts,40,SOLD,isaacsia
+CHASER 4,57,SOLD,caseyask
+Los Angeles Rams,35,SOLD,karlyn832
+Jacksonville Jaguars,22,SOLD,chrlah76148
+CHASER 5,54,SOLD,isaacsia
+Kansas City Chiefs,27,SOLD,xitvp55
+CHASER 6,26,SOLD,caseyask
+Los Angeles Chargers,27,SOLD,karlyn832
+Houston Texans,30,SOLD,chrlah76148
+Miami Dolphins,32,SOLD,karlyn832
+Tennessee Titans,31,SOLD,bennettstyle
+CHASER 7,56,SOLD,chrlah76148
+Minnesota Vikings,35,SOLD,isaacsia
+New York Jets,36,SOLD,karlyn832
+Pittsburgh Steelers,20,SOLD,karlyn832
+New Orleans Saints,15.4,SOLD,bennettstyle
+CHASER 9,32,SOLD,chrlah76148
+Philadelphia Eagles,46,SOLD,caseyask
+Tampa Bay Buccaneers,23,SOLD,bennettstyle
+CHASER 10,62,SOLD,caseyask
+San Francisco 49ers,45,SOLD,xitvp55
+CHASER 8,31,SOLD,chrlah76148
+Seattle Seahawks,28,SOLD,isaacsia

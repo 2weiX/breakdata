@@ -1,28 +1,25 @@
 spot,price,state,buyer
-Arizona Cardinals,15,OPEN,
-Atlanta Falcons,7,OPEN,
-Baltimore Ravens,10,OPEN,
+Baltimore Ravens,8,SOLD,principalbreaks
 Buffalo Bills,15,SOLD,bigk716
-Carolina Panthers,9,OPEN,
+Carolina Panthers,7.2,SOLD,boulevardsaintcards
 Chicago Bears,8,SOLD,tsweitzer
 Cincinnati Bengals,9.6,SOLD,schrand1738
-Dallas Cowboys,11,OPEN,
+Dallas Cowboys,8,SOLD,mrcatesgreatrates
 Denver Broncos,7,SOLD,picatooonice
-Green Bay Packers,10,OPEN,
-Houston Texans,8,OPEN,
-Indianapolis Colts,7,OPEN,
-Jacksonville Jaguars,9,OPEN,
 Kansas City Chiefs,12.8,SOLD,chancer69
 Las Vegas Raiders,22,SOLD,onetimerips
-Miami Dolphins,8,OPEN,
-Minnesota Vikings,12,OPEN,
-New England Patriots,18,OPEN,
+Miami Dolphins,8,SOLD,cpdogg99
+Minnesota Vikings,9.6,SOLD,principalbreaks
+New England Patriots,14.4,SOLD,boulevardsaintcards
 New York Jets,6,SOLD,rdpcollections
-Philadelphia Eagles,12,OPEN,
+Philadelphia Eagles,9.6,SOLD,principalbreaks
 Pittsburgh Steelers,8,SOLD,schrand1738
-San Francisco 49ers,18,OPEN,
-Tampa Bay Buccaneers,10,OPEN,
+Tampa Bay Buccaneers,7,SOLD,cpdogg99
 Washington Commanders,8.5,SOLD,oriolesontopps
 "Browns, Giants",15,SOLD,chtinaz74
 "Seahawks, Rams",20,SOLD,mtg_ftk75
 "Chargers, Lions, Titans, Saints",35,SOLD,wangchang
+"Arizona Cardinals (Plus Singles: chargers, Marvel, Sanders)",100,SOLD,wangchang
+"Green Bay Packers, Olave Card",30,SOLD,wangchang
+"Texans, Jaguars, 49ers",23,SOLD,wangchang
+"Falcons, Colts",10,SOLD,principalbreaks

@@ -1,39 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-SEC,,OPEN,
-ACC,,OPEN,
-BIG 10,,OPEN,
-BIG 12,,OPEN,
-INDEPENDENTS,,OPEN,
-OTHERS,,OPEN,
+Arizona Cardinals,7,SOLD,cnc671
+Atlanta Falcons,7,SOLD,angelcakes7
+Baltimore Ravens,7,SOLD,mzd_sportscards
+Buffalo Bills,1,SOLD,cotton21
+Carolina Panthers,5,SOLD,kevinrzo67853
+Chicago Bears,7,SOLD,angelcakes7
+Cincinnati Bengals,5,SOLD,kevinrzo67853
+Cleveland Browns,7,SOLD,rhino_da1_an_only
+Dallas Cowboys,5,SOLD,cotton21
+Denver Broncos,7,SOLD,apolloandzues
+Detroit Lions,8,SOLD,rhino_da1_an_only
+Green Bay Packers,7,SOLD,apolloandzues
+Houston Texans,5,SOLD,kevinrzo67853
+Indianapolis Colts,7,SOLD,mzd_sportscards
+Jacksonville Jaguars,7,SOLD,rhino_da1_an_only
+Kansas City Chiefs,7,SOLD,rhino_da1_an_only
+Las Vegas Raiders,7,SOLD,alvarodaguilar
+Los Angeles Chargers,7,SOLD,cnc671
+Los Angeles Rams,5,SOLD,kevinrzo67853
+Miami Dolphins,5,SOLD,steelcitycrush
+Minnesota Vikings,5,SOLD,kevinrzo67853
+New England Patriots,7,SOLD,alvarodaguilar
+New Orleans Saints,7,SOLD,apolloandzues
+New York Giants,7,SOLD,angelcakes7
+New York Jets,7,SOLD,alvarodaguilar
+Philadelphia Eagles,7,SOLD,cotton21
+Pittsburgh Steelers,7,SOLD,cotton21
+San Francisco 49ers,7,SOLD,steelcitycrush
+Seattle Seahawks,7,SOLD,cnc671
+Tampa Bay Buccaneers,7,SOLD,apolloandzues
+Tennessee Titans,7,SOLD,mzd_sportscards
+Washington Commanders,7,SOLD,apolloandzues
+SEC,7,SOLD,cnc671
+ACC,7,SOLD,steelcitycrush
+BIG 10,8,SOLD,cotton21
+BIG 12,7,SOLD,steelcitycrush
+INDEPENDENTS,7,SOLD,rhino_da1_an_only
+OTHERS,7,SOLD,angelcakes7
+#18,7,SOLD,rhino_da1_an_only
+#40,1,OPEN,

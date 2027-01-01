@@ -1,0 +1,42 @@
+spot,price,state,buyer
+Chicago Bears,206,SOLD,jksportkc
+Buffalo Bills,211,SOLD,jksportkc
+Detroit Lions,206,SOLD,jksportkc
+#4,216,SOLD,jksportkc
+San Francisco 49ers,125,SOLD,john1c
+#6,125,SOLD,pokeybreaks
+#7,225,SOLD,jksportkc
+Dallas Cowboys,145,SOLD,patoc15119
+New York Giants,130,SOLD,pokeybreaks
+#10,200,SOLD,ellbeau
+#11,165,SOLD,ellbeau
+Cleveland Browns,181,SOLD,patoc15119
+Kansas City Chiefs,185,SOLD,patoc15119
+Philadelphia Eagles,184,SOLD,patoc15119
+Los Angeles Rams,212,SOLD,liaxis
+MISC,200,SOLD,liaxis
+Pittsburgh Steelers,199,SOLD,pokeybreaks
+#18,136,SOLD,ellbeau
+New York Jets,139.5,SOLD,liaxis
+Denver Broncos,146,SOLD,patoc15119
+#21,141,SOLD,patoc15119
+New England Patriots,117,SOLD,ellbeau
+Cincinnati Bengals,155,SOLD,jksportkc
+Las Vegas Raiders,105,SOLD,liaxis
+Minnesota Vikings,98,SOLD,jksportkc
+Green Bay Packers,125,SOLD,bphilli07
+Jacksonville Jaguars,106,SOLD,bphilli07
+Washington Commanders,56,SOLD,bigbearhobby
+Houston Texans,52,SOLD,bigbearhobby
+Indianapolis Colts,40,SOLD,liaxis
+Carolina Panthers,20,SOLD,bigbearhobby
+Seattle Seahawks,22,SOLD,madmaxcardshop
+Arizona Cardinals,19,SOLD,liaxis
+New Orleans Saints,18,SOLD,danno1987
+Tennessee Titans,25,SOLD,liaxis
+Miami Dolphins,40,SOLD,liaxis
+Atlanta Falcons,61,SOLD,seatim71722
+Tampa Bay Buccaneers,49,SOLD,jtvnyc
+Los Angeles Chargers,100,SOLD,patoc15119
+Baltimore Ravens,130,SOLD,bigbearhobby
+#41,0,SOLD,patoc15119

@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Green Bay Packers,10,SOLD,draftedcollectibles
-#2,10,OPEN,
-#3,10,OPEN,
+Green Bay Packers,10,SOLD,big_brick_613
 Indianapolis Colts,10,SOLD,big_brick_613
-#5,10,OPEN,
 San Francisco 49ers,10,SOLD,dominis2000
 Cleveland Browns,10,SOLD,jcogs78
-#8,10,OPEN,
 Seattle Seahawks,10,SOLD,big_brick_613
-#10,10,OPEN,
 Miami Dolphins,10,SOLD,jcogs78
 Tampa Bay Buccaneers,10,SOLD,jcogs78
 Chicago Bears,10,SOLD,legacy_breaks
-#14,10,OPEN,
 New York Jets,10,SOLD,draftedcollectibles
-#16,10,OPEN,
 Kansas City Chiefs,10,SOLD,mikewade4242
-#18,10,OPEN,
-#19,10,OPEN,
-#20,10,OPEN,
-#21,10,OPEN,
 Minnesota Vikings,10,SOLD,dominis2000
-#23,10,OPEN,
-#24,10,OPEN,
 Washington Commanders,10,SOLD,dominis2000
 Jacksonville Jaguars,10,SOLD,jcogs78
-#27,10,OPEN,
 New England Patriots,10,SOLD,legacy_breaks
-#29,10,OPEN,
 Arizona Cardinals,10,SOLD,jcogs78
-#31,10,OPEN,
-#32,10,OPEN,
+New Orleans Saints,10,SOLD,draftedcollectibles
+Buffalo Bills,10,SOLD,troy_sellscards
+Los Angeles Rams,10,SOLD,big_brick_613
+Philadelphia Eagles,10,SOLD,big_brick_613
+Atlanta Falcons,10,SOLD,big_brick_613
+Tennessee Titans,10,SOLD,big_brick_613
+"Dallas Cowboys, Denver Broncos",10,SOLD,big_brick_613
+Carolina Panthers,10,SOLD,greatdad45
+"Cincinnati Bengals, New York Giants",10,SOLD,jcogs78
+"Detroit Lions, Los Angeles Chargers",10,SOLD,saltcreekcards
+Las Vegas Raiders,35,SOLD,big_brick_613
+Houston Texans,10,SOLD,draftedcollectibles
+Baltimore Ravens,10,SOLD,greatdad45
+Pittsburgh Steelers,10,SOLD,greatdad45

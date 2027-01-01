@@ -1,11 +1,11 @@
 spot,price,state,buyer
-#1,90,OPEN,
-#2,90,SOLD,tcf2021
-#3,90,OPEN,
-#4,90,OPEN,
-#5,90,OPEN,
-#6,90,OPEN,
-#7,90,SOLD,tcf2021
-#8,90,OPEN,
-#9,90,OPEN,
-#10,90,OPEN,
+Spot 5,90,SOLD,benfrazier1980
+Spot 7,90,SOLD,tcf2021
+Spot 9,90,SOLD,benfrazier1980
+Spot 1,90,SOLD,hitman481
+Spot 2,90,SOLD,benfrazier1980
+Spot 6,90,SOLD,benfrazier1980
+Spot 3,90,SOLD,tcf2021
+Spot 10,90,SOLD,monmouth
+Spot 4,90,SOLD,shawn_k_81469
+Spot 8,90,SOLD,dana87557

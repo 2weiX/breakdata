@@ -1,26 +1,15 @@
 spot,price,state,buyer
-Arizona Cardinals,8,OPEN,
-Atlanta Falcons,8,OPEN,
-Baltimore Ravens,8,OPEN,
-Carolina Panthers,8,OPEN,
+Baltimore Ravens,2,SOLD,fetchingcards
 Chicago Bears,8,SOLD,fetchingcards
-Cincinnati Bengals,8,OPEN,
-Dallas Cowboys,8,OPEN,
-Denver Broncos,8,OPEN,
-Detroit Lions,8,OPEN,
+Dallas Cowboys,2,SOLD,fetchingcards
 Green Bay Packers + Viking + Browns + Big 10 + Big 12,32,SOLD,fetchingcards
-Houston Texans,8,OPEN,
-Indianapolis Colts,8,OPEN,
-Jacksonville Jaguars,8,OPEN,
-Los Angeles Chargers,8,OPEN,
-Los Angeles Rams,8,OPEN,
-Miami Dolphins,8,OPEN,
+Houston Texans,2,SOLD,dbl1162
+Indianapolis Colts,1,SOLD,fetchingcards
+Miami Dolphins,1,SOLD,dbl1162
 New England Patriots + Steelers + 49ers + Titans + Chiefs + Bills + Raiders,35,SOLD,fetchingcards
-New Orleans Saints,8,OPEN,
-New York Giants,8,OPEN,
-New York Jets,8,OPEN,
-Philadelphia Eagles,8,OPEN,
-Seattle Seahawks,8,OPEN,
-Tampa Bay Buccaneers,8,OPEN,
-Washington Commanders,8,OPEN,
 SEC + ACC + Ind,18,SOLD,jasonwer64555
+Arizona Cardinals + Saints + Bengals,18,SOLD,dbl1162
+Carolina Panthers + Jets + Jaguars + Chargers + Falcons,29,SOLD,fetchingcards
+Detroit Lions + Giants,12,SOLD,dbl1162
+Philadelphia Eagles + Seahawks + Commanders,10,SOLD,fetchingcards
+Tampa Bay Buccaneers + Rams + Broncos,18,SOLD,manolo979

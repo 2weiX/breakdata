@@ -1,20 +1,13 @@
 spot,price,state,buyer
 Denver Broncos,25,SOLD,blaketho74774
 Indianapolis Colts,25,SOLD,itzyxboogie
-#3,25,OPEN,
-#4,25,OPEN,
-#5,25,OPEN,
-#6,25,OPEN,
-#7,25,OPEN,
 Arizona Cardinals,25,SOLD,phillywilly1972
-#9,25,OPEN,
 Carolina Panthers,25,SOLD,hashytag
 Tampa Bay Buccaneers,25,SOLD,hashytag
-Baltimore Ravens,25,SOLD,hashytag
+Baltimore Ravens,25,SOLD,principalbreaks
 Atlanta Falcons,25,SOLD,hashytag
-New York Giants,25,SOLD,principalbreaks
+New York Giants,25,SOLD,hashytag
 Jacksonville Jaguars,25,SOLD,principalbreaks
-#16,25,OPEN,
 Miami Dolphins,25,SOLD,gagebogeys
 #18,25,OPEN,
 #19,25,OPEN,
@@ -31,3 +24,10 @@ Washington Commanders,25,SOLD,itzyxboogie
 Los Angeles Rams,25,SOLD,nichun319
 Minnesota Vikings,25,SOLD,phillywilly1972
 Las Vegas Raiders,25,SOLD,blaketho74774
+Seattle Seahawks,25,SOLD,traviswal12303
+New England Patriots,25,SOLD,traviswal12303
+Cincinnati Bengals,25,SOLD,traviswal12303
+Buffalo Bills,25,SOLD,hashytag
+San Francisco 49ers,25,SOLD,kurtpro
+New Orleans Saints,25,SOLD,gobigredlotr93
+Chicago Bears,25,SOLD,kurtpro

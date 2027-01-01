@@ -1,11 +1,11 @@
 spot,price,state,buyer
-#1,90,SOLD,superdealpete
-#2,90,SOLD,tcf2021
-#3,90,SOLD,htwheelz01
-#4,90,SOLD,richrichiee
-#5,90,SOLD,markatoz
-#6,90,SOLD,mazdaspeeder01
-#7,90,SOLD,tcf2021
-#8,90,SOLD,cohonobot
-#9,90,SOLD,cobra035
-#10,90,SOLD,cobra035
+Spot 7,90,SOLD,superdealpete
+Spot 9,90,SOLD,tcf2021
+Spot 10,90,SOLD,htwheelz01
+Spot 6,90,SOLD,richrichiee
+Spot 5,90,SOLD,markatoz
+Spot 8,90,SOLD,mazdaspeeder01
+Spot 3,90,SOLD,tcf2021
+Spot 4,90,SOLD,cohonobot
+Spot 2,90,SOLD,cobra035
+Spot 1,90,SOLD,cobra035

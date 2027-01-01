@@ -1,34 +1,28 @@
 spot,price,state,buyer
-CHASER 1,,OPEN,
-Cleveland Browns,,OPEN,
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Dallas Cowboys,,OPEN,
-CHASER 2,,OPEN,
-Carolina Panthers,,OPEN,
-Cincinnati Bengals,,OPEN,
-CHASER 3,,OPEN,
-Detroit Lions,,OPEN,
-Indianapolis Colts,,OPEN,
-CHASER 4,,OPEN,
-Los Angeles Rams,,OPEN,
-Jacksonville Jaguars,,OPEN,
-CHASER 5,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 6,,OPEN,
-Los Angeles Chargers,,OPEN,
-Houston Texans,,OPEN,
-Miami Dolphins,,OPEN,
-Tennessee Titans,,OPEN,
-CHASER 7,,OPEN,
-Minnesota Vikings,,OPEN,
-New York Jets,,OPEN,
-Pittsburgh Steelers,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 9,,OPEN,
-Philadelphia Eagles,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-CHASER 10,,OPEN,
-San Francisco 49ers,,OPEN,
-CHASER 8,,OPEN,
-Seattle Seahawks,,OPEN,
+CHASER 1,3,SOLD,aaronklo63972
+Arizona Cardinals,19,SOLD,johnsbrendan
+Dallas Cowboys,15,SOLD,moose35304
+CHASER 2,16,SOLD,aaronklo63972
+Carolina Panthers,20,SOLD,moose35304
+Cincinnati Bengals,20,SOLD,onlyhits
+CHASER 3,25,SOLD,dinkanddunkcards
+CHASER 4,16,SOLD,johnsbrendan
+Los Angeles Rams,14,SOLD,trevnelly11
+Jacksonville Jaguars,8,SOLD,aaronklo63972
+CHASER 5,19,SOLD,jnguyen216
+Kansas City Chiefs,20,SOLD,johnsbrendan
+CHASER 6,15,SOLD,johnsbrendan
+Houston Texans,15,SOLD,johnsbrendan
+Miami Dolphins,15,SOLD,johnsbrendan
+Tennessee Titans,18,SOLD,johnsbrendan
+CHASER 7,20,SOLD,rojo112233
+New York Jets,9,SOLD,jnguyen216
+Pittsburgh Steelers,21,SOLD,dinkanddunkcards
+New Orleans Saints,20,SOLD,dustin07
+CHASER 9,21,SOLD,rojo112233
+Philadelphia Eagles,21,SOLD,johnsbrendan
+CHASER 10,15,SOLD,johnsbrendan
+San Francisco 49ers,22,SOLD,johnsbrendan
+CHASER 8,15,SOLD,johnsbrendan
+Seattle Seahawks,22,SOLD,johnsbrendan
+"Cleveland Browns, Atlanta Falcons, Detroit Lions, Indianapolis Colts, Los Angeles Chargers, Minnesota Vikings, Tampa Bay Buccaneers",6,SOLD,stub51

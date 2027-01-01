@@ -1,53 +1,54 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-OHIO STATE / Minnesota / Purdue,,OPEN,
-TEXAS / Oklahoma State / Akron / Charlotte,,OPEN,
-ALABAMA / UCLA,,OPEN,
-GEORGIA / Michigan State / Fresno State / San Diego State,,OPEN,
-OREGON / Baylor / UCF,,OPEN,
-LSU / SMU / NC State,,OPEN,
-MICHIGAN / Kentucky / Mississippi State,,OPEN,
-NOTRE DAME / Arkansas / Duke / Wake Forest,,OPEN,
-MIAMI / Wisconsin / Stanford / Georgia Tech / Virginia,,OPEN,
-PENN STATE / Iowa / Pittsburgh,,OPEN,
-INDIANA / Louisville / Kansas / Jackson State / Marshall,,OPEN,
-TEXAS A&M / Arizona State / Vanderbilt / Louisiana / Southern Miss,,OPEN,
-TENNESSEE / Utah / West Virginia / Virginia Tech / Texas State / Tulsa,,OPEN,
-CLEMSON / Washington / Arizona / Boston College / Syracuse,,OPEN,
-USC / Nebraska / Illinois / Northwestern / UConn / Western Kentucky,,OPEN,
-OLE MISS / Missouri / Iowa State / Kansas State / Delaware / Florida Atlantic,,OPEN,
-OKLAHOMA / South Carolina / TCU / Maryland / Rutgers,,OPEN,
-FLORIDA / BYU / Boise State / UNLV / California,,OPEN,
-COLORADO / Auburn / North Carolina / New Mexico / Wyoming,,OPEN,
-FLORIDA STATE / Texas Tech / Cincinnati / Houst,,OPEN,
+Arizona Cardinals,58,SOLD,mbobbys
+Atlanta Falcons,68,SOLD,kcraig80
+Baltimore Ravens,50,SOLD,matthewx0331
+Buffalo Bills,44,SOLD,jordanlov
+Carolina Panthers,41,SOLD,tonytonychopppa
+Chicago Bears,87,SOLD,mbobbys
+Cincinnati Bengals,64,SOLD,kcraig80
+Cleveland Browns,32,SOLD,tonytonychopppa
+Dallas Cowboys,44,SOLD,mbobbys
+Denver Broncos,42,SOLD,jasontan75548
+Detroit Lions,61,SOLD,mbobbys
+Green Bay Packers,62,SOLD,kcraig80
+Houston Texans,47,SOLD,dontellmy_wife
+Indianapolis Colts,84,SOLD,millertime99
+Jacksonville Jaguars,59,SOLD,matthewx0331
+Kansas City Chiefs,64,SOLD,dontellmy_wife
+Las Vegas Raiders,97,SOLD,mbobbys
+Los Angeles Chargers,32,SOLD,christopherwag34881
+Los Angeles Rams,42,SOLD,christopherwag34881
+Miami Dolphins,62,SOLD,millertime99
+Minnesota Vikings,47,SOLD,tjck2119
+New England Patriots,83,SOLD,tonytonychopppa
+New Orleans Saints,46,SOLD,biggulps_huh_alright_cu_later
+New York Giants,93,SOLD,mbobbys
+New York Jets,82,SOLD,mbobbys
+Philadelphia Eagles,46,SOLD,dontellmy_wife
+Pittsburgh Steelers,32,SOLD,tonytonychopppa
+San Francisco 49ers,44,SOLD,mbobbys
+Seattle Seahawks,69,SOLD,millertime99
+Tampa Bay Buccaneers,66,SOLD,millertime99
+Tennessee Titans,42,SOLD,biggulps_huh_alright_cu_later
+Washington Commanders,52,SOLD,kcraig80
+OHIO STATE / Minnesota / Purdue,62,SOLD,maniakfraniak19
+TEXAS / Oklahoma State / Akron / Charlotte,62,SOLD,matthewx0331
+ALABAMA / UCLA,44,SOLD,mbobbys
+GEORGIA / Michigan State / Fresno State / San Diego State,48,SOLD,kcraig80
+OREGON / Baylor / UCF,89,SOLD,mbobbys
+LSU / SMU / NC State,61,SOLD,jasontan75548
+MICHIGAN / Kentucky / Mississippi State,99,SOLD,tonytonychopppa
+NOTRE DAME / Arkansas / Duke / Wake Forest,46,SOLD,yurrrp215
+MIAMI / Wisconsin / Stanford / Georgia Tech / Virginia,74,SOLD,mbobbys
+PENN STATE / Iowa / Pittsburgh,32,SOLD,tonytonychopppa
+INDIANA / Louisville / Kansas / Jackson State / Marshall,60,SOLD,matthewx0331
+TEXAS A&M / Arizona State / Vanderbilt / Louisiana / Southern Miss,69,SOLD,millertime99
+TENNESSEE / Utah / West Virginia / Virginia Tech / Texas State / Tulsa,48,SOLD,matthewx0331
+CLEMSON / Washington / Arizona / Boston College / Syracuse,45,SOLD,mbobbys
+USC / Nebraska / Illinois / Northwestern / UConn / Western Kentucky,62,SOLD,maniakfraniak19
+OLE MISS / Missouri / Iowa State / Kansas State / Delaware / Florida Atlantic,81,SOLD,mbobbys
+OKLAHOMA / South Carolina / TCU / Maryland / Rutgers,54,SOLD,matthewx0331
+FLORIDA / BYU / Boise State / UNLV / California,48,SOLD,dontellmy_wife
+COLORADO / Auburn / North Carolina / New Mexico / Wyoming,53,SOLD,mbobbys
+FLORIDA STATE / Texas Tech / Cincinnati / Houst,45,SOLD,dontellmy_wife
+#41,59,SOLD,trherri_21

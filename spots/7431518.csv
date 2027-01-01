@@ -1,41 +1,43 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-"Ohio State, NC State, Tennessee, Wisconsin, High School",,OPEN,
-"Oregon, Colorado, Stanford, BYU",,OPEN,
-"Oklahoma, Oklahoma State, Kansas State, TCU, Kentucky",,OPEN,
-"Notre Dame, Michigan, Michigan State, Illinois, Penn State",,OPEN,
-"Georgia, Miami, South Carolina, Florida, Florida State",,OPEN,
-"Texas, Houston, Texas A&M, Texas Tech, Missouri, Virginia",,OPEN,
-"USC, LSU, California, Clemson",,OPEN,
-"Alabama, Indiana, Ole Miss, SMU",,OPEN,
+Arizona Cardinals,26,SOLD,clicknbricks
+Atlanta Falcons,27,SOLD,claytonada81778
+Baltimore Ravens,25,SOLD,boggy33
+Buffalo Bills,53,SOLD,gravs39
+Carolina Panthers,20,SOLD,devinrac17229
+Chicago Bears,2,SOLD,devinrac17229
+Cincinnati Bengals,25,SOLD,gravs39
+Cleveland Browns,52,SOLD,claytonada81778
+Dallas Cowboys,25,SOLD,clicknbricks
+Denver Broncos,47,SOLD,what905
+Detroit Lions,25,SOLD,boggy33
+Green Bay Packers,27,SOLD,boggy33
+Houston Texans,20,SOLD,devinrac17229
+Indianapolis Colts,39,SOLD,claytonada81778
+Jacksonville Jaguars,26,SOLD,boggy33
+Kansas City Chiefs,25,SOLD,devinrac17229
+Las Vegas Raiders,43,SOLD,rezdout87
+Los Angeles Chargers,27,SOLD,whylaranzo
+Los Angeles Rams,30,SOLD,clicknbricks
+Miami Dolphins,27,SOLD,devinrac17229
+Minnesota Vikings,27,SOLD,kirdea10061
+New England Patriots,27,SOLD,boggy33
+New Orleans Saints,22,SOLD,what905
+New York Giants,26,SOLD,connormul64587
+New York Jets,43,SOLD,dayts61
+Philadelphia Eagles,27,SOLD,claytonada81778
+Pittsburgh Steelers,12,SOLD,boggy33
+San Francisco 49ers,25,SOLD,boggy33
+Seattle Seahawks,25,SOLD,boggy33
+Tampa Bay Buccaneers,25,SOLD,boggy33
+Tennessee Titans,31,SOLD,rezdout87
+Washington Commanders,25,SOLD,boggy33
+"Ohio State, NC State, Tennessee, Wisconsin, High School",51,SOLD,dylanmac902
+"Oregon, Colorado, Stanford, BYU",25,SOLD,devinrac17229
+"Oklahoma, Oklahoma State, Kansas State, TCU, Kentucky",28,SOLD,whylaranzo
+"Notre Dame, Michigan, Michigan State, Illinois, Penn State",25,SOLD,kirdea10061
+"Georgia, Miami, South Carolina, Florida, Florida State",26,SOLD,digi27
+"Texas, Houston, Texas A&M, Texas Tech, Missouri, Virginia",25,SOLD,whylaranzo
+"USC, LSU, California, Clemson",39,SOLD,claytonada81778
+"Alabama, Indiana, Ole Miss, SMU",19,SOLD,boggy33
+#5,25,SOLD,boggy33
+#18,25,SOLD,boggy33

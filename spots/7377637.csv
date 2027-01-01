@@ -1,33 +1,32 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,15,SOLD,macksports
+Atlanta Falcons,15,SOLD,mtg_ftk75
+Buffalo Bills,8,SOLD,pokecat420
+Carolina Panthers,10,SOLD,mikey_rod07
+Chicago Bears,8,SOLD,paradisebreaks
+Cincinnati Bengals,10,SOLD,halfbreakd
+Cleveland Browns,9,SOLD,macksports
+Dallas Cowboys,7,SOLD,macksports
+Denver Broncos,15,SOLD,mtg_ftk75
+Detroit Lions,16,SOLD,bobbyswa63002
+Green Bay Packers,16,SOLD,pokecat420
+Houston Texans,17,SOLD,toddf1492
+Indianapolis Colts,10,SOLD,andrewkup78950
+Kansas City Chiefs,9,SOLD,pokecat420
+Las Vegas Raiders,15,SOLD,hv__breakers
+Los Angeles Chargers,9,SOLD,capscommos
+Los Angeles Rams,10,SOLD,theamishbreaker
+Miami Dolphins,8,SOLD,macksports
+Minnesota Vikings,15,SOLD,garlu100
+New England Patriots,17,SOLD,bobbyswa63002
+New Orleans Saints,24,SOLD,toddf1492
+New York Giants,15,SOLD,hv__breakers
+Philadelphia Eagles,6,SOLD,macksports
+Pittsburgh Steelers,7,SOLD,macksports
+Seattle Seahawks,15,SOLD,mtg_ftk75
+Tampa Bay Buccaneers,15,SOLD,mtg_ftk75
+Tennessee Titans,8,SOLD,theamishbreaker
+Washington Commanders,9,SOLD,hv__breakers
+"Jacksonville Jaguars, San Francisco 49ers",25,SOLD,toddf1492
+#24,18,SOLD,toddf1492
+"Baltimore Ravens, New York Jets",19,SOLD,bobbyswa63002

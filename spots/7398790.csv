@@ -1,50 +1,41 @@
 spot,price,state,buyer
 Arizona Cardinals,44,SOLD,danfalk
-Atlanta Falcons,75,OPEN,
-Baltimore Ravens,45,OPEN,
-Carolina Panthers,35,OPEN,
+Baltimore Ravens,25,SOLD,csousax603
+Carolina Panthers,28,SOLD,tylerkra52897
 Cleveland Browns,28,SOLD,czarcards
-Dallas Cowboys,85,OPEN,
+Dallas Cowboys,85,SOLD,tylerkra52897
 Denver Broncos,63.75,SOLD,reed16385
 Detroit Lions,85,SOLD,lfgsc
 Green Bay Packers,20,SOLD,skipsqueek
-Houston Texans,20,OPEN,
-Indianapolis Colts,65,OPEN,
-Jacksonville Jaguars,35,OPEN,
+Houston Texans,1,SOLD,csousax603
+Indianapolis Colts,65,SOLD,vaultedsportsco
 Las Vegas Raiders,55,SOLD,grey_area_sports_15
-Los Angeles Chargers,35,OPEN,
-Los Angeles Rams,65,OPEN,
-Miami Dolphins,55,OPEN,
+Los Angeles Chargers,39,SOLD,chargedcards
+Los Angeles Rams,65,SOLD,luckboxant
 Minnesota Vikings,85,SOLD,mocksmonsters
-New England Patriots,85,OPEN,
 New Orleans Saints,52,SOLD,ryan8
-New York Giants,75,OPEN,
-New York Jets,45,OPEN,
-Philadelphia Eagles,45,OPEN,
+New York Giants,75,SOLD,luckboxant
+New York Jets,25,SOLD,czarcards
 Pittsburgh Steelers,36,SOLD,ryan8
-San Francisco 49ers,95,OPEN,
-Seattle Seahawks,35,OPEN,
-Tampa Bay Buccaneers,35,OPEN,
-Tennessee Titans,25,OPEN,
+San Francisco 49ers,85.5,SOLD,joshkeithley432
+Seattle Seahawks,8,SOLD,austins_cardvault
 Washington Commanders,58.5,SOLD,reed16385
-Alabama Crimson Tide,45,OPEN,
 BYU Cougars,75,SOLD,slapnuts2
-Cal Golden Bears,35,OPEN,
-Clemson Tigers,25,OPEN,
-Georgia Bulldogs,85,OPEN,
-Houston Cougars,35,OPEN,
-Indiana Hoosiers,55,OPEN,
-LSU Tigers,55,OPEN,
-Miami Hurricanes,110,OPEN,
+Cal Golden Bears,25,SOLD,ripper_magoo0
+Clemson Tigers,17.5,SOLD,steadydabbin803
+Georgia Bulldogs,85,SOLD,vaultedsportsco
 Michigan Wolverines,52,SOLD,ryan8
-Notre Dame Fighting Irish,119,OPEN,
+Notre Dame Fighting Irish,84,SOLD,csousax603
 Ohio State Buckeyes,119,SOLD,lfgsc
-Oklahoma Sooners,75,OPEN,
 Oklahoma State Cowboys,100,SOLD,tylerkra52897
 Ole Miss Rebels,145,SOLD,chargedcards
-Oregon Ducks,85,OPEN,
-Penn State Nittany Lions,45,OPEN,
-South Carolina Gamecocks,75,OPEN,
+Oregon Ducks,69,SOLD,erseyff
 "Texas Longhorns, Texas Tech, Texas A&M",110,SOLD,jasonburks302
-USC Trojans,75,OPEN,
-ALL OTHER COLLEGES/HS,149,OPEN,
+ALL OTHER COLLEGES/HS,89,SOLD,austins_cardvault
+"Miami Dolphins, Tampa Bay Buccanneers, Atlanta Falcons",121,SOLD,ricardoarosemena21
+"Tenessee Titans, Philadelphia Eagles, Oklahoma Sooners",105,SOLD,joshkeithley432
+New England Patriots + USC,120,SOLD,thebobbreaks
+Random Wheel Spins,49,SOLD,csousax603
+Random Wheel,49,SOLD,gregorygra
+Random Team,49,SOLD,grey_area_sports_15
+"Indiana, LSU, Penn State, Houston, South Carolina ",169,SOLD,jkusch
