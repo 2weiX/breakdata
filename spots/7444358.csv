@@ -1,0 +1,27 @@
+spot,price,state,buyer
+Atlanta Falcons,3,OPEN,
+Baltimore Ravens,4,OPEN,
+Buffalo Bills,4,SOLD,raiderdaryle
+Dallas Cowboys,3,SOLD,drohouse216
+Green Bay Packers,3,OPEN,
+Houston Texans,2,OPEN,
+Indianapolis Colts,3,OPEN,
+Jacksonville Jaguars,3,OPEN,
+Kansas City Chiefs,4,SOLD,raiderdaryle
+Los Angeles Chargers,3,OPEN,
+Los Angeles Rams,5,OPEN,
+Miami Dolphins,2,OPEN,
+Minnesota Vikings,2,OPEN,
+New Orleans Saints,5,OPEN,
+New York Giants,4,OPEN,
+New York Jets,4,SOLD,bent_corner_rage
+Philadelphia Eagles,4,OPEN,
+Pittsburgh Steelers,3,OPEN,
+Seattle Seahawks,4,OPEN,
+Tampa Bay Buccaneers,3,OPEN,
+Tennessee Titans,8,OPEN,
+Washington Commanders,3,OPEN,
+raiders/ 49ers,13,SOLD,raiderdaryle
+bears\ patriots,5,SOLD,raiderdaryle
+"cardinals, bengals",8,SOLD,raiderdaryle
+"browns, broncos, lions, panthers",13,SOLD,papersun6969

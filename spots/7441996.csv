@@ -1,33 +1,23 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,13,SOLD,toddlee1974
+Baltimore Ravens,14,SOLD,toddlee1974
+Buffalo Bills,13,SOLD,toddlee1974
+Chicago Bears,18,SOLD,atcgut
+Cincinnati Bengals,10,SOLD,toddlee1974
+Dallas Cowboys,9,SOLD,johnwickrico
+Detroit Lions,16,SOLD,fantasyog
+Las Vegas Raiders,11,SOLD,jsmoov5
+Los Angeles Rams,13,SOLD,jaxsonyan
+New Orleans Saints,11,SOLD,michaelhix32880
+Philadelphia Eagles,13,SOLD,toddlee1974
+Seattle Seahawks,11,SOLD,vagosnvegascards
+Tampa Bay Buccaneers,12,SOLD,atcgut
+"Denver Broncos, San Francisco 49ers, Washington Commanders",34,SOLD,bullfighter125
+"Carolina Panthers, Jacksonville Jaguars",23,SOLD,worworkers78698
+"Indianapolis Colts, Minnesota Vikings",23,SOLD,gabbysnods
+"Green Bay Packers, Miami Dolphins",22,SOLD,gabbysnods
+"Cleveland Browns, Tennessee Titans",20,SOLD,atcgut
+"New England Patriots, Pittsburgh Steelers",20,SOLD,atcgut
+"Kansas City Chiefs, New York Giants",20,SOLD,atcgut
+"Houston Texans, Los Angeles Chargers",15,SOLD,johnwickrico
+"Atlanta Falcons, New York Jets",17,SOLD,atcgut

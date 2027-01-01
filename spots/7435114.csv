@@ -1,33 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,27,OPEN,
-Atlanta Falcons,19,OPEN,
-Baltimore Ravens,19,OPEN,
+Atlanta Falcons,18,SOLD,terrycro41767
 Buffalo Bills,20,SOLD,codydor02761
-Carolina Panthers,13,OPEN,
-Chicago Bears,25,OPEN,
-Cincinnati Bengals,17,OPEN,
-Cleveland Browns,19,OPEN,
-Dallas Cowboys,18,OPEN,
+Carolina Panthers,13,SOLD,bradleysad
+Chicago Bears,25,SOLD,bradleysad
+Cincinnati Bengals,17,SOLD,lowcountryhobbyco
+Cleveland Browns,19,SOLD,bradleysad
 Denver Broncos,15,SOLD,mz_duncan
-Detroit Lions,17,OPEN,
+Detroit Lions,17,SOLD,bassqueenofva
 Green Bay Packers,15,SOLD,mz_duncan
-Houston Texans,9,OPEN,
-Indianapolis Colts,11,OPEN,
-Jacksonville Jaguars,14,OPEN,
-Kansas City Chiefs,24,OPEN,
-Las Vegas Raiders,32,OPEN,
-Los Angeles Chargers,12,OPEN,
-Los Angeles Rams,26,OPEN,
-Miami Dolphins,15,OPEN,
-Minnesota Vikings,14,OPEN,
-New England Patriots,20,OPEN,
-New Orleans Saints,15,OPEN,
-New York Giants,26,OPEN,
-New York Jets,12,OPEN,
-Philadelphia Eagles,22,OPEN,
-Pittsburgh Steelers,15,OPEN,
-San Francisco 49ers,17,OPEN,
-Seattle Seahawks,12,OPEN,
-Tampa Bay Buccaneers,17,OPEN,
-Tennessee Titans,24,OPEN,
-Washington Commanders,17,OPEN,
+Houston Texans,7,SOLD,chefsam462
+Indianapolis Colts,7,SOLD,chefsam462
+Jacksonville Jaguars,15,SOLD,tylerpeh
+Las Vegas Raiders,32,SOLD,bradleysad
+Los Angeles Chargers,12,SOLD,terrycro41767
+New England Patriots,22,SOLD,blitz_ripz
+New Orleans Saints,15,SOLD,chefsam462
+New York Giants,24,SOLD,bassqueenofva
+New York Jets,12,SOLD,lowcountryhobbyco
+San Francisco 49ers,17,SOLD,tylerpeh
+Tennessee Titans,24,SOLD,lowcountryhobbyco
+Baltimore Ravens & VIKINGS,30,SOLD,principalbreaks
+Dallas Cowboys PLUS STEELERS,27,SOLD,wahoo_77
+Philadelphia Eagles PLUS SEAHAWKS,30,SOLD,thekaboomroomx
+Tampa Bay Buccaneers PLUS DOLPHINS,28,SOLD,hooper6318
+Washington Commanders PLUS CHIEFS RAMS & CARDS,83,SOLD,chefsam462

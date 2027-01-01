@@ -1,34 +1,39 @@
 spot,price,state,buyer
-🧪 Arizona Cardinals 🔬,,OPEN,
-🧬 Atlanta Falcons ⚗️,,OPEN,
-⚡ Baltimore Ravens 🧫,,OPEN,
-🔮 Buffalo Bills ⚛️,,OPEN,
-🧲 Carolina Panthers 💥,,OPEN,
-🔬 Chicago Bears ☣️,,OPEN,
-☢️ Cincinnati Bengals 🧪,,OPEN,
-⚗️ Cleveland Browns 🧬,,OPEN,
-🧫 Dallas Cowboys 🔥,,OPEN,
-⚛️ Denver Broncos 🧲,,OPEN,
-💥 Detroit Lions 🔮,,OPEN,
-☣️ Green Bay Packers ⚡,,OPEN,
-🔥 Houston Texans ☢️,,OPEN,
-🧠 Indianapolis Colts 🦠,,OPEN,
-🦠 Jacksonville Jaguars 💉,,OPEN,
-💉 Kansas City Chiefs 🧬,,OPEN,
-🧪 Las Vegas Raiders ⚡,,OPEN,
-🔬 Los Angeles Chargers ⚛️,,OPEN,
-🧬 Los Angeles Rams 💥,,OPEN,
-⚗️ Miami Dolphins 🧲,,OPEN,
-🧫 Minnesota Vikings 🔮,,OPEN,
-⚛️ New England Patriots ☢️,,OPEN,
-🧲 New Orleans Saints ☣️,,OPEN,
-⚡ New York Giants 🧠,,OPEN,
-🔮 New York Jets 🦠,,OPEN,
-💥 Philadelphia Eagles 🧪,,OPEN,
-☢️ Pittsburgh Steelers 🔬,,OPEN,
-☣️ San Francisco 49ers ⚗️,,OPEN,
-🔥 Seattle Seahawks 🧫,,OPEN,
-🧠 Tampa Bay Buccaneers ⚡,,OPEN,
-🦠 Tennessee Titans ⚛️,,OPEN,
-💉 Washington Commanders 🔥,,OPEN,
-🧑‍🔬 MISC 🧪,,OPEN,
+🧪 Arizona Cardinals 🔬,37,SOLD,transparent_cards
+🧬 Atlanta Falcons ⚗️,3,SOLD,showdown23
+🔬 Chicago Bears ☣️,74,SOLD,markbuyz
+☢️ Cincinnati Bengals 🧪,38,SOLD,hutch801
+⚗️ Cleveland Browns 🧬,46,SOLD,gwill1258
+🧫 Dallas Cowboys 🔥,34,SOLD,gbell24
+🔥 Houston Texans ☢️,24,SOLD,transparent_cards
+💉 Kansas City Chiefs 🧬,41,SOLD,transparent_cards
+🔬 Los Angeles Chargers ⚛️,32,SOLD,gbell24
+🧬 Los Angeles Rams 💥,39,SOLD,gwill1258
+⚗️ Miami Dolphins 🧲,42,SOLD,cardrushsociety
+⚛️ New England Patriots ☢️,42,SOLD,tpert85
+🧲 New Orleans Saints ☣️,35,SOLD,transparent_cards
+⚡ New York Giants 🧠,33,SOLD,transparent_cards
+🔮 New York Jets 🦠,75,SOLD,imadawg247
+💥 Philadelphia Eagles 🧪,40,SOLD,hutch801
+☢️ Pittsburgh Steelers 🔬,28,SOLD,transparent_cards
+☣️ San Francisco 49ers ⚗️,44,SOLD,imadawg247
+🧠 Tampa Bay Buccaneers ⚡,33,SOLD,cardrushsociety
+#2,32,SOLD,transparent_cards
+#3,34,SOLD,gwill1258
+#6,35,SOLD,gwill1258
+#9,30,SOLD,gwill1258
+#12,39,SOLD,imadawg247
+#13,42,SOLD,imadawg247
+#16,41,SOLD,hutch801
+#18,41,SOLD,gbell24
+#20,38,SOLD,gbell24
+#24,40,SOLD,tpert85
+#26,40,SOLD,hutch801
+#28,24,SOLD,tpert85
+"🦠 Jacksonville Jaguars 💉, 🧫 Minnesota Vikings 🔮",31,SOLD,showdown23
+"⚡ Baltimore Ravens 🧫, ⚛️ Denver Broncos 🧲",37,SOLD,showdown23
+"🔥 Seattle Seahawks 🧫, 🦠 Tennessee Titans ⚛️",20,SOLD,joebondurant66
+"💥 Detroit Lions 🔮, 💉 Washington Commanders 🔥",26,SOLD,transparent_cards
+"☣️ Green Bay Packers ⚡, 🧪 Las Vegas Raiders ⚡",33,SOLD,transparent_cards
+"🔮 Buffalo Bills ⚛️, 🧠 Indianapolis Colts 🦠",50,SOLD,imadawg247
+"🧲 Carolina Panthers 💥, 🧑‍🔬 MISC 🧪",27,SOLD,tpert85

@@ -1,26 +1,26 @@
 spot,price,state,buyer
-Alabama,10,OPEN,
-Arizona / Colorado,12,OPEN,
-Arkansas / Kansas,12,OPEN,
-California,20,OPEN,
-Florida,20,OPEN,
-Georgia / Maryland / Massachusetts,10,OPEN,
-Illinois / Iowa,10,OPEN,
-Indiana,30,OPEN,
-Kentucky,15,OPEN,
-Louisiana,10,OPEN,
-Michigan,12,OPEN,
-Mississippi,20,OPEN,
-Missouri / Nebraska / Nevada / New Mexico / Idaho,12,OPEN,
-New York / New Jersey / Delaware / Connecticut,12,OPEN,
-North Carolina,12,OPEN,
-Ohio,14,OPEN,
-Oklahoma,25,OPEN,
-Oregon / Wisconsin / Wyoming / Minnesota,12,OPEN,
-Pennsylvania / Virginia / West Virginia,10,OPEN,
-South Carolina,10,OPEN,
-Tennessee,10,OPEN,
-Texas East,15,OPEN,
-Texas West,30,OPEN,
-Washington,10,OPEN,
-Utah,15,OPEN,
+Alabama,11,SOLD,slumpslabs2020
+Arizona / Colorado,6,SOLD,tsweitzer
+Arkansas / Kansas,12,SOLD,smittay42
+California,20,SOLD,bostonboxbreakers
+Florida,20,SOLD,kylepie97078
+Georgia / Maryland / Massachusetts,10,SOLD,slumpslabs2020
+Illinois / Iowa,10,SOLD,flawlesswallace
+Indiana,30,SOLD,armyvet_11b
+Kentucky,8,SOLD,cjj1992
+Louisiana,10,SOLD,slumpslabs2020
+Michigan,10,SOLD,slumpslabs2020
+Mississippi,20,SOLD,mason1123
+Missouri / Nebraska / Nevada / New Mexico / Idaho,12,SOLD,bostonboxbreakers
+New York / New Jersey / Delaware / Connecticut,8,SOLD,kylepie97078
+North Carolina,12,SOLD,fleebagg
+Ohio,14,SOLD,marvinator216
+Oklahoma,25,SOLD,kylepie97078
+Oregon / Wisconsin / Wyoming / Minnesota,15,SOLD,cblade19
+Pennsylvania / Virginia / West Virginia,10,SOLD,rem1974
+South Carolina,10,SOLD,jbm33
+Tennessee,10,SOLD,cblade19
+Texas East,15,SOLD,cjj1992
+Texas West,30,SOLD,bostonboxbreakers
+Washington,12,SOLD,jarmston25
+Utah,15,SOLD,tsweitzer

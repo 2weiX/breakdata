@@ -1,34 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,3,SOLD,bglenn1522
+Atlanta Falcons,140,SOLD,everythinginsurance
+Baltimore Ravens,38,SOLD,kingnothing_84
+Buffalo Bills,78,SOLD,lanbri46107
+Carolina Panthers,22,SOLD,peterupinyou85
+Chicago Bears,155,SOLD,lanbri46107
+Cincinnati Bengals,150,SOLD,generalfive1
+Cleveland Browns,61,SOLD,weijulia09976
+Dallas Cowboys,136,SOLD,antsanchez408
+Denver Broncos,151,SOLD,austheboss22
+Detroit Lions,186,SOLD,augied0gg
+Green Bay Packers,160,SOLD,masonriver
+Houston Texans,101,SOLD,lanbri46107
+Indianapolis Colts,78,SOLD,lanbri46107
+Jacksonville Jaguars,35,SOLD,royroger711
+Kansas City Chiefs,121,SOLD,weijulia09976
+Las Vegas Raiders,121,SOLD,cooperdejawn
+Los Angeles Chargers,149,SOLD,masonriver
+Los Angeles Rams,151,SOLD,masonriver
+Miami Dolphins,11,SOLD,azhiaziam87
+Minnesota Vikings,138,SOLD,austheboss22
+New England Patriots,100,SOLD,everythinginsurance
+New Orleans Saints,132,SOLD,everythinginsurance
+New York Giants,140,SOLD,everythinginsurance
+New York Jets,21,SOLD,kingnothing_84
+Philadelphia Eagles,137,SOLD,masonriver
+Pittsburgh Steelers,0,SOLD,weijulia09976
+San Francisco 49ers,155,SOLD,peterupinyou85
+Seattle Seahawks,105,SOLD,lanbri46107
+Tampa Bay Buccaneers,32,SOLD,azhiaziam87
+Tennessee Titans,27,SOLD,jdharris23
+Washington Commanders,130,SOLD,cooperdejawn
+MISC,46,SOLD,terrifier1992
+T,135,SOLD,masonriver
+T,150,SOLD,masonriver
+T,147,SOLD,masonriver
+T,151,SOLD,everythinginsurance
+T,166,SOLD,lanbri46107
+T,165,SOLD,lanbri46107
+T,166,SOLD,everythinginsurance
+T,162,SOLD,everythinginsurance
+T,165,SOLD,austheboss22
+T,80,SOLD,lanbri46107
+T,85,SOLD,lanbri46107
+T,93,SOLD,cooperdejawn
+T,116,SOLD,cooperdejawn
+T,130,SOLD,cooperdejawn

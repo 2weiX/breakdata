@@ -1,34 +1,31 @@
 spot,price,state,buyer
-🧪 Arizona Cardinals 🔬,,OPEN,
-🧬 Atlanta Falcons ⚗️,,OPEN,
-⚡ Baltimore Ravens 🧫,,OPEN,
-🔮 Buffalo Bills ⚛️,,OPEN,
-🧲 Carolina Panthers 💥,,OPEN,
-🔬 Chicago Bears ☣️,,OPEN,
-☢️ Cincinnati Bengals 🧪,,OPEN,
-⚗️ Cleveland Browns 🧬,,OPEN,
-🧫 Dallas Cowboys 🔥,,OPEN,
-⚛️ Denver Broncos 🧲,,OPEN,
-💥 Detroit Lions 🔮,,OPEN,
-☣️ Green Bay Packers ⚡,,OPEN,
-🔥 Houston Texans ☢️,,OPEN,
-🧠 Indianapolis Colts 🦠,,OPEN,
-🦠 Jacksonville Jaguars 💉,,OPEN,
-💉 Kansas City Chiefs 🧬,,OPEN,
-🧪 Las Vegas Raiders ⚡,,OPEN,
-🔬 Los Angeles Chargers ⚛️,,OPEN,
-🧬 Los Angeles Rams 💥,,OPEN,
-⚗️ Miami Dolphins 🧲,,OPEN,
-🧫 Minnesota Vikings 🔮,,OPEN,
-⚛️ New England Patriots ☢️,,OPEN,
-🧲 New Orleans Saints ☣️,,OPEN,
-⚡ New York Giants 🧠,,OPEN,
-🔮 New York Jets 🦠,,OPEN,
-💥 Philadelphia Eagles 🧪,,OPEN,
-☢️ Pittsburgh Steelers 🔬,,OPEN,
-☣️ San Francisco 49ers ⚗️,,OPEN,
-🔥 Seattle Seahawks 🧫,,OPEN,
-🧠 Tampa Bay Buccaneers ⚡,,OPEN,
-🦠 Tennessee Titans ⚛️,,OPEN,
-💉 Washington Commanders 🔥,,OPEN,
-🧑‍🔬 MISC 🧪,,OPEN,
+🧬 Atlanta Falcons ⚗️,62,SOLD,wholt1723
+⚡ Baltimore Ravens 🧫,51,SOLD,gary1166
+🔮 Buffalo Bills ⚛️,52,SOLD,lugnut34
+☢️ Cincinnati Bengals 🧪,31,SOLD,wholt1723
+⚗️ Cleveland Browns 🧬,46,SOLD,lugnut34
+🧫 Dallas Cowboys 🔥,48,SOLD,lugnut34
+💥 Detroit Lions 🔮,47,SOLD,lugnut34
+☣️ Green Bay Packers ⚡,62,SOLD,richarddougs1
+🔥 Houston Texans ☢️,99,SOLD,lugnut34
+🧠 Indianapolis Colts 🦠,46,SOLD,gary1166
+💉 Kansas City Chiefs 🧬,67,SOLD,gary1166
+🧬 Los Angeles Rams 💥,53,SOLD,wholt1723
+🧫 Minnesota Vikings 🔮,80,SOLD,wholt1723
+⚛️ New England Patriots ☢️,73,SOLD,richarddougs1
+🧲 New Orleans Saints ☣️,58,SOLD,lugnut34
+⚡ New York Giants 🧠,46,SOLD,tpert85
+💥 Philadelphia Eagles 🧪,40,SOLD,tpert85
+☢️ Pittsburgh Steelers 🔬,48,SOLD,gary1166
+☣️ San Francisco 49ers ⚗️,53,SOLD,wholt1723
+🦠 Tennessee Titans ⚛️,48,SOLD,marbles1978
+💉 Washington Commanders 🔥,61,SOLD,richarddougs1
+#1,44,SOLD,gary1166
+#12,89,SOLD,wholt1723
+#16,50,SOLD,lugnut34
+"⚛️ Denver Broncos 🧲, 🧠 Tampa Bay Buccaneers ⚡",91,SOLD,marbles1978
+"🧪 Las Vegas Raiders ⚡, 🔬 Los Angeles Chargers ⚛️",69,SOLD,wholt1723
+"🧪 Arizona Cardinals 🔬, 🧑‍🔬 MISC 🧪",64,SOLD,wholt1723
+"🧲 Carolina Panthers 💥, 🦠 Jacksonville Jaguars 💉",58,SOLD,wholt1723
+"🔬 Chicago Bears ☣️, 🔮 New York Jets 🦠",58,SOLD,wholt1723
+"⚗️ Miami Dolphins 🧲, 🔥 Seattle Seahawks 🧫",70,SOLD,wholt1723

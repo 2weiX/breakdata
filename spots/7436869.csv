@@ -1,33 +1,25 @@
 spot,price,state,buyer
-ARI - ARI / AZST,49,OPEN,
 ATL - UGA / GATC,44,SOLD,erikg513
-BAL - NAVY / WF,29,OPEN,
-BUF - SYR / WYO,44,OPEN,
-CAR - UNC / SCAR,39,OPEN,
-CHI - ILL / UND,79,OPEN,
+BAL - NAVY / WF,24,SOLD,ironmk2
+CAR - UNC / SCAR,34,SOLD,crazychiefscollectables
 CIN - CINCY / WKU,49,SOLD,rndstarstorm
 CLE - OHST / TULS,54,SOLD,crazychiefscollectables
-DAL - TCU / UTEX,89,OPEN,
 DEN - BYU / TXTC,49,SOLD,tankerb
 DET - MICH / MIST,59,SOLD,rndstarstorm
-GBP - OKST / WISC,64,OPEN,
-HOU - HOU / TAMU,34,OPEN,
-IND - IND / PUR,44,OPEN,
-JAX - MSST / UF,44,OPEN,
-KCC - KU / MIZZ,69,OPEN,
+GBP - OKST / WISC,64,SOLD,tmpagrl
+HOU - HOU / TAMU,34,SOLD,tankerb
+IND - IND / PUR,38,SOLD,tankerb
 LVR - FRES / UTAH,89,SOLD,docdeez
 LAC - SDST / USC,39,SOLD,skyhighripss
-LAR - STAN / UCLA,49,OPEN,
 MIA - MIA / UCF,39,SOLD,rndstarstorm
 MIN - MINN / OU,44,SOLD,tankerb
-NEP - UCONN / DUKE,49,OPEN,
-NOS - LSU / MISS,69,OPEN,
-NYG - DEL / RUT,39,OPEN,
-NYJ - CLEM / NCST,39,OPEN,
+NOS - LSU / MISS,69,SOLD,ironmk2
+NYJ - CLEM / NCST,30,SOLD,crazychiefscollectables
 PHI - NEB / PSU,29,SOLD,staaaank
-PIT - PITT / WVU,39,OPEN,
+PIT - PITT / WVU,39,SOLD,ironmk2
 SF4 - CAL / ORE,59,SOLD,rndstarstorm
-SEA - BOISE / WASH,39,OPEN,
-TBB - BAMA / FSU,54,OPEN,
-TEN - TENN / VANDY,64,OPEN,
-WAS - UK / UVA,34,OPEN,
+WAS - UK / UVA,34,SOLD,mikew1
+ARI - ARI / AZST ... BUF - SYR / WYO,75,SOLD,tippy2456
+JAX - MSST / UF ... KCC - KU / MIZZ,100,SOLD,docdeez
+DAL - TCU / UTEX ... CHI - ILL / UND... NYG - DEL / RUT ... SEA - BOISE / WASH ... NEP - UCONN / DUKE,250,SOLD,levisis
+TBB - BAMA / FSU .... LAR - STAN / UCLA ... TEN - TENN / VANDY,115,SOLD,levisis
