@@ -1,39 +1,47 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-P1,,OPEN,
-P2,,OPEN,
-P3,,OPEN,
-P4,,OPEN,
-P6,,OPEN,
-P5,,OPEN,
+Arizona Cardinals,27,SOLD,painterblake
+Atlanta Falcons,21,SOLD,timmylandis1992
+Baltimore Ravens,27,SOLD,painterblake
+Buffalo Bills,30,SOLD,brandonaco36392
+Carolina Panthers,13,SOLD,junque_box
+Chicago Bears,30,SOLD,junque_box
+Cincinnati Bengals,1,SOLD,timmylandis1992
+Cleveland Browns,24,SOLD,junque_box
+Dallas Cowboys,28,SOLD,mom_and_them
+Denver Broncos,14,SOLD,rotanhd
+Detroit Lions,30,SOLD,junque_box
+Green Bay Packers,23,SOLD,hammey434
+Houston Texans,23,SOLD,rotanhd
+Indianapolis Colts,23,SOLD,christopheryat
+Jacksonville Jaguars,30,SOLD,hammey434
+Kansas City Chiefs,26,SOLD,painterblake
+Las Vegas Raiders,30,SOLD,cbybgvyscv
+Los Angeles Chargers,40,SOLD,hammey434
+Los Angeles Rams,24,SOLD,timmylandis1992
+Miami Dolphins,25,SOLD,painterblake
+Minnesota Vikings,30,SOLD,cbybgvyscv
+New England Patriots,22,SOLD,timmylandis1992
+New Orleans Saints,27,SOLD,williammor63663
+New York Giants,30,SOLD,antpal90501
+New York Jets,30,SOLD,hammey434
+Philadelphia Eagles,38,SOLD,hammey434
+Pittsburgh Steelers,30,SOLD,mom_and_them
+San Francisco 49ers,34,SOLD,hammey434
+Seattle Seahawks,23,SOLD,cbybgvyscv
+Tampa Bay Buccaneers,23,SOLD,timmylandis1992
+Tennessee Titans,56,SOLD,painterblake
+Washington Commanders,9,SOLD,painterblake
+P1,24,SOLD,timmylandis1992
+P2,25,SOLD,williammor63663
+P3,37,SOLD,hammey434
+P4,30,SOLD,hammey434
+P6,23,SOLD,painterblake
+P5,28,SOLD,brandonaco36392
+#10,26,SOLD,painterblake
+#12,24,SOLD,timmylandis1992
+#15,31,SOLD,brandonaco36392
+#19,27,SOLD,mom_and_them
+#21,25,SOLD,cbybgvyscv
+#23,25,SOLD,junque_box
+#27,23,SOLD,timmylandis1992
+#34,24,SOLD,painterblake

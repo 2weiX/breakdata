@@ -1,33 +1,35 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,98,SOLD,littlecb
+Atlanta Falcons,100,SOLD,shermtheripper
+Baltimore Ravens,100,SOLD,shermtheripper
+Buffalo Bills,101,SOLD,cookie14
+Carolina Panthers,100,SOLD,shermtheripper
+Chicago Bears,98,SOLD,neilrob34653
+Cincinnati Bengals,100,SOLD,shermtheripper
+Cleveland Browns,99,SOLD,nicklaus_oliphant
+Dallas Cowboys,100,SOLD,neilrob34653
+Denver Broncos,98,SOLD,anthonycru49649
+Detroit Lions,96,SOLD,jasongoh
+Green Bay Packers,101,SOLD,rbiv82
+Houston Texans,95,SOLD,rdurkin916
+Indianapolis Colts,107,SOLD,claytoncrum47
+Jacksonville Jaguars,1,SOLD,shermtheripper
+Kansas City Chiefs,98,SOLD,marshall_cowey91
+Las Vegas Raiders,99,SOLD,nicklaus_oliphant
+Los Angeles Chargers,85,SOLD,littlecb
+Los Angeles Rams,101,SOLD,studachris
+Miami Dolphins,110,SOLD,shermtheripper
+Minnesota Vikings,89,SOLD,shermtheripper
+New England Patriots,98,SOLD,studachris
+New Orleans Saints,101,SOLD,miknick
+New York Giants,98,SOLD,anthonycru49649
+New York Jets,101,SOLD,anthonycru49649
+Philadelphia Eagles,96,SOLD,shermtheripper
+Pittsburgh Steelers,86,SOLD,shermtheripper
+San Francisco 49ers,98,SOLD,claytoncrum47
+Seattle Seahawks,87,SOLD,anthonycru49649
+Tampa Bay Buccaneers,96,SOLD,neilrob34653
+Tennessee Titans,105,SOLD,cookie14
+Washington Commanders,106,SOLD,shermtheripper
+#25,101,SOLD,neilrob34653
+#33,176,SOLD,nicklaus_oliphant

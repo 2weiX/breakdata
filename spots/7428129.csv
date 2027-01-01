@@ -2,7 +2,7 @@ spot,price,state,buyer
 CJ Carr/Javian Osborne,175,OPEN,
 Drew Mestemaker,175,OPEN,
 Darian Mensah,99,OPEN,
-Julian Sayin,85,OPEN,
+Julian Sayin,60,SOLD,bobabreakrehab
 Trinidad Chambliss,68,SOLD,guyhowsmycards
 Bear Bachmeier,79,OPEN,
 Charles Becker,40,SOLD,boltupchargers
@@ -20,16 +20,13 @@ Jaron-Keawe Sagapolutele / Kenny Michey,30,SOLD,sonny_disposition
 Kewan Lacy,39,OPEN,
 Dakorien Moore,11,SOLD,mike13jones
 Adrian Peterson,35,OPEN,
-Anquan Boldin,35,OPEN,
-Brett Favre,35,OPEN,
 Brian Urlacher,35,OPEN,
 Chris Henry Jr.,28,SOLD,factoryofsadness4
-John Mateer,35,OPEN,
+John Mateer,22,SOLD,marcusros88485
 "Johnny Manziel, archie griffin,anotnio gates, bernie kosar, bo jackson, deion sanders, josh gordon, isaih west, mike vick, eddie george",90,SOLD,clekardzkyle
-Larry Fitzgerald,35,OPEN,
 Mike Singletary,35,OPEN,
 Nick Marsh,12,SOLD,boltupchargers
-Randy Moss,35,OPEN,
+Randy Moss,25,SOLD,bobabreakrehab
 "Ahmad Hardy, Austin Simmons, Avery Johnson, Josh Hoover, Nate Frazier, Rocco Hecht",130,SOLD,piggpenpulls
 Drew Pearson,25,OPEN,
 John Elway / cam coleman,35,SOLD,bilbobagins2472
@@ -40,7 +37,7 @@ Roger Staubach,25,OPEN,
 Tony Hill,25,OPEN,
 Walter Payton / calvin johnson,50,SOLD,lambright84
 Kurt Warner,25,OPEN,
-Lawrence Taylor,25,OPEN,
+Lawrence Taylor,11,SOLD,beazyb22
 Michael Strahan,25,OPEN,
 Keisean Henderson,14,SOLD,unique_sports
 Andrew Marsh,5,SOLD,apo12
@@ -67,10 +64,10 @@ Luke Kuechly,6,SOLD,snailssells
 Jordan Faison,12,SOLD,djcollectables2024
 Anthony Colandrea,10.5,SOLD,andrewolson84
 Antonio Brown,11,SOLD,beazyb22
-Drake Lindsey,15,OPEN,
+Drake Lindsey,10.5,SOLD,smokeythabear420
 "J'Koby Williams-wes welker, will hammond, joey mcquire, cameron dickey, crabtree",50,SOLD,jeremy26323
 King Miller,1,SOLD,boltupchargers
-Trent Mosley,15,OPEN,
+Trent Mosley,10,SOLD,unique_sports
 Daniel Hill,1,SOLD,cola_bombsquad
 Davis Warren,1,SOLD,cola_bombsquad
 Deuce Alexander,4,SOLD,cola_bombsquad
@@ -91,7 +88,6 @@ Chauncey Bowens,1,SOLD,cola_bombsquad
 Colt McCoy/Vince Young,6.3,SOLD,yeager76
 Cris Carter,1,SOLD,cola_bombsquad
 Curt Warner,9,OPEN,
-Derrick Brooks,9,OPEN,
 Dez Bryant? Michael irvin,10,SOLD,kg_ripz
 Donald Driver,1,SOLD,boltupchargers
 Earl Thomas III,1,SOLD,boltupchargers
@@ -101,21 +97,19 @@ Kerry Collins,1,SOLD,boltupchargers
 Reggie Wayne,2,SOLD,mike13jones
 Richard Sherman,1,SOLD,boltupchargers
 Ricky Williams,1,SOLD,sonny_disposition
-Tim Brown,9,OPEN,
+Tim Brown,6.3,SOLD,glea44
 Tim Tebow,9,SOLD,foskett507
 Winston Watkins Jr.,3,SOLD,sonny_disposition
 Eric Dickerson,1,SOLD,boltupchargers
 Kam Chancellor,4.9,SOLD,snailssells
-Anthony Munoz,7,OPEN,
+Anthony Munoz,4,SOLD,legendsandlyrics
 Desmond Howard,1,SOLD,lunmelissa01277
 Devin Hester,1,SOLD,kg_ripz
-Doug Williams,7,OPEN,
 Eric Weddle,1,SOLD,boltupchargers
 Jaden Craig,7,OPEN,
 JJ Buchanan,5.5,SOLD,unique_sports
-Jordan Marshall,7,OPEN,
+Jordan Marshall,4,SOLD,apo12
 Kevin Jennings,1,SOLD,boltupchargers
-Marcus Stokes,7,OPEN,
 Randall Cunningham,1,SOLD,apo12
 Tony Dorsett,7,OPEN,
 Willis McGahee,7,OPEN,
@@ -135,7 +129,7 @@ Dezmen Roebuck,1,SOLD,boltupchargers
 Dwayne Bowe,4,SOLD,mikeygold
 Emmett Mosley V,4,SOLD,jodietm23
 Fred Taylor,1,SOLD,boltupchargers
-Isaiah Marshall,5,OPEN,
+Isaiah Marshall,3.5,SOLD,jamon8886
 Jack Ham,5,OPEN,
 Javin Gordon,5,SOLD,unique_sports
 Jayce Brown,5,OPEN,
@@ -145,7 +139,7 @@ Jerome Bettis Jr.,5,SOLD,djcollectables2024
 Jimmy Graham,1,SOLD,lunmelissa01277
 Justice Haynes,5,OPEN,
 Kaydon Finley,5,OPEN,
-Koby Howard,5,OPEN,
+Koby Howard,1,SOLD,stocker241
 Kordell Stewart,5,OPEN,
 Marcus Allen,1,SOLD,kg_ripz
 Ottis Anderson,5,SOLD,djcollectables2024
@@ -168,7 +162,7 @@ Kyson Brown,5,OPEN,
 Tyson Turner,5,OPEN,
 Braylon Staley,5,OPEN,
 Bryson Beaver,5,OPEN,
-Carson Boyd,5,OPEN,
+Carson Boyd,4,SOLD,dub_city_breakz
 Chaston Ditta,5,OPEN,
 CJ Sadler,4,SOLD,jodietm23
 Jake Delhomme,5,OPEN,
@@ -199,3 +193,5 @@ Roddy White,2,SOLD,legendsandlyrics
 "Yannick Smith, yamir knight",5,SOLD,jamon8886
 Jett Thomalla,2,SOLD,legendsandlyrics
 KJ Jackson,3.5,SOLD,jamon8886
+"Brett Favre, Larry Fitzgerald",40,SOLD,legendsandlyrics
+"Doug Williams, derrick brooks, marucs stokes, anquan boldin",38,SOLD,offworkchris

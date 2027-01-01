@@ -1,12 +1,50 @@
 spot,price,state,buyer
-#1,127,SOLD,peterupinyou85
 Philadelphia Eagles,169,SOLD,peterupinyou85
-#3,167,SOLD,peterupinyou85
-Carolina Panthers,174,SOLD,chadhoo19974
-Detroit Lions,160,SOLD,brettlau
+Carolina Panthers,5,SOLD,bglenn1522
+Detroit Lions,171,SOLD,caseyask
 Cincinnati Bengals,179,SOLD,peterupinyou85
-Baltimore Ravens,175,SOLD,ryanhan41096
+Baltimore Ravens,198,SOLD,ryanhan41096
 MISC,185,SOLD,peterupinyou85
-Las Vegas Raiders,263,SOLD,buzzy_sports
-Seattle Seahawks,285,SOLD,buzzy_sports
-#11,1,OPEN,
+Las Vegas Raiders,198,SOLD,brendanhen41409
+Seattle Seahawks,169,SOLD,caseyask
+T,127,SOLD,peterupinyou85
+T,167,SOLD,peterupinyou85
+T,174,SOLD,chadhoo19974
+T,160,SOLD,brettlau
+T,175,SOLD,ryanhan41096
+Kansas City Chiefs,263,SOLD,buzzy_sports
+T,285,SOLD,buzzy_sports
+New England Patriots,107,SOLD,weijulia09976
+Minnesota Vikings,197,SOLD,mrt4jr
+T,216,SOLD,mrt4jr
+Tampa Bay Buccaneers,190,SOLD,chadhoo19974
+T,195,SOLD,caseyask
+Cleveland Browns,205,SOLD,brettlau
+Dallas Cowboys,177,SOLD,ryanhan41096
+Los Angeles Rams,150,SOLD,everythinginsurance
+T,141,SOLD,peterupinyou85
+Washington Commanders,150,SOLD,peterupinyou85
+T,165,SOLD,caseyask
+Buffalo Bills,169,SOLD,ryanhan41096
+Los Angeles Chargers,137,SOLD,weijulia09976
+T,175,SOLD,ryanhan41096
+Atlanta Falcons,185,SOLD,caseyask
+T,197,SOLD,caseyask
+T,187,SOLD,brendanhen41409
+Jacksonville Jaguars,175,SOLD,brendanhen41409
+T,188,SOLD,ryanhan41096
+New York Giants,204,SOLD,brettlau
+T,175,SOLD,brendanhen41409
+T,180,SOLD,caseyask
+New Orleans Saints,215,SOLD,ro33cap88
+San Francisco 49ers,175,SOLD,caseyask
+Arizona Cardinals,158,SOLD,delidad3
+Chicago Bears,190,SOLD,delidad3
+New York Jets,17,SOLD,imadawg247
+Tennessee Titans,88,SOLD,imadawg247
+Denver Broncos,91,SOLD,bglenn1522
+Houston Texans,102,SOLD,steamymotorboat
+Green Bay Packers,112,SOLD,imadawg247
+Miami Dolphins,134,SOLD,everythinginsurance
+Pittsburgh Steelers,165,SOLD,brettlau
+Indianapolis Colts,23,SOLD,weijulia09976

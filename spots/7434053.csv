@@ -1,0 +1,26 @@
+spot,price,state,buyer
+Arizona Cardinals,8,OPEN,
+Atlanta Falcons,8,OPEN,
+Baltimore Ravens,8,OPEN,
+Carolina Panthers,8,OPEN,
+Chicago Bears,8,SOLD,fetchingcards
+Cincinnati Bengals,8,OPEN,
+Dallas Cowboys,8,OPEN,
+Denver Broncos,8,OPEN,
+Detroit Lions,8,OPEN,
+Green Bay Packers + Viking + Browns + Big 10 + Big 12,32,SOLD,fetchingcards
+Houston Texans,8,OPEN,
+Indianapolis Colts,8,OPEN,
+Jacksonville Jaguars,8,OPEN,
+Los Angeles Chargers,8,OPEN,
+Los Angeles Rams,8,OPEN,
+Miami Dolphins,8,OPEN,
+New England Patriots + Steelers + 49ers + Titans + Chiefs + Bills + Raiders,35,SOLD,fetchingcards
+New Orleans Saints,8,OPEN,
+New York Giants,8,OPEN,
+New York Jets,8,OPEN,
+Philadelphia Eagles,8,OPEN,
+Seattle Seahawks,8,OPEN,
+Tampa Bay Buccaneers,8,OPEN,
+Washington Commanders,8,OPEN,
+SEC + ACC + Ind,18,SOLD,jasonwer64555
