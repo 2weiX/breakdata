@@ -1,21 +1,21 @@
 spot,price,state,buyer
-Ohio State,,OPEN,
-Oregon,,OPEN,
-Texas,,OPEN,
-Michigan,,OPEN,
-Georgia,,OPEN,
-Alabama,,OPEN,
-Notre Dame,,OPEN,
-Ole Miss,,OPEN,
-Indiana,,OPEN,
-USC,,OPEN,
-Miami,,OPEN,
-Texas A&M,,OPEN,
-Oklahoma,,OPEN,
-Oklahoma State,,OPEN,
-Texas Tech,,OPEN,
-"SEC – Remaining (All other SEC schools; excludes Alabama, Georgia, Oklahoma, Ole Miss, Texas, Texas A&M)",,OPEN,
-"Big Ten – Remaining (All other Big Ten schools; excludes Indiana, Michigan, Ohio State, Oregon, USC)",,OPEN,
-"Big 12 – Remaining (All other Big 12 schools; excludes Oklahoma State, Texas Tech)",,OPEN,
-ACC – Remaining (All other ACC schools; excludes Miami),,OPEN,
-"All Other + High School (All remaining colleges, independents (except Notre Dame), high school and unassigned non-NFL entries)",,OPEN,
+Ohio State,160,SOLD,edge34
+Oregon,78,SOLD,daisybruns
+Texas,19,SOLD,nickydubz513
+Michigan,36,SOLD,stubbybunny
+Georgia,34,SOLD,edge34
+Alabama,44,SOLD,soonerstatebreaks
+Notre Dame,91,SOLD,edge34
+Ole Miss,28,SOLD,edge34
+Indiana,40,SOLD,quick50s
+USC,43,SOLD,soonerstatebreaks
+Miami,44,SOLD,edge34
+Texas A&M,19,SOLD,goodie
+Oklahoma,20,SOLD,wjbrown3233
+Oklahoma State,175,SOLD,edge34
+Texas Tech,9,SOLD,patcop57131
+"SEC – Remaining (All other SEC schools; excludes Alabama, Georgia, Oklahoma, Ole Miss, Texas, Texas A&M)",43,SOLD,edge34
+"Big Ten – Remaining (All other Big Ten schools; excludes Indiana, Michigan, Ohio State, Oregon, USC)",40,SOLD,edge34
+"Big 12 – Remaining (All other Big 12 schools; excludes Oklahoma State, Texas Tech)",40,SOLD,edge34
+ACC – Remaining (All other ACC schools; excludes Miami),32,SOLD,wjbrown3233
+"All Other + High School (All remaining colleges, independents (except Notre Dame), high school and unassigned non-NFL entries)",36,SOLD,wjbrown3233

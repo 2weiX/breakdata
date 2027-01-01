@@ -1,34 +1,46 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+Arizona Cardinals,235,SOLD,drewgon14534
+Atlanta Falcons,90,SOLD,joshmellberg
+Baltimore Ravens,540,SOLD,joshmellberg
+Buffalo Bills,500,SOLD,duanebeach
+Carolina Panthers,98,SOLD,joshmellberg
+Chicago Bears,540,SOLD,wolverines1988
+Cincinnati Bengals,260,SOLD,duanebeach
+Cleveland Browns,410,SOLD,joshmellberg
+Dallas Cowboys,465,SOLD,joshmellberg
+Denver Broncos,101,SOLD,duanebeach
+Green Bay Packers,450,SOLD,joshmellberg
+Houston Texans,460,SOLD,joshmellberg
+Jacksonville Jaguars,485,SOLD,briesh81437
+Kansas City Chiefs,465,SOLD,joshmellberg
+Las Vegas Raiders,660,SOLD,girardcards
+Los Angeles Chargers,402,SOLD,drewgon14534
+Los Angeles Rams,610,SOLD,girardcards
+Minnesota Vikings,595,SOLD,joshmellberg
+New England Patriots,1306,SOLD,wolverines1988
+New York Giants,320,SOLD,joshmellberg
+New York Jets,227,SOLD,drewgon14534
+Philadelphia Eagles,425,SOLD,wolverines1988
+Pittsburgh Steelers,579,SOLD,graziola
+San Francisco 49ers,580,SOLD,joshmellberg
+Seattle Seahawks,430,SOLD,joshmellberg
+Tampa Bay Buccaneers,440,SOLD,briesh81437
+Tennessee Titans,85,SOLD,sf307
+Washington Commanders,79,SOLD,sf307
+NIL,540,SOLD,mrt4jr
+T,440,SOLD,wolverines1988
+T,455,SOLD,briesh81437
+T,350,SOLD,briesh81437
+T,500,SOLD,mrt4jr
+T,510,SOLD,joshmellberg
+T,450,SOLD,joshmellberg
+T,460,SOLD,joshmellberg
+T,410,SOLD,joshmellberg
+T,410,SOLD,joshmellberg
+T,400,SOLD,joshmellberg
+T,400,SOLD,joshmellberg
+T,504,SOLD,joshmellberg
+T,320,SOLD,drewgon14534
+T,292,SOLD,duanebeach
+"Detroit Lions, Indianapolis Colts",112,SOLD,joshmellberg
+"Miami Dolphins, New Orleans Saints",102,SOLD,joshmellberg

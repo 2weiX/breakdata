@@ -1,0 +1,36 @@
+spot,price,state,buyer
+Arizona Cardinals,12,OPEN,
+Atlanta Falcons,10,OPEN,
+Baltimore Ravens,10,OPEN,
+Buffalo Bills,12,SOLD,ayers3
+Carolina Panthers,10,OPEN,
+Cincinnati Bengals,10,SOLD,apex_collective
+Cleveland Browns,10,OPEN,
+Denver Broncos,10,SOLD,ronniebur75840
+Detroit Lions,10,SOLD,andrewthomps33
+Green Bay Packers,10,OPEN,
+Houston Texans,10,OPEN,
+Indianapolis Colts,10,OPEN,
+Jacksonville Jaguars,10,OPEN,
+Kansas City Chiefs,12,SOLD,nohuddlerips
+Las Vegas Raiders,20,SOLD,cardcamp
+Los Angeles Chargers,10,OPEN,
+Los Angeles Rams,7,SOLD,andrewthomps33
+Miami Dolphins,10,OPEN,
+Minnesota Vikings,10,OPEN,
+New England Patriots,10,OPEN,
+New Orleans Saints,10,OPEN,
+New York Giants,10,SOLD,stadavid1219
+New York Jets,10,OPEN,
+Philadelphia Eagles,10,OPEN,
+Pittsburgh Steelers,10,OPEN,
+San Francisco 49ers,12,SOLD,theking355
+Seattle Seahawks,10,OPEN,
+Tampa Bay Buccaneers,15,OPEN,
+Washington Commanders,10,OPEN,
+BIG10,35,OPEN,
+BIG12,30,OPEN,
+ACC,30,OPEN,
+NOTRE DAME and All Others,40,OPEN,
+Bears Titans,17,SOLD,bent_corner_rage
+"Cowboys, SEC",40,SOLD,kgriff80

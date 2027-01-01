@@ -1,34 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Arizona Cardinals,225,SOLD,gio_cards
+Baltimore Ravens,400,SOLD,pinnacle307
+Buffalo Bills,445,SOLD,chasingmonsters
+Chicago Bears,375,SOLD,chasingmonsters
+Cincinnati Bengals,304,SOLD,beeks219
+Cleveland Browns,245,SOLD,gio_cards
+Dallas Cowboys,455,SOLD,wolverines1988
+Detroit Lions,221,SOLD,brennen1998
+Green Bay Packers,400,SOLD,pinnacle307
+Jacksonville Jaguars,260,SOLD,doojoh44928
+Kansas City Chiefs,515,SOLD,dkass75
+Los Angeles Chargers,405,SOLD,pinnacle307
+Los Angeles Rams,411,SOLD,chasingmonsters
+Minnesota Vikings,220,SOLD,el_mon
+New England Patriots,555,SOLD,wolverines1988
+New York Giants,490,SOLD,chasingmonsters
+Philadelphia Eagles,430,SOLD,pinnacle307
+Pittsburgh Steelers,381,SOLD,chasingmonsters
+Seattle Seahawks,175,SOLD,rudycardshopog
+Tennessee Titans,400,SOLD,pinnacle307
+#3,460,SOLD,dkass75
+#4,450,SOLD,dkass75
+#5,520,SOLD,wolverines1988
+#9,395,SOLD,chasingmonsters
+#13,425,SOLD,pinnacle307
+#14,431,SOLD,pinnacle307
+#16,235,SOLD,chasingmonsters
+#19,292,SOLD,chasingmonsters
+#25,255,SOLD,pinnacle307
+#30,1,OPEN,

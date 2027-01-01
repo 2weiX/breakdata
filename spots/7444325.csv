@@ -1,33 +1,26 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+Arizona Cardinals,6,SOLD,justinriv93187
+Atlanta Falcons,5,SOLD,joseph96390
+Baltimore Ravens,7,SOLD,danadou
+Buffalo Bills,4,SOLD,jroney36358
+Chicago Bears,5,SOLD,papaprimexo
+Denver Broncos,6,SOLD,justinriv93187
+Detroit Lions,5,SOLD,justinriv93187
+Indianapolis Colts,4,SOLD,jroney36358
+Kansas City Chiefs,9,SOLD,danadou
+Los Angeles Chargers,8,SOLD,first_due_pullz
+Los Angeles Rams,5,SOLD,papaprimexo
+Miami Dolphins,8,SOLD,kurtpro
+Minnesota Vikings,8,SOLD,danadou
+Philadelphia Eagles,6,SOLD,kurtpro
+San Francisco 49ers,6,SOLD,danadou
+Seattle Seahawks,5,SOLD,justinriv93187
+Tennessee Titans,5,SOLD,papaprimexo
+Washington Commanders,7,SOLD,jroney36358
+"Cincinnati Bengals, Green Bay Packers",13,SOLD,danadou
+"Las Vegas Raiders, Pittsburgh Steelers",10,SOLD,jroney36358
+"New York Giants, Tampa Bay Buccaneers",13,SOLD,kurtpro
+"Jacksonville Jaguars, New York Jets",13,SOLD,kurtpro
+"Dallas Cowboys, New Orleans Saints",12,SOLD,danadou
+"Carolina Panthers, New England Patriots",13,SOLD,kurtpro
+"Cleveland Browns, Houston Texans",14,SOLD,first_due_pullz

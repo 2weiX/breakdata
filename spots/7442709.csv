@@ -1,38 +1,38 @@
 spot,price,state,buyer
-Arizona Cardinals,58,OPEN,
+Arizona Cardinals,40,SOLD,achim2704
 Atlanta Falcons,15.3,SOLD,merten_71
 Baltimore Ravens,16.8,SOLD,naiklaes
 Buffalo Bills,45,SOLD,grma1989
 Carolina Panthers,21,SOLD,benz93
 Chicago Bears,34,SOLD,rikigronk87
-Cincinnati Bengals,35,OPEN,
+Cincinnati Bengals,25,SOLD,rikigronk87
 Cleveland Browns,17,SOLD,bobbytail
 Dallas Cowboys,28,SOLD,bobbytail
 Denver Broncos,28,SOLD,oldmanoli
 Detroit Lions,17,SOLD,ow1848
-Green Bay Packers,18,OPEN,
+Green Bay Packers,13.5,SOLD,germanhawkscards
 Houston Texans,17.85,SOLD,seehundi
 Indianapolis Colts,14,SOLD,nicolas2201
 Jacksonville Jaguars,21,SOLD,oldmanoli
 Kansas City Chiefs,46.4,SOLD,roughberlin
 Las Vegas Raiders,79,SOLD,oldmanoli
 Los Angeles Chargers,18,SOLD,nicolas2201
-Los Angeles Rams,58,OPEN,
+Los Angeles Rams,39,SOLD,heffcules
 Miami Dolphins,21,SOLD,harryo975
 Minnesota Vikings,16,SOLD,oldmanoli
 New England Patriots,35,SOLD,arnosch30326
 New Orleans Saints,35,SOLD,oldmanoli
-New York Giants,58,OPEN,
-Philadelphia Eagles,44,OPEN,
+New York Giants,41,SOLD,germanhawkscards
+Philadelphia Eagles,19,SOLD,nicolas2201
 Pittsburgh Steelers,25.2,SOLD,bokeeh
 San Francisco 49ers,44,SOLD,oldmanoli
-Seattle Seahawks,35,OPEN,
+Seattle Seahawks,29.75,SOLD,ddcardbreaks
 Tampa Bay Buccaneers,52.2,SOLD,buble2
 Tennessee Titans,29,SOLD,deusmaximus
 Washington Commanders,14,SOLD,rikigronk87
 "G6: Notre Dame, UConn, Army, Navy",46,SOLD,deusmaximus
 "SEC – Southeastern Conference: Alabama, Auburn, Florida, Georgia, LSU, Oklahoma, Ole Miss, Texas, Tennessee, and more.",115,SOLD,oldmanoli
-"BIG TEN: Illinois, Indiana, Iowa, Michigan, Ohio State, Oregon, Penn State, UCLA, USC, Washington, and more.",132,OPEN,
+"BIG TEN: Illinois, Indiana, Iowa, Michigan, Ohio State, Oregon, Penn State, UCLA, USC, Washington, and more.",95,SOLD,deusmaximus
 "PAC-12: Boise State, Colorado State, Fresno State, Oregon State, San Diego State, Texas State, Utah State, Washington State",20,SOLD,ow1848
-"ACC: Clemson, Florida State, Miami, SMU, Stanford, North Carolina, and more.",106,OPEN,
+"ACC: Clemson, Florida State, Miami, SMU, Stanford, North Carolina, and more.",74.2,SOLD,arnosch30326
 "BIG 12: Arizona, Arizona State, Baylor, BYU, Colorado, TCU, Texas Tech, Utah, and more.",53.6,SOLD,arnosch30326
