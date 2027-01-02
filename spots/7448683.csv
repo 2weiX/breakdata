@@ -1,31 +1,31 @@
 spot,price,state,buyer
-Atlanta Hawks,,OPEN,
-Boston Celtics,,OPEN,
-Brooklyn Nets,,OPEN,
-Charlotte Hornets,,OPEN,
-Chicago Bulls,,OPEN,
-Cleveland Cavaliers,,OPEN,
-Dallas Mavericks,,OPEN,
-Denver Nuggets,,OPEN,
-Detroit Pistons,,OPEN,
-Golden State Warriors,,OPEN,
-Houston Rockets,,OPEN,
-Indiana Pacers,,OPEN,
-LA Clippers,,OPEN,
-LA Lakers,,OPEN,
-Memphis Grizzlies,,OPEN,
-Miami Heat,,OPEN,
-Milwaukee Bucks,,OPEN,
-Minnesota Timberwolves,,OPEN,
-New Orleans Pelicans,,OPEN,
-New York Knicks,,OPEN,
-Oklahoma City Thunder,,OPEN,
-Orlando Magic,,OPEN,
-Philadelphia Sixers,,OPEN,
-Phoenix Suns,,OPEN,
-Portland Trail Blazers,,OPEN,
-Sacramento Kings,,OPEN,
-San Antonio Spurs,,OPEN,
-Toronto Raptors,,OPEN,
-Utah Jazz,,OPEN,
-Washington Wizards,,OPEN,
+Brooklyn Nets,7,SOLD,beatsandslabs
+Phoenix Suns,6,SOLD,beatsandslabs
+Milwaukee Bucks,6,SOLD,beatsandslabs
+Golden State Warriors,6,SOLD,burkecards
+Dallas Mavericks,6,SOLD,brytonpsh
+Detroit Pistons,6,SOLD,burkecards
+San Antonio Spurs,5.88,SOLD,beatsandslabs
+Houston Rockets,5,SOLD,underdogty
+Sacramento Kings,7,SOLD,cisforcookie
+Memphis Grizzlies,5,SOLD,burkecards
+Chicago Bulls,4,SOLD,underdogty
+Portland Trail Blazers,6,SOLD,cisforcookie
+Boston Celtics,6,SOLD,burkecards
+LA Clippers,8,SOLD,burkecards
+Cleveland Cavaliers,5.88,SOLD,beatsandslabs
+Oklahoma City Thunder,7,SOLD,burkecards
+New York Knicks,5.88,SOLD,beatsandslabs
+Philadelphia Sixers,5,SOLD,burkecards
+Washington Wizards,6,SOLD,cisforcookie
+Charlotte Hornets,5,SOLD,cisforcookie
+Atlanta Hawks,6,SOLD,brytonpsh
+Utah Jazz,7,SOLD,burkecards
+Orlando Magic,6,SOLD,cisforcookie
+Toronto Raptors,6,SOLD,burkecards
+Denver Nuggets,7,SOLD,burkecards
+Indiana Pacers,5,SOLD,underdogty
+Miami Heat,6,SOLD,cisforcookie
+LA Lakers,5.88,SOLD,beatsandslabs
+New Orleans Pelicans,6,SOLD,burkecards
+Minnesota Timberwolves,7,SOLD,cisforcookie

@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
+New York Jets,4,SOLD,timothydol86274
+Tennessee Titans,5,SOLD,timothydol86274
+Denver Broncos,4,SOLD,silverbacksports
+Dallas Cowboys,3,SOLD,prestonbcardmaster
+Minnesota Vikings,5,SOLD,silverbacksports
+Kansas City Chiefs,4,SOLD,silverbacksports
+San Francisco 49ers,4,SOLD,megmorris33
+Carolina Panthers,5,SOLD,megmorris33
+New York Giants,4,SOLD,megmorris33
+Buffalo Bills,3,SOLD,silverbacksports
+33,5,SOLD,silverbacksports
+Houston Texans,5,SOLD,megmorris33
+Detroit Lions,4,SOLD,prestonbcardmaster
+Miami Dolphins,4,SOLD,megmorris33
+Seattle Seahawks,4,SOLD,firechicken81
+Jacksonville Jaguars,4,SOLD,firechicken81
+New Orleans Saints,4,SOLD,megmorris33
+Green Bay Packers,7,SOLD,megmorris33
+Atlanta Falcons,4,SOLD,rippin_rican
+Las Vegas Raiders,5,SOLD,megmorris33
+Chicago Bears,4,SOLD,firechicken81
+Washington Commanders,3,SOLD,prestonbcardmaster
+34,3,SOLD,timothydol86274
+Cleveland Browns,3,SOLD,firechicken81
+Cincinnati Bengals,3,SOLD,timothydol86274
+"Indianapolis Colts, Los Angeles Chargers, Pittsburgh Steelers",3,SOLD,prestonbcardmaster
+Tampa Bay Buccaneers,3,SOLD,rippin_rican
+"Arizona Cardinals, Los Angeles Rams, New England Patriots, Philadelphia Eagles",12,SOLD,megmorris33
+Baltimore Ravens,3,SOLD,timothydol86274

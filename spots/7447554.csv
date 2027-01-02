@@ -1,6 +1,5 @@
 spot,price,state,buyer
 Arizona Cardinals,350,OPEN,
-Atlanta Falcons,100,OPEN,
 Baltimore Ravens,300,OPEN,
 Buffalo Bills,450,OPEN,
 Carolina Panthers,260,OPEN,
@@ -31,3 +30,4 @@ Tennessee Titans,280,OPEN,
 Washington Commanders,150,OPEN,
 Green Bay Packers,130,OPEN,
 Indianapolis Colts,130,OPEN,
+Atlanta Falcons,120,OPEN,

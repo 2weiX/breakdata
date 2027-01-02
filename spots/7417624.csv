@@ -1,6 +1,5 @@
 spot,price,state,buyer
 Arizona Cardinals,71,OPEN,
-Baltimore Ravens,21,OPEN,
 Buffalo Bills,58,SOLD,ashleyhad58800
 Carolina Panthers,24,OPEN,
 Chicago Bears,79,OPEN,
@@ -24,7 +23,6 @@ Pittsburgh Steelers,25,SOLD,bethcarter16
 San Francisco 49ers,45,SOLD,edgro58580
 Seattle Seahawks,51,OPEN,
 Tampa Bay Buccaneers,65,SOLD,franksantillan
-Tennessee Titans,54,SOLD,biggiecardshop
 Washington Commanders,22,SOLD,oriolesontopps
 SEC,224,OPEN,
 ACC,146,OPEN,
@@ -33,3 +31,4 @@ ALL NIL OTHER,84,OPEN,
 BIG 12,112,OPEN,
 BIG 10,219,OPEN,
 ND,135,OPEN,
+Baltimore Ravens,21,SOLD,randyrigs

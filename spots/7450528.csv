@@ -1,49 +1,48 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-"Rest of ACC (Cal, Clemson, SMU, Florida State, Stanford, Duke, Virginia, North Carolina, Georgia Tech, NC State, Pittsburgh)",,OPEN,
-"Rest of Big 12 (Texas Tech, BYU, Houston, Arizona State, Kansas, Kansas State, TCU, Colorado, Utah, West Virginia)",,OPEN,
-"Rest of SEC (Texas A&M, Florida, Missouri, LSU, Tennessee, Vanderbilt, South Carolina, Arkansas, Kentucky)",,OPEN,
-"Rest of Big Ten (Penn State, Washington, Wisconsin, Nebraska, Michigan State, Illinois, Minnesota)",,OPEN,
-Michigan,,OPEN,
-Texas,,OPEN,
-Oklahoma State,,OPEN,
-Notre Dame,,OPEN,
-Miami,,OPEN,
-USC,,OPEN,
-Oklahoma,,OPEN,
-Oregon,,OPEN,
-Indiana,,OPEN,
-Georgia,,OPEN,
-Ole Miss,,OPEN,
-Alabama,,OPEN,
-"High School / Mountain West (San Diego State) / American (North Texas, Memphis)",,OPEN,
+Arizona Cardinals,10,SOLD,bfranklin78
+Dallas Cowboys,14,SOLD,chatelle
+Georgia,13,SOLD,chatelle
+"Rest of Big 12 (Texas Tech, BYU, Houston, Arizona State, Kansas, Kansas State, TCU, Colorado, Utah, West Virginia)",14,SOLD,bfranklin78
+"Rest of SEC (Texas A&M, Florida, Missouri, LSU, Tennessee, Vanderbilt, South Carolina, Arkansas, Kentucky)",14,SOLD,steelcitypgh412
+Texas,15,SOLD,sulziisback
+Tampa Bay Buccaneers,15,SOLD,steelcitypgh412
+Jacksonville Jaguars,23,SOLD,steelcitypgh412
+New England Patriots,11,SOLD,vonphilster
+Baltimore Ravens,21,SOLD,steelcitypgh412
+"Philadelphia Eagles, Notre Dame",30,SOLD,steelcitypgh412
+Tradeback,16,SOLD,chatelle
+Oklahoma State,13,SOLD,clintonhod
+Detroit Lions,6,SOLD,chatelle
+Washington Commanders,9,SOLD,tommyd82983
+Los Angeles Rams,7,SOLD,vonphilster
+Indianapolis Colts,12,SOLD,vonphilster
+San Francisco 49ers,11,SOLD,chatelle
+Tradeback,10,SOLD,tommyd82983
+Tennessee Titans,8,SOLD,vonphilster
+Cleveland Browns,9,SOLD,sulziisback
+Michigan,7,SOLD,chyla
+Miami,7,SOLD,chyla
+"Rest of Big Ten (Penn State, Washington, Wisconsin, Nebraska, Michigan State, Illinois, Minnesota)",8,SOLD,chyla
+Seattle Seahawks,6,SOLD,vonphilster
+Ole Miss,11,SOLD,steelcitypgh412
+"Green Bay Packers, New York Giants",22,SOLD,vonphilster
+"Kansas City Chiefs, USC",28,SOLD,vonphilster
+Alabama,11,SOLD,chyla
+Houston Texans,9,SOLD,vonphilster
+Cincinnati Bengals,4,SOLD,socr627
+Denver Broncos,6,SOLD,vonphilster
+"New Orleans Saints, Oregon",17,SOLD,vonphilster
+TRADE,8,SOLD,steelcitypgh412
+Miami Dolphins,10,SOLD,vonphilster
+Indiana,11,SOLD,chatelle
+Oklahoma,6,SOLD,vonphilster
+"Rest of ACC (Cal, Clemson, SMU, Florida State, Stanford, Duke, Virginia, North Carolina, Georgia Tech, NC State, Pittsburgh)",5,SOLD,clintonhod
+Carolina Panthers,6,SOLD,vonphilster
+Atlanta Falcons,5,SOLD,chatelle
+Las Vegas Raiders,5,SOLD,vonphilster
+New York Jets,5,SOLD,chatelle
+Buffalo Bills,5,SOLD,chatelle
+"High School / Mountain West (San Diego State) / American (North Texas, Memphis)",7,SOLD,vonphilster
+Minnesota Vikings,7,SOLD,cjlink1925
+Pittsburgh Steelers,5,SOLD,vonphilster
+Los Angeles Chargers,6,SOLD,vonphilster

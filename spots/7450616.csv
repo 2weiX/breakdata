@@ -1,12 +1,11 @@
 spot,price,state,buyer
-Explosive,,OPEN,
-Downtown,,OPEN,
-Uptown,,OPEN,
-Micro Mosaic,,OPEN,
-AFC EAST/WEST,,OPEN,
-AFC NORTH/SOUTH,,OPEN,
-NFC EAST/WEST,,OPEN,
-NFC NORTH/SOUTH,,OPEN,
-MLB,,OPEN,
-NBA,,OPEN,
-MISC,,OPEN,
+Uptown,16,SOLD,mrittmer
+Explosive,20,SOLD,mrittmer
+NFC EAST/WEST,16,SOLD,jarrodrshort1978
+AFC NORTH/SOUTH,22,SOLD,busterdean22
+NFC NORTH/SOUTH,20,SOLD,mrittmer
+AFC EAST/WEST,22,SOLD,jarrodrshort1978
+NBA,23,SOLD,luuzer10
+Downtown,23,SOLD,jarrodrshort1978
+Micro Mosaic,11,SOLD,luuzer10
+MLB,8,SOLD,kleavi

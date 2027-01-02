@@ -1,0 +1,40 @@
+spot,price,state,buyer
+#1,275,SOLD,moebk718
+Chicago Bears,321,SOLD,moebk718
+#3,345,SOLD,moebk718
+Dallas Cowboys,250,SOLD,el_mon
+Denver Broncos,0,SOLD,k1connor
+#6,5,SOLD,k1connor
+San Francisco 49ers,350,SOLD,rogerdorn3rdbase
+Cleveland Browns,356,SOLD,rogerdorn3rdbase
+#9,366,SOLD,rogerdorn3rdbase
+#10,366,SOLD,rogerdorn3rdbase
+Cincinnati Bengals,390,SOLD,angel_ryker
+#12,346,SOLD,jkirish1
+#13,326,SOLD,jkirish1
+Pittsburgh Steelers,426,SOLD,jkirish1
+New England Patriots,406,SOLD,moebk718
+#16,0,SOLD,k1connor
+Los Angeles Chargers,340,SOLD,rogerdorn3rdbase
+#18,0,SOLD,k1connor
+Buffalo Bills,261,SOLD,jaf_sports
+New York Giants,280,SOLD,rogerdorn3rdbase
+#21,305,SOLD,rogerdorn3rdbase
+Minnesota Vikings,295,SOLD,rogerdorn3rdbase
+Jacksonville Jaguars,261,SOLD,el_mon
+NIL,280,SOLD,rogerdorn3rdbase
+Detroit Lions,286,SOLD,el_mon
+Las Vegas Raiders,310,SOLD,el_mon
+#27,291,SOLD,el_mon
+Kansas City Chiefs,265,SOLD,el_mon
+Los Angeles Rams,280,SOLD,el_mon
+#30,54,SOLD,jaf_sports
+New Orleans Saints,236,SOLD,rogerdorn3rdbase
+Tennessee Titans,56,SOLD,jaf_sports
+Houston Texans,151,SOLD,el_mon
+"Indianapolis Colts, New York Jets",170,SOLD,rogerdorn3rdbase
+"Atlanta Falcons, Washington Commanders",161,SOLD,brdavi9823
+"Miami Dolphins, Seattle Seahawks",161,SOLD,el_mon
+"Green Bay Packers, Tampa Bay Buccaneers",170,SOLD,jaf_sports
+"Baltimore Ravens, Philadelphia Eagles",59,SOLD,el_mon
+"Arizona Cardinals, Carolina Panthers",57,SOLD,andresjordan

@@ -1,16 +1,6 @@
 spot,price,state,buyer
-Arizona Cardinals,60,OPEN,
-Chicago Bears,65,OPEN,
-Cleveland Browns,35,OPEN,
 Dallas Cowboys,30,SOLD,drew1234123
 Green Bay Packers,20,SOLD,drew1234123
-Houston Texans,15,OPEN,
-Las Vegas Raiders,85,OPEN,
-Miami Dolphins,15,OPEN,
-New Orleans Saints,25,OPEN,
-New York Giants,40,OPEN,
-Philadelphia Eagles,25,OPEN,
-Pittsburgh Steelers,35,OPEN,
 San Francisco 49ers,75,SOLD,slabhunter10
 Washington Commanders,25,SOLD,curtissmo
 Atlanta Falcons,15,SOLD,sv1959
@@ -24,3 +14,9 @@ Tampa Bay Buccaneers,20,SOLD,jturn3r
 "JAGUARS, PANTHERS",5,SOLD,johnybravo
 "BILLS, VIKINGHS, CHARGERS",100,SOLD,sv1959
 "RAMS, BENGALS, RAVENS",75,SOLD,sv1959
+Houston Texans,12,SOLD,hallsslabs
+Las Vegas Raiders,70,SOLD,the_big_3_cards
+New Orleans Saints,17,SOLD,drew1234123
+"BROWNS, STEELERS",50,SOLD,ezq
+"GIANTS, DOLPHINS, EAGLES",63,SOLD,schemdricklamar
+"BEARS, CARDINALS",100,SOLD,whattheluck

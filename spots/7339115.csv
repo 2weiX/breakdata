@@ -1,5 +1,4 @@
 spot,price,state,buyer
-card 1,1,SOLD,thorep
 card 2,1,SOLD,swampflipz
 card 3,1,SOLD,swampflipz
 card 4,1,OPEN,
@@ -34,3 +33,4 @@ spot 32,1,OPEN,
 spot 33,1,OPEN,
 spot 34,1,OPEN,
 spot 35,1,OPEN,
+card 1,1,SOLD,____________thorep____________

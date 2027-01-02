@@ -1,0 +1,28 @@
+spot,price,state,buyer
+Arizona Cardinals,38,OPEN,
+Atlanta Falcons,23,OPEN,
+Baltimore Ravens,26,OPEN,
+Buffalo Bills,30,OPEN,
+Carolina Panthers,22,OPEN,
+Chicago Bears,21,SOLD,coolio_collects
+Cleveland Browns,27,OPEN,
+Dallas Cowboys,21,SOLD,artinos_cards
+Denver Broncos,22,OPEN,
+Detroit Lions,13,SOLD,rockobreakins
+Green Bay Packers,18,OPEN,
+Houston Texans,18,OPEN,
+Indianapolis Colts,18,OPEN,
+Jacksonville Jaguars,22,OPEN,
+Kansas City Chiefs,25,SOLD,bobcat2106
+Las Vegas Raiders,46.75,SOLD,mags_n_slabs
+Los Angeles Rams,38,OPEN,
+Minnesota Vikings,28,OPEN,
+New Orleans Saints,26,OPEN,
+"New York Giants, Bengals",45,SOLD,bubblegumbreaks
+New York Jets,26,OPEN,
+Philadelphia Eagles,29,OPEN,
+Pittsburgh Steelers,28,OPEN,
+Seattle Seahawks,26,OPEN,
+Tampa Bay Buccaneers,32,OPEN,
+Tennessee Titans,45,OPEN,
+Washington Commanders,24,OPEN,

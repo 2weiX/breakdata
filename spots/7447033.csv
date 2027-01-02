@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,30,OPEN,
 Atlanta Falcons,15,OPEN,
-Baltimore Ravens,22,OPEN,
 Buffalo Bills,22,SOLD,raisingthe_barr
 Carolina Panthers,22,OPEN,
 Chicago Bears,21.6,SOLD,makten
@@ -18,7 +17,6 @@ Las Vegas Raiders,55,OPEN,
 Los Angeles Chargers,20,OPEN,
 Los Angeles Rams,35,OPEN,
 Miami Dolphins,20,OPEN,
-Minnesota Vikings,21,OPEN,
 New England Patriots,27,OPEN,
 New Orleans Saints,35,OPEN,
 New York Giants,30,OPEN,
@@ -30,3 +28,4 @@ Seattle Seahawks,23,OPEN,
 Tampa Bay Buccaneers,25,OPEN,
 Tennessee Titans,35,OPEN,
 Washington Commanders,20,OPEN,
+Baltimore Ravens,16,SOLD,bmorebreaks21
