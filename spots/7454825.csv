@@ -1,36 +1,31 @@
 spot,price,state,buyer
 Arizona Cardinals,40,SOLD,coops_legends_sports
-Atlanta Falcons,30,OPEN,
-Baltimore Ravens,30,OPEN,
+Baltimore Ravens,7,SOLD,deepfriedwhiskey
 Buffalo Bills,15,SOLD,jasonwil85228
 Carolina Panthers,15,SOLD,juicedbox
 Chicago Bears,30,SOLD,sinister420_
 Cincinnati Bengals,10,SOLD,jasonwil85228
 Cleveland Browns,10,SOLD,jasonwil85228
 Dallas Cowboys,25,SOLD,williamlance77
-Denver Broncos,30,OPEN,
+Denver Broncos / Jaguars / Jets / Texas A&M,60,SOLD,drealb
 Detroit Lions,35,SOLD,drealb
-Green Bay Packers,30,OPEN,
+Green Bay Packers,25,SOLD,deepfriedwhiskey
 Houston Texans,10,SOLD,jasonwil85228
-Indianapolis Colts,25,OPEN,
-Jacksonville Jaguars,10,OPEN,
+Indianapolis Colts,20,SOLD,apfoster
 Kansas City Chiefs,15,SOLD,jasonwil85228
-Las Vegas Raiders,15,OPEN,
-Los Angeles Chargers,10,OPEN,
-Los Angeles Rams,30,OPEN,
-Miami Dolphins,20,OPEN,
-Minnesota Vikings,30,OPEN,
+Las Vegas Raiders,15,SOLD,wiserone
+Los Angeles Chargers,10,SOLD,jakebreakslv
+Los Angeles Rams,25,SOLD,deepfriedwhiskey
+Miami Dolphins / Titans,25,SOLD,cgravyyy
+Minnesota Vikings / Commanders,50,SOLD,av1122
 New England Patriots,25,SOLD,sellout075
-New Orleans Saints,15,OPEN,
-New York Giants,30,OPEN,
-New York Jets,10,OPEN,
+New Orleans Saints,17,SOLD,deepfriedwhiskey
+New York Giants,25,SOLD,deepfriedwhiskey
 Philadelphia Eagles,10,SOLD,jasonwil85228
 Pittsburgh Steelers,15,SOLD,drealb
 San Francisco 49ers,30,SOLD,wiserone
 Seattle Seahawks,15,SOLD,jasonwil85228
 Tampa Bay Buccaneers,30,SOLD,sellout075
-Tennessee Titans,15,OPEN,
-Washington Commanders,30,OPEN,
 Notre Dame,50,SOLD,williamlance77
 Texas,30,SOLD,otcwiseman
 Ohio State,55,SOLD,otcwiseman
@@ -40,6 +35,5 @@ Oklahoma St. ,25,SOLD,mills285
 Ole Miss,30,SOLD,breakpoint_hobby9
 Oklahoma,15,SOLD,collinscardmadness
 USC,15,SOLD,brodybur52059
-Texas A&M,30,OPEN,
 Miami Hurricanes,25,SOLD,juicedbox
 NIL,105,SOLD,kostas80

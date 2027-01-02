@@ -1,7 +1,6 @@
 spot,price,state,buyer
 Arizona Cardinals,25,SOLD,jaclng99
 Atlanta Falcons,10,SOLD,jcal1
-Baltimore Ravens,25,OPEN,
 Buffalo Bills,39,SOLD,wiz714sportscards
 Carolina Panthers,12,SOLD,wiz714sportscards
 Chicago Bears,32,SOLD,dw2835
@@ -17,7 +16,6 @@ Jacksonville Jaguars,10,SOLD,jaclng99
 Kansas City Chiefs,25,SOLD,newtonba
 Las Vegas Raiders,60,SOLD,wiz714sportscards
 Los Angeles Chargers,9,SOLD,wiz714sportscards
-Los Angeles Rams,40,OPEN,
 Miami Dolphins,9,SOLD,harper7138
 Minnesota Vikings,19,SOLD,bradleykem
 New England Patriots,28,SOLD,wiz714sportscards
@@ -33,10 +31,4 @@ Tennessee Titans,26,SOLD,wiz714sportscards
 Washington Commanders,10,SOLD,bigjohn5390
 SEC,67,SOLD,wiz714sportscards
 BIG 10 ,50,SOLD,bradleykem
-ACC,75,OPEN,
-BIG 12 ,75,OPEN,
-PAC 12,35,OPEN,
 INDEPENDENT,36,SOLD,wiz714sportscards
-MAC & MW,35,OPEN,
-SBC East & West,35,OPEN,
-All Other Colleges ,35,OPEN,

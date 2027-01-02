@@ -1,34 +1,28 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC,,OPEN,
+Buffalo Bills,161,SOLD,schett_bag
+Chicago Bears,220,SOLD,schett_bag
+Minnesota Vikings,227,SOLD,ghoem5
+Baltimore Ravens,220,SOLD,schett_bag
+New England Patriots,225,SOLD,ghoem5
+Dallas Cowboys,265,SOLD,miscdemon69
+Pittsburgh Steelers,250,SOLD,schett_bag
+San Francisco 49ers,195,SOLD,schett_bag
+#9,240,SOLD,schett_bag
+MISC,227,SOLD,islesfan999_fullhouse
+Los Angeles Rams,247,SOLD,islesfan999_fullhouse
+Philadelphia Eagles,245,SOLD,islesfan999_fullhouse
+Los Angeles Chargers,240,SOLD,islesfan999_fullhouse
+#14,257,SOLD,schett_bag
+Cleveland Browns,260,SOLD,islesfan999_fullhouse
+#16,223,SOLD,schett_bag
+#17,230,SOLD,goldenerabreaks
+Jacksonville Jaguars,225,SOLD,el_mon
+Green Bay Packers,220,SOLD,el_mon
+Kansas City Chiefs,205,SOLD,el_mon
+#21,250,SOLD,el_mon
+Denver Broncos,105,SOLD,islesfan999_fullhouse
+#23,250,SOLD,el_mon
+#24,197,SOLD,islesfan999_fullhouse
+#25,141,SOLD,islesfan999_fullhouse
+#26,170,SOLD,islesfan999_fullhouse
+#27,1,OPEN,

@@ -1,34 +1,34 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-NIL,,OPEN,
+New York Giants,200,SOLD,roughingthepunter
+Denver Broncos,151,SOLD,el_mon
+Tampa Bay Buccaneers,86,SOLD,roughingthepunter
+New England Patriots,110,SOLD,roughingthepunter
+Chicago Bears,102,SOLD,roughingthepunter
+#6,112,SOLD,y_top
+#7,116,SOLD,roughingthepunter
+Minnesota Vikings,135,SOLD,y_top
+#9,130,SOLD,el_mon
+Pittsburgh Steelers,127,SOLD,el_mon
+New Orleans Saints,85,SOLD,callmesaul2
+Buffalo Bills,95,SOLD,callmesaul2
+Detroit Lions,120,SOLD,_c_k_
+#14,140,SOLD,eddiemurphy5
+Los Angeles Chargers,156,SOLD,eddiemurphy5
+San Francisco 49ers,122,SOLD,eddiemurphy5
+Cleveland Browns,99,SOLD,_c_k_
+#18,90,SOLD,_c_k_
+#19,53,SOLD,vegaslivinlee87
+Dallas Cowboys,79,SOLD,vegaslivinlee87
+Green Bay Packers,111,SOLD,goatedbuyz
+Seattle Seahawks,102,SOLD,el_mon
+Cincinnati Bengals,104,SOLD,el_mon
+#24,121,SOLD,moebk718
+Los Angeles Rams,147,SOLD,moebk718
+Kansas City Chiefs,130,SOLD,el_mon
+"Washington Commanders, NIL",50,SOLD,colleyvillecards
+"Baltimore Ravens, Miami Dolphins",59,SOLD,rustycheeks
+"Las Vegas Raiders, Philadelphia Eagles",80,SOLD,roughingthepunter
+"Jacksonville Jaguars, Tennessee Titans",2,SOLD,colleyvillecards
+"Atlanta Falcons, Carolina Panthers",3,SOLD,vegaslivinlee87
+"Arizona Cardinals, Houston Texans",9,SOLD,vegaslivinlee87
+"Indianapolis Colts, New York Jets",17,SOLD,justinripswax

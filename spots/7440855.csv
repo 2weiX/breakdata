@@ -1,17 +1,17 @@
 spot,price,state,buyer
 Las Vegas Raiders,156,SOLD,craigjoh05926
-Arizona Cardinals,160,OPEN,
+Arizona Cardinals,160,SOLD,lawdog78
 Kansas City Chiefs,112,SOLD,craigjoh05926
 San Francisco 49ers,175,SOLD,lawdog78
 Chicago Bears,140,SOLD,lawdog78
 New England Patriots,135,SOLD,lawdog78
-Tennessee Titans,125,OPEN,
+Tennessee Titans,125,SOLD,lawdog78
 Cincinnati Bengals,125,SOLD,lawdog78
 Buffalo Bills,110,SOLD,jamesran07818
-Los Angeles Rams,120,OPEN,
-Seattle Seahawks,95,OPEN,
-Cleveland Browns,80,OPEN,
-Dallas Cowboys,80,OPEN,
+Los Angeles Rams,85,SOLD,craigjoh05926
+Seattle Seahawks,65,SOLD,craigjoh05926
+Cleveland Browns,60,SOLD,mrs_turtles
+Dallas Cowboys,53,SOLD,craigjoh05926
 Tampa Bay Buccaneers,49,SOLD,craigjoh05926
 New Orleans Saints,56,SOLD,craigjoh05926
 New York Giants,60,SOLD,craigjoh05926

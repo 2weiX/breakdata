@@ -1,0 +1,18 @@
+spot,price,state,buyer
+Chicago Bears,7,SOLD,frustratedgoat
+"Denver Broncos, New Orleans Saints",7,SOLD,chris_barley
+"Cleveland Browns, Seattle Seahawks",7,SOLD,bigbear1997
+Cincinnati Bengals,3,SOLD,ragerodent44
+"Buffalo Bills, New York Giants",7,SOLD,frustratedgoat
+"Las Vegas Raiders, Los Angeles Chargers",8,SOLD,ragerodent44
+"Dallas Cowboys, Houston Texans",7,SOLD,chris_barley
+"Los Angeles Rams, Philadelphia Eagles",7,SOLD,chris_barley
+"Detroit Lions, Jacksonville Jaguars",7,SOLD,chris_barley
+"Carolina Panthers, New England Patriots",7,SOLD,frustratedgoat
+"Atlanta Falcons, Tennessee Titans",7,SOLD,chris_barley
+Kansas City Chiefs,3,SOLD,chris_barley
+Tampa Bay Buccaneers,2,SOLD,frustratedgoat
+Green Bay Packers,2,SOLD,blueprintvintage
+San Francisco 49ers,2,SOLD,bigbear1997
+Indianapolis Colts,2,SOLD,blueprintvintage
+#17,1,OPEN,

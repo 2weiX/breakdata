@@ -1,6 +1,6 @@
 spot,price,state,buyer
 Detroit Lions,24,SOLD,notoriusben
-Houston Texans,19,SOLD,toppschromefanatic
+#2,19,SOLD,toppschromefanatic
 New York Giants,21,SOLD,notoriusben
 Kansas City Chiefs,20,SOLD,hvetter16
 Atlanta Falcons,25,SOLD,hvetter16
@@ -9,6 +9,30 @@ Chicago Bears,21,SOLD,stoicc33
 Cincinnati Bengals,22,SOLD,cheezedog
 Los Angeles Chargers,22,SOLD,hvetter16
 New England Patriots,22,SOLD,hvetter16
-Philadelphia Eagles,23,SOLD,toppschromefanatic
+#11,23,SOLD,toppschromefanatic
 Tampa Bay Buccaneers,22,SOLD,hvetter16
-#13,1,OPEN,
+Las Vegas Raiders,23,SOLD,boybrock
+Indianapolis Colts,27,SOLD,gabethejeweler
+San Francisco 49ers,32,SOLD,dexbradley
+Carolina Panthers,29,SOLD,gabethejeweler
+New Orleans Saints,32,SOLD,gabethejeweler
+Los Angeles Rams,34,SOLD,hvetter16
+MISC,27,SOLD,gabethejeweler
+Jacksonville Jaguars,25,SOLD,bdub904bro
+Baltimore Ravens,26,SOLD,bdub904bro
+Pittsburgh Steelers,25,SOLD,gov4050
+#24,27,SOLD,toppschromefanatic
+Tennessee Titans,25,SOLD,bdub904bro
+Philadelphia Eagles,26,SOLD,dexbradley
+Green Bay Packers,28,SOLD,northernskiessc
+#28,27,SOLD,toppschromefanatic
+Miami Dolphins,25,SOLD,northernskiessc
+Dallas Cowboys,24,SOLD,toppschromefanatic
+Minnesota Vikings,18,SOLD,bdub904bro
+Washington Commanders,18,SOLD,notoriusben
+Denver Broncos,16,SOLD,patsmojo1
+Arizona Cardinals,18,SOLD,gabethejeweler
+Seattle Seahawks,16,SOLD,bdub904bro
+Cleveland Browns,14,SOLD,gabethejeweler
+Houston Texans,12,SOLD,patsmojo1
+New York Jets,11,SOLD,notoriusben
