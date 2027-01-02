@@ -1,0 +1,36 @@
+spot,price,state,buyer
+#1,79,SOLD,rumblinbumblincards
+#2,106,SOLD,flycolumbus15
+Dallas Cowboys,110,SOLD,flycolumbus15
+Kansas City Chiefs,99,SOLD,rumblinbumblincards
+Jacksonville Jaguars,101,SOLD,bdflee3
+#6,94,SOLD,flycolumbus15
+San Francisco 49ers,102,SOLD,bdflee3
+Denver Broncos,88,SOLD,flycolumbus15
+#9,84,SOLD,flycolumbus15
+Chicago Bears,91,SOLD,flycolumbus15
+Philadelphia Eagles,75,SOLD,flycolumbus15
+#12,73,SOLD,wisco_smakin
+MISC,83,SOLD,flycolumbus15
+Green Bay Packers,96,SOLD,wisco_smakin
+Cleveland Browns,98,SOLD,flycolumbus15
+#16,105,SOLD,olliemigcards
+New York Giants,107,SOLD,olliemigcards
+#18,100,SOLD,flycolumbus15
+Pittsburgh Steelers,105,SOLD,wisco_smakin
+Los Angeles Chargers,99,SOLD,flycolumbus15
+#21,102,SOLD,olliemigcards
+Buffalo Bills,107,SOLD,flycolumbus15
+Minnesota Vikings,100,SOLD,wisco_smakin
+#24,90,SOLD,flycolumbus15
+New England Patriots,26,SOLD,olliemigcards
+#26,61,SOLD,rumblinbumblincards
+Cincinnati Bengals,64,SOLD,olliemigcards
+Baltimore Ravens,52,SOLD,rumblinbumblincards
+Los Angeles Rams,41,SOLD,rumblinbumblincards
+#30,110,SOLD,olliemigcards
+Detroit Lions,19,SOLD,srulcsales
+Tennessee Titans,43,SOLD,bulldog_trading
+Washington Commanders,31,SOLD,srulcsales
+Houston Texans,27,SOLD,srulcsales
+#35,1,OPEN,

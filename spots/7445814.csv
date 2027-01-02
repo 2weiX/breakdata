@@ -1,34 +1,31 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-CHASER 8,,OPEN,
-Atlanta Falcons,,OPEN,
-CHASER 4,,OPEN,
-Carolina Panthers,,OPEN,
-CHASER 6,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-CHASER 2,,OPEN,
-Detroit Lions,,OPEN,
-Houston Texans,,OPEN,
-CHASER 9,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-CHASER 3,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-CHASER 5,,OPEN,
-New Orleans Saints,,OPEN,
-CHASER 1,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-CHASER 7,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Pittsburgh Steelers,,OPEN,
-Tennessee Titans,,OPEN,
-CHASER 10,,OPEN,
+San Francisco 49ers,16,SOLD,xitvp55
+Dallas Cowboys,17,SOLD,dillonr3
+CHASER 1,21,SOLD,stevecoe
+Cincinnati Bengals,18,SOLD,dillonr3
+Tennessee Titans,18,SOLD,dillonr3
+CHASER 10,21,SOLD,dillonr3
+New York Jets,20,SOLD,greggonzo0831
+Los Angeles Rams,22,SOLD,greggonzo0831
+Atlanta Falcons,25,SOLD,austinsus
+Philadelphia Eagles,27,SOLD,greggonzo0831
+New Orleans Saints,26,SOLD,austinsus
+CHASER 6,30,SOLD,greggonzo0831
+Minnesota Vikings,23,SOLD,austinsus
+CHASER 2,23,SOLD,austinsus
+CHASER 4,14,SOLD,cash112011
+CHASER 3,19,SOLD,420garydale88
+CHASER 7,14,SOLD,420garydale88
+CHASER 5,16,SOLD,greggonzo0831
+Pittsburgh Steelers,9,SOLD,ctm4664
+Indianapolis Colts,12,SOLD,dillonr3
+Kansas City Chiefs,12,SOLD,dillonr3
+Los Angeles Chargers,14,SOLD,ryancro33395
+Cleveland Browns,16,SOLD,xitvp55
+Tampa Bay Buccaneers,14,SOLD,greggonzo0831
+#25,17,SOLD,greggonzo0831
+Miami Dolphins,16,SOLD,dillonr3
+Detroit Lions,21,SOLD,xitvp55
+CHASER 8,18,SOLD,stevecoe
+CHASER 9,17,SOLD,xitvp55
+"Arizona Cardinals, Carolina Panthers, Houston Texans, Jacksonville Jaguars, Seattle Seahawks",1,SOLD,stevensmh

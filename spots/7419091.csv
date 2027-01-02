@@ -1,14 +1,11 @@
 spot,price,state,buyer
-Arizona Cardinals,20,OPEN,
 Atlanta Falcons,26,OPEN,
-Baltimore Ravens,10,SOLD,morle888mor
 Buffalo Bills,18,SOLD,jan2407
 Carolina Panthers,28,OPEN,
 Chicago Bears,28,SOLD,popstephan1
 Cincinnati Bengals,16,SOLD,arminius90
 Cleveland Browns,14,OPEN,
 Dallas Cowboys,34,OPEN,
-Denver Broncos,22,OPEN,
 Detroit Lions,17.6,SOLD,baffetti_tcg
 Green Bay Packers,20.8,SOLD,hoenico
 Houston Texans,14,OPEN,
@@ -21,7 +18,6 @@ Los Angeles Rams,18,OPEN,
 Miami Dolphins,11.5,SOLD,aquaorangecollector_1
 Minnesota Vikings,22,OPEN,
 New England Patriots,28,SOLD,buzzufo
-New Orleans Saints,22,OPEN,
 New York Giants,29,OPEN,
 New York Jets,10,SOLD,schari87xxx
 Philadelphia Eagles,12,OPEN,
@@ -29,7 +25,6 @@ Pittsburgh Steelers,26,SOLD,glockenchili
 Seattle Seahawks,25.5,SOLD,breaksunchained
 Tampa Bay Buccaneers,22,OPEN,
 Tennessee Titans,12,OPEN,
-Washington Commanders,18,OPEN,
 Ohio State Buckeyes,40,SOLD,glockenchili
 Oregon Ducks,48,OPEN,
 Texas Longhorns,42,OPEN,
@@ -42,7 +37,6 @@ Georgia Bulldogs,32,SOLD,tampa_greg
 Ole Miss Rebels,28,OPEN,
 Alabama Crimson Tide,26,OPEN,
 Texas Tech Red Raiders,24,OPEN,
-Texas A&M Aggies,24,OPEN,
 BYU Cougars,24,OPEN,
 Oklahoma State Cowboys,44,SOLD,boxbreakcorner
 LSU Tigers,12,OPEN,
@@ -53,3 +47,8 @@ Penn State Nittany Lions,16,OPEN,
 Rest College / Highschool,42,SOLD,tampa_greg
 Florida Gators,20,OPEN,
 San Francisco 49ers,19,SOLD,haxxxoryanner
+Arizona Cardinals,20,SOLD,alexte
+Denver Broncos,14,SOLD,bayerndjango
+New Orleans Saints,14,SOLD,craden1181
+Washington Commanders,11,SOLD,lfi97
+Texas A&M Aggies,16,SOLD,glockenchili

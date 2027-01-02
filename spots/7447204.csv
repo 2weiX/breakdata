@@ -1,33 +1,26 @@
 spot,price,state,buyer
 Arizona Cardinals,60,OPEN,
-Atlanta Falcons,15,OPEN,
-Baltimore Ravens,20,OPEN,
-Buffalo Bills,75,OPEN,
-Carolina Panthers,25,OPEN,
 Chicago Bears,65,OPEN,
-Cincinnati Bengals,45,OPEN,
 Cleveland Browns,35,OPEN,
 Dallas Cowboys,30,SOLD,drew1234123
-Denver Broncos,30,OPEN,
-Detroit Lions,30,OPEN,
 Green Bay Packers,20,SOLD,drew1234123
 Houston Texans,15,OPEN,
-Indianapolis Colts,15,OPEN,
-Jacksonville Jaguars,30,OPEN,
-Kansas City Chiefs,40,OPEN,
 Las Vegas Raiders,85,OPEN,
-Los Angeles Chargers,15,OPEN,
-Los Angeles Rams,30,OPEN,
 Miami Dolphins,15,OPEN,
-Minnesota Vikings,25,OPEN,
-New England Patriots,35,OPEN,
 New Orleans Saints,25,OPEN,
 New York Giants,40,OPEN,
-New York Jets,40,OPEN,
 Philadelphia Eagles,25,OPEN,
 Pittsburgh Steelers,35,OPEN,
 San Francisco 49ers,75,SOLD,slabhunter10
-Seattle Seahawks,25,OPEN,
-Tampa Bay Buccaneers,25,OPEN,
-Tennessee Titans,45,OPEN,
 Washington Commanders,25,SOLD,curtissmo
+Atlanta Falcons,15,SOLD,sv1959
+Denver Broncos,25,SOLD,thegiver
+Detroit Lions,30,SOLD,sv1959
+Indianapolis Colts,15,SOLD,sv1959
+New England Patriots,35,SOLD,sv1959
+Seattle Seahawks,25,SOLD,showtime2030
+Tampa Bay Buccaneers,20,SOLD,jturn3r
+"TITANS, JETS, CHIEFS",5,SOLD,johnybravo
+"JAGUARS, PANTHERS",5,SOLD,johnybravo
+"BILLS, VIKINGHS, CHARGERS",100,SOLD,sv1959
+"RAMS, BENGALS, RAVENS",75,SOLD,sv1959

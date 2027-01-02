@@ -1,7 +1,5 @@
 spot,price,state,buyer
-"All Other ACC (Charlotte, GA Tech, NC State, UNC, Syracuse)",7,OPEN,
 "All Other Big 10 (Iowa, MN, Purdue)",9,OPEN,
-"All Other Big 12 (Arizona, Cincinnati, Colorado, Iowa St.)",10,OPEN,
 "All Other Pac 12 (Fresno State, SDSU, Texas St.)",10,OPEN,
 "All Others (Akron, App State, Delaware, Louisiana, Marshall, Navy, New Mexico, Southern Miss, Tulsa, UCONN, UNLV, W. Michigan, Wyoming)",21,OPEN,
 Alabama,12,OPEN,
@@ -60,3 +58,5 @@ Wake Forest,22,OPEN,
 Washington,25,OPEN,
 West Virginia,9,OPEN,
 Wisconsin,5,OPEN,
+"All Other ACC (Charlotte, GA Tech, NC State, UNC, Syracuse)",7,SOLD,richards69
+"All Other Big 12 (Arizona, Cincinnati, Colorado, Iowa St.)",10,SOLD,richards69

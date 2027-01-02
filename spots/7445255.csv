@@ -1,5 +1,4 @@
 spot,price,state,buyer
-Arizona Cardinals,12,OPEN,
 Atlanta Falcons,10,OPEN,
 Baltimore Ravens,10,OPEN,
 Buffalo Bills,12,SOLD,ayers3
@@ -19,18 +18,17 @@ Los Angeles Rams,7,SOLD,andrewthomps33
 Miami Dolphins,10,OPEN,
 Minnesota Vikings,10,OPEN,
 New England Patriots,10,OPEN,
-New Orleans Saints,10,OPEN,
 New York Giants,10,SOLD,stadavid1219
 New York Jets,10,OPEN,
-Philadelphia Eagles,10,OPEN,
-Pittsburgh Steelers,10,OPEN,
 San Francisco 49ers,12,SOLD,theking355
 Seattle Seahawks,10,OPEN,
 Tampa Bay Buccaneers,15,OPEN,
-Washington Commanders,10,OPEN,
-BIG10,35,OPEN,
 BIG12,30,OPEN,
 ACC,30,OPEN,
 NOTRE DAME and All Others,40,OPEN,
 Bears Titans,17,SOLD,bent_corner_rage
 "Cowboys, SEC",40,SOLD,kgriff80
+Arizona Cardinals,12,SOLD,apex_collective
+Washington Commanders,10,SOLD,theking355
+BIG10,30,SOLD,jsmithers1212
+"Eagles, Steelers, Saints",25,SOLD,kgriff80

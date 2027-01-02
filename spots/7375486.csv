@@ -1,33 +1,30 @@
 spot,price,state,buyer
-Arizona Cardinals,45,OPEN,
 Atlanta Falcons,11,SOLD,gavinhom
-Baltimore Ravens,22,OPEN,
 Buffalo Bills,26,SOLD,__joel
 Carolina Panthers,10,SOLD,amandaortiz1210
 Chicago Bears,29,SOLD,andrewkav46859
 Cincinnati Bengals,15.2,SOLD,dgmia3zero5
-Cleveland Browns,20,OPEN,
-Dallas Cowboys,25,OPEN,
 Denver Broncos,29,SOLD,smshawaluk
 Detroit Lions,21,SOLD,amandaortiz1210
 Green Bay Packers,15,SOLD,dgmia3zero5
-Houston Texans,14,OPEN,
 Indianapolis Colts,13,SOLD,johnfalador
 Jacksonville Jaguars,13,SOLD,johnfalador
 Kansas City Chiefs,30,SOLD,bbafcaveman
 Las Vegas Raiders,69.3,SOLD,rayray213
-Los Angeles Chargers,21,OPEN,
 Los Angeles Rams,32,SOLD,__joel
 Miami Dolphins,21,SOLD,dgmia3zero5
-Minnesota Vikings,19,OPEN,
-New England Patriots,39,OPEN,
-New Orleans Saints,26,OPEN,
-New York Giants,29,OPEN,
 New York Jets,16,SOLD,andrewkav46859
 Philadelphia Eagles,30,SOLD,crystalare40934
 Pittsburgh Steelers,17,SOLD,gavinhom
 San Francisco 49ers,20,SOLD,__joel
 Seattle Seahawks,25,SOLD,crystalare40934
-Tampa Bay Buccaneers,16,OPEN,
 Tennessee Titans,19,SOLD,__joel
-Washington Commanders,24,OPEN,
+Arizona Cardinals,30,SOLD,johnfalador
+Cleveland Browns,14,SOLD,gavinhom
+COMBO: Dallas Cowboys + Baltimore Ravens,26,SOLD,__joel
+Houston Texans,11,SOLD,gavinhom
+COMBO: Los Angeles Chargers + Washington Commanders,26,SOLD,johnfalador
+Minnesota Vikings,13.3,SOLD,andrewkav46859
+New England Patriots,39,SOLD,johnnyjr7705
+COMBO: New York Giants + New Orleans Saints,28,SOLD,gavinhom
+Tampa Bay Buccaneers,16,SOLD,gidgetort
