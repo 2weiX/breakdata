@@ -1,34 +1,41 @@
 spot,price,state,buyer
-Arizona Cardinals,,OPEN,
-Atlanta Falcons,,OPEN,
-Baltimore Ravens,,OPEN,
-Buffalo Bills,,OPEN,
-Carolina Panthers,,OPEN,
-Chicago Bears,,OPEN,
-Cincinnati Bengals,,OPEN,
-Cleveland Browns,,OPEN,
-Dallas Cowboys,,OPEN,
-Denver Broncos,,OPEN,
-Detroit Lions,,OPEN,
-Green Bay Packers,,OPEN,
-Houston Texans,,OPEN,
-Indianapolis Colts,,OPEN,
-Jacksonville Jaguars,,OPEN,
-Kansas City Chiefs,,OPEN,
-Las Vegas Raiders,,OPEN,
-Los Angeles Chargers,,OPEN,
-Los Angeles Rams,,OPEN,
-Miami Dolphins,,OPEN,
-Minnesota Vikings,,OPEN,
-New England Patriots,,OPEN,
-New Orleans Saints,,OPEN,
-New York Giants,,OPEN,
-New York Jets,,OPEN,
-Philadelphia Eagles,,OPEN,
-Pittsburgh Steelers,,OPEN,
-San Francisco 49ers,,OPEN,
-Seattle Seahawks,,OPEN,
-Tampa Bay Buccaneers,,OPEN,
-Tennessee Titans,,OPEN,
-Washington Commanders,,OPEN,
-MISC.,,OPEN,
+Arizona Cardinals,59,SOLD,tannermow
+#15,56,SOLD,jojo628
+Atlanta Falcons,42,SOLD,rectktum_raptor
+Baltimore Ravens,50,SOLD,urban56
+Buffalo Bills,40,SOLD,jojo628
+Carolina Panthers,56,SOLD,urban56
+Chicago Bears,54,SOLD,jojo628
+#19,51,SOLD,urban56
+#20,54,SOLD,urban56
+Cincinnati Bengals,68,SOLD,trandrew
+#4,69,SOLD,trandrew
+#5,71,SOLD,devlxi
+#6,71,SOLD,boneskullycards
+#7,73,SOLD,boneskullycards
+Cleveland Browns,41,SOLD,rectktum_raptor
+Dallas Cowboys,65,SOLD,devlxi
+Denver Broncos,63,SOLD,boneskullycards
+Detroit Lions,59,SOLD,jojo628
+Green Bay Packers,58,SOLD,urban56
+Houston Texans,53,SOLD,urban56
+Indianapolis Colts,36,SOLD,urban56
+Jacksonville Jaguars,44,SOLD,rectktum_raptor
+Kansas City Chiefs,68,SOLD,urban56
+#10,47,SOLD,jojo628
+Las Vegas Raiders,41,SOLD,tannermow
+Los Angeles Chargers,64,SOLD,covid_steve
+Los Angeles Rams,74,SOLD,urban56
+Minnesota Vikings,55,SOLD,urban56
+New England Patriots,36,SOLD,cutzwtino
+New York Giants,59,SOLD,bigggiecheeese
+New York Jets,44,SOLD,rectktum_raptor
+Philadelphia Eagles,53,SOLD,curtmoney24
+Pittsburgh Steelers,54,SOLD,urban56
+San Francisco 49ers,98,SOLD,quad_jokers
+"Miami Dolphins, New Orleans Saints",76,SOLD,rectktum_raptor
+Seattle Seahawks,54,SOLD,urban56
+Tampa Bay Buccaneers,34,SOLD,tannermow
+Tennessee Titans,32,SOLD,urban56
+Washington Commanders,60,SOLD,jesgar29487
+MISC.,73,SOLD,quad_jokers

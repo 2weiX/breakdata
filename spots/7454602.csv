@@ -22,7 +22,7 @@ Oregon (CC),10,SOLD,jamesdav49900
 Colorado State,7,SOLD,jacobsir52968
 High School - Josh Allen,10,SOLD,calvingalen
 "Pittsburgh (CC, LCA, HL, LRA)",10,SOLD,poedaniel
-#24,9,SOLD,shayne4zuma
+(trade-in),9,SOLD,shayne4zuma
 "Oklahoma (BB, CC, LCA, HL, LRA)",7,SOLD,shayne4zuma
 "Oklahoma State (BB, CC, LCA, HL, LRA)",7,SOLD,shayne4zuma
 Minnesota,7,SOLD,shayne4zuma
@@ -34,7 +34,7 @@ Northwestern (FA),10,SOLD,lehspencer
 "Colorado, Tennessee (CC, S, LCA)",19,SOLD,lehspencer
 Auburn (S),7,SOLD,lehspencer
 San Diego State (LCA),7,SOLD,lehspencer
-#36,7,SOLD,lehspencer
+(trade-in),7,SOLD,lehspencer
 High School - Peyton Manning,10,SOLD,lehspencer
 Washington State (M),10,SOLD,lehspencer
 Arizona (CC),7,SOLD,lehspencer
@@ -45,7 +45,7 @@ North Carolina (M),10,SOLD,lehspencer
 "Rutgers (BB, CC)",10,SOLD,poedaniel
 Mangaverse NFL: NFC North,10,SOLD,poedaniel
 Louisiana (BB),10,SOLD,lehspencer
-#47,8,SOLD,lehspencer
+(trade-in),8,SOLD,lehspencer
 "Boston College (LCA, HL, LRA), Iowa, UNLV",26,SOLD,poedaniel
 "Cincinnati (BB, CC)",7,SOLD,jamesdav49900
 Boise State,10,SOLD,poedaniel
@@ -55,8 +55,8 @@ Houston (BB),5,SOLD,calvingalen
 Arkansas (CC),10,SOLD,calvingalen
 "Alabama (CC, S, HL), Ole Miss (BB, CC, LCA)",16,SOLD,calvingalen
 Duke,6,SOLD,dpulizzi20
-#57,6,SOLD,dpulizzi20
-#58,5,SOLD,dpulizzi20
+(trade-in),6,SOLD,dpulizzi20
+(trade-in),5,SOLD,dpulizzi20
 "Kansas (BB, CC, M)",5,SOLD,dpulizzi20
 "Texas (BB, CC, LCA, HL, LRA)",5,SOLD,whiskeywill
 Fresno State,6,SOLD,ishb2693
@@ -75,4 +75,13 @@ Tulane,4,SOLD,cola_bombsquad
 "Navy (LCA, HL), Mangaverse NFL: AFC South, Mangaverse NFL: NFC South",13,SOLD,stixcity11
 "Delaware, James Madison, Miami (OH)",13,SOLD,stixcity11
 "Michigan (BB, CC, S, LCA, HL, TB)",5,SOLD,tdawg1477
-#77,1,OPEN,
+Kansas State,6,SOLD,tdawg1477
+Florida State (LRA),4,SOLD,jackreal965
+Maryland,7,SOLD,jackreal965
+Marshall,5,SOLD,jackreal965
+"Arizona State (BB, CC, M)",9,SOLD,jackreal965
+Liberty,5,SOLD,tdawg1477
+UAB,8,SOLD,tdawg1477
+UConn (BB),8,SOLD,nicholaspri91407
+"BYU (BB, CC, LRA)",10,SOLD,lehspencer
+"NC State, NIU, TCU (BB, CC, M)",5,SOLD,dpulizzi20

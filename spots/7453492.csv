@@ -1,7 +1,9 @@
 spot,price,state,buyer
 New Orleans Saints,45,SOLD,barlowusmc
 PENN ST.,62,SOLD,bevis15
-Cleveland Browns,61,SOLD,bevis15
+#3,61,SOLD,bevis15
+Cleveland Browns,11,SOLD,josephave49042
+SOUTH CAOLINA GAMECOCKS,17,SOLD,josephave49042
 BYU COUGARS,56,SOLD,barlowusmc
 OREGON DUCKS,54,SOLD,bevis15
 Buffalo Bills,54,SOLD,melmel5151
@@ -11,3 +13,62 @@ LSU TIGERS,68,SOLD,sports_videos69
 ALABAMA CRIMSON TIDE,60,SOLD,bevis15
 MIAMI HURRICANES,53,SOLD,sports_videos69
 Tampa Bay Buccaneers,54,SOLD,bevis15
+Green Bay Packers,72,SOLD,bevis15
+Indianapolis Colts,55,SOLD,sdraider88
+CLEMSON TIGERS,23,SOLD,jasonrac77
+Denver Broncos,59,SOLD,cadams1975
+STANFORD,62,SOLD,cadams1975
+Minnesota Vikings,64,SOLD,cadams1975
+TEXAS TECH RED RAIDERS,65,SOLD,mikeell87513
+USC TROJANS,65,SOLD,mikeell87513
+Dallas Cowboys,72,SOLD,bevis15
+#22,64,SOLD,mikeell87513
+Chicago Bears,71,SOLD,mikeell87513
+MICHIGAN WOLVERINES,75,SOLD,rrw0002
+#25,73,SOLD,sdraider88
+Pittsburgh Steelers,77,SOLD,rrw0002
+OLE MISS REBELS,77,SOLD,rrw0002
+#28,64,SOLD,mikeell87513
+NOTRE DAME FIGHTING IRISH,70,SOLD,sdraider88
+TEXAS LONGHORNS,66,SOLD,mikeell87513
+Miami Dolphins,62,SOLD,phillyfan00
+INDIANA HOOSIERS,69,SOLD,mikeell87513
+#33,54,SOLD,sdraider88
+Arizona Cardinals,66,SOLD,melmel5151
+#35,55,SOLD,mikeell87513
+New England Patriots,57,SOLD,mikeell87513
+#37,58,SOLD,bevis15
+Los Angeles Rams,55,SOLD,mikeell87513
+Atlanta Falcons,67,SOLD,sdraider88
+San Francisco 49ers,57,SOLD,mikeell87513
+Houston Texans,44,SOLD,bevis15
+#42,58,SOLD,bevis15
+OHIO STATE,56,SOLD,mikeell87513
+New York Giants,63,SOLD,bevis15
+Seattle Seahawks,40,SOLD,sdraider88
+OKLAHOMA SOONERS,48,SOLD,bevis15
+TEXAS A&M,37,SOLD,jasonrac77
+Tennessee Titans,46,SOLD,sdraider88
+Detroit Lions,46,SOLD,bevis15
+#50,44,SOLD,bigbeast34
+OKLAHOMA ST. COWBOYS,45,SOLD,bigbeast34
+Kansas City Chiefs,47,SOLD,cadams1975
+FLORDIA GATORS,64,SOLD,cadams1975
+#54,48,SOLD,beardensports
+Washington Commanders,1,SOLD,melmel5151
+CALIFORNIA GOLDEN BEARS,36,SOLD,beardensports
+Las Vegas Raiders,32,SOLD,beardensports
+TCU HORNED FROGS,44,SOLD,rrw0002
+Carolina Panthers,32,SOLD,rrw0002
+Cincinnati Bengals,36,SOLD,rrw0002
+#61,36,SOLD,rrw0002
+ILLINOIS,14,SOLD,beardensports
+New York Jets,31,SOLD,rrw0002
+GEORGIA BULLDOGS,40,SOLD,swag4rvr
+Baltimore Ravens,30,SOLD,beardensports
+FLORIDA ST. SEMINOLS,26,SOLD,beardensports
+Philadelphia Eagles,18,SOLD,melmel5151
+Los Angeles Chargers,21,SOLD,melmel5151
+MISSOURI TIGERS,19,SOLD,josephave49042
+Jacksonville Jaguars,21,SOLD,melmel5151
+TENNESSEE VOLUNTEERS,16,SOLD,josephave49042
